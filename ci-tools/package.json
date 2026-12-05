@@ -5,9 +5,9 @@
     "node": ">=24.16.0 <25 || >=26.1.0"
   },
   "devDependencies": {
-    "@anthropic-ai/claude-code": "2.1.332",
+    "@anthropic-ai/claude-code": "2.1.335",
     "clawhub": "0.27.0",
     "markdownlint-cli2": "0.24.2",
-    "openclaw": "2026.11.10"
+    "openclaw": "2026.12.1"
   }
 }
