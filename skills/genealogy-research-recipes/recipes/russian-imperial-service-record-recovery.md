@@ -122,6 +122,8 @@ lists also gave the children's religion and, not always, the wife's birth date a
 
 - **Erik-Amburger-Datenbank.** For an official or professional of foreign origin, search the Erik-Amburger-Datenbank of the Leibniz-Institut für Ost- und Südosteuropaforschung (IOS, Regensburg). It catalogues about 100,000 foreigners in the Russian Empire up to 1917, built from Erik Amburger's card file, and publishes a list of its sources. It is a compilation: follow each entry to its cited source before you use it. [S18 @2026-11-19]
 
+To open an Erik-Amburger-Datenbank record directly, use **ID auswählen** on the search form. Enter a current ID in **Datenbank-ID** or an OID (the identifier used before the move to MySQL) in **alte ID**. [S48 @2026-12-06]
+
 - **Российский медицинский список (RMS).** Follow a university-record lead into the RMS [S12]. Record the edition, “as of” date, section and page. The Russian State Library dates the 1914 and 1916 lists to 1 May of their respective years [S42], [S44]. Check the alphabetical women-physicians section under the birth surname as well as the married surname introduced by по мужу, and copy the post as printed [S10].
 - **Decode compressed RMS fields from the edition's printed legend, not from a forum reading.**
   - The 1914 legend gives the order: birth year, then degree, then graduation year. Its own example is "63 Л. 82": born 1863, лекарь, graduated 1882 [S45].

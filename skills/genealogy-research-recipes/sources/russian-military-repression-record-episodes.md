@@ -498,6 +498,21 @@ H136, H137, H139, H141, H143, H144 and H146 are posts on the Dzen channel «Ис
 - **H167:** Lithuanian Special Archives, [About the Website](https://lyapavardes.archyvai.lt/en/about-website/53), index guide read 2026-11-23. The archive describes the fonds it draws from, names derived from Russian-language documents, an index that is still being supplemented, and the use of case references to consult files. The guide points to EAIS for digitised documents. The EAIS page returned no readable text, and no case scan was inspected.
 - **H168:** Lithuanian Special Archives, [Surnames (Electronic Surname Archive)](https://lyapavardes.archyvai.lt/en/surnames/51), search form and default results read 2026-11-23. The public form offers surname, given name, pseudonym, birth year and archival-reference fields. Results list fond, inventory and file numbers alongside the indexed names. The visible form offers no ethnicity filter. No submitted search was tested.
 - **H169:** Lithuanian Special Archives, [Archyvo skaityklos (Archive reading rooms)](https://lya.archyvai.lrv.lt/lt/skaityklos/archyvo-skaityklos/), reading-room instructions read 2026-11-23. The page identifies the KGB documents reading room, links registration and order forms, and requires the three-part file reference and document delivery date on the written order.
+- **H170:** Federal Archival Agency (Rosarkhiv), [«Георгиевские кавалеры Великой войны», About the project](https://web.archive.org/web/20240625003046/https://cavalier.rusarchives.ru/pages/about),
+  web page, Wayback Machine capture of 2024-06-25, read 2026-12-06 from the maintainer's script fetch of that day.
+  Describes the three award types, contributing archives, documents behind the file references and the sources for award dates and Cross numbers.
+- **H171:** Federal Archival Agency (Rosarkhiv), [«Георгиевские кавалеры Великой войны», holder card 11831](https://web.archive.org/web/20230325014218/https://cavalier.rusarchives.ru/holders/holder?id=11831),
+  web page, Wayback Machine capture of 2023-03-25, read 2026-12-06 from the maintainer's script fetch of that day.
+  Shows the Cross number and date range and the reference to the RGIA file and folio.
+- **H172:** Federal Archival Agency (Rosarkhiv), [«Георгиевские кавалеры Великой войны», alphabetical award list](https://web.archive.org/web/20240416035518/https://cavalier.rusarchives.ru/awards),
+  web page, Wayback Machine capture of 2024-04-16, read 2026-12-06 from the maintainer's headless-browser snapshot of that day.
+  The rows and their link targets show awards sharing a holder card and Cross grades linking to separate cards under variant given names.
+- **H173:** Russian State Library, [«Они вернулись с победой», catalogue record 01000853663](https://search.rsl.ru/ru/record/01000853663),
+  catalogue record read live 2026-12-06. Lists the district and city volumes of the returned-servicemember series,
+  the MVD and FSB coverage of vol. 12, and the supplemental lists in vols. 14 and 15.
+- **H174:** Russian State Library, [«Герои тыла», catalogue record 01004498865](https://search.rsl.ru/ru/record/01004498865),
+  catalogue record read live 2026-12-06. Identifies the medal recipients covered, the district and city
+  volumes, the MVD coverage of vol. 17 and the Ufa supplemental lists.
 
 ## Credits
 
@@ -513,3 +528,5 @@ H136, H137, H139, H141, H143, H144 and H146 are posts on the Dzen channel «Ис
 - MyHeritage Blog and collection pages, cited as H154–H159 and H162 — Copyright of the publisher and respective rights holders; descriptions paraphrased with attribution (adapted)
 - Presidential Library, Daniel Paczkowski and Jarosław Rubacha, cited as H160–H161 and H163–H164 — Copyright of their respective rights holders; search advice and chronology paraphrased with attribution (adapted)
 - Daniel Horowitz and the Lithuanian Special Archives, cited as H165–H169 — Search guidance and holdings descriptions paraphrased with attribution and rights retained by their respective holders (adapted)
+- Federal Archival Agency (Rosarkhiv), cited as H170–H172 — Rights retained by the rights holders, project descriptions paraphrased with attribution (adapted)
+- Russian State Library, cited as H173–H174 — Rights retained by the rights holders, catalogue descriptions paraphrased with attribution (adapted)

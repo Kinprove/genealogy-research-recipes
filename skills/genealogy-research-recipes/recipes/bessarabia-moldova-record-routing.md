@@ -74,6 +74,12 @@ Gather these before searching:
 
   For a Soviet-era record from those parts, search the Ukrainian successor archives (Chernivtsi or Odesa oblast), not Chișinău. The Izmail oblast's archival section was wound up in February 1954 after the merger [S7]. Fix the village under its 1940 name with the place-name recipe first.
 
+**Find the July 1949 deportation train list in ANA fond R-3397, inv. 4.** For Operation Iug (6–9 July 1949), search Deportari.org’s manual transcription for a deceased subject’s name and record the cited dosar and page [S46 @2026-12-06]. Follow the *Sursa* link to check the entry against ANA’s wagon lists [S46 @2026-12-06], [S47 @2026-12-06]. If the name search misses, choose among dos. 80–99 and 188–198 by city or raion, train number, or boarding point and destination in the ANA table [S47 @2026-12-06].
+
+**Cross-check a train-list entry in *Cartea Memoriei. Catalog al victimelor totalitarismului comunist*.** Deportari.org gives the volume and printed page for entries it matches to the catalogue [S46 @2026-12-06]. Read the cited page in the ANA PDF. If the index gives no locator, use ANA’s district and locality list to choose among the four 1999–2005 volumes [S48 @2026-12-06].
+
+**Treat Deportari.org’s R-3402, inv. 1–2 entries as leads for Great Terror and execution records.** The project says its maintainer received the PDFs directly on 26 September 2026. Its *Sursa* column displays dashes and the transcription is a pilot [S46 @2026-12-06]. Use the inventory and file numbers for an independent archive catalogue check.
+
 ## 2. Look for a left-bank event outside the Bessarabian books
 
 - **Do not search Bessarabian books for an imperial-era event east of the Dniester,** apart from the Tiraspol exception below. The stretch of the left bank that later formed the Moldavian ASSR lay in Podolia guberniya (Balta uezd) and Kherson guberniya (Tiraspol and Ananiev uezds) [S8].

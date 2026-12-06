@@ -653,7 +653,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [english-nonregister-record-recovery](skills/genealogy-research-recipes/recipes/english-nonregister-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [enslavement-record-disclosure](skills/genealogy-research-recipes/recipes/enslavement-record-disclosure.md) | public catalogues, documentation and historical records | — | — | publish, upload | contact | required |
 | [estonian-byname-and-surname-recovery](skills/genealogy-research-recipes/recipes/estonian-byname-and-surname-recovery.md) | public catalogues, reference works and historical records | — | — | — | — | — |
-| [estonian-surname-and-household-recovery](skills/genealogy-research-recipes/recipes/estonian-surname-and-household-recovery.md) | Rahvusarhiiv VAU, AIS, Saaga and Onomastika, historical registers and tax lists | — | — | — | — | — |
+| [estonian-surname-and-household-recovery](skills/genealogy-research-recipes/recipes/estonian-surname-and-household-recovery.md) | Rahvusarhiiv VAU, AIS, Saaga and Onomastika, historical registers and tax lists | — | — | request | — | required |
 | [ethnicity-estimate-version-comparison](skills/genealogy-research-recipes/recipes/ethnicity-estimate-version-comparison.md) | — | — | — | export | — | required |
 | [evidence-proof-judgment](skills/genealogy-research-recipes/recipes/evidence-proof-judgment.md) | — | — | — | request | — | required |
 | [family-archives-material-storage](skills/genealogy-research-recipes/recipes/family-archives-material-storage.md) | public catalogues, documentation and historical records | — | — | — | — | — |
