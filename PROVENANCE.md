@@ -1055,10 +1055,10 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `historical-map-record-recovery#C-81219f6ba117` | fee | 2026-11-16 | 2027-02-14 | S55, S56, S57 |
 | `historical-map-record-recovery#C-c1e8aa90fd6f` | platform-ui | 2026-11-17 | 2027-05-16 | S63, S64 |
 | `historical-map-record-recovery#C-81c77178e2dd` | platform-ui | 2026-11-18 | 2027-05-17 | S69, S70 |
-| `historical-map-record-recovery#C-newberry-county-boundaries` | platform-ui | 2026-06-08 | 2026-12-05 | S80, S81, S95, S82 |
-| `historical-map-record-recovery#C-polish-border-map-routing` | platform-ui | 2026-06-08 | 2026-12-05 | S85, S86, S87, S88, S89 |
-| `historical-map-record-recovery#C-arcanum-locality-search` | platform-ui | 2026-06-08 | 2026-12-05 | S90, S91 |
-| `historical-map-record-recovery#C-earth-pro-custom-overlay` | platform-ui | 2026-06-08 | 2026-12-05 | S83, S84 |
+| `historical-map-record-recovery#C-newberry-county-boundaries` | platform-ui | 2026-12-06 | 2027-06-04 | S80, S81, S95, S82 |
+| `historical-map-record-recovery#C-polish-border-map-routing` | platform-ui | 2026-12-06 | 2027-06-04 | S85, S86, S87, S88, S89 |
+| `historical-map-record-recovery#C-arcanum-locality-search` | platform-ui | 2026-12-06 | 2027-06-04 | S90, S91 |
+| `historical-map-record-recovery#C-earth-pro-custom-overlay` | platform-ui | 2026-12-06 | 2027-06-04 | S83, S84 |
 | `historical-map-record-recovery#C-map-reference-inquiry` | portal-availability | 2026-11-21 | 2027-02-19 | S98, S99 |
 | `historical-map-record-recovery#C-postal-route-map-finding-aids` | custody | 2026-11-21 | 2027-05-20 | S103, S104, S105, S122, S106 |
 | `historical-map-record-recovery#C-postal-office-location-reports` | portal-availability | 2026-11-21 | 2027-02-19 | S103, S107 |
