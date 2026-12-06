@@ -248,6 +248,7 @@ The rules drawn from these sources are authored synthesis: looking for a convert
 - **S206:** State Archive of Bryansk Oblast, [home page notice on genealogical requests](https://archive-bryansk.ru/), opened live 2026-12-06. The notice gives 12 January 2026 as the date intake stopped once the planned number of genealogical requests for 2026 had arrived.
 - **S207:** State Archive of Cherkasy Oblast, [Оцифровані описи справ](https://ck.archives.gov.ua/?type=static&p=ocyfrovani_opysy_fondiv), opened live 2026-12-06. The archive describes its PDF inventories and the separate sections for pre-1917 and post-1917 fonds.
 - **S208:** State Archive of Cherkasy Oblast, [Фонди до 1917 року, 18. Колекції документів](https://ck.archives.gov.ua/?type=dynamic&period=fondydo&p=fondyView&id=18), opened live 2026-12-06. The category links the f. 931 metrical-book inventories for op. 1 and op. 2 and its geographic index.
+- **S209:** State Archive of Perm Krai, [В информационной системе «Архивы Прикамья» доступны книги ЗАГС волисполкомов Пермской губернии](https://web.archive.org/web/20261206213429/http://www.archive.perm.ru/about/news/v-informatsionnoy-sisteme-arkhivy-prikamya-dostupny-knigi-zags-volispolkomov-permskoy-gubernii/), news item of 2021-11-23, read 2026-12-06 in the Internet Archive capture of that day because the archive's site answers only over plain HTTP. The notice names fond р-1982, inventories 6–8, the 1917–1919 span with some entries to 1923, and access to the images for registered users of «Архивы Прикамья». The portal itself was not opened.
 
 ## Credits
 
@@ -272,3 +273,4 @@ The rules drawn from these sources are authored synthesis: looking for a convert
 - Archimandrite Nikolai’s diocesan account cited as S199 — Public domain. Paraphrase of the parish description (adapted)
 - Alexander Romanchuk and V. A. Teplova's *Orthodox Encyclopedia* entry cited as S201 — Copyright of the Church Research Centre «Православная Энциклопедия». Paraphrase (adapted)
 - State Archives of Smolensk, Bryansk and Cherkasy oblasts, cited as S202–S208 — Rights retained by the respective holders. Paraphrase and archival locators (adapted)
+- State Archive of Perm Krai, cited as S209 — Rights retained by the holder. Paraphrase and archival locators (adapted)
