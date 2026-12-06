@@ -73,7 +73,7 @@ Searching a redemption inventory by landowner and village, reading the part of t
 
 - **S53:** FEEFHS, [The Russian Hereditary Nobility System](https://feefhs.org/node/430). Passage read 2026-11-16. Used for: Provincial Noble Assemblies and Heraldry confirmation files, and the guide’s reported RGIA fond 1343 inventory 51 noble registers. The archive’s current inventory and access were not independently checked.
 
-### Sources S54–S63
+### Sources S54–S65
 
 - **S54:** [Brockhaus and Efron, «Евреи», section IV on the Pale of Settlement](https://ru.wikisource.org/wiki/%D0%AD%D0%A1%D0%91%D0%95/%D0%95%D0%B2%D1%80%D0%B5%D0%B8). Period account of the 1859 guild transition and residential qualification read 2026-11-19.
 - **S55:** [Jewish Encyclopedia, “Pale of Settlement”](https://jewishencyclopedia.com/articles/11862-pale-of-settlement). Period account of guild residence rights and the Moscow exception read 2026-11-19.
@@ -85,11 +85,15 @@ Searching a redemption inventory by landowner and village, reading the part of t
 - **S61:** [Великія описи, GASO f. 6, op. 9](https://inv.velikie.org/archive/gaso-ural/6/9/). Inventory transcription for d. 860, Yekaterinburg Holy Trinity registers, 1891–1895, read 2026-11-19.
 - **S62:** Daniel Paczkowski, [Rodzina Szczerbaczewiczów (prababci Agaty) - stan po kwerendzie](https://danielpaczkowski.blogspot.com/2023/07/rodzina-szczerbaczewiczow-prababci.html), community genealogy post, 2023-07-30. Post read 2026-11-22 UTC. Paczkowski reports that the 29 September 1891 Orthodox marriage entry in Leszcze describes both spouses as Pińsk townspeople. He records an unresolved family tradition of Russified Polish noble ancestry on the groom’s side. The original marriage entry was not inspected.
 - **S63:** [Руководство для сельских пастырей](https://azbyka.ru/otechnik/pravoslavnye-zhurnaly/rukovodstvo-dlja-selskih-pastyrej-1880-t-2-18-35/), 1880, vol. 2, no. 21, pp. 106–108, «Частные правила, которыми должно руководствоваться при метрических записях о бракосочетавшихся». Marriage-register guidance read 2026-11-22 UTC. The period clergy journal directs priests to enter each spouse’s status and to copy merchant or townsperson status from the corresponding board’s certificate for marriage.
+- **S64:** Lituanistika, [catalogue record 89782 for *Rodziny szlacheckie na Litwie w XIX wieku*](https://www.lituanistika.lt/content/89782). Reviewed catalogue entry and author’s abstract read live 2026-12-06. The record gives the 2016 Instytut Historii PAN edition and links to the full text as open access under CC BY-ND.
+- **S65:** Czesław Malewski, [*Rodziny szlacheckie na Litwie w XIX wieku. Powiaty lidzki, oszmiański i wileński*](https://etalpykla.lituanistika.lt/fedora/objects/LT-LDB-0001:B.03~2016~1606680182586/datastreams/DS.001.2.01.BOOK/content), Instytut Historii PAN, 2016. Reviewed PDF title and copyright pages, contents (p. 5), and abstract (pp. 957–958) read live 2026-12-06 via Lituanistika’s full-text link. The contents locate the district sections and the abstract describes the family entries, archival sources and coverage.
 
 ## Credits
 
 - Daniel Paczkowski’s community genealogy post (S62) — Copyright of the author. Paraphrased with attribution (adapted)
 - Руководство для сельских пастырей (S63) — Public-domain period guidance, paraphrased (adapted)
+- Lituanistika catalogue record 89782 (S64) — Catalogue page copyright Lietuvos mokslo taryba. Bibliographic facts and access description paraphrased (adapted)
+- Czesław Malewski, *Rodziny szlacheckie na Litwie w XIX wieku* (S65) — Copyright Czesław Malewski. Lituanistika lists the book as CC BY-ND. Factual locators and scope paraphrased (adapted)
 - Brockhaus and Efron and the Jewish Encyclopedia (S54–S55) — Historical reference articles, paraphrased with attribution (adapted)
 - RGIA and Великія описи (S56–S61) — Archival descriptions, paraphrased with attribution (adapted)
 - Central State Archive of Kirov Oblast, revision-list guide — Official archive page; revision dates and later-file caveat paraphrased (adapted)

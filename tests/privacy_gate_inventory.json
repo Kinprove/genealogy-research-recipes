@@ -6862,5 +6862,17 @@
   "kind": "third-party-tool",
   "action": "Search by the historical captain's name",
   "checkpoint": "The voyage query sends a deceased captain's name and any date or port terms to the Sound Toll Registers Online service."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "For Russian transcription in Transkribus, locate",
+  "checkpoint": "Uploading scans sends the images and any names, relationships or other details of living or possibly living people in them to Transkribus."
+ },
+ {
+  "recipe": "estonian-surname-and-household-recovery.md",
+  "kind": "request",
+  "action": "For EAA, ERA, ERAF, LVMA or VAMA references, order copies in VAU",
+  "checkpoint": "A request may disclose a living person's identity through the archival reference"
  }
 ]

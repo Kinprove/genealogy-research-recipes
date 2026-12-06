@@ -180,6 +180,12 @@ identification pages and actual content before searching for the act. Use a phot
 where available, or define a bounded page range to browse. Record the act/page reference and
 the image locator separately.
 
+For a hard-to-read Szukaj w Archiwach scan, try changing `_mid` to `_max` at the end of its
+`photos.szukajwarchiwach.gov.pl` image address. On one scan tested on 2026-12-06, `_mid`
+returned 536 × 840 pixels [S7 @2026-12-06] and `_max` returned 2309 × 3615 pixels
+[S8 @2026-12-06]. Compare both images on your own scan to confirm the same frame and a
+higher resolution before transcribing.
+
 For a marriage in an ASC fonds from the Congress Poland civil-status system, check the fonds'
 **List of files** for a separate annexes unit (alegata) for the same year as well as the
 register. The annexes hold the dated supporting papers, such as birth extracts and banns

@@ -125,6 +125,10 @@ For Central or Eastern Europe, try Genealogy Indexer for historical business, ad
 
 For a Polish locality, check **Geography & Maps** on PolishRoots for leads to specific editions, including commercial and city directories [S70 @2026-11-22], [S74 @2026-11-22]. Check which places and years the linked edition actually covers.
 
+For Azerbaijan in 1924, look up S. E. Altshuler's *Весь Азербайджан* in Presidential Library catalogue record `720665`, which identifies the library's digital copy and the original at ГПИБ [S104 @2026-12-06]. Record 1924 as the title year and [1925] as the publication year of the Baku imprint [S104 @2026-12-06].
+
+For industry, trade and agriculture in the North Caucasus and Transcaucasia, look up M. S. Shapsovich's *Весь Кавказ* (Baku, 1914) in Russian State Library catalogue record `01004201419`. Use **Читать онлайн** for the free reader or note `FB U 189/449` for the working microfilm copy [S105 @2026-12-06]. Its scope is industry, trade and agriculture, so a missing name does not show that the person was absent [S105 @2026-12-06].
+
 In MyHeritage's historical record catalogue, open **Directories, Guides & References** and narrow by region to find collections with different coverage [S76 @2026-11-22], [S77 @2026-11-22]. Check the individual collection description before using its date range on the coverage sheet.
 
 For Greek addresses and occupations, look for MyHeritage's *Greece, City Directories, 1901-1947* and check the list of selected business and resident directories before searching [S75], [S78]. Preserve the Greek text and its Latin-script transliteration separately, with the directory title and year [S75].
@@ -283,6 +287,10 @@ For a dated address of a deceased person in MyHeritage's U.S. city directories, 
 Use a directory address near the census date to look for the same person on the census schedule. For a U.S. urban census with street-based enumeration districts, use the historical street and number to find the district for that census year, then inspect its pages [S81], [S82].
 
 For a historical Helsinki ownership claim, use the city archives' property cards in Sinetti. Search for *kiinteistökortisto*, open the district and use its map to match the block and lot before opening the card's PDF. Compare the card's dated evidence with the directory wording and follow any linked land records if title is still in question [S89 @2026-11-22], [S91 @2026-11-22].
+
+For 10 Bolshaya Sadovaya in Moscow, open **Документы** in the Mikhail Bulgakov Museum's *Москва Михаила Булгакова* project. Use the apartment lists from house books begun in 1940 and 1958 for residents and the 1914 property inventory (опись владения № 556/480) for the property [S106 @2026-12-06].
+
+For an April 1924 resident check at that address, use the housing association's list. The museum's 2026 description identifies it as the list filed with МУНИ (Московское управление недвижимого имущества), gives the file reference ЦГАМ ф. 2433, оп. 4, д. 725 and reports the house book for the 1920s–1930s as likely lost [S107].
 
 When tracking a firm's size or possible succession, tabulate distinct listed premises by edition. Keep the count tied to the inspected sections and preserve a comparable coverage row. A personal occupational title and the last firm listing are separate observations. If the listings disappear and a former employee is a plausible successor, search the same year for that employee's firm under any independently known later surname. Compare the trade and premises, then seek independent evidence of a transfer [S94], [S95]. Track the household address independently through the same editions [S99].
 

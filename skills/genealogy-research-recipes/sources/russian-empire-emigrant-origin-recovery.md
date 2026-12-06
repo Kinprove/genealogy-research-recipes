@@ -199,8 +199,18 @@
 
 - **S25:** Ancestry / PBS Finding Your Roots, [Michael Douglas Unravels His Family’s Secret Past](https://www.pbs.org/video/michael-douglas-unravels-his-familys-secret-past). PBS clip transcript, including the judicial notice and town, read 2026-11-19; the original newspaper was not inspected.
 
+- **S26:** Ralph E. Wiseman and coworkers, Odessa Digital Library,
+  [Odessa (City) Birth Records, 184x (R. Wiseman)](https://odessa3.org/collections/stpete/odessa/link/ode184xb.txt),
+  published 1998-01-13, read 2026-12-06 from the maintainer's script fetch of that day. Used for the
+  Odessa city parish and 1840s birth coverage, the LDS source and the film, item, page and register
+  locators. The index carries Wiseman's 1998 copyright notice.
+- **S27:** Odessa Digital Library, [About the Odessa Library](https://odessa3.org/about.html),
+  read 2026-12-06 from the maintainer's script fetch of that day. Used for the terms on personal,
+  nonprofit use, republication and inclusion in public databases.
+
 ## Credits
 
+- Ralph E. Wiseman and coworkers (S26) and Odessa Digital Library (S27) — Source facts paraphrased with attribution. Document copyrights remain with their holders (adapted)
 - Ancestry / PBS Finding Your Roots (S25) — Account paraphrased with attribution (adapted)
 - GeneaVlogger (S24) — Account paraphrased with attribution (adapted)
 - GeneaVlogger (S23) — Account paraphrased with attribution (adapted)

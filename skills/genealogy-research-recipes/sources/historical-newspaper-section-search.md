@@ -156,9 +156,15 @@
 
 - **S78:** [Atte Landgrén karkasi armeijasta ja ryhtyi kirjoittamaan](https://sukututkijanloppuvuosi.blogspot.com/2026/09/atte-landgren-karkasi-armeijasta-ja.html), published 2026-10-01. Reviewed 2026-11-23, web-page, access read. Read 2026-11-23. Kyläkoski cites *Östra Finland*, October 27, 1886, for the Viipuri conscript battalion account, distinguishing Landgrén’s prior post in the 30th reserve company from the sentence and loss of rank. The post supplies the issue locator and the author’s reading.
 
+- **S79:** [Hochschul- und Landesbibliothek RheinMain, Wiesbadener Bade-Blatt : Kur- und Fremdenliste](https://hlbrm.digitale-sammlungen.hebis.de/zeitungen-hlbrm/periodical/titleinfo/463966). Reviewed 2026-12-06, catalogue, access read. Read live 2026-12-06. Record 463966 identifies the newspaper and links to the digitized volumes by year from 1877 through 1933. The record displays a CC BY 4.0 rights statement.
+
+- **S80:** [Stadtarchiv Baden-Baden, Digitaler Lesesaal](https://www.baden-baden.de/stadtportrait/kultur/stadtarchiv/digitales-stadtarchiv/). Reviewed 2026-12-06, web-page, access read. Read live 2026-12-06. Under *Zeitungen*, the archive describes browsing and downloads for the local papers it holds, lists *Badeblatt* coverage including partial volumes and the separate 1929 *Hauptfremdenliste*, and states that publication requires its consent.
+
 ## Credits
 
-- Community advice and independent sources in S1 onward, except S43 and S62 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
+- Community advice and independent sources in S1–S78, except S43 and S62 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Satu Sorvali’s study in S43 — CC BY 4.0 (adapted)
 - Aile Möldre’s study in S62 — Creative Commons Attribution licence (adapted)
+- Hochschul- und Landesbibliothek RheinMain catalogue in S79 — CC BY 4.0 as displayed on the catalogue record (adapted)
+- Stadtarchiv Baden-Baden newspaper listings in S80 — Publication of the digitized newspapers requires the archive’s consent (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
