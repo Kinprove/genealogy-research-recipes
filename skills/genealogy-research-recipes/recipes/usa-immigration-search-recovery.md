@@ -672,6 +672,16 @@ or Hawaiian inquiry in 1928–1942, also check the separate registers for those
 held for inquiry (NAID 4497860). These are inquiry registers, so keep a
 separate passenger-arrival search open. [N169 @2026-11-22] [N172 @2026-11-22]
 
+For a Philadelphia special-inquiry lead from 1893–1909, open the digitized
+*Decisions of the Board of Special Inquiry* for District 4, Philadelphia,
+in the National Archives Catalog by NAID 567441 (RG 85, microfilm M1500).
+[N191 @2026-12-06]
+
+A Winter 2015 National Archives account describes the Philadelphia volumes in
+hearing-date order and reports a volunteer-made index at the National Archives
+at Philadelphia. Start browsing near the manifest’s arrival date and match the
+ship and arrival date in the hearing report. [N192]
+
 Read a left-margin `X` as a detention lead and `S.I.` as a special-inquiry lead.
 Browse the sailing's appended sheets, starting at the end of its image sequence,
 and copy the stated cause, disposition and discharge date. Expand `LPC` as

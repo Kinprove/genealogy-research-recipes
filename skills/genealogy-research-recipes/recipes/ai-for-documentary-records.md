@@ -155,6 +155,27 @@ documented handwriting scope is mainly Czech [S41 @2026-11-20], [S42 @2026-11-20
 Russian or Ukrainian Cyrillic handwriting, choose a reader with a model for the script and
 check the sample’s letters and names against the scan before running more pages.
 
+For 18th–20th-century Russian manuscripts, print or typescript, try the Apache-2.0 model
+`achimrabus/crnn-ctc-russian` with Polyscriptor’s local PyTorch reader. PyLaia cannot load the
+checkpoint [S96 @2026-12-06]. Give the reader an individual line crop. It converts the crop
+to grayscale and scales it to 128 pixels high, preserving its proportions. For a full page,
+use `batch_processing.py` with the `crnn-ctc` engine and the `kraken-blla` segmenter. The
+default `hpp` segmenter can miss lines on complex layouts [S96 @2026-12-06].
+
+Check pre-reform letters and word-final *ъ* against the scan. The model can render pre-reform
+text in either pre-reform or modern spelling [S96]. Its reported 6.92% character error rate
+describes its own validation set. Inspect overlapping lines, marginalia, stamps, tables and
+abbreviated administrative wording closely [S96].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Uploading scans sends the images and any names, relationships or other details of living or possibly living people in them to Transkribus. Check the source’s reuse terms before uploading. If the image may identify a living person, answer the privacy gate in `SKILL.md` first.
+
+For Russian transcription in Transkribus, locate **Russian generic handwritten and typed 1**
+(model ID 148545) and select **Open in Transkribus** [S97 @2026-12-06]. Use it for Russian
+manuscripts or typescripts from the 18th–20th centuries. The catalogue preview is labeled a
+saved example, and the reported error rate comes from the model’s own validation set
+[S97 @2026-12-06]. Clear the gate above before submitting a scan that might identify a living
+person.
+
 ## What to never trust or delegate (verify, or don't)
 
 Each of these is a documented failure, not a hypothetical.

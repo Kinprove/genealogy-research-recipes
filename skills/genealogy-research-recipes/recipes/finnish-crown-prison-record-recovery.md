@@ -37,3 +37,13 @@ For a Kuopio life prisoner, check the prison parish's *Elinkautisvankien rippiki
 Record the parish of registration separately from the reported place of detention. Follow a named home or destination parish into its own [parish records](scandinavian-parish-record-recovery.md), retaining any discrepancy with the movement entries [S1] [S4].
 
 For a reported Siberian exile or a petition to go there, consult Juntunen's *Karkotetut suomalaiset Siperiassa autonomian aikana*. Copy the recorded locality and the Senate and VSV references. Keep petition, Senate consent, imperial approval and documented departure as distinct events [S1] [S5].
+
+Use the list to locate the records behind Juntunen's research cards. A 22 September 2009 capture of the Genealogical Society of Finland's page describes one card per exile and records that the cards were placed in Turun maakunta-arkisto in 2003. In the transcribed entries, record the name, parish or district, sentence, dates and archive references where given. Record a Siberian settlement only if the entry names one [S6].
+
+Follow the Genealogical Society of Finland's Emigration page to *Karkotetut suomalaiset Siperiassa autonomian aikana* in SukuHaku (`bookid=1569`) [S7 @2026-12-06]. Sign in as a Society member to search or browse the collection [S8 @2026-12-06].
+
+For the handover to Russian authorities and the distinction between forced labor and settlement, consult chapters IV and V of Alpo Juntunen's 1983 *Suomalaisten karkottaminen Siperiaan autonomian aikana ja karkotetut Siperiassa* (Doria `10024/178224`, also issued as *Suomen vankeinhoidon historiaa*, part 3) [S9].
+
+For Finnish convicts sent to Tomsk Governorate, check the State Archive of Tomsk Oblast (GATO), f. 3, op. 36, d. 224, under the 1855 section *Экспедиция о ссыльных. I стол.* (catalogue ID `995702`, old no. 138). The catalogue marks the file open and describes 26 folios in Russian on Finnish convicts in settlement or assigned to fortress labor in the governorate [S10 @2026-12-06].
+
+Search the Tomsk catalogue by fond, opis and file number without an account. To consult the 1855 file in the reading room, register and sign in, arrange a visit, then use *Подать требование* on the file record at least three days before the visit [S11 @2026-12-06].

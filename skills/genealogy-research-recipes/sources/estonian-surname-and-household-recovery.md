@@ -26,9 +26,12 @@
 
 - **S13:** [Estonian Biographical Center, Perekonnanimede kaitseregistrisse kantud nimed](https://www.isik.ee/failid/kaitseregistri_nimed.pdf). Register compilation heading and surname entries read 2026-11-22. A surname list for 30 July 1940, compiled from Piret Mõistlik and updated by Fred Puss. Consult for protection status only.
 
+- **S14:** [Rahvusarhiiv, VAU Copying Services](https://www.ra.ee/vau/index.php/en/page/article/index?menuId=23). Copy-order, payment and digital-delivery instructions read live 2026-12-06. The help page identifies the direct-order prefixes, the EFA enquiry route, payment after preparation and the 100-day download period.
+
 ## Credits
 
 - Fred Puss and Kätlin Jansons, S1, S2 and S10 — Published material paraphrased with attribution (adapted)
 - Rahvusarhiiv, S3–S9 and S11 — Finding-aid and catalogue descriptions paraphrased with attribution (adapted)
 - Estonian Language Institute and Estonian Biographical Center, S12 and S13 — Historical register explanation and compilation paraphrased with attribution (adapted)
+- Rahvusarhiiv, S14 — Copying-service instructions paraphrased with attribution (adapted)
 - Kinprove workflow and return packet — FSL-1.1-MIT (kinprove-original)

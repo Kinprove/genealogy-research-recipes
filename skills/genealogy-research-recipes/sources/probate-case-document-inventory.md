@@ -357,6 +357,9 @@ The linked inventory/queue schema and scope-completion rule are original synthes
 - **S196:** Genealogical Society of Finland, [Sukututkimuksen alkulähteillä](https://www.genealogia.fi/sukututkimuksen-alkulahteilla/), Digihakemisto section read 2026-11-23. Documents search by archive name and navigation from the archive to archival units. The live search page returned HTTP 403 during the check.
 - **S197:** Digihakemisto, [Ec1 Helsingin käräjäkunnan perukirjat 1874–1931](https://digihakemisto.net/aineisto/1034629527), series hierarchy and year list read 2026-11-23. Identifies *Helsingin tuomiokunnan arkisto (HMA)* as the creator and lists early twentieth-century units separately by year. The images and the linked Astia card were not inspected.
 - **S198:** National Archives of Finland, [Perukirjat](https://portti.kansallisarkisto.fi/arkistojen-portti/perukirjat), court archives and Astia lookup guidance read 2026-11-23. Describes using the last home locality's court as a starting point and checking archival inventories in Astia.
+- **S199:** Russian State Library, [Сенатские ведомости](https://search.rsl.ru/ru/record/01004912027), catalogue card and MARC supplement links read live 2026-12-06. Identifies the supplement and gives catalogue numbers and publication ranges for its section records.
+- **S200:** Russian State Library, [Сенатские объявления, sections I–II](https://search.rsl.ru/ru/record/01004912030), catalogue card read 2026-12-06 from the maintainer's script fetch of that day. MARC fields 555 and 787 identify the related alphabetical and summons indexes, their catalogue ranges and record numbers.
+- **S201:** National Library of Russia, [Алфавитный указатель, sections III–IV, April–June 1907](https://vivaldi.nlr.ru/pn000010182/details), Vivaldi catalogue card read 2026-12-06 from the maintainer's script fetch of that day. The card identifies the 22-page index, limits viewing to the first page and displays a full-document download option. The index pages and download were not inspected.
 
 ## Credits
 
@@ -383,3 +386,4 @@ The linked inventory/queue schema and scope-completion rule are original synthes
 - Archives, libraries, publishers, compilers and collection providers, cited as S144, S146, S147, S149, S151, S152, S154, S155, S156, S157, S158, S159, S160, S161, S162, S164, S165, S167, S168, S170, S171, S173, S174, S176, S177, S180, S181, S183, S184, S186, S187, S194 — Rights retained by their holders, paraphrased with attribution (adapted)
 - Kaisa Kyläkoski, Sukututkijan loppuvuosi, cited as S195 — Rights retained by the author, paraphrased with attribution (adapted)
 - Genealogical Society of Finland, Digihakemisto and National Archives of Finland, cited as S196–S198 — Rights retained by their holders, facts paraphrased with attribution (adapted)
+- Russian State Library and National Library of Russia, cited as S199–S201 — Rights retained by their holders, catalogue facts paraphrased with attribution (adapted)

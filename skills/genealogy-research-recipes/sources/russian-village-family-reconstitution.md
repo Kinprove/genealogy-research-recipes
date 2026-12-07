@@ -118,6 +118,14 @@ Checking twins against the running count and the burials, and looking for a son-
 
 - **O1:** Kinprove, [issue #342: «russian-village-family-reconstitution: calibrations and inputs from a first full reconstitution pass»](https://github.com/Kinprove/genealogy-research-recipes/issues/342), filed by lazyants on 2026-11-15, report body read 2026-11-16. Used for: the prior tree/extraction and dropped hypotheses; the 287-act compact digest and 57 couples; brides' origins and patronymic leads; the 1904 name variant and probable 1882/1848 match; the reported 1882 numbered-yard plan (GAKO f. 62, op. 17, d. 1246); and the open ends. First-party report of one Kaluga-province village, not a general result or independent verification. The report says the 1904 variant was read on the image, but the sponsor/marriage index readings and the probable householder match were not; this check inspected neither the images nor the private artifacts. No record names the father.
 
+- **S97:** State Archive of the Republic of Mari El, [«Ревизские сказки»](https://revisions.gosarhivrme.ru/), online catalogue, read 2026-12-06 from the maintainer's headless-browser snapshot of that day. Reviewed for the settlement, year and uezd search fields and the settlement-level results table. The snapshot does not show a detailed record card.
+
+- **S98:** Rodnaya Vyatka, [«Книга Вятских Родов»](https://rodnaya-vyatka.ru/kvr), project overview, read 2026-12-06 from the maintainer's script fetch of that day. Reviewed for V. A. Starostin’s authorship, the 1891 census of house owners, landowners and horse owners, and the online settlement register.
+
+- **S99:** Rodnaya Vyatka, [«Пояснения к реестру селений»](https://rodnaya-vyatka.ru/kvr/places/about), register help page, read 2026-12-06 from the maintainer's script fetch of that day. Reviewed for settlement-name search, the online КВР number, administrative fields, the parish field’s geographic scope, the household and resident counts, and the sources of the surname lists.
+
+- **S100:** Rodnaya Vyatka, [Лазаревы (Пустошь Григорьевская, Родионовская), place card 77236](https://rodnaya-vyatka.ru/places/77236), database record, read 2026-12-06 from the maintainer's script fetch of that day. Reviewed for the separate 1859–1873 list entry no. 609 and Starostin register entry on this card.
+
 ## Credits
 
 - N. K. Smirnov and the reproduced 1810 Synod decree (S95, S96) — historical text in the public domain, paraphrased (adapted)
@@ -135,4 +143,6 @@ Checking twins against the running count and the burials, and looking for a son-
 - Dzen channel «Генеалогия Безымянного», cited as S65 — Copyright of its author; paraphrase of the author's report (adapted)
 - Dzen posts of the channel «История одной семьи. Юлия Новожилова» cited as S91 and S94 — Copyright of their author; paraphrase (adapted)
 - The «Sashkin house» blog post and А. А. Аванесова's study abstract cited as S92 and S93 — Copyright of their authors; paraphrase (adapted)
+- State Archive of the Republic of Mari El’s revision-tale register (S97) — Rights unspecified on the reviewed page; interface labels and field descriptions (adapted)
+- V. A. Starostin’s online register and the Rodnaya Vyatka project pages (S98 to S100) — Copyright notice on the pages credits Rodnaya Vyatka; paraphrase (adapted)
 - Kinprove original procedural synthesis drawing on the sources above, Kinprove's own case notes (S5), and Kinprove's own public single-village report (O1) — FSL-1.1-MIT (kinprove-original)

@@ -117,6 +117,10 @@ The page × target ledger, field-specific adjudication, catalogue-conflict handl
 - **S87:** Arhivele Naționale ale României, [Descoperă Arhivele Naționale, unit AG-FD-00029-120-1852-23](https://descopera.arhivelenationale.ro/cota/?cid=13750042). Catalogue record read 2026-11-22 (UTC). Its Media / Fișiere list shows two PDFs numbered `_01` and `_02` and a separate `_IDX.pdf` listing. The PDFs were not opened or counted, and the list does not prove the physical register was fully captured.
 - **S88:** Kaisa Kyläkoski, [Vastasin Kansallisarkiston käyttäjäkyselyyn](https://sukututkijanloppuvuosi.blogspot.com/2023/03/vastasin-kansallisarkiston.html) (2023-03-04). Post read in the author's weekly archive for 2023-02-26 2026-11-22 (UTC). The author says the Dahlström cards were digitised before sorting and checking. Used as a cue to test the actual ordering during a card search. The physical order and current run of images were not independently checked.
 - **S89:** Kansallisarkisto, [Dahlströmin kortisto](https://portti.kansallisarkisto.fi/arkistojen-portti/dahlstromin-kortisto). Finding aid read 2026-11-22 (UTC). Used for the index's name, subject, topographic and probate sections and the reference cards that link them. The guide does not confirm the author's account of digitisation before sorting.
+- **S90:** UaRoots, [Каталог справ](https://uaroots.com.ua/catalog). Catalogue read live 2026-12-06 (UTC). Shows file searches by archival cipher and current or historical settlement name, with settlement counts on file listings. The page lists files marked `2 НП` (two settlements). It does not explain how settlement totals are calculated.
+- **S91:** UaRoots, [UaRoots home page](https://uaroots.com.ua/). Home page read live 2026-12-06 (UTC). Describes searching records by surname, year or settlement.
+- **S92:** UaRoots, [Пошук людей](https://uaroots.com.ua/indexes). Search page read 2026-12-06 from the maintainer's headless-browser snapshot of that day. The signed-out view describes the minimum surname length, result previews, the three search modes and the sign-in requirements. Signed-in results were not inspected.
+- **S93:** UaRoots, [Довідка](https://uaroots.com.ua/help). Help page read live 2026-12-06 (UTC). The lesson descriptions explain the Mentions route to the book page and the possibility that automatic scan-region assignment will miss the matching table row.
 
 ## Credits
 
@@ -139,3 +143,4 @@ The page × target ledger, field-specific adjudication, catalogue-conflict handl
 - Arhivele Naționale ale României (S87) — Copyright retained by the rights holder, with material paraphrased and attributed (adapted)
 - Kaisa Kyläkoski (S88) — Copyright retained by the rights holder, with material paraphrased and attributed (adapted)
 - Kansallisarkisto (S89) — Copyright retained by the rights holder, with material paraphrased and attributed (adapted)
+- UaRoots (S90, S91, S92, S93) — Copyright retained by the rights holder, with material paraphrased and attributed (adapted)

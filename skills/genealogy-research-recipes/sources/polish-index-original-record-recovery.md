@@ -192,6 +192,9 @@ searches for one family.
 - **O34:** BaSIA, [indexer profile with the full unit list link](https://www.basia.famula.pl/pl/profile/6564), read 2026-11-23. The public indexing summary links to **Pełna lista jednostek**.
 - **O35:** BaSIA, [indexed units for the Ostrzeszów contributor](https://www.basia.famula.pl/en/units/6564), read 2026-11-23. The list gives volume titles, archival references and indexed entry counts. It shows the 1875 Ostrzeszów USC death book as `11 730/3/8` and links its reference to Szukaj w Archiwach. The destination displayed a temporary error during this check. The listing establishes coverage at the volume level.
 
+- **S7:** Szukaj w Archiwach, [direct `_mid` image response](https://photos.szukajwarchiwach.gov.pl/536dcea003986d3cbb1a531e34c790bb40ffabd7a4a316b8df34cbcabfc81bcf_mid), read 2026-12-06 from the maintainer's script fetch of that day. The surviving JPEG frame header gives 536 × 840 pixels. Review covered the image address and the dimension fields.
+- **S8:** Szukaj w Archiwach, [direct `_max` image response](https://photos.szukajwarchiwach.gov.pl/536dcea003986d3cbb1a531e34c790bb40ffabd7a4a316b8df34cbcabfc81bcf_max), read 2026-12-06 from the maintainer's script fetch of that day. The surviving JPEG frame header gives 2309 × 3615 pixels for the same scan identifier. The title read 2026-12-06 from the maintainer's headless-browser snapshot of that day also shows those dimensions.
+
 ## Credits
 
 - Archiwum Główne Akt Dawnych (O20) — Place-index introduction and finding-aid example paraphrased (adapted)
@@ -209,3 +212,4 @@ searches for one family.
 - Daniel Paczkowski (S6) — Copyright of the author. Research observation paraphrased (adapted)
 - Archiwum Główne Akt Dawnych (O32) — Copyright of the publisher. Register guidance paraphrased (adapted)
 - BaSIA (O33–O35) — Provider listings and interface labels cited (adapted)
+- Szukaj w Archiwach (S7–S8) — Citation of image URLs and dimensions only (adapted)

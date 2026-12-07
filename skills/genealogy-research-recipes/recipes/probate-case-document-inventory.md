@@ -446,6 +446,12 @@ queue the proceeding it points to. The
 notice shows only what was published, such as alleged heirs or a scheduled hearing. It does not
 give the will's contents, the court's decision or a complete heir list. [S12]
 
+For a Russian Empire estate search in printed court notices, look up *Сенатские объявления*, the supplement to *Сенатские ведомости*. Follow the section record for the year you need. The Russian State Library links sections I–II (1841–1917, `004912030`), section III (1883–1917, `004912031`) and section IV (1889–1915, `004912033`) [S199 @2026-12-06].
+
+For sections I–II, start with the separately catalogued *Алфавитный указатель* for 1877–1917 (`004907657`). For earlier years, check the St Petersburg and Moscow first-publication index, catalogued as 1846–1876 (`004907658`). To trace a related summons, check the separate 1864–1900 index of persons summoned to court (`004907656`) [S200 @2026-12-06].
+
+For sections III–IV, look for the alphabetical index by year and quarter. The National Library of Russia's Vivaldi card `pn000010182` identifies the 22-page April–June 1907 index. The card limits viewing to the first page and offers a whole-document download [S201 @2026-12-06]. Verify an index lead in the corresponding issue and record the notice's section, issue date and page in the case inventory.
+
 For a historical Swedish estate, check *Svenska tidningar* for inventory and will notices [S194 @2026-11-22]. Use an inventory notice that identifies the deceased as a death-by bound and record the issue date as publication. Continue into later issues for a separately announced will. In one reported *Inrikes Tidningar* case, the inventory notice appeared in 1797 and the will-related notice in 1802 [S193 @2026-11-22].
 
 Search contemporary newspapers even when the probate packet survives. One report about a missing lockbox of estate papers also mentioned a prior wife and her children [S93]. Record the newspaper item and its date, then look for independent evidence of the marriage and children.

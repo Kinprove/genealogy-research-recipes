@@ -42,6 +42,10 @@ For a missing associate, browse society columns for meetings, club events and pr
 
 For a deceased person’s travels and civic ties, browse society columns for visits, parties they hosted and named group memberships, according to Rhonda Lauritzen’s guidance. [S17†], [S18] Check the destination paper using the reported place and date of a visit. Keep a host or guest role distinct from an explicitly stated membership. [S18]
 
+For historical spa guests in Wiesbaden, open HLB RheinMain’s *Wiesbadener Bade-Blatt : Kur- und Fremdenliste* (catalogue record 463966). Choose the visit year from the digitized volumes listed for 1877–1933. [S79 @2026-12-06]
+
+For a historical visit to Baden-Baden, open *Zeitungen* and choose *Badeblatt* in the Stadtarchiv’s *Digitaler Lesesaal*. Browse or download the listed volumes, checking whether they cover the visit date. The listings span 1807–1940 with gaps and partial years, including July–December only for 1924. For 1929, also open the separately listed *Hauptfremdenliste*. Publication requires consent from the Stadtmuseum/Stadtarchiv Baden-Baden. [S80 @2026-12-06]
+
 When a deceased person is missing from longer articles, browse letters to the editor for their signature and check brief sick-list notices and local sports results, according to the podcast’s suggestions. [S19†], [S20]
 
 If the first profile ties the person to a conference or award, search for the event itself in the host city and in publications serving the sponsoring religious or civic community. Coverage may be filed under the event or organization. [S1]

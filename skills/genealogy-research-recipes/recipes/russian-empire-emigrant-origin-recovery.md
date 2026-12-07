@@ -363,6 +363,13 @@ registration society separately from residence or birthplace; use
 [russian-empire-jewish-identity-attribution.md](../../genealogy-research-recipes/recipes/russian-empire-jewish-identity-attribution.md)
 when imperial Jewish registration or household placement is the unresolved issue.
 
+If Odessa city's Lutheran parish served the family in the 1840s, look for a birth in Ralph E.
+Wiseman and coworkers' Odessa Digital Library index, compiled from St. Petersburg Lutheran
+Evangelical records published by the LDS. Take the film and item from `Film/It`, the page from
+`Pge` and the register number from `Reg` to check the entry on film. A miss leaves other parishes
+and years untested. [S26 @2026-12-06] The library permits personal, nonprofit use and requires the
+copyright owner's permission for republication or inclusion in a public database. [S27 @2026-12-06]
+
 When the emigrant may have left while charged or sought by the authorities, search pre-1917
 Russian-language newspapers for court search notices. Include the provincial *gubernskie
 vedomosti*, which printed official search notices. [H13] Search under the Russian name form with

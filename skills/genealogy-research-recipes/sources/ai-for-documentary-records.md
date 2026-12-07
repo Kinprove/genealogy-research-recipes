@@ -261,6 +261,8 @@ used.
 - **S93:** Kaisa Kyläkoski, [Kun ruotsia ymmärtää paremmin kuin suomea](https://sukututkijanloppuvuosi.blogspot.com/2022/02/kun-ruotsia-ymmartaa-paremmin-kuin.html), published 2022-02-26. Public community article read 2026-11-23. The author notes that some Finnish forms were less familiar to her than the Swedish equivalents and gives paired examples such as *Ful, Julma*.
 - **S94:** Kaisa Kyläkoski, [Kaupassa 1862](https://sukututkijanloppuvuosi.blogspot.com/2022/05/kaupassa-1862.html), published 2022-05-07. Public community post read 2026-11-23 in the author’s weekly archive for 2022-05-01. Uses the bilingual glossary’s dialogues for paired greetings and a cloth-shopping exchange.
 - **S95:** Anonymous, [Den Lilla Swenska och Finska Tolken = Ruottalainen ja Suomalainen Kielikirja](https://www.gutenberg.org/ebooks/63472.txt.utf-8), Project Gutenberg eBook 63472. Public ebook text read 2026-11-23. The period work has paired Swedish and Finnish word lists and dialogues, including the adjectives in §12 and the greetings in §15.
+- **S96:** Achim Rabus, [Russian HTR Model (Puigcerver CRNN)](https://huggingface.co/achimrabus/crnn-ctc-russian), Hugging Face model card. Reviewed. Public author model card read live 2026-12-06. The card gives the model license (Apache-2.0), input and segmentation requirements, validation results and limits on pre-reform spelling and complex layouts.
+- **S97:** Aleksej Tikhonov, [Russian generic handwritten and typed 1](https://www.transkribus.org/models/russian-generic-handwritten-and-typed-1), Transkribus model 148545, listed as published 2024-08-08. Reviewed. Public Transkribus catalogue entry read live 2026-12-06. The entry gives the model’s document scope and validation-set error rate, links into the app and labels the preview a saved example.
 
 ## Credits
 
@@ -283,3 +285,5 @@ used.
 - Family Tree Magazine, Kaisa Kyläkoski and the practitioner accounts in S61, S65, S71, S76, S78, S79, S82, S83 and S88 — Rights not established, attributed paraphrases (adapted)
 - MyHeritage, Riksarkivet, the Library of Congress, the U.S. National Archives, RAE and ASALE, and Friedrich von Boetticher, S62–S88 where cited — Source rights vary, attributed paraphrases (adapted)
 - Andrew Koch, MyHeritage, Kaisa Kyläkoski and the anonymous glossary author, S89–S95 — Source rights vary, attributed paraphrases (adapted)
+- Achim Rabus, S96 — Model card rights not established, attributed paraphrase (adapted)
+- Aleksej Tikhonov and READ-COOP, S97 — All rights reserved, attributed paraphrase (adapted)

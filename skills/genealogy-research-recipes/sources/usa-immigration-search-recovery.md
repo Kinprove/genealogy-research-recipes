@@ -459,6 +459,8 @@ the relevant workflow. Community references:
 188. MyHeritage Blog, *MyHeritage Adds 168 Million Historical Records in February 2024*. <https://blog.myheritage.com/2024/03/myheritage-adds-168-million-historical-records-in-february-2024/>. Published 2024-03-04. The San Diego collection and viewer description was read on 2026-11-22. The provider reports joined images for two-page manifests. No signed-in viewer was tested. <!-- markdownlint-disable-line MD029 -->
 189. MyHeritage, *Californië, San Diego Passagierslijsten*. <https://www.myheritage.nl/research/collection-20779/california-san-diego-passagierslijsten?legacyCategoryCollectionUrl=1>. The Dutch collection description was read on 2026-11-22. Describes the indexed fields and joined images. No individual manifest or signed-in viewer was inspected. <!-- markdownlint-disable-line MD029 -->
 190. Statue of Liberty & Ellis Island Foundation, *Arrival Records Collection Tips & Tricks*. <https://www.statueofliberty.org/wp-content/uploads/2026/04/Arrival-Records-Collection-Tips-Tricks-1.pdf>. The carousel and list-number instructions were read on 2026-11-22. Explains how to use the adjacent image and its list number to verify a continuation. <!-- markdownlint-disable-line MD029 -->
+191. National Archives, *INS Boards of Special Inquiry (BSI) Records*. <https://www.archives.gov/research/immigration/boards-of-special-inquiry>. The record group and Philadelphia series listing were read live on 2026-12-06. The finding aid gives the district, dates, NAID, microfilm publication and digitized Catalog route. <!-- markdownlint-disable-line MD029 -->
+192. Patrick Connelly, National Archives, *The Fate of Mali Kaltman*, Prologue, Winter 2015. <https://www.archives.gov/publications/prologue/2015/winter/mali-kaltman.html>. The account of the volume arrangement, volunteer index and hearing report fields was read live on 2026-12-06. The account documents the index as of publication. <!-- markdownlint-disable-line MD029 -->
 
 ## Credits
 
@@ -484,3 +486,4 @@ the relevant workflow. Community references:
 - FamilySearch, the Statue of Liberty & Ellis Island Foundation and MyHeritage (N173, N175, N177, N182, N187, N189) — Third-party collection and interface documentation paraphrased with attribution (adapted)
 - Genealogy Gems and Just Genealogy (N181, N183, N184) — Third-party transcript excerpts paraphrased with attribution (adapted)
 - Statue of Liberty & Ellis Island Foundation (N190) — Third-party instructions paraphrased with attribution (adapted)
+- National Archives and Patrick Connelly (N191, N192) — Finding aid and archival research account paraphrased with attribution (adapted)
