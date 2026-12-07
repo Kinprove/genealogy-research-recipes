@@ -32,4 +32,4 @@ For a card that points to EK-Valpo, inspect the police person card and look for 
 
 Keep allegations, statements made under interrogation, sentences and executions as distinct claims. Apply the skill’s privacy rule for third persons in sensitive files. Use [Russian military and repression records](russian-military-repression-record-episodes.md) and [Soviet personal files](soviet-personal-file-recovery.md) for the underlying episodes.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/kohtalona-neuvostoliitto-record-recovery.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/kohtalona-neuvostoliitto-record-recovery.md).

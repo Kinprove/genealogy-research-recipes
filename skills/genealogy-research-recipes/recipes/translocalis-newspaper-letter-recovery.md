@@ -62,4 +62,4 @@ Return the issue date, title, page and clipping locator for each printing, with 
 who supplied any author attribution and the evidence linking the printings. Keep a recorded reprint
 distinct from independent reporting.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).

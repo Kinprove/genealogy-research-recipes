@@ -288,6 +288,34 @@ wildcard. The help also warns that machine-read names can differ from the origin
 two, so confirm each hit on the document it points to. Its terms forbid automated bulk or partial
 download without the project's permission, so search it by hand in the user's browser. [S21]
 
+To find mentions of a deceased ancestor's surname, a place or an institution, use Zhnivo's
+Шуфлядка full-text search across archival inventories, metrical books, directories, books and
+newspapers. Use double quotes for a phrase, `Мин*` for a word prefix and `=Минск` to suppress
+declension matching. An unmodified `Минск` also matches `Минскъ`, `Мінск` and `Минска`. Verify each
+hit on the original scan or linked source because the machine-recognized text is unproofread
+[S87 @2026-12-06].
+
+For a deceased ancestor's surname, use Zhnivo's beta surname index to find which Belarusian
+szlachta and nobility lists contain it. The FAQ points to szlachta revision lists of 1795, 1811
+and 1816 and noble assembly fonds НГАБ ф. 319 (Minsk), ф. 2512 (Vitebsk), ф. 2066 (Mogilev) and
+ЛДГА ф. 391 (Vilna). Different families could share a surname, so establish descent from a record
+that identifies the ancestor [S88 @2026-12-06].
+
+To locate the parish for a Belarusian name search, enter the village, town or city in Zhnivo's
+АТД Беларуси. Look up its gubernia, uezd, volost, estate, parish and listed surviving metrical
+books. You can also search by estate name or historical landowner's surname. The tool covers
+Vilna, Vitebsk, Grodno, Minsk and Mogilev gubernias and draws on early-20th-century settlement
+lists, name dictionaries and a modern administrative register. Check the parish for the year
+you need [S89 @2026-12-06].
+
+If the state archive search misses a Belarusian parish, look for the church in Zhnivo's Expeditions
+archive. Check the church's «Што ў архіве» section for record types and years. The PDF copies can
+include metrical books, confession lists, clergy lists and marriage investigations from churches,
+museums, libraries, foreign archives or private collections. Once an expedition's funding target is met,
+its archive opens to everyone who contributed. Sign in to check access, using the same email if
+you contributed on the old site. The funding and access section is marked as under development
+[S90 @2026-12-06].
+
 A site search can silently drop one query term. Some engines ignore words outside a length range or
 on a common-word list, then return results for the remaining words. A multi-word result list may
 therefore not contain the target at all. Read any ignored-terms notice even if its stated reason
@@ -320,4 +348,4 @@ Keep the corpus/index version or access date, field, exact Unicode query, filter
 
 A successful search can still have incomplete coverage. A completed zero-hit query describes that query and scope; it does not exclude a person whose record or spelling has not been tested. When a newly attested form changes an earlier negative, rerun the affected searches and amend that specific conclusion. Do not infer kinship from the rescued name hit.
 
-For checking the source images and unreadable gaps, use [archival-image-coverage-verification.md](archival-image-coverage-verification.md). Sources and synthesis limits: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/corpus-seeded-name-search.md).
+For checking the source images and unreadable gaps, use [archival-image-coverage-verification.md](archival-image-coverage-verification.md). Sources and synthesis limits: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/corpus-seeded-name-search.md).

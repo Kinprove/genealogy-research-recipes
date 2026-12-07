@@ -161,4 +161,4 @@ Return the historical place as printed, its modern equivalent and present-day co
 
 If unresolved, name the last layer reached. Record a missing locality or year in the directory, an unmatched event type, a catalogue-only holding, a listed reproduction with images uninspected or inaccessible, an index-only hit or miss, or the specific images searched without finding the act. Use [archival image coverage verification](archival-image-coverage-verification.md) for a missing volume or image sequence and to log the actual inspection span.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/romanian-eanr-civil-register-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/romanian-eanr-civil-register-recovery.md).

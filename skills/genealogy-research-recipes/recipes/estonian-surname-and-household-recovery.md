@@ -4,13 +4,13 @@ title: "Trace an Estonian household across surname assignment"
 summary: "Connect an Estonian surname to its assignment record and trace the earlier household through manor revisions, parish books and farm bynames."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "ESTONIAN-SURNAME-AND-HOUSEHOLD-RECOVERY-01", "text": "Keep the name's origin and the household's descent as separate conclusions."}]
 handoff: ["archival-image-coverage-verification", "russian-revision-list-household-chaining", "surname-distribution-locality-leads", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["Rahvusarhiiv VAU, AIS, Saaga and Onomastika", "historical registers and tax lists"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["Rahvusarhiiv VAU, AIS, Saaga and Onomastika", "historical registers and tax lists"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
 router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 97}
 ---
 
@@ -21,6 +21,14 @@ Open this recipe when an Estonian peasant household disappears under its later s
 ## Find the manor and the assignment entry
 
 Use only historical names of deceased people in the online searches. Start with the farm or village, its manor and its parish at the time of assignment. For a German manor label, use the German–Estonian manor register in VAU. Search the assignment part of Onomastika using the standardized surname. List every candidate assignment locality before selecting a household. Find the archival reference in AIS and open digitized holdings in Saaga. [S1 @2026-11-22] [S6 @2026-11-22] [S7 @2026-11-22]
+
+**Privacy gate:** <!-- privacy-gate: request --> A request may disclose a living person's identity through the archival reference, page selection, purpose or identifying details sent to Rahvusarhiiv through VAU or its enquiry form. If the record may concern a living person, follow the [record-request rules](../SKILL.md#record-requests) and keep the request as an unsent local draft until the gate is cleared.
+
+For EAA, ERA, ERAF, LVMA or VAMA references, order copies in VAU. Log in, open **Orders**, enter the full archival reference (for example `EAA.1187.1.100`), and set **Order Type** to **Copy order**. Choose the copy format and pages, set the purpose, and add the order. Select the order, click **Confirm Copy Order**, and choose delivery and payment. For EFA (Film Archives) references, send the copy request through the enquiry form. [S14 @2026-12-06]
+
+Pay once the copies are ready. Pay in cash at the archives, transfer the amount on the emailed invoice, or use the payment link to pay by credit card or bank link. [S14 @2026-12-06]
+
+For digital copies, watch for the archive's automated email after it receives payment. Download the copies within the 100-day window given in the email. [S14 @2026-12-06]
 
 For a Livonian parish, look in Saaga’s Hingeloendid under EAA.1865 for the 1826 interim revision. For a manor in the Governorate of Estonia, compare the 1834 revision with the 1835 surname registers under EAA.1864. Check the revision register for the particular manor. If the expected assignment entry is absent, look for a parish, rural municipality or city council copy and compare the surname in the parish books. Search both the estate and parish forms when they differ. [S2 @2026-11-22] [S5 @2026-11-22] [S6 @2026-11-22]
 
@@ -64,4 +72,4 @@ Give the manor, parish and village for each candidate, the original and normaliz
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/estonian-surname-and-household-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/estonian-surname-and-household-recovery.md).

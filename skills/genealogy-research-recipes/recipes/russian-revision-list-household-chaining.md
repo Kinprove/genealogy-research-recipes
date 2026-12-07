@@ -103,6 +103,12 @@ numbered revisions by year; read each file's own title and date.
 
 For a Tula parish whose local revision series starts late, check RGADA for 1720–1764 under Moscow guberniya, then the historical Tula province and uezd [S66 @2026-11-15], [S67 @2026-11-15]. Verify the years in the inventory. For remote access, see [Muscovite census settler-origin recovery](muscovite-census-settler-origin-recovery.md).
 
+For Oryol revision tales, start with the State Archive of Oryol Oblast (ГАОО) electronic reference for ф. 760. Browse оп. 1 or оп. 2 by historical province and uezd, and use the scanned internal registers where available [S99 @2026-12-06]. Use the settlement or landowner surname ranges in «Список дел, содержащих внутренние реестры» to narrow the search. For Bolkhov uezd, ф. 760, оп. 1, д. 3 holds the 1782 revision tales of landowners’ peasants and household serfs for settlements А–Б and д. 8 gives landowner surname initials for 1795 [S100 @2026-12-06]. Record the fond, opis and delo from the entry. Check separately for images of the revision tale itself.
+
+For a Perm revision tale, use V. G. Boyarshinov's alphabetical settlement index to get the jurisdiction by revision year and candidate GAPK file and leaf references. The tables give the record type, year and social estate (сословие), and omit supplementary revision tales for individual families [S101 @2026-12-06]. Verify each locator in the archive's inventory and the file, and look for supplementary tales separately.
+
+Filter the «Наследие семьи» settlement index for the Orenburg Treasury Chamber's ф. И-138, оп. 2 by place name. The index is still being filled in [S102 @2026-12-06]. Verify any candidate delo in the National Archive of the Republic of Bashkortostan's inventory. If the settlement is missing from the index, continue in the inventory.
+
 ## 3. Use the volume's own finding aids, then check that the file is what its title says
 
 - Use the front реестр to find the settlement’s leaf range, then turn to the body for names. Check the back for a summary and geographical index, as in RGADA f. 350 op. 2 d. 909, ll. 312 ob.–313 [S55]. For 1816 Perm, Okhansk and Cherdyn, check the register in GAPK 111-3-40 [S15].

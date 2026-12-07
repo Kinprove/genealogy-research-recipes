@@ -36,4 +36,4 @@ Follow page references through successive communion books (rippikirjat, RK) and 
 
 Build a timeline with the observation date, the date of any reported event, the exact address level and the source. Use [historical place-name resolution](historical-place-name-resolution.md) to identify an estate or croft and [city-directory observation workflow](city-directory-observation-workflow.md) to compare editions.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/finnish-parish-residence-and-moves.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/finnish-parish-residence-and-moves.md).

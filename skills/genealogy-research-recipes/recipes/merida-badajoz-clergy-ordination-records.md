@@ -38,4 +38,4 @@ After identifying the candidate, search the series for beneficios curados, congr
 
 For a baptismal copy in the packet, recover the original through [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md). Use [Spanish record routing](spanish-civil-parish-record-routing.md) for the diocese at the event date and for other civil or parish records.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).

@@ -58,4 +58,4 @@ Check Inventory 1, files 3535–3563 for one-time aid following marriage, bereav
 
 Return the case title, fund, inventory, file and folio, with the literal dates and roles. Mark each item as a catalogue lead, document seen, or inference from a reported decision. For case-image boundaries, use [archival image coverage verification](archival-image-coverage-verification.md). For guide recovery, use [Ukrainian archival reference books](elib-ukrainian-archive-reference-books.md).
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/nizhyn-greek-magistrate-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/nizhyn-greek-magistrate-records.md).

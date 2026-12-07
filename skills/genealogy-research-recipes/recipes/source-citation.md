@@ -66,6 +66,12 @@ Keep the record's creation date separate from the date you viewed it. Preserve a
 mapping between archive and film identifiers when available. An index entry and an inspected
 original image have different retrieval paths; record which one you used.
 
+For an item found through Europeana, cite the contributing institution's own record as well as
+the Europeana page, and note the rights statement shown for the object. Europeana publishes
+material provided by contributing institutions, and a rights statement gives the conditions for
+access to and reuse of the digital object [N13]. Europeana tells those institutions that having an
+item in a collection does not necessarily mean owning its copyright [N14].
+
 When citing a dated *Posttidningar* dispatch, copy the reporting city and dispatch date from
 the heading. Record the issue date and page or column as the retrieval locator [B57]. In a travel
 chronology, record the event's date or relative timing from the text. If a dispatch places a

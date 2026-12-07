@@ -50,6 +50,18 @@ service-card file and the sailors' card file, so they include men who came home.
 groups for the question and record which were enabled. A miss shows neither non-service, nor
 death, nor survival. [H23]
 
+For a WWII servicemember who may have returned to Bashkortostan, use Russian State Library catalogue
+record 01000853663 to choose the district or city volume of «Они вернулись с победой» (Kitap,
+Ufa, from 2001). The series lists servicemembers who returned alive. After checking the
+locality's volume, look in vol. 14 for additions to vols. 1–12 and in the supplemental
+vol. 15. Vol. 12 also covers Bashkortostan MVD and FSB staff. [H173 @2026-12-06]
+
+For Bashkortostan home-front labour, use Russian State Library catalogue record 01004498865
+to choose the district or city volume of «Герои тыла» (Kitap, Ufa, from 2009). The series
+lists recipients of the medal «За доблестный труд в Великой Отечественной войне 1941–1945 гг.».
+Check vol. 17 for the republic's MVD and the 2010 supplementary lists for Ufa's Kirovsky,
+Ordzhonikidzevsky and Sovetsky districts. [H174 @2026-12-06]
+
 For a WWI lead, check the portal's present collection/search scopes, including any separate
 document catalogue, before describing what a name search covered. An empty hero-name search cannot establish that an
 individual never served; neither does it prove that a particular unindexed file exists. For
@@ -93,6 +105,24 @@ settlement filters. [H119 @2026-11-15], [H120 @2026-11-15] For a St George Cross
 publishes S. B. Patrikeev's consolidated lists of the cross's holders for 1914–1922, more than
 900,000 names, as PDF volumes by class and cross number; its own name search for WWI covers only
 six regiments, so read the volumes for the class and number range. [H121 @2026-11-15]
+
+For a WWI St George award, consult the archived pages of Rosarkhiv's «Георгиевские кавалеры
+Великой войны 1914–1918». The 25 June 2024 capture of the About page describes an index of the
+Order of St George, St George Cross and St George Weapon, compiled from sources including
+РГВИА, РГИА and РГАВМФ. Follow the archival reference to the document it identifies, such as a
+service record or award sheet. For an Order or Weapon award date, check the source for that
+award, such as the 1914–1917 imperial orders. Use РГИА, ф. 496, оп. 3 for the alphabetical
+lists that supply the Cross numbers. [H170]
+
+On the holder card preserved in the 25 March 2023 capture, take the Cross number from
+«Номер награды» and the file and folio reference from «Поисковые данные». Card 11831 gives
+Cross no. 414 and РГИА. Ф.496. Оп.3. Д.902. Л.25. Keep the date range [1913-1917] as
+written until a source establishes a more precise date. [H171]
+
+Read the alphabetical list in the 16 April 2024 capture by award. An Order and a Weapon
+entry can link to the same holder card. Different Cross grades can link to separate cards
+under variant given names. Keep the awards separate and check the holder's identity across
+cards before combining them. [H172]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> MyHeritage searches send the servicemember's name to MyHeritage,
 along with any dates, places or father's name entered. Clear the privacy gate in `SKILL.md` before
@@ -806,4 +836,4 @@ or seeking rehabilitation is a separate action requiring the user's scope and cu
 
 ## Sources
 
-[Primary-source checks and withheld claims](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/russian-military-repression-record-episodes.md).
+[Primary-source checks and withheld claims](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/russian-military-repression-record-episodes.md).

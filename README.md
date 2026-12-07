@@ -460,7 +460,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Take in, capture and hand over an inherited family collection](skills/genealogy-research-recipes/recipes/family-collection-intake-and-capture.md)
 - [Trace a Vaud foundling from baptism to a naming decision](skills/genealogy-research-recipes/recipes/vaud-foundling-baptism-and-naming-records.md)
 
-Each recipe's sources are in [`https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/`](https://github.com/Kinprove/genealogy-research-recipes/blob/2b4157d8449d36b2a0e62fb1f75fe9f581deb15a/skills/genealogy-research-recipes/sources/).
+Each recipe's sources are in [`https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/`](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/).
 
 ## Evaluation
 
@@ -653,7 +653,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [english-nonregister-record-recovery](skills/genealogy-research-recipes/recipes/english-nonregister-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [enslavement-record-disclosure](skills/genealogy-research-recipes/recipes/enslavement-record-disclosure.md) | public catalogues, documentation and historical records | — | — | publish, upload | contact | required |
 | [estonian-byname-and-surname-recovery](skills/genealogy-research-recipes/recipes/estonian-byname-and-surname-recovery.md) | public catalogues, reference works and historical records | — | — | — | — | — |
-| [estonian-surname-and-household-recovery](skills/genealogy-research-recipes/recipes/estonian-surname-and-household-recovery.md) | Rahvusarhiiv VAU, AIS, Saaga and Onomastika, historical registers and tax lists | — | — | — | — | — |
+| [estonian-surname-and-household-recovery](skills/genealogy-research-recipes/recipes/estonian-surname-and-household-recovery.md) | Rahvusarhiiv VAU, AIS, Saaga and Onomastika, historical registers and tax lists | — | — | request | — | required |
 | [ethnicity-estimate-version-comparison](skills/genealogy-research-recipes/recipes/ethnicity-estimate-version-comparison.md) | — | — | — | export | — | required |
 | [evidence-proof-judgment](skills/genealogy-research-recipes/recipes/evidence-proof-judgment.md) | — | — | — | request | — | required |
 | [family-archives-material-storage](skills/genealogy-research-recipes/recipes/family-archives-material-storage.md) | public catalogues, documentation and historical records | — | — | — | — | — |
