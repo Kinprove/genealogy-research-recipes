@@ -36,6 +36,8 @@ The following are authored synthesis: the worklist fields, the ranking rule, the
 
 - **S27:** [Library and Archives Canada, Census of Canada, 1931](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/dominion-canada/1931.html). Read 2026-12-08. The About the census section gives 1 June 1931 as the census date.
 
+- **S28:** Dominion Bureau of Statistics, [1931 Census instructions for enumerators in the Northwest Territories and other northern areas](https://publications.gc.ca/collections/collection_2017/statcan/CS98-1931I-1-eng.pdf). Read 2026-12-08. Instructions 1 and 2 identify the areas using the special forms, including parts of Yukon, and allow enumeration from 1 October 1930 to 1 June 1931. Instruction 8 tells enumerators to list people they find in the assigned area.
+
 ## Credits
 
 - U.S. National Archives (S12) — Historical census coverage paraphrased from the federal population census catalogue (adapted)
@@ -54,3 +56,4 @@ The following are authored synthesis: the worklist fields, the ranking rule, the
 - Daniel Paczkowski, the Polish Genealogical Society and the Polish State Archives (S21–S23) — Published register example and record guidance paraphrased with attribution (adapted)
 - Kaisa Kyläkoski and the National Archives of Finland (S24, S25) — Published comparison and inventory guidance paraphrased with attribution (adapted)
 - The National Archives and Library and Archives Canada, S26–S27 — Census guidance paraphrased with attribution (adapted)
+- Dominion Bureau of Statistics (S28) — Northern enumeration instructions paraphrased with attribution (adapted)
