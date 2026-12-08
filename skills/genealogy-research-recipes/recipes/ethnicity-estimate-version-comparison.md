@@ -115,6 +115,8 @@ The tester's DNA did not change between versions; the vendor's method did. Ask f
 - **Settler-sounding names in the Americas describe Indigenous-inherited DNA.** In 2026, regions such as "Atlantic Northeast (Canada & USA)" are built only from the Indigenous-inherited parts of reference genomes [S3 p. 5], [S15]. Never align one with a colonial European line.
 - **MyHeritage: group the v2.5 ethnicities under the broad v0.95 groups by their maps**, and record each judgment. The boundaries do not nest exactly: East European took in the easternmost part of the old North and West European area, including part of Germany [S21].
 
+MyHeritage’s June 2017 announcement described **North and West European** as a label for German, French, Dutch and related ancestries [S41]. The v2.5 release describes French, Germanic, Dutch and Breton as possible results for someone whose older estimate used that label [S5]. Compare the maps for the same kit, allow for other overlaps and keep the original version’s label and percentage as recorded.
+
 If v0.95 shows **Scandinavian**, add the **Swedish**, **Norwegian** and **Danish** percentages shown for the same kit in v2.5 and compare that subtotal with the old Scandinavian share [S32].
 
 ## 5. Sort every change into a known update effect before calling it new
