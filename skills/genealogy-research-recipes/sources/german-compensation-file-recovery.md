@@ -23,9 +23,12 @@
 - **S15:** Bundesarchiv, [Bayreuth (Lastenausgleichsarchiv)](https://www.bundesarchiv.de/das-bundesarchiv/standorte/bayreuth/), read 2026-11-13. The earlier S8 entry also cited this page. Also used for the pilot forms and exemptions and the distinction between a requester separated from a missing relative and an ancestral search. Bayreuth pilot instructions, urgency FAQ, reading-room and remote-access conditions read 2026-11-19. Used for: the page's link to invenio ("Zur Recherche in invenio") and eID login to invenio for remote access to restricted datasets for which a researcher has been individually admitted.
 - **S16:** Archivportal-D, [Lastenausgleichsbehörden - Positiv beschiedene Feststellungsakten nach dem Feststellungsgesetz (FG) und Reparationsschädengesetz (RepG)](https://www.archivportal-d.de/item/MHMUH4BS3RNSDBYKKJAQADQ2IIRT3RMJ), a Bestand record of the Bundesarchiv, read 2026-11-13 in a web browser. Used for: the Bestand signature BArch ZLA 1 for the positively decided Feststellungsakten under the FG and the RepG.
 
+- **S17:** Landesarchiv Baden-Württemberg, [Wiedergutmachung nationalsozialistischen Unrechts](https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/75123). Read the introductory section on 2026-12-08. It explains the umbrella term and distinguishes individual compensation from restitution of assets sold under coercion or unlawfully seized.
+
 ## Credits
 
 - Ahnenforschung.net Forum, thread asking about Lastenausgleich files at the Bundesarchiv Bayreuth, started 2019-12-22 — All rights reserved by the post authors; short attributed facts and terms used (adapted)
 - Ahnenforschung.net Forum, thread on a Berlin and Silesian family search, started 2026-02-01 — All rights reserved by the post authors; short attributed facts and terms used (adapted)
 - Ahnenforschung.net Forum, thread on a great-grandfather search, started 2026-05-12 — All rights reserved by the post authors; short attributed facts and terms used (adapted)
 - Kinprove original procedural synthesis; forum threads cited as S1, S2 and S3; statutes, archive pages and catalogue records checked separately, including the LAG sections, BEG routes and Berlin custody facts, cited as S4–S16, paraphrased — FSL-1.1-MIT (kinprove-original)
+- Landesarchiv Baden-Württemberg, S17 — Archive guide paraphrased with attribution (adapted)
