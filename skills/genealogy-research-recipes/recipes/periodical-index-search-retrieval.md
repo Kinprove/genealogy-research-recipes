@@ -56,6 +56,8 @@ Use this recipe when an ancestor's surname, place or event might appear in a gen
 
 - **Search *The Virginia Genealogist* by its full-run index.** For Virginia records in the journal Jacobus identifies (partial read of the chapter transcript) [S57], look up John Frederick Dorman’s *Index to the Virginia Genealogist*, volumes 1–50, covering 1957–2006. Use the smaller volumes 1–20 index only for 1957–1976. [S63]
 
+For *North Irish Roots* issues from 1984 through 2021, look in the North of Ireland Family History Society’s **Members’ Area** for the *Guide to the Journals*. The society says the guide supports lookups by ancestral surname, townland or other place [S83 @2026-12-08].
+
 ## Build the query set from place, jurisdiction and event
 
 - **Write the locality list first.** Before searching, list the ancestral place's jurisdictions: civil, parish, court or district, and region. Use the list for locality searches and when scanning tables of contents. [S12]
