@@ -88,6 +88,8 @@ residence and birth details [S56 @2026-11-21] [S58 @2026-11-21] [S59 @2026-11-21
 The registers include untried prisoners. Verify any trial or conviction separately
 [S60 @2026-11-21].
 
+Before choosing an access route for Irish records, check the collection’s locality and year coverage. On a MyHeritage family site, open **Research → Collection Catalog** [S55 @2026-12-08]. The public **Census & Voter Lists, Ireland** catalogue lists the **1926 Ireland Census** [S145 @2026-12-08]. The National Archives of Ireland provides searchable transcripts and digital images of the original 1926 returns online without charge [S146 @2026-12-08]. Compare coverage for the specific record before searching a person or paying for access.
+
 ### 2. Check coverage and remove filters that hide useful collections
 
 Use catalog type, location and time filters to discover plausible sets, then read their descriptions.
