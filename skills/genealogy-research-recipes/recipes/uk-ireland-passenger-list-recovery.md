@@ -43,6 +43,8 @@ BT 27 outward [S2 @2026-11-22] [S3 @2026-11-22].
 
 Search the FamilySearch outward index as a second way to locate a BT 27 entry [S5 @2026-11-22].
 
+For Irish emigration to America via England, record the Irish Sea crossing and the transatlantic sailing as separate legs. According to the supplied Claire Bradley excerpt, emigrants could travel overland before the ocean crossing to a different English port, such as Portsmouth or Southampton [S9†]. Use ports that served the destination in the travel window as search leads.
+
 ## Recover a missing list or entry
 
 Check the whole ship itinerary before logging a miss. Use BT 26 for arrivals from beyond Europe
@@ -128,4 +130,4 @@ identity, residence or travel purpose open where corroboration is missing [S1] [
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/uk-ireland-passenger-list-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/uk-ireland-passenger-list-recovery.md).

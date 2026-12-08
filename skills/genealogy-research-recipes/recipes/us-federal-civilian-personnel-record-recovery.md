@@ -53,4 +53,4 @@ folder can supply personal details [S2†]. Record any birth or family detail wi
 and informant when shown. Return the edition and page for the register entry, the personnel series and
 file locator, and the specific gap or access outcome for any missing product.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/us-federal-civilian-personnel-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/us-federal-civilian-personnel-record-recovery.md).

@@ -22,6 +22,8 @@ Use this recipe when a U.S. ancestor is called a mail carrier or contractor, or 
 
 Use the USPS historian’s *Star Routes* guide to interpret three asterisks in a mail-contract record. They abbreviate the requirements for speed, reliability and security in transport. In this bidding context, look for a contractor carrying mail between post offices, with delivery along the way if the route called for it. Follow a postmaster appointment through the postmaster recipe. [S2]
 
+When a family account identifies a reported mail-contract holder, use that person’s name as a search lead, as in the account reported in the supplied WikiTree roundup excerpt [S6†]. Use a dated award to establish the contractor and the route covered by the contract. Seek separate evidence of who carried the mail. Contract route registers generally omit subcontractors and hired carriers. Contemporary local newspapers along the documented route may name carriers in reports of delays or hazards [S7].
+
 Check the bid and award for the proposed and accepted conveyances. After the 1845 bidding change, keep horseback and stagecoach in play because some routes still favored stagecoaches. For an advertisement under the 1852 instruction, look for the bidder’s stated conveyance when proposing a mode beyond horseback. Keep the conveyance open if the award does not identify it. [S2] [S5]
 
 ## Find the award in the postal records
@@ -48,4 +50,4 @@ If a name appears in the *Official Register* under a state, use the listing date
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/us-postal-mail-contract-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/us-postal-mail-contract-recovery.md).

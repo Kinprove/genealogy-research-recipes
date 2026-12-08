@@ -38,4 +38,4 @@ Use Munger’s volume III, *Claimants*, to trace a lot in a certified township t
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/wyoming-valley-susquehanna-company-claims.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/wyoming-valley-susquehanna-company-claims.md).

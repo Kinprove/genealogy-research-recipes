@@ -37,4 +37,4 @@ According to the presenter, use a compiled death entry to locate the register an
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f138f4ab6eba775842b9ca2ae4837790d7cb592c/skills/genealogy-research-recipes/sources/us-marine-corps-muster-and-wwi-unit-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/us-marine-corps-muster-and-wwi-unit-records.md).

@@ -26,6 +26,8 @@ Check a legible building number against a dated map or catalogue description, in
 
 ## Test the site and sightline
 
+When a historical photo shows a different building on the same road, use its known house number and a second known house number to suggest a stretch to search for the target address, as reported in the supplied WikiTree transcript excerpt [S8†]. Before carrying that stretch onto a modern map, check the historical street side, lot order and any renumbering against dated plans or address records [S9]. Verify the exact lot and whether the building survives separately.
+
 Match two landmarks in the background to their mapped positions and check which candidate building falls along the resulting line of sight. Keep the match provisional if more than one candidate fits. For the rear Berga building, Kyläkoski tests Berga 14 using Strömsten 1 and Taipale 7 as background landmarks [S1].
 
 Before treating a missing building as a date clue, plot the sightline from the camera to its site. Check the frame edge and intervening terrain, vegetation and structures. A hidden site supplies no evidence that its building was absent. Kyläkoski reports that a rock hides the largest Berga building in Brander’s National Museum tower view [S1].
