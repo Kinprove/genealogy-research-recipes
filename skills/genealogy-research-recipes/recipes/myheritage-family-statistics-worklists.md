@@ -32,4 +32,6 @@ Open a branch or a blood-relationship card to get its underlying people. A branc
 
 Open a common first or last name in Overview to list matching profiles and check the displayed count. In Ages open Top 10 for an unusually old or young group, then inspect the events behind surprising ranks. These are worklists of entered data. A rank alone cannot establish a birth date, death date or longevity claim. [S1 @2026-11-22], [S2 @2026-11-22]
 
+Use birth countries already recorded in the tree to choose places to research next, as James Tanner did in his account of reviewing his family statistics in November 2022 [S3]. Verify each person’s identity and birthplace against the profile and underlying records.
+
 In Places compare birth, death and residence maps to form a migration hypothesis. Open the underlying profiles and date each move from evidence before using the map in a conclusion. Use the [country coding audit](myheritage-country-coding-place-audit.md) to check place labels. [S1 @2026-11-22], [S2 @2026-11-22]
