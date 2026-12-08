@@ -18,7 +18,12 @@
 - **S16:** Christopher Gist, [Christopher Gist’s Journals](https://archive.org/stream/christophergists00gistuoft/christophergists00gistuoft_djvu.txt), edited by William M. Darlington. Reviewed web-page, access read. Read 2026-11-22. The two Ohio Company journals and the 11 September 1750 instructions identify survey leads by route, river and land description.
 - **S17:** Heritage Books, [Christopher Gist’s Journals](https://heritagebooks.com/products/101-d2277). Reviewed catalogue, access read. Read 2026-11-22. Publisher’s description identifies its reprint of Darlington’s edition and the journal contents.
 
+- **S18:** Virginia Council, [Executive Journals of the Council of Colonial Virginia, volume IV](https://archive.org/download/executivejournal04virg/executivejournal04virg_djvu.txt). Reviewed web-page, access read. Read the 5 May 1735 order and 3 November 1737 extension on 2026-12-08. Pages 350–351 name Borden and Robertson and give the acreage and settlement condition. Pages 408–409 identify the branches of the James and distinguish the order from the patents to follow settlement.
+
+- **S19:** Albemarle Charlottesville Historical Society, [Map Showing 92,100 Acre Grant for Benjamin Borden](https://albemarlehistory.org/collection/map-showing-92100-acre-grant-for-benjamin-borden-lying-and-being-on-the-west-side-of-the-blue-ridge-in-the-county-of-augusta-november-6-1739/). Reviewed catalogue, access read. Read the map’s catalogue entry on 2026-12-08. The title and notes supply the 6 November 1739 date, 92,100 acres and Patent Book 18, page 360. The patent image was not inspected.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and institutional sources S1 through S17 — Facts and methods paraphrased with attribution (adapted)
+- Virginia Council and Albemarle Charlottesville Historical Society, S18–S19 — Order and catalogue details paraphrased with attribution (adapted)
