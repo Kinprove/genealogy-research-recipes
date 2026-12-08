@@ -24,7 +24,12 @@
 
 - **S12:** [International Olympic Committee, Athens 1896: The revival of the Olympic Games](https://www.olympics.com/ioc/news/athens-1896-the-revival-of-the-olympic-games). Reviewed 2026-11-22, web-page, access read. Read 2026-11-22. The IOC account dates the first modern Olympic Games to Athens in April 1896.
 
+- **S13:** [International Olympic Committee, St Louis 1904: the Olympic Games cross the Atlantic](https://www.olympics.com/ioc/news/st-louis-1904-the-olympic-games-cross-the-atlantic). Reviewed 2026-12-08, web-page, access read. Read 2026-12-08. The IOC records the 1901 award to Chicago and identifies the fair’s postponement from 1903 to 1904 as the catalyst for the move to St. Louis.
+
+- **S14:** [Olympedia, 1904 Summer Olympics Overview](https://www.olympedia.org/editions/3). Reviewed 2026-12-08, web-page, access read. Read 2026-12-08. The overview lists St. Louis as host and describes the earlier award to Chicago.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- International Olympic Committee and Olympedia, S13–S14 — History and edition facts paraphrased with attribution (adapted)
