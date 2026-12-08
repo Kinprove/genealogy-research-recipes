@@ -31,3 +31,5 @@ Review available place warnings and trace each spelling, misplaced pin or ambigu
 ## Pick a view suited to the check
 
 Use List view to sort or narrow the set of profiles for review. Use Pedigree view to follow direct ancestors compactly, or Fan view to compare how far their branches extend and which generation has a gap. Verify the fields available for sorting and filtering in the account. [S4 @2026-11-22], [S5 @2026-11-22]
+
+James Tanner describes a profile displayed without a parent–child connection in the March 2022 Family Tree Timeline [S6]. If you see a similar display, inspect the person’s recorded parents and children in the tree before flagging a missing or incorrect link.
