@@ -144,6 +144,8 @@ baptisms for St James’s, Dublin City, on IrishGenealogy [S8 @2026-11-18].
 - **Contracted surnames.** For Prendergast, test Pender too: Matheson’s 1901 synonyms list associates the forms [S2 @2026-11-16]. Compare the entry details before joining the hits [S4 @2026-11-16].
 - **Video source.** Only a transcript excerpt was inspected for the video’s first three search suggestions above [S3 @2026-11-16].
 
+**Possible duplicate children.** From the available excerpt, Claire Bradley reports seeing derived trees list the same child under Latin and English given names [S17]. *Johannes* can be John, and *Jacobus* can be Jacob or James [S18]. Compare the dates, parents and exact baptism locators. If two tree entries trace to the same entry, record that baptism once and keep the original and English name forms together.
+
 **Output:** `index/transcription URL | recorded parish/event/date | followed link |
 destination | actual access result | entry located or outstanding`.
 

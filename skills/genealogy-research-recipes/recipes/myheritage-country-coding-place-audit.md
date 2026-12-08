@@ -36,6 +36,8 @@ In birth mode, hover over a flag to read the place and country in the tooltip, t
 
 A recognized modern country at the end of the place field takes precedence when assigning the flag. When the entry lacks a country, treat any assigned country flag as a present-day geolocation estimate. A Polish flag for `Danzig` reflects that estimate, so establish the jurisdiction for the event date separately [S2 @2026-11-21] [S3 @2026-11-21].
 
+For a Genetic Group lead, scan the branch across generations in Fan view using the default birth and baptism setting. Check the recorded locality and event type behind each modern country flag [S2 @2026-12-08]. Compare those localities with **Top Places**, the cities and countries where members of the group lived during the selected period. Choose the available periods that best fit the events you are comparing [S5 @2026-12-08]. Use geographic overlap to prioritize branch research. Leave the branch associated with the assignment unresolved until independent evidence links it.
+
 In **Settings**, select U.S. state or Canadian provincial breakdowns when auditing places at that level. Inspect the existing wording first. With U.S. state flags enabled, `Los Angeles, CA` can supply the California flag [S2 @2026-11-21] [S3 @2026-11-21].
 
 The default United Kingdom breakdown can show St George's Cross for `London, England` and the Union Jack for `London, United Kingdom`. Check the wording behind each flag. Clear **United Kingdom** in Settings to use the Union Jack for UK places [S2 @2026-11-21] [S3 @2026-11-21].

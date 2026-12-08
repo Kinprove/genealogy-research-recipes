@@ -8,7 +8,10 @@
 
 - **S4:** [Heritage Books, Signers of the Declaration, index and images with three CDs](https://heritagebooks.com/products/101-p0894). Publisher’s bibliographic description and index access points read 2026-11-22. The description establishes the edition and index access points. The contents of the CDs were not inspected.
 
+- **S5:** [St. Louis County Library, PastPorts, October 2026, p. 8](https://www.slcl.org/sites/default/files/pdf-archives-pastports/pastports-102026.pdf#page=8). Read 2026-12-08. The library describes the Ancestry index as based on the Pyne series, with coverage of up to five generations from the signers. Access to the individual collection search or results was not verified.
+
 ## Credits
 
 - Kinprove original procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and institutional sources cited above — Third-party material paraphrased with attribution (adapted)
+- St. Louis County Library, S5 — Catalogue description paraphrased with attribution (adapted)

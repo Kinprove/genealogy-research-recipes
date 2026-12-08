@@ -99,6 +99,13 @@ screenshots, index entries and real family examples are not reproduced.
   lists marriages for 1831–1905, matching the series in S15. The public table was read without
   submitting a named search.
 
+- **S17:** Claire Bradley, [Learn the basics of Irish Genealogy Research](https://www.youtube.com/watch?v=uf_Dl7do-vs), community presentation for the International Institute of Genealogical Studies. Supplied transcript excerpts read 2026-12-01. The watch page could not be opened. The excerpt reports duplicate tree entries under Latin and English names. No individual baptism was verified.
+
+- **S18:** Ulster Historical Foundation, [Guide to Latin in Church Registers](https://ulsterhistoricalfoundation.com/getting-started/latin-church-registers),
+  edited guidance for Irish Family History Foundation centres. Conventions and name table read 2026-12-08.
+  Used for Johannes as John and Jacobus as a possible form of James. The guide also
+  gives Jacob for Jacobus, so the Latin form alone cannot choose an English name or identify a child.
+
 ## Credits
 
 - Community sources S3, S4 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -106,3 +113,4 @@ screenshots, index entries and real family examples are not reproduced.
 - Family Tree Magazine editors (S9) — Third-party content, rights retained by its owners. Paraphrased RootsIreland lead and parish-boundary distinction (adapted)
 - Family Tree Magazine interview with Brendan Scott (S14) — Third-party content, rights retained by its owners. Paraphrased coverage-change lead (adapted)
 - Kinprove — original procedural synthesis of NLI Irish Catholic parish-register image recovery; coverage and access facts checked against NLI, Findmypast, RootsIreland and FamilySearch pages (O3–O5) — FSL-1.1-MIT (kinprove-original)
+- Claire Bradley and Ulster Historical Foundation, S17–S18 — Research guidance paraphrased with attribution (adapted)

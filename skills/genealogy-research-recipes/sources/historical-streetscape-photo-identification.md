@@ -14,8 +14,14 @@
 
 - **S7:** [Finnish Tourist Association, Helsinki ympäristöineen: käsikirja matkustajille](https://www.doria.fi/bitstream/handle/10024/117240/Helsinki_ymparistoineen_kasikirja_matkustajille.pdf?isAllowed=y&sequence=2). Published 1889. Opened 2026-11-22. Read the Töölö park description on printed p. 81 for the position of the pavilion on the walking route and the 1876 imperial visit.
 
+- **S8:** [WikiTree, WikiTree Challenge (2024) feat Melanie McComb @shamrockgenealogist](https://www.youtube.com/watch?v=BvTVj7eL5vs). Community video. Reviewed the supplied transcript excerpt on 2026-12-03. The video page was unavailable. The excerpt describes using two numbered buildings to narrow a Google Maps search for a different house on the same road. The claimed survival of that house was unverified.
+
+- **S9:** [AKRF, Pike and Allen Streets Phase 1A Archaeological Documentary Study](https://s-media.nyc.gov/agencies/lpc/arch_reports/1238.pdf#page=69). Report dated January 2010. Opened 2026-12-08. Read the introduction to Appendix A on renumbering, inconsistent intermediate numbers and numbers used on opposite sides of the street.
+
 ## Credits
 
 - Kinprove workflow and sightline comparisons — FSL-1.1-MIT (kinprove-original)
 - Kaisa Kyläkoski, S1, S4 and S5 — Community readings paraphrased with attribution (adapted)
 - Helsinki City Museum, Helsinki City Planning Department and Finnish Tourist Association, S2, S3, S6 and S7 — Catalogue, report and guide facts paraphrased with attribution (adapted)
+- WikiTree, S8 — Supplied transcript excerpt paraphrased with attribution (adapted)
+- AKRF, S9 — Archaeological report paraphrased with attribution (adapted)

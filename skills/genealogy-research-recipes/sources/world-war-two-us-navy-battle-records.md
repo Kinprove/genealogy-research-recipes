@@ -44,6 +44,14 @@
 
 - **S22:** [U.S. National Archives, Access to Clinical and Medical Treatment Records by the Veteran, Next-of-Kin, or Person of Record](https://www.archives.gov/personnel-records-center/medical-records-veterans-access). Reviewed 2026-11-23, web-page, access read. Read 2026-11-23. Used the facility and patient information required for a request and the proof-of-death requirement for next-of-kin access.
 
+- **S23:** [WikiTree’s Friday “Night” Bingo + Medal of Honor Awardees w/@sandypatak](https://www.youtube.com/watch?v=1_r1YCGqXdE). Reviewed 2026-12-06, video, access snippet-only. Checked the indexed video listing 2026-12-06. The video page did not return a playable video or transcript. Used the supplied transcript excerpt for the speaker’s observation about the limits of identifying individual actions.
+
+- **S24:** [USS Arizona report on Pearl Harbor attack](https://www.untothebreach.net/1941/12/13/uss-arizona-report-on-pearl-harbor-attack/). Reviewed 2026-12-08, web-page, access read. Read 2026-12-08. Used the transcription of the 13 December 1941 action report and its named witness statements, including Ensign D. Hein’s account of what he saw on the bridge and Ensign H. D. Davison’s account of the captain going there.
+
+- **S25:** [National Park Service, Pearl Harbor National Memorial Audio Archive](https://www.nps.gov/perl/learn/photosmultimedia/sound-library.htm). Reviewed 2026-12-08, web-page, access read. Read the archive’s listing 2026-12-08. It identifies audio from Pearl Harbor survivor interviews, including Clarendon Hetrick’s account of his experience aboard USS Arizona. Review covered the listing.
+
+- **S26:** [National Park Service, USS Arizona Memorial](https://www.nps.gov/places/uss-arizona-memorial.htm). Reviewed 2026-12-08, web-page, access read. Read 2026-12-08. Used the description of the shrine wall as a list of the names of those killed on USS Arizona to distinguish commemoration from a description of a person’s actions.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)

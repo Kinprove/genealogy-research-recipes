@@ -34,6 +34,8 @@ When a newspaper calls an event “Olympics,” match its date, place and organi
 
 For the reported “Olympiska spel” heading in the 8 June 1866 *Helsingfors Dagblad*, look for the person in coverage of the artists’ guild outing, which predates the first modern Olympic Games at Athens in 1896. [S11], [S12]
 
+For a Chicago reference to the 1904 Summer Games, distinguish the original award from the event location. Chicago received the award in 1901. The IOC links the move to St. Louis to the postponement of its World’s Fair from 1903 to 1904 [S13]. Search for Games participation records under St. Louis, Missouri, the eventual host [S14].
+
 When a newspaper says a delegation chose to stay away, check the organizing committee’s invitation correspondence and the IOC minutes. Record the invitation, reply and eligibility decision separately. [S8], [S9]
 
 For Paris 1924, record the *Boston Herald*’s May account of a Soviet decision to stay away separately from the IOC’s decision against Soviet representation. [S7], [S9]

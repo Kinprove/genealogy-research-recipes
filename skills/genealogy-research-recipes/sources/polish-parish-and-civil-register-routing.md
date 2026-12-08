@@ -39,9 +39,16 @@
 - **S37:** Polskie Towarzystwo Genealogiczne, [Geneteka — plany indeksacji](https://geneteka.genealodzy.pl/plany.php?lang=pol&op=gt). Reviewed help-page, access read. Read 2026-11-22, search and parish-coverage controls. The index interface shows parish, year and nearby-parish controls. Search scope is distinct from which original books survive.
 - **S38:** Daniel Paczkowski, [Juchnowiec. Bójka o dziewczynę i śmierć](https://danielpaczkowski.blogspot.com/2024/01/juchnowiec-bojka-o-dziewczyne-i-smierc.html), published 2024-01-14. Reviewed web-page, access read. Read 2026-11-22, article on the blog. The author found one matched death act after a report of a death and two apparently mortal injuries. He leaves the other outcomes unresolved and suggests that the injuries or the parish of registration could account for the discrepancy.
 
+- **S40:** Radosław Żurawski vel Grajewski, University of Łódź Press, [Poland in the Period of Partitions 1795–1914](https://dspace.uni.lodz.pl/xmlui/bitstream/handle/11089/16589/095_125_grajewski.pdf?sequence=1#page=28), 2015. Reviewed pdf, access read. Read 2026-12-08, section 2 on the Vienna settlement. Maps on pp. 120–123 were checked on 2026-12-05. The maps distinguish the successive partitions, the Duchy of Warsaw and the 1815 settlement. The 1815 map places Grodno on the Russian side outside the Kingdom of Poland.
+
+- **S39:** [#WikiTree Friday "Night" Bingo + the Poland Project w/host @sandypatak](https://www.youtube.com/watch?v=MObk63n2yk8), listed as published 2023-07-22. Reviewed video, access partial. Read 2026-12-05, supplied verbatim transcript excerpts on maps, parish affiliation and nearby registers. The presenter advises checking the jurisdiction by date, keeping Grodno in the Russian Empire search, identifying the serving parish for villages without a church and checking surrounding registers for an uncertain marriage place. The video and the WikiTree project pages could not be opened. S40 and S41 supply the map evidence. The specific JewishGen lookup could not be verified, and S5 supplies the diocesan yearbook route.
+
+- **S41:** Military Topographical Depot, [Map of Grodno Governorate](https://commons.wikimedia.org/wiki/File:Map_of_Grodno_Governorate,_1835.gif), 1835. Reviewed web-page, access read. Read 2026-12-08, the digitised sheet’s description and atlas credit on Wikimedia Commons. Identifies the Grodno governorate sheet in the 1835 atlas of the Russian Empire. The sheet is marked public domain.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and institutional sources S1 through S5 — Facts and methods paraphrased with attribution (adapted)
 - Andrew Koch and historical sources S7 through S9 — Facts and methods paraphrased with attribution (adapted)
 - Daniel Paczkowski and archive, registry and heritage sources S10 through S38 — Facts and methods paraphrased with attribution (adapted)
+- Community excerpt, University of Łódź Press and the 1835 atlas, S39–S41 — Routing evidence paraphrased with attribution (adapted)

@@ -94,6 +94,8 @@ The hospital-book request, extraction and episode-linking sequence is original p
 
 - **S52:** Deutsche Rentenversicherung, [Beitrags- und Meldeverfahren](https://www.deutsche-rentenversicherung.de/SharedDocs/Downloads/DE/Fachliteratur_Kommentare_Gesetzestexte/Studientexte/Verfahrensrecht/03_beitrags_und_meldeverfahren.pdf?__blob=publicationFile&v=11). Historical insurance-record sections read 2026-11-23. Sections 3.2–3.5 describe identity details and employment periods on insurance cards and the corresponding East German documents. No entry about the family in S48 was inspected.
 
+- **S53:** Landesarchiv Baden-Württemberg, [Moderne Militärgeschichte (19./20. Jahrhundert)](https://www.landesarchiv-bw.de/de/recherche/rechercheratgeber/64553). Read the military personnel holdings section on 2026-12-08. It describes company and squadron rolls, their usual volume-level name registers, digital coverage for Baden and Württemberg, and the Baden 456 C shelfmark.
+
 ## Credits
 
 - GStA PK, Bayerische Staatsbibliothek, SLUB Dresden, Universitätsbibliothek Mannheim, U.S. National Archives and Bundesarchiv (S31–S37) — Record and collection descriptions paraphrased with attribution (adapted)
@@ -121,3 +123,4 @@ The hospital-book request, extraction and episode-linking sequence is original p
 - Just Genealogy and FamilySearch (S45–S47) — Third-party advice and descriptions paraphrased with attribution, rights unassessed (adapted)
 - Daniella Levy and Ina J., MyHeritage Blog (S48) — Family account paraphrased with attribution, rights held by the respective rights holders (adapted)
 - Bundesarchiv, DRK-Suchdienst, Niedersächsisches Landesarchiv, Stadtarchiv Rosenheim and Deutsche Rentenversicherung (S12, S49–S52) — Historical record descriptions paraphrased with attribution, rights unassessed (adapted)
+- Landesarchiv Baden-Württemberg, S53 — Military holdings guide paraphrased with attribution (adapted)
