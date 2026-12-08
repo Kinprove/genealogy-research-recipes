@@ -36,6 +36,10 @@ The sequence of steps, the failure list and the request packet are authored synt
 - **S27:** MyHeritage Blog, [Being Japanese: Traditions and Genealogy](https://blog.myheritage.com/2025/07/being-japanese-traditions-and-genealogy/), published 2025-07-15. Reviewed community post (`web-page`, access `read`). Opened 2026-11-22 and read the section on tracing Japanese ancestry. The article raises surname changes after emigration without quantifying their frequency. The recipe uses that possibility to select a documented search term.
 - **S28:** Consulate-General of Japan in São Paulo, [Modelo do formulário para solicitação do passaporte japonês](https://www.sp.br.emb-japan.go.jp/files/100526953.pdf), dated 2023-03-24. Reviewed official sample form (`pdf`, access `read`). Opened 2026-11-22 and read the instructions for Japanese and Brazilian names on the sample passport form. The form distinguishes the Japanese name from the Brazilian or parenthesized alternate name.
 
+- **S29:** [Geoshape Repository, integrated historical and modern place-name search](https://geoshape.ex.nii.ac.jp/search/). Read 2026-12-08. The search instructions accept historical or modern municipality names.
+
+- **S30:** [Geoshape Repository, historical Ōshima village in Wakayama](https://geoshape.ex.nii.ac.jp/city/resource/30B0060026.html). Read 2026-12-08. Used for the historical locality identifiers and the warning about reconstructed municipal boundaries.
+
 ## Credits
 
 - Kinprove original procedural synthesis. Presenter facts are paraphrased and cited as S1 (Koji Sekiguchi, BYU Family History Library, 30 May 2024) and S2 (Koji Sekiguchi, BYU Family History Library, 12 Nov 2025). Legal and fee details are paraphrased from official authority pages linked inline. Other details are paraphrased from the third-party pages S6, S8, S12 and S15. — FSL-1.1-MIT (kinprove-original)
@@ -47,3 +51,4 @@ The sequence of steps, the failure list and the request packet are authored synt
 - Kinprove original summaries of official municipal and prefectural guidance S16–S19, with ordinary eligibility, document proof, wide-area products and survival kept separate; no certificate or register image reproduced — FSL-1.1-MIT (kinprove-original)
 - Japanese name parsing guidance adapted from the MyHeritage Blog (S20) and scoped using the National Language Council’s report (S21) — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Koseki access and earlier-surname search guidance adapted from the MyHeritage Blog (S25, S27) using Sendai City guidance (S26) and the Japanese consulate's passport form (S28) — Third-party source material, rights retained by the respective holders (adapted)
+- Geoshape Repository, S29–S30 — Historical municipality lookup guidance paraphrased with attribution (adapted)
