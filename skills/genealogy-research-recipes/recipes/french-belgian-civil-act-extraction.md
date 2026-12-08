@@ -89,6 +89,8 @@ did not occur or that no other reconstruction survives.
 
 ## Extract declarants and family details
 
+For an eighteenth-century French parish entry, read nearby entries by the same priest to learn his wording. From the available excerpt, the presenter describes variation by priest in parish entries and by year and place in French birth-act formats [S46]. In a nineteenth-century civil birth act, use recurring wording or preprinted fields when present. Mange describes the gradual adoption of preprinted civil registers in the nineteenth century [S47]. Read each value in the target act and leave blank or illegible fields unresolved.
+
 In a French birth act, copy the child’s name and birthplace and each parent’s name as written, including the mother’s birth surname and either parent’s stated age [S14], [S22]. Identify the declarant from the opening formula and keep that role separate from parentage. The 1803 text of Code civil article 56 allowed a birth attendant such as a midwife to declare in the father’s absence and provided for the person who hosted an out-of-home delivery to declare it [S20].
 
 In a French death act, record the deceased’s name, stated birth date and place, and any named parents or spouse [S14]. Capture each declarant’s role and any explicit degree of kinship. The 1918 text of Code civil article 78 allowed neighbors and other nonrelatives to declare a death. Leave a declarant’s kinship open if the act gives none [S21].
@@ -96,6 +98,8 @@ In a French death act, record the deceased’s name, stated birth date and place
 On the French death-act image, look for stated marital status, any date or place given for a spouse’s death, and each parent’s life status. Keep the deceased’s domicile separate from the place of death. Copy the declarants’ stated ages, occupations and domiciles, and record the civil officer separately [S21], [S41], [S42], [S45].
 
 When coworkers declare a widower’s death, record his stated marital status and each declarant’s role separately, and require explicit evidence for any shared household or partnership [S21], [S40].
+
+When a French civil marriage register gives names in the margins, scan those headings for candidate acts. From the available excerpt, the presenter illustrates the scan in a Bordeaux register and reads one spouse’s age, occupation and birthplace from the body [S49]. The 1999 French civil-registration instruction describes marginal name headings as a finding aid [S50]. Read the body to confirm both names and record each spouse’s stated age, occupation and birthplace, fields specified by article 76 of the Code civil in the version in force on 24 March 1803 [S51]. If headings are missing or unreadable, read the entries in the target date range before recording a miss.
 
 On a French marriage-act image, record each spouse’s birth date and place. Read the witness clause and attach each stated relationship to the spouse it names. Classify any reported parental death under the parental death rules below [S42], [S45].
 
@@ -149,6 +153,8 @@ available annotations with a separate locator for each copy. Check any stated tr
 annotation-maintenance dates instead of assuming both copies were updated alike. A missing
 note in one copy is not proof of no marriage, divorce or death, nor of an event before a
 cutoff. [S4]
+
+When both register copies of a French act are available, compare their signatures. From the available excerpt, the presenter recommends checking both and reports that both can carry signatures [S46]. Bourdic describes later copies that give names in the copyist’s hand or simply state that someone signed [S48]. Record what each copy shows with its own locator. If the only available copy is silent about a person’s signature, leave their signing status unresolved.
 
 For a French birth recorded outside marriage, check the birth margin for a reference to an act of recognition or to a legitimation. Use the note’s date and any commune or act number to retrieve the referenced act. Record what the note does and retain its locator alongside the original wording [S14], [S20], [S22].
 

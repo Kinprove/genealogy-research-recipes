@@ -97,6 +97,18 @@ narrative and named family conclusions are not adopted as verified claims.
 
 - **S45:** Archives départementales du Bas-Rhin, [Chercher dans les registres paroissiaux et d’état civil](https://archives.bas-rhin.fr/eCommunityDocuments/996A4DC5-7B41-4352-A704-F3DF616B220D/645/Chercher%20dans%20les%20registres%20paroissiaux%20et%20d%E2%80%99%C3%A9tat%20civil.pdf). Archive guide’s marriage and death entries read 2026-11-22. Describes the birth details for each spouse, each parent’s possible death, witness names and stated ties, and separate domicile and place of death in death acts.
 
+- **S46:** Community video, [12 Days of Elf-Mas Day Nine](https://www.youtube.com/watch?v=YXFB470Xp08), dated 2025-01-01 in the supplied metadata. Supplied transcript excerpts read 2026-12-05. The presenter describes variation by priest in parish entries and by year and place in birth-act formats. The excerpt mentions preprinted forms and recommends comparing both register copies for signatures. The linked video and full transcript were unavailable for inspection. S47 and S48 independently support the layout and signature checks, respectively.
+
+- **S47:** Mickaël Mange, MyHeritage Knowledge Base, [L’état civil et les registres paroissiaux français](https://education.myheritage.fr/article/letat-civil-et-les-registres-paroissiaux-francais/?lcpt=article). Civil and parish register sections read 2026-12-08. Describes variation in parish entries by priest and the introduction of preprinted civil registers over the nineteenth century.
+
+- **S48:** Maïwenn Bourdic, d’Aïeux et d’Ailleurs, [De l'utilité des deux collections d'état civil](https://www.daieux-et-dailleurs.fr/blog-genealogique/boite-a-outils-genealogique/de-l-utilite-des-deux-collections-d-etat-civil), published 2015-01-01. Article prose on duplicate civil registers and signatures read 2026-12-08. Explains that later copies can give names in the copyist’s hand or only state that someone signed. The paired act images were unavailable for separate inspection.
+
+- **S49:** WikiTree, [WikiTree #SaturdayRoundup (7 Feb 2026)](https://www.youtube.com/watch?v=mnqrIqqGhE0), published 2026-02-08 in the supplied metadata. Supplied transcript excerpts read 2026-12-07. The presenter suggests scanning names in the margins to find a marriage entry and reads one spouse’s age, occupation and birthplace from the body of a Bordeaux example. The linked video, full transcript and illustrated act were unavailable for inspection. S50 supports the finding method where the headings are present, and S51 supports the fields to read in the body.
+
+- **S50:** Légifrance, [Instruction générale relative à l’état civil du 11 mai 1999 (annexe)](https://www.legifrance.gouv.fr/jorf/id/JORFTEXT000000647915), published 1999-07-28. Paragraph 105-1 read 2026-12-08. Describes names placed beside the act number ahead of the body to help locate an act. Used for the layout where it occurs in the register under review.
+
+- **S51:** Criminocorpus, [Code civil, Des actes de mariage, version in force 24 March 1803](https://criminocorpus.org/fr/legislation/droit/civil/premier/ii/iii/1803-03-24/). Historical article 76 read 2026-12-07. It specifies that each spouse’s name, age, occupation and birthplace be stated in the marriage act.
+
 ## Credits
 
 - Archives du Gard, Fondation Napoléon, Heemkunde Nieuwerkerken, Belgian Chamber of Representatives and Criminocorpus (S9–S13) — Calendar tables, historical guidance and legal texts paraphrased (adapted)
@@ -112,3 +124,7 @@ narrative and named family conclusions are not adopted as verified claims.
 - Archives de l’État à Mons (S27) — CC BY-NC-ND 3.0 inventory cited for historical facts (adapted)
 - MyHeritage Blog and collection catalog (S28–S44) — Collection descriptions, research leads and examples paraphrased with attribution (adapted)
 - Archives départementales du Bas-Rhin (S45) — Archive research guidance paraphrased with attribution (adapted)
+- 12 Days of Elf-Mas Day Nine (S46) — Supplied transcript excerpts paraphrased with attribution (adapted)
+- Mickaël Mange and Maïwenn Bourdic (S47–S48) — Register guidance paraphrased with attribution (adapted)
+- WikiTree (S49) — Supplied transcript excerpts paraphrased with attribution (adapted)
+- Légifrance and Criminocorpus (S50–S51) — Civil-registration guidance and historical statutory text paraphrased with attribution (adapted)
