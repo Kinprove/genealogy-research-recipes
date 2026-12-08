@@ -28,6 +28,8 @@ Use the signer’s name and state to select the relevant part and trace the cand
 
 Use Frederick Wallace Pyne’s 2004 *Signers of the Declaration* index with the three accompanying CDs. Choose the index access point that matches the signer’s name, a deceased member’s name or that member’s number. Retrieve the cited application and its attachments. Treat the 2004 publication as a historical set and leave later applications outside its coverage [S4].
 
+St. Louis County Library describes Ancestry’s *U.S., Descendants of Signers of the Declaration of Independence, 1706–1900* as an index derived from a tree compiled from Pyne’s book series and covering up to five generations from the signers [S5 @2026-12-08]. Use the listing to identify the relevant Pyne compilation. Treat the derived index and the corresponding published entry as one lead, and verify any parent–child link against supporting records.
+
 ## 3. Reconstruct the evidence for each generation
 
 Based on the available excerpt, the presenter suggests using the Leach manuscript and the application files together when assembling the descent [S1].
