@@ -107,6 +107,8 @@ The live form was unavailable on 2026-11-16 and was read on 2026-11-18 (S32). Ot
 - **S81:** Melinda customer wiki, [Suomen historiallinen bibliografia: systematiikka](https://www.kiwi.fi/download/attachments/163479634/histbib_systematiikka.pdf?api=v2&modificationDate=1617184678725&version=1). Opened the classification schedule on 2026-11-22. The schedule describes the classes used in the ARTO documentation, including class 17.2 for newspapers, periodicals and calendars.
 - **S82:** National Library of Finland, Finna ARTO, [Ålands kyrka intill föreningen med Åbo stift](https://kansalliskirjasto.finna.fi/Record/arto.012985121). Read the catalogue record and its classification on 2026-11-22. It describes an article from 1980 whose medieval church history classification is z HIS: 7.3.
 
+- **S83:** North of Ireland Family History Society, [North Irish Roots & JSTOR](https://www.nifhs.org/research-centre-resources/resources/north-irish-roots-jstor/). Read the society's public description of the journal guide on 2026-12-08. It places the Guide to the Journals in the Members’ Area and documents that the guide covers issues from 1984 through 2021 and supports lookups by ancestral surname, townland and other places. The guide itself was not opened through a member account.
+
 ## Credits
 
 - Larry Jensen, German Reference and Research Tools, BYU Family History Library video, 2022; with parallel wording in S10, S11 and S13 — All rights reserved (standard YouTube license); short attributed paraphrase (adapted)
@@ -129,3 +131,4 @@ The live form was unavailable on 2026-11-16 and was read on 2026-11-18 (S32). Ot
 - Family Tree Magazine and the community interviews and chapter readings S50, S52–S53 and S57 — Copyright of their respective rights holders, with titles, locators and short paraphrases (adapted)
 - Kaisa Kyläkoski, Sukututkijan loppuvuosi posts S65, S70, S72 and S78 — Copyright of the author, with short paraphrases of lookup routes and observations (adapted)
 - Institutional and publisher materials S51, S54–S56, S58–S64, S66–S69, S71, S73–S77 and S79–S82 — Copyright of their respective rights holders, with short paraphrases and bibliographic facts (adapted)
+- North of Ireland Family History Society, S83 — Public guide description paraphrased with attribution (adapted)
