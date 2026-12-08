@@ -30,6 +30,8 @@ Use the port and date to browse the 1908–1918 lists. For 1919–1924 use land 
 
 Check the catalogue's port and year coverage for 1865–1935. For 1919–1922 look for a passenger list and an ocean Form 30A. Continue using the Form 30A route through 1924. Where the route went through a U.S. port, check the separate Canadian series for travellers who declared a direct onward journey to Canada [S4 @2026-11-20].
 
+For covered ocean arrivals, search Library and Archives Canada’s Collection Search by ship and use the approximate arrival date to narrow the results [S4 @2026-12-08]. Save the Item ID to retrieve the database record again [S20 @2026-12-08]. Open the attached image when available. For the 1925–1935 lists, note the arrival port, reel, volume and page. Select the port and reel in Microform Digitization, then browse to that volume and page [S4 @2026-12-08].
+
 For earlier arrivals, use the named voyage, immigrant or quarantine series for the place and date. For a famine-era Irish arrival, use the early arrival guide for Grosse Île and other arrival evidence, then trace the family's first Canadian residence in census, land or local records. Keep the earliest documented residence distinct from the arrival date [S5 @2026-11-20] [S6 @2026-11-20].
 
 If a biography gives a Canadian port and year on the way to the United States, use that port and year for the ocean-leg search. Before 1865, keep the itinerary open after a passenger-list miss and look for surviving records of that voyage [S5]. A published account of an 1854 itinerary via Quebec reports finding neither traveller in the passenger lists consulted [S14].
