@@ -114,6 +114,10 @@ No individual identity or kinship conclusion from the examples is adopted.
 
 - **S64:** Norway Heritage, [Norwegian Emigration Records](https://www.norwayheritage.com/emigration/articles/norwegian-emigration-records/). Read the police-list column guide and discussion of onward sailings on 2026-11-23 UTC. The guide explains distinctions between contract and departure dates, reports recorded ship and line fields, and describes finding onward passenger lists after a feeder voyage. Used for column interpretation and search order, without adopting a fixed elapsed time.
 
+- **S65:** [The Viking Trait Test — Do You Have Any of These?](https://www.youtube.com/watch?v=X17Fu9S-NsU), published 2026-09-12 per the submitted metadata. Community source suggesting Norwegian parish books for the family farm and departure records for a missing home parish. Opened the YouTube watch page and read the submitted transcript excerpts on 2026-12-01 UTC. The page exposed the title but supplied no readable transcript. The independent sources establish the record fields.
+
+- **S66:** National Library of Norway, National Archives of Norway and DIS-Norge, [Looking for your Norwegian ancestors?](https://www.arkivverket.no/en/find-your-ancestors/tracing-your-ancestry/_/attachment/download/3d860b2a-8c36-4678-aee0-467b91fbae08%3Aecadbc4a8749cb0b60d62fa8431944cea49fb50a/A%20handbook%20of%20Norwegian-American%20ancestry.pdf#page=1). Read the sections on Norwegian names, parish registers and censuses on 2026-12-08 UTC. The handbook describes farm names as residence clues, the homestead details parish registers can give, and census addresses and household members. Used for interpreting historical fields.
+
 ## Credits
 
 - Maureen Brady, Swedish Family History Research, BYU Family History Library — Third-party source, all rights reserved; brief adapted paraphrase with attribution (adapted)
@@ -136,3 +140,4 @@ No individual identity or kinship conclusion from the examples is adopted.
 - Esther Shuman, Daniella Levy and Talya, MyHeritage Blog, and MyHeritage’s 1910 Norway Census catalogue — Third-party sources with brief adapted paraphrase and attribution (adapted)
 - Digitalarkivet, 1910 census introduction and field key, FamilySearch, 1900 Norway Census form headings, and Statistics Norway, 1910 house-list caption — Third-party sources with brief adapted paraphrase and attribution (adapted)
 - Nasjonalarkivet, Fødsel og dåp and Finn en sjømann, and Norway Heritage, Norwegian Emigration Records — Third-party sources with brief adapted paraphrase and attribution (adapted)
+- Community video excerpt and the Norwegian ancestry handbook, S65–S66 — Research guidance paraphrased with attribution (adapted)
