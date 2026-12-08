@@ -69,6 +69,8 @@ Do not reuse the Prussian loss findings for those armies. Give each such man a r
 - **Baden:** Generallandesarchiv Karlsruhe [S9]. The Kriegsstammrollen of 1914–1918 are in 456 C and the Kriegsranglisten in 456 D [S11].
 - **Saxony:** Hauptstaatsarchiv Dresden [S9]. Personnel lists of 1914–1918 survive in at least some units' files, so ask for the unit's finding aid [S13].
 
+For Baden or Württemberg, identify the regiment or equivalent unit, then the company or squadron. Browse the matching rolls in the Landesarchiv’s online finding aid. The archive describes digitized Baden rolls for 1914–1918 in Karlsruhe’s 456 C and digitized Württemberg rolls from the nineteenth and twentieth centuries in Stuttgart. Check the volume’s own name register when present, including after a name-only catalogue miss [S53 @2026-12-08].
+
 Most Prussian army files burned at Potsdam in 1945 [S9]. For a Prussian soldier, use the casualty lists and the hospital books (§ 4) instead.
 
 ## 2. Old-Prussian army (1714–1806): check surviving rolls, church books and the canton
