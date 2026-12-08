@@ -195,6 +195,8 @@ searches for one family.
 - **S7:** Szukaj w Archiwach, [direct `_mid` image response](https://photos.szukajwarchiwach.gov.pl/536dcea003986d3cbb1a531e34c790bb40ffabd7a4a316b8df34cbcabfc81bcf_mid), read 2026-12-06 from the maintainer's script fetch of that day. The surviving JPEG frame header gives 536 × 840 pixels. Review covered the image address and the dimension fields.
 - **S8:** Szukaj w Archiwach, [direct `_max` image response](https://photos.szukajwarchiwach.gov.pl/536dcea003986d3cbb1a531e34c790bb40ffabd7a4a316b8df34cbcabfc81bcf_max), read 2026-12-06 from the maintainer's script fetch of that day. The surviving JPEG frame header gives 2309 × 3615 pixels for the same scan identifier. The title read 2026-12-06 from the maintainer's headless-browser snapshot of that day also shows those dimensions.
 
+- **O36:** [Szukaj w Archiwach, civil registry office for Barczewo town](https://www.szukajwarchiwach.gov.pl/en/zespol/-/zespol/115800). Read 2026-12-08. The fonds description gives identifier 42/699/0, identifies Standesamt zu Wartenburg and lists death registers and alphabetical death indexes with different year ranges. Individual scan access was not verified.
+
 ## Credits
 
 - Archiwum Główne Akt Dawnych (O20) — Place-index introduction and finding-aid example paraphrased (adapted)
@@ -213,3 +215,4 @@ searches for one family.
 - Archiwum Główne Akt Dawnych (O32) — Copyright of the publisher. Register guidance paraphrased (adapted)
 - BaSIA (O33–O35) — Provider listings and interface labels cited (adapted)
 - Szukaj w Archiwach (S7–S8) — Citation of image URLs and dimensions only (adapted)
+- Polish State Archives, O36 — Fonds description paraphrased with attribution (adapted)

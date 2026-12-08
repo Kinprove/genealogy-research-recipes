@@ -140,6 +140,8 @@ In Szukaj w Archiwach, use **Search vital records** to investigate the relevant 
 locality. Inspect the returned years, confession, record type and holding archive. A parish or
 registry-office seat can be the catalog locality even when the person lived elsewhere. [O1]
 
+For a twentieth-century death in former East Prussia now in Poland, check the civil registry office’s fonds when a parish collection comes up empty. The Szukaj w Archiwach description for Barczewo town (Wartenburg), fonds `42/699/0`, lists death registers for 1874–1945 and separate alphabetical death indexes for 1874–1925 [O36 @2026-12-08]. Use the index for a register-entry lead. Check the original register when available, and consult the series listing to verify what has scans.
+
 Alternatively, the documented direct search uses **Akta stanu cywilnego** plus locality, with
 the parish or synagogue district where supported. The official examples distinguish a Roman
 Catholic parish from an **Okręg Bożniczy**, a synagogue district. Select the series that fits
