@@ -8,7 +8,10 @@
 - **S6:** [Australian War Memorial, Recommendation files for honours and awards, AIF, 1914–1918 War](https://www.awm.gov.au/collection/C1379325). Scope and structure of the AWM28 recommendation series. Opened 2026-11-22 UTC.
 - **S7:** [Australian War Memorial, Highlight on official records of the First World War: AWM28](https://www.awm.gov.au/articles/blog/highlight-official-records-first-world-war-awm28). Explains the recommendation and approval stages, and the arrangement of the files. Opened 2026-11-22 UTC.
 
+- **S8:** [Australian Defence Records](https://www.youtube.com/watch?v=S9j8iQXRdJ4), published 2025-04-27. Reviewed the supplied transcript excerpts on 2026-12-01 UTC. The video page did not load. The presenter expands POB and POE in a First World War service-file catalogue example.
+
 ## Credits
 
 - Community methods and reference descriptions are paraphrased and attributed above — rights remain with their respective holders (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- Australian Defence Records, S8 — Supplied transcript excerpt paraphrased with attribution (adapted)

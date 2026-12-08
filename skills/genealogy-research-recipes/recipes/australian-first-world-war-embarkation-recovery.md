@@ -24,6 +24,8 @@ Find the soldier on the Australian War Memorial’s unit embarkation roll. Open 
 
 Copy the date and its column label. For a unit-joining date, verify initial enlistment through the attestation or service dossier. Use the embarkation port for the voyage, and the address on enlistment as its own clue to residence. Record next of kin as nominated and copy any stated relationship. Verify kinship separately when the roll gives only a name or address [S1] [S2] [S3].
 
+According to the supplied video excerpt, **POB** stands for place of birth and **POE** for place of enlistment in the First World War Army service-file search result the presenter discusses [S8†]. Record the port of embarkation separately.
+
 ## Follow later service and death
 
 Carry the service number into the nominal roll and the personnel dossier. Compare the embarkation unit with the unit attached to a later casualty or discharge, and record the date of each change. Open the Roll of Honour and any accompanying circular for a recorded death [S3 @2026-11-22].
