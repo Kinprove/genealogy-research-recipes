@@ -48,6 +48,8 @@ According to the presenter, *Cavaliers and Pioneers* abstracts can supply headri
 
 According to the presenter, extract the watercourse, county and adjoining landowners from the boundary clauses [S1†]. Use those names to locate adjoining grants or surveys, and return to the original wherever an abstract omits boundaries. Keep an approximate neighbourhood distinct from a traced parcel [S2] [S3].
 
+**Borden’s Grant.** The Virginia Council’s 5 May 1735 order authorized Benjamin Borden and William Robertson to take up 100,000 acres, conditional on settling one family per 1,000 acres. The 3 November 1737 extension locates the land on branches of the James River and refers to patents to issue after settlement [S18]. For Borden’s later 92,100-acre patent dated 6 November 1739, use Land Office Patent Book 18, page 360, the reference given in the historical society’s map catalogue [S19].
+
 ## Trace an Ohio Company claim
 
 According to the presenter, read the Crown and Virginia actions separately [S8†]. Record the Crown’s March 1749 instructions and the Virginia Council’s order of 12 July 1749 authorizing the Ohio Company to take up and survey 200,000 acres. Record the order’s seven-year deadline for settling 100 families and its separate requirement to build and garrison a fort. Use the order as authority to survey and seek a later instrument before recording title to a particular tract [S14] [S15].
