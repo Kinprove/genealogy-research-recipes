@@ -132,6 +132,8 @@ A candidate matches only when several of these discriminators agree. Leave any c
 
 ## Use Norwegian censuses and emigrant protocols within their ranges
 
+According to the supplied video excerpt, a Norwegian parish birth entry can give the farm where the family lived [S65†]. If a nineteenth-century birth or baptism entry gives a farm as the parents’ residence, record it with the event date. Use that detail as a lead when searching for the household in a census close to that date. Keep any separately stated birthplace with the birth event [S66].
+
 - The national censuses that name each person are 1801, 1865, 1875, 1891, 1900, 1910 and 1920. [S13], [S15] The 1815, 1825, 1835, 1845 and 1855 censuses were numeric counts. Only some name lists from them survive, in ministers' and town archives, so a gap between 1801 and 1865 is expected. [S13]
 - A nil from a census name search is not a negative until you confirm the municipality is transcribed for that year.
 - Police emigrant protocols start at different dates in each port. Oslo's begin in 1867. [S14] For any other port, read its start date on Digitalarkivet. For a departure before that range, search the home parish's church book for a moving-out note.
