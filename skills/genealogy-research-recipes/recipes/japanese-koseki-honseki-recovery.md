@@ -54,6 +54,8 @@ Transcribe the historical prefecture, county and village before looking up the p
 
 Record the historical name and the current municipality side by side, with each step in the merger chain and where you found it. Send the request to the current successor's office, not the one nearest a remembered hometown. Confirm the merger with the municipality if the chain is unclear.
 
+In Geoshape Repository’s historical municipality search, use only the public Japanese place name of the historical village or town [S29 @2026-12-08]. Match the prefecture, county and period to your record. Compare the historical boundary with the available reference maps and use Geoshape as a lead to the modern municipality. The repository warns that its reconstructed boundaries can differ from historical boundaries [S30 @2026-12-08]. Confirm the merger chain and the register office in official municipal sources before preparing the request.
+
 ## 4. Check eligibility before requesting
 
 - Under Family Register Act Art. 10, a register can be requested by the persons recorded in it, their spouses, and their direct ascendants and descendants ([Art. 10 text](https://ja.wikibooks.org/wiki/%E6%88%B8%E7%B1%8D%E6%B3%95%E7%AC%AC10%E6%9D%A1)). A spouse has no entitlement, simply as a spouse, to the partner's ancestors' registers. The descendant has to request those. Art. 10-2 separately allows third parties who have a legitimate purpose, such as exercising rights or inheritance. [S1]
