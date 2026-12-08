@@ -28,6 +28,8 @@ Use the schedule heading and the person's row to distinguish household position 
 
 Put later entries on their own census-date rows. Compare address, birthplace or birth date and other household members before attaching a new occupation to the person. If the listed work differs, record the occupation associated with each census date and leave the date of any change open. [S4]
 
+In the 1880 main schedule’s *Ægteskabelig Stilling* column, read *gift* (G) as married and *ugift* (U) as unmarried. Verify the form’s headings before using those abbreviations in another schedule [S6].
+
 ## Return the schedule trail
 
 Give census year, locality or street, household or house identifier, schedule image, occupations and household roles as written. Note which people actually appear in each household.
