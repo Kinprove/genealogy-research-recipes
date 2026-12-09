@@ -462,6 +462,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/scottish-railway-employment-record-recovery.md` — Trace a Scottish railway occupation to the company operating the line at the time and its surviving staff records.
 - `recipes/uk-ireland-passenger-list-recovery.md` — Choose Board of Trade passenger lists for a British or Irish port call, recover missing voyage entries and distinguish transit from settlement.
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
+- `recipes/anglo-scottish-border-record-recovery.md` — Use the roll attached to a 1587 Parliament of Scotland law and the Calendar of Border Papers to trace named people across the English and Scottish Marches.
 
 ### Western and Northern Europe
 
