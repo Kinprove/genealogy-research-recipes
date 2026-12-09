@@ -26,7 +26,9 @@ Use the aggregate night-time census only for London Civil Defence Region 5 from 
 
 ## Record the marker before reading the surrounding material
 
-The Bomb Sight map instructions direct you to search for the street, choose a layer and open a bomb icon for its information [S2 @2026-12-09]. Record the layer, marker location and any displayed classification or incident date. Use the layer date range only as a coverage limit. Keep images and contributed memories as context. The project distributed photographs without a known location across the map, and its mapped story locations provide background [S3 @2026-12-09].
+The Bomb Sight map instructions direct you to search for the street, choose a layer and open a bomb icon for its information [S2 @2026-12-09]. Record the layer, marker location and any displayed classification or incident date. Use the layer date range only as a coverage limit.
+
+Keep images and contributed memories as context. The project distributed photographs without a known location across the map, and its mapped story locations provide background [S3 @2026-12-09].
 
 ## Follow a plausible incident into the archives
 
