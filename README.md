@@ -395,6 +395,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Find a cross-border enlistment in the Canadian Great War Project](skills/genealogy-research-recipes/recipes/canadian-great-war-project-cross-border-enlistment.md)
 - [Find and read a Vietnamese family genealogy by lineage branch](skills/genealogy-research-recipes/recipes/vietnamese-gia-pha-recovery.md)
 - [Trace a British India marriage from a notice to a return](skills/genealogy-research-recipes/recipes/british-india-marriage-notice-and-return-recovery.md)
+- [Find a household in Canadian federal voters lists](skills/genealogy-research-recipes/recipes/canadian-federal-voters-list-recovery.md)
 - [Find historical Haitian civil records and Saint-Domingue property claims](skills/genealogy-research-recipes/recipes/haitian-historical-record-recovery.md)
 - [Interpret a historical Canadian census entry as a de jure listing](skills/genealogy-research-recipes/recipes/canadian-census-interpretation.md)
 - [Read Spanish-language civil acts and find their supporting files](skills/genealogy-research-recipes/recipes/spanish-language-civil-act-reading.md)
@@ -612,6 +613,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [burial-evidence-packet](skills/genealogy-research-recipes/recipes/burial-evidence-packet.md) | record catalogues and original images | — | — | link, publish, third-party-tool, upload | contact | required |
 | [canadian-arrival-record-routing](skills/genealogy-research-recipes/recipes/canadian-arrival-record-routing.md) | record catalogues and original images | — | — | third-party-tool, request | — | required |
 | [canadian-census-interpretation](skills/genealogy-research-recipes/recipes/canadian-census-interpretation.md) | record catalogues and original images | — | — | third-party-tool | — | required |
+| [canadian-federal-voters-list-recovery](skills/genealogy-research-recipes/recipes/canadian-federal-voters-list-recovery.md) | Library and Archives Canada finding aids, historical voters lists | — | — | — | — | — |
 | [canadian-great-war-project-cross-border-enlistment](skills/genealogy-research-recipes/recipes/canadian-great-war-project-cross-border-enlistment.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [canadian-provincial-record-routing](skills/genealogy-research-recipes/recipes/canadian-provincial-record-routing.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [catholic-parish-diocesan-record-recovery](skills/genealogy-research-recipes/recipes/catholic-parish-diocesan-record-recovery.md) | record catalogues and original images | — | — | request | — | required |
