@@ -6892,5 +6892,11 @@
   "kind": "third-party-tool",
   "action": "Search by informant or pupil using the Stories page’s Person filter",
   "checkpoint": "A named story search sends the informant’s or pupil’s name to Dúchas."
+ },
+ {
+  "recipe": "baden-wuerttemberg-denazification-file-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the subject’s name in the Landesarchiv catalogue",
+  "checkpoint": "A person query sends the subject’s entered name and any birth date or historical locality to Landesarchiv Baden-Württemberg."
  }
 ]

@@ -433,6 +433,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/german-compensation-file-recovery.md` — Carry a Lastenausgleich or Berlin Wiedergutmachung index hit to the file behind it.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
+- `recipes/baden-wuerttemberg-denazification-file-recovery.md` — Use a historical name, birth date and postwar residence to find a Spruchkammer file in the Landesarchiv Baden-Württemberg catalogue and interpret an online search miss.
 
 ### Britain and Ireland
 
