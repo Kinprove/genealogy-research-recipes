@@ -562,6 +562,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/colonial-south-carolina-palatine-arrivals.md` — Reconstruct a colonial South Carolina Palatine voyage from Council journals, bounty papers and shipping or indenture notices.
 - `recipes/malaga-island-household-and-eviction-records.md` — Use Maine relief accounts, surname evidence and contemporary eviction reporting to reconstruct and follow households from Malaga Island.
 - `recipes/new-hampshire-vital-record-access-and-substitutes.md` — Check New Hampshire’s disclosure window by event type and recover alternate evidence from town reports or church books.
+- `recipes/roanoke-1587-colonist-evidence.md` — Identify a 1587 Roanoke participant using the voyage roster and evaluate what John White’s return account establishes about the colonists’ destination.
 
 ### United States: military, land, courts and law
 

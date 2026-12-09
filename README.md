@@ -341,6 +341,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Recover a Palatine arrival in colonial South Carolina](skills/genealogy-research-recipes/recipes/colonial-south-carolina-palatine-arrivals.md)
 - [Trace a Malaga Island household through relief and eviction records](skills/genealogy-research-recipes/recipes/malaga-island-household-and-eviction-records.md)
 - [Recover a New Hampshire vital event across state, town and church records](skills/genealogy-research-recipes/recipes/new-hampshire-vital-record-access-and-substitutes.md)
+- [Test a Roanoke colonist lead against the 1587 roster and John White’s return](skills/genealogy-research-recipes/recipes/roanoke-1587-colonist-evidence.md)
 - [Trace an African American ancestor across the 1870 boundary](skills/genealogy-research-recipes/recipes/us-freedpeople-record-recovery.md)
 - [Trace descent from a Declaration of Independence signer](skills/genealogy-research-recipes/recipes/declaration-signer-descendant-records.md)
 
@@ -870,6 +871,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [repository-photograph-collection-search](skills/genealogy-research-recipes/recipes/repository-photograph-collection-search.md) | record catalogues and original images | — | — | publish, third-party-tool | contact | required |
 | [research-documentation](skills/genealogy-research-recipes/recipes/research-documentation.md) | FamilySearch Catalog, Ancestry Card Catalog, Fold3 | — | — | publish | contact | required |
 | [riga-swedish-finnish-parish-recovery](skills/genealogy-research-recipes/recipes/riga-swedish-finnish-parish-recovery.md) | catalogues and historical records | — | — | — | — | — |
+| [roanoke-1587-colonist-evidence](skills/genealogy-research-recipes/recipes/roanoke-1587-colonist-evidence.md) | public finding aids and historical records | — | — | — | — | — |
 | [romanian-chamber-of-labour-personnel-files](skills/genealogy-research-recipes/recipes/romanian-chamber-of-labour-personnel-files.md) | catalogues and historical records | — | — | request | — | required |
 | [romanian-eanr-civil-register-recovery](skills/genealogy-research-recipes/recipes/romanian-eanr-civil-register-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [romanian-historical-census-household-recovery](skills/genealogy-research-recipes/recipes/romanian-historical-census-household-recovery.md) | catalogues and historical records | — | — | request | — | required |
