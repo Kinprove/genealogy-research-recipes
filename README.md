@@ -108,6 +108,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a wartime civilian inquiry in the Vatican Information Office records](skills/genealogy-research-recipes/recipes/vatican-wartime-civilian-inquiries.md)
 - [Trace an Australian GLAM Name Index hit to its source](skills/genealogy-research-recipes/recipes/australian-glam-name-index.md)
 - [Recover a historical newspaper notice in Delpher](skills/genealogy-research-recipes/recipes/delpher-dutch-newspaper-search.md)
+- [Read First World War casualty locations in A Street Near You](skills/genealogy-research-recipes/recipes/first-world-war-a-street-near-you.md)
 
 #### Books, periodicals and manuscripts
 
@@ -756,6 +757,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [finnish-royal-marriage-permission-recovery](skills/genealogy-research-recipes/recipes/finnish-royal-marriage-permission-recovery.md) | catalogues and historical records | — | — | — | — | — |
 | [finnish-sailors-house-record-recovery](skills/genealogy-research-recipes/recipes/finnish-sailors-house-record-recovery.md) | public catalogues and historical records | — | — | — | — | — |
 | [finnish-translocalis-local-letter-recovery](skills/genealogy-research-recipes/recipes/finnish-translocalis-local-letter-recovery.md) | Digi clippings, article directory and historical newspaper issues, published pseudonym indexes | — | — | — | — | — |
+| [first-world-war-a-street-near-you](skills/genealogy-research-recipes/recipes/first-world-war-a-street-near-you.md) | public finding aids and historical records | — | — | — | — | — |
 | [florida-spanish-land-grant-claims](skills/genealogy-research-recipes/recipes/florida-spanish-land-grant-claims.md) | public catalogues and historical record images | — | — | — | — | — |
 | [french-belgian-civil-act-extraction](skills/genealogy-research-recipes/recipes/french-belgian-civil-act-extraction.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [french-canadian-register-recovery](skills/genealogy-research-recipes/recipes/french-canadian-register-recovery.md) | record catalogues and original images | — | — | request | — | required |
