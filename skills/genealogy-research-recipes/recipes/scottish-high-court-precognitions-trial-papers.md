@@ -55,6 +55,10 @@ Some 19th-century minute books are digitised. Their images can be seen free of c
 
 A precognition is the written report of statements that witnesses, and often the accused, gave before the trial. The Crown prepared it as prosecutor, and it is kept with the Lord Advocate's Department records [S2], [S1]. Log each statement under the witness's role. Take the verdict and sentence from the minute book, never from the precognition. The minute book gives the outcome [S4].
 
+For a printed trial report, record who prepared it, their role in the case, the edition and the page. Compare the prefaces to see what each edition says was changed. Treat reprints of the same account as dependent evidence. According to the supplied transcript excerpt, Sellar’s junior counsel prepared the printed account and a land reform campaigner reissued it in 1883 [S6†]. Check the editions before attributing editorial changes.
+
+For interpreted testimony, record the witness’s language, any interpreter and the language of the surviving account where stated. Attribute the printed wording to the report. According to the supplied transcript excerpt, the Sellar witnesses spoke Gaelic and the trial was held in English [S6†]. The Scottish Indexes entry for JC26/1816/7 gives a not-guilty verdict [S7]. Record it as an indexed verdict and use the minute book to verify the outcome. Keep disputed details open while the evidence conflicts.
+
 Do not infer the seriousness of the offence from the court. In the 19th century, repeat offenders, or people deemed criminals "by habit and repute", could be tried in the High Court for lesser crimes such as theft or housebreaking [S2]. The court also heard appeals from lower courts such as the sheriff court [S4]. Read the charge in the indictment or the catalogue entry, and check the accused's entry for previous convictions [S2].
 
 A precognition records what witnesses and co-accused told the prosecutor. In a report or tree shared with others, refer to them by role, for example "a witness", as the privacy gate requires for third persons in sensitive files.
