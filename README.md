@@ -394,6 +394,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 
 - [Find a cross-border enlistment in the Canadian Great War Project](skills/genealogy-research-recipes/recipes/canadian-great-war-project-cross-border-enlistment.md)
 - [Find and read a Vietnamese family genealogy by lineage branch](skills/genealogy-research-recipes/recipes/vietnamese-gia-pha-recovery.md)
+- [Trace a British India marriage from a notice to a return](skills/genealogy-research-recipes/recipes/british-india-marriage-notice-and-return-recovery.md)
 - [Find historical Haitian civil records and Saint-Domingue property claims](skills/genealogy-research-recipes/recipes/haitian-historical-record-recovery.md)
 - [Interpret a historical Canadian census entry as a de jure listing](skills/genealogy-research-recipes/recipes/canadian-census-interpretation.md)
 - [Read Spanish-language civil acts and find their supporting files](skills/genealogy-research-recipes/recipes/spanish-language-civil-act-reading.md)
@@ -605,6 +606,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [british-army-first-world-war-service-records](skills/genealogy-research-recipes/recipes/british-army-first-world-war-service-records.md) | record catalogues and original images | — | — | — | — | — |
 | [british-army-wwii-casualty-lists](skills/genealogy-research-recipes/recipes/british-army-wwii-casualty-lists.md) | War Office casualty-list guides and images | — | — | third-party-tool | — | required |
 | [british-colonial-slave-registers](skills/genealogy-research-recipes/recipes/british-colonial-slave-registers.md) | record catalogues and original images | — | — | — | — | — |
+| [british-india-marriage-notice-and-return-recovery](skills/genealogy-research-recipes/recipes/british-india-marriage-notice-and-return-recovery.md) | public finding aids and historical records | — | — | — | — | — |
 | [british-raf-air-force-list-recovery](skills/genealogy-research-recipes/recipes/british-raf-air-force-list-recovery.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [buenos-aires-passenger-arrival-recovery](skills/genealogy-research-recipes/recipes/buenos-aires-passenger-arrival-recovery.md) | record catalogues and documentation | — | — | request | — | required |
 | [burial-evidence-packet](skills/genealogy-research-recipes/recipes/burial-evidence-packet.md) | record catalogues and original images | — | — | link, publish, third-party-tool, upload | contact | required |
