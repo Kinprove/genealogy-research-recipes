@@ -11,7 +11,7 @@ handoff: ["helsinki-household-record-recovery", "tax-roll-observation-workflow",
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical city yearbooks, census reports and statistical metadata"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 250}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 252}
 ---
 
 # Interpret historical Helsinki population counts and yearbooks

@@ -11,7 +11,7 @@ handoff: ["swedish-military-record-routing", "historical-newspaper-section-searc
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 252}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 254}
 ---
 
 # Recover a merchant captain's voyage in the Sound Toll Registers
