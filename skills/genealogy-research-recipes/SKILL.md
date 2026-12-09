@@ -636,6 +636,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/spanish-language-civil-act-reading.md` — Recover delayed births and marriage investigations behind Spanish-language civil acts and distinguish event dates, witnesses and the basis of each claim.
 - `recipes/vietnamese-gia-pha-recovery.md` — Locate a Vietnamese gia phả through its family custodian or a Hán-Nôm catalogue and identify the branch and generations the manuscript covers.
 - `recipes/british-india-marriage-notice-and-return-recovery.md` — Use FIBIS marriage extracts to identify the cited newspaper and test for a separate India Office registration record.
+- `recipes/canadian-federal-voters-list-recovery.md` — Use election-year ridings and polling-station lists to recover Canadian voter entries and interpret missing returns.
 
 ## Recipes: Record types in any country
 
