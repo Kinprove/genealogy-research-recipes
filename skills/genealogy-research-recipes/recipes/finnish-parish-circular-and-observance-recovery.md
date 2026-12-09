@@ -11,7 +11,7 @@ handoff: ["finnish-astia-archival-unit-recovery", "historical-newspaper-section-
 checked: null
 checked_basis: null
 capabilities: {"browse": ["catalogues and historical newspapers", "printed and archival circulars"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 247}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 248}
 ---
 
 # Trace a Finnish parish observance from circular to local report

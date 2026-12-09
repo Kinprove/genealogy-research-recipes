@@ -11,7 +11,7 @@ handoff: ["land-index-book-series-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 327}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 328}
 ---
 
 # Trace a Highland emigrant to the colonial Cape Fear

@@ -213,6 +213,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Recover German local census lists and residential-registration entries](skills/genealogy-research-recipes/recipes/german-local-census-registration-recovery.md)
 - [Route a German soldier to the military series that survive for his period, army and rank](skills/genealogy-research-recipes/recipes/german-military-record-period-routing.md)
 - [Test a reading of an old German handwritten word](skills/genealogy-research-recipes/recipes/old-german-handwriting-comparison.md)
+- [Recover a Baden-Württemberg denazification file](skills/genealogy-research-recipes/recipes/baden-wuerttemberg-denazification-file-recovery.md)
 - [Trace a German emigrant's home town through emigration files, indexes and the parish register](skills/genealogy-research-recipes/recipes/german-emigrant-origin-sources.md)
 
 #### Britain and Ireland
@@ -622,6 +623,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [australian-first-world-war-embarkation-recovery](skills/genealogy-research-recipes/recipes/australian-first-world-war-embarkation-recovery.md) | record catalogues and documentation | — | — | — | — | — |
 | [australian-wartime-internment-record-recovery](skills/genealogy-research-recipes/recipes/australian-wartime-internment-record-recovery.md) | record catalogues and documentation | — | — | request | — | required |
 | [austrian-confessional-register-routing](skills/genealogy-research-recipes/recipes/austrian-confessional-register-routing.md) | record catalogues and original images, MyHeritage Opava and Vienna indexes | — | — | request, third-party-tool | — | required |
+| [baden-wuerttemberg-denazification-file-recovery](skills/genealogy-research-recipes/recipes/baden-wuerttemberg-denazification-file-recovery.md) | public finding aids, catalogues and historical record images | — | — | third-party-tool | — | required |
 | [banyandna-complex-pedigree-analysis](skills/genealogy-research-recipes/recipes/banyandna-complex-pedigree-analysis.md) | record catalogues and documentation | — | — | third-party-tool | — | required |
 | [beider-given-name-variants](skills/genealogy-research-recipes/recipes/beider-given-name-variants.md) | — | scripts/lookup_beider_name.py | — | — | — | — |
 | [bessarabia-moldova-record-routing](skills/genealogy-research-recipes/recipes/bessarabia-moldova-record-routing.md) | record catalogues and original images | — | — | request | — | required |
