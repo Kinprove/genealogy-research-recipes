@@ -610,6 +610,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/world-war-one-us-navy-record-recovery.md` — Use World War I Navy muster rolls, vessel identifiers and casualty sources to establish a U.S. sailor’s assignment and trace a reported death.
 - `recipes/cape-fear-highland-emigrant-records.md` — Compare Scottish departure records with dated Cape Fear grants and deeds when testing a claimed Highland migration to colonial North Carolina.
 - `recipes/cherokee-new-echota-signature-and-protest-records.md` — Use the Treaty of New Echota, the Cherokee delegation’s protest and signed petitions to distinguish signatures, council authority and opposition.
+- `recipes/dakota-war-removal-and-confinement-records.md` — Follow Dakota family members through the Fort Snelling camp census, Davenport pardon list and later band or agency records.
 
 ### Canada, Latin America, Asia and Oceania
 
