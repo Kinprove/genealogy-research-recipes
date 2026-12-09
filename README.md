@@ -453,6 +453,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Identify the recorded bearer of a coat of arms](skills/genealogy-research-recipes/recipes/heraldic-arms-bearer-attribution.md)
 - [Organize historical photo scans by date evidence in Mylio Photos](skills/genealogy-research-recipes/recipes/mylio-historical-photo-date-and-worklist.md)
 - [Place and date a building in a historical streetscape photograph](skills/genealogy-research-recipes/recipes/historical-streetscape-photo-identification.md)
+- [Read a Pennsylvania German birth and baptism certificate](skills/genealogy-research-recipes/recipes/pennsylvania-german-fraktur-baptism-certificates.md)
 - [Record a family interview or inherited account with its speaker, prompter and chain](skills/genealogy-research-recipes/recipes/family-interviews-and-oral-tradition.md)
 - [Search repository photograph collections by place and subject](skills/genealogy-research-recipes/recipes/repository-photograph-collection-search.md)
 - [Separate writing, mailing and event dates in family papers and Bible registers](skills/genealogy-research-recipes/recipes/family-papers-and-bible-register-dating.md)
@@ -819,6 +820,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [olympic-participation-records](skills/genealogy-research-recipes/recipes/olympic-participation-records.md) | public catalogues, documentation and historical records | — | — | — | contact | required |
 | [order-of-alcantara-file-recovery](skills/genealogy-research-recipes/recipes/order-of-alcantara-file-recovery.md) | public finding aids and record catalogues | — | — | — | — | — |
 | [orthodox-clergy-record-recovery](skills/genealogy-research-recipes/recipes/orthodox-clergy-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
+| [pennsylvania-german-fraktur-baptism-certificates](skills/genealogy-research-recipes/recipes/pennsylvania-german-fraktur-baptism-certificates.md) | record catalogues and original images | — | — | — | — | — |
 | [pennsylvania-marriage-licenses-and-returns](skills/genealogy-research-recipes/recipes/pennsylvania-marriage-licenses-and-returns.md) | public catalogues, documentation and historical records | — | — | third-party-tool | — | required |
 | [periodical-index-search-retrieval](skills/genealogy-research-recipes/recipes/periodical-index-search-retrieval.md) | record catalogues and original images | — | — | third-party-tool | contact | required |
 | [philippine-surnames-and-registers](skills/genealogy-research-recipes/recipes/philippine-surnames-and-registers.md) | public catalogues, documentation and historical records | — | — | — | contact | required |

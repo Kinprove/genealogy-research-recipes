@@ -678,6 +678,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
 - `recipes/heraldic-arms-bearer-attribution.md` — Trace a crest or coat of arms from an artifact to a recorded bearer and test whether that bearer belongs to the researched branch.
 - `recipes/historical-streetscape-photo-identification.md` — Identify a building in an old street view or panorama using sightlines, nearby landmarks, maps and dated descriptions of the site.
+- `recipes/pennsylvania-german-fraktur-baptism-certificates.md` — Extract the two events, name forms and sponsor clues in a Pennsylvania German Taufschein and compare the underlying evidence.
 
 <!-- recipe-catalog:end -->
 
