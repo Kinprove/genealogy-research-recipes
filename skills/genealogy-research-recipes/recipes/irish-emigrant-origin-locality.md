@@ -160,6 +160,8 @@ Run it for the surname and county first.
   of Ireland for a surviving return, copy or abstract after either a hit or a blank index
   search. Some returns give only totals [S58 @2026-11-23].
 
+  For a named return, read its own headings. Record who is named or counted, including any distinction between household heads, other household members and servants. Preserve the denomination label used in the return. In this census, “Papists” refers to Roman Catholics [S59].
+
 ## Recover additional origin statements
 
 - **Look for a passport application when a deceased emigrant or relative returned to Ireland.**
