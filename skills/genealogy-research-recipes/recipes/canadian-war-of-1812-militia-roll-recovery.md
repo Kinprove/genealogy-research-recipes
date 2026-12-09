@@ -11,7 +11,7 @@ handoff: ["canadian-provincial-record-routing"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["published guides and historic records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 361}
+router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 363}
 ---
 
 # Find a Canadian War of 1812 militia muster or pay entry

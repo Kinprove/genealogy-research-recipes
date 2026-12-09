@@ -11,7 +11,7 @@ handoff: ["finnish-astia-archival-unit-recovery", "evidence-proof-judgment", "ta
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical newspaper notices", "Finnish courtroom archives", "historical poll-tax registers"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 245}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 247}
 ---
 
 # Trace a Finnish published notice to a court-of-appeal case
