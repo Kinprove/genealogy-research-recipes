@@ -382,6 +382,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a U.S. military payment through Treasury accounting records](skills/genealogy-research-recipes/recipes/us-treasury-accounting-military-claims.md)
 - [Trace a U.S. Navy sailor’s assignment and death in World War I](skills/genealogy-research-recipes/recipes/world-war-one-us-navy-record-recovery.md)
 - [Trace a Highland emigrant to the colonial Cape Fear](skills/genealogy-research-recipes/recipes/cape-fear-highland-emigrant-records.md)
+- [Read Treaty of New Echota signers and Cherokee protest records](skills/genealogy-research-recipes/recipes/cherokee-new-echota-signature-and-protest-records.md)
 - [Trace a U.S. postmaster appointment and post office location](skills/genealogy-research-recipes/recipes/us-postmaster-appointments-and-office-sites.md)
 - [Trace a Union Civil War soldier through medical records](skills/genealogy-research-recipes/recipes/union-civil-war-medical-record-recovery.md)
 - [Trace a Virginia ordinary’s operator and site](skills/genealogy-research-recipes/recipes/virginia-ordinary-license-and-site-recovery.md)
@@ -626,6 +627,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [catholic-vocation-and-clergy-records](skills/genealogy-research-recipes/recipes/catholic-vocation-and-clergy-records.md) | record catalogues and original images | — | — | — | — | — |
 | [cemetery-survey-and-transcription](skills/genealogy-research-recipes/recipes/cemetery-survey-and-transcription.md) | record catalogues and original images | — | — | publish | — | required |
 | [chechen-ingush-1944-deportation-records](skills/genealogy-research-recipes/recipes/chechen-ingush-1944-deportation-records.md) | record catalogues and original images | — | — | request | — | required |
+| [cherokee-new-echota-signature-and-protest-records](skills/genealogy-research-recipes/recipes/cherokee-new-echota-signature-and-protest-records.md) | public finding aids and historical records | — | — | — | — | — |
 | [child-placement-and-orphan-train-records](skills/genealogy-research-recipes/recipes/child-placement-and-orphan-train-records.md) | record catalogues and original images | — | — | request | contact | required |
 | [chinese-lineage-jiapu-records](skills/genealogy-research-recipes/recipes/chinese-lineage-jiapu-records.md) | record catalogues and original images | — | — | request | — | required |
 | [city-directory-observation-workflow](skills/genealogy-research-recipes/recipes/city-directory-observation-workflow.md) | record catalogues and original images | — | — | — | — | — |
