@@ -11,7 +11,7 @@ handoff: ["finnish-court-book-recovery","tax-roll-observation-workflow","scandin
 checked: null
 checked_basis: null
 capabilities: {"browse":["catalogues and public historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 249}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 253}
 ---
 
 # Reconstruct a historical Finnish farm’s tenure and transfers

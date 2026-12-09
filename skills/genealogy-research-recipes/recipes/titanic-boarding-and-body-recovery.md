@@ -11,7 +11,7 @@ handoff: ["uk-ireland-passenger-list-recovery", "burial-evidence-packet"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 187}
+router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 191}
 ---
 
 # Verify Titanic boarding and body recovery

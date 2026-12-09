@@ -11,7 +11,7 @@ handoff: ["burial-evidence-packet", "us-obituary-search-and-interpretation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public Masonic finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
-router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 382}
+router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 386}
 ---
 
 # Trace historical Freemasonry membership to the lodge
