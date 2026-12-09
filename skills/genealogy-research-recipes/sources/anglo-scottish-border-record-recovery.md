@@ -5,6 +5,9 @@
 
 - **S3:** [Records of the Parliaments of Scotland, 1587 Act for the quieting of the Borders, Highlands and Isles](https://www.rps.ac.uk/search.php?action=print&filename=jamesvi_trans&id=10690&type=trans). Act and separate rolls of landlords and bailies and of clans read 2026-12-09.
 
+- **S4:** The National Archives, [State papers domestic 1547–1649](https://www.nationalarchives.gov.uk/help-with-your-research/research-guides/state-papers-domestic-1547-1649/), §§5.2 and 6. Read on 2026-12-09. The reference table gives SP 59 for Border Papers and explains how to locate the file by date when the piece number is missing.
+
 ## Credits
 
 - Kinprove procedural synthesis with attributed community methods and paraphrased source descriptions — FSL-1.1-MIT (kinprove-original)
+- The National Archives reference guide — Facts and method paraphrased with source attribution (adapted)

@@ -24,7 +24,9 @@ According to the presenter, use the 1587 roll to identify the March associated w
 
 ## Trace a dated entry to its paper
 
-According to the presenter, the published Calendar of Border Papers contains letters and reports from Border wardens and officials, including complaints that name individuals [S1†]. The Bodleian guide links the two-volume calendar for 1560–1603 [S2]. Look for an entry at the relevant place and date. Record the date, sender and recipient, named people, the reported role of each and the calendar entry locator. According to the presenter, the original papers are at The National Archives, Kew [S1†]. Compare the original with the calendar when a person’s role or the distinction between an allegation and an official finding matters.
+According to the presenter, the published Calendar of Border Papers contains letters and reports from Border wardens and officials, including complaints that name individuals [S1†]. The Bodleian guide links the two-volume calendar for 1560–1603 [S2]. Look for an entry at the relevant place and date. Record the date, sender and recipient, named people, the reported role of each and the calendar entry locator. Compare the original with the calendar when a person’s role or the distinction between an allegation and an official finding matters.
+
+For a Border Papers reference to 1603, use the SP 59 series in The National Archives catalogue. Use the calendar date to look for the file when the reference omits its piece number [S4 @2026-12-09].
 
 ## Return packet
 
