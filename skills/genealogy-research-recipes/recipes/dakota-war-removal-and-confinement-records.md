@@ -11,7 +11,7 @@ handoff: ["us-tribal-enrollment-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 314}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 320}
 ---
 
 # Trace a Dakota household through post-1862 confinement and removal records

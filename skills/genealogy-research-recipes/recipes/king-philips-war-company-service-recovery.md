@@ -11,7 +11,7 @@ handoff: ["us-military-service-type-record-routing", "colonial-and-state-militar
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 316}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 322}
 ---
 
 # Trace a serviceman to a company in King Philip’s War

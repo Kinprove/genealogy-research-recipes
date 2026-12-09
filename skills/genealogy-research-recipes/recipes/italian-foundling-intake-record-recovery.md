@@ -11,7 +11,7 @@ handoff: ["italian-stato-civile-parish-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Births outside marriage and institutions", "order": 367}
+router: {"section": "Record types in any country", "group": "Births outside marriage and institutions", "order": 373}
 ---
 
 # Trace a Florence foundling from the admission register to a recognition token
