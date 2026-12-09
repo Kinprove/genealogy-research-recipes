@@ -645,6 +645,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/immigrant-congregation-origin-records.md` — Find an immigrant's hometown in the registers of U.S. congregations chosen by language community, dates and address.
 - `recipes/intercountry-adoption-record-discrepancies.md` — Compare birth and placement records, adoption papers and attributed family accounts when an intercountry adoption may have been irregular.
 - `recipes/catholic-vocation-and-clergy-records.md` — Choose the sources for a named Catholic priest, missionary or religious in Spanish-language archives and separate ordination, assignments, licences and profession.
+- `recipes/swedish-feast-day-date-conversion.md` — Resolve a Swedish church register’s feast-day date by year and calendar, including Swedish Style and divergent Easter dates.
 
 ### Burials, directories, land and probate
 
