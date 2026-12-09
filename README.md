@@ -381,6 +381,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a U.S. merchant seaman through protection papers and voyage records](skills/genealogy-research-recipes/recipes/us-merchant-seamen-record-recovery.md)
 - [Trace a U.S. military payment through Treasury accounting records](skills/genealogy-research-recipes/recipes/us-treasury-accounting-military-claims.md)
 - [Trace a U.S. Navy sailor’s assignment and death in World War I](skills/genealogy-research-recipes/recipes/world-war-one-us-navy-record-recovery.md)
+- [Trace a Highland emigrant to the colonial Cape Fear](skills/genealogy-research-recipes/recipes/cape-fear-highland-emigrant-records.md)
 - [Trace a U.S. postmaster appointment and post office location](skills/genealogy-research-recipes/recipes/us-postmaster-appointments-and-office-sites.md)
 - [Trace a Union Civil War soldier through medical records](skills/genealogy-research-recipes/recipes/union-civil-war-medical-record-recovery.md)
 - [Trace a Virginia ordinary’s operator and site](skills/genealogy-research-recipes/recipes/virginia-ordinary-license-and-site-recovery.md)
@@ -619,6 +620,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [canadian-great-war-project-cross-border-enlistment](skills/genealogy-research-recipes/recipes/canadian-great-war-project-cross-border-enlistment.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [canadian-provincial-record-routing](skills/genealogy-research-recipes/recipes/canadian-provincial-record-routing.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [canadian-war-of-1812-militia-roll-recovery](skills/genealogy-research-recipes/recipes/canadian-war-of-1812-militia-roll-recovery.md) | published guides and historic records | — | — | — | — | — |
+| [cape-fear-highland-emigrant-records](skills/genealogy-research-recipes/recipes/cape-fear-highland-emigrant-records.md) | public finding aids and historical records | — | — | — | — | — |
 | [catholic-parish-diocesan-record-recovery](skills/genealogy-research-recipes/recipes/catholic-parish-diocesan-record-recovery.md) | record catalogues and original images | — | — | request | — | required |
 | [catholic-sacramental-cross-notations](skills/genealogy-research-recipes/recipes/catholic-sacramental-cross-notations.md) | record catalogues and original images | — | — | — | — | — |
 | [catholic-vocation-and-clergy-records](skills/genealogy-research-recipes/recipes/catholic-vocation-and-clergy-records.md) | record catalogues and original images | — | — | — | — | — |

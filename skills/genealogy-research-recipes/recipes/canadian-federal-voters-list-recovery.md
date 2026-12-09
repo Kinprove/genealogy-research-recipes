@@ -11,7 +11,7 @@ handoff: ["canadian-census-interpretation", "city-directory-observation-workflow
 checked: null
 checked_basis: null
 capabilities: {"browse": ["Library and Archives Canada finding aids", "historical voters lists"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 337}
+router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 343}
 ---
 
 # Find a household in Canadian federal voters lists

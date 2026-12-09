@@ -608,6 +608,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/war-of-1812-american-prisoner-recovery.md` — Find a captured American in Admiralty registers and use dated transfer entries to follow that prisoner between depots, ships and parole locations.
 - `recipes/wpa-county-records-inventories.md` — Use a Historical Records Survey county inventory to establish which records were then observed and trace the series to its present holding office.
 - `recipes/world-war-one-us-navy-record-recovery.md` — Use World War I Navy muster rolls, vessel identifiers and casualty sources to establish a U.S. sailor’s assignment and trace a reported death.
+- `recipes/cape-fear-highland-emigrant-records.md` — Compare Scottish departure records with dated Cape Fear grants and deeds when testing a claimed Highland migration to colonial North Carolina.
 
 ### Canada, Latin America, Asia and Oceania
 
