@@ -226,6 +226,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Read a Domesday holding and test a claim of service at Hastings](skills/genealogy-research-recipes/recipes/domesday-landholder-and-hastings-claims.md)
 - [Find a family or locality in the Irish Schools’ Folklore Collection](skills/genealogy-research-recipes/recipes/irish-schools-folklore-informant-recovery.md)
 - [Trace a family across Irish and English surname forms](skills/genealogy-research-recipes/recipes/irish-surname-rendering-recovery.md)
+- [Read and reconcile pounds, shillings and pence in British records](skills/genealogy-research-recipes/recipes/predecimal-british-record-amounts.md)
 - [Find and read Scottish High Court precognitions and trial papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md)
 - [Read England and Wales censuses and the 1939 Register under each year's own rules](skills/genealogy-research-recipes/recipes/uk-census-and-1939-register-interpretation.md)
 - [Read England and Wales GRO and FreeBMD index entries as registration observations](skills/genealogy-research-recipes/recipes/england-wales-gro-index-recovery.md)
@@ -875,6 +876,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [polish-parish-and-civil-register-routing](skills/genealogy-research-recipes/recipes/polish-parish-and-civil-register-routing.md) | record catalogues and original images | — | — | — | — | — |
 | [portuguese-parish-civil-register-recovery](skills/genealogy-research-recipes/recipes/portuguese-parish-civil-register-recovery.md) | record catalogues and original images, MyHeritage district indexes | — | — | request, third-party-tool | — | required |
 | [posttidningar-issue-recovery](skills/genealogy-research-recipes/recipes/posttidningar-issue-recovery.md) | historical record catalogues and original images | — | — | — | — | — |
+| [predecimal-british-record-amounts](skills/genealogy-research-recipes/recipes/predecimal-british-record-amounts.md) | public finding aids, catalogues and historical record images | — | — | — | — | — |
 | [probate-case-document-inventory](skills/genealogy-research-recipes/recipes/probate-case-document-inventory.md) | record catalogues and original images | — | — | — | — | — |
 | [published-book-catalogue-and-full-text-discovery](skills/genealogy-research-recipes/recipes/published-book-catalogue-and-full-text-discovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [quaker-meeting-record-recovery](skills/genealogy-research-recipes/recipes/quaker-meeting-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
