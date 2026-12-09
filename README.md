@@ -220,6 +220,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Find a household locality in Irish Petty Sessions and dog licence registers](skills/genealogy-research-recipes/recipes/irish-petty-sessions-and-dog-licences.md)
 - [Find an Irish household in Famine relief and workhouse records](skills/genealogy-research-recipes/recipes/irish-famine-relief-record-recovery.md)
 - [Find and interpret an Ulster freeholder or poll-book entry](skills/genealogy-research-recipes/recipes/ulster-freeholder-poll-records.md)
+- [Find a family in Anglo-Scottish Border records](skills/genealogy-research-recipes/recipes/anglo-scottish-border-record-recovery.md)
 - [Find and read Scottish High Court precognitions and trial papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md)
 - [Read England and Wales censuses and the 1939 Register under each year's own rules](skills/genealogy-research-recipes/recipes/uk-census-and-1939-register-interpretation.md)
 - [Read England and Wales GRO and FreeBMD index entries as registration observations](skills/genealogy-research-recipes/recipes/england-wales-gro-index-recovery.md)
@@ -605,6 +606,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [ancestry-dna-match-investigation](skills/genealogy-research-recipes/recipes/ancestry-dna-match-investigation.md) | ancestrydna | — | browser extension view comparison (optional) | link, publish | contact | required |
 | [ancestry-pro-tools-tree-worklists](skills/genealogy-research-recipes/recipes/ancestry-pro-tools-tree-worklists.md) | public catalogues, documentation and historical records | — | — | export | — | required |
 | [ancestry-record-search-recovery](skills/genealogy-research-recipes/recipes/ancestry-record-search-recovery.md) | ancestry | — | — | publish, request | — | required |
+| [anglo-scottish-border-record-recovery](skills/genealogy-research-recipes/recipes/anglo-scottish-border-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [archival-image-coverage-verification](skills/genealogy-research-recipes/recipes/archival-image-coverage-verification.md) | — | — | — | request | contact | required |
 | [ark-and-dove-passenger-reconstruction](skills/genealogy-research-recipes/recipes/ark-and-dove-passenger-reconstruction.md) | public catalogues, documentation and historical records | — | — | — | — | — |
 | [arolsen-confiscated-effects-recovery](skills/genealogy-research-recipes/recipes/arolsen-confiscated-effects-recovery.md) | public finding aids and record catalogues | — | — | third-party-tool | contact | required |
