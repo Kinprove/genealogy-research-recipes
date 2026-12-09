@@ -221,6 +221,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Find an Irish household in Famine relief and workhouse records](skills/genealogy-research-recipes/recipes/irish-famine-relief-record-recovery.md)
 - [Find and interpret an Ulster freeholder or poll-book entry](skills/genealogy-research-recipes/recipes/ulster-freeholder-poll-records.md)
 - [Find a family in Anglo-Scottish Border records](skills/genealogy-research-recipes/recipes/anglo-scottish-border-record-recovery.md)
+- [Trace a British merchant seafarer through crew agreements](skills/genealogy-research-recipes/recipes/british-merchant-crew-agreement-recovery.md)
 - [Find and read Scottish High Court precognitions and trial papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md)
 - [Read England and Wales censuses and the 1939 Register under each year's own rules](skills/genealogy-research-recipes/recipes/uk-census-and-1939-register-interpretation.md)
 - [Read England and Wales GRO and FreeBMD index entries as registration observations](skills/genealogy-research-recipes/recipes/england-wales-gro-index-recovery.md)
@@ -624,6 +625,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [british-army-wwii-casualty-lists](skills/genealogy-research-recipes/recipes/british-army-wwii-casualty-lists.md) | War Office casualty-list guides and images | — | — | third-party-tool | — | required |
 | [british-colonial-slave-registers](skills/genealogy-research-recipes/recipes/british-colonial-slave-registers.md) | record catalogues and original images | — | — | — | — | — |
 | [british-india-marriage-notice-and-return-recovery](skills/genealogy-research-recipes/recipes/british-india-marriage-notice-and-return-recovery.md) | public finding aids and historical records | — | — | — | — | — |
+| [british-merchant-crew-agreement-recovery](skills/genealogy-research-recipes/recipes/british-merchant-crew-agreement-recovery.md) | public finding aids, catalogues and historical record images | — | — | — | — | — |
 | [british-raf-air-force-list-recovery](skills/genealogy-research-recipes/recipes/british-raf-air-force-list-recovery.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [buenos-aires-passenger-arrival-recovery](skills/genealogy-research-recipes/recipes/buenos-aires-passenger-arrival-recovery.md) | record catalogues and documentation | — | — | request | — | required |
 | [burial-evidence-packet](skills/genealogy-research-recipes/recipes/burial-evidence-packet.md) | record catalogues and original images | — | — | link, publish, third-party-tool, upload | contact | required |
