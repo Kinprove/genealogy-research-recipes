@@ -131,6 +131,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 
 - [Recover and read historical maps as dated, copy-specific evidence](skills/genealogy-research-recipes/recipes/historical-map-record-recovery.md)
 - [Read London Blitz bomb-census locations](skills/genealogy-research-recipes/recipes/london-blitz-bomb-census-map.md)
+- [Reconstruct households in a one-place study](skills/genealogy-research-recipes/recipes/one-place-household-reconstruction.md)
 - [Resolve a historical place name to dated, same-named candidates](skills/genealogy-research-recipes/recipes/historical-place-name-resolution.md)
 
 ### Records by country and region
@@ -872,6 +873,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [old-believer-sectarian-record-recovery](skills/genealogy-research-recipes/recipes/old-believer-sectarian-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [old-german-handwriting-comparison](skills/genealogy-research-recipes/recipes/old-german-handwriting-comparison.md) | public catalogues, documentation and historical records | — | — | third-party-tool, publish | — | required |
 | [olympic-participation-records](skills/genealogy-research-recipes/recipes/olympic-participation-records.md) | public catalogues, documentation and historical records | — | — | — | contact | required |
+| [one-place-household-reconstruction](skills/genealogy-research-recipes/recipes/one-place-household-reconstruction.md) | public documentation and historical records | — | — | — | — | — |
 | [order-of-alcantara-file-recovery](skills/genealogy-research-recipes/recipes/order-of-alcantara-file-recovery.md) | public finding aids and record catalogues | — | — | — | — | — |
 | [orthodox-clergy-record-recovery](skills/genealogy-research-recipes/recipes/orthodox-clergy-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [pennsylvania-german-fraktur-baptism-certificates](skills/genealogy-research-recipes/recipes/pennsylvania-german-fraktur-baptism-certificates.md) | record catalogues and original images | — | — | — | — | — |
