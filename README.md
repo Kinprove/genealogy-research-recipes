@@ -383,6 +383,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a U.S. Navy sailor’s assignment and death in World War I](skills/genealogy-research-recipes/recipes/world-war-one-us-navy-record-recovery.md)
 - [Trace a Highland emigrant to the colonial Cape Fear](skills/genealogy-research-recipes/recipes/cape-fear-highland-emigrant-records.md)
 - [Read Treaty of New Echota signers and Cherokee protest records](skills/genealogy-research-recipes/recipes/cherokee-new-echota-signature-and-protest-records.md)
+- [Trace a Dakota household through post-1862 confinement and removal records](skills/genealogy-research-recipes/recipes/dakota-war-removal-and-confinement-records.md)
 - [Trace a U.S. postmaster appointment and post office location](skills/genealogy-research-recipes/recipes/us-postmaster-appointments-and-office-sites.md)
 - [Trace a Union Civil War soldier through medical records](skills/genealogy-research-recipes/recipes/union-civil-war-medical-record-recovery.md)
 - [Trace a Virginia ordinary’s operator and site](skills/genealogy-research-recipes/recipes/virginia-ordinary-license-and-site-recovery.md)
@@ -647,6 +648,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [czech-historical-census-recovery](skills/genealogy-research-recipes/recipes/czech-historical-census-recovery.md) | record catalogues and original images | — | — | request | — | required |
 | [czech-newspaper-criminal-case-recovery](skills/genealogy-research-recipes/recipes/czech-newspaper-criminal-case-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [czech-parish-death-entry-reading](skills/genealogy-research-recipes/recipes/czech-parish-death-entry-reading.md) | record catalogues and original images | — | — | — | — | — |
+| [dakota-war-removal-and-confinement-records](skills/genealogy-research-recipes/recipes/dakota-war-removal-and-confinement-records.md) | public finding aids and historical records | — | — | — | — | — |
 | [danish-census-household-recovery](skills/genealogy-research-recipes/recipes/danish-census-household-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [danish-church-book-probate-recovery](skills/genealogy-research-recipes/recipes/danish-church-book-probate-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [dar-ancestor-record-interpretation-and-correction](skills/genealogy-research-recipes/recipes/dar-ancestor-record-interpretation-and-correction.md) | DAR Genealogical Research System Ancestor records, DAR Genealogical Research System Descendants index, DAR Genealogical Research System Member records, DAR Library Catalog, FamilySearch Revolutionary War rolls | — | — | upload, request | contact | required |
