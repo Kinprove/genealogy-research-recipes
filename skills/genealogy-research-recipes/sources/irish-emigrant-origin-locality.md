@@ -108,6 +108,8 @@ class gap is authored synthesis.
 
 - **S58:** National Archives of Ireland, [Religious Census 1766](https://nationalarchives.ie/help-with-research/research-guides/religious-census-1766/). Census coverage and survival guide read 2026-11-23. Used for returns with only totals and for originals, copies and abstracts in the Virtual Record Treasury of Ireland.
 
+- **S59:** National Archives of Ireland, [Religious Census 1766: A Guide to Surviving Material](https://www.nationalarchives.ie/wp-content/uploads/2019/02/ReligiousCensus_1766.pdf#page=2), p. 2. Read the description of return forms and denomination labels on 2026-12-09. The guide distinguishes named household heads, population counts that can include servants, and variation by parish. It does not impose a single set of headings.
+
 ## Credits
 
 - MyHeritage Blog, MyHeritage and National Archives of Ireland (S55–S58) — Third-party content, rights retained by the owners, with collection descriptions, terms and archival guidance summarized with attribution (adapted)
@@ -124,3 +126,4 @@ class gap is authored synthesis.
 - Denyse Allen with Peter Gilmore, Irish Presbyterians of Western Pennsylvania, 2024-07-25 re-release (S6), with the 2022-01-19 original (S5) — YouTube Standard License (source); adaptation attributed inline (adapted)
 - Kinprove original source annotations, with facts checked against the National Archives of Ireland, PRONI, Logainm, PlaceNamesNI, data.gov.ie, the Landed Estates Database, gazetteer.org.uk, nidirect, American Ancestors and the Law Society Gazette — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedural synthesis drawing on community videos cited as S1-S10 and S13 — FSL-1.1-MIT (kinprove-original)
+- Religious Census 1766 guide — Documentation facts paraphrased with source attribution (adapted)
