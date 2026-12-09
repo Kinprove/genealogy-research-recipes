@@ -426,6 +426,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Reconcile names, dates and consent in intercountry adoption records](skills/genealogy-research-recipes/recipes/intercountry-adoption-record-discrepancies.md)
 - [Recover a Catholic sacramental entry through parish, diocesan and successor holdings](skills/genealogy-research-recipes/recipes/catholic-parish-diocesan-record-recovery.md)
 - [Trace a Catholic vocation through diocesan and religious-order records](skills/genealogy-research-recipes/recipes/catholic-vocation-and-clergy-records.md)
+- [Convert feast-day dates in Swedish church registers](skills/genealogy-research-recipes/recipes/swedish-feast-day-date-conversion.md)
 
 #### Burials, directories, land and probate
 
@@ -884,6 +885,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [stockholm-historical-property-ownership](skills/genealogy-research-recipes/recipes/stockholm-historical-property-ownership.md) | public catalogues and historical record images | — | — | — | — | — |
 | [stockholm-transkribus-historical-record-search](skills/genealogy-research-recipes/recipes/stockholm-transkribus-historical-record-search.md) | catalogues and historical records | — | — | — | — | — |
 | [surname-distribution-locality-leads](skills/genealogy-research-recipes/recipes/surname-distribution-locality-leads.md) | record catalogues and original images | — | — | third-party-tool | — | required |
+| [swedish-feast-day-date-conversion](skills/genealogy-research-recipes/recipes/swedish-feast-day-date-conversion.md) | historical calendars and liturgical tables | — | — | — | — | — |
 | [swedish-high-court-case-recovery](skills/genealogy-research-recipes/recipes/swedish-high-court-case-recovery.md) | historical record catalogues and original images | — | — | — | — | — |
 | [swedish-illustrated-press-finland-views](skills/genealogy-research-recipes/recipes/swedish-illustrated-press-finland-views.md) | public catalogues, documentation and historical records | — | — | — | — | — |
 | [swedish-land-title-record-recovery](skills/genealogy-research-recipes/recipes/swedish-land-title-record-recovery.md) | historical record catalogues and original images | — | — | — | — | — |
