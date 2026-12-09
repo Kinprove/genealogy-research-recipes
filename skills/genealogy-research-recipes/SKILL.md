@@ -468,6 +468,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/domesday-landholder-and-hastings-claims.md` — Find the holding, date each Domesday valuation and distinguish a landholder from a documented participant at Hastings.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
+- `recipes/predecimal-british-record-amounts.md` — Identify the money of account in a British inventory or rate list, then use its predecimal arithmetic to resolve ambiguous amounts and reconcile totals.
 
 ### Western and Northern Europe
 
