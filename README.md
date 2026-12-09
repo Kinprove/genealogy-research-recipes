@@ -107,6 +107,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Search Stockholm’s machine-read historical manuscripts](skills/genealogy-research-recipes/recipes/stockholm-transkribus-historical-record-search.md)
 - [Trace a wartime civilian inquiry in the Vatican Information Office records](skills/genealogy-research-recipes/recipes/vatican-wartime-civilian-inquiries.md)
 - [Trace an Australian GLAM Name Index hit to its source](skills/genealogy-research-recipes/recipes/australian-glam-name-index.md)
+- [Recover a historical newspaper notice in Delpher](skills/genealogy-research-recipes/recipes/delpher-dutch-newspaper-search.md)
 
 #### Books, periodicals and manuscripts
 
@@ -684,6 +685,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [dar-ancestor-record-interpretation-and-correction](skills/genealogy-research-recipes/recipes/dar-ancestor-record-interpretation-and-correction.md) | DAR Genealogical Research System Ancestor records, DAR Genealogical Research System Descendants index, DAR Genealogical Research System Member records, DAR Library Catalog, FamilySearch Revolutionary War rolls | — | — | upload, request | contact | required |
 | [declaration-signer-descendant-records](skills/genealogy-research-recipes/recipes/declaration-signer-descendant-records.md) | public historical catalogues and original images | — | — | — | — | — |
 | [deed-content-relationship-clues](skills/genealogy-research-recipes/recipes/deed-content-relationship-clues.md) | record catalogues and original images | — | — | — | — | — |
+| [delpher-dutch-newspaper-search](skills/genealogy-research-recipes/recipes/delpher-dutch-newspaper-search.md) | public collections and documentation | — | — | — | — | — |
 | [descendancy-gap-worklist](skills/genealogy-research-recipes/recipes/descendancy-gap-worklist.md) | — | — | — | export | contact | required |
 | [dna-comparison-controls](skills/genealogy-research-recipes/recipes/dna-comparison-controls.md) | — | — | — | export, third-party-tool, upload | — | required |
 | [dna-match-outreach-staging](skills/genealogy-research-recipes/recipes/dna-match-outreach-staging.md) | — | — | — | export, publish | contact | required |
