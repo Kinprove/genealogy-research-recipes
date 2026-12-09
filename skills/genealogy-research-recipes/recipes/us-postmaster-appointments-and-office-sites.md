@@ -22,6 +22,8 @@ Find a U.S. postmaster by office and date, distinguish appointment from confirma
 
 Start with the historical post office name, which may differ from the town name. According to the presenter, begin with the RG 28 series descriptions and select the appointment register by date [S1†]. Browse M1131 for 1789–1832 and check the volume’s own arrangement, including the alphabetical ranges for volumes 6 and 7. For 1832–September 1971, browse M841 by state, county and office name. If an office was renamed, work back through successive county frames. [S2] [S3] [S4] [S6]
 
+According to the supplied excerpt of Laurie Werner Castillo’s talk, check when the locality’s post office operated [S8†]. In M1131 volumes 2–7 and M841, record establishment and discontinuance dates where the entry gives them [S2] [S4]. The M841 key uses `Dis.` for discontinued and `Reest.` for reestablished [S4]. Record each dated office event separately from the town’s settlement and incorporation dates.
+
 ## Separate appointment from confirmation
 
 Read the M841 key before expanding a code. In that key, P means presidential appointment and P&S means presidential appointment and Senate confirmation. Compare successive lines for the same office. Record the first appointment, later appointment and Senate confirmation dates in separate fields. [S4]
