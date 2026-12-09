@@ -464,6 +464,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
 - `recipes/anglo-scottish-border-record-recovery.md` — Use the roll attached to a 1587 Parliament of Scotland law and the Calendar of Border Papers to trace named people across the English and Scottish Marches.
 - `recipes/british-merchant-crew-agreement-recovery.md` — Recover a historical British merchant crew agreement by vessel and year, then use the previous ship and joining or discharge entries to chain voyages.
+- `recipes/church-of-scotland-fasti-minister-recovery.md` — Use the Fasti Ecclesiae Scoticanae to identify a Church of Scotland minister and carry family details to original records.
 
 ### Western and Northern Europe
 

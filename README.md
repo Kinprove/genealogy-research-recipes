@@ -222,6 +222,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Find and interpret an Ulster freeholder or poll-book entry](skills/genealogy-research-recipes/recipes/ulster-freeholder-poll-records.md)
 - [Find a family in Anglo-Scottish Border records](skills/genealogy-research-recipes/recipes/anglo-scottish-border-record-recovery.md)
 - [Trace a British merchant seafarer through crew agreements](skills/genealogy-research-recipes/recipes/british-merchant-crew-agreement-recovery.md)
+- [Trace a Church of Scotland minister in the Fasti](skills/genealogy-research-recipes/recipes/church-of-scotland-fasti-minister-recovery.md)
 - [Find and read Scottish High Court precognitions and trial papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md)
 - [Read England and Wales censuses and the 1939 Register under each year's own rules](skills/genealogy-research-recipes/recipes/uk-census-and-1939-register-interpretation.md)
 - [Read England and Wales GRO and FreeBMD index entries as registration observations](skills/genealogy-research-recipes/recipes/england-wales-gro-index-recovery.md)
@@ -644,6 +645,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [cherokee-new-echota-signature-and-protest-records](skills/genealogy-research-recipes/recipes/cherokee-new-echota-signature-and-protest-records.md) | public finding aids and historical records | — | — | — | — | — |
 | [child-placement-and-orphan-train-records](skills/genealogy-research-recipes/recipes/child-placement-and-orphan-train-records.md) | record catalogues and original images | — | — | request | contact | required |
 | [chinese-lineage-jiapu-records](skills/genealogy-research-recipes/recipes/chinese-lineage-jiapu-records.md) | record catalogues and original images | — | — | request | — | required |
+| [church-of-scotland-fasti-minister-recovery](skills/genealogy-research-recipes/recipes/church-of-scotland-fasti-minister-recovery.md) | public finding aids and historical records | — | — | — | — | — |
 | [city-directory-observation-workflow](skills/genealogy-research-recipes/recipes/city-directory-observation-workflow.md) | record catalogues and original images | — | — | — | — | — |
 | [civil-war-published-medical-case-recovery](skills/genealogy-research-recipes/recipes/civil-war-published-medical-case-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [cmolas-estate-inventory-recovery](skills/genealogy-research-recipes/recipes/cmolas-estate-inventory-recovery.md) | record catalogues and original images | — | — | — | — | — |
