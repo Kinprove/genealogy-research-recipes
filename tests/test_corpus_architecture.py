@@ -26,6 +26,7 @@ EAST_ROUTERS = ("galicia-bukovina-habsburg-record-routing", "bessarabia-moldova-
                 "czech-historical-census-recovery",
                 "czech-newspaper-criminal-case-recovery",
                 "czech-parish-death-entry-reading",
+                "eastern-european-historical-directory-recovery",
                 "estonian-byname-and-surname-recovery",
                 "estonian-surname-and-household-recovery",
                 "ilfov-civil-register-recovery",
