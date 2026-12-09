@@ -6898,5 +6898,11 @@
   "kind": "third-party-tool",
   "action": "Search the subject’s name in the Landesarchiv catalogue",
   "checkpoint": "A person query sends the subject’s entered name and any birth date or historical locality to Landesarchiv Baden-Württemberg."
+ },
+ {
+  "recipe": "grandma-mennonite-profile-recovery.md",
+  "kind": "third-party-tool",
+  "action": "enter the known GRanDMA number on the Guest Entry page",
+  "checkpoint": "The lookup sends the subject’s GRanDMA number to GRanDMA Online"
  }
 ]
