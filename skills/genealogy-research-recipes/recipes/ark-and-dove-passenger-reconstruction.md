@@ -27,3 +27,7 @@ Use Part One of *The Ark and the Dove Adventurers* for Lord Baltimore’s family
 ## Test the reconstructed passenger against original records
 
 Read the cited original colonial court and assembly records, then check the original county’s land, probate and church material for the identity and link in question. Use the Society’s adventurer citations and the Maryland State Archives’ *Early Settlers* entries as locators. Record exactly what the underlying document says about the voyage or arrival. A later land or probate record can establish early presence and still leave the vessel unresolved. [S2 @2026-11-18], [S3 @2026-11-18], [S4 @2026-11-18]
+
+According to the supplied WikiTree excerpt, the presenter contrasted 350 tons in a document described as a warrant with 400 tons in other descriptions [S5†]. Record each figure with its source. If tonnage is the only discrepancy when comparing descriptions of the Ark, leave the identification open and compare other voyage details.
+
+Neill’s transcription of the Privy Council order of 31 July 1633 names the Ark of Maryland and gives a burden of about 350 tons [S6]. The Maryland State Archives’ searchable text of A Briefe Relation of the Voyage Unto Maryland gives 400 tons for the narrator’s own ship, which the account distinguishes from the pinnace [S7]. Check the scanned page before using that numeral to test an identification.
