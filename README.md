@@ -385,6 +385,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Read Treaty of New Echota signers and Cherokee protest records](skills/genealogy-research-recipes/recipes/cherokee-new-echota-signature-and-protest-records.md)
 - [Trace a Dakota household through post-1862 confinement and removal records](skills/genealogy-research-recipes/recipes/dakota-war-removal-and-confinement-records.md)
 - [Trace an early Germantown household through land and signed records](skills/genealogy-research-recipes/recipes/early-germantown-record-recovery.md)
+- [Trace a serviceman to a company in King Philip’s War](skills/genealogy-research-recipes/recipes/king-philips-war-company-service-recovery.md)
 - [Trace a U.S. postmaster appointment and post office location](skills/genealogy-research-recipes/recipes/us-postmaster-appointments-and-office-sites.md)
 - [Trace a Union Civil War soldier through medical records](skills/genealogy-research-recipes/recipes/union-civil-war-medical-record-recovery.md)
 - [Trace a Virginia ordinary’s operator and site](skills/genealogy-research-recipes/recipes/virginia-ordinary-license-and-site-recovery.md)
@@ -791,6 +792,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [jewish-genealogy-conditional-hypotheses](skills/genealogy-research-recipes/recipes/jewish-genealogy-conditional-hypotheses.md) | — | — | — | — | — | — |
 | [jewishgen-search-family-reconstruction](skills/genealogy-research-recipes/recipes/jewishgen-search-family-reconstruction.md) | jewishgen, myheritage | — | — | publish | contact | required |
 | [katiha-ceded-parish-record-recovery](skills/genealogy-research-recipes/recipes/katiha-ceded-parish-record-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
+| [king-philips-war-company-service-recovery](skills/genealogy-research-recipes/recipes/king-philips-war-company-service-recovery.md) | public finding aids, catalogues and historical record images | — | — | — | — | — |
 | [kohtalona-neuvostoliitto-record-recovery](skills/genealogy-research-recipes/recipes/kohtalona-neuvostoliitto-record-recovery.md) | Kohtalona Neuvostoliitto | — | — | — | — | — |
 | [land-index-book-series-recovery](skills/genealogy-research-recipes/recipes/land-index-book-series-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [lithuanian-jewish-household-registers](skills/genealogy-research-recipes/recipes/lithuanian-jewish-household-registers.md) | public catalogues, documentation and historical records | — | — | third-party-tool | — | required |
