@@ -11,7 +11,7 @@ handoff: ["historical-newspaper-section-search"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 186}
+router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 190}
 ---
 
 # Trace a historical participant in Scottish golf or curling

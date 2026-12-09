@@ -11,7 +11,7 @@ handoff: ["historical-map-record-recovery"]
 checked: "2026-12-09"
 checked_basis: "read 2026-12-09"
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Places and maps", "order": 83}
+router: {"section": "Record websites, libraries and maps", "group": "Places and maps", "order": 87}
 ---
 
 # Read London Blitz bomb-census locations

@@ -11,7 +11,7 @@ handoff: ["city-directory-observation-workflow", "russian-imperial-service-recor
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 109}
+router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 113}
 ---
 
 # Recover a historical address or telephone directory for Eastern Europe

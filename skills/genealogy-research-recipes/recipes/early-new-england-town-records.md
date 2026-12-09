@@ -11,7 +11,7 @@ handoff: []
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 262}
+router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 266}
 ---
 
 # Read early New England town books across parent towns and decode Torrey entries

@@ -325,6 +325,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/myheritage-gaia-research-review.md` — Check the tree GAIA is using, open the records behind its findings and approve individual MyHeritage tree changes after reviewing the evidence.
 - `recipes/stockholm-transkribus-historical-record-search.md` — Search Stockholm City Archives’ transcribed manuscripts for people in church and court proceedings, then verify the original page and bound misses by volume.
 - `recipes/vatican-wartime-civilian-inquiries.md` — Use Vatican Information Office index cards and correspondence to trace inquiries about civilians separated during the Second World War.
+- `recipes/australian-glam-name-index.md` — Find name-bearing Australian archive or library datasets in the GLAM Name Index and establish which original collection a hit represents.
 
 ### Books, periodicals and manuscripts
 

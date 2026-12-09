@@ -106,6 +106,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Search historical newspapers with Elephind](skills/genealogy-research-recipes/recipes/elephind-historical-newspaper-search.md)
 - [Search Stockholm’s machine-read historical manuscripts](skills/genealogy-research-recipes/recipes/stockholm-transkribus-historical-record-search.md)
 - [Trace a wartime civilian inquiry in the Vatican Information Office records](skills/genealogy-research-recipes/recipes/vatican-wartime-civilian-inquiries.md)
+- [Trace an Australian GLAM Name Index hit to its source](skills/genealogy-research-recipes/recipes/australian-glam-name-index.md)
 
 #### Books, periodicals and manuscripts
 
@@ -624,6 +625,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [arolsen-confiscated-effects-recovery](skills/genealogy-research-recipes/recipes/arolsen-confiscated-effects-recovery.md) | public finding aids and record catalogues | — | — | third-party-tool | contact | required |
 | [australia-nz-record-routing](skills/genealogy-research-recipes/recipes/australia-nz-record-routing.md) | record catalogues and original images, MyHeritage Australian vital and passenger indexes, NAA RecordSearch and research guides | — | — | third-party-tool, request | — | required |
 | [australian-first-world-war-embarkation-recovery](skills/genealogy-research-recipes/recipes/australian-first-world-war-embarkation-recovery.md) | record catalogues and documentation | — | — | — | — | — |
+| [australian-glam-name-index](skills/genealogy-research-recipes/recipes/australian-glam-name-index.md) | public finding aids and historical records | — | — | — | — | — |
 | [australian-wartime-internment-record-recovery](skills/genealogy-research-recipes/recipes/australian-wartime-internment-record-recovery.md) | record catalogues and documentation | — | — | request | — | required |
 | [austrian-confessional-register-routing](skills/genealogy-research-recipes/recipes/austrian-confessional-register-routing.md) | record catalogues and original images, MyHeritage Opava and Vienna indexes | — | — | request, third-party-tool | — | required |
 | [baden-wuerttemberg-denazification-file-recovery](skills/genealogy-research-recipes/recipes/baden-wuerttemberg-denazification-file-recovery.md) | public finding aids, catalogues and historical record images | — | — | third-party-tool | — | required |

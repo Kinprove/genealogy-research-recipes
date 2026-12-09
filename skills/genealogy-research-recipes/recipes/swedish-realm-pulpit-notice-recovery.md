@@ -11,7 +11,7 @@ handoff: ["historical-newspaper-section-search", "posttidningar-issue-recovery",
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 255}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 259}
 ---
 
 # Trace a Swedish-realm pulpit notice from order to parish
