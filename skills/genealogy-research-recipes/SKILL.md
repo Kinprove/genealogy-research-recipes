@@ -609,6 +609,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wpa-county-records-inventories.md` — Use a Historical Records Survey county inventory to establish which records were then observed and trace the series to its present holding office.
 - `recipes/world-war-one-us-navy-record-recovery.md` — Use World War I Navy muster rolls, vessel identifiers and casualty sources to establish a U.S. sailor’s assignment and trace a reported death.
 - `recipes/cape-fear-highland-emigrant-records.md` — Compare Scottish departure records with dated Cape Fear grants and deeds when testing a claimed Highland migration to colonial North Carolina.
+- `recipes/cherokee-new-echota-signature-and-protest-records.md` — Use the Treaty of New Echota, the Cherokee delegation’s protest and signed petitions to distinguish signatures, council authority and opposition.
 
 ### Canada, Latin America, Asia and Oceania
 
