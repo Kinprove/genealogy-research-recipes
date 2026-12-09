@@ -6880,5 +6880,11 @@
   "kind": "request",
   "action": "request it from the issuing county clerk",
   "checkpoint": "A Texas marriage-copy request sends the spouses’ names and marriage locator to the issuing county clerk"
+ },
+ {
+  "recipe": "masonic-lodge-membership-recovery.md",
+  "kind": "contact",
+  "action": "ask the lodge about the membership entry",
+  "checkpoint": "The requester’s name and reply details"
  }
 ]
