@@ -612,6 +612,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/cherokee-new-echota-signature-and-protest-records.md` — Use the Treaty of New Echota, the Cherokee delegation’s protest and signed petitions to distinguish signatures, council authority and opposition.
 - `recipes/dakota-war-removal-and-confinement-records.md` — Follow Dakota family members through the Fort Snelling camp census, Davenport pardon list and later band or agency records.
 - `recipes/early-germantown-record-recovery.md` — Test an early Germantown household claim with Pastorius’s land book and the separately recorded signatures on the 1688 protest.
+- `recipes/king-philips-war-company-service-recovery.md` — Take a King Philip’s War roster hit to the underlying dated company evidence before identifying the soldier or relying on a later grant list.
 
 ### Canada, Latin America, Asia and Oceania
 
