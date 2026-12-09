@@ -560,6 +560,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-federal-civilian-personnel-record-recovery.md` — Use the Official Register to identify a federal civilian employer and route an Official Personnel Folder or service record card.
 - `recipes/colonial-new-england-funeral-evidence.md` — Distinguish named funeral roles, mourning gifts and printed memorials when recovering a colonial New England death.
 - `recipes/colonial-south-carolina-palatine-arrivals.md` — Reconstruct a colonial South Carolina Palatine voyage from Council journals, bounty papers and shipping or indenture notices.
+- `recipes/malaga-island-household-and-eviction-records.md` — Use Maine relief accounts, surname evidence and contemporary eviction reporting to reconstruct and follow households from Malaga Island.
 
 ### United States: military, land, courts and law
 
