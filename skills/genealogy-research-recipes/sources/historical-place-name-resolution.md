@@ -217,6 +217,28 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 - **S179:** Institute for the Languages of Finland, [Paikannimikokoelmat](https://kotus.fi/nimistonhuolto/nimiaineistot/paikannimikokoelmat/). Page read 2026-11-23. The institute explains how a name card records the kind of place, its map reference and location details. Its Keijumäki example shows how a card uses other local features to locate the named place.
 - **S180:** Institute for the Languages of Finland, [Nimiarkiston paikannimikokoelma digitoidaan](https://kotus.fi/nimiarkiston-paikannimikokoelma-digitoidaan/), 2015-04-09. Page read 2026-11-23. The digitization announcement lists the collection year among the metadata and distinguishes it from the card’s location description and associated oral testimony.
 
+- **S181:** WikiTree, [WikiTree Saturday Roundup (Jan 21)](https://www.youtube.com/watch?v=5Zxhd5DFy1Q). Community video, supplied transcript excerpt read 2026-12-07. The speakers compare an ambiguous cemetery reference in a parent's biography with the fuller York wording on a child's profile. The watch page and the underlying death and burial records were not reviewed.
+
+- **S182:** WikiTree, [WikiTree #SaturdayRoundup (7 Feb 2026)](https://www.youtube.com/watch?v=mnqrIqqGhE0). Community video, supplied transcript excerpt read 2026-12-07. The speakers check ancestor profiles when distinguishing an origin from a similar-sounding county. The watch page, the family events and the identity of the father referred to in the biography were not independently checked.
+
+- **S183:** Stephen Ullrich, [How to Use and Benefit from WikiTree](https://www.rootsusers.org/downloads/20250412-SteveUllrich-HowToUseAndBenefitFromWikiTree.pdf#page=14), April 2025. Profile slides 14 and 18 read 2026-12-07. These show family links and the placement of sources in the presentation's example.
+
+- **S184:** City of York Council, [York World Heritage City](https://www.york.gov.uk/archaeology-1/york-world-heritage-city). The historic urban centre description read 2026-12-07 identifies York as a city in northern England.
+
+- **S185:** York Region, [180 Years of Council Inaugural Meetings](https://www.york.ca/media/127011/download?attachment=#page=3). The Home District section read 2026-12-07 identifies York County as a county of Upper Canada and later a political unit within the Home District.
+
+- **S186:** Historic Counties Trust, [Historic county profiles](https://historiccountiestrust.co.uk/countyprofiles). The Lanarkshire and Lancashire entries read 2026-12-07 place the counties in Scotland and England, respectively.
+
+- **S187:** WikiTree, [2025 WikiTree Challenge 10 feat George Morgan @legacyfamilytree](https://www.youtube.com/watch?v=J2Ea6XxZFRY). Community video, supplied transcript excerpt read 2026-12-07. The speaker suggests looking on and around Montréal Island for the census locality. The watch page and the underlying census return were not reviewed.
+
+- **S188:** Library and Archives Canada, [Québec districts and sub-districts, 1891 census](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/dominion-canada/1891/districts/quebec.html). The Hochelaga district and sub-district table read 2026-12-07 lists district 154 and sub-district G (Hochelaga Ward). The table supplies district and microfilm routing.
+
+- **S189:** McGill Library, [Atlas of the City and Island of Montreal – 1879](https://libraryguides.mcgill.ca/maps/hopkins). The atlas title and coverage description read 2026-12-07 identify Hopkins's atlas as covering Montréal and its island, including the counties of Jacques Cartier and Hochelaga. This is a map lead for the search area.
+
+- **S190:** WikiTree, [WikiTree #SaturdayRoundup (17 Oct 2026)](https://www.youtube.com/watch?v=mzqnyjFkW68). Community video, supplied transcript excerpt read 2026-12-07. The speakers distinguish Canada from the larger Nouvelle-France in a seventeenth-century profile label. The watch page and the underlying record were not reviewed.
+
+- **S191:** Canadian Museum of History, [Governance and Sites of Power](https://www.historymuseum.ca/virtual-museum-of-new-france/colonies-and-empires/governance-and-sites-of-power/), *Virtual Museum of New France*. The monopoly-company and royal-colony sections read 2026-12-07 identify Canada with the St. Lawrence Valley in 1627 and describe the Crown's takeover of administration in 1663.
+
 ## Credits
 
 - Family Tree Magazine and MyHeritage Blog articles cited as S116, S121, S123 and S125 — Copyright of their authors and publishers where claimed, research advice paraphrased with attribution (adapted)
@@ -259,3 +281,6 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 - C. A. Gottlund’s Bellman translation, cited as S178 — Public-domain text, translator’s note paraphrased (adapted)
 - Directories, catalogues and institutional guidance, cited as S141, S142, S144, S150, S153, S154, S155, S156, S158, S160, S161, S163, S165, S167, S171, S176 — Rights retained by the respective rights holders where claimed, locator details and methods paraphrased (adapted)
 - Institute for the Languages of Finland, cited as S179 and S180 — Rights retained by the institute where claimed, card and collection details paraphrased (adapted)
+- WikiTree presentations cited as S181, S182, S187 and S190 — Rights retained by the creators where claimed, locality examples and research leads paraphrased with attribution (adapted)
+- Stephen Ullrich, City of York Council, York Region and Historic Counties Trust, cited as S183–S186 — Rights retained by the respective rights holders where claimed, profile documentation and historical geography paraphrased (adapted)
+- Library and Archives Canada, McGill Library and Canadian Museum of History, cited as S188, S189 and S191 — Rights retained by the respective rights holders where claimed, census geography, map coverage and colonial history paraphrased (adapted)
