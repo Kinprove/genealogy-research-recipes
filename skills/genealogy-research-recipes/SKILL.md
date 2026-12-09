@@ -638,6 +638,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/british-india-marriage-notice-and-return-recovery.md` — Use FIBIS marriage extracts to identify the cited newspaper and test for a separate India Office registration record.
 - `recipes/canadian-federal-voters-list-recovery.md` — Use election-year ridings and polling-station lists to recover Canadian voter entries and interpret missing returns.
 - `recipes/canadian-war-of-1812-militia-roll-recovery.md` — Route a War of 1812 Canadian militia lead to the series and unindexed microfilm reel for the correct province and unit.
+- `recipes/united-church-canada-congregation-records.md` — Route a predecessor congregation by affiliation, place and date, and use The Christian Guardian when a register search leaves a gap.
 
 ## Recipes: Record types in any country
 
