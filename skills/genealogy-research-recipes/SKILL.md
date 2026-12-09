@@ -467,6 +467,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/church-of-scotland-fasti-minister-recovery.md` — Use the Fasti Ecclesiae Scoticanae to identify a Church of Scotland minister and carry family details to original records.
 - `recipes/domesday-landholder-and-hastings-claims.md` — Find the holding, date each Domesday valuation and distinguish a landholder from a documented participant at Hastings.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
+- `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
 
 ### Western and Northern Europe
 
