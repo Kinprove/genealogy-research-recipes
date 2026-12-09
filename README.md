@@ -446,6 +446,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Recover an asylum or state-hospital patient through custodians, courts and newspapers](skills/genealogy-research-recipes/recipes/institutional-patient-record-recovery.md)
 - [Recover records of a birth outside marriage](skills/genealogy-research-recipes/recipes/illegitimacy-record-recovery.md)
 - [Trace a child through institutional care and placement](skills/genealogy-research-recipes/recipes/child-placement-and-orphan-train-records.md)
+- [Trace a Florence foundling from the admission register to a recognition token](skills/genealogy-research-recipes/recipes/italian-foundling-intake-record-recovery.md)
 
 #### Family papers, photographs and oral history
 
@@ -761,6 +762,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [irish-probate-and-deed-recovery](skills/genealogy-research-recipes/recipes/irish-probate-and-deed-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [israel-immigration-list-research](skills/genealogy-research-recipes/recipes/israel-immigration-list-research.md) | MyHeritage collection search and list scans, IGRA database descriptions and The National Archives catalogue | — | — | — | — | required |
 | [italian-emigrant-proxy-marriage-recovery](skills/genealogy-research-recipes/recipes/italian-emigrant-proxy-marriage-recovery.md) | historical record catalogues and images | — | — | — | — | — |
+| [italian-foundling-intake-record-recovery](skills/genealogy-research-recipes/recipes/italian-foundling-intake-record-recovery.md) | public finding aids and historical records | — | — | — | — | — |
 | [italian-historical-cadastre-recovery](skills/genealogy-research-recipes/recipes/italian-historical-cadastre-recovery.md) | historical record catalogues and images | — | — | — | — | — |
 | [italian-military-internee-record-recovery](skills/genealogy-research-recipes/recipes/italian-military-internee-record-recovery.md) | historical record catalogues and images | — | — | request | — | required |
 | [italian-second-world-war-captivity-records](skills/genealogy-research-recipes/recipes/italian-second-world-war-captivity-records.md) | record catalogues and original images | — | — | third-party-tool | — | required |
