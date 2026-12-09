@@ -16,6 +16,14 @@
 
 - **S8:** [FamilySearch, Reclaiming the Past: Analyzing Southern Claims Commission Files for Genealogical Research](https://cms-z-assets.familysearch.org/ba/17/8f8821ed46fa215d8f4c7e55543f/reclaiming-the-past-analyzing-southern-claims-commission-files-for-genealogical-research.pdf). Reviewed 2026-11-22, pdf, access read. Read the reproduced form on the Hearing slide on 2026-11-22. For David Wallace Nelson’s claim 3789, the printed heading names Washington, D.C. The completed certification puts the 8 March 1878 hearing in Mobile, Alabama, before Special Commissioner James Gillette.
 
+- **S9:** [North Carolina Genealogy Research Guide](https://familytreemagazine.com/us/north-carolina-genealogy-research-guide/), updated 2026-11-20. Reviewed 2026-12-08, web-page, access read. Read the state history section on 2026-12-08. Family Tree Magazine points readers researching slavery in North Carolina to Southern Claims Commission records and mentions FamilySearch without identifying which Commission records it holds for that state.
+
+- **S10:** [U.S. National Archives, Black Family Research: Records of Post-Civil War Federal Agencies at the National Archives](https://www.archives.gov/files/publications/ref-info-papers/rip108.pdf). Reviewed 2026-12-08, pdf, access read. Read the Southern Claims Commission search guidance on 2026-12-08. The Archives recommends checking claims from the ancestor’s county for testimony by formerly enslaved people and using the M87 geographical list to locate claimants by county.
+
+- **S11:** [U.S. National Archives, Records of the Commissioners of Claims (Southern Claims Commission), 1871–1880 (M87)](https://www.archives.gov/files/dc-metro/washington/m87.pdf), published 1972. Reviewed 2026-12-08, pdf, access read. Read the description and roll list on 2026-12-08. Roll 13 lists claimants by state and county. Roll 14 contains the consolidated index and records the disposition of each claim. The guide locates individual case files in separate record series.
+
+- **S12:** [St. Louis County Library, Southern Claims Commission Records](https://www.slcl.org/research-learn/genealogy/north-american-genealogy/african-american/southern-claims-commission-records). Reviewed 2026-12-08, web-page, access read. Read the geographical list and microfilm sections on 2026-12-08. The library links to a North Carolina county list and to a FamilySearch catalog entry for M87. The FamilySearch entry did not load during the 2026-12-02 check. The 2026-12-08 review confirmed the library links. Online image access and FamilySearch case-file coverage for North Carolina remain unverified.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
