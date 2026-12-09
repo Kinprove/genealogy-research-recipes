@@ -439,6 +439,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Recover land instruments through indexes, book series and entry files](skills/genealogy-research-recipes/recipes/land-index-book-series-recovery.md)
 - [Recover a livestock mark or brand registration](skills/genealogy-research-recipes/recipes/marks-and-brands-record-recovery.md)
 - [Recover a South African death notice inside an estate file](skills/genealogy-research-recipes/recipes/south-african-death-notices-and-estate-files.md)
+- [Trace historical Freemasonry membership to the lodge](skills/genealogy-research-recipes/recipes/masonic-lodge-membership-recovery.md)
 - [Survey a cemetery and produce a relocatable transcription](skills/genealogy-research-recipes/recipes/cemetery-survey-and-transcription.md)
 
 #### Births outside marriage and institutions
@@ -782,6 +783,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [manuscript-collection-recovery](skills/genealogy-research-recipes/recipes/manuscript-collection-recovery.md) | record catalogues and original images, public auction catalogues and company histories | — | — | — | contact | required |
 | [marks-and-brands-record-recovery](skills/genealogy-research-recipes/recipes/marks-and-brands-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [maryland-revolutionary-war-record-recovery](skills/genealogy-research-recipes/recipes/maryland-revolutionary-war-record-recovery.md) | public catalogues and historical records | — | — | — | — | — |
+| [masonic-lodge-membership-recovery](skills/genealogy-research-recipes/recipes/masonic-lodge-membership-recovery.md) | public Masonic finding aids and historical records | — | — | — | contact | required |
 | [massachusetts-witchcraft-trial-evidence](skills/genealogy-research-recipes/recipes/massachusetts-witchcraft-trial-evidence.md) | record catalogues and original images | — | — | — | — | — |
 | [mayflower-and-great-migration-genealogies](skills/genealogy-research-recipes/recipes/mayflower-and-great-migration-genealogies.md) | public catalogues, documentation and historical records | — | — | — | — | — |
 | [mecklenburg-declaration-source-recovery](skills/genealogy-research-recipes/recipes/mecklenburg-declaration-source-recovery.md) | public catalogues and historical records | — | — | — | — | — |
