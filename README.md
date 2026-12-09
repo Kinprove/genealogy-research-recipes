@@ -340,6 +340,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Recover a colonial New England funeral from accounts and objects](skills/genealogy-research-recipes/recipes/colonial-new-england-funeral-evidence.md)
 - [Recover a Palatine arrival in colonial South Carolina](skills/genealogy-research-recipes/recipes/colonial-south-carolina-palatine-arrivals.md)
 - [Trace a Malaga Island household through relief and eviction records](skills/genealogy-research-recipes/recipes/malaga-island-household-and-eviction-records.md)
+- [Recover a New Hampshire vital event across state, town and church records](skills/genealogy-research-recipes/recipes/new-hampshire-vital-record-access-and-substitutes.md)
 - [Trace an African American ancestor across the 1870 boundary](skills/genealogy-research-recipes/recipes/us-freedpeople-record-recovery.md)
 - [Trace descent from a Declaration of Independence signer](skills/genealogy-research-recipes/recipes/declaration-signer-descendant-records.md)
 
@@ -837,6 +838,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [myheritage-tree-event-and-place-audit](skills/genealogy-research-recipes/recipes/myheritage-tree-event-and-place-audit.md) | MyHeritage family site and documentation | — | — | — | — | — |
 | [mylio-historical-photo-date-and-worklist](skills/genealogy-research-recipes/recipes/mylio-historical-photo-date-and-worklist.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [nazi-era-ancestry-proof-records](skills/genealogy-research-recipes/recipes/nazi-era-ancestry-proof-records.md) | record catalogues and original images | — | — | request | — | required |
+| [new-hampshire-vital-record-access-and-substitutes](skills/genealogy-research-recipes/recipes/new-hampshire-vital-record-access-and-substitutes.md) | record catalogues and original images | — | — | — | — | — |
 | [new-jersey-marriage-index-recovery](skills/genealogy-research-recipes/recipes/new-jersey-marriage-index-recovery.md) | public finding aids and record catalogues | — | — | third-party-tool, request | — | required |
 | [new-york-city-vital-certificate-extraction](skills/genealogy-research-recipes/recipes/new-york-city-vital-certificate-extraction.md) | public catalogues, documentation and historical records | — | — | third-party-tool | — | required |
 | [newspaper-finder-title-coverage](skills/genealogy-research-recipes/recipes/newspaper-finder-title-coverage.md) | record catalogues and original images | — | — | — | — | — |
