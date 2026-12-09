@@ -6874,5 +6874,11 @@
   "kind": "request",
   "action": "For EAA, ERA, ERAF, LVMA or VAMA references, order copies in VAU",
   "checkpoint": "A request may disclose a living person's identity through the archival reference"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "request",
+  "action": "request it from the issuing county clerk",
+  "checkpoint": "A Texas marriage-copy request sends the spouses’ names and marriage locator to the issuing county clerk"
  }
 ]
