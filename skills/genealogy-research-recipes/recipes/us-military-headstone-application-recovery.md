@@ -18,6 +18,10 @@ router: {"section": "Records by country and region", "group": "United States: mi
 
 Keep the marker, the application and the military service record as separate sources.
 
+## Read the marker
+
+According to the supplied roundup excerpt, a bugler-like emblem on a U.S. military headstone can be mistaken for evidence of musician duty [S11†]. Compare the carving with the Angel Moroni design numbered 11 in the VA’s Emblems of Belief chart [S12]. If it matches, record the design as an emblem of belief. Use the military service record to establish any musician duty.
+
 ## Choose the application series
 
 According to the presenter, use a government-style military marker as a clue to a headstone application [S1†]. Record the deceased’s name, death date and cemetery before choosing the application series. Keep the inferred application date open until the paperwork supplies it [S2] [S3].
@@ -33,6 +37,8 @@ According to the presenter, compare the death date and the service branch, unit 
 When the birth year is overwritten, transcribe the original and revised entries separately. Compare both with the death certificate and the birth date or age recorded at enlistment. Use the service record and any annotation on the application to test whether the revised year came from the enlistment entry [S4] [S2]. Harner reports ruling out a revised year with records that placed the veteran alive before it [S4].
 
 Identify who supplied the birth date on the headstone application and on the death certificate. When the same person supplied the same date on both, count the agreement as one informant’s account [S4].
+
+When an enlistment age is disputed, compare the marker’s birth year with the enlistment entry even if the application shows no alteration. According to the supplied livecast excerpt, the presenter reported a military marker bearing the 1924 birth year used at enlistment, while a later profile gave 1925 [S10†]. Where a headstone application survives, compare its birth year with the enlistment entry [S2] [S3]. If the years agree, treat the agreement as a clue to how the inscription was made. Verify the birth year with independent birth evidence.
 
 ## Distinguish the grave from a memorial
 

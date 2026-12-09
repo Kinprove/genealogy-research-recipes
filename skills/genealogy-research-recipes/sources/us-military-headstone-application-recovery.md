@@ -10,8 +10,14 @@
 - **S8:** National Archives, [Genealogical and Biographical Research, Part 4](https://www.archives.gov/publications/microfilm-catalogs/biographical/part-04.html). Reviewed catalogue, access read. M918 description read 2026-11-22. Gives the register’s scope, arrangement by camp or other place of death, and burial-list fields including unit, death date and grave location.
 - **S9:** National Cemetery Administration, [Point Lookout Confederate Cemetery](https://www.cem.va.gov/cems/lots/point_lookout.asp). Reviewed web-page, access read. History read 2026-11-22. Documents the transfer of remains from two cemeteries near the prison camp to a common grave at a different site.
 
+- **S10:** WikiTree, [Saturday LiveCast](https://www.youtube.com/watch?v=LKto7atwBNI), publication dated 2022-11-13 in the supplied metadata. Reviewed video, access refused. Supplied transcript excerpts reviewed 2026-12-05. The video could not be opened. The presenter says the year on the military marker agreed with the enlistment year and differed from the year on the WikiTree profile.
+- **S11:** WikiTree, [WikiTree #SaturdayRoundup (22 Aug 2026) #Cemeteries](https://www.youtube.com/watch?v=tQqG5CkM5fU), publication dated 2026-08-22 in the supplied metadata. Reviewed video, access refused. Supplied transcript excerpt reviewed 2026-12-05. The video could not be opened. The presenter warns that a religious emblem resembling a bugler can be mistaken for evidence of duty as a military musician. The excerpt does not name the design.
+- **S12:** National Cemetery Administration, [Emblems of Belief](https://www.cem.va.gov/hmm/emblems.asp). Reviewed web-page, access read. Emblem chart read 2026-12-09. The chart identifies the Angel Moroni design as emblem 11 for government headstones and markers and links to the corresponding illustration.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and institutional sources S1 through S3 — Facts and methods paraphrased with attribution (adapted)
 - Community and institutional sources S4 through S9 — Facts and methods paraphrased with attribution (adapted)
+- WikiTree videos cited as S10 and S11 — Paraphrased observations from supplied excerpts with attribution, rights retained by their holders (adapted)
+- National Cemetery Administration chart cited as S12 — Identification paraphrased with attribution (adapted)
