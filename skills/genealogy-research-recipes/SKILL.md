@@ -563,6 +563,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/malaga-island-household-and-eviction-records.md` — Use Maine relief accounts, surname evidence and contemporary eviction reporting to reconstruct and follow households from Malaga Island.
 - `recipes/new-hampshire-vital-record-access-and-substitutes.md` — Check New Hampshire’s disclosure window by event type and recover alternate evidence from town reports or church books.
 - `recipes/roanoke-1587-colonist-evidence.md` — Identify a 1587 Roanoke participant using the voyage roster and evaluate what John White’s return account establishes about the colonists’ destination.
+- `recipes/virginia-1624-1625-muster-household-reconstruction.md` — Read the 1624–1625 Virginia muster by household and ship to distinguish contemporaneous residence, arrival and affiliation from descent.
 
 ### United States: military, land, courts and law
 

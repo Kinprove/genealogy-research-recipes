@@ -342,6 +342,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a Malaga Island household through relief and eviction records](skills/genealogy-research-recipes/recipes/malaga-island-household-and-eviction-records.md)
 - [Recover a New Hampshire vital event across state, town and church records](skills/genealogy-research-recipes/recipes/new-hampshire-vital-record-access-and-substitutes.md)
 - [Test a Roanoke colonist lead against the 1587 roster and John White’s return](skills/genealogy-research-recipes/recipes/roanoke-1587-colonist-evidence.md)
+- [Reconstruct early Virginia households from the 1624–1625 muster](skills/genealogy-research-recipes/recipes/virginia-1624-1625-muster-household-reconstruction.md)
 - [Trace an African American ancestor across the 1870 boundary](skills/genealogy-research-recipes/recipes/us-freedpeople-record-recovery.md)
 - [Trace descent from a Declaration of Independence signer](skills/genealogy-research-recipes/recipes/declaration-signer-descendant-records.md)
 
@@ -966,6 +967,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [vaud-foundling-baptism-and-naming-records](skills/genealogy-research-recipes/recipes/vaud-foundling-baptism-and-naming-records.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [vienna-jewish-emigration-questionnaires](skills/genealogy-research-recipes/recipes/vienna-jewish-emigration-questionnaires.md) | public catalogues and historical records | — | — | third-party-tool | — | required |
 | [vietnamese-gia-pha-recovery](skills/genealogy-research-recipes/recipes/vietnamese-gia-pha-recovery.md) | public catalogues and historical records | — | — | — | contact | required |
+| [virginia-1624-1625-muster-household-reconstruction](skills/genealogy-research-recipes/recipes/virginia-1624-1625-muster-household-reconstruction.md) | public finding aids and historical records | — | — | — | — | — |
 | [virginia-ordinary-license-and-site-recovery](skills/genealogy-research-recipes/recipes/virginia-ordinary-license-and-site-recovery.md) | public catalogues and historical records | — | — | — | — | — |
 | [virginia-revolutionary-public-service-claims](skills/genealogy-research-recipes/recipes/virginia-revolutionary-public-service-claims.md) | record catalogues and original images | — | — | — | contact | required |
 | [war-of-1812-american-prisoner-recovery](skills/genealogy-research-recipes/recipes/war-of-1812-american-prisoner-recovery.md) | public catalogues and historical records | — | — | — | — | — |
