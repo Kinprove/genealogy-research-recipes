@@ -20,6 +20,10 @@ router: {"section": "Records by country and region", "group": "United States: mi
 
 Establish border duty, duty at Veracruz and service inside Mexico as separate hypotheses. The presentation (only transcript excerpts read) points to the two-part archival guide [S1]. Use Part 1 of the National Archives *Prologue* guide for the operations and Part 2 for archival entries. In a state archive search, combine the unit or state with *Mexican Border* or *Punitive Expedition* and restrict the date to the relevant early twentieth-century service window so results for the 1846–1848 war stay separate. For images and context, start with the Library of Congress exhibition’s Pershing Expedition section. [S2], [S3], [S4]
 
+Treat a World War I draft card’s prior-service answer as a lead to an earlier military episode. In the reported example (based on the available excerpt), that answer led to the 1916 expedition [S7†]. On Card A, copy rank, branch, years and nation or state as written [S8]. Use the return packet below to distinguish a source that places the person from one that places only the unit before recording earlier service.
+
+When a family story links Mexican border service to Roosevelt’s Rough Riders, use documented birth evidence to calculate the person’s age on July 1, 1898. The National Park Service places the Rough Riders’ charge up Kettle Hill on that date [S6]. In the presenter’s example (based on the available excerpt), the person was about two years old [S5†]. Rule out participation in the charge if the person was a small child at the time and keep the separate Mexican border service lead open.
+
 ## Work from medal or badge to recipient
 
 Read the award name and branch inscription before using it to classify service. Distinguish the Navy and Marine Corps inscriptions on the Mexican Service Badge and check that award’s qualifying operation, including possible service in the 1911 maneuvers or at Veracruz. Treat the Mexican Border Service Medal as a lead to qualifying border service and verify the recipient’s actual station before placing them in Mexico. [S2], [S3]
