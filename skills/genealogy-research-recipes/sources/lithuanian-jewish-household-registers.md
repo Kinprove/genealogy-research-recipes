@@ -16,7 +16,12 @@
 
 - **S8:** [LitvakSIG, Revision Lists and Other Census Lists](https://www.litvaksig.org/information-and-tools/archives-and-repositories/revision-lists-and-other-census-lists). Reviewed 2026-11-22, web-page, access read. Read 2026-11-22. The data provider identifies 1858 as the final imperial revision, describes later family lists and explains that official registration and physical residence could differ.
 
+- **S9:** [JewishGen, Vilnius Household Registers](https://www.jewishgen.org/databases/Lithuania/VilniusHouseholdRegisters.html). Reviewed 2026-12-09, catalogue, access read. Read 2026-12-09. The introduction and search notes identify the same LitvakSIG Vilnius Household Registers index in JewishGen and the All-Lithuania Database. The field list gives previous residence in the comment and the notes date the revised form to about February 1931.
+
+- **S10:** [Russ Maurer, Vilnius Household Registers](https://www.litvaksig.org/images/custom/2020springpage25maurer.rlm.pdf#page=1), published Spring 2020. Reviewed 2026-12-09, pdf, access read. Read the form and re-registration passages 2026-12-09. The project account in Avotaynu describes the original columns, the fields omitted from the 1931 form and renewed registration under a married surname.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- JewishGen catalogue cited as S9 and Russ Maurer’s project account cited as S10 — Index and form details paraphrased with attribution (adapted)
