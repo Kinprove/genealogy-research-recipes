@@ -4,7 +4,7 @@
 - **S2:** [State Regional Archives in Prague, Kde domov můj](https://soapraha.gov.cz/vystavagenealogie/04_kdedomovmuj/). Read 2026-11-22. Used for the split between state district archives and the National Archives, earlier survival gaps and home-municipality records.
 - **S3:** [Czech National Archives, Request copies of census returns](https://www.nacr.cz/verejnost/badatelna/formulare/ze-scitacich-operatu-na-uzemi-byvaleho-ceskoslovenska). Read 2026-11-22. Used for the 1930 custodian, digital reading-room alternative and copy request procedure.
 - **S4:** [Czech Statistical Office, Historie sčítání lidu na území České republiky I.](https://csu.gov.cz/historie_scitani_lidu_na_uzemi_ceske_republiky_i_). Read 2026-11-22. Used for the changes in census schedules and the distinction between language of everyday use and the 1921 nationality question.
-- **S5:** [Czech Statistical Office, Obsah sčítání lidu - 1921](https://csu.gov.cz/obsah-scitani-lidu-1921). Read 2026-11-22. Used for the 1921 form questions, including home affiliation, and the absence of earlier livestock questions.
+- **S5:** [Czech Statistical Office, Obsah sčítání lidu - 1921](https://csu.gov.cz/obsah-scitani-lidu-1921). Read 2026-11-22. Used for the 1921 form questions, including home affiliation, and the absence of earlier livestock questions. Form items 7, 8, 12 and 14 rechecked 2026-12-09 for date and place of birth, religious affiliation and occupation.
 - **S6:** [Moravian Land Archives in Brno, Sčítací operáty](https://www.mza.cz/scitacioperaty/). Read 2026-11-22. Used for the named portal, archive districts and surviving 1857–1921 schedules held by MZA.
 - **S7:** [Land Archives in Opava, Digitální badatelna contents](https://www.archives.cz/web/digitalni_badatelna/informace/). Read 2026-11-22. Used for the north Moravian and Silesian schedule route and historical districts. The archive's description was inspected.
 - **S8:** [State Regional Archives in Třeboň, DigiArchiv](https://digi.ceskearchivy.cz/DA?lang=cs). Read 2026-11-22. Used for the public catalogue entry point. Read with the community article’s example and the archive's schedule listings.
@@ -15,6 +15,9 @@
 - **S13:** State Regional Archives in Hradec Králové, [Jak nalézt sčítací operát?](https://soahradec.gov.cz/napoveda-archivu-online/jak-nalezt-scitaci-operat/). Census search and date guidance read 2026-11-22. Used for the regional catalogue’s separate census search and its dated returns.
 - **S14:** Czech Statistical Office, [The First Czechoslovak Population Census – 1921](https://csu.gov.cz/the-first-czechoslovak-population-census-1921). Census date, population and nationality discussion read 2026-11-22. Used for 1921 present population and the difference between the 1921 nationality question and the prewar language question.
 
+- **S15:** Österreichische Gesellschaft für Familien- und regionalgeschichtliche Forschung (ÖFR), [Ahnenforschung in Tschechien Teil 3 - Kataster, Volkszählung, Meldewesen & Militär I ÖFR](https://www.youtube.com/watch?v=qiftWYePEBE). Community video dated 2026-11-16 in the supplied metadata. Supplied transcript excerpts read 2026-12-01. The video page did not open during review. The excerpts mention FamilySearch among routes to digitized census records and describe relatives and workers included in the household.
+- **S16:** FamilySearch, [Czech Republic, Censuses and Inhabitant Registers, 1800–1990](https://www.familysearch.org/en/search/collection/1930345). Collection metadata reviewed 2026-12-01. The check did not verify an image browse route or district coverage. The collection page could not be opened during a check on 2026-12-09.
+
 ## Credits
 
 - Recipe text and research workflow — original wording by Kinprove (kinprove-original)
@@ -22,3 +25,5 @@
 - Moravian Land Archives in Brno, S12 — Source material paraphrased with attribution (adapted)
 - State Regional Archives in Hradec Králové, S13 — Source material paraphrased with attribution (adapted)
 - Czech Statistical Office, S14 — Source material paraphrased with attribution (adapted)
+- ÖFR presentation cited as S15 — Paraphrased supplied excerpts with attribution, rights retained by the holder (adapted)
+- FamilySearch collection metadata cited as S16 — Collection name and scope of access check paraphrased with attribution (adapted)
