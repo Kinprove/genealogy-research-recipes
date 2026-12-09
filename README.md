@@ -384,6 +384,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a Highland emigrant to the colonial Cape Fear](skills/genealogy-research-recipes/recipes/cape-fear-highland-emigrant-records.md)
 - [Read Treaty of New Echota signers and Cherokee protest records](skills/genealogy-research-recipes/recipes/cherokee-new-echota-signature-and-protest-records.md)
 - [Trace a Dakota household through post-1862 confinement and removal records](skills/genealogy-research-recipes/recipes/dakota-war-removal-and-confinement-records.md)
+- [Trace an early Germantown household through land and signed records](skills/genealogy-research-recipes/recipes/early-germantown-record-recovery.md)
 - [Trace a U.S. postmaster appointment and post office location](skills/genealogy-research-recipes/recipes/us-postmaster-appointments-and-office-sites.md)
 - [Trace a Union Civil War soldier through medical records](skills/genealogy-research-recipes/recipes/union-civil-war-medical-record-recovery.md)
 - [Trace a Virginia ordinary’s operator and site](skills/genealogy-research-recipes/recipes/virginia-ordinary-license-and-site-recovery.md)
@@ -661,6 +662,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [dunmores-war-payroll-and-claims](skills/genealogy-research-recipes/recipes/dunmores-war-payroll-and-claims.md) | record catalogues and original images | — | — | — | — | — |
 | [durham-home-guard-record-recovery](skills/genealogy-research-recipes/recipes/durham-home-guard-record-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [dutch-civil-church-record-recovery](skills/genealogy-research-recipes/recipes/dutch-civil-church-record-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
+| [early-germantown-record-recovery](skills/genealogy-research-recipes/recipes/early-germantown-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [early-new-england-town-records](skills/genealogy-research-recipes/recipes/early-new-england-town-records.md) | record catalogues and original images | — | — | — | — | — |
 | [elephind-historical-newspaper-search](skills/genealogy-research-recipes/recipes/elephind-historical-newspaper-search.md) | catalogues and historical records | — | — | — | — | — |
 | [elib-ukrainian-archive-reference-books](skills/genealogy-research-recipes/recipes/elib-ukrainian-archive-reference-books.md) | elib.nlu.org.ua | — | — | — | — | — |
