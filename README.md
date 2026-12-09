@@ -228,6 +228,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a family across Irish and English surname forms](skills/genealogy-research-recipes/recipes/irish-surname-rendering-recovery.md)
 - [Read and reconcile pounds, shillings and pence in British records](skills/genealogy-research-recipes/recipes/predecimal-british-record-amounts.md)
 - [Trace a historical participant in Scottish golf or curling](skills/genealogy-research-recipes/recipes/scottish-golf-and-curling-participant-recovery.md)
+- [Verify Titanic boarding and body recovery](skills/genealogy-research-recipes/recipes/titanic-boarding-and-body-recovery.md)
 - [Find and read Scottish High Court precognitions and trial papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md)
 - [Read England and Wales censuses and the 1939 Register under each year's own rules](skills/genealogy-research-recipes/recipes/uk-census-and-1939-register-interpretation.md)
 - [Read England and Wales GRO and FreeBMD index entries as registration observations](skills/genealogy-research-recipes/recipes/england-wales-gro-index-recovery.md)
@@ -939,6 +940,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [swedish-realm-pulpit-notice-recovery](skills/genealogy-research-recipes/recipes/swedish-realm-pulpit-notice-recovery.md) | historical record catalogues and original images | — | — | — | — | — |
 | [swiss-place-of-origin-record-recovery](skills/genealogy-research-recipes/recipes/swiss-place-of-origin-record-recovery.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [tax-roll-observation-workflow](skills/genealogy-research-recipes/recipes/tax-roll-observation-workflow.md) | record catalogues and original images | — | — | — | — | — |
+| [titanic-boarding-and-body-recovery](skills/genealogy-research-recipes/recipes/titanic-boarding-and-body-recovery.md) | public collections and documentation | — | — | — | — | — |
 | [translocalis-newspaper-letter-recovery](skills/genealogy-research-recipes/recipes/translocalis-newspaper-letter-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [turku-dahlstrom-card-index-recovery](skills/genealogy-research-recipes/recipes/turku-dahlstrom-card-index-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [turku-divorce-and-remarriage-records](skills/genealogy-research-recipes/recipes/turku-divorce-and-remarriage-records.md) | public historical catalogues and original images | — | — | — | — | — |

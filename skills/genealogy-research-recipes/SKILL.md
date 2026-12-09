@@ -470,6 +470,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
 - `recipes/predecimal-british-record-amounts.md` — Identify the money of account in a British inventory or rate list, then use its predecimal arithmetic to resolve ambiguous amounts and reconcile totals.
 - `recipes/scottish-golf-and-curling-participant-recovery.md` — Find a Scottish golfer or curler in evidence of informal play, club competitions, or a dated Grand Match and identify the correct venue and team.
+- `recipes/titanic-boarding-and-body-recovery.md` — Test whether a named person sailed on the Titanic and trace a body number to the recovery and disposition records.
 
 ### Western and Northern Europe
 
