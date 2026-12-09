@@ -10,8 +10,13 @@ This recipe's own contribution is the three-locator rule, the reading rules and 
 
 **Not verified independently:** the MyHeritage collection's record count and series (S1 only; the collection page returned no readable content on 2026-11-16). S2 says many precognitions and trial papers did not survive, while S4 calls survival very high; the recipe follows S2 and sends a miss to the minute books.
 
+- **S6:** [30 Scottish Surnames in America That Came Through Canada First](https://www.youtube.com/watch?v=81UDY1YPemY), community video listed as published 2026-09-28, supplied transcript excerpts reviewed 2026-12-01. The video page returned no readable content. The speaker reports the background of the original Sellar trial report and its reissue, and says that the witnesses spoke Gaelic during an English-language trial. The trial text and the two editions were not verified for these details.
+- **S7:** Scottish Indexes, [High Court of Justiciary Trial Papers index entry for Patrick Sellar](https://www.scottishindexes.com/jcdetail.aspx?jcid=1816007&pid=181600756), entry read 2026-12-09. The entry gives the case reference JC26/1816/7 and reports the verdict as not guilty.
+
 ## Credits
 
 - MyHeritage Blog, Talya, Historical Records Added in March 2022, 2022-04-05, cited as S1 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original procedural synthesis; the three-locator rule, the reading rules and the return packet — FSL-1.1-MIT (kinprove-original)
 - National Records of Scotland research guides cited as S2 and S3, Scottish Indexes cited as S4 and University of Edinburgh Library cited as S5 — Facts paraphrased with attribution; brief quotations of catalogue field names, "by habit and repute" and an index example (adapted)
+- Community video cited as S6 — Third-party content with rights retained by the rights holder, paraphrased with attribution (adapted)
+- Scottish Indexes case entry cited as S7 — Indexed verdict paraphrased with attribution (adapted)
