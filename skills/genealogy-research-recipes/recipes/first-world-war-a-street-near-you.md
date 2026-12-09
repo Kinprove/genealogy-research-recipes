@@ -22,7 +22,9 @@ Use A Street Near You when you know a street or town and want to discover First 
 
 ## Work from the town to individual markers
 
-Use the address or postcode field to locate the historical street or town. Open a grouped marker and use its Explore location control to zoom in. At a single location, open the individual name or site record [S4] [S5]. If the address field finds no match, the presenter suggests trying the local spelling and then zooming in from the town, according to the supplied transcript [S1†]. A place-search miss leaves the casualty question open [S4].
+Use the address or postcode field to locate the historical street or town. Open a grouped marker and use its Explore location control to zoom in. At a single location, open the individual name or site record [S4 @2026-12-09] [S5 @2026-12-09].
+
+If the address field finds no match, the presenter suggests trying the local spelling and then zooming in from the town, according to the supplied transcript [S1†]. A place-search miss leaves the casualty question open [S4].
 
 ## Identify whose place the marker records
 
