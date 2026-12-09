@@ -170,6 +170,12 @@ Keep Idaho's 1907–1911 county birth holdings and the state filing series begin
 
 For a Harris County event, look for MyHeritage's *Texas, Harris County Births* or *Texas, Harris County Deaths* and search the matching collection if your account offers the event year. Log the birth and death indexes separately and use the indexed name, event date and place to pursue the underlying record. For events within Houston's city limits at the time, add the city series for births from 1882 or deaths from 1874 [S71 @2026-11-21], [S77 @2026-11-21].
 
+For a Texas marriage, use the Department of State Health Services marriage-index year table. The earliest group is labeled 1966–1969. The index compiles submissions to the state and can help locate the county where the original license was filed. Give the state index and the issuing clerk’s record separate rows. After a miss or for an earlier year, check the issuing county’s coverage [S114 @2026-12-09].
+
+**Privacy gate:** <!-- privacy-gate: request --> A Texas marriage-copy request sends the spouses’ names and marriage locator to the issuing county clerk. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending identifying information about anyone who may be living.
+
+Copy the issuing county and any license number, volume or page supplied by the record. If you need a certified copy of the recorded Texas marriage license, request it from the issuing county clerk after clearing the checkpoint where applicable. Keep the county's certified copy separate from the state index result [S115 @2026-12-09].
+
 ### Other state and town indexes
 
 For an Illinois stillbirth, include the statewide death-and-stillbirth index in the coverage register. Check the years in the copy you search. MyHeritage announced a 1916–1948 index and FamilySearch describes its indexed records as 1916–1947 [S57 @2026-11-20], [S59 @2026-11-20].
