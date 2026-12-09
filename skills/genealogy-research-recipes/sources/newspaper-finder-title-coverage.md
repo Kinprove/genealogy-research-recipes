@@ -39,4 +39,4 @@
 - Community and institutional sources S1 through S3 — Facts and methods paraphrased with attribution (adapted)
 - Community and institutional sources S4 through S23 — Facts and methods paraphrased with attribution (adapted)
 - Community and institutional sources S24 through S28 — Facts and methods paraphrased with attribution (adapted)
-- German newspaper coverage guide — Documentation facts paraphrased with source attribution.
+- German newspaper coverage guide — Documentation facts paraphrased with source attribution (adapted)
