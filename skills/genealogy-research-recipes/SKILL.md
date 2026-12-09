@@ -635,6 +635,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/sao-paulo-immigration-and-foreigner-registration.md` — Distinguish São Paulo consular immigration cards, visa applications and foreigner registration files when reconstructing arrival, onward travel or residence.
 - `recipes/spanish-language-civil-act-reading.md` — Recover delayed births and marriage investigations behind Spanish-language civil acts and distinguish event dates, witnesses and the basis of each claim.
 - `recipes/vietnamese-gia-pha-recovery.md` — Locate a Vietnamese gia phả through its family custodian or a Hán-Nôm catalogue and identify the branch and generations the manuscript covers.
+- `recipes/british-india-marriage-notice-and-return-recovery.md` — Use FIBIS marriage extracts to identify the cited newspaper and test for a separate India Office registration record.
 
 ## Recipes: Record types in any country
 
