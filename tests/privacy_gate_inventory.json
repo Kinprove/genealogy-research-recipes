@@ -6886,5 +6886,11 @@
   "kind": "contact",
   "action": "ask the lodge about the membership entry",
   "checkpoint": "The requester’s name and reply details"
+ },
+ {
+  "recipe": "irish-schools-folklore-informant-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search by informant or pupil using the Stories page’s Person filter",
+  "checkpoint": "A named story search sends the informant’s or pupil’s name to Dúchas."
  }
 ]

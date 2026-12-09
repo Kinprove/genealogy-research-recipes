@@ -224,6 +224,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace a British merchant seafarer through crew agreements](skills/genealogy-research-recipes/recipes/british-merchant-crew-agreement-recovery.md)
 - [Trace a Church of Scotland minister in the Fasti](skills/genealogy-research-recipes/recipes/church-of-scotland-fasti-minister-recovery.md)
 - [Read a Domesday holding and test a claim of service at Hastings](skills/genealogy-research-recipes/recipes/domesday-landholder-and-hastings-claims.md)
+- [Find a family or locality in the Irish Schools’ Folklore Collection](skills/genealogy-research-recipes/recipes/irish-schools-folklore-informant-recovery.md)
 - [Find and read Scottish High Court precognitions and trial papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md)
 - [Read England and Wales censuses and the 1939 Register under each year's own rules](skills/genealogy-research-recipes/recipes/uk-census-and-1939-register-interpretation.md)
 - [Read England and Wales GRO and FreeBMD index entries as registration observations](skills/genealogy-research-recipes/recipes/england-wales-gro-index-recovery.md)
@@ -795,6 +796,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [irish-land-valuation-occupancy-series](skills/genealogy-research-recipes/recipes/irish-land-valuation-occupancy-series.md) | record catalogues and original images | — | — | — | — | — |
 | [irish-petty-sessions-and-dog-licences](skills/genealogy-research-recipes/recipes/irish-petty-sessions-and-dog-licences.md) | historical record catalogues and images | — | — | — | — | — |
 | [irish-probate-and-deed-recovery](skills/genealogy-research-recipes/recipes/irish-probate-and-deed-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
+| [irish-schools-folklore-informant-recovery](skills/genealogy-research-recipes/recipes/irish-schools-folklore-informant-recovery.md) | public finding aids, catalogues and historical record images | — | — | third-party-tool | — | required |
 | [israel-immigration-list-research](skills/genealogy-research-recipes/recipes/israel-immigration-list-research.md) | MyHeritage collection search and list scans, IGRA database descriptions and The National Archives catalogue | — | — | — | — | required |
 | [italian-emigrant-proxy-marriage-recovery](skills/genealogy-research-recipes/recipes/italian-emigrant-proxy-marriage-recovery.md) | historical record catalogues and images | — | — | — | — | — |
 | [italian-foundling-intake-record-recovery](skills/genealogy-research-recipes/recipes/italian-foundling-intake-record-recovery.md) | public finding aids and historical records | — | — | — | — | — |
