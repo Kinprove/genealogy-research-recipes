@@ -46,6 +46,8 @@ When the country or title has sparse results in Newspaper Finder, check the coun
 
 For a Swedish title missing from **Svenska tidningar**, check the National Library of Sweden's holdings in **Libris**. Read the coverage through 1906 as the library's collection of Swedish daily newspapers, with selected periodicals. For example, if *Stockholm Gazette* is missing from your search, check Libris record 2811179 for the library's holdings [S14 @2026-11-22] [S15 @2026-11-22] [S16 @2026-11-22].
 
+For a historical German title, use the **Deutsches Zeitungsportal** to search the digitized text or browse by publication place, title or calendar date. Use the **Zeitschriftendatenbank (ZDB)** to check publication dates, predecessor and successor titles, related editions and libraries reporting holdings. Follow an available full-text link. Check that the opened issue bears the target date. A miss in the digitized collection leaves the wider holdings search open [S29 @2026-12-09] [S30 @2026-12-09].
+
 ## Distinguish a publication break from a holdings gap
 
 If an installment series stops at the end of a digitized run, check the publication history for a pause or a successor title and check other holdings for the next issue. For Finnish-American newspapers, check the National Library of Finland's digitized holdings and microfilm listings. Track each installment by newspaper title, issue date, issue number and page [S17 @2026-11-22] [S18 @2026-11-22] [S19 @2026-11-22].
