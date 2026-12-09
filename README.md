@@ -337,6 +337,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Test an Ark or Dove passenger claim in early Maryland records](skills/genealogy-research-recipes/recipes/ark-and-dove-passenger-reconstruction.md)
 - [Trace a family through the 1926 Great Miami Hurricane](skills/genealogy-research-recipes/recipes/great-miami-hurricane-family-records.md)
 - [Trace a U.S. federal civilian employee from a register to a personnel file](skills/genealogy-research-recipes/recipes/us-federal-civilian-personnel-record-recovery.md)
+- [Recover a colonial New England funeral from accounts and objects](skills/genealogy-research-recipes/recipes/colonial-new-england-funeral-evidence.md)
 - [Trace an African American ancestor across the 1870 boundary](skills/genealogy-research-recipes/recipes/us-freedpeople-record-recovery.md)
 - [Trace descent from a Declaration of Independence signer](skills/genealogy-research-recipes/recipes/declaration-signer-descendant-records.md)
 
@@ -638,6 +639,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [civil-war-published-medical-case-recovery](skills/genealogy-research-recipes/recipes/civil-war-published-medical-case-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [cmolas-estate-inventory-recovery](skills/genealogy-research-recipes/recipes/cmolas-estate-inventory-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [colonial-and-state-military-bounty-land](skills/genealogy-research-recipes/recipes/colonial-and-state-military-bounty-land.md) | record catalogues and original images | — | — | — | — | — |
+| [colonial-new-england-funeral-evidence](skills/genealogy-research-recipes/recipes/colonial-new-england-funeral-evidence.md) | record catalogues and original images | — | — | — | — | — |
 | [colonial-tavern-license-recovery](skills/genealogy-research-recipes/recipes/colonial-tavern-license-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [colonial-virginia-patent-and-northern-neck-recovery](skills/genealogy-research-recipes/recipes/colonial-virginia-patent-and-northern-neck-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [confederate-hospital-record-recovery](skills/genealogy-research-recipes/recipes/confederate-hospital-record-recovery.md) | public catalogues, documentation and historical records | — | — | — | — | — |

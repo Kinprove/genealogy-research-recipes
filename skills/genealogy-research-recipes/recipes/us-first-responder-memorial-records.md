@@ -11,7 +11,7 @@ handoff: ["burial-evidence-packet", "court-case-file-recovery", "historical-news
 checked: null
 checked_basis: null
 capabilities: {"browse": ["Officer Down Memorial Page", "National Fallen Firefighters Foundation", "National Law Enforcement Officers Memorial"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 317}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 323}
 ---
 
 # Trace a U.S. line-of-duty death from first-responder memorials
