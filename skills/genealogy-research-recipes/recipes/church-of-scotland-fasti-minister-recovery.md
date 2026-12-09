@@ -11,7 +11,7 @@ handoff: ["scottish-parish-statutory-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 178}
+router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 179}
 ---
 
 # Trace a Church of Scotland minister in the Fasti

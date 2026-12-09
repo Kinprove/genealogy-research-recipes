@@ -11,7 +11,7 @@ handoff: ["german-compensation-file-recovery", "german-local-census-registration
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Germany", "order": 149}
+router: {"section": "Records by country and region", "group": "Germany", "order": 150}
 ---
 
 # Recover a Baden-Württemberg denazification file

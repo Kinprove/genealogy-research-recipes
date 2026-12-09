@@ -11,7 +11,7 @@ handoff: ["finnish-astia-archival-image-recovery","scandinavian-parish-record-re
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 245}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 246}
 ---
 
 # Trace a household in Finland's historical city censuses

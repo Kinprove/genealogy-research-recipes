@@ -379,6 +379,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/romanian-eanr-civil-register-recovery.md` — Find a historical Romanian civil or Transylvanian confessional act by locality, event type and year using Genealogica, eANR register images and county archival inventories.
 - `recipes/romanian-historical-census-household-recovery.md` — Locate Romanian census household records by census-year jurisdiction and distinguish original household schedules from surviving summaries and archive extracts.
 - `recipes/south-bohemian-farm-name-recovery.md` — Resolve a South Bohemian farm-name change by linking land transfers, estate population lists and parish entries.
+- `recipes/eastern-european-historical-directory-recovery.md` — Choose a historical directory for Russia, Ukraine or Belarus by place, year and coverage, then use the section that could list the household or institution.
 
 ### Russian Empire and Soviet Union
 

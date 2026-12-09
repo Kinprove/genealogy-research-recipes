@@ -156,6 +156,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Route an Austrian or Czech-lands vital event to the confessional register that recorded it](skills/genealogy-research-recipes/recipes/austrian-confessional-register-routing.md)
 - [Trace a historical Czech criminal case through newspapers](skills/genealogy-research-recipes/recipes/czech-newspaper-criminal-case-recovery.md)
 - [Trace a South Bohemian family across farm-name changes](skills/genealogy-research-recipes/recipes/south-bohemian-farm-name-recovery.md)
+- [Recover a historical address or telephone directory for Eastern Europe](skills/genealogy-research-recipes/recipes/eastern-european-historical-directory-recovery.md)
 - [Trace an Estonian household across surname assignment](skills/genealogy-research-recipes/recipes/estonian-surname-and-household-recovery.md)
 - [Trace Białystok households through the 1831 cholera committee papers](skills/genealogy-research-recipes/recipes/bialystok-cholera-committee-record-recovery.md)
 - [Trace Riga’s Swedish–Finnish parish at St James’s](skills/genealogy-research-recipes/recipes/riga-swedish-finnish-parish-recovery.md)
@@ -689,6 +690,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [dutch-civil-church-record-recovery](skills/genealogy-research-recipes/recipes/dutch-civil-church-record-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [early-germantown-record-recovery](skills/genealogy-research-recipes/recipes/early-germantown-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [early-new-england-town-records](skills/genealogy-research-recipes/recipes/early-new-england-town-records.md) | record catalogues and original images | — | — | — | — | — |
+| [eastern-european-historical-directory-recovery](skills/genealogy-research-recipes/recipes/eastern-european-historical-directory-recovery.md) | public finding aids, catalogues and historical record images | — | — | — | — | — |
 | [elephind-historical-newspaper-search](skills/genealogy-research-recipes/recipes/elephind-historical-newspaper-search.md) | catalogues and historical records | — | — | — | — | — |
 | [elib-ukrainian-archive-reference-books](skills/genealogy-research-recipes/recipes/elib-ukrainian-archive-reference-books.md) | elib.nlu.org.ua | — | — | — | — | — |
 | [england-wales-gro-index-recovery](skills/genealogy-research-recipes/recipes/england-wales-gro-index-recovery.md) | record catalogues and original images | — | — | request | — | required |

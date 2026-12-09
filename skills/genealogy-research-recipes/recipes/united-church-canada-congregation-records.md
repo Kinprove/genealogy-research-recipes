@@ -11,7 +11,7 @@ handoff: ["newspaper-finder-title-coverage"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["published guides and historic records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 361}
+router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 362}
 ---
 
 # Find Canadian United Church and predecessor congregation records
