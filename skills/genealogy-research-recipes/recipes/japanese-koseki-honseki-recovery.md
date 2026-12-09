@@ -84,6 +84,8 @@ These are follow-on leads, not substitutes for the koseki.
 - **Family temple (bodaiji) and its death register (kakochō).** In the Edo period everyone had to be affiliated with a Buddhist temple (the terauke system), which was tied to the ban on Christianity ([Kotobank](https://kotobank.jp/word/%E6%AA%80%E5%AE%B6%E5%88%B6%E5%BA%A6-1363649)). Use the oldest honseki to identify the family's affiliated temple, then ask about its death register and graves. The presenter warns that entries may give only a Buddhist posthumous name that differs from the koseki name. Temples may also refuse to show records to people who have no existing connection. [S1]
 - **Local history journals.** Look in local libraries and history museums. Many are not digitized, so contact them directly. [S1]
 
+- **Historical village documents (murakata kiroku).** From the available excerpt of the FamilySearch catalogue, *Japan, Village Records, 709–1982* (collection 1398719) offers browse images and lists possible types such as religious affiliation registers, tax records and Buddhist or Shinto documents [S31 @2026-12-09]. Use the historical village recovered in step 3 to find the relevant grouping. Check which record types and years are available for that village and record the precise browse location using [FamilySearch practical record workflows](familysearch-practical-record-workflows.md).
+
 ## Return a koseki request packet
 
 Return the following:
