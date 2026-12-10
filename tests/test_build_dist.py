@@ -88,7 +88,7 @@ class BuildDistTests(unittest.TestCase):
         self.assertIn("## Privacy", readme)
         self.assertIn("The skill states its release date.", readme)
         for other in ("/plugin marketplace add", "Claude.ai and the Claude desktop app",
-                      "codex plugin", "openclaw plugins", "<!-- platform:"):
+                      "codex plugin", "openclaw plugins", "npx skills", "<!-- platform:"):
             self.assertNotIn(other, readme)
         self.assertNotIn("\n\n\n", readme)
 

@@ -740,6 +740,9 @@ update step for the user's installation, or the applicable options if the host i
 
 - Copies installed from a plugin directory (Anthropic's Claude directory or the ChatGPT/Codex
   plugin directory): updates arrive through that directory.
+- Copies installed with the Skills CLI (`npx skills add`), in any agent:
+  `npx skills update genealogy-research-recipes`. For a copy installed into one project, run it
+  in that project's folder.
 - Claude Code: `claude plugin update genealogy-research-recipes@kinprove`. For automatic
   updates, run `/plugin`, open **Marketplaces**, select `kinprove` and choose
   **Enable auto-update**.
