@@ -6910,5 +6910,17 @@
   "kind": "third-party-tool",
   "action": "submit the hint decision",
   "checkpoint": "The hint decision sends the person-to-record association and the researcher’s choice to Ancestry"
+ },
+ {
+  "recipe": "wikitree-cross-site-identifier-links.md",
+  "kind": "link",
+  "action": "add the Wikidata statement",
+  "checkpoint": "Wikidata and its public readers receive the link between the item and the deceased person’s WikiTree identifier or the historical category or Space page."
+ },
+ {
+  "recipe": "wikitree-cross-site-identifier-links.md",
+  "kind": "link",
+  "action": "attach the WikiTree web reference",
+  "checkpoint": "FamilySearch and the viewers of that tree receive the deceased person’s WikiTree URL, the two profiles’ association and any text entered with the link."
  }
 ]
