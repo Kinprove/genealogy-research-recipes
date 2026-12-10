@@ -1002,7 +1002,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `gedmatch-practical-dna-workflows#C-terms-scripted-session-use` | platform-ui | 2026-12-10 | 2027-06-08 | H22 |
 | `geni-practical-research-workflows#C-bb9ca1866a58` | platform-ui | 2026-11-12 | 2027-05-11 | H19, H20, H21, H22, H24 |
 | `geni-practical-research-workflows#C-ae6e616e3c60` | platform-ui | 2026-11-12 | 2027-05-11 | H13, H14, H15, H21 |
-| `geni-practical-research-workflows#C-fb60e8803f8e` | portal-availability | 2026-11-22 | 2027-02-20 | H25 |
+| `geni-practical-research-workflows#C-fb60e8803f8e` | portal-availability | 2026-12-10 | 2027-03-10 | H25 |
 | `georgia-texas-state-land-grant-recovery#C-4a33c892ea0e` | portal-availability | 2026-11-13 | 2027-02-11 | S26, S25 |
 | `georgia-texas-state-land-grant-recovery#C-64bc356a732e` | custody | 2026-11-20 | 2027-05-19 | S31 |
 | `georgia-texas-state-land-grant-recovery#C-georgia-headright-familysearch` | portal-availability | 2026-11-22 | 2027-02-20 | S31, S38 |
