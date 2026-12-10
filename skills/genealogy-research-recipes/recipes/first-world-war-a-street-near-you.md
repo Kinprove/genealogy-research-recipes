@@ -11,7 +11,7 @@ handoff: ["british-army-first-world-war-service-records", "canadian-great-war-pr
 checked: "2026-12-09"
 checked_basis: "read 2026-12-09"
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 66}
+router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 77}
 ---
 
 # Read First World War casualty locations in A Street Near You

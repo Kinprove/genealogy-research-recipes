@@ -11,7 +11,7 @@ handoff: ["usa-immigration-search-recovery", "german-emigrant-origin-sources"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["colonial Council journals", "historical newspapers and finding aids"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 283}
+router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 294}
 ---
 
 # Recover a Palatine arrival in colonial South Carolina
