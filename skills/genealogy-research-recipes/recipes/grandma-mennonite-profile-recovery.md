@@ -11,7 +11,7 @@ handoff: ["russian-empire-emigrant-origin-recovery", "evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
 capabilities: {"browse": ["public documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 78}
+router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 630}
 ---
 
 # Trace a Mennonite genealogy entry in GRanDMA

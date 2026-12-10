@@ -96,7 +96,7 @@ are rejected. The schema is enforced by
 | `handoff` | Recipe IDs to consult next; all must exist. Local recipe links and code filenames are also checked. |
 | `checked`, `checked_basis` | ISO date and an exact dated excerpt from the source sidecar, or both `null` when no dated check is recorded. |
 | `capabilities` | String lists for `browse`, `local_script`, `extensions`, `data_transfer`, and `contact`. Described actions, not automatically executed tools. |
-| `router` | `section` (a `## Recipes: …` heading in `SKILL.md`), topic `group` (a `###` heading), and globally unique integer `order`. Each section and each group takes consecutive orders, so each gets one heading. |
+| `router` | `section` (a `## Recipes: …` heading in `SKILL.md`, a `###` heading in the README list), topic `group` (a `###` heading in `SKILL.md`, a `####` heading in the README list), and globally unique integer `order`. In order, each section and each group forms one unbroken run, so each gets one heading. See the placement rules below. |
 
 Use `text` for guardrails because existing rules include both prohibitions and
 positive obligations; a `never` key would invert a rule such as “preserve the
@@ -105,6 +105,30 @@ when an edit removes or rewords the quoted passage; update the header excerpt in
 the same change.
 The generator removes the second hand-maintained routing copy; it does not
 replace review of the recipe's claims.
+
+Place each recipe with the first rule that fits:
+
+1. A DNA recipe goes under DNA, including a recipe for one DNA site or tool.
+2. A recipe for one country or region goes under that country or region. Records
+   that span two parts of one region go to that region's shared group, such as
+   Shared British and Irish records. Jewish records keep one group in Central and
+   Eastern Europe, because they cross borders there; a Jewish recipe for one
+   jurisdiction's record series stays with that jurisdiction.
+3. A recipe for one genealogy platform or tree program (Ancestry, FamilySearch,
+   MyHeritage, WikiTree, Geni, Find a Grave and similar) goes under that platform.
+   Newspaper archives and other specialist databases go with their record type
+   under rule 4.
+4. Everything else goes under Research method or Records by type, including
+   newspapers, libraries, maps and recipes that cross regions with no shared group.
+
+Inside the United States, a recipe goes under Colonial and Revolutionary era when
+the events it researches happened in that period, even if later records prove
+them; otherwise it goes under its record type.
+
+Copy an existing section and group name exactly: a new name adds a new heading to
+both lists. Inside a group, the recipes a reader should open first come first and
+the others follow by id. Orders step by 10, so a new recipe can take a free number
+at its place.
 
 `checked` is a dated source check, not a claim that every procedure was tested
 in a live account. The migration conservatively uses the oldest explicit check
@@ -153,11 +177,11 @@ python3 scripts/recipe_catalog.py --check
 python3 -B -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Only the marked regions in `SKILL.md` and `README.md` are generated. Edit shared
-instructions outside them directly. Do not hand-edit generated entries or the
-capability table. Tests reject a dangling recipe, duplicate rule ID, missing
-privacy declaration, expired platform check, generated-output drift or a recipe
-missing from the handwritten `## Recipes` list in `README.md`.
+Only the marked regions in `SKILL.md` and `README.md` are generated: the recipe list
+in `SKILL.md`, and the recipe list and capability table in `README.md`. Edit shared
+instructions outside them directly. Do not hand-edit generated entries. Tests reject
+a dangling recipe, duplicate rule ID, missing privacy declaration, expired platform
+check or generated-output drift.
 
 The Markdown CI job also checks relative links in every tracked Markdown file,
 including heading fragments, images and reference links. Run it locally with:
@@ -175,14 +199,13 @@ live in the private `tests/markdown-links` package; installed plugins and the
 release version script do not need them.
 
 For a **new** recipe, prepare its reviewed body and a complete header object
-as JSON, plus its source sidecar, any privacy-inventory entries and a link in
-one group of the `README.md` `## Recipes` list, then use:
+as JSON, plus its source sidecar and any privacy-inventory entries, then use:
 
 ```sh
 python3 scripts/recipe_catalog.py --export-body /path/to/reviewed-body.md --metadata /path/to/header.json
 ```
 
-This export emits the header and regenerates both consumers after validating
+This export emits the header and regenerates the generated regions after validating
 the candidate with the entire catalog. It refuses to overwrite a public recipe.
 An upstream draft exporter may produce the body first; pass that body through
 this step before committing it here. Existing public recipes are edited in

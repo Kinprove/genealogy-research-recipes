@@ -11,7 +11,7 @@ handoff: ["burial-evidence-packet","evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues, reference works and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 5}
+router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4110}
 ---
 
 # Trace a coat of arms to its bearer before testing descent

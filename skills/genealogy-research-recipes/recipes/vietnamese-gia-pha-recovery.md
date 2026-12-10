@@ -11,7 +11,7 @@ handoff: ["family-interviews-and-oral-tradition","historical-place-name-resoluti
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":["contact"]}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 375}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Asia, Africa and the Pacific Islands", "order": 3620}
 ---
 
 # Find and read a Vietnamese family genealogy by lineage branch

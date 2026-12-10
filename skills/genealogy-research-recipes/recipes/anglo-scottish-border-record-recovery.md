@@ -11,7 +11,7 @@ handoff: ["scottish-high-court-precognitions-trial-papers", "historical-place-na
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 194}
+router: {"section": "Britain and Ireland", "group": "Shared British and Irish records", "order": 1800}
 ---
 
 # Find a family in Anglo-Scottish Border records

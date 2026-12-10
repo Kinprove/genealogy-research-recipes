@@ -11,7 +11,7 @@ handoff: ["british-army-first-world-war-service-records", "evidence-proof-judgme
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 186}
+router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1580}
 ---
 
 # Recover a County Durham Home Guard enrolment record

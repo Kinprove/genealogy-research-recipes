@@ -15,29 +15,10 @@ SPEC.loader.exec_module(catalog)
 SKILL = ROOT / catalog.SKILL_PATH / "SKILL.md"
 COURTS = ("court-case-file-recovery", "criminal-court-prison-record-recovery",
           "us-federal-court-case-file-recovery")
+EAST_SECTION = "Central and Eastern Europe"
 EAST_GROUP = "Central and Eastern Europe by period state"
 EAST_ROUTERS = ("galicia-bukovina-habsburg-record-routing", "bessarabia-moldova-record-routing",
-                "historic-hungary-record-routing", "austrian-confessional-register-routing",
-                "polish-index-original-record-recovery", "polish-parish-and-civil-register-routing",
-                "romanian-chamber-of-labour-personnel-files",
-                "bialystok-cholera-committee-record-recovery",
-                "cmolas-estate-inventory-recovery",
-                "czech-estate-corvee-record-recovery",
-                "czech-historical-census-recovery",
-                "czech-newspaper-criminal-case-recovery",
-                "czech-parish-death-entry-reading",
-                "eastern-european-historical-directory-recovery",
-                "estonian-byname-and-surname-recovery",
-                "estonian-surname-and-household-recovery",
-                "ilfov-civil-register-recovery",
-                "mehedinti-civil-register-recovery",
-                "moldavian-foreign-protection-register",
-                "polish-district-commission-questionnaires",
-                "radom-peasant-land-record-recovery",
-                "riga-swedish-finnish-parish-recovery",
-                "romanian-eanr-civil-register-recovery",
-                "romanian-historical-census-household-recovery",
-                "south-bohemian-farm-name-recovery")
+                "historic-hungary-record-routing", "austrian-confessional-register-routing")
 EAST_HANDOFFS = (
     ("galicia-bukovina-habsburg-record-routing", "bessarabia-moldova-record-routing"),
     ("bessarabia-moldova-record-routing", "galicia-bukovina-habsburg-record-routing"),
@@ -76,10 +57,9 @@ class CorpusArchitectureTests(unittest.TestCase):
     def test_eastern_europe_routers_form_the_first_group_of_their_section(self):
         east = {slug: m["router"] for slug, (m, _) in self.recipes.items() if m["router"]["group"] == EAST_GROUP}
         self.assertEqual(set(east), set(EAST_ROUTERS))
-        sections = {route["section"] for route in east.values()}
-        self.assertEqual(len(sections), 1)
+        self.assertEqual({route["section"] for route in east.values()}, {EAST_SECTION})
         same_section = [m["router"]["order"] for slug, (m, _) in self.recipes.items()
-                        if m["router"]["section"] in sections and slug not in east]
+                        if m["router"]["section"] == EAST_SECTION and slug not in east]
         self.assertLess(max(route["order"] for route in east.values()), min(same_section))
 
     def test_every_router_group_heading_appears_once(self):
@@ -95,7 +75,10 @@ class CorpusArchitectureTests(unittest.TestCase):
         for slug in ("russian-orthodox-metrical-book-recovery", "russian-empire-jewish-metrical-book-recovery",
                      "polish-index-original-record-recovery"):
             self.assertIn(f"](recipes/{slug}.md)", how_to)
-        self.assertIn("for Jewish events outside the Kingdom of Poland", " ".join(how_to.split()))
+        flat_how_to = " ".join(how_to.split())
+        self.assertIn("for Jewish events outside the Kingdom of Poland", flat_how_to)
+        self.assertIn("When none of them covers the place, look for its recipes under both its present-day "
+                      "country and the state that held it on the event date", flat_how_to)
 
     def test_how_to_use_opens_the_skill_and_keeps_the_session_rules(self):
         # Claude Code keeps only the start of a skill after it summarizes a conversation (#776).

@@ -11,7 +11,7 @@ handoff: ["ai-for-documentary-records", "myheritage-profile-hint-extraction", "e
 checked: "2026-11-22"
 checked_basis: "Checked 2026-11-22"
 capabilities: {"browse": ["MyHeritage family site and documentation"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "upload"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 22}
+router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 420}
 ---
 
 # Audit a MyHeritage AI Biography through its contributing sources

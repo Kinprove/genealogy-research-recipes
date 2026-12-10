@@ -11,7 +11,7 @@ handoff: ["australia-nz-record-routing", "archival-image-coverage-verification"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 75}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Australia and New Zealand", "order": 3520}
 ---
 
 # Trace an Australian GLAM Name Index hit to its source

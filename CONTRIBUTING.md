@@ -66,8 +66,8 @@ outbound action needs its privacy
 checkpoint, capability declaration and reviewed inventory entry. An existing
 inventory entry or a passing test does not itself establish permission.
 
-The marked routing region in `skills/genealogy-research-recipes/SKILL.md` and
-capability region in `README.md` are generated. After changing recipe headers,
+The marked recipe list in `skills/genealogy-research-recipes/SKILL.md` and the
+recipe list and capability table in `README.md` are generated. After changing recipe headers,
 regenerate them instead of hand-editing those regions:
 
 ```sh

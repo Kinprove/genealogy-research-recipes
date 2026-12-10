@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read 2026-12-09"
 capabilities: {"browse": ["WikiTree"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 33}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 560}
 ---
 
 # Find research leads in a WikiTree One Name Study

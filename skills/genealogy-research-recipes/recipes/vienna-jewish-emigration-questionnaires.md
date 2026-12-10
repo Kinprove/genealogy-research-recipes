@@ -11,7 +11,7 @@ handoff: ["austrian-confessional-register-routing","holocaust-register-and-survi
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":["third-party-tool"],"contact":[]}
-router: {"section": "Records by country and region", "group": "Jewish records", "order": 154}
+router: {"section": "Central and Eastern Europe", "group": "Jewish records", "order": 1220}
 ---
 
 # Recover a Vienna Jewish emigration questionnaire and its household

@@ -11,7 +11,7 @@ handoff: ["myheritage-profile-hint-extraction", "cousin-relationship-paths", "my
 checked: "2026-11-22"
 checked_basis: "Checked 2026-11-22"
 capabilities: {"browse": ["MyHeritage family site and documentation"], "local_script": [], "extensions": [], "data_transfer": ["link", "upload"], "contact": ["contact"]}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 23}
+router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 440}
 ---
 
 # Audit MyHeritage Cousin Finder relationships against both trees

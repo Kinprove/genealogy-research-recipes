@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "familysearch-practical-record-workflows"]
 checked: "2026-12-09"
 checked_basis: "Read 2026-12-09"
 capabilities: {"browse": ["public profile endpoints, identifier catalogue and platform help"], "local_script": [], "extensions": [], "data_transfer": ["link"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 31}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 530}
 ---
 
 # Check and add links from Wikidata and FamilySearch to WikiTree

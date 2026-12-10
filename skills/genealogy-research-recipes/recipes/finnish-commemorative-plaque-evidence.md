@@ -11,7 +11,7 @@ handoff: ["historical-map-record-recovery","historical-newspaper-section-search"
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues, reference works and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 4}
+router: {"section": "Nordic countries", "group": "Finland: courts, prisons, honours and observances", "order": 2220}
 ---
 
 # Test what a Finnish commemorative plaque identifies

@@ -5,10 +5,12 @@ import datetime as dt
 import importlib.util
 import io
 import json
+import re
 import subprocess
 import sys
 import tempfile
 import unittest
+from collections import Counter
 from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
@@ -149,9 +151,9 @@ class RecipeCatalogTests(unittest.TestCase):
             skill.mkdir(parents=True)
             keep, remove = self.items[:2]
             (skill / "SKILL.md").write_text(catalog.render_router([keep, remove]))
-            listed = f"- [kept]({catalog.SKILL_PATH.as_posix()}/recipes/{keep[0]['id']}.md)"
             (root / "README.md").write_text(
-                f"# Recipes\n\n## Recipes\n\n{listed}\n\n" + catalog.render_capabilities([keep, remove]))
+                "# Recipes\n\n## Recipes\n\n" + catalog.render_readme_list([keep, remove]) + "\n\n"
+                + catalog.render_capabilities([keep, remove]))
             outputs = list(catalog.generated_files(root, [keep]))
             for path, text in outputs:
                 self.assertNotIn(remove[0]["id"], text)
@@ -196,22 +198,49 @@ class RecipeCatalogTests(unittest.TestCase):
             with patch.object(catalog, "ROOT", root), patch.object(catalog, "load_catalog", return_value=self.items):
                 self.assertEqual(catalog.main(["--check"]), 1)
 
-    def test_readme_recipe_list_must_link_every_recipe(self):
-        rid = self.metadata["id"]
-        link = f"]({catalog.SKILL_PATH.as_posix()}/recipes/{rid}.md)"
-        readme = (ROOT / "README.md").read_text(encoding="utf-8")
-        self.assertIn(rid, catalog.readme_recipe_list(readme))
-        unlisted = readme.replace(link, "](elsewhere.md)", 1)
-        self.assertNotEqual(readme, unlisted)
-        self.assertIn(link, unlisted)  # the capability table still links it
+    def test_readme_list_shows_every_recipe_once_under_its_group(self):
+        listed, section, group = {}, None, None
+        link = re.compile(r"- \[.+\]\(" + re.escape(catalog.SKILL_PATH.as_posix()) + r"/recipes/(.+)\.md\)")
+        for line in catalog.render_readme_list(self.items).splitlines():
+            if line.startswith("### "):
+                section = line[4:]
+            elif line.startswith("#### "):
+                group = line[5:]
+            elif line.startswith("- ["):
+                rid = link.fullmatch(line)[1]
+                self.assertNotIn(rid, listed)
+                listed[rid] = (section, group)
+        self.assertEqual(listed, {m["id"]: (m["router"]["section"], m["router"]["group"]) for m, _ in self.items})
+
+    def test_readme_index_links_each_group_heading_with_its_count(self):
+        rendered = catalog.render_readme_list(self.items)
+        counts = Counter(m["router"]["group"] for m, _ in self.items)
+        index = re.findall(r"\[([^\]]+)\]\(#([^)]+)\) \((\d+)\)", rendered)
+        self.assertEqual([group for group, _, _ in index], list(counts))
+        for group, anchor, count in index:
+            with self.subTest(group=group):
+                self.assertIn(f"\n#### {group}\n", rendered)
+                self.assertEqual(anchor, catalog.heading_anchor(group))
+                self.assertEqual(int(count), counts[group])
+
+    def test_heading_anchor_matches_github_slug(self):
+        self.assertEqual(catalog.heading_anchor("Finland: archives, parishes and population"),
+                         "finland-archives-parishes-and-population")
+
+    def test_hand_edited_readme_list_fails_check(self):
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             (root / catalog.SKILL_PATH).mkdir(parents=True)
             (root / catalog.SKILL_PATH / "SKILL.md").write_text(
                 (ROOT / catalog.SKILL_PATH / "SKILL.md").read_text(encoding="utf-8"), encoding="utf-8")
-            (root / "README.md").write_text(unlisted, encoding="utf-8")
-            with self.assertRaisesRegex(catalog.CatalogError, f"## Recipes group: {rid}$"):
-                list(catalog.generated_files(root, self.items))
+            readme = (ROOT / "README.md").read_text(encoding="utf-8")
+            title = self.items[0][0]["title"]
+            start = readme.index(catalog.LIST_START)
+            self.assertIn(f"[{title}]", readme[start:readme.index(catalog.LIST_END)])
+            edited = readme[:start] + readme[start:].replace(f"[{title}]", "[A hand-edited title]", 1)
+            (root / "README.md").write_text(edited, encoding="utf-8")
+            with patch.object(catalog, "ROOT", root), patch.object(catalog, "load_catalog", return_value=self.items):
+                self.assertEqual(catalog.main(["--check"]), 1)
 
     def test_guardrail_ids_are_unique_across_recipes(self):
         self.metadata["guardrails"][0]["id"] = self.items[1][0]["guardrails"][0]["id"]
@@ -293,7 +322,7 @@ class RecipeCatalogTests(unittest.TestCase):
             (root / "tests/privacy_gate_inventory.json").write_text("[]")
             (skill / "SKILL.md").write_text(catalog.ROUTER_START + "\n" + catalog.ROUTER_END)
             (root / "README.md").write_text(
-                f"# Recipes\n\n## Recipes\n\n- [new]({catalog.SKILL_PATH.as_posix()}/recipes/new-recipe.md)\n\n"
+                "# Recipes\n\n## Recipes\n\n" + catalog.LIST_START + "\n" + catalog.LIST_END + "\n\n"
                 + catalog.TABLE_START + "\n" + catalog.TABLE_END)
             m = copy.deepcopy(self.metadata)
             m.update(id="new-recipe", kind="judgment", checked=None, checked_basis=None, handoff=[],
@@ -316,7 +345,9 @@ class RecipeCatalogTests(unittest.TestCase):
                 self.assertEqual(catalog.main(args), 1)  # must not overwrite a public recipe
             m2, b2 = catalog.parse_recipe((skill / "recipes/new-recipe.md").read_text())
             self.assertEqual((m2, b2), (m, body))
-            self.assertIn("new-recipe", (root / "README.md").read_text())
+            readme = (root / "README.md").read_text()
+            listed = readme[readme.index(catalog.LIST_START):readme.index(catalog.LIST_END)]
+            self.assertIn(f"[{m['title']}]({catalog.SKILL_PATH.as_posix()}/recipes/new-recipe.md)", listed)
             self.assertIn(f"- `recipes/new-recipe.md` — {m['summary']}", (skill / "SKILL.md").read_text())
 
     def test_command_check_runs_without_optional_host_dependencies(self):

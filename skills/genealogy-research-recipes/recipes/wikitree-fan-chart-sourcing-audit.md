@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "dna-comparison-controls"]
 checked: "2026-12-09"
 checked_basis: "read 2026-12-09"
 capabilities: {"browse": ["published guides and historic records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 38}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 550}
 ---
 
 # Triage WikiTree pedigree sources in the Fan Chart

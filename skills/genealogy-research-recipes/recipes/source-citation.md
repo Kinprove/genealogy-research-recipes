@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "research-documentation", "russian-empire-e
 checked: "2026-10-21"
 checked_basis: "checked 2026-10-21"
 capabilities: {"browse": [], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 2}
+router: {"section": "Research method", "group": "Evidence and proof", "order": 40}
 ---
 
 # Source citation record
