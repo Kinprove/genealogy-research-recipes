@@ -587,6 +587,22 @@ publication is separate from the GitHub install; check the publisher, version an
 ClawHub before installing from it.
 <!-- platform:openclaw:end -->
 
+<!-- platform:skills-cli:start -->
+**Other agents, with the Skills CLI:** the [Skills CLI](https://skills.sh) installs the skill into
+Cursor, GitHub Copilot, Gemini CLI, OpenCode and many other agents. It needs Node.js 22.20 or
+later.
+
+```sh
+npx skills add Kinprove/genealogy-research-recipes
+```
+
+It asks which agents to install into, and whether to install for the current project or for all
+your projects (`-g`). Before it installs, it shows the security assessments listed on the skill's
+[skills.sh page](https://skills.sh/kinprove/genealogy-research-recipes/genealogy-research-recipes)
+and asks you to confirm. Update with `npx skills update genealogy-research-recipes`; for a project
+install, run it in that project's folder.
+<!-- platform:skills-cli:end -->
+
 The skill states its release date. When an installed copy is more than a week old, the agent
 mentions once per conversation that a newer version may exist and how to update.
 
@@ -603,7 +619,8 @@ For any genealogy research question, load the genealogy-research-recipes skill f
 The plugin collects, stores and sends nothing by itself. It is text, with an optional script
 (`scripts/lookup_beider_name.py`) that, when bundled, looks up name variants offline on your machine.
 An install from this Git repository also copies its development files: tests, the evaluation
-harness and CI tooling. The plugin never runs them. The ClawHub package and the release
+harness and CI tooling. A Skills CLI install copies only the skill folder, which still holds the
+skill's own `tests/` and `evals/`. The plugin never runs them. The ClawHub package and the release
 distributions leave them out.
 Some recipes tell the agent to search public record sites, such as FamilySearch or national
 archives, for the names, places and dates you give it. Those searches run through your agent's
