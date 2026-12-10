@@ -109,6 +109,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Trace an Australian GLAM Name Index hit to its source](skills/genealogy-research-recipes/recipes/australian-glam-name-index.md)
 - [Recover a historical newspaper notice in Delpher](skills/genealogy-research-recipes/recipes/delpher-dutch-newspaper-search.md)
 - [Read First World War casualty locations in A Street Near You](skills/genealogy-research-recipes/recipes/first-world-war-a-street-near-you.md)
+- [Trace a Mennonite genealogy entry in GRanDMA](skills/genealogy-research-recipes/recipes/grandma-mennonite-profile-recovery.md)
 
 #### Books, periodicals and manuscripts
 
@@ -779,6 +780,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [german-military-record-period-routing](skills/genealogy-research-recipes/recipes/german-military-record-period-routing.md) | record catalogues and original images | — | — | request | — | required |
 | [german-official-gazette-notice-search](skills/genealogy-research-recipes/recipes/german-official-gazette-notice-search.md) | record catalogues and original images | — | — | request | — | required |
 | [german-register-image-recovery](skills/genealogy-research-recipes/recipes/german-register-image-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | contact | required |
+| [grandma-mennonite-profile-recovery](skills/genealogy-research-recipes/recipes/grandma-mennonite-profile-recovery.md) | public documentation and historical records | — | — | third-party-tool | — | required |
 | [great-miami-hurricane-family-records](skills/genealogy-research-recipes/recipes/great-miami-hurricane-family-records.md) | record catalogues and original images | — | — | — | — | — |
 | [haitian-historical-record-recovery](skills/genealogy-research-recipes/recipes/haitian-historical-record-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [hebrewbooks-search-recovery](skills/genealogy-research-recipes/recipes/hebrewbooks-search-recovery.md) | hebrewbooks | curl for a public page PDF | — | — | — | — |

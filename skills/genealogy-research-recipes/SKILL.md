@@ -328,6 +328,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/australian-glam-name-index.md` — Find name-bearing Australian archive or library datasets in the GLAM Name Index and establish which original collection a hit represents.
 - `recipes/delpher-dutch-newspaper-search.md` — Search Delpher by phrase, word proximity, date and circulation area, then verify issue coverage before interpreting a miss.
 - `recipes/first-world-war-a-street-near-you.md` — Find First World War casualty leads by place and distinguish a family address from a burial or commemoration pin.
+- `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 
 ### Books, periodicals and manuscripts
 
