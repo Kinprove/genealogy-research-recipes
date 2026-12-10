@@ -282,6 +282,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-plus-profile-search.md` — Use WikiTree+ field searches and unconnected reports to build a historical profile worklist and check gaps in the indexed result.
 - `recipes/wikitree-profile-revision-audit.md` — Use WikiTree profile history to date a profile’s creation and distinguish imported text from later source-backed edits.
 - `recipes/wikitree-record-annotation-audit.md` — Follow existing WikiTree-linked image frames to verify an entry and assess a suggested citation.
+- `recipes/wikitree-suggestions-profile-audit.md` — Compare WikiTree+ suggestions within their report scope, verify the competing evidence and diagnose a stale or merged memorial link.
 
 ## Recipes: DNA
 
