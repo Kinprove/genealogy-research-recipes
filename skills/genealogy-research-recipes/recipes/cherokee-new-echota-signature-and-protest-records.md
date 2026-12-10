@@ -11,7 +11,7 @@ handoff: ["us-tribal-enrollment-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 347}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2570}
 ---
 
 # Read Treaty of New Echota signers and Cherokee protest records

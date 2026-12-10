@@ -11,7 +11,7 @@ handoff: ["ancestry-pro-tools-tree-worklists"]
 checked: "2026-12-09"
 checked_basis: "Checked 2026-12-09"
 capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 29}
+router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 370}
 ---
 
 # Find the right people and relationships in an Ancestry tree

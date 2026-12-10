@@ -11,7 +11,7 @@ handoff: ["missing-marriage-jurisdiction-search", "us-period-law-record-reading"
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 285}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2670}
 ---
 
 # Recover Pennsylvania marriage licenses, returns and state copies

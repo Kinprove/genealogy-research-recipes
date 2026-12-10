@@ -11,7 +11,7 @@ handoff: ["ancestry-record-search-recovery", "source-citation"]
 checked: "2026-12-09"
 checked_basis: "Checked 2026-12-09"
 capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 28}
+router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 350}
 ---
 
 # Repair an incorrectly accepted Ancestry hint

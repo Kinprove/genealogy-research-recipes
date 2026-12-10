@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 376}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Asia, Africa and the Pacific Islands", "order": 3550}
 ---
 
 # Trace a British India marriage from a notice to a return

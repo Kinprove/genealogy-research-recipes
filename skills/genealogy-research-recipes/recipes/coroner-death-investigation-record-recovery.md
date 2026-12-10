@@ -11,7 +11,7 @@ handoff: ["us-vital-registration-coverage","canadian-provincial-record-routing",
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":["request"],"contact":[]}
-router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 395}
+router: {"section": "Records by type", "group": "Deaths, burials and memorials", "order": 3710}
 ---
 
 # Find coroner and medical examiner records behind a death entry

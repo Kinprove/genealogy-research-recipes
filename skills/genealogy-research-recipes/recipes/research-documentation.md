@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "manuscript-collection-recovery", "russian-
 checked: "2026-11-03"
 checked_basis: "fetched on 2026-11-03"
 capabilities: {"browse": ["FamilySearch Catalog", "Ancestry Card Catalog", "Fold3"], "local_script": [], "extensions": [], "data_transfer": ["publish"], "contact": ["contact"]}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 3}
+router: {"section": "Research method", "group": "Evidence and proof", "order": 30}
 ---
 
 # Research log and report

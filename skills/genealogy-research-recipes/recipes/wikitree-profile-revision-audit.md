@@ -11,7 +11,7 @@ handoff: ["source-citation", "gedcom-research-export"]
 checked: "2026-12-09"
 checked_basis: "Read 2026-12-09"
 capabilities: {"browse": ["public WikiTree profile history"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 35}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 580}
 ---
 
 # Audit when a WikiTree profile gained a claim or citation

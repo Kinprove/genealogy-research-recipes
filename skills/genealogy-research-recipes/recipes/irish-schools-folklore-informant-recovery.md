@@ -11,7 +11,7 @@ handoff: ["family-interviews-and-oral-tradition", "irish-emigrant-origin-localit
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 198}
+router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1770}
 ---
 
 # Find a family or locality in the Irish Schools’ Folklore Collection

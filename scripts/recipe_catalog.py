@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Validate recipe headers and render the router and capability table (stdlib only)."""
+"""Validate recipe headers and render the router, the README recipe list and the capability table (stdlib only)."""
 
 import argparse
 import datetime as dt
@@ -15,6 +15,8 @@ MAX_PLATFORM_AGE_DAYS = 90
 WARN_DAYS = 30
 ROUTER_START = "<!-- recipe-catalog:start -->"
 ROUTER_END = "<!-- recipe-catalog:end -->"
+LIST_START = "<!-- recipe-list:start -->"
+LIST_END = "<!-- recipe-list:end -->"
 TABLE_START = "<!-- recipe-capabilities:start -->"
 TABLE_END = "<!-- recipe-capabilities:end -->"
 FIELDS = {
@@ -259,6 +261,30 @@ def render_router(catalog):
     return "\n".join(lines)
 
 
+def heading_anchor(heading):
+    """The GitHub anchor of a heading: lower case, punctuation dropped, spaces as hyphens."""
+    return re.sub(r"[^\w\- ]", "", heading.lower()).replace(" ", "-")
+
+
+def render_readme_list(catalog):
+    """The README list for people: an index of the groups, then each group's recipe titles."""
+    sections = {}
+    for m, _ in catalog:
+        route = m["router"]
+        sections.setdefault(route["section"], {}).setdefault(route["group"], []).append(m)
+    lines = [LIST_START]
+    for section, groups in sections.items():
+        links = " · ".join(f"[{group}](#{heading_anchor(group)}) ({len(items)})" for group, items in groups.items())
+        lines.append(f"- **{section}:** {links}")
+    for section, groups in sections.items():
+        lines += ["", "### " + section]
+        for group, items in groups.items():
+            lines += ["", "#### " + group, ""]
+            lines += [f"- [{m['title']}]({SKILL_PATH.as_posix()}/recipes/{m['id']}.md)" for m in items]
+    lines += ["", LIST_END]
+    return "\n".join(lines)
+
+
 def render_capabilities(catalog):
     lines = [TABLE_START,
              "These are described actions, not permissions or tools that the plugin runs. An empty cell means",
@@ -282,14 +308,6 @@ def replace_region(text, start, end, content):
     return before + content + after
 
 
-def readme_recipe_list(text):
-    """Recipe ids linked from README.md's handwritten "## Recipes" list."""
-    require(text.count("\n## Recipes\n") == 1, "README.md: expected one ## Recipes section")
-    section = text.split("\n## Recipes\n", 1)[1].split("\n## ", 1)[0]
-    prefix = re.escape(f"]({SKILL_PATH.as_posix()}/recipes/")
-    return set(re.findall(prefix + r"([^)/]+)\.md\)", section))
-
-
 def generated_files(root, catalog):
     skill_file = root / SKILL_PATH / "SKILL.md"
     text = skill_file.read_text(encoding="utf-8")
@@ -301,9 +319,7 @@ def generated_files(root, catalog):
         require(target in ids, f"SKILL.md: missing recipe {target}")
     yield skill_file, rendered
     readme = root / "README.md"
-    text = readme.read_text(encoding="utf-8")
-    missing = sorted(ids - readme_recipe_list(text))
-    require(not missing, "README.md: add to a ## Recipes group: " + ", ".join(missing))
+    text = replace_region(readme.read_text(encoding="utf-8"), LIST_START, LIST_END, render_readme_list(catalog))
     yield readme, replace_region(text, TABLE_START, TABLE_END, render_capabilities(catalog))
 
 
@@ -311,7 +327,7 @@ def main(argv=None):
     parser = argparse.ArgumentParser(description=__doc__)
     modes = parser.add_mutually_exclusive_group(required=True)
     modes.add_argument("--check", action="store_true", help="fail on schema, references, freshness or generated drift")
-    modes.add_argument("--write", action="store_true", help="regenerate the router and README table")
+    modes.add_argument("--write", action="store_true", help="regenerate the router, the README list and the README table")
     modes.add_argument("--export-body", type=Path, help="add a reviewed body using --metadata JSON")
     parser.add_argument("--metadata", type=Path, help="complete header object for --export-body")
     args = parser.parse_args(argv)

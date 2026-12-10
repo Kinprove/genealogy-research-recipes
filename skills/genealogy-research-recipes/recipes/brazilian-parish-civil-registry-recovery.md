@@ -11,7 +11,7 @@ handoff: ["catholic-parish-diocesan-record-recovery", "evidence-proof-judgment",
 checked: "2026-11-06"
 checked_basis: "opened 2026-11-06"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 356}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Latin America and the Caribbean", "order": 3450}
 ---
 
 # Recover a Brazilian ancestor in parish books, registry-office records and their substitutes

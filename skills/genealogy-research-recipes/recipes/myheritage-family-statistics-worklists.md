@@ -11,7 +11,7 @@ handoff: ["myheritage-country-coding-place-audit", "cousin-relationship-paths", 
 checked: "2026-11-22"
 checked_basis: "Checked 2026-11-22"
 capabilities: {"browse": ["MyHeritage family site and documentation"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 24}
+router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 450}
 ---
 
 # Turn MyHeritage Family Statistics charts into tree audit worklists

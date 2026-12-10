@@ -11,7 +11,7 @@ handoff: ["us-20th-century-military-service-reconstruction"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 317}
+router: {"section": "United States", "group": "Military and maritime service", "order": 3160}
 ---
 
 # Verify U.S. Navy participation in a World War II battle

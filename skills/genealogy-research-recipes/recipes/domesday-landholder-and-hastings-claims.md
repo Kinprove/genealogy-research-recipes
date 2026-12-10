@@ -11,7 +11,7 @@ handoff: []
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 197}
+router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1570}
 ---
 
 # Read a Domesday holding and test a claim of service at Hastings

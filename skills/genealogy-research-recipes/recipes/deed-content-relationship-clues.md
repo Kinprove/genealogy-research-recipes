@@ -11,7 +11,7 @@ handoff: []
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 390}
+router: {"section": "Records by type", "group": "Land, tax, probate and directories", "order": 3740}
 ---
 
 # Read deed content as dated relationship, probate, migration and parcel hypotheses

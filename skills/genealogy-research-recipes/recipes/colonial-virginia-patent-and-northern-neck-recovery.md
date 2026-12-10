@@ -11,7 +11,7 @@ handoff: ["land-index-book-series-recovery", "deed-content-relationship-clues", 
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 320}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2810}
 ---
 
 # Trace a colonial Virginia patent or Northern Neck grant
