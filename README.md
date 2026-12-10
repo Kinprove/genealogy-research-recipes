@@ -60,6 +60,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Audit when a WikiTree profile gained a claim or citation](skills/genealogy-research-recipes/recipes/wikitree-profile-revision-audit.md)
 - [Locate a register entry with WikiTree Record Annotator](skills/genealogy-research-recipes/recipes/wikitree-record-annotation-audit.md)
 - [Audit WikiTree profile suggestions as a worklist](skills/genealogy-research-recipes/recipes/wikitree-suggestions-profile-audit.md)
+- [Triage WikiTree pedigree sources in the Fan Chart](skills/genealogy-research-recipes/recipes/wikitree-fan-chart-sourcing-audit.md)
 - [Review a MyHeritage profile Hint before copying facts or relatives](skills/genealogy-research-recipes/recipes/myheritage-profile-hint-extraction.md)
 - [RootsMagic: Reconcile a Local Tree with Ancestry and FamilySearch](skills/genealogy-research-recipes/recipes/rootsmagic-tree-reconciliation-workflow.md)
 - [Turn MyHeritage Family Statistics charts into tree audit worklists](skills/genealogy-research-recipes/recipes/myheritage-family-statistics-worklists.md)
@@ -1021,6 +1022,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [wikitree-cross-site-identifier-links](skills/genealogy-research-recipes/recipes/wikitree-cross-site-identifier-links.md) | public profile endpoints, identifier catalogue and platform help | — | — | link | — | required |
 | [wikitree-dna-tester-links](skills/genealogy-research-recipes/recipes/wikitree-dna-tester-links.md) | wikitree, familytreedna | — | — | link | — | required |
 | [wikitree-extension-profile-evidence-audit](skills/genealogy-research-recipes/recipes/wikitree-extension-profile-evidence-audit.md) | historical WikiTree profiles and their sources | — | WikiTree Browser Extension | third-party-tool | — | required |
+| [wikitree-fan-chart-sourcing-audit](skills/genealogy-research-recipes/recipes/wikitree-fan-chart-sourcing-audit.md) | published guides and historic records | — | — | third-party-tool | — | required |
 | [wikitree-one-name-study-worklists](skills/genealogy-research-recipes/recipes/wikitree-one-name-study-worklists.md) | WikiTree | — | — | — | — | — |
 | [wikitree-plus-profile-search](skills/genealogy-research-recipes/recipes/wikitree-plus-profile-search.md) | WikiTree, WikiTree+ | — | — | third-party-tool | — | required |
 | [wikitree-profile-revision-audit](skills/genealogy-research-recipes/recipes/wikitree-profile-revision-audit.md) | public WikiTree profile history | — | — | — | — | — |

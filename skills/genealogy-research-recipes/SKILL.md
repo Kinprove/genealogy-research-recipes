@@ -283,6 +283,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-profile-revision-audit.md` — Use WikiTree profile history to date a profile’s creation and distinguish imported text from later source-backed edits.
 - `recipes/wikitree-record-annotation-audit.md` — Follow existing WikiTree-linked image frames to verify an entry and assess a suggested citation.
 - `recipes/wikitree-suggestions-profile-audit.md` — Compare WikiTree+ suggestions within their report scope, verify the competing evidence and diagnose a stale or merged memorial link.
+- `recipes/wikitree-fan-chart-sourcing-audit.md` — Use WikiTree Tree Apps to triage source and style flags across a historical pedigree and select the profiles whose sources need inspection.
 
 ## Recipes: DNA
 
