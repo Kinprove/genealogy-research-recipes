@@ -6946,5 +6946,17 @@
   "kind": "third-party-tool",
   "action": "family selector displays source information from the chosen relative",
   "checkpoint": "The WikiTree Browser Extension can read the chosen relative’s profile identifier and source details"
+ },
+ {
+  "recipe": "wikitree-plus-profile-search.md",
+  "kind": "third-party-tool",
+  "action": "submit the field-specific query to WikiTree+",
+  "checkpoint": "A profile query sends the entered names, profile identifiers and event or locality terms to WikiTree+"
+ },
+ {
+  "recipe": "wikitree-plus-profile-search.md",
+  "kind": "third-party-tool",
+  "action": "open the report’s linked tree search using its current token",
+  "checkpoint": "A branch search sends the report’s tree token and any entered event or locality terms to WikiTree+"
  }
 ]
