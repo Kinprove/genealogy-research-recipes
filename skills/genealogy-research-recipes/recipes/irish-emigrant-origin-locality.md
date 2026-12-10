@@ -11,7 +11,7 @@ handoff: []
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 157}
+router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 176}
 ---
 
 # Resolve an Irish emigrant's origin locality from a place statement
@@ -159,6 +159,8 @@ Run it for the surname and county first.
   with its site [S57 @2026-11-23]. Check the candidate parish in the Virtual Record Treasury
   of Ireland for a surviving return, copy or abstract after either a hit or a blank index
   search. Some returns give only totals [S58 @2026-11-23].
+
+  For a named return, read its own headings. Record who is named or counted, including any distinction between household heads, other household members and servants. Preserve the denomination label used in the return. In this census, “Papists” refers to Roman Catholics [S59].
 
 ## Recover additional origin statements
 

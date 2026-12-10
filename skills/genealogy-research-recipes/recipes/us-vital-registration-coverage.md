@@ -11,7 +11,7 @@ handoff: []
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 245}
+router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 273}
 ---
 
 # Build a U.S. vital-registration coverage register before calling a birth or death record missing
@@ -169,6 +169,12 @@ For an Idaho birth, search MyHeritage's *Idaho Births, 1861–1940*. Open the re
 Keep Idaho's 1907–1911 county birth holdings and the state filing series beginning in July 1911 on separate rows. Use the collection's 1861 start only for the index row. Check both authorities near the transition, since the state also holds some earlier records [S74 @2026-11-21], [S75 @2026-11-21], [S76 @2026-11-21].
 
 For a Harris County event, look for MyHeritage's *Texas, Harris County Births* or *Texas, Harris County Deaths* and search the matching collection if your account offers the event year. Log the birth and death indexes separately and use the indexed name, event date and place to pursue the underlying record. For events within Houston's city limits at the time, add the city series for births from 1882 or deaths from 1874 [S71 @2026-11-21], [S77 @2026-11-21].
+
+For a Texas marriage, use the Department of State Health Services marriage-index year table. The earliest group is labeled 1966–1969. The index compiles submissions to the state and can help locate the county where the original license was filed. Give the state index and the issuing clerk’s record separate rows. After a miss or for an earlier year, check the issuing county’s coverage [S114 @2026-12-09].
+
+**Privacy gate:** <!-- privacy-gate: request --> A Texas marriage-copy request sends the spouses’ names and marriage locator to the issuing county clerk. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending identifying information about anyone who may be living.
+
+Copy the issuing county and any license number, volume or page supplied by the record. If you need a certified copy of the recorded Texas marriage license, request it from the issuing county clerk after clearing the checkpoint where applicable. Keep the county's certified copy separate from the state index result [S115 @2026-12-09].
 
 ### Other state and town indexes
 

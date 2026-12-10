@@ -29,9 +29,14 @@
 - **S27:** Google, [Google News Archive Search](https://news.google.com/newspapers). Reviewed catalogue, access read. Read 2026-11-23. The public index lists titles, issue counts and date ranges without a separate publication-place field. The check covers the index rather than the availability of individual images.
 - **S28:** Library of Congress, [CONSER Cataloging Manual, Module 33: Newspapers](https://www.loc.gov/aba/pcc/conser/pdf/ccm/CCM-Module-33.pdf). Reviewed pdf, access read. Read 2026-11-23. Sections 33.3.2 and 33.4.1 identify where publication place can appear in the newspaper and explain how place and date distinguish titles. Section 33.14 distinguishes place of publication from area of coverage.
 
+- **S29:** Deutsche Digitale Bibliothek, [Deutsches Zeitungsportal](https://pro.deutsche-digitale-bibliothek.de/ueber-uns/projekte/deutsches-zeitungsportal). Read the project documentation on 2026-12-09. The documentation describes cross-title full-text search over the digitized newspapers and the calendar, place and title routes.
+
+- **S30:** Deutsche Nationalbibliothek and Zeitschriftendatenbank, [Zeitungssuche in ZDB und Deutschem Zeitungsportal](https://pro.deutsche-digitale-bibliothek.de/sites/default/files/2026-03/Sprechstunde_ZDB_Zeitungsportal_240326_Handout.pdf#page=4), slides 4 and 23–25. Read the slides’ available text on 2026-12-09. The documentation distinguishes title history, holdings records and full-text links from the digitized search. This check relied on the documentation. It did not confirm any particular issue.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and institutional sources S1 through S3 — Facts and methods paraphrased with attribution (adapted)
 - Community and institutional sources S4 through S23 — Facts and methods paraphrased with attribution (adapted)
 - Community and institutional sources S24 through S28 — Facts and methods paraphrased with attribution (adapted)
+- German newspaper coverage guide — Documentation facts paraphrased with source attribution (adapted)

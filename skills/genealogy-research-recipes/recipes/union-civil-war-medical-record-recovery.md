@@ -11,7 +11,7 @@ handoff: ["us-civil-war-service-record-episodes","confederate-hospital-record-re
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 302}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 336}
 ---
 
 # Trace a Union Civil War soldier through medical records
@@ -27,6 +27,10 @@ Make one row for each card. Copy rank, organization, admission date, complaint, 
 ## Follow the facility and transfer
 
 According to the presenter, use the unit and battle date to narrow the facility search and check for a hospital associated with a known prison or parole camp [S1† @2026-11-22]. For an identified hospital, check RG 94’s field hospital records, 1821–1912, and its patient registers. For a fixed hospital, verify its holding location in the series description. Some fixed-facility series are held at regional archives. [S3 @2026-11-22]
+
+## Check regimental records named in pension testimony
+
+When a regimental surgeon’s pension testimony names wartime records, record the source and what the witness recalls. According to Cathryn Hondros’s talk, regimental medical records could be used to check part of the testimony in one case [S6†]. In Samuel Brooks’s case, assistant surgeon John Turnbull drew on the 105th Ohio’s morning sick report, prescription book and his memory. Special Examiner A. H. Sweetzer reported finding dates, the nature of the wounds and the soldier’s disposition in those books [S7]. Look for the books by regiment and period. Cite each wartime entry you can verify. When you have the examiner’s account alone, attribute the reported agreement to him. The books’ survival and location remain open.
 
 ## Check personal papers and final statements
 

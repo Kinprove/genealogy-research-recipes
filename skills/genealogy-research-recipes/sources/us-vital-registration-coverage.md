@@ -216,6 +216,10 @@ Not verified:
 
 - **S113:** MyHeritage, [Missouri Births](https://www.myheritage.com/research/collection-10932/missouri-births). Collection description and reported start year read 2026-11-22. The catalogue describes records from 1910 onward, earlier than the date in the 2023 announcement.
 
+- **S114:** Texas Department of State Health Services, [Marriage/Divorce Indexes](https://www.dshs.texas.gov/vital-statistics/marriage-divorce-records/marriage-divorce-indexes). Read the marriage-index year table and coverage notes on 2026-12-09. The first group is labeled 1966–1969. The files are compilations of submissions and do not establish comprehensive coverage.
+
+- **S115:** Texas Legislature, [Family Code, chapter 2](https://tcss.legis.texas.gov/resources/FA/htm/FA.2.htm), sections 2.206, 2.208 and 2.209. Read the issuing-clerk, recording and certified-copy provisions on 2026-12-09. The statute covers the return and recorded license. Availability in a particular county or for a particular historical year requires a holdings check.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -232,3 +236,4 @@ Not verified:
 - Kinprove procedural synthesis from the catalogues, custodians and research guide cited as S72 to S77 and S79 — FSL-1.1-MIT (kinprove-original)
 - Family Tree Magazine articles and episodes and MyHeritage Blog articles, cited as S80, S84, S86, S89, S94, S96, S101, S105, S109, S111 — Third-party works, paraphrased with attribution (adapted)
 - Kinprove procedural synthesis of the archival, catalogue and government sources cited in S80–S113 — FSL-1.1-MIT (kinprove-original)
+- Texas DSHS and Family Code — Documentation facts paraphrased with source attribution (adapted)

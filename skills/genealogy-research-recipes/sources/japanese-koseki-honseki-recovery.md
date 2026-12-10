@@ -40,6 +40,8 @@ The sequence of steps, the failure list and the request packet are authored synt
 
 - **S30:** [Geoshape Repository, historical Ōshima village in Wakayama](https://geoshape.ex.nii.ac.jp/city/resource/30B0060026.html). Read 2026-12-08. Used for the historical locality identifiers and the warning about reconstructed municipal boundaries.
 
+- **S31:** FamilySearch, [Japan, Village Records, 709–1982](https://www.familysearch.org/en/search/collection/1398719). Read the available indexed collection description on 2026-12-09. The provider description gives the name, collection identifier, browse route and examples of available record types. Direct retrieval was incomplete and individual images were outside this check.
+
 ## Credits
 
 - Kinprove original procedural synthesis. Presenter facts are paraphrased and cited as S1 (Koji Sekiguchi, BYU Family History Library, 30 May 2024) and S2 (Koji Sekiguchi, BYU Family History Library, 12 Nov 2025). Legal and fee details are paraphrased from official authority pages linked inline. Other details are paraphrased from the third-party pages S6, S8, S12 and S15. — FSL-1.1-MIT (kinprove-original)
@@ -52,3 +54,4 @@ The sequence of steps, the failure list and the request packet are authored synt
 - Japanese name parsing guidance adapted from the MyHeritage Blog (S20) and scoped using the National Language Council’s report (S21) — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Koseki access and earlier-surname search guidance adapted from the MyHeritage Blog (S25, S27) using Sendai City guidance (S26) and the Japanese consulate's passport form (S28) — Third-party source material, rights retained by the respective holders (adapted)
 - Geoshape Repository, S29–S30 — Historical municipality lookup guidance paraphrased with attribution (adapted)
+- FamilySearch village records catalogue — Documentation facts paraphrased with source attribution (adapted)

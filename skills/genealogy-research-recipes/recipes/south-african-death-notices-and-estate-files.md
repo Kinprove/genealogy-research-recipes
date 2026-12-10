@@ -11,7 +11,7 @@ handoff: ["probate-case-document-inventory", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 351}
+router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 396}
 ---
 
 # Recover a South African death notice inside an estate file
@@ -29,6 +29,8 @@ For Bloemfontein, check the *Orange Free State, Estate Files, 1951–2006* image
 ## Read the death notice as an informant’s statement
 
 Look for the death notice, will, inventory and distribution account within the packet. Extract recorded parents, spouses and children from the notice, and distinguish that report from the information on a civil death certificate. Preserve the informant and notice date where the form supplies them [S3], [S4].
+
+When tracing an immigrant household, record whose address each is and the date or period it describes. The Death Notice (J294) issued under the Administration of Estates Act, 1965 asks for the deceased’s ordinary residence during the 12 months before death in item 7 and the signer’s name and address in item 19 [S7]. Keep those addresses separate and check the labels on the historical notice in hand. From the available excerpt of the WikiTree Roundup, one researcher had death records giving addresses and relatives’ names while the arrival date and reason for the move remained open [S6†].
 
 ## Return packet
 

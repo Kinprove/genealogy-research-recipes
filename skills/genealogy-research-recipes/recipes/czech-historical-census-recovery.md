@@ -11,7 +11,7 @@ handoff: ["austrian-confessional-register-routing","historical-place-name-resolu
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":["request"],"contact":[]}
-router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 93}
+router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 110}
 ---
 
 # Find and read historical Czech census schedules
@@ -27,6 +27,8 @@ Lednická and Jáchimová's Telč example sends Telč-area returns to SOkA Jind�
 Use [place-name resolution](historical-place-name-resolution.md) for competing Czech and German names. Search for *sčítací operáty* by locality and year, looking under the historical parent municipality for a small settlement. Use any name index as a pointer to the return. If the index is absent or misses the household, browse the town or district return by municipality, year and house number. [S1] [S12] [S13]
 
 Use the Moravian Land Archives' [Sčítací operáty](https://www.mza.cz/scitacioperaty/) for the districts it lists, including in South Moravia, and the Land Archives in Opava's [Digitální badatelna](https://www.archives.cz/web/digitalni_badatelna/informace/) for its north Moravian and Silesian districts. Use Třeboň's [DigiArchiv](https://digi.ceskearchivy.cz/DA?lang=cs) for South Bohemia and the part of Vysočina it covers. Check the archive's listed districts for the specific locality. For the State Regional Archives in Hradec Králové, follow its [guide to the separate census search](https://soahradec.gov.cz/napoveda-archivu-online/jak-nalezt-scitaci-operat/) to locate dated returns. [S1 @2026-11-22] [S6 @2026-11-22] [S7 @2026-11-22] [S8 @2026-11-22] [S13 @2026-11-22]
+
+The ÖFR presentation names FamilySearch, in the account from the available excerpt, as one place to look for digitized census returns alongside the district archive routes [S15 @2026-12-01]. Only metadata was retrieved for FamilySearch’s [Czech Republic, Censuses and Inhabitant Registers, 1800–1990](https://www.familysearch.org/en/search/collection/1930345) during the source check. The image route and district coverage were not independently verified [S16† @2026-12-01]. Confirm the locality, year and census record type in any result. Check the responsible archive if the images for that locality remain unconfirmed.
 
 For a deceased person in 1910, search MyHeritage's *1910 Czechia Census* by name, birth details and residence. Use the original schedule to check the birth date and place, who was listed in the household and their stated relationships. Continue with the archive for the specific locality and house when the index gives no hit. [S9 @2026-11-22] [S10 @2026-11-22]
 
@@ -59,6 +61,8 @@ Use the nationality entry when a surname suggests a different language. In Ledni
 ## Read the house and household divisions
 
 Read *čp.* as *číslo popisné*, the house number. Read each household division under that number and record the occupants, stated relationships, occupations and locator for each division. Keep an explicitly vacant division in the house record and count only occupied divisions in the occupied-household total. Lednická's 1921 Pustina account describes a vacant third division at čp. 145. The linked images could not be opened during the source check. [S11]
+
+The ÖFR description from the available excerpt includes co-resident grandparents, servants and journeymen among household members [S15]. The Czech Statistical Office lists birth date as item 7, birthplace as item 8, religious affiliation as item 12 and occupation as item 14 on the 1921 schedule [S5]. Where the form provides those fields, copy each entry at the precision given.
 
 Check each resident's recorded occupation before assigning a job associated with a building. In the same 1921 Pustina account, Lednická found no resident listed as a forester at the forester's lodge, čp. 149. The linked images could not be opened during the source check. Report what the occupation column says and keep any further inference about who worked there open. [S11]
 

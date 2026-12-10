@@ -14,7 +14,10 @@
 
 - **S7:** United States Postal Service, [Sources of Historical Information on Post Offices, Postal Employees, Mail Routes, and Mail Contractors](https://www.govinfo.gov/content/pkg/GOVPUB-P-PURL-gpo108029/pdf/GOVPUB-P-PURL-gpo108029.pdf). Official Register descriptions read 2026-11-21. Identifies the register’s dates, coverage and postal employee index.
 
+- **S8:** Laurie Werner Castillo, [14 Jun 2025 - Laurie Werner Castillo - Lost Towns & Cities](https://www.youtube.com/watch?v=1sdyLilADME). Community source. Publication date supplied as 2025-06-15. Supplied transcript excerpts read 2026-12-06. The video page did not load. The presenter suggests checking office operation and closure alongside evidence for the town’s own history.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and independent sources credited above — Source rights remain with their holders. Instructions and source details paraphrased with attribution (adapted)
+- Laurie Werner Castillo’s presentation cited as S8 — Supplied excerpt paraphrased with attribution, rights retained by the holder (adapted)

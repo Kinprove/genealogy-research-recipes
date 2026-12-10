@@ -11,7 +11,7 @@ handoff: ["bessarabia-moldova-record-routing", "galicia-bukovina-habsburg-record
 checked: "2026-11-02"
 checked_basis: "opened 2026-11-02"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Places and maps", "order": 81}
+router: {"section": "Record websites, libraries and maps", "group": "Places and maps", "order": 96}
 ---
 
 # Resolve a historical place name to dated, same-named candidates
@@ -45,6 +45,8 @@ Not covered here:
 - When a place was written from speech, record the speaker’s and listener’s languages. Test the sounds in the language of the place, including across Spanish–English and German–English spellings [S1], [S2], [S4], [S12]. Use associated places to limit the search; verify the match in an independent record (§7) [S3].
 - A compiled extract may silently regularise a place. Minert’s German church-record compilations normalise spellings and assign localities to 1871–1918 borders [S23]. Transcribe the place from the cited film or image and keep it beside the compiler’s identification.
 - Write down associated places from the same document or family records, such as a parent's parish, a stated district, or other places named in a letter. These limit where you search for sound-alikes [S1], [S15].
+
+- **Check the relative's own event in a tree biography.** When a historical tree biography gives an ambiguous place for a deceased relative, follow an existing public link to that relative's profile and compare the wording and citation for the same event. Ullrich's 2025 WikiTree slides illustrate family links and citations [S183]. For an ambiguous *York* cemetery reference, check the child's profile, following the suggestion from the available excerpt [S181]. Test York in England [S184] and York County in what is now Ontario [S185], and record burial and death localities separately. For the origin rendered *Lannarchshire* in the captions, compare the linked ancestor profiles, following the suggestion from the available excerpt [S182]. Test Lanarkshire in Scotland and Lancashire in England [S186]. Keep the reported origin, service posting and child's birthplace in separate fields. Treat profile wording as a lead and verify it against a dated record (§7).
 
 ## 2. List every same-named feature, not just towns
 
@@ -208,6 +210,10 @@ For a residence in or near former Cherokee lands, also plot it on Charles C. Roy
 - **Estonian parish and manor jurisdictions.** For a *kihelkond*, establish the church parish (*kirikukihelkond*) and the manor-based administrative parish (*halduskihelkond*) separately. Use the church-parish markings and manor boundaries on the *Eesti kohanimeraamat* map as leads [S152 @2026-11-22], [S153 @2026-11-22]. Follow the National Archives' guide to the historical map layers for a village's nineteenth-century manor and parish, and to the historical municipalities register for its rural municipality (*vald*) [S152 @2026-11-22], [S155 @2026-11-22], [S156 @2026-11-22].
 
 - **A village split across parishes.** When a dated account divides one village between two jurisdictions, check the event-date registers for both until a dated source places the household on one side. For an 1865 reference to Jalaslahti, check Sortavala and Impilahti, and test Janaslahti as an alternate search form [S175], [S176].
+
+- **Hochelaga in the 1891 Québec census.** Start in the Montréal area, following the lead from the available excerpt [S187]. Use Hopkins's 1879 atlas to orient the search [S189]. Library and Archives Canada lists *Hochelaga* as district 154 and *Hochelaga Ward* as sub-district G within it [S188]. Read both headings on the census schedule. If the record gives only the district, leave the ward and municipality open.
+
+- **Canada within New France.** When a compiled profile uses *Québec, Canada, Nouvelle-France* for a seventeenth-century event, use the historical sense of *Canada* as a search lead from the available excerpt [S190]. Check the underlying record's wording, date and issuer. Apply the French colonial reading when this evidence places the record under French rule. In that context, Canada referred to the St. Lawrence colony within the wider New France. Direct royal administration began in 1663 [S191]. Carry Québec as the event locality only when the record identifies it.
 
 ## 7. Narrow candidates only with independent, dated evidence
 

@@ -44,6 +44,22 @@ The sources supply the procedures demonstrated and the presenters' or author's s
 
 - **S32:** Collectie Overijssel, [Registers van naamsaanneming](https://collectieoverijssel.nl/zoekhulp/registers-van-naamsaanneming/). Archive guide read 2026-11-22 UTC. Used for comparing the recorded old and adopted names and the declaration's family details with church and civil entries. The archive describes children named with their ages in some acts and variation by municipality, including omissions of the old name.
 
+- **S33:** WikiTree, [WikiTree #SaturdayRoundup (14 Nov 2026) #Veterans #LestWeForget](https://www.youtube.com/watch?v=9eqgXYb4yrw), published 2026-11-14. Supplied transcript excerpts reviewed 2026-12-01. The speaker uses the baptism as the latest possible birth date when stating a minimum age at death. Review was limited to the excerpts because the video page could not be opened.
+
+- **S34:** WikiTree, [#WikiTree Holocaust Project's Auschwitz 2025 with Elaine and @sandypatak](https://www.youtube.com/watch?v=UOxIeKYiY8U). Supplied transcript excerpts reviewed 2026-12-02. The presenter points to marriage acts for parents’ names when birth records are closed. Review covered the supplied excerpts because the video page could not be opened.
+
+- **S35:** WikiTree, [WikiTree #SaturdayRoundup (16 Nov 2024) @fluteroots @uptergroveGreg](https://www.youtube.com/watch?v=ren8LXNDDuU), publication date supplied as 2024-11-17. Supplied transcript excerpts reviewed 2026-12-04. One excerpt discusses relatives adopting different surnames, including retaining a patronymic. In the other, the speakers suggest checking the previous generation to test whether the father's name is also a patronymic. Review was limited to the supplied excerpts because the video page could not be opened. The family's record links and adoption dates were not independently verified.
+
+- **S36:** WikiTree, [WikiTree Challenge 16 Jennifer Lopez (J.Lo) Wrap-up](https://www.youtube.com/watch?v=VenrbYwTTi4), publication date supplied as 2022-08-28. Supplied transcript excerpt reviewed 2026-12-04. The speaker discusses reading a spouse’s own marriage act for a statement that the spouse was legitimated by the parents’ marriage after the birth. Review was limited to the supplied excerpt because the video page could not be opened.
+
+- **S37:** Pieter Nieuwland, [*Friezen gezocht*](https://files.tresoar.nl/AFB/ffc35i1fwktcx6237.pdf#page=62), Tresoar and Centraal Bureau voor Genealogie, 2005, pp. 53 and 62. Pages 40, 62 and 63 read 2026-12-09 for historical death registration of infants, the given-name index and supplementary surname lists, and Mennonite birth registers with earlier entries.
+
+- **S38:** WikiTree, [Researching Your Dutch Ancestors w/Coen #WikiTree](https://www.youtube.com/watch?v=CpuOZ1mgDtk), publication date supplied as 2025-05-27. Supplied transcript excerpts reviewed 2026-12-05.  Used for the supplied case examples about restricted death acts, same-name infant records, and a father called deceased in his child’s act. The video page could not be opened.
+
+- **S39:** Yvette Hoitink, [How to Find Out Where Your Dutch Ancestors Were Buried](https://www.dutchgenealogy.nl/how-to-find-out-where-your-dutch-ancestors-were-buried/), published 2024-02-23. Burial-record section read 2026-12-09. Hoitink describes burial records that may remain with a church or municipality after 1811. The burial-date bound is the recipe’s inference from the recorded burial date.
+
+- **S40:** Stadsarchief Rotterdam, [Informatie doop-, trouw- en begraafregisters](https://stadsarchief.rotterdam.nl/informatie-doop-trouw-en-begraafregisters). Register table read 2026-12-09. The table lists Mennonite birth registers for 1700–1811 in archive 1-02, inventory numbers 138–139.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter demonstrations and statements cited as S1 (BYU Family History Library / Laurie Castillo), S2 and S3 (BYU Family History Library / Ina Robertson), S4 (GeneaVlogger), and retrieval leads from Yvette Hoitink's Dutch Genealogy articles S5–S7; archive, CBG and reference facts cited as S8–S23; corrections drawn from the IISG, the Amsterdam City Archives DTB guide, ECAL information sheets, the Stadsarchief Delft, CODART and archimon.nl — FSL-1.1-MIT (kinprove-original)
@@ -52,3 +68,5 @@ The sources supply the procedures demonstrated and the presenters' or author's s
 - Nationaal Archief, Old Go and Stadsarchief Rotterdam via Open Archives (S25–S27) — Archive descriptions and published register evidence paraphrased (adapted)
 - Esther Shuman / MyHeritage Blog and MyHeritage (S28–S29) — Collection descriptions paraphrased with attribution (adapted)
 - Aíne Lagan / MyHeritage Blog, Drents Archief and Collectie Overijssel (S30–S32) — Naming guidance and archival descriptions paraphrased with attribution (adapted)
+- WikiTree presentations and cases cited as S33, S34, S35, S36 and S38 — Supplied excerpts paraphrased with attribution, rights retained by their holders (adapted)
+- Tresoar and CBG guide, Yvette Hoitink’s burial guidance and Rotterdam’s register listing cited as S37, S39 and S40 — Paraphrased with attribution (adapted)
