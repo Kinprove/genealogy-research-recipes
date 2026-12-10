@@ -6964,5 +6964,17 @@
   "kind": "third-party-tool",
   "action": "hover over an existing frame",
   "checkpoint": "The WikiTree Record Annotator can read the open archive image locator and linked WikiTree profile identifiers"
+ },
+ {
+  "recipe": "wikitree-fan-chart-sourcing-audit.md",
+  "kind": "third-party-tool",
+  "action": "Open the deceased focus profile in the Tree Apps Fan Chart",
+  "checkpoint": "The WikiTree Tree Apps chart query sends the deceased focus profile’s ID to WikiTree and retrieves accessible profile details, relationships and biographies."
+ },
+ {
+  "recipe": "wikitree-fan-chart-sourcing-audit.md",
+  "kind": "third-party-tool",
+  "action": "Open the Bio Check link for the flagged deceased ancestor",
+  "checkpoint": "Opening the person pop-up’s Bio Check link sends the selected deceased ancestor’s profile ID to the WikiTree-hosted BioCheck app for a biography check."
  }
 ]
