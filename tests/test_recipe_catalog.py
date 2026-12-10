@@ -10,6 +10,7 @@ import subprocess
 import sys
 import tempfile
 import unittest
+from collections import Counter
 from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
@@ -199,22 +200,21 @@ class RecipeCatalogTests(unittest.TestCase):
 
     def test_readme_list_shows_every_recipe_once_under_its_group(self):
         listed, section, group = {}, None, None
+        link = re.compile(r"- \[.+\]\(" + re.escape(catalog.SKILL_PATH.as_posix()) + r"/recipes/(.+)\.md\)")
         for line in catalog.render_readme_list(self.items).splitlines():
             if line.startswith("### "):
                 section = line[4:]
             elif line.startswith("#### "):
                 group = line[5:]
             elif line.startswith("- ["):
-                rid = re.fullmatch(r"- \[.+\]\(" + re.escape(catalog.SKILL_PATH.as_posix()) + r"/recipes/(.+)\.md\)", line)[1]
+                rid = link.fullmatch(line)[1]
                 self.assertNotIn(rid, listed)
                 listed[rid] = (section, group)
         self.assertEqual(listed, {m["id"]: (m["router"]["section"], m["router"]["group"]) for m, _ in self.items})
 
     def test_readme_index_links_each_group_heading_with_its_count(self):
         rendered = catalog.render_readme_list(self.items)
-        counts = {}
-        for m, _ in self.items:
-            counts[m["router"]["group"]] = counts.get(m["router"]["group"], 0) + 1
+        counts = Counter(m["router"]["group"] for m, _ in self.items)
         index = re.findall(r"\[([^\]]+)\]\(#([^)]+)\) \((\d+)\)", rendered)
         self.assertEqual([group for group, _, _ in index], list(counts))
         for group, anchor, count in index:
@@ -222,6 +222,8 @@ class RecipeCatalogTests(unittest.TestCase):
                 self.assertIn(f"\n#### {group}\n", rendered)
                 self.assertEqual(anchor, catalog.heading_anchor(group))
                 self.assertEqual(int(count), counts[group])
+
+    def test_heading_anchor_matches_github_slug(self):
         self.assertEqual(catalog.heading_anchor("Finland: archives, parishes and population"),
                          "finland-archives-parishes-and-population")
 

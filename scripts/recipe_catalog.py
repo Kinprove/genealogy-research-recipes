@@ -274,8 +274,8 @@ def render_readme_list(catalog):
         sections.setdefault(route["section"], {}).setdefault(route["group"], []).append(m)
     lines = [LIST_START]
     for section, groups in sections.items():
-        links = " · ".join(f"[{group}](#{heading_anchor(group)}) ({len(items)})" for group, items in groups.items())
-        lines.append(f"- **{section}:** {links}")
+        links = [f"[{group}](#{heading_anchor(group)}) ({len(items)})" for group, items in groups.items()]
+        lines += [f"- **{section}:** " + " · ".join(links)]
     for section, groups in sections.items():
         lines += ["", "### " + section]
         for group, items in groups.items():
@@ -319,8 +319,9 @@ def generated_files(root, catalog):
         require(target in ids, f"SKILL.md: missing recipe {target}")
     yield skill_file, rendered
     readme = root / "README.md"
-    text = replace_region(readme.read_text(encoding="utf-8"), LIST_START, LIST_END, render_readme_list(catalog))
-    yield readme, replace_region(text, TABLE_START, TABLE_END, render_capabilities(catalog))
+    readme_text = replace_region(readme.read_text(encoding="utf-8"), LIST_START, LIST_END,
+                                 render_readme_list(catalog))
+    yield readme, replace_region(readme_text, TABLE_START, TABLE_END, render_capabilities(catalog))
 
 
 def main(argv=None):
