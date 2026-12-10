@@ -99,6 +99,10 @@ GEDmatch policy page, retrieved 2026-11-07:
 
 - **H11:** GEDmatch (Verogen), [Privacy Policy](https://www.gedmatch.com/privacy-policy-october-21-2025/), version of 21 October 2025. The uploader selects a privacy option for each upload, described in the policy's "DNA Data" section; government agencies compare kits through the separate GEDmatch PRO portal. What each option allows is set by GEDmatch's terms, which the recipe tells the reader to check at upload.
 
+### GEDmatch terms page
+
+- **H22:** GEDmatch (Verogen), [Terms of Service](https://www.gedmatch.com/terms-of-service-november-22-2024/), effective 22 November 2024, the version the site footer linked on 2026-12-10. Read in full 2026-12-10. Its "Restrictions" list forbids using the site in a manner that "crawls," "scrapes," or "spiders" any page or data "(through use of manual or automated means)", copies or stores any significant portion of the Content, or runs processes that place an unreasonable load on the site's infrastructure: "A violation of any of the foregoing is grounds for termination of your right to use or access the Site." The terms define Content as excluding Raw Data and Genealogy Data. Its "Raw DNA Data Provided to GEDmatch" section says violators of the terms will have their Raw Data deleted without warning and their access blocked; its "Termination of Service" section lets the administrators remove any Raw Data "for any reason, at any time, either with or without notice". The terms set no request rate or limit.
+
 ### Identity-state display sources
 
 - **S21:** Roberta Estes, DNAeXplained, [What Is a Sibling Anyway? Full, Half, Three-Quarters, Step, Adopted, Donor-Conceived & Twins](https://dna-explained.com/2023/04/26/what-is-a-sibling-anyway-full-half-three-quarters-step-adopted-donor-conceived-twins/), published 2023-04-26, read 2026-11-12. Used for: fully identical regions can be seen at 23andMe and GEDmatch but not at FamilyTreeDNA, MyHeritage or Ancestry; large green areas in GEDmatch graphics in full siblings; scattered very small green spots in half siblings.
