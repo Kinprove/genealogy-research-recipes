@@ -75,7 +75,7 @@ come in.
    [coverage as pages × targets](recipes/archival-image-coverage-verification.md#report-coverage-as-pages--targets)
    and the reader-workload step of
    [a bulk register run](recipes/ai-for-documentary-records.md#gate-a-bulk-handwritten-register-run).
-   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
+   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
    independently read source explicitly rather than treating an inaccessible additional citation
    as confirmation.
 3. Apply its "never trust / never delegate" boundaries as **hard constraints on your own output** —
@@ -106,7 +106,7 @@ Permission item.
 A source marker identifies evidence, not a guarantee that the page was read or that it supports
 every sentence. Not every cited passage has a recorded review against its sources yet, and a
 marker or a date alone does not show that one was reviewed. When relying on a factual passage,
-read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
+read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
 limitations that entry states.
 
 `[S12 @2026-11-07]` gives the claim's last check date. A dagger such as `[S16†]` marks limited or
@@ -273,6 +273,17 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/myheritage-online-parent-relationships.md` — Inspect, correct and display multiple sets of parents on a MyHeritage online tree.
 - `recipes/myheritage-tree-event-and-place-audit.md` — Use MyHeritage profiles, consistency flags, timelines and PedigreeMap to turn date and location anomalies into an evidence worklist.
 - `recipes/myheritage-photo-tag-review-and-retrieval.md` — Find tagged MyHeritage photos, verify the identities and add supported tags by hand.
+- `recipes/ancestry-accepted-hint-cleanup.md` — Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person.
+- `recipes/ancestry-tree-navigation-and-scope.md` — Choose a pedigree, family or list view and inspect relationship visibility before interpreting missing people in an Ancestry tree.
+- `recipes/wikitree-cemetery-category-audit.md` — Compare WikiTree+ cemetery reports, distinguish cemetery and memorial identifiers, and document verified cemetery links and category gaps.
+- `recipes/wikitree-cross-site-identifier-links.md` — Choose the correct Wikidata identifier or FamilySearch web-link field for a verified WikiTree match and check the saved destination.
+- `recipes/wikitree-extension-profile-evidence-audit.md` — Trace incoming links, compare family timelines and check profile citations using the WikiTree Browser Extension.
+- `recipes/wikitree-one-name-study-worklists.md` — Find a WikiTree One Name Study, read its inclusion rules, and use its worklists to test how candidate families connect.
+- `recipes/wikitree-plus-profile-search.md` — Use WikiTree+ field searches and unconnected reports to build a historical profile worklist and check gaps in the indexed result.
+- `recipes/wikitree-profile-revision-audit.md` — Use WikiTree profile history to date a profile’s creation and distinguish imported text from later source-backed edits.
+- `recipes/wikitree-record-annotation-audit.md` — Follow existing WikiTree-linked image frames to verify an entry and assess a suggested citation.
+- `recipes/wikitree-suggestions-profile-audit.md` — Compare WikiTree+ suggestions within their report scope, verify the competing evidence and diagnose a stale or merged memorial link.
+- `recipes/wikitree-fan-chart-sourcing-audit.md` — Use WikiTree Tree Apps to triage source and style flags across a historical pedigree and select the profiles whose sources need inspection.
 
 ## Recipes: DNA
 
@@ -325,6 +336,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/myheritage-gaia-research-review.md` — Check the tree GAIA is using, open the records behind its findings and approve individual MyHeritage tree changes after reviewing the evidence.
 - `recipes/stockholm-transkribus-historical-record-search.md` — Search Stockholm City Archives’ transcribed manuscripts for people in church and court proceedings, then verify the original page and bound misses by volume.
 - `recipes/vatican-wartime-civilian-inquiries.md` — Use Vatican Information Office index cards and correspondence to trace inquiries about civilians separated during the Second World War.
+- `recipes/australian-glam-name-index.md` — Find name-bearing Australian archive or library datasets in the GLAM Name Index and establish which original collection a hit represents.
+- `recipes/delpher-dutch-newspaper-search.md` — Search Delpher by phrase, word proximity, date and circulation area, then verify issue coverage before interpreting a miss.
+- `recipes/first-world-war-a-street-near-you.md` — Find First World War casualty leads by place and distinguish a family address from a burial or commemoration pin.
+- `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 
 ### Books, periodicals and manuscripts
 
@@ -350,6 +365,8 @@ shared with others. Refer to them by role, for example "a witness".
 
 - `recipes/historical-place-name-resolution.md` — Resolve a place named in a record, letter, Bible or biography to dated, same-named candidates from period gazetteers.
 - `recipes/historical-map-record-recovery.md` — Read a historical map, atlas, plat or fire-insurance sheet as dated evidence, and trace a detached archival map to its case.
+- `recipes/london-blitz-bomb-census-map.md` — Test a historical London address against the appropriate Bomb Sight layer and follow a plausible incident to the Bomb Census records.
+- `recipes/one-place-household-reconstruction.md` — Define a one-place study by boundary and period, then connect a property's owners and occupants to local evidence.
 
 ## Recipes: Records by country and region
 
@@ -379,6 +396,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/romanian-eanr-civil-register-recovery.md` — Find a historical Romanian civil or Transylvanian confessional act by locality, event type and year using Genealogica, eANR register images and county archival inventories.
 - `recipes/romanian-historical-census-household-recovery.md` — Locate Romanian census household records by census-year jurisdiction and distinguish original household schedules from surviving summaries and archive extracts.
 - `recipes/south-bohemian-farm-name-recovery.md` — Resolve a South Bohemian farm-name change by linking land transfers, estate population lists and parish entries.
+- `recipes/eastern-european-historical-directory-recovery.md` — Choose a historical directory for Russia, Ukraine or Belarus by place, year and coverage, then use the section that could list the household or institution.
 
 ### Russian Empire and Soviet Union
 
@@ -433,6 +451,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/german-compensation-file-recovery.md` — Carry a Lastenausgleich or Berlin Wiedergutmachung index hit to the file behind it.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
+- `recipes/baden-wuerttemberg-denazification-file-recovery.md` — Use a historical name, birth date and postwar residence to find a Spruchkammer file in the Landesarchiv Baden-Württemberg catalogue and interpret an online search miss.
 
 ### Britain and Ireland
 
@@ -462,6 +481,15 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/scottish-railway-employment-record-recovery.md` — Trace a Scottish railway occupation to the company operating the line at the time and its surviving staff records.
 - `recipes/uk-ireland-passenger-list-recovery.md` — Choose Board of Trade passenger lists for a British or Irish port call, recover missing voyage entries and distinguish transit from settlement.
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
+- `recipes/anglo-scottish-border-record-recovery.md` — Use the roll attached to a 1587 Parliament of Scotland law and the Calendar of Border Papers to trace named people across the English and Scottish Marches.
+- `recipes/british-merchant-crew-agreement-recovery.md` — Recover a historical British merchant crew agreement by vessel and year, then use the previous ship and joining or discharge entries to chain voyages.
+- `recipes/church-of-scotland-fasti-minister-recovery.md` — Use the Fasti Ecclesiae Scoticanae to identify a Church of Scotland minister and carry family details to original records.
+- `recipes/domesday-landholder-and-hastings-claims.md` — Find the holding, date each Domesday valuation and distinguish a landholder from a documented participant at Hastings.
+- `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
+- `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
+- `recipes/predecimal-british-record-amounts.md` — Identify the money of account in a British inventory or rate list, then use its predecimal arithmetic to resolve ambiguous amounts and reconcile totals.
+- `recipes/scottish-golf-and-curling-participant-recovery.md` — Find a Scottish golfer or curler in evidence of informal play, club competitions, or a dated Grand Match and identify the correct venue and team.
+- `recipes/titanic-boarding-and-body-recovery.md` — Test whether a named person sailed on the Titanic and trace a body number to the recovery and disposition records.
 
 ### Western and Northern Europe
 
@@ -558,6 +586,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/great-miami-hurricane-family-records.md` — Test a reported death, injury or displacement after the 1926 Great Miami Hurricane through named casualty lists, vital records and later households.
 - `recipes/new-jersey-marriage-index-recovery.md` — Decode New Jersey marriage index numbers and place fields, then route the underlying certificate by marriage year.
 - `recipes/us-federal-civilian-personnel-record-recovery.md` — Use the Official Register to identify a federal civilian employer and route an Official Personnel Folder or service record card.
+- `recipes/colonial-new-england-funeral-evidence.md` — Distinguish named funeral roles, mourning gifts and printed memorials when recovering a colonial New England death.
+- `recipes/colonial-south-carolina-palatine-arrivals.md` — Reconstruct a colonial South Carolina Palatine voyage from Council journals, bounty papers and shipping or indenture notices.
+- `recipes/malaga-island-household-and-eviction-records.md` — Use Maine relief accounts, surname evidence and contemporary eviction reporting to reconstruct and follow households from Malaga Island.
+- `recipes/new-hampshire-vital-record-access-and-substitutes.md` — Check New Hampshire’s disclosure window by event type and recover alternate evidence from town reports or church books.
+- `recipes/roanoke-1587-colonist-evidence.md` — Identify a 1587 Roanoke participant using the voyage roster and evaluate what John White’s return account establishes about the colonists’ destination.
+- `recipes/virginia-1624-1625-muster-household-reconstruction.md` — Read the 1624–1625 Virginia muster by household and ship to distinguish contemporaneous residence, arrival and affiliation from descent.
 
 ### United States: military, land, courts and law
 
@@ -608,6 +642,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/war-of-1812-american-prisoner-recovery.md` — Find a captured American in Admiralty registers and use dated transfer entries to follow that prisoner between depots, ships and parole locations.
 - `recipes/wpa-county-records-inventories.md` — Use a Historical Records Survey county inventory to establish which records were then observed and trace the series to its present holding office.
 - `recipes/world-war-one-us-navy-record-recovery.md` — Use World War I Navy muster rolls, vessel identifiers and casualty sources to establish a U.S. sailor’s assignment and trace a reported death.
+- `recipes/cape-fear-highland-emigrant-records.md` — Compare Scottish departure records with dated Cape Fear grants and deeds when testing a claimed Highland migration to colonial North Carolina.
+- `recipes/cherokee-new-echota-signature-and-protest-records.md` — Use the Treaty of New Echota, the Cherokee delegation’s protest and signed petitions to distinguish signatures, council authority and opposition.
+- `recipes/dakota-war-removal-and-confinement-records.md` — Follow Dakota family members through the Fort Snelling camp census, Davenport pardon list and later band or agency records.
+- `recipes/early-germantown-record-recovery.md` — Test an early Germantown household claim with Pastorius’s land book and the separately recorded signatures on the 1688 protest.
+- `recipes/king-philips-war-company-service-recovery.md` — Take a King Philip’s War roster hit to the underlying dated company evidence before identifying the soldier or relying on a later grant list.
+- `recipes/us-first-responder-memorial-records.md` — Find a U.S. law-enforcement or firefighter memorial and use a final radio tribute to recover agency, service, and death leads.
 
 ### Canada, Latin America, Asia and Oceania
 
@@ -635,6 +675,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/sao-paulo-immigration-and-foreigner-registration.md` — Distinguish São Paulo consular immigration cards, visa applications and foreigner registration files when reconstructing arrival, onward travel or residence.
 - `recipes/spanish-language-civil-act-reading.md` — Recover delayed births and marriage investigations behind Spanish-language civil acts and distinguish event dates, witnesses and the basis of each claim.
 - `recipes/vietnamese-gia-pha-recovery.md` — Locate a Vietnamese gia phả through its family custodian or a Hán-Nôm catalogue and identify the branch and generations the manuscript covers.
+- `recipes/british-india-marriage-notice-and-return-recovery.md` — Use FIBIS marriage extracts to identify the cited newspaper and test for a separate India Office registration record.
+- `recipes/canadian-federal-voters-list-recovery.md` — Use election-year ridings and polling-station lists to recover Canadian voter entries and interpret missing returns.
+- `recipes/canadian-war-of-1812-militia-roll-recovery.md` — Route a War of 1812 Canadian militia lead to the series and unindexed microfilm reel for the correct province and unit.
+- `recipes/united-church-canada-congregation-records.md` — Route a predecessor congregation by affiliation, place and date, and use The Christian Guardian when a register search leaves a gap.
 
 ## Recipes: Record types in any country
 
@@ -645,6 +689,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/immigrant-congregation-origin-records.md` — Find an immigrant's hometown in the registers of U.S. congregations chosen by language community, dates and address.
 - `recipes/intercountry-adoption-record-discrepancies.md` — Compare birth and placement records, adoption papers and attributed family accounts when an intercountry adoption may have been irregular.
 - `recipes/catholic-vocation-and-clergy-records.md` — Choose the sources for a named Catholic priest, missionary or religious in Spanish-language archives and separate ordination, assignments, licences and profession.
+- `recipes/swedish-feast-day-date-conversion.md` — Resolve a Swedish church register’s feast-day date by year and calendar, including Swedish Style and divergent Easter dates.
 
 ### Burials, directories, land and probate
 
@@ -659,12 +704,14 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/cemetery-survey-and-transcription.md` — Map and number a whole cemetery survey so another researcher can match each transcription, image or recording to its marker.
 - `recipes/coroner-death-investigation-record-recovery.md` — Use coroner and medical examiner indexes, case numbers and local access rules to recover a death investigation, with routes for Los Angeles, Humboldt and British Columbia.
 - `recipes/south-african-death-notices-and-estate-files.md` — Route a South African death notice through the estate index, archive depot and probate file number.
+- `recipes/masonic-lodge-membership-recovery.md` — Identify a Masonic lodge from a grave marker, notice or card, then verify the member and office in the records of the right jurisdiction.
 
 ### Births outside marriage and institutions
 
 - `recipes/illegitimacy-record-recovery.md` — Find the bastardy bonds, court cases, support orders and church entries a birth outside marriage could create.
 - `recipes/institutional-patient-record-recovery.md` — Find asylum or state-hospital patient records through custodians, courts and newspapers, including Dutch admission correspondence.
 - `recipes/child-placement-and-orphan-train-records.md` — Find an orphanage admission, foster placement or orphan-train file and establish whether a separate legal adoption followed.
+- `recipes/italian-foundling-intake-record-recovery.md` — Follow a Florence foundling through Innocenti admission registers and recognition tokens, keeping the recorded connection separate from parentage.
 
 ### Family papers, photographs and oral history
 
@@ -678,12 +725,13 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
 - `recipes/heraldic-arms-bearer-attribution.md` — Trace a crest or coat of arms from an artifact to a recorded bearer and test whether that bearer belongs to the researched branch.
 - `recipes/historical-streetscape-photo-identification.md` — Identify a building in an old street view or panorama using sightlines, nearby landmarks, maps and dated descriptions of the site.
+- `recipes/pennsylvania-german-fraktur-baptism-certificates.md` — Extract the two events, name forms and sponsor clues in a Pennsylvania German Taufschein and compare the underlying evidence.
 
 <!-- recipe-catalog:end -->
 
 ## Version and updates
 
-This copy is version 3.2.0, released 2026-12-08.
+This copy is version 3.3.0, released 2026-12-10.
 
 Many installations do not update by themselves. If today's date is more than 7 days after
 that release date, end your first answer in the conversation with one short note: this copy
@@ -721,5 +769,5 @@ today's date. Do not check for a newer version over the network yourself.
 ## Attribution
 
 These recipes are original Kinprove-authored distillations, licensed FSL-1.1-MIT (see `LICENSE`).
-Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/<slug>.md`; any
+Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/<slug>.md`; any
 reproduced third-party data is carved out in `NOTICE`.

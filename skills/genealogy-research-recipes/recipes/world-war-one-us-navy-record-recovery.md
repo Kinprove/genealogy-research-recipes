@@ -11,7 +11,7 @@ handoff: ["us-marine-corps-muster-and-wwi-unit-records","world-war-two-us-navy-b
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 311}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 345}
 ---
 
 # Trace a U.S. Navy sailor’s assignment and death in World War I
@@ -42,4 +42,4 @@ For naval medical documentation, check RG 52’s medical certificates and casual
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/world-war-one-us-navy-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/world-war-one-us-navy-record-recovery.md).

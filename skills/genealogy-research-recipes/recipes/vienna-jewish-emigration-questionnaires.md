@@ -11,7 +11,7 @@ handoff: ["austrian-confessional-register-routing","holocaust-register-and-survi
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":["third-party-tool"],"contact":[]}
-router: {"section": "Records by country and region", "group": "Jewish records", "order": 136}
+router: {"section": "Records by country and region", "group": "Jewish records", "order": 154}
 ---
 
 # Recover a Vienna Jewish emigration questionnaire and its household
@@ -46,4 +46,4 @@ Record application date, proposed destination and stated travel date in separate
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/vienna-jewish-emigration-questionnaires.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/vienna-jewish-emigration-questionnaires.md).

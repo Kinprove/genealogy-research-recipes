@@ -11,7 +11,7 @@ handoff: ["court-case-file-recovery", "probate-case-document-inventory", "histor
 checked: null
 checked_basis: null
 capabilities: {"browse": ["Helsinki City Archives finding aids, digitized minutes and historical newspapers"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 240}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 268}
 ---
 
 # Recover a Helsinki municipal decision or court proceeding

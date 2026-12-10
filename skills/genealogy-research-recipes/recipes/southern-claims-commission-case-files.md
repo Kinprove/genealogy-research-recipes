@@ -11,7 +11,7 @@ handoff: ["us-freedpeople-record-recovery", "us-federal-court-case-file-recovery
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 281}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 315}
 ---
 
 # Recover and read a Southern Claims Commission case file
@@ -23,6 +23,8 @@ Use this recipe for a Civil War-era property or supply claim by a Southern Union
 According to the presenter’s advice for a Quaker claimant, search across allowed, disallowed and barred claims. [S1†]
 
 Use the consolidated claimant index on M87 roll 14. Record the spelling, state, office number, report number and disposition before opening a file. Use the disposition to select the record group below. [S2 @2026-11-18]
+
+For North Carolina family research involving slavery, follow Family Tree Magazine’s lead to the Commission records. [S9 @2026-12-08] If the person may have testified or been named in someone else’s claim, use the geographical list on M87 roll 13 to find candidate claimants by the person’s county of residence. [S10 @2026-12-08] [S11 @2026-12-08] The St. Louis County Library links to the North Carolina list and to the FamilySearch catalog entry for M87. [S12 @2026-12-08] Look up each candidate claimant in the consolidated index on roll 14 and use the disposition below to find the case file. [S11 @2026-12-08]
 
 ## Route by the actual disposition
 

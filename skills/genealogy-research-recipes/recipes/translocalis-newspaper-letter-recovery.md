@@ -11,7 +11,7 @@ handoff: ["historical-newspaper-section-search", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 233}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 261}
 ---
 
 # Find Finnish newspaper letters by signature, author and place
@@ -62,4 +62,4 @@ Return the issue date, title, page and clipping locator for each printing, with 
 who supplied any author attribution and the evidence linking the printings. Keep a recorded reprint
 distinct from independent reporting.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).

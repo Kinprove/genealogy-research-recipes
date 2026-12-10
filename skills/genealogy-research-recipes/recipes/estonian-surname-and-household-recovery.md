@@ -11,7 +11,7 @@ handoff: ["archival-image-coverage-verification", "russian-revision-list-househo
 checked: null
 checked_basis: null
 capabilities: {"browse": ["Rahvusarhiiv VAU, AIS, Saaga and Onomastika", "historical registers and tax lists"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
-router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 97}
+router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 114}
 ---
 
 # Trace an Estonian household across surname assignment
@@ -72,4 +72,4 @@ Give the manor, parish and village for each candidate, the original and normaliz
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/estonian-surname-and-household-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/estonian-surname-and-household-recovery.md).

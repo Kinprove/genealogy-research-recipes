@@ -11,7 +11,7 @@ handoff: ["british-colonial-slave-registers", "us-freedpeople-record-recovery", 
 checked: "2026-11-21"
 checked_basis: "read 2026-11-21"
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Books, periodicals and manuscripts", "order": 70}
+router: {"section": "Record websites, libraries and maps", "group": "Books, periodicals and manuscripts", "order": 85}
 ---
 
 # Trace a person or forced movement in SlaveVoyages
@@ -40,4 +40,4 @@ A name or route match identifies a candidate. Require a record linkage before id
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/slavevoyages-person-and-voyage-linkage.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/slavevoyages-person-and-voyage-linkage.md).

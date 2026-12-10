@@ -11,7 +11,7 @@ handoff: ["probate-case-document-inventory"]
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 177}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 205}
 ---
 
 # Recover Dutch civil acts and the church register kept before civil registration
@@ -45,6 +45,10 @@ A failed search on WieWasWie or Open Archieven (openarchieven.nl) does not show 
 For a death in Zuid-Holland in 1900–1942, use MyHeritage's *Netherlands, South Holland, Civil Deaths, 1900-1942* (collection 21023) [S28 @2026-11-20] [S29 @2026-11-20]. Check the collection's list of civil registration offices. Search by the deceased's name and any known death date or place. Compare the indexed birth year, death date and place, and the parents' and spouse's names where present [S29 @2026-11-20]. Follow a candidate to the full civil act. If the office is unlisted or the search comes up empty, continue in the municipality's death tables and register.
 
 A miss can also mean that the act is not yet public. Throughout the Netherlands, birth acts become public after 100 years, marriage acts and their supplements after 75 years, and death acts after 50 years [S19]. The Zeeuws Archief gives the same terms and says registers with recent acts cannot be inspected [S12]. For an act still within its term, a miss in the public records says nothing about whether the event happened.
+
+When the birth act is still closed, check the person’s own public marriage act for named parents, according to the supplied project discussion excerpt [S34†]. Record the names with the marriage act as their source and leave the birth act marked unexamined.
+
+If the civil death act is closed, consider an independently accessible burial register. According to the supplied Dutch research excerpt, access restrictions can explain a missing death act [S38†]. Hoitink notes that post-1811 burial registers may remain with the church or municipality [S39]. If an entry identifies the same person, use its burial date as the latest possible death date. Preserve the separate burial date and leave the exact death date unknown unless the entry gives it.
 
 ## Once civil registration starts, use the marriage supplements to reach the church
 
@@ -81,6 +85,10 @@ Search both the home town and the church that served it. Robertson recalled rela
 
 Put the Mennonite (Doopsgezind) and Walloon Reformed registers on that list too, before you call a church-period event missing. Walloon Reformed registers are written in French, so read them with French record terms. [S8], [S10]
 
+For a Frisian church register, check how the index is sorted before counting a miss under the surname. Nieuwland describes indexes typically arranged by given name. An added surname list can point back to the given-name entries [S37]. Read the register entry before accepting the match.
+
+For a Mennonite birth before civil registration, check whether the congregation kept a separate birth register. Nieuwland describes Frisian books that sometimes recorded earlier births retrospectively [S37]. Rotterdam lists a 1700–1811 Mennonite birth series in access number 1-02, inventory numbers 138–139 [S40]. Compare the birth years in the entries with the period you need before using the register to interpret a miss.
+
 ## Give each church-register date its own role
 
 - **Burial:** the date in a pre-1811 burial register is usually a burial date, not a death date. Many entries are really fee records (lists of amounts paid for the burial). Some entries do also give the date of death. Copy a death date only when the entry states one, and never put a burial date in a death field. [S2]
@@ -90,21 +98,33 @@ Put the Mennonite (Doopsgezind) and Walloon Reformed registers on that list too,
 - **Baptism:** a baptism date is not a birth date unless the entry records both. Typical gaps give an estimate only. Catholic baptisms usually took place within one or two days of birth, often on the day of birth. Reformed baptisms usually took place on the following Sunday, and in some northern provinces up to several weeks later. Record a birth date estimated this way as "on or before [baptism date], estimated", never as a calculated birth date. [S2]
 - **Mennonite baptism:** Doopsgezind congregations baptized only adults, so their baptism date is an adult baptism. Never use it as a birth or infant-baptism date. Find the birth in another source. [S8], [S9]
 
+When the baptism and death records identify the same person, use the baptism date as the latest possible birth date if the actual birth date remains unknown. According to the supplied WikiTree excerpt, the presenter used that bound to estimate a minimum age at death [S33†]. Report the elapsed age from baptism to the recorded death as a lower bound.
+
 ## Different surnames do not rule out siblings
 
 When siblings have different surnames, reconstruct the household before the eldest married or left home. Check each sibling’s patronymic and any name-adoption declaration (naamsaanneming). Married children could already be using a different surname [S1]. The regional archive dates many registers to 1812/13 [S19]. Castillo’s Groningen city demonstration showed 1812 and 1826 under the Catalog subject “Names, personal” [S1]. Check the specific municipality and later rounds. In nearby Haren eight declarations survive from 1826, including Albert Jans taking Van Dijken [S26]. Use the names and children actually written in each declaration to test the link.
 
+When searching earlier church registers for relatives of a person in a name-adoption act, test surname variants separately for each relative. According to the supplied WikiTree excerpt, members of one family chose different names, and some kept a patronymic [S35†]. Search each relative using the patronymic and other locally documented forms as appropriate.
+
 A patronymic kept as a second name can point to the father's given name. These end in -sen, -szoon, -szen or -se for men and -dochter or -dr for women. Treat this as a search clue only, never as proof of parentage. [S1]
+
+If the father’s name could also be a patronymic, look for his own baptism or marriage entry and compare the suspected patronymic with his father’s recorded given name. This follows the earlier-generation check reported in the supplied WikiTree excerpt [S35†].
 
 ## Read recognition wording before accepting a father
 
 If compiled trees agree on a father, transcribe the act’s wording for the unmarried mother, the child and the person making any recognition (erkenning). In the recorded search participants debated an abbreviated word and a father repeated across several trees [S4]. The act was not independently read for this example. Obtain the complete entry, any marginal recognition and the marriage supplements for both spouses before assigning a father. Record a legal acknowledgment in the role the document gives.
+
+If the bride’s or groom’s marriage act says that their parents’ marriage legitimated them, transcribe which spouse the clause names. According to the supplied WikiTree example, that wording led to a marriage after the named spouse’s birth [S36†]. Follow the date and place stated in the clause when available. Otherwise, start with the years from that spouse’s birth through their own marriage and look for the parents’ act.
 
 ## Search a couple as two people, then check the spouse
 
 For Willem Kool and Neeltje Noordzij, try a paired search using the prefixes Wil (Willem or Wilhelm), N for Neeltje and Noordz before the variable ij/ei ending. Leave the patronymic blank and sort by date [S3]. Check each person’s role before copying an event. In the Charlois marriage index for 26 July 1848, Willem and Neeltje appear as parents of the groom, Cleis Kool. The entry points to Rotterdam City Archives, archive 2, inventory 545, act 1848.13, folio 16v [S27]. Retrieve that folio to verify the index.
 
 Add a child's baptism, a death or a marriage to the couple's events only when the record ties it to that couple. If the record names a spouse or mother, it must be the same person; a different name excludes the record. If it names no spouse, as many baptism and burial entries name only the father, keep the event as a candidate until other evidence ties it to the same couple. Several men in one town may share a name. Treat a given name reused after a child's death as a hypothesis, and test it as the proof recipe describes.
+
+Before linking a same-name death act to an adult, check the recorded age and parents. According to the supplied Dutch research excerpt, one search encountered a stillborn child and a different infant with other parents [S38†]. Nieuwland discusses children recorded in the historical death register when they died by the time of registration [S37]. Record what the act says about the child and keep those candidates separate from the adult.
+
+If a child’s death act explicitly calls their father deceased, check which father the wording names. According to the supplied Dutch research excerpt, the presenter used a daughter’s death act to bound her father’s death [S38†]. Cite the child’s act for death on or before its date according to that declaration, and continue looking for the father’s own act.
 
 ## After the population registers, request the CBG card
 

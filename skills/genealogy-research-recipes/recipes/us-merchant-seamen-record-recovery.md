@@ -11,7 +11,7 @@ handoff: ["us-national-archives-finding-aids-and-microfilm", "us-military-servic
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 305}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 339}
 ---
 
 # Trace a U.S. merchant seaman through protection papers and voyage records
@@ -64,4 +64,4 @@ Return one row per document with the creating port, date, vessel, locator and th
 a planned posting separate from a documented voyage. Use [evidence
 judgment](evidence-proof-judgment.md) for conflicting identities.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/us-merchant-seamen-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-merchant-seamen-record-recovery.md).

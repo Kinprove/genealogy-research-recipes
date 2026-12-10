@@ -11,7 +11,7 @@ handoff: ["state-archives-county-records-guides","land-index-book-series-recover
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 308}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 342}
 ---
 
 # Trace a Virginia ordinary’s operator and site
@@ -38,4 +38,4 @@ Use the Library of Virginia’s Mutual Assurance Society guide for a possible in
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/virginia-ordinary-license-and-site-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/virginia-ordinary-license-and-site-recovery.md).

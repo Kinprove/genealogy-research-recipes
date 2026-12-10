@@ -11,7 +11,7 @@ handoff: ["irish-land-valuation-occupancy-series","irish-probate-and-deed-recove
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 174}
+router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 193}
 ---
 
 # Find and interpret an Ulster freeholder or poll-book entry
@@ -40,4 +40,4 @@ Use a register as evidence of recorded eligibility. Use a poll book’s named ca
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/ulster-freeholder-poll-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/ulster-freeholder-poll-records.md).

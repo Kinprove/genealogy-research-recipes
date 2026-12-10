@@ -11,7 +11,7 @@ handoff: ["historical-place-name-resolution", "city-directory-observation-workfl
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 208}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 236}
 ---
 
 # Reconstruct residence across Finnish parish and municipal records
@@ -36,4 +36,4 @@ Follow page references through successive communion books (rippikirjat, RK) and 
 
 Build a timeline with the observation date, the date of any reported event, the exact address level and the source. Use [historical place-name resolution](historical-place-name-resolution.md) to identify an estate or croft and [city-directory observation workflow](city-directory-observation-workflow.md) to compare editions.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/finnish-parish-residence-and-moves.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/finnish-parish-residence-and-moves.md).

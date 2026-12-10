@@ -11,7 +11,7 @@ handoff: ["italian-stato-civile-parish-record-recovery", "holocaust-register-and
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 219}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 247}
 ---
 
 # Trace Italian Second World War captivity across prisoner records
@@ -46,4 +46,4 @@ For each entry, return the date and its meaning, place, recording authority, ide
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/italian-second-world-war-captivity-records.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/italian-second-world-war-captivity-records.md).

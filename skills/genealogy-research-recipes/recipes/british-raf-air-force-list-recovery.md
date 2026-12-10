@@ -11,7 +11,7 @@ handoff: ["british-army-first-world-war-service-records", "evidence-proof-judgme
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 164}
+router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 183}
 ---
 
 # Trace British RAF service through Air Force Lists and personnel records
@@ -41,4 +41,4 @@ Use the MyHeritage United Kingdom, Royal Air Force Personnel collection when its
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/british-raf-air-force-list-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/british-raf-air-force-list-recovery.md).

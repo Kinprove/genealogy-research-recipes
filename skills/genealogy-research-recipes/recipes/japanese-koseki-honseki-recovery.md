@@ -11,7 +11,7 @@ handoff: []
 checked: "2026-11-07"
 checked_basis: "opened 2026-11-07"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 319}
+router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 359}
 ---
 
 # Recover the kanji name and honseki before requesting a Japanese koseki
@@ -83,6 +83,8 @@ These are follow-on leads, not substitutes for the koseki.
 - **Map certificates are a separate product.** The indexed [MOJ fee table](https://www.moj.go.jp/MINJI/TESURYO/index.html) calls this 地図等情報: from 1 April 2025, 500 yen by written application, 470 yen online with postal delivery and 440 yen online with counter collection. Only indexed text was checked; direct retrieval returned HTTP 403, so the full table was not read [S13]. These are map-information certificate fees, not a charge for the old land ledger. Confirm the applicable map, parcel unit and current fee with the bureau.
 - **Family temple (bodaiji) and its death register (kakochō).** In the Edo period everyone had to be affiliated with a Buddhist temple (the terauke system), which was tied to the ban on Christianity ([Kotobank](https://kotobank.jp/word/%E6%AA%80%E5%AE%B6%E5%88%B6%E5%BA%A6-1363649)). Use the oldest honseki to identify the family's affiliated temple, then ask about its death register and graves. The presenter warns that entries may give only a Buddhist posthumous name that differs from the koseki name. Temples may also refuse to show records to people who have no existing connection. [S1]
 - **Local history journals.** Look in local libraries and history museums. Many are not digitized, so contact them directly. [S1]
+
+- **Historical village documents (murakata kiroku).** From the available excerpt of the FamilySearch catalogue, *Japan, Village Records, 709–1982* (collection 1398719) offers browse images and lists possible types such as religious affiliation registers, tax records and Buddhist or Shinto documents [S31 @2026-12-09]. Use the historical village recovered in step 3 to find the relevant grouping. Check which record types and years are available for that village and record the precise browse location using [FamilySearch practical record workflows](familysearch-practical-record-workflows.md).
 
 ## Return a koseki request packet
 

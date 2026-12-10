@@ -11,7 +11,7 @@ handoff: ["illegitimacy-record-recovery", "child-placement-and-orphan-train-reco
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Family papers, photographs and oral history", "order": 362}
+router: {"section": "Record types in any country", "group": "Family papers, photographs and oral history", "order": 409}
 ---
 
 # Trace a Vaud foundling from baptism to a naming decision
@@ -37,4 +37,4 @@ If a later parish entry cites the earlier register, follow the named parish and 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/vaud-foundling-baptism-and-naming-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/vaud-foundling-baptism-and-naming-records.md).

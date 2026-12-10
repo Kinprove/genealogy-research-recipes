@@ -11,7 +11,7 @@ handoff: ["spanish-civil-parish-record-routing", "catholic-parish-diocesan-recor
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 221}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 249}
 ---
 
 # Recover a Mérida–Badajoz cleric’s ordination files
@@ -38,4 +38,4 @@ After identifying the candidate, search the series for beneficios curados, congr
 
 For a baptismal copy in the packet, recover the original through [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md). Use [Spanish record routing](spanish-civil-parish-record-routing.md) for the diocese at the event date and for other civil or parish records.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).

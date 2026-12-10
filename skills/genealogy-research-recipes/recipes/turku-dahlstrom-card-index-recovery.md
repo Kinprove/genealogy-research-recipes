@@ -11,7 +11,7 @@ handoff: ["land-index-book-series-recovery", "probate-case-document-inventory"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 230}
+router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 258}
 ---
 
 # Follow Turku’s Dahlström cards to municipal records
@@ -58,4 +58,4 @@ recovery](land-index-book-series-recovery.md) or the [probate
 inventory](probate-case-document-inventory.md). Return the card locator, the underlying record locator
 and any unverified index-only leads.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/turku-dahlstrom-card-index-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/turku-dahlstrom-card-index-recovery.md).

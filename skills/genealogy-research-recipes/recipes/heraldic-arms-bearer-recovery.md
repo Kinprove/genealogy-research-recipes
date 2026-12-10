@@ -31,3 +31,5 @@ For colonial Virginia, according to the presenter, start with Crozier’s *Virgi
 ## Test descent under the issuing authority
 
 Identify the authority and the original named bearer. Find the grant, confirmation or relevant visitation record. For an English or Welsh claim, check the descent rules applicable to the line and any exception that applies before relying on a male-line pedigree. For any other jurisdiction, use its own rules. Verify each parent-child link independently of the armorial evidence, using [evidence and proof](evidence-proof-judgment.md) for unresolved links [S3], [S4].
+
+For an Irish grant, copy the named grantee and the wording that identifies any heirs or descendants covered. According to Claire Bradley, a grant may extend to the grantee’s heirs depending on its wording [S7†]. The National Library of Ireland describes a 1554 grant by the first Ulster King of Arms to Nicholas Stanyhurst and his descendants [S8]. Use the grant’s terms to identify the line to prove, then verify each link as described above.

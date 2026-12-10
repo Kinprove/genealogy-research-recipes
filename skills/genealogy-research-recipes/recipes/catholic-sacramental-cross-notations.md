@@ -11,7 +11,7 @@ handoff: []
 checked: "2026-11-07"
 checked_basis: "opened 2026-11-07"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Church and congregation registers", "order": 337}
+router: {"section": "Record types in any country", "group": "Church and congregation registers", "order": 381}
 ---
 
 # Follow Catholic baptism–marriage cross-notations between parishes
@@ -21,6 +21,8 @@ Use this when a Catholic baptism or marriage index hit, or an image of the entry
 ## Know the rule: Ne temere, Easter 1908
 
 The papal decree *Ne temere* (dated August 1907) took effect on Easter Sunday, 19 April 1908. Its article IX §2 requires the pastor who performs a marriage to notify the pastor of each party's baptism parish, either directly or through the bishop's office (the episcopal curia), and requires the marriage to be noted in the book of baptisms. This is why marriage entries state baptism parishes and why baptism entries carry marriage notes. One presenter says that in baptism registers "after Easter 1908, you may begin to see this extra column" with the marriage [S2]. Another presenter describes the marriage priest writing to the baptism priest [S1]. The 1917 Code of Canon Law, in force from 19 May 1918, kept the duty in canons 470 §2 and 1103 §2, except for a secret marriage of conscience (canon 1107) [S6, S7, S8, S9]. The 1983 Code, in force from 27 November 1983, keeps it in canons 535 §2 and 1122 [S9, S10, S11]. So the rule has applied without a break since Easter 1908, apart from marriages of conscience: a missing note after that date is a gap in compliance or survival, not in the rule.
+
+**Classify the parish letter before following it.** Copy the sender, date and what the letter attests. From the available excerpt of the Irish dispensations talk, a priest in the person’s other parish replies before the wedding to confirm that the person is Catholic and has not already married [S18]. The Galway and Clonfert guide lists proof of freedom to marry and a baptism certificate separately [S19]. Use a stated baptism place to locate the baptism entry. If the letter gives only the issuing parish, treat that parish as a search lead. The 1911 instruction distinguishes the checks before the wedding from the notice sent to the baptism parish after the wedding. Use the date and place on that notice to locate the marriage entry [S20].
 
 Read the label and wording of each annotation. Besides marriage, canon 535 §2 of the Latin Church’s 1983 Code specifies confirmation, adoption, sacred orders, perpetual profession in a religious institute and changes of canonical status [S10]. The ordinary register has an exception for a marriage celebrated secretly under canon 1133 [S11]. Under the 2015 revision of canon 1682 §2, once a declaration of nullity takes effect it must be noted in the marriage and baptismal registers [S13]. Distinguish each later entry by event and date.
 

@@ -11,7 +11,7 @@ handoff: ["child-placement-and-orphan-train-records", "family-interviews-and-ora
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": ["request", "upload"], "contact": ["contact"]}
-router: {"section": "Record types in any country", "group": "Church and congregation registers", "order": 339}
+router: {"section": "Record types in any country", "group": "Church and congregation registers", "order": 383}
 ---
 
 # Reconcile names, dates and consent in intercountry adoption records
@@ -72,4 +72,4 @@ For a missing-child comparison made through Argentina’s Comisión Nacional por
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/intercountry-adoption-record-discrepancies.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/intercountry-adoption-record-discrepancies.md).

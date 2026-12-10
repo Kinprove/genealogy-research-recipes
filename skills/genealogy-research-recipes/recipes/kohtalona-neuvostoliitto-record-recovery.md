@@ -11,7 +11,7 @@ handoff: ["russian-military-repression-record-episodes", "soviet-personal-file-r
 checked: "2026-11-22"
 checked_basis: "Read 2026-11-22"
 capabilities: {"browse": ["Kohtalona Neuvostoliitto"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Russian Empire and Soviet Union", "order": 124}
+router: {"section": "Records by country and region", "group": "Russian Empire and Soviet Union", "order": 142}
 ---
 
 # Trace a Finn in Russia or the Soviet Union through Kohtalona Neuvostoliitto
@@ -32,4 +32,4 @@ For a card that points to EK-Valpo, inspect the police person card and look for 
 
 Keep allegations, statements made under interrogation, sentences and executions as distinct claims. Apply the skill’s privacy rule for third persons in sensitive files. Use [Russian military and repression records](russian-military-repression-record-episodes.md) and [Soviet personal files](soviet-personal-file-recovery.md) for the underlying episodes.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/kohtalona-neuvostoliitto-record-recovery.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/kohtalona-neuvostoliitto-record-recovery.md).

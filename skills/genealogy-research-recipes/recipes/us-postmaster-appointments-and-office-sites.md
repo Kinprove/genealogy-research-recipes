@@ -11,7 +11,7 @@ handoff: ["historical-map-record-recovery", "city-directory-observation-workflow
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 291}
+router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 325}
 ---
 
 # Trace a U.S. postmaster appointment and post office location
@@ -21,6 +21,8 @@ Find a U.S. postmaster by office and date, distinguish appointment from confirma
 ## Choose the appointment register
 
 Start with the historical post office name, which may differ from the town name. According to the presenter, begin with the RG 28 series descriptions and select the appointment register by date [S1†]. Browse M1131 for 1789–1832 and check the volume’s own arrangement, including the alphabetical ranges for volumes 6 and 7. For 1832–September 1971, browse M841 by state, county and office name. If an office was renamed, work back through successive county frames. [S2] [S3] [S4] [S6]
+
+According to the supplied excerpt of Laurie Werner Castillo’s talk, check when the locality’s post office operated [S8†]. In M1131 volumes 2–7 and M841, record establishment and discontinuance dates where the entry gives them [S2] [S4]. The M841 key uses `Dis.` for discontinued and `Reest.` for reestablished [S4]. Record each dated office event separately from the town’s settlement and incorporation dates.
 
 ## Separate appointment from confirmation
 
@@ -43,4 +45,4 @@ For the office’s location, browse M1126 site reports, 1837–1950, by state or
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/us-postmaster-appointments-and-office-sites.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-postmaster-appointments-and-office-sites.md).

@@ -11,7 +11,7 @@ handoff: ["english-nonregister-record-recovery", "court-case-file-recovery", "ev
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 169}
+router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 188}
 ---
 
 # Reconstruct an English Chancery suit from its separate series
@@ -40,4 +40,4 @@ Extract the witness, any stated relationship to the parties, the place, and the 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/english-chancery-equity-suit-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/english-chancery-equity-suit-recovery.md).

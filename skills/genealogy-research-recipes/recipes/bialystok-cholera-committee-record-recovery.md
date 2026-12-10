@@ -11,7 +11,7 @@ handoff: ["polish-parish-and-civil-register-routing", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 90}
+router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 107}
 ---
 
 # Trace Białystok households through the 1831 cholera committee papers
@@ -41,4 +41,4 @@ Read the notes alongside deaths and check for orphan lists. Extract each survivi
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3874a1eb256cbf7168c47ca8c35ebf3b13e640ae/skills/genealogy-research-recipes/sources/bialystok-cholera-committee-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/bialystok-cholera-committee-record-recovery.md).
