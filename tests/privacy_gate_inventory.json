@@ -6958,5 +6958,11 @@
   "kind": "third-party-tool",
   "action": "open the report’s linked tree search using its current token",
   "checkpoint": "A branch search sends the report’s tree token and any entered event or locality terms to WikiTree+"
+ },
+ {
+  "recipe": "wikitree-record-annotation-audit.md",
+  "kind": "third-party-tool",
+  "action": "hover over an existing frame",
+  "checkpoint": "The WikiTree Record Annotator can read the open archive image locator and linked WikiTree profile identifiers"
  }
 ]
