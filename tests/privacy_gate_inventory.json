@@ -6922,5 +6922,29 @@
   "kind": "link",
   "action": "attach the WikiTree web reference",
   "checkpoint": "FamilySearch and the viewers of that tree receive the deceased person’s WikiTree URL, the two profiles’ association and any text entered with the link."
+ },
+ {
+  "recipe": "wikitree-extension-profile-evidence-audit.md",
+  "kind": "third-party-tool",
+  "action": "Enable **Source Previews**",
+  "checkpoint": "The WikiTree Browser Extension can access the open profile biography, cited details and linked profile identifiers"
+ },
+ {
+  "recipe": "wikitree-extension-profile-evidence-audit.md",
+  "kind": "third-party-tool",
+  "action": "open it from the profile's **Find** menu",
+  "checkpoint": "The WikiTree Browser Extension uses the selected profile identifier to look up incoming profile and page links"
+ },
+ {
+  "recipe": "wikitree-extension-profile-evidence-audit.md",
+  "kind": "third-party-tool",
+  "action": "Open **Family Timeline**",
+  "checkpoint": "The WikiTree Browser Extension can read event and relationship fields for the subject and immediate family"
+ },
+ {
+  "recipe": "wikitree-extension-profile-evidence-audit.md",
+  "kind": "third-party-tool",
+  "action": "family selector displays source information from the chosen relative",
+  "checkpoint": "The WikiTree Browser Extension can read the chosen relative’s profile identifier and source details"
  }
 ]
