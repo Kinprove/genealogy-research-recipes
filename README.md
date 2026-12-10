@@ -56,6 +56,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Check and add links from Wikidata and FamilySearch to WikiTree](skills/genealogy-research-recipes/recipes/wikitree-cross-site-identifier-links.md)
 - [Audit WikiTree profile evidence with the browser extension](skills/genealogy-research-recipes/recipes/wikitree-extension-profile-evidence-audit.md)
 - [Find research leads in a WikiTree One Name Study](skills/genealogy-research-recipes/recipes/wikitree-one-name-study-worklists.md)
+- [Build and audit a WikiTree+ profile search](skills/genealogy-research-recipes/recipes/wikitree-plus-profile-search.md)
 - [Review a MyHeritage profile Hint before copying facts or relatives](skills/genealogy-research-recipes/recipes/myheritage-profile-hint-extraction.md)
 - [RootsMagic: Reconcile a Local Tree with Ancestry and FamilySearch](skills/genealogy-research-recipes/recipes/rootsmagic-tree-reconciliation-workflow.md)
 - [Turn MyHeritage Family Statistics charts into tree audit worklists](skills/genealogy-research-recipes/recipes/myheritage-family-statistics-worklists.md)
@@ -1018,6 +1019,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [wikitree-dna-tester-links](skills/genealogy-research-recipes/recipes/wikitree-dna-tester-links.md) | wikitree, familytreedna | — | — | link | — | required |
 | [wikitree-extension-profile-evidence-audit](skills/genealogy-research-recipes/recipes/wikitree-extension-profile-evidence-audit.md) | historical WikiTree profiles and their sources | — | WikiTree Browser Extension | third-party-tool | — | required |
 | [wikitree-one-name-study-worklists](skills/genealogy-research-recipes/recipes/wikitree-one-name-study-worklists.md) | WikiTree | — | — | — | — | — |
+| [wikitree-plus-profile-search](skills/genealogy-research-recipes/recipes/wikitree-plus-profile-search.md) | WikiTree, WikiTree+ | — | — | third-party-tool | — | required |
 | [world-war-one-us-navy-record-recovery](skills/genealogy-research-recipes/recipes/world-war-one-us-navy-record-recovery.md) | public catalogues and historical records | — | — | — | — | — |
 | [world-war-two-us-navy-battle-records](skills/genealogy-research-recipes/recipes/world-war-two-us-navy-battle-records.md) | public catalogues, documentation and historical records | — | — | third-party-tool, request | — | required |
 | [wpa-county-records-inventories](skills/genealogy-research-recipes/recipes/wpa-county-records-inventories.md) | historical inventories and bibliographic catalogs, county and state archives series descriptions | — | — | — | contact | required |
