@@ -432,6 +432,18 @@ deceased, so a miss there is not a negative [P97 @2026-11-12]. Vera Miller repor
 give the full name, birth and death dates, the cemetery and the grave's location, with gravestone
 photographs [P98 @2026-11-12]. Read a hit against its photograph or the cemetery's own record.
 
+For a Ukrainian burial, also search MemoriaMap (memoriamap.com.ua) by surname, one person at a
+time. Its terms bar scripts, headless or agent-driven browsers and AI assistants from bulk or
+systematic extraction of its records without a written licence, and forbid hiding MemoriaMap as
+the source. Tell the user this, copy no records in bulk and cite the site. Its data come from the
+headstones and burial registers of the communities that digitise their cemeteries with it, so a
+miss is not a negative [P308 @2026-12-10]. On 2026-12-10 its home page reported 223,711 burials
+in 141 cemeteries in 82 towns and villages, 196,264 of them with a name read from the headstone
+[P309 @2026-12-10]. They include all 55 cemeteries of the Drohobych community in Lviv oblast, and
+a DOU news report says a burial page shows the headstone photograph, the person's details and GPS
+coordinates [P310 @2026-12-10]. Those names and dates are the site's reading of the stone: save
+the burial page's link and transcribe the photograph blind before using them (section 3).
+
 For a Polish burial, do not stop at Find a Grave or BillionGraves either. Search Grobonet
 (grobonet.com), a nationwide search fed by local cemetery systems. Then find the city's own
 cemetery-administration locator by searching `[city] wyszukiwarka grobów` ('grave search');
