@@ -11,7 +11,7 @@ handoff: ["family-papers-and-bible-register-dating"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Family papers, photographs and oral history", "order": 401}
+router: {"section": "Record types in any country", "group": "Family papers, photographs and oral history", "order": 412}
 ---
 
 # Read a Pennsylvania German birth and baptism certificate

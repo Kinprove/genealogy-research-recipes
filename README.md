@@ -50,6 +50,7 @@ no tools or hooks, and makes no network calls of its own. To set it up, see [Ins
 - [Family Tree Maker: Ancestry Sync, FamilySearch Branches, Places, Web Search, Undo and Guest Sharing](skills/genealogy-research-recipes/recipes/ftm-research-workflows.md)
 - [Manage biological, adoptive and foster parents in MyHeritage](skills/genealogy-research-recipes/recipes/myheritage-online-parent-relationships.md)
 - [Retrieve and verify MyHeritage photo tags](skills/genealogy-research-recipes/recipes/myheritage-photo-tag-review-and-retrieval.md)
+- [Repair an incorrectly accepted Ancestry hint](skills/genealogy-research-recipes/recipes/ancestry-accepted-hint-cleanup.md)
 - [Review a MyHeritage profile Hint before copying facts or relatives](skills/genealogy-research-recipes/recipes/myheritage-profile-hint-extraction.md)
 - [RootsMagic: Reconcile a Local Tree with Ancestry and FamilySearch](skills/genealogy-research-recipes/recipes/rootsmagic-tree-reconciliation-workflow.md)
 - [Turn MyHeritage Family Statistics charts into tree audit worklists](skills/genealogy-research-recipes/recipes/myheritage-family-statistics-worklists.md)
@@ -619,6 +620,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [american-revolutionary-loyalist-record-recovery](skills/genealogy-research-recipes/recipes/american-revolutionary-loyalist-record-recovery.md) | record catalogues and documentation | — | — | — | — | — |
 | [american-voter-register-eligibility](skills/genealogy-research-recipes/recipes/american-voter-register-eligibility.md) | record catalogues and original images | — | — | — | — | — |
 | [amsterdam-archival-record-recovery](skills/genealogy-research-recipes/recipes/amsterdam-archival-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
+| [ancestry-accepted-hint-cleanup](skills/genealogy-research-recipes/recipes/ancestry-accepted-hint-cleanup.md) | public collections and documentation | — | — | third-party-tool | — | required |
 | [ancestry-dna-match-investigation](skills/genealogy-research-recipes/recipes/ancestry-dna-match-investigation.md) | ancestrydna | — | browser extension view comparison (optional) | link, publish | contact | required |
 | [ancestry-pro-tools-tree-worklists](skills/genealogy-research-recipes/recipes/ancestry-pro-tools-tree-worklists.md) | public catalogues, documentation and historical records | — | — | export | — | required |
 | [ancestry-record-search-recovery](skills/genealogy-research-recipes/recipes/ancestry-record-search-recovery.md) | ancestry | — | — | publish, request | — | required |

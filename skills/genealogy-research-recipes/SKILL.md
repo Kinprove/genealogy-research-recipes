@@ -273,6 +273,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/myheritage-online-parent-relationships.md` — Inspect, correct and display multiple sets of parents on a MyHeritage online tree.
 - `recipes/myheritage-tree-event-and-place-audit.md` — Use MyHeritage profiles, consistency flags, timelines and PedigreeMap to turn date and location anomalies into an evidence worklist.
 - `recipes/myheritage-photo-tag-review-and-retrieval.md` — Find tagged MyHeritage photos, verify the identities and add supported tags by hand.
+- `recipes/ancestry-accepted-hint-cleanup.md` — Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person.
 
 ## Recipes: DNA
 

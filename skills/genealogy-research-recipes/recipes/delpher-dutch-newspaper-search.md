@@ -11,7 +11,7 @@ handoff: ["newspaper-finder-title-coverage"]
 checked: "2026-12-09"
 checked_basis: "Checked 2026-12-09"
 capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 65}
+router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 76}
 ---
 
 # Recover a historical newspaper notice in Delpher
