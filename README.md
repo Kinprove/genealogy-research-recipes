@@ -11,6 +11,9 @@ It is one [Agent Skill](https://code.claude.com/docs/en/skills) for Claude, Code
 and OpenClaw, by [Kinprove](https://kinprove.io). It needs no Kinprove account or API key, registers
 no tools or hooks, and makes no network calls of its own. To set it up, see [Install](#install).
 
+Licence: FSL-1.1-MIT. [What it allows](#license) includes professional genealogists using the
+recipes in their research for clients.
+
 ## Recipes
 
 ### Research method
@@ -515,7 +518,9 @@ Each recipe's sources are in [`sources/`](skills/genealogy-research-recipes/sour
 CI checks every change offline: each recipe is reachable from the skill, every link resolves,
 and the safeguards that the test cases rely on still appear in the recipes. A second suite gives
 an agent synthetic research questions and checks that it opens the right recipes and follows
-their safeguards. Commands, rules and recorded results: [docs/evaluation.md](https://github.com/Kinprove/genealogy-research-recipes/blob/main/docs/evaluation.md).
+their safeguards. It runs on demand, not for every release; CI installs the plugin in OpenClaw,
+registers it in Hermes when the Hermes integration changes and for each release, only validates
+the Claude and ClawHub packages, and does not run Codex. Commands, rules and recorded results: [docs/evaluation.md](https://github.com/Kinprove/genealogy-research-recipes/blob/main/docs/evaluation.md).
 
 ## Install
 
@@ -529,6 +534,12 @@ their safeguards. Commands, rules and recorded results: [docs/evaluation.md](htt
 
 Update with `claude plugin update genealogy-research-recipes@kinprove`, or turn on
 **Enable auto-update** for the `kinprove` marketplace under `/plugin` → **Marketplaces**.
+
+To stay on one release, add the marketplace at that release's tag from
+[Releases](https://github.com/Kinprove/genealogy-research-recipes/releases), for example
+`/plugin marketplace add Kinprove/genealogy-research-recipes#vX.Y.Z`, then install the plugin
+as above. An already added marketplace must be removed first:
+`claude plugin marketplace remove kinprove` removes it and uninstalls the plugin.
 
 **Claude.ai and the Claude desktop app:** **Customize → Plugins → Add → Add marketplace**, enter
 `Kinprove/genealogy-research-recipes`, then add `genealogy-research-recipes`. Update with
@@ -571,6 +582,16 @@ repository instead:
 hermes plugins install Kinprove/genealogy-research-recipes --no-enable
 hermes plugins enable genealogy-research-recipes
 ```
+
+To stay on one release, add `--ref` with the full 40-character SHA of that release's commit from
+[Releases](https://github.com/Kinprove/genealogy-research-recipes/releases):
+
+```sh
+hermes plugins install Kinprove/genealogy-research-recipes --ref <full-commit-sha> --no-enable
+```
+
+Updates skip a pinned copy. To move it, run the same command with `--force` and another SHA.
+Remove the plugin with `hermes plugins remove genealogy-research-recipes`.
 <!-- platform:hermes:end -->
 
 <!-- platform:openclaw:start -->
