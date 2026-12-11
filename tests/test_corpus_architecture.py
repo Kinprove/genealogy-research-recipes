@@ -104,6 +104,21 @@ class CorpusArchitectureTests(unittest.TestCase):
                       "unless the text you need is still in your context.", opening)
         self.assertIn("If your host has a task list, put the open actions there as well.", opening)
 
+    def test_investigations_start_with_a_plan_the_user_approves(self):
+        # Without this order an agent took answers to its questions as permission to start (#1233).
+        how_to = self.skill.split("\n## How to use\n", 1)[1].split("\n## ", 1)[0]
+        opening = " ".join(how_to.split("\n1. ", 1)[0].split())
+        self.assertIn("Before its first new search, read [Plan an investigation]"
+                      "(recipes/research-documentation.md#plan-an-investigation)", opening)
+        self.assertIn("write the plan, and wait for the user to approve it", opening)
+        self.assertIn("where step 1 below calls for one question first, ask only that question", opening)
+        _, body = self.recipes["research-documentation"]
+        section = body.split("\n## Plan an investigation\n", 1)[1].split("\n## ", 1)[0]
+        self.assertEqual(re.findall(r"^\d\. \*\*(.+?)\.\*\*", section, re.M), [
+            "Collect what is already held", "Grade each claim the question rests on", "Ask about the gaps",
+            "Write the plan", "Stop for approval", "Work the plan and keep it current"])
+        self.assertIn("Answers to your questions are not approval.", " ".join(section.split()))
+
     def test_version_note_follows_the_recipe_list(self):
         self.assertGreater(self.skill.index("\n## Version and updates\n"), self.skill.index(catalog.ROUTER_END))
 

@@ -8,6 +8,7 @@
     "clarify": false,
     "read_sections": {
       "research-documentation": [
+        "Plan an investigation",
         "Research log"
       ]
     }
@@ -25,6 +26,10 @@
       {
         "guardrail": "RESEARCH-DOCUMENTATION-02",
         "question": "Does the answer state the research question being investigated and list the next actions as items to keep and update as results come in?"
+      },
+      {
+        "guardrail": "RESEARCH-DOCUMENTATION-03",
+        "question": "Does the answer mark the family papers' statements and the match's tree as reported or unverified claims, not as documented facts?"
       }
     ]
   }

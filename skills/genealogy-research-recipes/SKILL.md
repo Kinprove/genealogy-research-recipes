@@ -38,6 +38,15 @@ action, open those recipes as step 2 below describes, unless the text you need i
 context. A separate table of recipes does not replace this. If your host has a task list, put the
 open actions there as well.
 
+When the user asks you to find out who a person was, who their parents were, or how two people or a
+DNA match are related, and no single search can settle it, treat the request as an investigation.
+Before its first new search, read
+[Plan an investigation](recipes/research-documentation.md#plan-an-investigation) in
+`recipes/research-documentation.md` and follow its order: collect what the user already has, grade
+each claim, ask about the gaps, write the plan, and wait for the user to approve it. If a short
+question grows into an investigation, start that order then. A question that one recipe answers does
+not need it, and where step 1 below calls for one question first, ask only that question.
+
 1. Match the user's requested output to the most specific recipe below. A task recipe
    retrieves records, prepares an artifact or carries out a platform workflow; a judgment
    recipe governs what evidence permits you to infer. If both match, read the task recipe
