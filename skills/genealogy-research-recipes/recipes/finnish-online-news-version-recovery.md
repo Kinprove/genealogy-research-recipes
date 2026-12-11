@@ -11,7 +11,7 @@ handoff: ["rootsweb-broken-link-recovery", "newspaper-finder-title-coverage", "s
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["publish", "third-party-tool"], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 71}
+router: {"section": "Nordic countries", "group": "Finland: newspapers, letters and folklore", "order": 2480}
 ---
 
 # Recover a dated version of a Finnish online news article
@@ -38,4 +38,4 @@ Submit the verified public article URL to Save Page Now only with authorization 
 
 For a disappeared genealogy site, use [RootsWeb broken-link recovery](rootsweb-broken-link-recovery.md). For the locator and evidence citation, use [source citation](source-citation.md).
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/finnish-online-news-version-recovery.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/finnish-online-news-version-recovery.md).

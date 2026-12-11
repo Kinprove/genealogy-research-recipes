@@ -11,7 +11,7 @@ handoff: ["scottish-parish-statutory-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 196}
+router: {"section": "Britain and Ireland", "group": "Scotland", "order": 1650}
 ---
 
 # Trace a Church of Scotland minister in the Fasti
@@ -30,4 +30,4 @@ Copy the spouse, parents and children actually named for the minister’s househ
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/church-of-scotland-fasti-minister-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/church-of-scotland-fasti-minister-recovery.md).

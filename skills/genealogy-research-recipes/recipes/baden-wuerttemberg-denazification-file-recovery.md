@@ -11,7 +11,7 @@ handoff: ["german-compensation-file-recovery", "german-local-census-registration
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Germany", "order": 167}
+router: {"section": "Western Europe", "group": "Germany", "order": 1240}
 ---
 
 # Recover a Baden-Württemberg denazification file
@@ -35,4 +35,4 @@ For each candidate, give the chamber, file reference and whether an image was ac
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/baden-wuerttemberg-denazification-file-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/baden-wuerttemberg-denazification-file-recovery.md).

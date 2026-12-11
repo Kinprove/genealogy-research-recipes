@@ -11,7 +11,7 @@ handoff: ["newspaper-finder-title-coverage"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["published guides and historic records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 379}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Canada", "order": 3440}
 ---
 
 # Find Canadian United Church and predecessor congregation records
@@ -30,4 +30,4 @@ Miles Meyer reports that parts of The Christian Guardian can be searched and tha
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/united-church-canada-congregation-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/united-church-canada-congregation-records.md).

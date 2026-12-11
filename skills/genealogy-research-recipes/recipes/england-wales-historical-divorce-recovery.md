@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "historical-newspaper-section-search"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical divorce indexes and digitized case papers"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 187}
+router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1590}
 ---
 
 # Recover an England or Wales divorce petition and decree
@@ -44,4 +44,4 @@ For a wife’s early petition under the 1857 Act, read the pleaded grounds again
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/england-wales-historical-divorce-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/england-wales-historical-divorce-recovery.md).

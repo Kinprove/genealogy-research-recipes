@@ -11,7 +11,7 @@ handoff: ["spanish-civil-parish-record-routing", "catholic-parish-diocesan-recor
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 252}
+router: {"section": "Western Europe", "group": "Spain, Portugal and Andorra", "order": 1520}
 ---
 
 # Find a pastoral visitation and parish return in Mérida-Badajoz
@@ -35,4 +35,4 @@ Check the diocesan listing for estadísticas-parroquias as a separate route when
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/merida-badajoz-pastoral-visitation-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/merida-badajoz-pastoral-visitation-records.md).

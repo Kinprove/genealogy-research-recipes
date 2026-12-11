@@ -11,7 +11,7 @@ handoff: ["historical-place-name-resolution","archival-image-coverage-verificati
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":["third-party-tool"],"contact":[]}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 253}
+router: {"section": "Nordic countries", "group": "Denmark, Norway, Sweden and Iceland", "order": 1920}
 ---
 
 # Trace a Norwegian refugee through wartime Sweden
@@ -38,4 +38,4 @@ Use the crossing date and interview locality to look for a Swedish personal refu
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/norwegian-refugees-in-wartime-sweden.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/norwegian-refugees-in-wartime-sweden.md).

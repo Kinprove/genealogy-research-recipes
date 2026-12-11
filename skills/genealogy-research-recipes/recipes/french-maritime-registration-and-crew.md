@@ -11,7 +11,7 @@ handoff: ["french-departmental-record-routing","usa-immigration-search-recovery"
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 239}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1380}
 ---
 
 # Trace a nineteenth-century French sailor through maritime registers and crew rolls
@@ -34,4 +34,4 @@ Compare the French record’s occupation and release or disembarkation dates wit
 
 Return the district and registration number, ship and voyage locators, dated proof or uncertainty for the relevant leg, and the evidence joining the two identities. Use [French departmental routing](french-departmental-record-routing.md) for the recruitment register, [U.S. immigration search](usa-immigration-search-recovery.md) for arrival evidence and [evidence judgment](evidence-proof-judgment.md) to resolve conflicts.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/french-maritime-registration-and-crew.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/french-maritime-registration-and-crew.md).

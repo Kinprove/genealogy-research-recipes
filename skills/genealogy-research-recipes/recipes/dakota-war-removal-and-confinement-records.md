@@ -11,7 +11,7 @@ handoff: ["us-tribal-enrollment-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 348}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2580}
 ---
 
 # Trace a Dakota household through post-1862 confinement and removal records
@@ -26,4 +26,4 @@ According to the presenter, look for people named in the Mdewakanton census and 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/dakota-war-removal-and-confinement-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/dakota-war-removal-and-confinement-records.md).

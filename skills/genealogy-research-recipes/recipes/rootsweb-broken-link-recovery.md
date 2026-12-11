@@ -11,7 +11,7 @@ handoff: ["published-book-catalogue-and-full-text-discovery", "source-citation"]
 checked: "2026-11-21"
 checked_basis: "read 2026-11-21"
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 66}
+router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 650}
 ---
 
 # Recover a genealogy resource behind a broken RootsWeb link
@@ -49,4 +49,4 @@ For an accessible RootsWeb Wiki guide, record the original reference and publica
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/rootsweb-broken-link-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/rootsweb-broken-link-recovery.md).

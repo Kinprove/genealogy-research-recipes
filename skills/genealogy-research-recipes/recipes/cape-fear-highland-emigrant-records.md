@@ -11,7 +11,7 @@ handoff: ["land-index-book-series-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 346}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2770}
 ---
 
 # Trace a Highland emigrant to the colonial Cape Fear
@@ -26,4 +26,4 @@ Use a place already associated with the candidate in the Cape Fear region to ide
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/cape-fear-highland-emigrant-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/cape-fear-highland-emigrant-records.md).

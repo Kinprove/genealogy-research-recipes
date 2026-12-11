@@ -11,7 +11,7 @@ handoff: ["historical-place-name-resolution", "historical-map-record-recovery", 
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical property cards, municipal records, newspaper issues and photographs"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 242}
+router: {"section": "Nordic countries", "group": "Finland: farms, property and trades", "order": 2410}
 ---
 
 # Reconstruct a historical Helsinki property and its occupants
@@ -155,4 +155,4 @@ Give a crosswalk of historical locators and cross-checked modern parcel locators
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/helsinki-property-record-recovery.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/helsinki-property-record-recovery.md).

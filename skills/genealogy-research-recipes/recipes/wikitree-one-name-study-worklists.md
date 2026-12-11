@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read 2026-12-09"
 capabilities: {"browse": ["WikiTree"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 33}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 560}
 ---
 
 # Find research leads in a WikiTree One Name Study
@@ -34,4 +34,4 @@ According to the tour, one study grouped its earliest evidenced U.S. families by
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wikitree-one-name-study-worklists.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-one-name-study-worklists.md).

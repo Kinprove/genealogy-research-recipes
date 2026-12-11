@@ -11,7 +11,7 @@ handoff: []
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 197}
+router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1570}
 ---
 
 # Read a Domesday holding and test a claim of service at Hastings
@@ -30,4 +30,4 @@ For a name in a Battle Abbey Roll or later commemorative list, record the compil
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/domesday-landholder-and-hastings-claims.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/domesday-landholder-and-hastings-claims.md).

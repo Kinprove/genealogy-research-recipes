@@ -11,7 +11,7 @@ handoff: ["source-citation", "gedcom-research-export"]
 checked: "2026-12-09"
 checked_basis: "Read 2026-12-09"
 capabilities: {"browse": ["public WikiTree profile history"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 35}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 580}
 ---
 
 # Audit when a WikiTree profile gained a claim or citation
@@ -30,4 +30,4 @@ According to the presenters, an earlier WikiTree revision showed a GEDCOM-genera
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wikitree-profile-revision-audit.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-profile-revision-audit.md).

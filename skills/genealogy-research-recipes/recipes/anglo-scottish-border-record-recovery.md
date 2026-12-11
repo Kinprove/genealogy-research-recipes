@@ -11,7 +11,7 @@ handoff: ["scottish-high-court-precognitions-trial-papers", "historical-place-na
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 194}
+router: {"section": "Britain and Ireland", "group": "Shared British and Irish records", "order": 1800}
 ---
 
 # Find a family in Anglo-Scottish Border records
@@ -34,4 +34,4 @@ Return the dated locality and March, the exact roll or calendar entry locator, t
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/anglo-scottish-border-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/anglo-scottish-border-record-recovery.md).

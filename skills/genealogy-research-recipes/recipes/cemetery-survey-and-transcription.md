@@ -11,7 +11,7 @@ handoff: ["burial-evidence-packet", "historical-map-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["publish"], "contact": []}
-router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 394}
+router: {"section": "Records by type", "group": "Deaths, burials and memorials", "order": 3700}
 ---
 
 # Survey a cemetery and produce a relocatable transcription
@@ -43,4 +43,4 @@ Index the names to marker identifiers and redraw the finished map with the same 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/cemetery-survey-and-transcription.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/cemetery-survey-and-transcription.md).

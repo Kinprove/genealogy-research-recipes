@@ -11,7 +11,7 @@ handoff: []
 checked: "2026-11-07"
 checked_basis: "opened 2026-11-07"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 359}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Asia, Africa and the Pacific Islands", "order": 3580}
 ---
 
 # Recover the kanji name and honseki before requesting a Japanese koseki

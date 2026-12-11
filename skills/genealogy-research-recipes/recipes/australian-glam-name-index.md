@@ -11,7 +11,7 @@ handoff: ["australia-nz-record-routing", "archival-image-coverage-verification"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 75}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Australia and New Zealand", "order": 3520}
 ---
 
 # Trace an Australian GLAM Name Index hit to its source
@@ -34,4 +34,4 @@ Count index rows as observations before deciding how many distinct people they r
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/australian-glam-name-index.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/australian-glam-name-index.md).

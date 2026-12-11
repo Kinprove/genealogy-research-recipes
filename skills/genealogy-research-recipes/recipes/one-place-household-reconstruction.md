@@ -11,7 +11,7 @@ handoff: ["historical-place-name-resolution", "land-index-book-series-recovery",
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Places and maps", "order": 99}
+router: {"section": "Records by type", "group": "Places and maps", "order": 3930}
 ---
 
 # Reconstruct households in a one-place study
@@ -34,4 +34,4 @@ According to the session Q&A transcript, a viewer suggested using annual voter r
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/one-place-household-reconstruction.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/one-place-household-reconstruction.md).

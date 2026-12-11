@@ -11,7 +11,7 @@ handoff: ["holocaust-register-and-survivor-list-recovery", "evidence-proof-judgm
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 74}
+router: {"section": "Records by type", "group": "Wars, persecution and displacement", "order": 4020}
 ---
 
 # Trace a wartime civilian inquiry in the Vatican Information Office records

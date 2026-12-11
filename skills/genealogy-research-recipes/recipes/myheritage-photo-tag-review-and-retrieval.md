@@ -11,7 +11,7 @@ handoff: ["family-photograph-attribution-and-dating", "myheritage-profile-hint-e
 checked: "2026-11-22"
 checked_basis: "Checked 2026-11-22"
 capabilities: {"browse": ["MyHeritage family site and documentation"], "local_script": [], "extensions": [], "data_transfer": ["upload", "third-party-tool", "link"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 27}
+router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 480}
 ---
 
 # Retrieve and verify MyHeritage photo tags

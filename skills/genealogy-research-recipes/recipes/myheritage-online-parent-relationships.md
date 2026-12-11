@@ -11,7 +11,7 @@ handoff: ["myheritage-profile-hint-extraction", "evidence-proof-judgment"]
 checked: "2026-11-22"
 checked_basis: "read 2026-11-22"
 capabilities: {"browse": ["MyHeritage"], "local_script": [], "extensions": [], "data_transfer": ["publish", "link"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 25}
+router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 470}
 ---
 
 # Manage biological, adoptive and foster parents in MyHeritage
@@ -44,4 +44,4 @@ Record the evidence for each assigned type, the affected profiles and the verifi
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/myheritage-online-parent-relationships.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/myheritage-online-parent-relationships.md).

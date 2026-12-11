@@ -11,7 +11,7 @@ handoff: ["family-papers-and-bible-register-dating"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Family papers, photographs and oral history", "order": 412}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2660}
 ---
 
 # Read a Pennsylvania German birth and baptism certificate
@@ -30,4 +30,4 @@ From the available excerpt, the presenter suggests looking for a loose certifica
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/pennsylvania-german-fraktur-baptism-certificates.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/pennsylvania-german-fraktur-baptism-certificates.md).

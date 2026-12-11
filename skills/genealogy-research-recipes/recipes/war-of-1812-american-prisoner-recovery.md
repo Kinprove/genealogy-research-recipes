@@ -11,7 +11,7 @@ handoff: ["us-military-service-type-record-routing","piracy-and-privateering-rec
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 343}
+router: {"section": "United States", "group": "Military and maritime service", "order": 3140}
 ---
 
 # Trace a War of 1812 American prisoner through British custody
@@ -37,4 +37,4 @@ According to the presenter, compare the sending and receiving registers because 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/war-of-1812-american-prisoner-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/war-of-1812-american-prisoner-recovery.md).

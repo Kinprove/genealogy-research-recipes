@@ -11,7 +11,7 @@ handoff: ["city-directory-observation-workflow", "russian-imperial-service-recor
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 124}
+router: {"section": "Central and Eastern Europe", "group": "Muscovy, Russian Empire and Soviet Union", "order": 930}
 ---
 
 # Recover a historical address or telephone directory for Eastern Europe
@@ -30,4 +30,4 @@ Check the edition’s own contents for a residential list, an organization list 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/eastern-european-historical-directory-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/eastern-european-historical-directory-recovery.md).

@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "dna-comparison-controls"]
 checked: "2026-12-09"
 checked_basis: "read 2026-12-09"
 capabilities: {"browse": ["published guides and historic records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 38}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 550}
 ---
 
 # Triage WikiTree pedigree sources in the Fan Chart
@@ -42,4 +42,4 @@ According to the May 2025 walkthrough, Highlights offers Y-DNA, mitochondrial DN
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wikitree-fan-chart-sourcing-audit.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-fan-chart-sourcing-audit.md).

@@ -11,7 +11,7 @@ handoff: ["british-colonial-slave-registers", "manuscript-collection-recovery", 
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Books, periodicals and manuscripts", "order": 86}
+router: {"section": "Records by type", "group": "Slavery and the slave trade", "order": 3980}
 ---
 
 # Trace implementation records of the 1926 Slavery Convention
@@ -38,4 +38,4 @@ Follow the relevant government’s correspondence and legislative records, then 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/slavery-convention-territorial-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/slavery-convention-territorial-record-recovery.md).

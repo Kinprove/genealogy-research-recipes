@@ -11,7 +11,7 @@ handoff: []
 checked: "2026-10-26"
 checked_basis: "checked 2026-10-26"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": ["contact"]}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 301}
+router: {"section": "United States", "group": "Military and maritime service", "order": 3030}
 ---
 
 # Rebuild a 20th-century U.S. Army or Air Force service record after file loss or restriction

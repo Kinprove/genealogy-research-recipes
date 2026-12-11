@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
 capabilities: {"browse": ["WikiTree", "WikiTree+"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 34}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 570}
 ---
 
 # Build and audit a WikiTree+ profile search
@@ -40,4 +40,4 @@ Once the checkpoint is clear, open the report’s linked tree search using its c
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wikitree-plus-profile-search.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-plus-profile-search.md).

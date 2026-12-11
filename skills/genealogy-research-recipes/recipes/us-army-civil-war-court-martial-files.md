@@ -11,7 +11,7 @@ handoff: ["us-civil-war-service-record-episodes"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 316}
+router: {"section": "United States", "group": "Military and maritime service", "order": 3040}
 ---
 
 # Recover a U.S. Army Civil War court-martial case file

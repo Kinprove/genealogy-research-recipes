@@ -11,7 +11,7 @@ handoff: ["historical-newspaper-section-search", "us-obituary-search-and-interpr
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 290}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2590}
 ---
 
 # Trace a family through the 1926 Great Miami Hurricane
@@ -32,4 +32,4 @@ Use the 1920 and 1930 censuses as anchors and place 1925–1927 directory and ot
 
 Return an event timeline with dated claims and one next test for any unresolved fate. Use [newspaper section search](historical-newspaper-section-search.md) for follow-ups, [obituary search and interpretation](us-obituary-search-and-interpretation.md) for notices, and [city-directory observations](city-directory-observation-workflow.md) for annual coverage.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/great-miami-hurricane-family-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/great-miami-hurricane-family-records.md).

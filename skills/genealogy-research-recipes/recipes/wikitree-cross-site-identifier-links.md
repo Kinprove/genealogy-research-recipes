@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "familysearch-practical-record-workflows"]
 checked: "2026-12-09"
 checked_basis: "Read 2026-12-09"
 capabilities: {"browse": ["public profile endpoints, identifier catalogue and platform help"], "local_script": [], "extensions": [], "data_transfer": ["link"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 31}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 530}
 ---
 
 # Check and add links from Wikidata and FamilySearch to WikiTree
@@ -30,4 +30,4 @@ According to the presenters, add the backlink in FamilySearch separately, using 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wikitree-cross-site-identifier-links.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-cross-site-identifier-links.md).

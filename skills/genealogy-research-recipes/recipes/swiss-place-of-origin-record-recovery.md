@@ -11,7 +11,7 @@ handoff: ["historical-place-name-resolution", "catholic-parish-diocesan-record-r
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 215}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1400}
 ---
 
 # Trace a Swiss family through its place of origin
@@ -45,4 +45,4 @@ In a birth entry, record the birth date and place and the parents’ names as wr
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/swiss-place-of-origin-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/swiss-place-of-origin-record-recovery.md).

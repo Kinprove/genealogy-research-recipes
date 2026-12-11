@@ -11,7 +11,7 @@ handoff: ["burial-evidence-packet", "court-case-file-recovery", "historical-news
 checked: null
 checked_basis: null
 capabilities: {"browse": ["Officer Down Memorial Page", "National Fallen Firefighters Foundation", "National Law Enforcement Officers Memorial"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 351}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2690}
 ---
 
 # Trace a U.S. line-of-duty death from first-responder memorials
@@ -26,4 +26,4 @@ According to the presenters, final radio calls for some fallen officers can be f
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-first-responder-memorial-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-first-responder-memorial-records.md).

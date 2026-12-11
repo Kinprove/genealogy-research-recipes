@@ -11,7 +11,7 @@ handoff: ["familysearch-practical-record-workflows","archival-image-coverage-ver
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":["third-party-tool"],"contact":[]}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 370}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Latin America and the Caribbean", "order": 3470}
 ---
 
 # Find historical Haitian civil records and Saint-Domingue property claims
@@ -36,4 +36,4 @@ Use the University of Florida’s Caribbean collections guide to follow the Hait
 
 Return the locality, dates and series checked, the exact act or volume locator, and the evidence still missing. Use [FamilySearch record workflows](familysearch-practical-record-workflows.md) for catalogue and images, [French act extraction](french-belgian-civil-act-extraction.md) for fields in a French-language act, [archival image coverage](archival-image-coverage-verification.md) for gaps, and [published book discovery](published-book-catalogue-and-full-text-discovery.md) for locating a volume.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/haitian-historical-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/haitian-historical-record-recovery.md).

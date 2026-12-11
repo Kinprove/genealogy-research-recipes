@@ -11,7 +11,7 @@ handoff: ["us-military-service-type-record-routing", "colonial-and-state-militar
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 350}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2870}
 ---
 
 # Trace a serviceman to a company in King Philip’s War
@@ -26,4 +26,4 @@ According to the presenter, a man’s appearance on a deed beside people who als
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/king-philips-war-company-service-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/king-philips-war-company-service-recovery.md).

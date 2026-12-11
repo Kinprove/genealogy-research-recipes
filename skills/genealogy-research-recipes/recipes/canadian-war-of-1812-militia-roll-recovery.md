@@ -11,7 +11,7 @@ handoff: ["canadian-provincial-record-routing"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["published guides and historic records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 378}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Canada", "order": 3420}
 ---
 
 # Find a Canadian War of 1812 militia muster or pay entry
@@ -26,4 +26,4 @@ Miles Meyer points to digital copies of filmed War of 1812 material [S1 @2026-12
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/canadian-war-of-1812-militia-roll-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/canadian-war-of-1812-militia-roll-recovery.md).

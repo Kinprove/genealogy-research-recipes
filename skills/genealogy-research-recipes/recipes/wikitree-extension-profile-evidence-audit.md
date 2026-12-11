@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
 capabilities: {"browse": ["historical WikiTree profiles and their sources"], "local_script": [], "extensions": ["WikiTree Browser Extension"], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 32}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 540}
 ---
 
 # Audit WikiTree profile evidence with the browser extension
@@ -46,4 +46,4 @@ When a relative's citation appears in **Shareable Sources**, open the underlying
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wikitree-extension-profile-evidence-audit.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-extension-profile-evidence-audit.md).

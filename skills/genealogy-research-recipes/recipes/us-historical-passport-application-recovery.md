@@ -11,7 +11,7 @@ handoff: ["usa-immigration-search-recovery", "family-photograph-attribution-and-
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 288}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2710}
 ---
 
 # Recover and interpret a historical U.S. passport application
@@ -46,4 +46,4 @@ Inspect the whole application photograph for other people and check their roles 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-historical-passport-application-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-historical-passport-application-recovery.md).

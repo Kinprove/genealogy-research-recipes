@@ -11,7 +11,7 @@ handoff: ["family-interviews-and-oral-tradition","historical-place-name-resoluti
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":["contact"]}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 375}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Asia, Africa and the Pacific Islands", "order": 3620}
 ---
 
 # Find and read a Vietnamese family genealogy by lineage branch
@@ -40,4 +40,4 @@ Use the manuscript description’s locality and branch information to distinguis
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/vietnamese-gia-pha-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/vietnamese-gia-pha-recovery.md).

@@ -11,7 +11,7 @@ handoff: ["brazilian-parish-civil-registry-recovery", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 373}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Latin America and the Caribbean", "order": 3490}
 ---
 
 # Trace travel and foreigner registration through São Paulo records
@@ -51,4 +51,4 @@ For the Arquivo Nacional’s 1939–1987 prontuários, route by place of registr
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/sao-paulo-immigration-and-foreigner-registration.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/sao-paulo-immigration-and-foreigner-registration.md).

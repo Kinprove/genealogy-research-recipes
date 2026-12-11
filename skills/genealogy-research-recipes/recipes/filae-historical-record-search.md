@@ -11,7 +11,7 @@ handoff: ["french-departmental-record-routing", "french-belgian-civil-act-extrac
 checked: "2026-11-22"
 checked_basis: "read 2026-11-22"
 capabilities: {"browse": ["Filae search forms, source descriptions and historical images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 68}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1360}
 ---
 
 # Find and verify a French historical record in Filae
@@ -46,4 +46,4 @@ Copy Filae’s source label, person’s role, commune, event date and reference.
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/filae-historical-record-search.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/filae-historical-record-search.md).

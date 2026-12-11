@@ -11,7 +11,7 @@ handoff: ["burial-evidence-packet", "us-obituary-search-and-interpretation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public Masonic finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
-router: {"section": "Record types in any country", "group": "Burials, directories, land and probate", "order": 397}
+router: {"section": "Records by type", "group": "Clubs, lodges and sport", "order": 4030}
 ---
 
 # Trace historical Freemasonry membership to the lodge
@@ -54,4 +54,4 @@ According to the presenters, confirmed lodge membership can help you identify as
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/masonic-lodge-membership-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/masonic-lodge-membership-recovery.md).

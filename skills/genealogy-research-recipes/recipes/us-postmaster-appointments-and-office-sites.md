@@ -11,7 +11,7 @@ handoff: ["historical-map-record-recovery", "city-directory-observation-workflow
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 325}
+router: {"section": "United States", "group": "Land, courts, law and government", "order": 3330}
 ---
 
 # Trace a U.S. postmaster appointment and post office location
@@ -45,4 +45,4 @@ For the office’s location, browse M1126 site reports, 1837–1950, by state or
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-postmaster-appointments-and-office-sites.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-postmaster-appointments-and-office-sites.md).

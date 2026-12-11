@@ -11,7 +11,7 @@ handoff: ["us-postmaster-appointments-and-office-sites", "us-20th-century-milita
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 292}
+router: {"section": "United States", "group": "Land, courts, law and government", "order": 3270}
 ---
 
 # Trace a U.S. federal civilian employee from a register to a personnel file
@@ -53,4 +53,4 @@ folder can supply personal details [S2†]. Record any birth or family detail wi
 and informant when shown. Return the edition and page for the register entry, the personnel series and
 file locator, and the specific gap or access outcome for any missing product.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-federal-civilian-personnel-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-federal-civilian-personnel-record-recovery.md).

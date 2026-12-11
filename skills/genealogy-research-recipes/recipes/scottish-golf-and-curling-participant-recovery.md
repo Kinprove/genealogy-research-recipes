@@ -11,7 +11,7 @@ handoff: ["historical-newspaper-section-search"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 201}
+router: {"section": "Britain and Ireland", "group": "Scotland", "order": 1660}
 ---
 
 # Trace a historical participant in Scottish golf or curling
@@ -26,4 +26,4 @@ According to the presenter, local newspapers report the Scottish Grand Match, an
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/scottish-golf-and-curling-participant-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/scottish-golf-and-curling-participant-recovery.md).

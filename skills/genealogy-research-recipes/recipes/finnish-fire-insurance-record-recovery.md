@@ -11,7 +11,7 @@ handoff: ["historical-map-record-recovery", "historical-place-name-resolution", 
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public archival finding aids", "historical newspapers, policies, plans and payout reports"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 224}
+router: {"section": "Nordic countries", "group": "Finland: farms, property and trades", "order": 2390}
 ---
 
 # Recover Finnish fire-insurance papers by property and policy number
@@ -123,4 +123,4 @@ Return the property wording, owner or holder as stated, historic locality and pl
 - [Check title and issue coverage](newspaper-finder-title-coverage.md)
 - [Find a section of a historical newspaper](historical-newspaper-section-search.md)
 - [Trace parcel ownership through land books](land-index-book-series-recovery.md)
-- [Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/finnish-fire-insurance-record-recovery.md)
+- [Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/finnish-fire-insurance-record-recovery.md)

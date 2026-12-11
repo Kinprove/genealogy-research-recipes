@@ -11,7 +11,7 @@ handoff: ["us-military-service-type-record-routing", "us-20th-century-military-s
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 324}
+router: {"section": "United States", "group": "Military and maritime service", "order": 3090}
 ---
 
 # Trace a U.S. Marine through muster rolls and First World War unit records
@@ -37,4 +37,4 @@ According to the presenter, use a compiled death entry to locate the register an
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-marine-corps-muster-and-wwi-unit-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-marine-corps-muster-and-wwi-unit-records.md).

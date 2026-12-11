@@ -11,7 +11,7 @@ handoff: ["historical-place-name-resolution","archival-image-coverage-verificati
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "Central and Eastern Europe by period state", "order": 121}
+router: {"section": "Central and Eastern Europe", "group": "Romania", "order": 810}
 ---
 
 # Find Romanian historical civil registers by locality and year
@@ -161,4 +161,4 @@ Return the historical place as printed, its modern equivalent and present-day co
 
 If unresolved, name the last layer reached. Record a missing locality or year in the directory, an unmatched event type, a catalogue-only holding, a listed reproduction with images uninspected or inaccessible, an index-only hit or miss, or the specific images searched without finding the act. Use [archival image coverage verification](archival-image-coverage-verification.md) for a missing volume or image sequence and to log the actual inspection span.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/romanian-eanr-civil-register-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/romanian-eanr-civil-register-recovery.md).

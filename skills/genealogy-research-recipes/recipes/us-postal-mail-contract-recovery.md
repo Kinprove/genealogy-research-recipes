@@ -11,7 +11,7 @@ handoff: ["us-postmaster-appointments-and-office-sites","historical-newspaper-se
 checked: null
 checked_basis: null
 capabilities: {"browse":["public catalogues and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 340}
+router: {"section": "United States", "group": "Land, courts, law and government", "order": 3320}
 ---
 
 # Trace a U.S. mail contractor to a historical route
@@ -50,4 +50,4 @@ If a name appears in the *Official Register* under a state, use the listing date
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-postal-mail-contract-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-postal-mail-contract-recovery.md).

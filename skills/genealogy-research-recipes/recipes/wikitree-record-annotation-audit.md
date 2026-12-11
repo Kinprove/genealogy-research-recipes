@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
 capabilities: {"browse": ["historical register images and WikiTree profiles"], "local_script": [], "extensions": ["WikiTree Record Annotator"], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 36}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 590}
 ---
 
 # Locate a register entry with WikiTree Record Annotator
@@ -32,4 +32,4 @@ On the profile, an indicator beside **Sources** can open copyable citation sugge
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wikitree-record-annotation-audit.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-record-annotation-audit.md).

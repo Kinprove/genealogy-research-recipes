@@ -11,7 +11,7 @@ handoff: ["italian-stato-civile-parish-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Births outside marriage and institutions", "order": 401}
+router: {"section": "Western Europe", "group": "Italy", "order": 1440}
 ---
 
 # Trace a Florence foundling from the admission register to a recognition token
@@ -26,4 +26,4 @@ For Florence’s *Segnali di riconoscimento* series (1827–1887), use the admis
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/italian-foundling-intake-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/italian-foundling-intake-record-recovery.md).

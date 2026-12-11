@@ -11,7 +11,7 @@ handoff: ["usa-immigration-search-recovery", "german-emigrant-origin-sources"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["colonial Council journals", "historical newspapers and finding aids"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 294}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2790}
 ---
 
 # Recover a Palatine arrival in colonial South Carolina
@@ -30,4 +30,4 @@ Check customs-house arrivals and advertisements for newly arrived passengers off
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/colonial-south-carolina-palatine-arrivals.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/colonial-south-carolina-palatine-arrivals.md).

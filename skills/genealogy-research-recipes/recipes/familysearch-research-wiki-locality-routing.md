@@ -11,7 +11,7 @@ handoff: ["familysearch-practical-record-workflows", "historical-place-name-reso
 checked: "2026-11-21"
 checked_basis: "read 2026-11-21"
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 64}
+router: {"section": "Genealogy websites and tree software", "group": "FamilySearch", "order": 390}
 ---
 
 # Find the right locality and record guide in the FamilySearch Research Wiki
@@ -33,4 +33,4 @@ Open the location page’s record-type and local resources links. Use Online Gen
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/familysearch-research-wiki-locality-routing.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/familysearch-research-wiki-locality-routing.md).

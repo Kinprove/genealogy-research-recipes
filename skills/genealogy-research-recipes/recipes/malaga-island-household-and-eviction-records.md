@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 295}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2610}
 ---
 
 # Trace a Malaga Island household through relief and eviction records
@@ -30,4 +30,4 @@ Use the 9 March 1912 Bath Independent resident account quoted in the case study.
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/malaga-island-household-and-eviction-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/malaga-island-household-and-eviction-records.md).

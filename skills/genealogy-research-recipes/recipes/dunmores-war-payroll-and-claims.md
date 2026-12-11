@@ -11,7 +11,7 @@ handoff: ["us-military-service-type-record-routing", "state-archives-county-reco
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 329}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2840}
 ---
 
 # Recover Lord Dunmore’s War payroll and public service claims
@@ -32,4 +32,4 @@ Return each record’s county or district, ledger page or reel and entry, name, 
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/dunmores-war-payroll-and-claims.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/dunmores-war-payroll-and-claims.md).

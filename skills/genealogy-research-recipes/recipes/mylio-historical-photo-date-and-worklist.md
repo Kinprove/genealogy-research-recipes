@@ -11,7 +11,7 @@ handoff: ["family-photograph-attribution-and-dating", "family-collection-intake-
 checked: "2026-11-21"
 checked_basis: "read 2026-11-21"
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Family papers, photographs and oral history", "order": 408}
+router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4120}
 ---
 
 # Organize historical photo scans by date evidence in Mylio Photos
@@ -37,4 +37,4 @@ If using Mylio Photos+, designate an external drive you control as a local Vault
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/mylio-historical-photo-date-and-worklist.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/mylio-historical-photo-date-and-worklist.md).

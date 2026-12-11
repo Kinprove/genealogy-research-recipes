@@ -11,7 +11,7 @@ handoff: ["british-army-first-world-war-service-records", "canadian-great-war-pr
 checked: "2026-12-09"
 checked_basis: "read 2026-12-09"
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 77}
+router: {"section": "Records by type", "group": "Wars, persecution and displacement", "order": 4010}
 ---
 
 # Read First World War casualty locations in A Street Near You
@@ -32,4 +32,4 @@ Record what a pin represents before using it as anyone’s address. Separate a C
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/first-world-war-a-street-near-you.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/first-world-war-a-street-near-you.md).

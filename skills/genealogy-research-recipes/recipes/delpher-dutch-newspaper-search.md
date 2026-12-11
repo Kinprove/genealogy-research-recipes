@@ -11,7 +11,7 @@ handoff: ["newspaper-finder-title-coverage"]
 checked: "2026-12-09"
 checked_basis: "Checked 2026-12-09"
 capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 76}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1340}
 ---
 
 # Recover a historical newspaper notice in Delpher
@@ -30,4 +30,4 @@ From the available excerpt, the presenter’s search for a possible 2008 death s
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/delpher-dutch-newspaper-search.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/delpher-dutch-newspaper-search.md).

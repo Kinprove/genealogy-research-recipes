@@ -11,7 +11,7 @@ handoff: ["irish-emigrant-origin-locality", "usa-immigration-search-recovery", "
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 192}
+router: {"section": "Britain and Ireland", "group": "Shared British and Irish records", "order": 1870}
 ---
 
 # Trace a ship journey through British and Irish passenger lists
@@ -130,4 +130,4 @@ identity, residence or travel purpose open where corroboration is missing [S1] [
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/uk-ireland-passenger-list-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/uk-ireland-passenger-list-recovery.md).

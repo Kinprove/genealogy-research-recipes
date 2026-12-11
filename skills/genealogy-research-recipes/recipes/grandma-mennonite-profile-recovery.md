@@ -11,7 +11,7 @@ handoff: ["russian-empire-emigrant-origin-recovery", "evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
 capabilities: {"browse": ["public documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 78}
+router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 630}
 ---
 
 # Trace a Mennonite genealogy entry in GRanDMA
@@ -36,4 +36,4 @@ Record the verified GRanDMA number in the local citation so the numbered Guest E
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/grandma-mennonite-profile-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/grandma-mennonite-profile-recovery.md).

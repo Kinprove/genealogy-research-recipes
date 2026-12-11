@@ -11,7 +11,7 @@ handoff: ["ancestry-record-search-recovery", "source-citation"]
 checked: "2026-12-09"
 checked_basis: "Checked 2026-12-09"
 capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 28}
+router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 350}
 ---
 
 # Repair an incorrectly accepted Ancestry hint
@@ -32,4 +32,4 @@ According to the community author, reopen the Hints tab, expand **Accepted** and
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/ancestry-accepted-hint-cleanup.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/ancestry-accepted-hint-cleanup.md).

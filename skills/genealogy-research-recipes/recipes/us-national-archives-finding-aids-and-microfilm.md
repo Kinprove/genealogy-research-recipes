@@ -11,7 +11,7 @@ handoff: ["archival-image-coverage-verification", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": ["contact"]}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 63}
+router: {"section": "United States", "group": "Land, courts, law and government", "order": 3180}
 ---
 
 # Route a U.S. National Archives finding aid to the records it describes
@@ -91,4 +91,4 @@ If you need subscription access to a partner copy, open Ancestry or Fold3 throug
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-national-archives-finding-aids-and-microfilm.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-national-archives-finding-aids-and-microfilm.md).

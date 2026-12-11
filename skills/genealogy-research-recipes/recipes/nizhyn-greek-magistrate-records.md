@@ -11,7 +11,7 @@ handoff: ["elib-ukrainian-archive-reference-books", "archival-image-coverage-ver
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Ukrainian archives", "order": 157}
+router: {"section": "Central and Eastern Europe", "group": "Ukraine", "order": 1100}
 ---
 
 # Trace a Nizhyn Greek family through the Greek Magistrate records
@@ -58,4 +58,4 @@ Check Inventory 1, files 3535–3563 for one-time aid following marriage, bereav
 
 Return the case title, fund, inventory, file and folio, with the literal dates and roles. Mark each item as a catalogue lead, document seen, or inference from a reported decision. For case-image boundaries, use [archival image coverage verification](archival-image-coverage-verification.md). For guide recovery, use [Ukrainian archival reference books](elib-ukrainian-archive-reference-books.md).
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/nizhyn-greek-magistrate-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/nizhyn-greek-magistrate-records.md).

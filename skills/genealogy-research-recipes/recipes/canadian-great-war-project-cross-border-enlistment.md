@@ -11,7 +11,7 @@ handoff: ["canadian-provincial-record-routing", "evidence-proof-judgment"]
 checked: "2026-11-21"
 checked_basis: "read 2026-11-21"
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 364}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Canada", "order": 3410}
 ---
 
 # Find a cross-border enlistment in the Canadian Great War Project
@@ -33,4 +33,4 @@ According to the presenter, when testing a co-enlistment lead, try the known enl
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/canadian-great-war-project-cross-border-enlistment.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/canadian-great-war-project-cross-border-enlistment.md).

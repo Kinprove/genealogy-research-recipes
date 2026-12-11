@@ -11,7 +11,7 @@ handoff: ["us-military-service-type-record-routing", "us-national-archives-findi
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 338}
+router: {"section": "United States", "group": "Military and maritime service", "order": 3080}
 ---
 
 # Find historical U.S. Navy treatment in ship, station and hospital records
@@ -48,4 +48,4 @@ and dated admission, discharge and transfer observations. Record an unsearched s
 span as a coverage limit. Use [federal finding aids](us-national-archives-finding-aids-and-microfilm.md)
 when you have a series reference but no image.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/us-historical-navy-medical-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/us-historical-navy-medical-record-recovery.md).

@@ -11,7 +11,7 @@ handoff: ["myheritage-historical-record-search", "ai-for-documentary-records", "
 checked: "2026-11-22"
 checked_basis: "Read 2026-11-22"
 capabilities: {"browse": ["MyHeritage GAIA"], "local_script": [], "extensions": [], "data_transfer": ["publish", "third-party-tool"], "contact": []}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 72}
+router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 460}
 ---
 
 # Review a MyHeritage GAIA investigation and its evidence
@@ -64,4 +64,4 @@ Reopen edited profiles and verify the person, record link and fields actually sa
 
 Use [MyHeritage historical record search](myheritage-historical-record-search.md) for manual collection and coverage checks and [AI for documentary records](ai-for-documentary-records.md) for reviewing transcriptions and extracted claims.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/myheritage-gaia-research-review.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/myheritage-gaia-research-review.md).

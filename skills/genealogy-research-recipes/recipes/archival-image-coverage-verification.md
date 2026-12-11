@@ -11,7 +11,7 @@ handoff: ["ai-for-documentary-records", "corpus-seeded-name-search", "evidence-p
 checked: "2026-10-18"
 checked_basis: "opened 2026-10-18"
 capabilities: {"browse": [], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": ["contact"]}
-router: {"section": "Research method", "group": "Search coverage and name searches", "order": 8}
+router: {"section": "Research method", "group": "Search coverage and name searches", "order": 70}
 ---
 
 # Recipe: Verifying archival images, case boundaries and search coverage
@@ -186,6 +186,8 @@ Before reading a conflict into a field, confirm the image reaches the record's o
 
 If a viewer publishes a IIIF manifest, save it. Its canvases give the publisher's image order and canvas IDs. Canvas width and height have no unit and fix only the aspect ratio, so take pixel dimensions from the image's `info.json` [S42]. Fetch images through the Image API at `full/max` rather than taking viewer screenshots. `max` is the largest size the server will deliver, and `maxWidth`, `maxHeight` or `maxArea` in `info.json` can cap it below the stored master [S41]. Record the width, height and any of those caps, and do not call a capped image native resolution. If the cap prevents a reading, look for an official original-file download or order a copy. Compare any PDF download from the same viewer, and record which rendition supplied each reading. A canvas label is the publisher's display string, not a verified folio number: the frame/folio separation above still applies.
 
+Image API 2.0 defines `full` but no `max` among its size forms [S94]. Version 2.1 defines both and marks `full` for replacement by `max` in version 3.0 [S95]. If a `full/max` request fails, retry the same image with `full/full`. A failure that the retry fixes is a request-syntax mismatch, not an unavailable image: log it that way, with both request URLs. If both requests fail, availability stays unknown.
+
 Keep literal readings, uncertainty and normalized values separate. Confirmation of a surname does not confirm guessed initials or parentage. A readable patronymic supplies the stated paternal name, not a unique father. A clearly printed impossible date remains a literal reading with normalization unresolved.
 
 When register entries carry numbers in the margin, search the same volume for a section keyed to those numbers, for example at the back, before treating the front entry as complete. Extract both parts with their own image locators and cite them together, keeping each reading bound to its part. The [English Jewish birth-register example](https://www.youtube.com/watch?v=BivX3fFXJRw) motivates this check. It does not establish that other registers use the same layout, and failing to find a keyed section in pages not yet inspected is not evidence that none exists.
@@ -277,4 +279,4 @@ Record which sides of loose documents an image copy shows; filming can miss a pa
 
 Deliver the literal passage and verified fields, the exact inspected locator, coverage actually achieved and remaining gaps. For OCR retrieval use [corpus-seeded-name-search.md](corpus-seeded-name-search.md); for household reconstruction use [jewishgen-search-family-reconstruction.md](jewishgen-search-family-reconstruction.md).
 
-Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).
+Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).

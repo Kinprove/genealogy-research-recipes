@@ -11,7 +11,7 @@ handoff: []
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 296}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2630}
 ---
 
 # Recover a New Hampshire vital event across state, town and church records
@@ -38,4 +38,4 @@ From the available excerpt of the FamilySearch collection description, New Hamps
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/new-hampshire-vital-record-access-and-substitutes.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/new-hampshire-vital-record-access-and-substitutes.md).

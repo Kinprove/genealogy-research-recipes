@@ -11,7 +11,7 @@ handoff: ["land-index-book-series-recovery", "deed-content-relationship-clues", 
 checked: null
 checked_basis: null
 capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: military, land, courts and law", "order": 326}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2960}
 ---
 
 # Trace a Wyoming Valley settler or claimant through the Susquehanna Company
@@ -38,4 +38,4 @@ Use Munger’s volume III, *Claimants*, to trace a lot in a certified township t
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/wyoming-valley-susquehanna-company-claims.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wyoming-valley-susquehanna-company-claims.md).

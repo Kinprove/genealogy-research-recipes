@@ -11,7 +11,7 @@ handoff: ["scandinavian-parish-record-recovery", "tax-roll-observation-workflow"
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical parish volumes, tax rolls, property records, newspapers and archive guides"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Western and Northern Europe", "order": 241}
+router: {"section": "Nordic countries", "group": "Finland: archives, parishes and population", "order": 2160}
 ---
 
 # Trace a historical Helsinki household across parish, tax and address records
@@ -207,4 +207,4 @@ reporting schedule behind the interval. Explain what links an identity across re
 candidates and what an absence is bounded by. For each unresolved gap, give the next unsearched series,
 property or jurisdiction.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3961373a12309294ade176b261fbcea7e6562677/skills/genealogy-research-recipes/sources/helsinki-household-record-recovery.md)
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/helsinki-household-record-recovery.md)
