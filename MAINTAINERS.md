@@ -309,6 +309,11 @@ exact public version and checks package, owner, version, repository, tag and
 commit. The job summary reports the registry's actual `hasProvenance` value
 separately. Do not announce availability based only on submission or preview.
 
+If ClawHub reports that the trusted publish authorization was already minted,
+the workflow polls the public registry within the same 20-minute wait window.
+It confirms the release only when the package, source and GitHub Actions run
+all match. The workflow submits the upload once.
+
 If the live job fails or its publication wait times out, retain the attempt ID
 from the run's log and inspect the exact public version before retrying. The
 publish step logs any JSON response on exit, including after a verification

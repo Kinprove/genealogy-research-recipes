@@ -45,7 +45,7 @@ def verify_publication(data, version, commit, tag):
     require_fields(data, {"publicationStatus": "published", "status": "published"}, "publish")
 
 
-def verify_inspection(data, version, commit, tag):
+def verify_inspection(data, version, commit, tag, run_id=None):
     require_fields(data, {}, "inspect")
     require_fields(data.get("package"), {"name": NAME}, "inspect.package")
     require_fields(data.get("owner"), {"handle": "kinprove"}, "inspect.owner")
@@ -55,6 +55,10 @@ def verify_inspection(data, version, commit, tag):
     require_fields(verification, {
         "sourceRepo": REPOSITORY, "sourceCommit": commit, "sourceTag": tag,
     }, "inspect.version.verification")
+    if run_id is not None:
+        require_fields(release.get("publication"), {
+            "kind": "github-actions", "repository": REPOSITORY, "runId": run_id,
+        }, "inspect.version.publication")
     # Trusted publishing currently leaves this false. Report it, never upgrade it.
     return verification.get("hasProvenance")
 
@@ -63,6 +67,7 @@ def main():
     parser = argparse.ArgumentParser(description=__doc__)
     parser.add_argument("mode", choices=("context", "preview", "published", "inspect"))
     parser.add_argument("path", type=Path)
+    parser.add_argument("--run-id", help="Require this GitHub Actions run in the public inspection")
     args = parser.parse_args()
     try:
         data = json.loads(args.path.read_text(encoding="utf-8"))
@@ -79,7 +84,7 @@ def main():
         elif args.mode == "published":
             verify_publication(data, version, commit, tag)
         else:
-            provenance = verify_inspection(data, version, commit, tag)
+            provenance = verify_inspection(data, version, commit, tag, args.run_id)
             print(f"Registry hasProvenance: {json.dumps(provenance)} (reported separately from trusted publishing; see #230).")
         print(f"{args.mode} verified: {NAME}@{version} ({commit})")
     except (OSError, ValueError, KeyError) as error:
