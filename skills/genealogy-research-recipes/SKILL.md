@@ -45,8 +45,8 @@ related, treat the request as an investigation. Before its first new search, rea
 `recipes/research-documentation.md` and follow its order: collect what the user already has, grade
 each claim, ask about the gaps, write the plan, and wait for the user to approve it; that section
 says when you may go on without approval. If a short question grows into an investigation, start that
-order then. A lookup that one recipe takes from start to finish, or a question about method, does not
-need it. Where step 1 below calls for one question first, ask only that question.
+order then. A lookup that one recipe takes from start to finish never needs it, however many
+steps that recipe has, and neither does a question about method. Where step 1 below calls for one question first, ask only that question.
 
 1. Match the user's requested output to the most specific recipe below. A task recipe
    retrieves records, prepares an artifact or carries out a platform workflow; a judgment

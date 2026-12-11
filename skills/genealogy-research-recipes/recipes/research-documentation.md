@@ -56,7 +56,8 @@ grade the claims and write the plan, because they set what a record can prove.
 5. **Stop for approval.** Show the plan and wait for the user to approve it. Answers to your questions
    are not approval. Approval covers searching and reading for the research question, including
    actions you add later, so do not ask again before each one. Before you pay, contact anyone, change
-   a tree or delete the user's own files, ask separately once the exact content is known. Write into
+   a tree or delete the user's own files, ask separately once the exact content is known; deletions
+   the privacy gate requires follow the gate. Write into
    the plan what was approved and when.
 6. **Work the plan and keep it current.** When a result adds a fact or removes a premise, update the
    claims and the actions, and check for a recipe for each new or changed action. If the research
