@@ -31,9 +31,9 @@ without waiting to be asked, keep three things: the research question, a log of 
 (including searches that found nothing), and a list of next actions that you update as results
 come in.
 
-As you add a next action that a recipe covers, write the recipe into the action: name the file of
-the one or two recipes that govern it and say to read them first, for example "Find his 1906
-arrival (read `recipes/usa-immigration-search-recovery.md` first)". Before you start work on the
+As you add a next action that a recipe covers, name in the action itself the files of the one or
+two recipes that govern it and say to read them first, for example "Find the divorce file (read
+`recipes/england-wales-historical-divorce-recovery.md` first)". Before you start work on the
 action, open those recipes as step 2 below describes, unless the text you need is still in your
 context. A separate table of recipes does not replace this. If your host has a task list, put the
 open actions there as well.
