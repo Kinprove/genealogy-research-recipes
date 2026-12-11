@@ -17,6 +17,8 @@ SPEC = importlib.util.spec_from_file_location("clawhub_release", SCRIPT)
 release = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(release)
 SHA = "a" * 40
+RUN_ID = "48818665000"
+MINTED_ERROR = "Error: Uncaught Error: This trusted publish authorization transaction was already minted"
 
 
 def preview():
@@ -28,19 +30,27 @@ def preview():
 
 
 def inspection():
-    # Shape observed from the real 1.19.0 inspection on 2026-11-16. Identity values
-    # are synthetic; a different latestVersion exercises version-specific checks.
+    # Shape observed in public inspections, including the publication metadata
+    # from v3.4.0. A different latestVersion exercises version-specific checks.
     return {
         "package": {"name": "@kinprove/genealogy-research-recipes", "latestVersion": "10.0.0"},
         "owner": {"handle": "kinprove"},
-        "version": {"version": "9.8.7", "verification": {
-            "sourceRepo": "Kinprove/genealogy-research-recipes",
-            "sourceCommit": SHA, "sourceTag": "refs/tags/v9.8.7", "hasProvenance": False,
-        }},
+        "version": {
+            "version": "9.8.7",
+            "verification": {
+                "sourceRepo": "Kinprove/genealogy-research-recipes",
+                "sourceCommit": SHA, "sourceTag": "refs/tags/v9.8.7", "hasProvenance": False,
+            },
+            "publication": {
+                "kind": "github-actions", "repository": "Kinprove/genealogy-research-recipes", "runId": RUN_ID,
+            },
+        },
     }
 
 
-def run_workflow_step(workflow, step_name, data, cli_exit=0):
+def run_workflow_step(publish_data, inspections, *, cli_exit=0, cli_error="", expire=False):
+    workflow = (ROOT / ".github/workflows/clawhub-publish.yml").read_text(encoding="utf-8")
+    step_name = "Publish through GitHub OIDC and verify the public release"
     step = workflow.split(f"      - name: {step_name}\n", 1)[1].split("\n      - ", 1)[0]
     command = textwrap.dedent(step.split("        run: |\n", 1)[1])
     with tempfile.TemporaryDirectory() as directory:
@@ -50,18 +60,42 @@ def run_workflow_step(workflow, step_name, data, cli_exit=0):
         (root / "package.json").write_text(json.dumps({"name": "@kinprove/genealogy-research-recipes", "version": "9.8.7"}))
         cli = root / "ci-tools/node_modules/.bin/clawhub"
         cli.parent.mkdir(parents=True)
-        cli.write_text(f"#!{sys.executable}\nimport sys\nprint({json.dumps(data)!r})\nsys.exit({cli_exit})\n")
+        responses = {"publish": [(publish_data, cli_exit, cli_error)], "inspect": inspections}
+        (root / "clawhub-responses.json").write_text(json.dumps(responses))
+        cli.write_text(
+            f"#!{sys.executable}\n" + textwrap.dedent("""\
+            import json
+            import sys
+            from pathlib import Path
+
+            path = Path("clawhub-responses.json")
+            responses = json.loads(path.read_text())
+            data, status, error = responses[sys.argv[2]].pop(0)
+            path.write_text(json.dumps(responses))
+            print(json.dumps(data))
+            print(error, file=sys.stderr)
+            sys.exit(status)
+            """)
+        )
         cli.chmod(0o755)
         # setup-python supplies this command on the runner; macOS may only have python3.
         cli.with_name("python").symlink_to(sys.executable)
-        return subprocess.run(
-            ["bash", "-e", "-c", command], cwd=root, capture_output=True, text=True, check=False,
+        sleep_stub = "sleep() { SECONDS=1200; }" if expire else "sleep() { :; }"
+        result = subprocess.run(
+            ["bash", "-e", "-c", f"{sleep_stub}\n{command}"],
+            cwd=root, capture_output=True, text=True, check=False, timeout=5,
             env={**os.environ, "GITHUB_REF": "refs/tags/v9.8.7", "GITHUB_SHA": SHA,
                  "GITHUB_REF_NAME": "v9.8.7", "GITHUB_REPOSITORY": "Kinprove/genealogy-research-recipes",
+                 "GITHUB_RUN_ID": RUN_ID,
                  "PATH": str(cli.parent) + os.pathsep + os.environ["PATH"],
                  "VERSION": "9.8.7", "PACKAGE_NAME": "@kinprove/genealogy-research-recipes",
                  "RUNNER_TEMP": str(root), "GITHUB_STEP_SUMMARY": str(root / "summary.md")},
         )
+        return result, json.loads((root / "clawhub-responses.json").read_text())
+
+
+def published():
+    return {**preview(), "status": "published", "publicationStatus": "published", "attemptId": "attempt-test"}
 
 
 class ClawHubReleaseTests(unittest.TestCase):
@@ -139,31 +173,58 @@ class ClawHubReleaseTests(unittest.TestCase):
                     self.assertIn("dispatch at refs/tags/v9.8.7", result.stderr)
 
     def test_public_inspection_failure_reaches_the_job(self):
-        workflow = (ROOT / ".github/workflows/clawhub-publish.yml").read_text(encoding="utf-8")
-        step_name = "Verify the public version and report registry provenance"
-        valid = run_workflow_step(workflow, step_name, inspection())
+        valid, _ = run_workflow_step(published(), [(inspection(), 0, "")])
         self.assertEqual(valid.returncode, 0, valid.stderr)
         self.assertIn("Registry hasProvenance: false", valid.stdout)
+        unavailable, _ = run_workflow_step(published(), [(None, 23, "Version not found")])
+        self.assertEqual(unavailable.returncode, 23, unavailable.stderr)
         wrong_source = inspection()
         wrong_source["version"]["verification"]["sourceCommit"] = "b" * 40
-        invalid = run_workflow_step(workflow, step_name, wrong_source)
+        invalid, _ = run_workflow_step(published(), [(wrong_source, 0, "")])
         self.assertNotEqual(invalid.returncode, 0, "The workflow hid the verifier failure behind tee")
         self.assertIn("inspect.version.verification.sourceCommit", invalid.stderr)
 
     def test_publish_response_is_logged_without_hiding_failures(self):
-        workflow = (ROOT / ".github/workflows/clawhub-publish.yml").read_text(encoding="utf-8")
-        step_name = "Publish through GitHub OIDC and wait for definitive publication"
-        published = {**preview(), "status": "published", "publicationStatus": "published", "attemptId": "attempt-test"}
-        valid = run_workflow_step(workflow, step_name, published)
+        valid, _ = run_workflow_step(published(), [(inspection(), 0, "")])
         self.assertEqual(valid.returncode, 0, valid.stderr)
         self.assertIn('"attemptId": "attempt-test"', valid.stdout)
-        invalid = run_workflow_step(workflow, step_name, {**published, "commit": "b" * 40})
+        invalid, _ = run_workflow_step({**published(), "commit": "b" * 40}, [])
         self.assertEqual(invalid.returncode, 2, invalid.stderr)
         self.assertIn("publish.commit", invalid.stderr)
         self.assertIn('"attemptId": "attempt-test"', invalid.stdout)
-        uncertain = run_workflow_step(workflow, step_name, {"attemptId": "attempt-test"}, cli_exit=23)
+        inspections = [(inspection(), 0, "")]
+        uncertain, remaining = run_workflow_step(
+            {"attemptId": "attempt-test"}, inspections, cli_exit=23, cli_error="Not logged in",
+        )
         self.assertEqual(uncertain.returncode, 23, uncertain.stderr)
         self.assertIn('"attemptId": "attempt-test"', uncertain.stdout)
+        self.assertIn("Not logged in", uncertain.stderr)
+        self.assertEqual(len(remaining["inspect"]), 1)
+
+    def test_already_minted_polls_until_this_runs_release_is_public(self):
+        result, remaining = run_workflow_step(
+            {}, [(None, 1, "Version not found"), (inspection(), 0, "")],
+            cli_exit=1, cli_error=MINTED_ERROR,
+        )
+        self.assertEqual(result.returncode, 0, result.stderr)
+        self.assertIn(MINTED_ERROR, result.stderr)
+        self.assertIn("inspect verified:", result.stdout)
+        self.assertEqual(remaining, {"publish": [], "inspect": []})
+
+    def test_already_minted_rejects_a_public_version_from_another_run(self):
+        wrong_run = inspection()
+        wrong_run["version"]["publication"]["runId"] = "48818665001"
+        result, _ = run_workflow_step({}, [(wrong_run, 0, "")], cli_exit=1, cli_error=MINTED_ERROR)
+        self.assertEqual(result.returncode, 2, result.stderr)
+        self.assertIn("inspect.version.publication.runId", result.stderr)
+
+    def test_already_minted_remains_a_failure_when_the_wait_expires(self):
+        unavailable = (None, 1, "Version not found")
+        result, _ = run_workflow_step(
+            {}, [unavailable, unavailable], cli_exit=23, cli_error=MINTED_ERROR, expire=True,
+        )
+        self.assertEqual(result.returncode, 23, result.stderr)
+        self.assertIn("within the publish wait window", result.stderr)
 
 
 if __name__ == "__main__":

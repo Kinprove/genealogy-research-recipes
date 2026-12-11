@@ -53,19 +53,43 @@ jobs:
         run: |
           ci-tools/node_modules/.bin/clawhub package publish . --family code-plugin --owner kinprove --source-repo "$GITHUB_REPOSITORY" --source-commit "$GITHUB_SHA" --source-ref "$GITHUB_REF" --dry-run --json > "$RUNNER_TEMP/clawhub-preview.json"
           python -B scripts/check_clawhub_release.py preview "$RUNNER_TEMP/clawhub-preview.json"
-      - name: Publish through GitHub OIDC and wait for definitive publication
-        if: ${{ !inputs.dry_run }}
-        run: |
-          set -euo pipefail
-          # Keep non-secret attempt/release metadata even when publishing or verification fails.
-          trap 'publish_status=$?; if [ -f "$RUNNER_TEMP/clawhub-publish.json" ]; then cat "$RUNNER_TEMP/clawhub-publish.json" || true; fi; exit "$publish_status"' EXIT
-          ci-tools/node_modules/.bin/clawhub package publish . --family code-plugin --source-repo "$GITHUB_REPOSITORY" --source-commit "$GITHUB_SHA" --source-ref "$GITHUB_REF" --wait --wait-timeout 1200 --json > "$RUNNER_TEMP/clawhub-publish.json"
-          python -B scripts/check_clawhub_release.py published "$RUNNER_TEMP/clawhub-publish.json"
-      - name: Verify the public version and report registry provenance
+      - name: Publish through GitHub OIDC and verify the public release
         if: ${{ !inputs.dry_run }}
         env:
           VERSION: ${{ steps.release.outputs.version }}
         run: |
           set -euo pipefail
-          ci-tools/node_modules/.bin/clawhub package inspect "$PACKAGE_NAME" --version "$VERSION" --json > "$RUNNER_TEMP/clawhub-inspect.json"
-          python -B scripts/check_clawhub_release.py inspect "$RUNNER_TEMP/clawhub-inspect.json" | tee -a "$GITHUB_STEP_SUMMARY"
+          clawhub=ci-tools/node_modules/.bin/clawhub
+          publish_response="$RUNNER_TEMP/clawhub-publish.json"
+          publish_errors="$RUNNER_TEMP/clawhub-publish.stderr"
+          inspect_response="$RUNNER_TEMP/clawhub-inspect.json"
+          inspect_args=(inspect "$inspect_response")
+          publish_wait=1200
+          deadline=$((SECONDS + publish_wait))
+          publish_status=0
+          # Keep non-secret attempt/release metadata even when publishing or verification fails.
+          trap 'status=$?; if [ -f "$publish_response" ]; then cat "$publish_response" || true; fi; exit "$status"' EXIT
+          if "$clawhub" package publish . --family code-plugin --source-repo "$GITHUB_REPOSITORY" --source-commit "$GITHUB_SHA" --source-ref "$GITHUB_REF" --wait --wait-timeout "$publish_wait" --json > "$publish_response" 2> "$publish_errors"; then
+            cat "$publish_errors" >&2
+            python -B scripts/check_clawhub_release.py published "$publish_response"
+          else
+            publish_status=$?
+            cat "$publish_errors" >&2
+            if ! grep -Fq 'This trusted publish authorization transaction was already minted' "$publish_errors"; then
+              exit "$publish_status"
+            fi
+            echo 'ClawHub may have accepted the upload. Waiting for the public release from this run.'
+            inspect_args+=(--run-id "$GITHUB_RUN_ID")
+          fi
+          until "$clawhub" package inspect "$PACKAGE_NAME" --version "$VERSION" --json > "$inspect_response"; do
+            inspect_status=$?
+            if (( publish_status == 0 )); then
+              exit "$inspect_status"
+            fi
+            if (( SECONDS >= deadline )); then
+              echo 'ClawHub did not confirm the public release within the publish wait window.' >&2
+              exit "$publish_status"
+            fi
+            sleep 15
+          done
+          python -B scripts/check_clawhub_release.py "${inspect_args[@]}" | tee -a "$GITHUB_STEP_SUMMARY"
