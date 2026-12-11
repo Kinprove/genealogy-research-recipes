@@ -33,10 +33,9 @@ come in.
 
 Write the recipe into each next action as you add it: name the one or two recipes that govern it
 and say to read them first, for example "Find his 1906 arrival (read
-`usa-immigration-search-recovery` first)". If no recipe covers the action, say so in it. Before the
-first search of an action, open the recipes it names, unless their text is still in your context.
-A separate table of recipes does not replace this. If your host has a task list, keep the actions
-there.
+`recipes/usa-immigration-search-recovery.md` first)". Open the recipes an action names before you
+start work on it, unless their text is still in your context. A separate table of recipes does not
+replace this. If your host has a task list, put the open actions there as well.
 
 1. Match the user's requested output to the most specific recipe below. A task recipe
    retrieves records, prepares an artifact or carries out a platform workflow; a judgment

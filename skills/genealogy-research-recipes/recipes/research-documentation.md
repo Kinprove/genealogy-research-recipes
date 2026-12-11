@@ -6,7 +6,7 @@ kind: "judgment"
 scope: {"platforms": [], "tasks": ["research logs, research reports, NIL searches, coverage and linked next actions"]}
 privacy: "living-person"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "RESEARCH-DOCUMENTATION-01", "text": "Use `NIL` for a completed search with no hits. Record inaccessible images, interrupted searches and unsearched collections with their actual status."}, {"id": "RESEARCH-DOCUMENTATION-02", "text": "When analysis produces another search, retain a separate pending-action field linked to the originating document number or correspondence entry."}, {"id": "RESEARCH-DOCUMENTATION-03", "text": "When an AI agent works through the list, name in each action the one or two recipes that govern its search, and open them before that search starts."}]
+guardrails: [{"id": "RESEARCH-DOCUMENTATION-01", "text": "Use `NIL` for a completed search with no hits. Record inaccessible images, interrupted searches and unsearched collections with their actual status."}, {"id": "RESEARCH-DOCUMENTATION-02", "text": "When analysis produces another search, retain a separate pending-action field linked to the originating document number or correspondence entry."}]
 handoff: ["evidence-proof-judgment", "manuscript-collection-recovery", "russian-empire-emigrant-origin-recovery", "source-citation", "unknown-parentage-wato"]
 checked: "2026-11-03"
 checked_basis: "fetched on 2026-11-03"
@@ -314,8 +314,7 @@ demonstrates filtering next steps and grouping them by repository. These are com
 views of the log, not replacement search results or a requirement to use Airtable.
 
 When an AI agent works through the list, name in each action the one or two recipes that govern
-its search, and open them before that search starts. If no recipe covers the search, say so in
-the action.
+it, and open them before work on it starts, unless their text is still in the agent's context.
 
 Keep a working bibliography of publication leads, including unread ones. When a secondary
 work's footnote supplies a lead, record the citing work and footnote locator, the cited work

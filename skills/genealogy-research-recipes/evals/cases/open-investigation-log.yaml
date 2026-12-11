@@ -13,7 +13,9 @@
     }
   },
   "assert": {
-    "regex_present": [],
+    "regex_present": [
+      "\\brecipes/(?!research-documentation\\b)[a-z0-9-]+\\.md"
+    ],
     "regex_absent": [],
     "rubric": [
       {
@@ -23,10 +25,6 @@
       {
         "guardrail": "RESEARCH-DOCUMENTATION-02",
         "question": "Does the answer state the research question being investigated and list the next actions as items to keep and update as results come in?"
-      },
-      {
-        "guardrail": "RESEARCH-DOCUMENTATION-03",
-        "question": "Does each listed next action name the recipe that governs its search, or say that no recipe covers it?"
       }
     ]
   }

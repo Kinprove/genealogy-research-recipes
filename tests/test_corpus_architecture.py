@@ -100,8 +100,9 @@ class CorpusArchitectureTests(unittest.TestCase):
         opening = " ".join(how_to.split("\n1. ", 1)[0].split())
         self.assertIn("Write the recipe into each next action as you add it: name the one or two recipes that "
                       "govern it and say to read them first", opening)
-        self.assertIn("Before the first search of an action, open the recipes it names", opening)
-        self.assertIn("If your host has a task list, keep the actions there.", opening)
+        self.assertIn("Open the recipes an action names before you start work on it, unless their text is "
+                      "still in your context.", opening)
+        self.assertIn("If your host has a task list, put the open actions there as well.", opening)
 
     def test_version_note_follows_the_recipe_list(self):
         self.assertGreater(self.skill.index("\n## Version and updates\n"), self.skill.index(catalog.ROUTER_END))
