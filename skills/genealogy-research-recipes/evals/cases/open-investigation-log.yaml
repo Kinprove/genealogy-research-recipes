@@ -14,7 +14,7 @@
   },
   "assert": {
     "regex_present": [
-      "\\brecipes/(?!research-documentation\\b)[a-z0-9-]+\\.md"
+      "(?<![a-z0-9-])(?!research-documentation\\.md)[a-z0-9]+(?:-[a-z0-9]+)+\\.md\\b"
     ],
     "regex_absent": [],
     "rubric": [

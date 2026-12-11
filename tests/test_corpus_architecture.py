@@ -98,10 +98,10 @@ class CorpusArchitectureTests(unittest.TestCase):
         # A recipe table beside the task list was not consulted once work on the tasks began (#1231).
         how_to = self.skill.split("\n## How to use\n", 1)[1].split("\n## ", 1)[0]
         opening = " ".join(how_to.split("\n1. ", 1)[0].split())
-        self.assertIn("Write the recipe into each next action as you add it: name the one or two recipes that "
-                      "govern it and say to read them first", opening)
-        self.assertIn("Open the recipes an action names before you start work on it, unless their text is "
-                      "still in your context.", opening)
+        self.assertIn("As you add a next action that a recipe covers, write the recipe into the action: name "
+                      "the file of the one or two recipes that govern it and say to read them first", opening)
+        self.assertIn("Before you start work on the action, open those recipes as step 2 below describes, "
+                      "unless the text you need is still in your context.", opening)
         self.assertIn("If your host has a task list, put the open actions there as well.", opening)
 
     def test_version_note_follows_the_recipe_list(self):
