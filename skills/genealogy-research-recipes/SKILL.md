@@ -31,6 +31,13 @@ without waiting to be asked, keep three things: the research question, a log of 
 (including searches that found nothing), and a list of next actions that you update as results
 come in.
 
+Write the recipe into each next action as you add it: name the one or two recipes that govern it
+and say to read them first, for example "Find his 1906 arrival (read
+`usa-immigration-search-recovery` first)". If no recipe covers the action, say so in it. Before the
+first search of an action, open the recipes it names, unless their text is still in your context.
+A separate table of recipes does not replace this. If your host has a task list, keep the actions
+there.
+
 1. Match the user's requested output to the most specific recipe below. A task recipe
    retrieves records, prepares an artifact or carries out a platform workflow; a judgment
    recipe governs what evidence permits you to infer. If both match, read the task recipe

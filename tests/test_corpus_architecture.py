@@ -94,6 +94,15 @@ class CorpusArchitectureTests(unittest.TestCase):
                       "searches run (including searches that found nothing), and a list of next actions that you "
                       "update as results come in.", how_to)
 
+    def test_next_actions_name_their_recipes_before_the_numbered_steps(self):
+        # A recipe table beside the task list was not consulted once work on the tasks began (#1231).
+        how_to = self.skill.split("\n## How to use\n", 1)[1].split("\n## ", 1)[0]
+        opening = " ".join(how_to.split("\n1. ", 1)[0].split())
+        self.assertIn("Write the recipe into each next action as you add it: name the one or two recipes that "
+                      "govern it and say to read them first", opening)
+        self.assertIn("Before the first search of an action, open the recipes it names", opening)
+        self.assertIn("If your host has a task list, keep the actions there.", opening)
+
     def test_version_note_follows_the_recipe_list(self):
         self.assertGreater(self.skill.index("\n## Version and updates\n"), self.skill.index(catalog.ROUTER_END))
 
