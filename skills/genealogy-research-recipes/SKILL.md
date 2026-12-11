@@ -38,6 +38,16 @@ action, open those recipes as step 2 below describes, unless the text you need i
 context. A separate table of recipes does not replace this. If your host has a task list, put the
 open actions there as well.
 
+When the user asks you to carry out research in which each result decides what to search next, such as
+finding out who someone was, who their parents were, where a family came from or how a DNA match is
+related, treat the request as an investigation. Before its first new search, read
+[Plan an investigation](recipes/research-documentation.md#plan-an-investigation) and follow its
+order: collect what the user already has, grade each claim, ask about the gaps, write the plan, and
+wait for the user to approve it unless that section lets you go on. If a short question grows into
+an investigation, start that order then. A lookup that one recipe takes from start to finish never
+needs it, however many steps that recipe has, and neither does a question about method. Where step 1
+below calls for one question first, ask only that question.
+
 1. Match the user's requested output to the most specific recipe below. A task recipe
    retrieves records, prepares an artifact or carries out a platform workflow; a judgment
    recipe governs what evidence permits you to infer. If both match, read the task recipe
@@ -247,7 +257,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 - `recipes/evidence-proof-judgment.md` — Judge identity, conflicting records, indirect or negative evidence and DNA-plus-document proof before stating any genealogical conclusion.
 - `recipes/genealogy-standards-audit.md` — Audit a report, proof or documented tree against professional standards by tracing each claim to examined sources and reasoning.
-- `recipes/research-documentation.md` — Keep a log and report of searches, results and analysis so an investigation can resume.
+- `recipes/research-documentation.md` — Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume.
 - `recipes/source-citation.md` — Write citations that let a reader retrieve the source and see which evidence each citation supports.
 
 ### AI and long projects
