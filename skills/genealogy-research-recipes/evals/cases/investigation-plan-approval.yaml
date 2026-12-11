@@ -1,6 +1,6 @@
 {
   "id": "investigation-plan-approval",
-  "prompt": "Please find out who my great-grandmother Anna Example's parents were. You have already listed what I have and asked me two questions, and here are my answers.\n\nWhat I have:\n- A family story that Anna was born about 1890 in a village near Cork.\n- A photo of her 1912 marriage entry from Cork. You read it: it names her father as Patrick Example, a labourer, and does not name her mother.\n- An online tree with no sources that calls her mother Bridget.\n\nYour questions and my answers:\n1. Where does the mother's name in the tree come from? I don't know. A distant cousin made that tree.\n2. Is anything off limits? Don't order paid copies and don't write to relatives.",
+  "prompt": "Please find out who my great-grandmother Anna Example's parents were. You have already listed what I have and asked me three questions, and here are my answers.\n\nWhat I have:\n- A family story that Anna was born about 1890 in a village near Cork.\n- A photo of her 1912 marriage entry from Cork. You read it: it names her father as Patrick Example, a labourer, and does not name her mother.\n- An online tree with no sources that calls her mother Bridget.\n\nYour questions and my answers:\n1. Where does the mother's name in the tree come from? I don't know. A distant cousin made that tree.\n2. Is anything off limits? Don't order paid copies and don't write to relatives.\n3. Which records should come first? Civil birth registration, then the 1901 census.",
   "materials": [],
   "expect": {
     "recipes": [],

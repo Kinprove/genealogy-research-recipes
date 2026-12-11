@@ -49,15 +49,15 @@ grade the claims and write the plan, because they set what a record can prove.
    how the user explains a contradicting record, and what is off limits, such as paid copies or
    contact with relatives. Ask at most five short questions at a time, and show the graded claims and
    the first next actions with them. Skip this step when nothing is missing.
-4. **Write the plan.** Do this after the user has answered. State the research question, the
-   competing explanations, and the record that would support or rule out each one. List the next
-   actions in order, [with the recipe in each action that one covers](#keep-next-actions-linked-to-their-origin),
+4. **Write the plan.** If you asked questions, wait for the answers first. State the research
+   question, the competing explanations, and the record that would support or rule out each one. List
+   the next actions in order, [with the recipe in each action that one covers](#keep-next-actions-linked-to-their-origin),
    and put the checks that can remove a premise first.
 5. **Stop for approval.** Show the plan and wait for the user to approve it. Answers to your questions
    are not approval. Approval covers searching and reading for the research question, including
-   actions you add later, so do not ask again before each one. Before you pay, contact anyone, delete
-   anything or change a tree, ask separately once the exact content is known. Write into the plan what
-   was approved and when.
+   actions you add later, so do not ask again before each one. Before you pay, contact anyone, change
+   a tree or delete the user's own files, ask separately once the exact content is known. Write into
+   the plan what was approved and when.
 6. **Work the plan and keep it current.** When a result adds a fact or removes a premise, update the
    claims and the actions, and check for a recipe for each new or changed action. If the research
    question itself changes, show the changed plan and wait for approval again.
