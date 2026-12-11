@@ -11,7 +11,7 @@ handoff: ["scandinavian-parish-record-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical calendars and liturgical tables"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Record types in any country", "group": "Church and congregation registers", "order": 385}
+router: {"section": "Nordic countries", "group": "Denmark, Norway, Sweden and Iceland", "order": 1970}
 ---
 
 # Convert feast-day dates in Swedish church registers

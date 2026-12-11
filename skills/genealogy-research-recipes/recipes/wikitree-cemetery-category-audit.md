@@ -11,7 +11,7 @@ handoff: ["burial-evidence-packet"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
 capabilities: {"browse": ["cemetery reports, categories and burial evidence"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 30}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 520}
 ---
 
 # Reconcile a WikiTree cemetery category with Find a Grave

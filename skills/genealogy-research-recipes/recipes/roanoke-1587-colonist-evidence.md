@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 297}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2920}
 ---
 
 # Test a Roanoke colonist lead against the 1587 roster and John White’s return

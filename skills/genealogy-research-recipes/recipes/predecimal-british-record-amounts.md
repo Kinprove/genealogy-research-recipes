@@ -11,7 +11,7 @@ handoff: ["probate-case-document-inventory"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public finding aids, catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "Britain and Ireland", "order": 200}
+router: {"section": "Britain and Ireland", "group": "Shared British and Irish records", "order": 1860}
 ---
 
 # Read and reconcile pounds, shillings and pence in British records

@@ -11,7 +11,7 @@ handoff: ["myheritage-profile-hint-extraction", "evidence-proof-judgment"]
 checked: "2026-11-22"
 checked_basis: "read 2026-11-22"
 capabilities: {"browse": ["MyHeritage"], "local_script": [], "extensions": [], "data_transfer": ["publish", "link"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 25}
+router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 470}
 ---
 
 # Manage biological, adoptive and foster parents in MyHeritage

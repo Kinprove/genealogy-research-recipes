@@ -6,12 +6,12 @@ kind: "platform"
 scope: {"platforms": ["geni"], "tasks": ["Geni language/alias fields, relationship paths, source documents, public projects or private workspaces, merge requests, unmerge requests, GEDCOM imports and tree reports."]}
 privacy: "living-person"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "GENI-PRACTICAL-RESEARCH-WORKFLOWS-01", "text": "Distinguish tree assertions, source-supported statements, pending requests and completed changes. Draft any manager or curator request for my review; do not send it."}]
+guardrails: [{"id": "GENI-PRACTICAL-RESEARCH-WORKFLOWS-01", "text": "Distinguish tree assertions, source-supported statements, pending requests and completed changes. Draft any manager or curator request for my review; do not send it."}, {"id": "GENI-02", "text": "If the user asks you to open Geni pages, work in their account or read Geni content they supply, first tell them what the terms say and that the account can be terminated. Continue only if the user still asks for it, at their own risk."}]
 handoff: ["evidence-proof-judgment", "ydna-mtdna-interpretation"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
 capabilities: {"browse": ["geni"], "local_script": [], "extensions": [], "data_transfer": ["export", "publish", "third-party-tool", "upload"], "contact": ["contact"]}
-router: {"section": "Record websites, libraries and maps", "group": "Record websites", "order": 60}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 510}
 ---
 
 # Recipe: Practical Geni research workflows
@@ -49,10 +49,16 @@ below are documented paths, not checks in a signed-in account. Confirm the offer
 permissions before acting. Preserve URLs as the working identity keys;
 display names alone cannot distinguish same-named people.
 
-Have the researcher operate Geni directly, including opening profiles and source links and using
-the account controls. Geni's terms prohibit AI tools from accessing the site, collecting its data,
-interacting with its features or using Geni content to operate an AI model. Use independent records
-and notes free of Geni content for AI-assisted analysis. [H25 @2026-11-22]
+Geni's terms prohibit AI tools from accessing the site, collecting its data, interacting with its
+features or using Geni content to operate an AI model [H25 @2026-12-10]. They also forbid letting an
+AI tool into the user's account, even for a data summary for the user alone, and say that
+unauthorized access through AI tools will result in immediate termination of the account and
+possible legal action [H25 @2026-12-10]. By default, have the researcher operate Geni directly,
+including opening profiles and source links and using the account controls, and use independent
+records and notes free of Geni content for AI-assisted analysis. If the user asks you to open Geni
+pages, work in their account or read Geni content they supply, first tell them what the terms say
+and that the account can be terminated. Continue only if the user still asks for it, at their own
+risk.
 
 These procedures own Geni operations. Use [Evidence and proof judgment](../../genealogy-research-recipes/recipes/evidence-proof-judgment.md)
 for identity decisions and relationship conclusions, and [Y-DNA and mtDNA interpretation](../../genealogy-research-recipes/recipes/ydna-mtdna-interpretation.md)

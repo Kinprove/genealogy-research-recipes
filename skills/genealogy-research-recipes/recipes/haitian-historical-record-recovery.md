@@ -11,7 +11,7 @@ handoff: ["familysearch-practical-record-workflows","archival-image-coverage-ver
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":["third-party-tool"],"contact":[]}
-router: {"section": "Records by country and region", "group": "Canada, Latin America, Asia and Oceania", "order": 370}
+router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Latin America and the Caribbean", "order": 3470}
 ---
 
 # Find historical Haitian civil records and Saint-Domingue property claims

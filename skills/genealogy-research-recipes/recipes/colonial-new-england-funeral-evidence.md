@@ -11,7 +11,7 @@ handoff: []
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by country and region", "group": "United States: people, vital and church records", "order": 293}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2780}
 ---
 
 # Recover a colonial New England funeral from accounts and objects

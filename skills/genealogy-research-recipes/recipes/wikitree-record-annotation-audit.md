@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
 capabilities: {"browse": ["historical register images and WikiTree profiles"], "local_script": [], "extensions": ["WikiTree Record Annotator"], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Research method", "group": "Family trees and research planning", "order": 36}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 590}
 ---
 
 # Locate a register entry with WikiTree Record Annotator

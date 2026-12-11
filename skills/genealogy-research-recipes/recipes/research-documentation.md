@@ -1,26 +1,27 @@
 ---
 id: "research-documentation"
 title: "Research log and report"
-summary: "Keep a log and report of searches, results and analysis so an investigation can resume."
+summary: "Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume."
 kind: "judgment"
-scope: {"platforms": [], "tasks": ["research logs, research reports, NIL searches, coverage and linked next actions"]}
+scope: {"platforms": [], "tasks": ["research plans, research logs, research reports, NIL searches, coverage and linked next actions"]}
 privacy: "living-person"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "RESEARCH-DOCUMENTATION-01", "text": "Use `NIL` for a completed search with no hits. Record inaccessible images, interrupted searches and unsearched collections with their actual status."}, {"id": "RESEARCH-DOCUMENTATION-02", "text": "When analysis produces another search, retain a separate pending-action field linked to the originating document number or correspondence entry."}]
+guardrails: [{"id": "RESEARCH-DOCUMENTATION-01", "text": "Use `NIL` for a completed search with no hits. Record inaccessible images, interrupted searches and unsearched collections with their actual status."}, {"id": "RESEARCH-DOCUMENTATION-02", "text": "When analysis produces another search, retain a separate pending-action field linked to the originating document number or correspondence entry."}, {"id": "RESEARCH-DOCUMENTATION-03", "text": "Call a claim documented only when its record or image has been read, and name the record."}, {"id": "RESEARCH-DOCUMENTATION-04", "text": "Answers to your questions are not approval."}]
 handoff: ["evidence-proof-judgment", "manuscript-collection-recovery", "russian-empire-emigrant-origin-recovery", "source-citation", "unknown-parentage-wato"]
 checked: "2026-11-03"
 checked_basis: "fetched on 2026-11-03"
 capabilities: {"browse": ["FamilySearch Catalog", "Ancestry Card Catalog", "Fold3"], "local_script": [], "extensions": [], "data_transfer": ["publish"], "contact": ["contact"]}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 3}
+router: {"section": "Research method", "group": "Evidence and proof", "order": 30}
 ---
 
 # Research log and report
 
-Use this reference to preserve the searches and record links of any investigation, for
+Use this reference to plan any investigation and preserve its searches and record links, for
 example an [emigrant-origin packet](russian-empire-emigrant-origin-recovery.md).
 
 ## Contents
 
+- Plan an investigation
 - Reopen a stalled question
 - Research log
 - Turn locality coverage into the next searches
@@ -31,6 +32,41 @@ example an [emigrant-origin packet](russian-empire-emigrant-origin-recovery.md).
 - Research report
 - Find earlier projects for a person
 - Sources
+
+## Plan an investigation
+
+"How to use" in `SKILL.md` says which requests need this order. Read the recipes that apply before
+you grade the claims and write the plan, because they set what a record can prove.
+
+1. **Collect what is already held.** Read the tree or its export, the notes, saved records, earlier
+   logs, what your earlier searches found and the user's own message. Do not search an outside
+   collection yet.
+2. **Grade each claim the question rests on.** Call a claim documented only when its record or image
+   has been read, and name the record. Call it inferred when it rests on reasoning, and give the
+   reasoning. Everything else is reported: a family story, a tree, an index entry, an extract, or
+   family papers nobody has shown you. List the claims that contradict each other.
+3. **Ask about the gaps.** Ask only what the material cannot tell you: where a key link comes from,
+   how the user explains a contradicting record, and what is off limits, such as paid copies or
+   contact with relatives. Send at most five short questions at a time, with the graded claims and
+   the first next actions, and wait for the answers. Skip this step when nothing is missing.
+4. **Write the plan.** State the research question, the competing explanations, and the record that
+   would support or rule out each one. List the next actions in order, starting with the checks that
+   can remove a premise, and
+   [name the recipe in each action that one covers](#keep-next-actions-linked-to-their-origin).
+5. **Stop for approval.** Show the plan and wait for the user to approve it. Answers to your questions
+   are not approval. Approval covers searching and reading for the research question, including
+   actions you add later, so do not ask again before each one. Before you pay, contact anyone,
+   publish or upload anything, change a tree or delete the user's own files, ask separately once the
+   exact content is known; deletions the privacy gate requires follow the gate. Write into the plan
+   what was approved and when.
+6. **Work the plan and keep it current.** When a result adds a fact or removes a premise, update the
+   claims and the actions, and check for a recipe for each new or changed action. If the research
+   question itself changes, show the changed plan and wait for approval again.
+
+If the user has told you to go ahead, or nobody can reply during the run, do not wait: write the open
+questions and your assumptions into the plan and start with the searches that are useful whatever the
+answers are. Neither this nor approval of the plan answers the privacy gate in `SKILL.md` or replaces
+the separate questions in step 5. If nobody can reply, leave those actions pending.
 
 ## Reopen a stalled question
 
@@ -312,6 +348,12 @@ This avoids burying a lead in comments or detaching it into an untraceable to-do
 The [research-log views example](https://familylocket.com/rlp-258-saving-views-of-your-airtable-research-log/)
 demonstrates filtering next steps and grouping them by repository. These are companion
 views of the log, not replacement search results or a requirement to use Airtable.
+
+An AI agent that keeps the list writes the recipe into each action that a recipe covers, as it adds
+the action: the file of the one or two recipes that govern it, with a note to read them first. It
+opens them as step 2 of `SKILL.md` describes before work on the action starts, unless the text it
+needs is still in its context. It puts the open actions in the host's task list as well, if there is
+one.
 
 Keep a working bibliography of publication leads, including unread ones. When a secondary
 work's footnote supplies a lead, record the citing work and footnote locator, the cited work
