@@ -313,10 +313,11 @@ The [research-log views example](https://familylocket.com/rlp-258-saving-views-o
 demonstrates filtering next steps and grouping them by repository. These are companion
 views of the log, not replacement search results or a requirement to use Airtable.
 
-An AI agent that keeps the list writes the recipe into each action as it adds it: the file of the
-one or two recipes that govern the action, with a note to read them first. It opens them before work
-on the action starts, unless the text it needs is still in its context, and puts the open actions in
-the host's task list as well, if there is one.
+An AI agent that keeps the list writes the recipe into each action that a recipe covers, as it adds
+the action: the file of the one or two recipes that govern it, with a note to read them first. It
+opens them as step 2 of `SKILL.md` describes before work on the action starts, unless the text it
+needs is still in its context. It puts the open actions in the host's task list as well, if there is
+one.
 
 Keep a working bibliography of publication leads, including unread ones. When a secondary
 work's footnote supplies a lead, record the citing work and footnote locator, the cited work
