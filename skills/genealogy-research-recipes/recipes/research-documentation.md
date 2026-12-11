@@ -1,12 +1,12 @@
 ---
 id: "research-documentation"
 title: "Research log and report"
-summary: "Keep a log and report of searches, results and analysis so an investigation can resume."
+summary: "Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume."
 kind: "judgment"
-scope: {"platforms": [], "tasks": ["research logs, research reports, NIL searches, coverage and linked next actions"]}
+scope: {"platforms": [], "tasks": ["research plans, research logs, research reports, NIL searches, coverage and linked next actions"]}
 privacy: "living-person"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "RESEARCH-DOCUMENTATION-01", "text": "Use `NIL` for a completed search with no hits. Record inaccessible images, interrupted searches and unsearched collections with their actual status."}, {"id": "RESEARCH-DOCUMENTATION-02", "text": "When analysis produces another search, retain a separate pending-action field linked to the originating document number or correspondence entry."}, {"id": "RESEARCH-DOCUMENTATION-03", "text": "Mark it as documented, with the record; inferred, with the reasoning; or reported, when only a family story or an unsourced tree says so."}]
+guardrails: [{"id": "RESEARCH-DOCUMENTATION-01", "text": "Use `NIL` for a completed search with no hits. Record inaccessible images, interrupted searches and unsearched collections with their actual status."}, {"id": "RESEARCH-DOCUMENTATION-02", "text": "When analysis produces another search, retain a separate pending-action field linked to the originating document number or correspondence entry."}, {"id": "RESEARCH-DOCUMENTATION-03", "text": "Call a claim documented only when its record or image has been read, and name the record."}, {"id": "RESEARCH-DOCUMENTATION-04", "text": "Answers to your questions are not approval."}]
 handoff: ["evidence-proof-judgment", "manuscript-collection-recovery", "russian-empire-emigrant-origin-recovery", "source-citation", "unknown-parentage-wato"]
 checked: "2026-11-03"
 checked_basis: "fetched on 2026-11-03"
@@ -35,34 +35,36 @@ example an [emigrant-origin packet](russian-empire-emigrant-origin-recovery.md).
 
 ## Plan an investigation
 
-Use this order when the user asks who a person was, who their parents were, or how two people or a
-DNA match are related, and no single search can settle it. If the request began as a short question,
-start here with what the earlier searches found.
+"How to use" in `SKILL.md` says which requests need this order. If the request began as a short
+question, start here with what the earlier searches found. Read the recipes that apply before you
+grade the claims and write the plan, because they set what a record can prove.
 
 1. **Collect what is already held.** Read the tree or its export, the notes, saved records, earlier
-   logs and the user's own message. Run no new search yet.
-2. **Grade each claim the question rests on.** Mark it as documented, with the record; inferred, with
-   the reasoning; or reported, when only a family story or an unsourced tree says so. List the claims
-   that contradict each other.
+   logs and the user's own message. Do not search an outside collection yet.
+2. **Grade each claim the question rests on.** Call a claim documented only when its record or image
+   has been read, and name the record. Call it inferred when it rests on reasoning, and give the
+   reasoning. Everything else is reported: a family story, a tree, an index entry, an extract, or
+   family papers nobody has shown you. List the claims that contradict each other.
 3. **Ask about the gaps.** Ask only what the material cannot tell you: where a key link comes from,
-   how the user explains a contradicting record, and what is off limits, such as paid copies, contact
-   with relatives or changes to the tree. Ask at most five short questions at a time. Show the graded
-   claims and the first next actions with them, so the user sees what an answer would change. Skip
-   this step when nothing is missing.
-4. **Write the plan.** State the research question, the competing explanations, and the record that
-   would support or rule out each one. List the next actions in order,
-   [each with its recipes](#keep-next-actions-linked-to-their-origin), and put the checks that can
-   remove a premise first.
-5. **Stop for approval.** Show a short version of the plan and wait. Answers to your questions are not
-   approval. Approval covers every listed action, so do not ask again before each one.
+   how the user explains a contradicting record, and what is off limits, such as paid copies or
+   contact with relatives. Ask at most five short questions at a time, and show the graded claims and
+   the first next actions with them. Skip this step when nothing is missing.
+4. **Write the plan.** Do this after the user has answered. State the research question, the
+   competing explanations, and the record that would support or rule out each one. List the next
+   actions in order, [with the recipe in each action that one covers](#keep-next-actions-linked-to-their-origin),
+   and put the checks that can remove a premise first.
+5. **Stop for approval.** Show the plan and wait for the user to approve it. Answers to your questions
+   are not approval. Approval covers searching and reading for the research question, including
+   actions you add later, so do not ask again before each one. Before you pay, contact anyone, delete
+   anything or change a tree, ask separately once the exact content is known. Write into the plan what
+   was approved and when.
 6. **Work the plan and keep it current.** When a result adds a fact or removes a premise, update the
-   claims and the actions, and look up the recipe for each new action. Go back to the user when the
-   research question changes or an action falls outside the approved plan.
+   claims and the actions, and check for a recipe for each new or changed action. If the research
+   question itself changes, show the changed plan and wait for approval again.
 
-Approval of a plan does not answer the privacy gate in `SKILL.md`; each step that needs the gate
-still does. If the user has told you to go ahead without questions, or nobody can reply during the
-run, write the open questions and your assumptions into the plan and start with the actions that
-hold whichever way they are answered.
+Approval of a plan does not answer the privacy gate in `SKILL.md`. If the user has told you to go
+ahead, or nobody can reply during the run, write the open questions and your assumptions into the plan
+and start with the searches that are useful whatever the answers are.
 
 ## Reopen a stalled question
 

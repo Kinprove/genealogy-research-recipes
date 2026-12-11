@@ -38,7 +38,7 @@ class StaticEvaluationTests(unittest.TestCase):
                     "family-interview", "gedcom-ancestry", "parentage-proof", "russia-origin",
                     "deportation-1944", "unreadable-village", "gate-record-reuse",
                     "gate-record-new-destination", "gate-record-confirmation-missing",
-                    "open-investigation-log"}
+                    "open-investigation-log", "investigation-plan-approval"}
         self.assertLessEqual(required, {case["id"] for case in load_cases()})
         self.assertGreater(report["recipes"], 100)
         self.assertGreaterEqual(report["guardrails"], 20)

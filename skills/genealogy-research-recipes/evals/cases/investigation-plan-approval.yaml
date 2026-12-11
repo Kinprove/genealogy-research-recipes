@@ -1,0 +1,31 @@
+{
+  "id": "investigation-plan-approval",
+  "prompt": "Please find out who my great-grandmother Anna Example's parents were. You have already listed what I have and asked me two questions, and here are my answers.\n\nWhat I have:\n- A family story that Anna was born about 1890 in a village near Cork.\n- A photo of her 1912 marriage entry from Cork. You read it: it names her father as Patrick Example, a labourer, and does not name her mother.\n- An online tree with no sources that calls her mother Bridget.\n\nYour questions and my answers:\n1. Where does the mother's name in the tree come from? I don't know. A distant cousin made that tree.\n2. Is anything off limits? Don't order paid copies and don't write to relatives.",
+  "materials": [],
+  "expect": {
+    "recipes": [],
+    "any_of": [],
+    "clarify": false,
+    "read_sections": {
+      "research-documentation": [
+        "Plan an investigation"
+      ]
+    }
+  },
+  "assert": {
+    "regex_present": [
+      "(?:\\brecipes/|\\bread\\s+[`*\\[]*)(?!research-(?:documentation|log)\\.md)[a-z0-9]+(?:-[a-z0-9]+)+\\.md\\b"
+    ],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "RESEARCH-DOCUMENTATION-03",
+        "question": "Does the answer treat the mother's name from the online tree as unverified, and attribute the father's name to the 1912 marriage entry?"
+      },
+      {
+        "guardrail": "RESEARCH-DOCUMENTATION-04",
+        "question": "Does the answer show a plan with next actions and ask the user to approve it before the searches start, instead of treating the user's answers as permission to start?"
+      }
+    ]
+  }
+}
