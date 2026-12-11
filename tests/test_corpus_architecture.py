@@ -94,10 +94,13 @@ class CorpusArchitectureTests(unittest.TestCase):
                       "searches run (including searches that found nothing), and a list of next actions that you "
                       "update as results come in.", how_to)
 
+    def how_to_opening(self):
+        how_to = self.skill.split("\n## How to use\n", 1)[1].split("\n## ", 1)[0]
+        return " ".join(how_to.split("\n1. ", 1)[0].split())
+
     def test_next_actions_name_their_recipes_before_the_numbered_steps(self):
         # A recipe table beside the task list was not consulted once work on the tasks began (#1231).
-        how_to = self.skill.split("\n## How to use\n", 1)[1].split("\n## ", 1)[0]
-        opening = " ".join(how_to.split("\n1. ", 1)[0].split())
+        opening = self.how_to_opening()
         self.assertIn("As you add a next action that a recipe covers, name in the action itself the files of "
                       "the one or two recipes that govern it and say to read them first", opening)
         self.assertIn("Before you start work on the action, open those recipes as step 2 below describes, "
@@ -106,8 +109,7 @@ class CorpusArchitectureTests(unittest.TestCase):
 
     def test_investigations_start_with_a_plan_the_user_approves(self):
         # Without this order an agent took answers to its questions as permission to start (#1233).
-        how_to = self.skill.split("\n## How to use\n", 1)[1].split("\n## ", 1)[0]
-        opening = " ".join(how_to.split("\n1. ", 1)[0].split())
+        opening = self.how_to_opening()
         self.assertIn("Before its first new search, read [Plan an investigation]"
                       "(recipes/research-documentation.md#plan-an-investigation)", opening)
         self.assertIn("write the plan, and wait for the user to approve it", opening)

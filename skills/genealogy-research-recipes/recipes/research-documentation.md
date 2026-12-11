@@ -16,7 +16,7 @@ router: {"section": "Research method", "group": "Evidence and proof", "order": 3
 
 # Research log and report
 
-Use this reference to preserve the searches and record links of any investigation, for
+Use this reference to plan any investigation and preserve its searches and record links, for
 example an [emigrant-origin packet](russian-empire-emigrant-origin-recovery.md).
 
 ## Contents
@@ -35,37 +35,38 @@ example an [emigrant-origin packet](russian-empire-emigrant-origin-recovery.md).
 
 ## Plan an investigation
 
-"How to use" in `SKILL.md` says which requests need this order. If the request began as a short
-question, start here with what the earlier searches found. Read the recipes that apply before you
-grade the claims and write the plan, because they set what a record can prove.
+"How to use" in `SKILL.md` says which requests need this order. Read the recipes that apply before
+you grade the claims and write the plan, because they set what a record can prove.
 
 1. **Collect what is already held.** Read the tree or its export, the notes, saved records, earlier
-   logs and the user's own message. Do not search an outside collection yet.
+   logs, what your earlier searches found and the user's own message. Do not search an outside
+   collection yet.
 2. **Grade each claim the question rests on.** Call a claim documented only when its record or image
    has been read, and name the record. Call it inferred when it rests on reasoning, and give the
    reasoning. Everything else is reported: a family story, a tree, an index entry, an extract, or
    family papers nobody has shown you. List the claims that contradict each other.
 3. **Ask about the gaps.** Ask only what the material cannot tell you: where a key link comes from,
    how the user explains a contradicting record, and what is off limits, such as paid copies or
-   contact with relatives. Ask at most five short questions at a time, and show the graded claims and
-   the first next actions with them. Skip this step when nothing is missing.
-4. **Write the plan.** If you asked questions, wait for the answers first. State the research
-   question, the competing explanations, and the record that would support or rule out each one. List
-   the next actions in order, [with the recipe in each action that one covers](#keep-next-actions-linked-to-their-origin),
-   and put the checks that can remove a premise first.
+   contact with relatives. Send at most five short questions at a time, with the graded claims and
+   the first next actions, and wait for the answers. Skip this step when nothing is missing.
+4. **Write the plan.** State the research question, the competing explanations, and the record that
+   would support or rule out each one. List the next actions in order, starting with the checks that
+   can remove a premise, and
+   [name the recipe in each action that one covers](#keep-next-actions-linked-to-their-origin).
 5. **Stop for approval.** Show the plan and wait for the user to approve it. Answers to your questions
    are not approval. Approval covers searching and reading for the research question, including
-   actions you add later, so do not ask again before each one. Before you pay, contact anyone, change
-   a tree or delete the user's own files, ask separately once the exact content is known; deletions
-   the privacy gate requires follow the gate. Write into
-   the plan what was approved and when.
+   actions you add later, so do not ask again before each one. Before you pay, contact anyone,
+   publish or upload anything, change a tree or delete the user's own files, ask separately once the
+   exact content is known; deletions the privacy gate requires follow the gate. Write into the plan
+   what was approved and when.
 6. **Work the plan and keep it current.** When a result adds a fact or removes a premise, update the
    claims and the actions, and check for a recipe for each new or changed action. If the research
    question itself changes, show the changed plan and wait for approval again.
 
-Approval of a plan does not answer the privacy gate in `SKILL.md`. If the user has told you to go
-ahead, or nobody can reply during the run, write the open questions and your assumptions into the plan
-and start with the searches that are useful whatever the answers are.
+If the user has told you to go ahead, or nobody can reply during the run, do not wait: write the open
+questions and your assumptions into the plan and start with the searches that are useful whatever the
+answers are. Neither this nor approval of the plan answers the privacy gate in `SKILL.md` or replaces
+the separate questions in step 5. If nobody can reply, leave those actions pending.
 
 ## Reopen a stalled question
 
