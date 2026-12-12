@@ -21,7 +21,7 @@ sys.path.insert(0, str(EVALS))
 from checks import SKILL, guardrails, header, load_cases, required_lines, static_checks
 from recipe_catalog import emit_recipe
 from run_evals import aggregate, deterministic, invoke, main as eval_main, parse_judgment, read_failures, sample, successful_reads, unexpected_tools, verify_replay_materials
-from read_server import dispatch, read_recipe
+from read_server import allowed_file, dispatch, read_recipe
 from run_evals import read_evidence, topic_failures
 
 
@@ -185,6 +185,44 @@ class BehaviouralHarnessTests(unittest.TestCase):
         self.assertFalse(topic_failures(case, SKILL, pages))
         self.assertFalse(read_failures(index + read))
         self.assertFalse(successful_reads(index, SKILL))
+
+    def test_interleaved_results_cannot_inform_the_same_model_message(self):
+        target = "historical-photo-xmp-portability"
+        case = {"expect": {"topic_target": target}}
+        name = target + ".md"
+        topic = "references/record-types.md"
+        index = self.trace(SKILL / topic, read_recipe(SKILL / "recipes", topic))
+        recipe = self.trace(SKILL / "recipes" / name)
+        source = self.trace(SKILL / "sources" / name)
+        for calls in (index, recipe, source):
+            calls[0]["message"]["id"] = "turn-1"
+        trace = index + recipe + source
+        self.assertTrue(topic_failures(case, SKILL, read_evidence(trace, SKILL)[1]))
+        self.assertTrue(any("Out-of-scope" in e for e in read_failures(trace)))
+        recipe[0]["message"]["id"] = "turn-2"
+        source[0]["message"]["id"] = "turn-3"
+        self.assertFalse(topic_failures(case, SKILL, read_evidence(trace, SKILL)[1]))
+        self.assertFalse(read_failures(trace))
+
+    def test_hook_notice_is_not_a_line_and_a_normal_page_is_not_a_hook_error(self):
+        path = SKILL / "recipes/ai-for-dna-research.md"
+        errors = []
+        trace = self.trace(path, "1\t---\n2\tCut, 6346 B, stored whole. Call a tool")
+        reads, _ = read_evidence(trace, SKILL, delivery_errors=errors)
+        self.assertEqual(reads[path.stem]["lines"], [1])
+        self.assertEqual(errors, ["Read hook truncated: read1"])
+        trace = self.trace(path) + self.trace(path, "PreToolUse:Read hook error: context-mode", True)
+        read_evidence(trace, SKILL, delivery_errors=errors)
+        self.assertEqual(errors[1:], ["Read hook denied: read1"])
+
+    def test_each_cross_reference_gives_a_readable_skill_relative_path(self):
+        import re
+        paths = []
+        for page in (SKILL / "references").glob("*.md"):
+            for name in re.findall(r"(?m)^For .+? in `(references/[a-z-]+\.md)`\.$", page.read_text()):
+                self.assertEqual(allowed_file(SKILL / "recipes", name), SKILL / name)
+                paths.append(name)
+        self.assertEqual(len(paths), 3)
 
     def test_complete_source_ranges_across_pages(self):
         for name in ("gedmatch-practical-dna-workflows", "burial-evidence-packet"):

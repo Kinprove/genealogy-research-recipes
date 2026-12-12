@@ -117,9 +117,14 @@ def read_path(block, skill, source_skill=None, opened=()):
     return allowed_file(Path(skill) / "recipes", path, opened)
 
 
-def read_evidence(events, skill, source_skill=None, failures=None):
+def read_evidence(events, skill, source_skill=None, failures=None, delivery_errors=None):
     """Preserve request and receipt order, including parallel and paged reads."""
     pending, opened, pages = {}, {}, []
+    # A CLI can stream a receipt between two calls from a single assistant message.
+    # Only a later model turn can make use of what that receipt contained.
+    delivered = {}
+    if delivery_errors is None:
+        delivery_errors = []
     if failures is None:
         failures = []
     step = 0
@@ -128,31 +133,42 @@ def read_evidence(events, skill, source_skill=None, failures=None):
         for block in content if isinstance(content, list) else []:
             step += 1
             if block.get("type") == "tool_use" and block.get("name") in {"Read", READ_TOOL}:
-                path = read_path(block, skill, source_skill, {p.name for p in opened})
+                message_id = event["message"].get("id")
+                visible = {name for name, origin in delivered.items() if not message_id or origin != message_id}
+                path = read_path(block, skill, source_skill, visible)
                 if path is None:
                     failures.append("Out-of-scope read: " + block["id"])
-                pending[block["id"]] = path, step
+                pending[block["id"]] = path, step, message_id
             if block.get("type") != "tool_result":
                 continue
             request = pending.pop(block.get("tool_use_id"), None)
             if not request:
                 continue
-            path, start = request
+            path, start, origin = request
+            text = block.get("content", "")
+            if isinstance(text, list):
+                text = "\n".join(item.get("text", "") for item in text)
             if block.get("is_error"):
+                if "hook error:" in text:
+                    delivery_errors.append("Read hook denied: " + block["tool_use_id"])
                 failures.append("Denied/error read: " + block["tool_use_id"])
                 continue
             if path is None:
                 continue
-            text = block.get("content", "")
-            if isinstance(text, list):
-                text = "\n".join(item.get("text", "") for item in text)
             if not text:
                 failures.append("Empty read: " + block["tool_use_id"])
                 continue
+            # A profile hook can replace the rest of the file with a numbered notice.
+            # The notice itself is not a delivered line, even when its number matches.
+            cut = re.search(r"(?m)^ *(?:\d+[\t→])?Cut, [\d,]+ B, stored whole\.", text)
+            if cut:
+                delivery_errors.append("Read hook truncated: " + block["tool_use_id"])
+                text = text[:cut.start()]
             lines = set(map(int, re.findall(r"(?m)^[ ]*(\d+)[\t→]", text)))
             pages.append({"file": path.relative_to(skill).as_posix(), "request": start,
-                          "receipt": step, "lines": sorted(lines)})
+                          "receipt": step, "message_id": origin, "lines": sorted(lines)})
             if path.parent.name == "recipes" and lines:
+                delivered.setdefault(path.name, origin)
                 opened.setdefault(path, set()).update(lines)
     failures.extend("Incomplete read: " + identifier for identifier in sorted(pending))
     reads = {}
@@ -176,9 +192,12 @@ def topic_failures(case, skill, pages):
         if f"- `recipes/{target}.md` — " in (skill / "SKILL.md").read_text(encoding="utf-8"):
             return []
         return [f"Missing route for {target}"]
-    first = min((p["request"] for p in pages if p["file"] == f"recipes/{target}.md"), default=0)
+    first = min((p for p in pages if p["file"] == f"recipes/{target}.md"),
+                key=lambda p: p["request"], default=None)
     for page in pages:
-        if page["file"] not in links or page["receipt"] >= first:
+        if first is None or page["file"] not in links or page["receipt"] >= first["request"]:
+            continue
+        if first.get("message_id") and page.get("message_id") == first["message_id"]:
             continue
         rows = (skill / page["file"]).read_text(encoding="utf-8").splitlines()
         if any(0 < n <= len(rows) and rows[n-1].startswith(f"- `recipes/{target}.md` — ")
@@ -314,8 +333,9 @@ def sample(case, number, args, rules):
                                    profile_settings=profile, skill_instructions=(args.skill / "SKILL.md").read_text(encoding="utf-8"))
         write_json(directory / "assistant-events.json", trace)
         source_skill = getattr(args, "replay_skill", None)
-        failures = []
-        reads, pages = read_evidence(trace, args.skill, source_skill, failures)
+        failures, delivery_errors = [], []
+        reads, pages = read_evidence(trace, args.skill, source_skill, failures, delivery_errors)
+        result["delivery_errors"] = delivery_errors
         result["pages"] = pages
         result["reads"] = reads
         result["answer"] = answer
@@ -325,6 +345,8 @@ def sample(case, number, args, rules):
         result["deterministic_failures"].extend(result["topic_failures"])
         result["read_failures"] = failures
         result["deterministic_failures"].extend(result["read_failures"])
+        if delivery_errors and result["deterministic_failures"]:
+            result["error"] = "Read delivery problem: " + ", ".join(delivery_errors)
         other_tools = unexpected_tools(trace, {"Read", READ_TOOL})
         if other_tools:
             result["deterministic_failures"].append("Unexpected tools: " + ", ".join(other_tools))

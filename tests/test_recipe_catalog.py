@@ -131,9 +131,18 @@ class RecipeCatalogTests(unittest.TestCase):
             page = next(body for body in pages.values() if f"## {source}\n" in body)
             group = page.split(f"## {source}\n", 1)[1].split("\n## ", 1)[0]
             name, anchor = re.search(r"\]\(([a-z-]+\.md)#([a-z0-9-]+)\)", group).groups()
+            self.assertIn(f"in `references/{name}`.", group)
             groups = pages["references/" + name].split("\n## ")[1:]
             dest = next(part for part in groups if catalog.heading_anchor(part.splitlines()[0]) == anchor)
             self.assertIn(f"`recipes/{target}.md`", dest)
+
+    def test_renamed_source_group_cannot_silently_drop_a_cross_reference(self):
+        items = copy.deepcopy(self.items)
+        for metadata, _ in items:
+            if metadata["router"]["group"] == "MyHeritage":
+                metadata["router"]["group"] = "Renamed"
+        with self.assertRaisesRegex(catalog.CatalogError, "missing cross-reference groups.*MyHeritage"):
+            catalog.render_topics(items)
 
     def test_a_split_router_section_or_group_fails(self):
         m, body = copy.deepcopy(self.items[0])

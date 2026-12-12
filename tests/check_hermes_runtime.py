@@ -4,6 +4,7 @@ Run with the pinned Hermes runtime on PYTHONPATH and its Python interpreter.
 No existing Hermes profile is read or changed.
 """
 
+import importlib.util
 import json
 import os
 import re
@@ -60,7 +61,12 @@ def main():
         assert skill.get("success"), skill
         assert expected_skill.read_text(encoding="utf-8") in skill["content"], "Wrong skill contents"
 
-        from tools.results import budget_for_context_window, maybe_persist_tool_result
+        # CI pins the pre-consolidation runtime. Newer Hermes releases group both in tools.results.
+        if importlib.util.find_spec("tools.results") is None:
+            from tools.budget_config import budget_for_context_window
+            from tools.tool_result_storage import maybe_persist_tool_result
+        else:
+            from tools.results import budget_for_context_window, maybe_persist_tool_result
 
         budget = budget_for_context_window(1_000_000)
 

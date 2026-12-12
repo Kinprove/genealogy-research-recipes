@@ -270,7 +270,6 @@ Informers, witnesses, interrogators and co-accused named in repression, interrog
 police or compensation files are not republished, and are not named in a report or tree
 shared with others. Refer to them by role, for example "a witness".
 
-
 ## Version and updates
 
 This copy is version 3.4.0, released 2026-12-11.

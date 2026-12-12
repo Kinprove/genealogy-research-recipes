@@ -80,7 +80,7 @@ Open the selected path from the skill folder.
 
 ## Wars, persecution and displacement
 
-For Chechen and Ingush deportation in 1944, see [Muscovy, Russian Empire and Soviet Union](central-eastern-europe.md#muscovy-russian-empire-and-soviet-union).
+For Chechen and Ingush deportation in 1944, see [Muscovy, Russian Empire and Soviet Union](central-eastern-europe.md#muscovy-russian-empire-and-soviet-union) in `references/central-eastern-europe.md`.
 
 - `recipes/arolsen-confiscated-effects-recovery.md` — Identify a Nazi persecution victim in the Arolsen personal effects collection and follow the archive’s return procedure.
 - `recipes/first-world-war-a-street-near-you.md` — Find First World War casualty leads by place and distinguish a family address from a burial or commemoration pin.

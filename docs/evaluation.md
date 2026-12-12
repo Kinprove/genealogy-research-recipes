@@ -25,7 +25,10 @@ python3 skills/genealogy-research-recipes/evals/run_evals.py --output eval-resul
 The [29 cases](../skills/genealogy-research-recipes/evals/cases/) use synthetic materials.
 Twelve specify a `topic_target`. Together they cover all ten topics. On a two-level catalog,
 the target row must have reached the agent before it requests the recipe. A parallel request,
-a heading alone or a later topic read fails this check. On older snapshots the inline catalog
+a heading alone or a later topic read fails this check. Calls from one assistant message
+count as parallel even if the CLI interleaves results. A direct handoff is useful during
+research but cannot demonstrate topic selection in these twelve cases.
+On older snapshots the inline catalog
 provides those rows. The runner supplies `SKILL.md` to Claude Code as system instructions,
 so a pass cannot establish automatic skill selection. Check that separately in the host.
 Routing and regex checks must pass three of three samples; at least two samples must pass
@@ -75,6 +78,9 @@ those cases with `--case` into a new output directory.
 For a manual comparison with the installed Claude profile, `--profile-settings` keeps
 profile settings on both calls. Use the same option and models for both versions.
 This mode still supplies the skill text and restricts the available tools.
+Check `delivery_errors` for hook denials or shortened results. A numbered truncation
+notice contributes no lines. A failed read check with such an event is marked
+`ERROR` and still blocks acceptance. Inspect the trace before attributing it to a route.
 
 The default reader uses Claude Code’s native `Read`. It continues partial results by
 line number. The runner checks returned lines and records topic reads separately from

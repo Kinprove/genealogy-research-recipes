@@ -20,7 +20,7 @@ Open the selected path from the skill folder.
 
 ## MyHeritage
 
-For DNA matches and triangulation, see [DNA testing sites and tools](dna.md#dna-testing-sites-and-tools).
+For DNA matches and triangulation, see [DNA testing sites and tools](dna.md#dna-testing-sites-and-tools) in `references/dna.md`.
 
 - `recipes/myheritage-historical-record-search.md` — Recover MyHeritage historical records hidden by collection coverage, search fields, name variants, languages or OCR.
 - `recipes/myheritage-ai-biography-source-audit.md` — Generate a scoped MyHeritage AI Biography and trace conflicts, footnotes and photo omissions back to the underlying records and profiles.

@@ -113,7 +113,7 @@ def static_checks(skill=SKILL, cases_dir=HERE / "cases", today=None):
         root = skill.parents[1]
         catalog = load_catalog(root=root, today=today)
         for path, expected in generated_files(root, catalog):
-            if path.read_text(encoding="utf-8") != expected:
+            if not path.is_file() or path.read_text(encoding="utf-8") != expected:
                 raise ValueError(f"Generated output differs: {path.name}; run scripts/recipe_catalog.py --write")
     recipe_paths = sorted((skill / "recipes").glob("*.md"))
     recipes = {path.stem for path in recipe_paths}

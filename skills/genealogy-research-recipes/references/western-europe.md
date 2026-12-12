@@ -66,7 +66,7 @@ Open the selected path from the skill folder.
 
 ## France, Belgium, the Netherlands and Switzerland
 
-For Sephardic families in Bordeaux, see [Jewish records](central-eastern-europe.md#jewish-records).
+For Sephardic families in Bordeaux, see [Jewish records](central-eastern-europe.md#jewish-records) in `references/central-eastern-europe.md`.
 
 - `recipes/french-departmental-record-routing.md` — Route French civil, census, military, notarial, property and prison records by creator, département, series and access rule.
 - `recipes/amsterdam-archival-record-recovery.md` — Follow an Amsterdam City Archives index hit, tree claim or burial card back to its own register entry.

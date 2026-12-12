@@ -280,6 +280,9 @@ def render_router(catalog):
 
 def render_topics(catalog):
     routes = {m["id"]: m["router"] for m, _ in catalog}
+    if {r["section"] for r in routes.values()} == TOPICS.keys():
+        missing = SEE_ALSO.keys() - {r["group"] for r in routes.values()}
+        require(not missing, f"missing cross-reference groups: {sorted(missing)}")
     pages = {}
     group = None
     for m, _ in catalog:
@@ -296,9 +299,9 @@ def render_topics(catalog):
                 cue, target = SEE_ALSO[group]
                 require(target in routes, f"{group}: missing cross-reference {target}")
                 other = routes[target]
-                page = Path(topic_path(other["section"])).name
+                other_path = topic_path(other["section"])
                 anchor = heading_anchor(other["group"])
-                lines += [f'For {cue}, see [{other["group"]}]({page}#{anchor}).', ""]
+                lines += [f'For {cue}, see [{other["group"]}]({Path(other_path).name}#{anchor}) in `{other_path}`.', ""]
         lines.append(f"- `recipes/{m['id']}.md` — {m['summary']}")
     return {path: "\n".join(lines) + "\n" for path, lines in pages.items()}
 
