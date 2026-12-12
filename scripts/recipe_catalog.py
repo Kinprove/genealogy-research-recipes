@@ -275,7 +275,7 @@ def render_readme_list(catalog):
     lines = [LIST_START]
     for section, groups in sections.items():
         links = [f"[{group}](#{heading_anchor(group)}) ({len(items)})" for group, items in groups.items()]
-        lines += [f"- **{section}:** " + " · ".join(links)]
+        lines += [f"- **[{section}](#{heading_anchor(section)})** " + " · ".join(links)]
     for section, groups in sections.items():
         lines += ["", "### " + section]
         for group, items in groups.items():

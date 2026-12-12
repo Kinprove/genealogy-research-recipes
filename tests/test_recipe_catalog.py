@@ -214,6 +214,9 @@ class RecipeCatalogTests(unittest.TestCase):
 
     def test_readme_index_links_each_group_heading_with_its_count(self):
         rendered = catalog.render_readme_list(self.items)
+        topics = list(dict.fromkeys(m["router"]["section"] for m, _ in self.items))
+        self.assertEqual(re.findall(r"^- \*\*\[([^]]+)\]\(#([^)]+)\)\*\*", rendered, re.M),
+                         [(title, catalog.heading_anchor(title)) for title in topics])
         counts = Counter(m["router"]["group"] for m, _ in self.items)
         index = re.findall(r"\[([^\]]+)\]\(#([^)]+)\) \((\d+)\)", rendered)
         self.assertEqual([group for group, _, _ in index], list(counts))
