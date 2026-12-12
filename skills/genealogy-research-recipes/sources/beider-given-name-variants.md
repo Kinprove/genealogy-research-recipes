@@ -33,7 +33,20 @@ URLs and snapshot metadata. Forum prose and discussion replies are not included.
 Kinprove authored the workflow and lookup helper; the mappings and factual examples retain
 attribution to the index compiler and dictionary author and are not relicensed by Kinprove.
 
+4. Alex Calzareth, [*Family History Today: Finding Overlooked Clues in German Records*](https://www.youtube.com/watch?v=UD00gcu0BrM), <!-- markdownlint-disable-line MD029 -->
+   Center for Jewish History, published 2023-03-15. Community video. Reviewed 2026-12-12
+   from the search result and supplied transcript excerpt only. The video page was inaccessible.
+   Calzareth suggests comparing Beider's source counts and paying attention to names
+   that are uncommon in the area under study.
+5. Alexander Beider, *A Dictionary of Ashkenazic Given Names* (Avotaynu, 2001), <!-- markdownlint-disable-line MD029 -->
+   [online excerpt](https://www.academia.edu/97100127/Introductory_portion_to_Beider_Alexander_2001_A_Dictionary_of_Ashkenazic_Given_Names_Their_Origins_Structure_Pronunciation_and_Migrations_Bergenfield_NJ_Avotaynu).
+   Read the preface's source limits, §1.4 and the reference guide in the online excerpt on 2026-12-12.
+   Beider explains the selection of dated, localized attestations and documents how name
+   frequency varies by community and period.
+
 ## Credits
 
 - Nison — male and female Beider indexes, J-Roots Forum, first posts p32424 and p32423; dictionary articles by Alexander Beider — No explicit upstream data licence stated; not covered by Kinprove's FSL-1.1-MIT (adapted)
 - Kinprove — original workflow and interpretation guidance; factual name/article examples attributed to the J-Roots Beider indexes; given-name pairs from Warren Blatt's JewishGen talk, source 3, paraphrased — FSL-1.1-MIT (kinprove-original)
+- Alex Calzareth — advice on weighing recurring given names, source 4, paraphrased — No reuse licence asserted (adapted)
+- Alexander Beider — dictionary reference format and local name-frequency comparisons, source 5, paraphrased — No reuse licence asserted (adapted)

@@ -10,7 +10,7 @@ guardrails: [{"id": "CHINESE-LINEAGE-JIAPU-RECORDS-01", "text": "Do not convert 
 handoff: []
 checked: "2026-11-07"
 checked_basis: "checked 2026-11-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Asia, Africa and the Pacific Islands", "order": 3560}
 ---
 
@@ -164,6 +164,16 @@ If the collection has no match, the presenter names these fallback holders:
 
 Record each fallback as checked, unchecked or inaccessible. A failed search is not evidence that
 no jiapu exists.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A search query sends the emigrant's entered name and place terms to My China Roots. Answer the privacy gate in `SKILL.md` before submitting identifying details about anyone who may be living.
+
+Search Chinese Surnames and Chinese Villages on [My China Roots](https://www.mychinaroots.com/search/)
+for candidate surname characters and villages when either is missing.
+[S18 @2026-12-11], [S19 @2026-12-11] For overseas tombstones and burial records, search Birth,
+Marriage & Death with the name as recorded in English or Chinese. [S19 @2026-12-11],
+[S20 @2026-12-11] Treat surname and village lookup hits as leads until a record ties them to
+the emigrant. In Zupus, search by surname and ancestral place for candidate books and use the
+given name in Chinese characters for a Full Text search inside the books. [S21 @2026-12-11]
 
 On My China Roots, expect the same name to appear in several same-surname books from different
 regions. Filter by the native place known from an independent source, such as a tombstone. Then

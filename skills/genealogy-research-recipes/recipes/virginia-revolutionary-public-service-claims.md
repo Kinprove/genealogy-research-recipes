@@ -58,6 +58,12 @@ For a county in present-day Kentucky, treat a miss in the printed set as a cover
 
 Keep one row per series for each claim: series and APA number, county, reel, and the item's position. For the Commissioner's Books the index gives the book number and page. [S4] Record the supplier, any assignee and the person who presented the claim as separate roles. Record the certificate date, the court's allowance and the date payment was authorized as separate events.
 
+Copy the citation shown in the public-claims catalog record into its series row before closing it. [S2 @2026-12-12] If a saved link opens the search page, recover the entry from that citation, following the advice reported in the Just Genealogy transcript excerpt. [S1† @2026-12-12]
+
+Record who furnished the goods or service and who issued the certificate. Copy the issuer's title as written, if given. [S21] If the signature is your only evidence, record the person as the issuer and leave the office unconfirmed. Verify the formal office against the appointment (§5), following the advice reported in the Just Genealogy transcript excerpt. [S1†], [S30]
+
+When a supply certificate names several people, use its wording to identify who supplied the goods and who was entitled to reimbursement. [S2], [S33] If the certificate makes one amount due to several people, record that amount once with all their names, the certificate date, commodity and quantity. Record individual shares only where the certificate specifies them. [S32], [S33]
+
 According to the supplied Just Genealogy transcript excerpt, distinguish a Specific Tax entry from a public claim. [S15†] Classify a Specific Tax entry as a levy record, and a procurement receipt as evidence of goods or services furnished that might support reimbursement. Goods can appear in both. The March 1781 act allowed qualifying impressed-grain certificates to pay the tax and required tax returns to distinguish those certificates from receipts for goods paid in kind. Check which the entry records. [S2], [S20]
 
 Read “impressed or taken for public service” as a requisition of property. Copy any payment terms the certificate states and check them against the applicable act. The May 1780 provision act offered treasury payment or use of the certificate against tax, and the November 1781 act generally required county court presentation and allowance for impressed-property claims. For actual settlement, require a record of payment or tax credit. A certificate documents what was supplied, and the commissioners' warrant authorizes settlement. [S7], [S9], [S2]
@@ -101,6 +107,8 @@ When your person is called a commissioner, or signed certificates, do not assume
 
 Look for the appointment in the executive records first. LVA's Governor's Letters Received index covers letters and other documents received in the Governor's Office from 1776 to 1784, searchable by personal name, date, subject or place. [S13 @2026-11-16] Read the Council's journal for the dates you need: the Jefferson editors cite the Council's advice on Browne's deputies to *Va. Council Jour.*, ii, 285. [S12 @2026-11-16] Commissions can also survive outside LVA. The 8 October 1780 commission is known from a transcript in a War Office letter book, which the editors locate at MiU-C. [S11 @2026-11-16]
 
+If the incoming letters turn up no governor-and-council appointment, check outgoing correspondence to follow up on the executive-papers lead reported in the Just Genealogy transcript excerpt. [S1† @2026-12-12] Use the Executive Letter Books for dates from 1780 through the end of the war. [S31 @2026-12-12]
+
 Bound the tenure with dated evidence: the act's term, any limit in the commission, and the first and last dates of the certificates he signed. A later certificate for the same county signed by someone else points to a change of officer, but it does not date one. Report the office as a dated range with its evidence, and log a missing appointment as not found rather than inferring one.
 
 ## Return packet
@@ -108,7 +116,7 @@ Bound the tenure with dated evidence: the act's term, any limit in the commissio
 For Daughters of the American Revolution (DAR) research, use a claim documenting supplies as possible evidence of patriotic service after establishing the supplier's identity, including when the record shows reimbursement. Evaluate service and lineal descent separately. DAR determines whether the service and the proof are acceptable. [S27 @2026-11-21]
 
 - A series table for each claim: APA series, county, reel, booklet page, certificate, Commissioner's Book number and page, and whether each image was seen.
-- Separate roles: supplier, assignee, presenter, commissioner or deputy.
+- Separate roles: supplier, assignee, presenter, certificate issuer, and any confirmed office.
 - Separate dates: supply or service, certificate, court session, court allowance, payment authorized, settlement documented.
 - Offline items: catalogue citation, request status, and the route used (Virtual Reading Room, research room, or not yet requested).
 - For a commissioner: the act, the appointing authority, the commission's limits, the dated range of signed certificates, and the appointment marked found or not found.

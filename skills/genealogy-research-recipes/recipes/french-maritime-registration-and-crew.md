@@ -1,7 +1,7 @@
 ---
 id: "french-maritime-registration-and-crew"
-title: "Trace a nineteenth-century French sailor through maritime registers and crew rolls"
-summary: "Use an inscription maritime entry and a French crew roll to test where a nineteenth-century sailor went or stayed ashore."
+title: "Trace a French sailor through maritime registers and crew rolls"
+summary: "Use an inscription maritime entry and a French crew roll to test where a sailor went or stayed ashore in the nineteenth or early twentieth century."
 kind: "records"
 scope: {"platforms":[],"tasks":[]}
 privacy: "none"
@@ -14,7 +14,7 @@ capabilities: {"browse":["record catalogues and original images"],"local_script"
 router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1380}
 ---
 
-# Trace a nineteenth-century French sailor through maritime registers and crew rolls
+# Trace a French sailor through maritime registers and crew rolls
 
 Use this recipe when a French military recruitment entry says the man was a sailor, or when a ship or port supplies the first clue to his career or apparent emigration.
 
@@ -27,6 +27,10 @@ Use the place and date in the recruitment register to identify the relevant *qua
 For a ship departing Bordeaux, use its name, approximate sailing date and port to look for the *armement* and *désarmement*. Read the initial and closing crew rolls for departure, calls, changes aboard and disembarkation. Keep the sailor’s presence at each leg open until you have read the dated entries. [S1] [S2] [S3]
 
 Check the sailor’s whereabouts on the ship’s departure date before placing him aboard. In the case reported by MyHeritage, a sailor remained on the Bordeaux roll for pay while he was still in hospital ashore. [S1]
+
+Use the 4 E crew-roll index for warship rolls dated 1904–1961 at the Service historique de la Défense in Brest [S5 @2026-12-11]. For a *Friant* lead dated 1910–1912 [S4 @2026-12-11], match the ship’s name and the dates of the individual rolls to the service period.
+
+Verify the vessel’s type in a naval finding aid before narrowing the search. Look for *Friant* under *croiseur* even if the lead calls it a *cuirassé*. [S4] [S6]
 
 ## Test the overseas identity
 

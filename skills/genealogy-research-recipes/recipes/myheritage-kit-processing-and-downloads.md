@@ -10,7 +10,7 @@ guardrails: [{"id": "MYHERITAGE-KIT-PROCESSING-AND-DOWNLOADS-01", "text": "Ident
 handoff: ["dna-comparison-controls", "ai-for-dna-research", "ydna-mtdna-interpretation"]
 checked: "2026-11-18"
 checked_basis: "Read 2026-11-18"
-capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["export", "request", "upload"], "contact": []}
+capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["export", "link", "request", "upload"], "contact": []}
 router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 270}
 ---
 
@@ -18,11 +18,40 @@ router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 270}
 
 Use this recipe if you need to distinguish an uploaded array result from a sequenced kit, or select a file for the research question. Identify the kit’s processing method from the file header before interpreting it. Apply the [DNA privacy rules](ai-for-dna-research.md#verification--privacy-discipline) before handling a kit.
 
+## Contents
+
+- Activate and track a new kit
+- Inspect the kit locally
+- Interpret low-pass coverage, phasing and imputation
+- Choose the file that answers the question
+- Check which results the kit can provide
+- Check options for a legacy kit or outside test
+
+## Activate and track a new kit
+
+**Privacy gate:** <!-- privacy-gate: link --> The tester’s activation code, consent and any required name and date of birth go to MyHeritage. If a tree profile is selected, activation connects it to the tester’s kit. [S31 @2026-12-12], [S32 @2026-12-12] The account holder who activates the kit can manage the tester’s DNA results. [S31 @2026-12-12] Apply the [privacy gate](../SKILL.md#privacy-gate) before activation.
+
+Choose the kit manager before activation. For an adult tester, start with MyHeritage’s recommendation that they activate on their own account. [S32 @2026-12-12] If the tester authorizes an existing manager to handle the kit, use the shared-account option from the available excerpt. [S52 @2026-12-12] After clearing the privacy gate for each tester, activate each additional kit separately under that manager’s account. If the manager bought the kit and has several accounts, use the one they bought it from. [S32 @2026-12-12]
+
+Before mailing a standard MyHeritage DNA kit, follow the enclosed instructions to activate it with the code from its vial or activation card. Confirm that the kit is assigned to the person who provided the swab. [S30 @2026-12-11], [S31 @2026-12-11] When activating for someone else with their permission, select the tester’s existing profile if one is available or enter the tester’s details on the activation form. [S32 @2026-12-11] The lab can begin processing only after activation. [S31 @2026-12-11]
+
+If the results are pending, open **DNA → Manage DNA kits** on the website. From the intended kit’s three-dot menu, select **Track kit** and follow the lab stages through extraction to results. [S30 @2026-12-11], [S33 @2026-12-11] Use the tracker’s **Received at the lab** stage as the lab check-in marker. [S34 @2026-12-11]
+
+For a standard MyHeritage DNA kit, allow about 3–4 weeks from the tracker’s **Received at the lab** status. [S48 @2026-12-12], [S49 @2026-12-12] Count shipping time separately and keep the match search pending while the kit is processing. [S49 @2026-12-12]
+
 ## Inspect the kit locally
+
+Check that two-factor authentication is enabled before opening DNA results or downloading a raw file. MyHeritage requires it for accounts with a kit, including a legacy upload. [S24 @2026-12-11], [S25 @2026-12-11] For email setup on the desktop website, have the account holder open their name menu and choose **Account settings** → **Enable Two-Factor Authentication** → **Email**. Have them select **Continue**, enter the six-digit code from their registered email on the MyHeritage verification screen, and select **Continue** again. The MyHeritage mobile app also supports setup. [S26 @2026-12-11]
+
+For a kit’s origin or status, start with **DNA → Manage DNA kits** on the website. Read the intended kit’s type and status, using the type to distinguish a MyHeritage DNA purchase from a legacy upload. [S39 @2026-12-11], [S40 @2026-12-11], [S41 @2026-12-11] Stop there if the kit list answers the question.
+
+Confirm that the signed-in user is the kit manager before preparing a raw DNA download. [S50 @2026-12-12], [S2 @2026-12-12] In **Manage DNA kits**, look for **Download kit** in the intended kit’s three-dot menu once MyHeritage publishes its test results. For a legacy upload, the original testing service is the source of the raw file. [S2 @2026-12-12]
 
 **Privacy gate:** <!-- privacy-gate: export --> The tester’s raw genotype file leaves MyHeritage for the user’s own device. Apply the [privacy gate](../SKILL.md#privacy-gate) and its local retention rule.
 
-Download the regular raw DNA file to the user’s own device if a copy is required. Open only the file header to check for the platform’s processing description. Record the method and kit date in the research log, keeping an ambiguous or missing header unresolved. [S1 @2026-11-18], [S2 @2026-11-18], [S4 @2026-11-18]
+If a copy is required, open **Download kit**, select **DNA data file** if the file chooser appears, and select **Continue**. Tick the box accepting responsibility for the copy and select **Continue** again. [S51 @2026-12-12], [S2 @2026-12-12] Download the regular raw DNA file to the user’s own device using the link sent to the kit manager’s registered email address. Have the manager enter their account password on the MyHeritage download page and select **Download**. [S2 @2026-12-12]
+
+Open only the file header to check for the platform’s processing description. Record the method and kit date in the research log, keeping an ambiguous or missing header unresolved. [S1 @2026-11-18], [S4 @2026-11-18]
 
 Use late-2025 processing dates as rollout context. [S6 @2026-11-20] Expect WGS for new samples sent to MyHeritage’s lab from January 2026. A kit upgraded to DNA Health before it reached the lab uses the older array. Confirm the tester’s processing method in the raw file header. [S4 @2026-11-20]
 
@@ -36,11 +65,21 @@ Use phasing to group variants inherited together. [S9] Assign a phased group to 
 
 ## Choose the file that answers the question
 
+Before choosing a WGS download, open **DNA → Overview** for the intended kit and check which available reports answer the question. [S27 @2026-12-11], [S18 @2026-12-11] If you need an outside report, use the receiving service’s documentation to confirm which MyHeritage file it accepts for that report. Check the regular raw file and the CRAM separately, and check whether the report requires a fee or subscription. Keep the file local during these checks. [S2 @2026-12-11], [S28 @2026-12-11]
+
+Budget the download separately from any outside analysis. MyHeritage includes the CRAM download at no extra charge for kits it processed with WGS. [S54 @2026-12-12], [S2 @2026-12-12]
+
+For matches from a MyHeritage file, rule out AncestryDNA and 23andMe because each requires its own test. [S42 @2026-12-11], [S44 @2026-12-11], [S45 @2026-12-11] Rule out FamilyTreeDNA’s autosomal transfer for both downloads from a MyHeritage low-pass WGS kit, including its regular raw genotype file. [S46 @2026-12-11]
+
 **Privacy gate:** <!-- privacy-gate: export --> The tester’s extended genomic data leaves MyHeritage for the user’s own device. Apply the [privacy gate](../SKILL.md#privacy-gate) to the export and assess any later transfer separately.
 
-Choose the regular raw autosomal file when the task expects a genotype file. Choose the **Specialized Genomic CRAM File** for sequence reads from a MyHeritage kit processed with WGS. Download the CRAM locally only when the research question requires it. [S1 @2026-11-18], [S2 @2026-11-18]
+Choose the regular raw autosomal file when the task expects a genotype file. Choose the **Specialized Genomic CRAM File** for compressed, reference-aligned sequence reads from a MyHeritage kit processed with WGS. [S42 @2026-12-11], [S1 @2026-12-11], [S2 @2026-12-11] Budget disk space for a roughly 2 GB CRAM from a standard kit. [S2 @2026-12-11] Download the CRAM locally only when the research question requires it.
+
+If local CRAM decoding requires an external reference, use the sequence that matches the MD5 checksum in the CRAM’s `@SQ` header. [S43]
 
 ## Check which results the kit can provide
+
+Use the standard kit’s results for ancestry and relationship research and apply the same scope to its regular raw DNA file, following the guidance from the available excerpt. [S52 @2026-12-12], [S18 @2026-12-12], [S2 @2026-12-12] For health risk, check for a separate **DNA Health** report. [S53 @2026-12-12] For fitness or nutrition, check for a **DNA Traits** report. [S53 @2026-12-12] Leave those questions open if the only material available is the genealogy result or its raw file.
 
 Use the Chromosome Browser to compare shared segments on the 22 autosomal chromosome pairs. Treat absent X-DNA or Y-DNA in the browser as a limit of the comparison. [S16 @2026-11-22], [S17 @2026-11-22]
 
@@ -56,17 +95,27 @@ With the tester’s explicit authorization, select **Generate Y-DNA results** as
 
 ## Check options for a legacy kit or outside test
 
+If MyHeritage reanalyzes an existing array kit during the WGS rollout, interpret changes to its DNA Matches or Ethnicity Estimate as updates based on the kit’s existing genotype data. Keep the kit recorded as array-processed when either report changes. [S29 @2026-12-11], [S1 @2026-12-11], [S4 @2026-12-11]
+
 Rule out a fresh raw DNA upload from another testing service when planning a MyHeritage match search. MyHeritage has closed the upload route described in older guidance. [S7 @2026-11-20], [S8 @2026-11-20]
 
 If the tester already has results uploaded from another service, review that kit’s free DNA Matches before considering a new test for matching. [S13 @2026-11-21], [S14 @2026-11-21] Check what the user’s account already includes for that kit before relying on advanced tools such as the Chromosome Browser. Access can depend on the upload date, a subscription, or a per-kit unlock. [S15 @2026-11-21]
 
+If a legacy upload and a lab-processed MyHeritage kit for the same tester disagree on a match, consider imputation as one possible cause. MyHeritage’s legacy cross-provider matching inferred missing genotypes before comparing kits. [S36], [S37] Keep a match found only on the upload as a lead and look for the same match in other results you already have. [S38]
+
 **Privacy gate:** <!-- privacy-gate: upload --> The tester’s biological sample and kit identifiers would go to MyHeritage and its laboratory. Confirm the tester’s authorization and apply the [privacy gate](../SKILL.md#privacy-gate) before submission.
 
-If the kit contains only an uploaded array file and the research requires WGS, use a new MyHeritage cheek-swab kit for the tester’s physical sample. Keep the old result and the newly processed kit distinct in your log. [S1 @2026-11-18], [S4 @2026-11-18], [S5 @2026-11-18]
+If the research requires WGS and the tester has only a legacy array upload or a lab-processed MyHeritage array result, plan to sequence a physical sample. [S42 @2026-12-11], [S1 @2026-12-11], [S4 @2026-12-11] For a lab-processed kit, check the BioBank option below. If no eligible stored sample is available, use a new MyHeritage cheek-swab kit for the tester’s physical sample. [S3 @2026-12-11], [S5 @2026-12-11] Keep the old result and the newly processed kit distinct in your log.
 
 If MyHeritage flags an old upload as incompatible for Y-DNA and the research still needs the report, retest with a new MyHeritage DNA kit. [S19 @2026-11-22], [S20 @2026-11-22]
 
 When planning a MyHeritage match comparison with a relative who tested elsewhere, check for an existing MyHeritage kit or legacy upload. If neither exists, use a new MyHeritage kit for the highest-priority consenting relative needed for the comparison. [S22 @2026-11-22], [S23 @2026-11-22]
+
+Before recommending the new kit, check whether the intended tester can provide a fresh cheek swab. [S47], [S30] If a sample is unavailable, mark the proposed comparison with that tester as blocked. [S23]
+
+Rule out hair or nails as substitutes for the cheek swab, including when the intended tester has died, following the sample distinction from the available excerpt. [S52 @2026-12-12], [S5 @2026-12-12]
+
+When later analysis requires a physical sample, rule out reuse of a standard MyHeritage kit that produced results from a single vial. The lab consumes that sample during extraction. [S30 @2026-12-11], [S35 @2026-12-11] For a standard kit with two vials, verify that the tester enrolled in BioBank and that the backup vial is still stored before counting on it. MyHeritage destroyed backup vials from kits without BioBank enrollment. [S3 @2026-12-11], [S35 @2026-12-11]
 
 **Privacy gate:** <!-- privacy-gate: request --> The tester’s kit information and consent go to MyHeritage and its laboratory and authorize a new use of the stored sample. Apply the [privacy gate](../SKILL.md#privacy-gate) before requesting processing.
 

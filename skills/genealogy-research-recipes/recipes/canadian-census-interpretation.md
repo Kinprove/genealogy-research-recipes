@@ -43,9 +43,13 @@ For a pre-Confederation search in present-day Québec, select the census by year
 
 For the 1825 and 1831 Lower Canada and 1842 Canada East and West returns, search for a deceased household head by name and record other residents as counts by category [S41], [S30].
 
+In the 1825 Lower Canada return, read the age, sex and marital-status categories as household counts [S54]. Use separate evidence to pair spouses. If a married man is counted and his wife cannot be identified in the household, leave her whereabouts open [S54], [S57].
+
 For present-day Ontario in 1842, choose Canada West. Use Upper Canada as the jurisdiction label for the preceding period [S41 @2026-11-22], [S39 @2026-11-22].
 
 For 1842 Canada West, read the head’s name separately from the numerical household columns. LAC lists a named head of each family, followed by counts by age, sex and other categories [S19]. Do not assign unnamed household counts to particular spouses or children. Check the surviving district pages and their headings before calling a household absent; a statistical total is not a nominal return [S20].
+
+When testing whether entries under different given names in the 1851, 1861 and 1871 Québec returns describe one person, compare each entry's position relative to the same identified relatives [S60]. Record whether the person appears inside their family group or on an adjoining line. In the 1851 and 1861 Canada East personal returns, read the family-member and other resident marks [S61], [S62]. In the 1871 nominal return, check the family number [S6]. Use recurring placement to choose which identity to test. Require separate evidence for identity and kinship.
 
 For census returns from 1871 onward, identify the form and apply the de jure default where its instructions call for usual residence. For 1931 **Form 1–N.W.T.**, use the territorial instructions in place of the default below. They allowed an early start in the Northwest Territories and other areas covered by the special instructions, including parts of the Yukon. Enumerators listed people where they found them. Record the place as an encounter in the enumeration area and distinguish the visit date, if given, from 1 June, the official census date [S33], [S34], [S44].
 
@@ -79,6 +83,12 @@ For a missing or possibly double-counted 1931 worker, use work-location evidence
 - **1931 radio column:** read column 10, "Has this family a radio?", as one answer for the family, not for a person. The 1931 instructions (§100, as transcribed by the Canadian Century Research Infrastructure project) had the enumerator write yes or no opposite the name of the head of the family "irrespective of the ownership of the instrument" [S15]. LAC notes that 1931 was the first census to ask it [S11]. Record the answer once, for the family. Do not copy it to other members, and do not read a yes as the head having bought or owned the set. Kathryn Lake Hogan (transcript excerpts, not independently verified) reads a yes as a hint of the family's prosperity [S10†]; log it as household context only, never as evidence of income.
 
 For unfamiliar codes that vary by year, look up **Terminology and abbreviations** in LAC's General census guide, then confirm the meaning against the target schedule and its instructions [S37 @2026-11-22], [S40 @2026-11-22].
+
+Before rejecting a candidate birth or baptism entry on census age, compare the ages recorded for independently identified siblings in the same census group with their documented birth dates [S60]. Use age at the next birthday on the 1851 and 1861 Canada East personal schedules [S61], [S62] and age at the last birthday on the 1871 nominal schedule [S6]. If the siblings' ages also disagree after that adjustment, keep the candidate open and test the link on other fields.
+
+Transcribe “deaf and dumb” literally when the historical census uses it. Read it as a reported limitation in hearing and speech, as in the Canada East heading *Sourds et muets* [S60], [S61]. Leave the person's ability to learn undetermined. Read any school attendance, reading or writing marks in their own columns [S61], [S6].
+
+If the denomination is struck out in the 1851 Canada East religion column, mark the legible word as cancelled and transcribe any replacement separately [S60], [S61]. Compare the person's later census religion entries and burial evidence at their own dates [S60], [S62], [S6]. Leave the earlier affiliation and the reason for the alteration unresolved until other evidence establishes them.
 
 ## Read the 1931 population schedule
 
@@ -118,15 +128,31 @@ Compare the total in column 34 with the sum of columns 35–40 for the 12 months
 
 ## Browse by title-card geography when the name search misses
 
+Check public release before interpreting a miss in a national population census. Under section 18.1 of the *Statistics Act*, population census returns from 1910 through 2005 and from 2021 onward pass to Library and Archives Canada after 92 years [S58 @2026-12-12], [S59 @2026-12-12]. Release after 92 years for the 2006, 2011 and 2016 population censuses and the 2011 National Household Survey requires individual consent [S59 @2026-12-12]. Record a closed return as an access limit. Once returns subject to consent are released, keep the lack of consent open as a possible reason for a missing entry.
+
+If the named returns are closed, look for published tables for the same census year. According to Kathryn Lake Hogan, the 1931 statistics were already public when the named returns opened [S10†], [S35], [S45]. Use the tables for population context and leave household-level questions open.
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A name query in Census Search sends the person's name and any additional search fields to Library and Archives Canada. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying details.
 
 Choose the year and jurisdiction in LAC's [Census Search](https://recherche-collection-search.bac-lac.gc.ca/eng/census/index). It covers the main 1825–1931 series, with different geographic coverage by year. For a deceased person's name lookup, open **More** under **Who** if you need an additional field such as birthplace or occupation. Use **Where** for place keywords or district and sub-district choices. For someone who may still be living, browse by locality and keep their identifying details local [S37 @2026-11-22], [S39 @2026-11-22], [S40 @2026-11-22], [S41 @2026-11-22].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A pre-1931 collection query sends the deceased person's name to MyHeritage. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+For a pre-1931 name-search miss, match the year and jurisdiction in [MyHeritage's Canadian Census catalogue](https://www.myheritage.com/research/records-catalog/canadian-census/catid-1300) and search the matching collection for the deceased person [S52 @2026-12-11], [S50 @2026-12-11]. For 1825, use [1825 Canada, Lower Canada Census](https://www.myheritage.com/research/collection-30265/1825-canada-lower-canada-census) to look for a household head in present-day Québec [S53 @2026-12-11], [S54 @2026-12-11].
+
+Open the return image when available and read work entries under that year's headings. Use the 1825 schedule for household counts and leave occupation unresolved [S54]. On the regular 1921 schedule, take the chief occupation or trade from column 29. Use the worker class in column 30 to read column 31 as the principal product for an employer, the kind of workplace for an employee, or the nature of the work for someone working on their own account [S25].
+
+When browsing the 1901 census on microfilm, start with the household's known locality [S55 @2026-12-11]. In LAC's [1901 census guide](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/dominion-canada/1901.html), open the regional table under **List of districts and sub-districts** and match the locality to its 1901 district and sub-district [S23 @2026-12-11]. Take the reel numbers from the **Microfilm** column and browse the sub-district's Schedule 1 population pages for the household. If the sub-district spans several reels, check each one before logging a miss [S23 @2026-12-11], [S56 @2026-12-11].
 
 Since 1 June 2023 the 1931 images have been public, and at launch they could only be browsed. The presenter's workflow comes from that period [S5]. LAC's announcement confirms a free searchable **1931** index in Census Search, made with Ancestry and FamilySearch. [S9] Search it first; check another provider's actual collection coverage before treating it as an independent search. Use the browse below when the index misses a household you have good reason to expect. A missed name search does not show the household is absent. For index and search-scope failures on a platform, use [Ancestry search recovery](ancestry-record-search-recovery.md).
 
 Repeat a pre-1 June 2023 public search for a 1931 household because the images had yet to be released [S31], [S45].
 
+When building the 1931 search list, also include relatives who immigrated to Canada between the 1921 and 1931 census dates, according to Kathryn Lake Hogan's search advice [S10†], [S25], [S11]. Record each person's expected 1931 locality as a lead to test.
+
 For named returns, search surviving Schedule 1. Use the published *Seventh Census of Canada, 1931* for aggregate context, such as unemployment in volume 6 or agriculture in volume 8. The agriculture, institutions and merchandising schedules are outside the surviving 1931 returns [S11 @2026-11-22], [S31 @2026-11-22], [S35 @2026-11-22].
+
+According to Kathryn Lake Hogan's research advice, start with the population volumes of the *Seventh Census of Canada, 1931* [S10†]. Use Volume I for the census summary, Volume II for locality counts and Volume III for population counts by age group and province [S35], [S63].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The 1931 name query sends the deceased person's name to MyHeritage. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying details.
 

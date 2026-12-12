@@ -34,11 +34,17 @@ For a deceased veteran, search MyHeritage’s *United States, Applications for H
 
 According to the presenter, compare the death date and the service branch, unit and enlistment date to separate people with the same name, and inspect the back of the card [S1†]. Record burial and service details independently. Carry the service identifiers into a military record search [S2] [S3].
 
+When comparing same-named veterans, transcribe every enlistment date on the headstone application, including dates on the reverse [S16]. Keep each enlistment separate and pair it with the corresponding discharge where recorded [S3]. Compare all recorded periods with the other candidate’s service dates. Leave the identity open if an apparent conflict could come from comparing different enlistments.
+
 When the birth year is overwritten, transcribe the original and revised entries separately. Compare both with the death certificate and the birth date or age recorded at enlistment. Use the service record and any annotation on the application to test whether the revised year came from the enlistment entry [S4] [S2]. Harner reports ruling out a revised year with records that placed the veteran alive before it [S4].
 
 Identify who supplied the birth date on the headstone application and on the death certificate. When the same person supplied the same date on both, count the agreement as one informant’s account [S4].
 
 When an enlistment age is disputed, compare the marker’s birth year with the enlistment entry even if the application shows no alteration. According to the supplied livecast excerpt, the presenter reported a military marker bearing the 1924 birth year used at enlistment, while a later profile gave 1925 [S10†]. Where a headstone application survives, compare its birth year with the enlistment entry [S2] [S3]. If the years agree, treat the agreement as a clue to how the inscription was made. Verify the birth year with independent birth evidence.
+
+## Date the return and reburial
+
+When tracing the return of a U.S. servicemember who died overseas in World War II, record each date on the headstone paperwork under the event it labels, such as the application or the order [S13] [S14]. Check the disposition-of-remains papers for a record of the completed transfer and an interment entry [S15]. Leave the return and reburial dates open until their own records supply them.
 
 ## Distinguish the grave from a memorial
 

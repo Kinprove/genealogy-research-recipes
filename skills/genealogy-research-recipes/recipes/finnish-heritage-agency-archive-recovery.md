@@ -22,6 +22,8 @@ Use this recipe when you have a Finnish building or locality and want a historic
 
 When Yksa returns material you already have from Kulttuuriympäristöportaali, open the archive hierarchy and browse the relevant series by folder and item title. For building studies, look under the municipality. Kyläkoski reports finding Helsinki material under *Rakennetun ympäristön tutkimukset kunnittain: Helsinki*. Confirm the folder and item in the public view before citing a match [S1 @2026-11-22], [S3 @2026-11-22].
 
+Start with *Ho Rakennetun ympäristön tutkimukset* for built-environment studies [S5 @2026-12-12]. If an exact Helsinki address search misses, check city inventories, district and block studies, and reports titled for a group of street numbers [S1 @2026-12-12], [S6 @2026-12-12].
+
 For ethnographic studies, browse *Hp Kansatieteen käsikirjoitukset, kyselylehdet ja muut aineistot*. Use the numbered catalogue *Kansatieteelliset käsikirjoitukset ja muu aineisto numerojärjestyksessä* for the earlier accessions. Search within that series for the place or activity described [S1 @2026-11-22], [S4 @2026-11-22].
 
 ## Read the document type and access separately
@@ -29,6 +31,8 @@ For ethnographic studies, browse *Hp Kansatieteen käsikirjoitukset, kyselylehde
 Treat titles with *Tuomiokirjoista poimittuja tietoja* as leads to extracts from court books and *Asiakirjoista jäljennettyjä tietoja* as leads to transcribed information. Record the manuscript’s own reference and any original reference it gives. Carry the original reference forward as a separate lead [S1].
 
 Check file visibility for each item, including companion studies. Open the item’s access or restriction information and record what it explicitly says. If the public view shows only metadata and gives no clear reason, record “file unavailable in the public view” and leave the reason open. Check the agency’s reading-room access information separately [S1 @2026-11-22], [S2 @2026-11-22], [S3 @2026-11-22].
+
+For a manuscript copied from older records, determine public file access from the manuscript’s own entry regardless of the dates of the records it draws on [S1], [S2].
 
 ## Handoffs
 

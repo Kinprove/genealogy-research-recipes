@@ -74,6 +74,8 @@ Gather these before searching:
 
   For a Soviet-era record from those parts, search the Ukrainian successor archives (Chernivtsi or Odesa oblast), not Chișinău. The Izmail oblast's archival section was wound up in February 1954 after the merger [S7]. Fix the village under its 1940 name with the place-name recipe first.
 
+**Start with Moldova’s National Archives Agency (ANA) for Moldavian SSR administrative records.** The presenter suggests ANA as a likely custodian, according to the available transcript excerpt [S49† @2026-12-12]. Match the creating office and year in ANA’s government fonds list [S50 @2026-12-12]. For records made by a municipal or raion institution from 1944 onward, check the corresponding territorial archive if the national list has no fond covering the year [S51 @2026-12-12]. For civil-status registers, follow step 4.
+
 **Find the July 1949 deportation train list in ANA fond R-3397, inv. 4.** For Operation Iug (6–9 July 1949), search Deportari.org’s manual transcription for a deceased subject’s name and record the cited dosar and page [S46 @2026-12-06]. Follow the *Sursa* link to check the entry against ANA’s wagon lists [S46 @2026-12-06], [S47 @2026-12-06]. If the name search misses, choose among dos. 80–99 and 188–198 by city or raion, train number, or boarding point and destination in the ANA table [S47 @2026-12-06].
 
 **Cross-check a train-list entry in *Cartea Memoriei. Catalog al victimelor totalitarismului comunist*.** Deportari.org gives the volume and printed page for entries it matches to the catalogue [S46 @2026-12-06]. Read the cited page in the ANA PDF. If the index gives no locator, use ANA’s district and locality list to choose among the four 1999–2005 volumes [S48 @2026-12-06].

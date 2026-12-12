@@ -178,7 +178,7 @@ Not verified:
 
 - **S94:** MyHeritage Blog, [How to Find Your Heritage by Last Name In 5 Steps](https://blog.myheritage.com/2025/02/how-to-find-your-heritage-by-last-name-in-5-steps/), 2025-02-17. Birth-record access example and discussion read 2026-11-22. The writer describes obtaining a genealogy copy of a parent’s New York birth record after the parent’s death. The state form establishes the scope and supplies the eligibility and documentation rules.
 
-- **S95:** New York State Department of Health, [Mail-in Application for Genealogical Services, DOH-4384](https://healthweb-back.health.ny.gov/forms/doh-4384.pdf). Eligibility and coverage instructions on the agency form read 2026-11-22. For an uncertified birth copy the named person must be deceased. The form specifies the 75-year filing threshold, documentary proof for direct-line descendants seeking a waiver, and the state office’s jurisdictional limits.
+- **S95:** New York State Department of Health, [Mail-in Application for Genealogical Services, DOH-4384](https://healthweb-back.health.ny.gov/forms/doh-4384.pdf). Eligibility and coverage instructions on the agency form read 2026-11-22. For an uncertified birth copy the named person must be deceased. The form specifies the 75-year filing threshold, documentary proof for direct-line descendants seeking a waiver, and the state office’s jurisdictional limits. Available Records instructions reread 2026-12-12. For a death record the filing threshold is 50 years, with a waiver for applicants who document direct-line descent.
 
 - **S96:** Family Tree Magazine, [Understanding Reclaim the Records – An Interview with Brooke Schreier-Ganz & Alec Ferretti | Ep. 208](https://www.youtube.com/watch?v=VvIY8fu4lao), 2026-06-26. Relevant passages read in the matching Family Tree Magazine episode transcript on Wave 2026-11-22. The interview describes Maryland access before the bulk release, a searchable New York index, a tentative Massachusetts transfer, New York City closure and omitted fields. The video player did not load. The transcript was read for these sections, and the cited custodians and release pages establish each current route.
 
@@ -186,7 +186,7 @@ Not verified:
 
 - **S98:** New York City Department of Health and Mental Hygiene, [Death Certificates](https://www.nyc.gov/site/doh/services/birth-death-records-death.page). Transfer notice and standard and confidential copy provisions read 2026-11-22. 1950 certificates were designated for transfer and the department stopped accepting new 1950 orders on 1 December 2025. The department distinguishes the standard copy from the confidential cause-of-death medical report and sets separate eligibility rules.
 
-- **S99:** NYC311, [Historic Birth, Death, or Marriage Record](https://portal.311.nyc.gov/article/?kanumber=KA-02750). Municipal Archives death certificate date scope read 2026-11-22. The city’s 311 service includes 1950 in the archive death certificate route.
+- **S99:** NYC311, [Historic Birth, Death, or Marriage Record](https://portal.311.nyc.gov/article/?kanumber=KA-02750). Municipal Archives death certificate date scope read 2026-11-22. The city’s 311 service includes 1950 in the archive death certificate route. Birth Certificate Not Found guidance read 2026-12-11. The city estimates that about a quarter of births before 1910 went unreported.
 
 - **S100:** Massachusetts Archives, [Vital Records, 1841–1935](https://www.sec.state.ma.us/divisions/archives/collections/vital-records.htm). Registry transfer and digital access guidance read 2026-11-22. The Archives confirms that the 1930–1935 records transferred and that digitization is incomplete. Its archive-copy guidance includes an individual scan option.
 
@@ -220,6 +220,200 @@ Not verified:
 
 - **S115:** Texas Legislature, [Family Code, chapter 2](https://tcss.legis.texas.gov/resources/FA/htm/FA.2.htm), sections 2.206, 2.208 and 2.209. Read the issuing-clerk, recording and certified-copy provisions on 2026-12-09. The statute covers the return and recorded license. Availability in a particular county or for a particular historical year requires a holdings check.
 
+- **S116:** Just Genealogy, [Sue Baker, Hancock County, Indiana Genealogist Books - JG0076](https://www.youtube.com/watch?v=C6VVXx6IcPs), 2022-05-23. Supplied episode transcript excerpts reviewed 2026-12-11. The video did not load. The excerpt identifies the court-recorded births and their date range. The library guide confirms that the book contains an index.
+
+- **S117:** Hancock County Public Library, [Genealogy Research at the Hancock County Public Library](https://www.hcplibrary.org/media/document/160#page=4), updated 2023-03-27. Birth-records section read 2026-12-11. The guide lists Baker’s 1867–1919 court-recorded birth index by call number and lists a separate 1882–1920 WPA birth index.
+
+- **S118:** Talya, MyHeritage Blog, [Historical Records Added in the Second Half of July 2023](https://blog.myheritage.com/2023/08/historical-records-added-in-the-second-half-of-july-2023/), 2023-08-03. Ohio Deaths announcement and example read 2026-12-11. This community source describes the indexed certificate number, death date and place, and the fuller biographical detail available in certificates. The announcement gives 1970 as the later endpoint.
+
+- **S119:** MyHeritage, [Ohio Sterbeverzeichnis, 1913–1944, 1954–1963](https://www.myheritage.de/research/collection-10692/ohio-deaths). German-language collection description read 2026-12-11. It identifies the 1904–1908 Columbus Board of Health series, describes the certificate-number field and lists the main state runs as 1913–1944 and 1954–1963. The English collection page returned no readable description, and coverage after 1963 was not verified in MyHeritage results.
+
+- **S120:** Ohio History Connection, [Ohio Death Record Index Search](https://resources.ohiohistory.org/death/search_dc.php). Index scope and certificate retrieval instructions read 2026-12-11. The archive identifies the Columbus and state series, describes using certificate numbers on microfilm, and gives a separate record-number lookup for 1954–1970 at its on-site kiosks.
+
+- **S121:** Esther Shuman, MyHeritage Blog, [MyHeritage Adds 210 Million Historical Records in January 2026](https://blog.myheritage.com/2026/02/myheritage-adds-210-million-historical-records-in-january-2026/), 2026-02-02. North Carolina Births announcement read 2026-12-11 after the blog redirected to MyHeritage Magazine. This community source gives 1815 as the earliest year and describes the usual birth and parent fields. The linked search page returned no readable collection description. Coverage by county and year and individual results were not verified.
+
+- **S122:** MyHeritage Wiki, [North Carolina Birth Records Index](https://www.myheritage.com/wiki/North_Carolina_birth_records_index). Birth Records list read 2026-12-11. The publisher lists and links *North Carolina Births* separately from its named county indexes. The list supplies no breakdown by locality or year.
+
+- **S123:** State Library of North Carolina, [Locating N.C. Vital Records](https://libraryofnc.libguides.com/vital-records/locating-nc-records). Birth Records guidance read 2026-12-11. The guide dates statewide birth registration to 1913, notes earlier municipal records and identifies delayed certificates as a separate source for births before statewide registration.
+
+- **S124:** Bob Taylor, The Family History Guide Blog, [Great Databases, Part 6](https://www.thefhguide.com/blog/great-databases-part-6/), 2022-04-04. United States entry read 2026-12-11. This community source recommends the Death Indexes directory and reproduces the directory’s description.
+
+- **S125:** Joe Beine, [Online Searchable Death Indexes and Records](https://www.deathindexes.com/index.html). Directory description and state menu read 2026-12-11. The site links to death records and other collections by state and county. This check covered the directory listings, without testing access or coverage at the linked providers.
+
+- **S126:** Joe Beine, [Online Pennsylvania Death Records, Indexes & Obituaries](https://www.deathindexes.com/pennsylvania/index.html). Statewide and county listings read 2026-12-11. The Pennsylvania page shows how statewide and local collections are grouped, with links to civil death records, newspaper notices, probate records and cemetery burials. This check used Pennsylvania as an example of the layout.
+
+- **S127:** U.S. National Archives, [Vital Records](https://www.archives.gov/research/vital-records). External resources entry for Online Searchable Death Indexes read 2026-12-11. The Archives identifies Beine’s directory and describes its state and county index links, including obituaries and death certificate databases.
+
+- **S128:** MyHeritage Blog, [MyHeritage Accelerates Publication of Content, Adds 74 Collections with 130 Million Historical Records](https://blog.myheritage.com/2022/09/myheritage-accelerates-publication-of-content-adds-74-collections-with-130-million-historical-records/), 2022-09-06. Iowa collection announcement read 2026-12-11. This community source lists the collection under its release title, *Iowa, Birth Records*. The search and subscription terms in the post describe the 2022 release.
+
+- **S129:** Maor Malul, MyHeritage Wiki, [Iowa Birth Records Index](https://www.myheritage.com/wiki/Iowa_birth_records_index), 2025-06-10. Birth Records list read 2026-12-11. The publisher lists the collection as *Iowa, Births*. The linked search page returned a verification prompt. Collection coverage by county and year, record images and subscription terms were unverified.
+
+- **S130:** State Historical Society of Iowa, [Vital Records](https://history.iowa.gov/vital-records). Birth Records table read 2026-12-11. The Society lists county birth microfilm, state birth records and delayed birth records separately. It links state birth indexes for July 1904 through June 1906 by groups of counties.
+
+- **S131:** State Historical Society of Iowa, [Researching Iowa Birth, Death, Marriage and Divorce Records](https://history.iowa.gov/media/1028/download?inline=#page=1). Birth Records guidance read 2026-12-11. The guide specifies that births from 1 July 1904 through 30 June 1906 were recorded only at the state level and are absent from the county records microfilm.
+
+- **S132:** Price Genealogy, [Finding Cecilia Nevarez’s Parents in Doña Ana County, New Mexico](https://www.pricegen.com/finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico/), 2026-12-07. Supplied source-note excerpts reviewed 2026-12-11. The article URL did not load. The supplied citation for a 1947 death points to the Genealogy Center’s county-filmed records. The library guides confirm the repository and its copy formats, with the published film list ending in 1945 for Doña Ana County.
+
+- **S133:** New Mexico State Library, [Family Search](https://libguides.nmstatelibrary.org/c.php?g=935296&p=6741598). New Mexico death collection descriptions read 2026-12-11. The guide describes *New Mexico, Deaths, 1889–1945* as an index and lists a separate county image collection with different local coverage.
+
+- **S134:** Public Library Albuquerque Bernalillo County, Genealogy Center, [NM Vital Records](https://abqlibrary.org/genealogy/vitalrecords). Death & Birth Records guidance read 2026-12-11. The library holds copies of many New Mexico death certificates from about 1907 to 1950. Years vary by county. The guide names microfilm and the local area network as access formats.
+
+- **S135:** Public Library Albuquerque Bernalillo County, Genealogy Center, [Death Certificates Available at the ABC Library Genealogy Center on Microfilm and the Local Area Network](https://abqlibrary.org/ld.php?content_id=5399082). County and year entries read 2026-12-11. The list identifies film rolls for Doña Ana County, with its last death certificate entry for that county in 1945. No Doña Ana County roll for 1947 was listed.
+
+- **S136:** Public Library Albuquerque Bernalillo County, Genealogy Center, [Local Area Network](https://abqlibrary.org/genealogy/LAN). On-site database list read 2026-12-11. The Center lists New Mexico death certificates for 1900–1950 on its local network. The list gives no county-by-year coverage.
+
+- **S137:** Diana Elder, Family Locket, [Identifying a Father for Robert Cisnie Royston (1848-1915)](https://familylocket.com/identifying-a-father-for-robert-cisnie-royston-1848-1915/), 2023-03-11 as displayed on the page. Case discussion and source notes read 2026-12-11. This community source reports a negative state-office search for a specified period and shows how the author continued with census and probate records. The office correspondence was not separately inspected. Use S138 and S139 for statewide registration milestones in place of the post’s statehood and compliance dates.
+
+- **S138:** Oklahoma State Department of Health, Vital Records, [Death Certificate Request Form](https://oklahoma.gov/content/dam/ok/en/health/health2/aem-documents/vital-records/forms/18011vr-vr-death-application-eng-eform.pdf), October 2026 revision. Mail-in form and record-search guidance read 2026-12-11. The form describes a search of state files and requires the decedent’s name at death and the date and place of death. It dates filing to October 1908, mandatory filing to 1917 and warns of uneven filing before 1940.
+
+- **S139:** U.S. Bureau of the Census, [Mortality Statistics 1934](https://www.cdc.gov/nchs/data/vsushistorical/mortstatsh_1934.pdf#page=6), published 1936. Introduction and Table A read 2026-12-11. The table gives 1928 as Oklahoma’s admission to the death-registration area. The introduction explains that admission required at least 90 percent registration.
+
+- **S140:** Günter Junkers, CompGen, [Personenstandsregister von New York City online](https://www.compgen.de/2022/03/personenstandsregister-von-new-york-city-online/), 2022-03-20. Birth reporting discussion read 2026-12-11. The community post notes that unreported births lack corresponding certificates. Use S99 for the estimate’s period, which extends through 1909.
+
+- **S141:** Alice Childs, Family Locket, [Part 7: Pennsylvania Germans: Church Records](https://familylocket.com/part-7-pennsylvania-germans-church-records/), 2022-03-18. Civil and church registration discussion read 2026-12-11. The author recommends church registers when early civil coverage is missing and identifies baptisms and burials among the entries to look for. Use S142 and S143 for birth and death registration dates.
+
+- **S142:** Pennsylvania State Archives, [Birth Records](https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/vital-records/birth-records). Birth series overview and finding aids read 2026-12-11. The table identifies surviving county returns for 1852–1854, county registers for 1893–1905, earlier registers in some cities and state certificates from 1906. Coverage varies by locality.
+
+- **S143:** Pennsylvania State Archives, [Death Records](https://www.pa.gov/agencies/phmc/pa-state-archives/research-online/vital-records/death-records). Death series overview and finding aids read 2026-12-11. The table distinguishes the 1852–1854 returns, 1893–1905 county registers, separate earlier municipal coverage and state certificates from 1906. State holdings, indexed years and access guidance read 2026-12-12. The Archives lists originals through 1975, Ancestry images through 1972, and year and surname index sections for locating certificate numbers. Its overview identifies parents’ names among the information generally reported, and its FAQ describes public access 50 years after the year of death.
+
+- **S144:** Pennsylvania State Archives, [Church and Cemetery Records Collection](https://www.phmc.state.pa.us/bah/dam/mg/mg3.htm). Congregation and register list read 2026-12-11. The collection includes baptism and burial registers from individual congregations, with varying years and record types.
+
+- **S145:** Torhild Shirley, Family Locket, [Take Me Home – Locating Your Ancestor’s Birthplace](https://familylocket.com/take-me-home-locating-your-ancestors-birthplace/), 2025-06-06. Death Certificates section read 2026-12-11. In a Middlesex County example, the author suggests ordering a 1973 certificate after reporting it unavailable online. The post gives no broader online coverage range. Use S146 to route the request to the municipal clerk.
+
+- **S146:** Massachusetts Office of the Chief Medical Examiner, [How to Obtain a Death Certificate](https://www.mass.gov/how-to/how-to-obtain-a-death-certificate). Death-copy custodian and request guidance read 2026-12-11. The office directs requests for a registered death certificate to the clerk of the city or town where the death occurred.
+
+- **S147:** Roberta Estes, DNAeXplained, [Uncle William Claxton’s Remarkable Century – 53 Ancestors #416](https://dna-explained.com/2023/12/31/uncle-william-claxtons-remarkable-century-53-ancestors-416/), 2023-12-31. Cemetery account read 2026-12-11. The community post reports dates surviving on a damaged marker and gives a separate burial list with a stated parent-child relationship. It does not identify a marker as the source of that relationship. Use S148 and S149 for civil coverage.
+
+- **S148:** Tennessee State Library & Archives, Tennessee Virtual Archive, [Tennessee Death Records](https://teva.contentdm.oclc.org/customizations/global/pages/collections/death/death.html). Collection description read 2026-12-11. It dates the start of statewide death registration to 1908 and its resumption to 1914 after a lapse in 1913. It also identifies cities that kept earlier death records.
+
+- **S149:** Tennessee State Library & Archives, [Department of Public Health Vital Records Deaths, 1881–1948, Record Group 228](https://sos-tn-gov-files.s3.amazonaws.com/forms/DEATH_RECORDS_1881-1948.pdf), 1998-09-01. Introduction and container list read 2026-12-11. The finding aid lists Union among the counties in the 1881 death register, distinguishes county, metropolitan and state series, and shows city records extending through 1913. The records themselves were not examined.
+
+- **S150:** Dana Leeds, [Favorite Photo: My Great Grandparent’s 1895 Wedding (#3 of 52)](https://www.danaleeds.com/favorite-photo-1895-wedding/), 2024-01-16. Death certificate caption read 2026-12-11. The community post credits Ancestry’s Michigan death-records collection for a 1909 certificate and gives its title at the time as ending in 1952. Use S151 for the later listing.
+
+- **S151:** Randy Seaver, Genea-Musings, [Added and Updated Ancestry.com Record Collections - Week of 28 November to 4 December 2026](https://www.geneamusings.com/2026/12/added-and-updated-ancestrycom-record.html?m=0), 2026-12-04. Michigan death-records listing read 2026-12-11. The author links to Ancestry collection 60872 and reports a 3 December 2026 catalogue update with 1867–2025 in the title, registers for 1867–1897 and certificates from 1897. The collection description could not be opened directly. The reported title gives the overall span. Image availability for individual years was not checked.
+
+- **S152:** Library of Michigan, [Vital Records Research at the Library of Michigan](https://www.michigan.gov/libraryofmichigan/public/family-history/vital-records-research-at-the-library-of-michigan), updated 2020-05-21. Death records table and image-availability note read 2026-12-11. The library lists Ancestry Library Edition death registers for 1867–1897 and a separate certificate series beginning in 1897. Its table documents the earlier listing through 1952 and gives a separate limit for online images.
+
+- **S153:** Nicole Elder Dyer and Diana Elder, Family Locket, [RLP 434: Newspaper Notices and Thomas B. Royston’s Parentage](https://familylocket.com/rlp-434-newspaper-notices-and-thomas-b-roystons-parentage/), 2026-11-02. Transcript at 9:31–10:53 read 2026-12-11. Diana Elder describes a will, probate file and headstone in an Alabama case and gives 1908 as the start of death registration. S154–S156 establish the statewide scope of that start date and the separate local coverage.
+
+- **S154:** Alabama Department of Public Health, [Death Certificates](https://www.alabamapublichealth.gov/vitalrecords/death-certificates.html). Records Available section read 2026-12-11. The department dates the start of Alabama Center for Health Statistics death-certificate filing to 1908.
+
+- **S155:** Alabama Department of Archives and History, [County Records on Microfilm Database](https://archives.alabama.gov/research/CountyRecords.aspx). Database scope and search fields read 2026-12-11. The catalogue covers microfilm from local, county and municipal offices and accepts searches by county and record type. Individual county holdings were not checked.
+
+- **S156:** Alabama Department of Archives and History, [Research Tips](https://archives.alabama.gov/research/guidance/tips.aspx). County Records on Microfilm and Genealogy Reference Books sections read 2026-12-11. The guide lists limited death registers, wills and estate case files among the county films and cemetery inventories among the reference holdings. Coverage varies by place and series.
+
+- **S157:** Judy G. Russell, The Legal Genealogist, [No ordinary court](https://www.legalgenealogist.com/2022/01/31/no-ordinary-court/), 2022-01-31. Blog post read 2026-12-12. Russell lists the 1875–1877 Randolph County birth series among FamilySearch catalog entries for records made or kept by Georgia Courts of Ordinary.
+
+- **S158:** OnGenealogy, [Georgia Birth Records online](https://www.ongenealogy.com/listings/georgia-birth-records-online/). Randolph County vital records listing read 2026-12-12. The directory links the named 1875–1877 series to FamilySearch Catalog entry 232152. The link opened to a sign-in page. The catalog description, index status and images were not inspected.
+
+- **S159:** Genealogy Trails, [Randolph County, Georgia, 1876 Births](https://genealogytrails.com/geo/randolph/births_1876.html), contributed by Barb Z. Transcription and source note read 2026-12-12. The entries include birth dates in 1875, 1876 and 1877, and the transcription gives Family History Library film 271276 as its source. The film itself was not inspected.
+
+- **S160:** Georgia Archives, [Birth Records](https://www.georgiaarchives.org/research/birth_records/index.html). Statewide certificates and 1875 Vital Records Act sections read 2026-12-12. The guide dates the statewide birth-certificate series to 1919 and describes the earlier, short-lived registration effort. Its list of early microfilms omits Randolph County.
+
+- **S161:** The Legal Genealogist, [Milestones, 2023](https://www.legalgenealogist.com/2023/01/07/milestones-2023/), 2023-01-07. Supplied citation excerpt reviewed 2026-12-12. The post URL did not load. The excerpt identifies a 1972 state death certificate by number and death date and names the Bureau of Vital Statistics in Austin. It gives no account of how the author obtained the certificate.
+
+- **S162:** FamilySearch, [Texas, Deaths, 1890–1977](https://www.familysearch.org/en/search/collection/1983324). Collection description and record arrangement read 2026-12-12. The description identifies the Austin bureau as the source of the state certificate images and documents annual numbering from 1911 through at least 1976. The description explains image browsing. Individual certificate images were not inspected.
+
+- **S163:** Texas State Library and Archives Commission, [Texas Vital Statistics Indexes](https://www.tsl.texas.gov/arc/vitalfaq). Index holdings and death-series guidance read 2026-12-12. The library holds state death indexes, including the annual index for 1972, and directs requests for state certificates to the Texas Department of State Health Services. Birth and delayed-birth index guidance read 2026-12-12. State birth registration began in 1903, recording was inconsistent into the 1930s and state delayed registration began in 1939.
+
+- **S164:** Judy G. Russell, The Legal Genealogist, [Milestones 2026](https://www.legalgenealogist.com/2026/01/11/milestones-2026/), 2026-01-11. Looking forward section and its source note read 2026-12-12. Russell reports a Texas birth in 1926 for which no birth certificate was filed. The review covers the author’s account and the citation printed in the post.
+
+- **S165:** U.S. Bureau of the Census, [Statistical Abstract of the United States, 1943](https://www2.census.gov/library/publications/1944/compendia/1943statab/1943statab.pdf#page=76), table 64, p. 67. Registration-area table read 2026-12-12. Texas entered the federal Birth Registration Area in 1933.
+
+- **S166:** Roberta Estes, DNAeXplained, [The Mystery of the Blue Fugates and Smiths: A Study in Blue Genes and Pedigree Collapse](https://dna-explained.com/2025/05/19/the-mystery-of-the-blue-fugates-and-smiths-a-study-in-blue-genes-and-pedigree-collapse/), 2025-05-19. Kentucky birth and death records discussion read 2026-12-12. Estes reports using an 1855 Perry County birth entry that named both parents. The review covers the account in the post.
+
+- **S167:** Kentucky Department for Libraries and Archives, [Kentucky Birth and Death Records](https://kdla.ky.gov/Archives-and-Reference/Documents/Handouts-RR/Handout-BirthandDeathRecords.pdf). County coverage tables and registration history read 2026-12-12. County birth and death returns survive for intermittent periods beginning in 1852. The guide dates the start of the modern state collection to 1911.
+
+- **S168:** Kentucky Department for Libraries and Archives, [County Records Inventory](https://kdla.ky.gov/Archives-and-Reference/Documents/County%20Records.pdf#page=12). Column headings and Perry County row read 2026-12-12. The inventory lists 1852–1859 for both births and deaths in Perry County. The review covers the inventory only.
+
+- **S169:** Kentucky Historical Society, [How To - Vital Records](https://history.ky.gov/kentucky-ancestors/how-to-vital-records). Birth-record contents and coverage guidance read 2026-12-12. The guide identifies parents’ names among the details commonly recorded and describes gaps in the early series.
+
+- **S170:** Yvonne Fenster, Family Locket, [Turning an Ancestral Region into an Objective and Research Plan: Part 3](https://familylocket.com/turning-an-ancestral-region-into-an-objective-and-research-plan-part-3/), 2026-11-13. Research plan and source notes read 2026-12-12. Fenster proposes census and obituary evidence alongside a restricted Rhode Island birth certificate, identifies Ancestry collection 62824 and proposes a Rhode Island archive death certificate for maternal evidence. The plan cites the New York genealogy waiting period and proposes census, marriage and death evidence and church leads for a birth before South Carolina’s statewide certificate series. These are proposed searches.
+
+- **S171:** Rhode Island Department of Health, [Application for a Certified Copy of a Birth Record](https://health.ri.gov/sites/g/files/xkgbur1006/files/2026-12/RIDOH-Application-for-Certified-Birth-Record-Request.pdf#page=3), revised November 2026. Eligibility and public-access instructions read 2026-12-12. The agency counts 100 years from birth for general public access and lists people who can obtain a copy earlier.
+
+- **S172:** Rhode Island General Assembly, [R.I. Gen. Laws § 23-3-5.1, Transfer of public historical documents](https://webserver.rilegislature.gov/Statutes/TITLE23/23-3/23-3-5.1.htm). Annual transfer provision read 2026-12-12. The law provides for year-end transfer to the State Archives and sets age thresholds for the transferred records.
+
+- **S173:** Rhode Island State Archives, [Rhode Island State Vital Records](https://www.sos.ri.gov/divisions/state-archives/VitalRecords). Holdings and access instructions read 2026-12-12. The Archives lists certified state death records from 1853 through 1975 and links its Digital Archive and certified-record request form. The review did not establish image availability for individual 1955 records.
+
+- **S174:** Michael M. Wood, [The Family Bible of John2 Wood of Middletown, Rhode Island: Its History and Contents](https://www.americanancestors.org/sites/default/files/2025-11/3-NEHGR-Fall25-Wood%20Bible-Free%20Article.pdf#page=7), *The New England Historical and Genealogical Register* 179 (Fall 2025), 350–358. Birth-record citation and field abstract on p. 356, note 50, read 2026-12-12. Wood cites an image from the Ancestry collection and gives the mother’s name as recorded in the entry.
+
+- **S175:** Randy Seaver, Genea-Musings, [Added and Updated Ancestry.com Record Collections - Week of 6 to 12 July 2024](https://www.geneamusings.com/2024/07/added-and-updated-ancestrycom-record_12.html), 2024-07-12. Rhode Island birth collection listing read 2026-12-12. Seaver links to the collection and records the advertised dates, town arrangement and presence of images. The Ancestry collection page did not open directly. Town and year coverage and individual images were not inspected there.
+
+- **S176:** South Carolina Department of Archives and History, [African American Genealogy](https://scdah.sc.gov/index.php/research-and-genealogy/resources/african-american-genealogy). Birth certificate, delayed registration and bank register guidance read 2026-12-12. The Archives gives 1915 for the statewide birth-certificate series and 1939 for the start of delayed state filings for people who could document a birth before 1915. It describes depositor registers for the Beaufort and Charleston branches of Freedman’s Bank as a source of family information.
+
+- **S177:** Charleston County Public Library, Charleston Archive, [Return of Births in the City of Charleston, 1877–1926](https://www.ccpl.org/return-births-city-charleston-1877-1926). Collection scope and box list read 2026-12-12. The finding aid dates the surviving city registers from November 1877 and lists the years and gaps by volume.
+
+- **S178:** Center for Jewish History / Caitlin Hollander-Waas, [Family History Today: Restoring Roots - A Guide to Applying for Heritage Citizenship in the EU](https://www.youtube.com/watch?v=ap7BZP_-_to), 2025-02-10. Supplied transcript excerpts reviewed 2026-12-12. The recording did not open directly. The presenter distinguishes the city and state health offices and suggests checking the event municipality for a copy. The excerpt’s state processing-time estimate is outside the scope of the recipe.
+
+- **S179:** NYC Department of Records and Information Services, Municipal Archives, [Mail Order Form for Vital Records](https://www.nyc.gov/assets/records/pdf/MailOrderForm_2026.pdf#page=4). Birth holdings and request directions read 2026-12-12. The Archives lists borough birth holdings through 1909 and directs later birth requests to the city health department.
+
+- **S180:** NYC Health, [Birth Certificates](https://www.nyc.gov/site/doh/services/birth-death-records-birth.page). Eligibility and historical routing guidance read 2026-12-12. NYC Health lists eligibility for the copies it issues and directs pre-1910 requests to the Municipal Archives.
+
+- **S181:** New York State Archives, [Local Government Records Useful in Family History Research](https://www.archives.nysed.gov/sites/archives/files/mr_pub31.pdf#page=10). Local vital records custody guidance read 2026-12-12. The Archives advises checking the municipality of occurrence and distinguishes village registrars from consolidated county health districts.
+
+- **S182:** Legacy Tree Genealogists, [Identifying an Unknown Biological Father: A 1920 Case Study](https://www.legacytree.com/blog/identify-unknown-father-1920), 2026-11-02. Pennsylvania registration discussion read 2026-12-12. The article dates statewide registration to 1906 and describes uneven compliance. Its case account concerns the absence of the father’s name. Use S183 for evidence of births missing from the statewide files.
+
+- **S183:** Pennsylvania Joint State Government Commission, [Report to the General Assembly on the Bureau of Vital Statistics](https://jsg.legis.state.pa.us/resources/documents/ftp/publications/1943-354-1943-354-1943%20bureau%20of%20vital%20statistic%20depatment%20of%20health.pdf#page=10), January 1943. Registration history and delayed-filing provisions read 2026-12-12. The commission describes the central birth files for 1906–1915 as less complete than the later files and documents births from the statewide era that had never been filed with the bureau. It describes the 1941 authorization for delayed state registrations, including for births missed after statewide registration began.
+
+- **S184:** YouTube, [Pennsylvania vital-records research (KAnLeVCJTCg)](https://www.youtube.com/watch?v=KAnLeVCJTCg). Supplied transcript excerpts reviewed 2026-12-12. The video page did not open, and title, presenter and publication date could not be verified. The excerpts propose searching for a death certificate and further county birth and death entries. The presenter describes a county birth document with a child number and reported parental birthplaces. The document was not inspected. S143 gives the current death-certificate coverage, and S186 and S187 identify the county series and the fields for delayed filings.
+
+- **S185:** Pennsylvania State Archives, [Request Copies of Archival Birth or Death Certificates](https://www.pa.gov/services/phmc/request-a-birth-or-death-certificate). Archival copy request requirements and delivery routes read 2026-12-12. The Archives lists uncertified death copies for 1906–1975 and requires the decedent’s name, death date and certificate number for a copy request.
+
+- **S186:** Pennsylvania State Archives, [County Governments, Record Group 47](https://www.phmc.state.pa.us/bah/dam/rg/rg47m2.htm). Clearfield County birth and death series entries read 2026-12-12. The inventory lists 1893–1905 birth volumes with delayed entries, a separate delayed birth certificate series, and death records for 1892–1905. Individual images were not inspected.
+
+- **S187:** Pennsylvania General Assembly, [Act 154 of 1941, Providing for Permanent Birth Records](https://www.legis.state.pa.us/WU01/LI/LI/US/PDF/1941/0/0154..PDF#page=1), 1941-07-16. Section 1 as amended in 1943 read 2026-12-12. For a delayed county filing for a birth before 1906, the section lists both parents’ birthplaces, the number of children of the mother and the number then living, when known. It establishes the fields for the later county filing.
+
+- **S188:** Pennsylvania State Archives, [Non-Certified Copy of Birth or Death Certificate Mail Order Form](https://www.pa.gov/content/dam/copapwp-pagov/en/phmc/documents/archives/documents/Pennsylvania-State-Archives-Vital-Records-Request-Form.pdf). Applicant fields, certificate identifiers and mail instructions read 2026-12-12. The form asks for the applicant’s name and contact details and the name, date and certificate number for the requested record. The mailing includes payment to the Commonwealth of Pennsylvania.
+
+- **S189:** Virginia Pratt, Family Locket, [Understanding the FamilySearch Research Wiki – Part 4: Case Study](https://familylocket.com/understanding-the-familysearch-research-wiki-part-4-case-study/), 2026-01-24. Supplied and search-result excerpts reviewed 2026-12-12. Direct page access returned an error. This community source proposes asking Colorado’s health department how to get an Otero County death record and describes checking the Henry County Wiki’s Vital Records section for earlier birth leads. Use S190 and S191 for Colorado dates and S192 to S194 for Indiana registration and index scope.
+
+- **S190:** Colorado State Archives, [Requesting Death Records](https://coloradostatearchives.zendesk.com/hc/en-us/articles/22628759659668-Requesting-Death-Records). Registration history and Otero County listings read 2026-12-12. The guide dates official statewide registration to about 1908 and lists Otero County coroner’s inquests for 1889–1916.
+
+- **S191:** National Center for Health Statistics, [Where to Write for Vital Records – Colorado](https://www.cdc.gov/nchs/w2w/colorado.htm). Death-record holdings and copy directions read 2026-12-12. The guide lists death records from 1900 at the Colorado Department of Public Health and Environment’s Vital Records Section and says a copy request requires a copy of the applicant’s identification.
+
+- **S192:** Indiana State Library, [Birth, Marriage, and Death Records in Indiana](https://www.in.gov/library/files/Indiana-BMD-records-rev-2024-09.pdf#page=1). Civil registration history read 2026-12-12. The Genealogy Division dates the start of civil birth records to 1882 and distinguishes the county era from later state filing.
+
+- **S193:** Indiana State Library, [Henry County](https://secure.in.gov/library/collections-and-services/genealogy/indiana-county-research-guides/henry-county). County birth index listing and original-record guidance read 2026-12-12. The State Library lists the WPA birth index for 1882–1920 and identifies the county health department as the source for originals.
+
+- **S194:** FamilySearch, [Indiana, Births and Christenings, 1773–1933](https://www.familysearch.org/en/search/collection/1674814). Collection description read 2026-12-12. FamilySearch describes a partial index compiled from multiple sources and links to a coverage table. The linked table returned an access error, leaving individual Henry County years unverified.
+
+- **S195:** Nicole Elder Dyer and Diana Elder, Research Like a Pro, [RLP 367: The Nurturing Legacy of My Second Great-Grandmother - Alice Frazier Harris](https://www.youtube.com/watch?v=BJLW4-jeLSI), 2025-07-21. Relevant passage read in the publisher’s matching transcript 2026-12-12 (S196). The video page did not open. Elder reports finding a delayed Texas birth certificate on FamilySearch. Use S163 for the start of statewide registration and S197 and S198 for the county series and catalogue procedure.
+
+- **S196:** Nicole Elder Dyer and Diana Elder, Family Locket, [RLP 367: The Nurturing Legacy of My Second Great-Grandmother – Alice Frazier Harris](https://familylocket.com/rlp-367-the-nurturing-legacy-of-my-second-great-grandmother-alice-frazier-harris/), 2025-07-21. Episode transcript at 10:02–11:20 read 2026-12-12. Elder reports finding a 1949 delayed certificate for an 1886 Montague County birth. The certificate image and its county catalogue entry were not inspected.
+
+- **S197:** Texas State Library and Archives Commission, [About County Records](https://www.tsl.texas.gov/arc/local/aboutrecords.html). Birth records section read 2026-12-12. The guide identifies the county clerks’ delayed birth filings under titles including *Birth Record (Delayed)* and *Probate Birth Record*.
+
+- **S198:** FamilySearch, [How do I search the FamilySearch Catalog for records?](https://articles.familysearch.org/hc/en-us/articles/57917280093851-How-do-I-search-the-FamilySearch-Catalog-for-records). Catalog search instructions and format icons read 2026-12-12. The help page describes place searches by county and how to identify browseable digital images.
+
+- **S199:** Family Tree Magazine, [Resolving Conflicting Birthdates with Lindsey Harner](https://www.youtube.com/watch?v=XGZOHyuyFCw), 2022-07-26. Supplied transcript excerpt reviewed 2026-12-12. The video page did not open. Harner suggests family Bible and baptism entries as birth-date sources before state certificates and recommends looking for evidence made close to the birth.
+
+- **S200:** Maryland State Archives, [Understanding Church Records](https://guide.msa.maryland.gov/pages/viewer.aspx?page=churchrecords). Catholic and Lutheran baptism sections read 2026-12-12. The guide identifies separate birth and baptism date fields in the registers it describes.
+
+- **S201:** Montgomery History, [History Between the Pages: The Family Bible in Genealogical Research](https://montgomeryhistory.org/exhibit/history-between-the-pages-the-family-bible-in-genealogical-research/). Collection examples and guidance on dating entries read 2026-12-12. The exhibit shows family Bible birth entries and explains how the book’s publication date, handwriting and ink can reveal later recording.
+
+- **S202:** Nicole Elder Dyer and Diana Elder, Family Locket, [RLP 186: Revisiting Locality Research Again](https://familylocket.com/rlp-186-revisiting-locality-research-again/), 2022-01-31. Episode transcript at 39:07–40:26 read 2026-12-12. In this community source, Diana Elder suggests searching the web for smaller vital-record collections, including published books, beyond the major genealogy sites.
+
+- **S203:** Library of Virginia, [Virginia Genealogy Research](https://lva-virginia.libguides.com/genealogy). Books guidance read 2026-12-12. The guide recommends searching the library catalogue by city or county and record type to find book-length indexes, transcripts and abstracts.
+
+- **S204:** Diana Elder, Family Locket, [Writing Up Negative Findings in a Research Report](https://www.youtube.com/watch?v=B1QptaNLB-Y), 2025-10-16. Supplied transcript excerpts reviewed 2026-12-12. The video page did not open. Elder describes a call about possible on-site holdings and a page-by-page search of the Wood County register. She reports changes in the register’s arrangement and an apparent gap in the year she was searching. The register images were not inspected, so the gap and the location of arrangement changes remain unverified.
+
+- **S205:** Wood County Probate Court, [Records Requests](https://juvprobcourt.woodcountyohio.gov/159/Records-Requests). The record dates, Public Records Area and court contact information read 2026-12-12. The court lists death records for 1867–1908 and describes its public inspection facilities. It gives no year-by-year or township-by-township inventory.
+
+- **S206:** Bowling Green State University, Center for Archival Collections, [Wood County](https://www.bgsu.edu/library/cac/collections/localgovtrecords/wood). The Probate Court holdings list read 2026-12-12. The finding aid lists Death Records, 1867–1908, on reels 158–159. The stated range describes the series as a whole.
+
+- **S207:** FamilySearch Support Operations, [Instructions for Death Records](https://www.familysearch.org/en/fieldops/article/instructions-for-death-records), 2025-11-25. The record grouping guidance read 2026-12-12. The guidance identifies chronological, surname and geographic grouping as possible arrangements. It gives no Wood County volume or year assignments.
+
+- **S208:** Roberta Estes, DNAeXplained, [Seriously, Addie Browning (1909-1996) is NOT my Father’s Wife – 52 Ancestors #365](https://dna-explained.com/2022/07/10/seriously-addie-browning-1909-1996-is-not-my-fathers-wife-52-ancestors-365/), 2022-07-10. Delayed Birth Certificates section read 2026-12-12. In this community account, Estes reports different birth counties and different fathers on two delayed certificates for same-name men of similar age. She describes a father’s signature and address on one reverse and the other father signing by mark. The case details come from her account.
+
+- **S209:** Tennessee Department of Public Health, Division of Vital Statistics, delayed birth certificate D-187240, reproduced in [Shults, William Loyd (Sr.)](https://tuscania1918.org/wp-content/uploads/2025/05/ws81-shults-william-loyd-sr.pdf#page=33), Tuscania1918.org, p. 33. Birthplace fields and evidence abstract read 2026-12-12. This certificate gives a birth county and refers to a parent’s and a neighbor’s affidavits on the reverse.
+
+- **S210:** Frédéric Thébault, Geneanet, [Léon XIV, un pape qui n’est pas français… mais presque !](https://www.geneanet.org/blog/post/2026/09/leon-xiv-un-nouveau-pape-qui-nest-pas-francais-mais-presque), 2026-09-17. The section describing the birth away from home was read 2026-12-12. This community account places the delivery at a Catholic institution in Lackawanna, New York. The reproduced birth certificate image was not inspected.
+
+- **S211:** National Center for Health Statistics, [Where to Write for Vital Records – Application Guidelines](https://www.cdc.gov/nchs/w2w/guidelines.htm). The guidance on event locality was read 2026-12-12. The guidelines use the place where the birth occurred to identify the relevant jurisdiction and include the hospital name as a locator when known.
+
+- **S212:** Mary Lou Dundon, George A. Gay and Jean L. George, National Center for Health Statistics, [The 1978 Revision of the U.S. Standard Certificates](https://www.cdc.gov/nchs/data/series/sr_04/sr04_023.pdf#page=26), February 1983. Exhibit 1a’s birthplace and residence fields were read 2026-12-12. The comparison of federal standard forms lists the child’s birth locality and mother’s residence separately.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -237,3 +431,46 @@ Not verified:
 - Family Tree Magazine articles and episodes and MyHeritage Blog articles, cited as S80, S84, S86, S89, S94, S96, S101, S105, S109, S111 — Third-party works, paraphrased with attribution (adapted)
 - Kinprove procedural synthesis of the archival, catalogue and government sources cited in S80–S113 — FSL-1.1-MIT (kinprove-original)
 - Texas DSHS and Family Code — Documentation facts paraphrased with source attribution (adapted)
+- Just Genealogy episode and Hancock County Public Library guide, cited as S116 and S117 — Third-party sources paraphrased with attribution (adapted)
+- MyHeritage Blog, MyHeritage collection description and Ohio History Connection index instructions, cited as S118 to S120 — Third-party sources paraphrased with attribution (adapted)
+- Esther Shuman, MyHeritage Wiki and State Library of North Carolina guidance, cited as S121 to S123 — Third-party sources paraphrased with attribution (adapted)
+- Bob Taylor and Joe Beine, cited as S124 to S126 — Third-party sources paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Death Indexes directory and National Archives guide, cited as S125 to S127 — FSL-1.1-MIT (kinprove-original)
+- MyHeritage Blog and MyHeritage Wiki, cited as S128 and S129 — Third-party sources paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the State Historical Society of Iowa’s birth-records guidance, cited as S130 and S131 — FSL-1.1-MIT (kinprove-original)
+- Price Genealogy, cited as S132 — Third-party article source notes paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the New Mexico State Library and Albuquerque/Bernalillo County Library guides, cited as S133 to S136 — FSL-1.1-MIT (kinprove-original)
+- Diana Elder, Family Locket case study cited as S137 — Third-party article paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Oklahoma State Department of Health request form and U.S. Bureau of the Census report, cited as S138 and S139 — FSL-1.1-MIT (kinprove-original)
+- Günter Junkers, Alice Childs and Torhild Shirley, community articles cited as S140, S141 and S145 — Third-party articles paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using NYC311, the Pennsylvania State Archives and the Massachusetts Office of the Chief Medical Examiner, cited as S99, S142 to S144 and S146 — FSL-1.1-MIT (kinprove-original)
+- Roberta Estes, DNAeXplained community article cited as S147 — Third-party article paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Tennessee State Library & Archives finding aids cited as S148 and S149 — FSL-1.1-MIT (kinprove-original)
+- Dana Leeds, Randy Seaver, Nicole Elder Dyer and Diana Elder, community sources cited as S150, S151 and S153 — Third-party works paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Library of Michigan and Alabama authorities cited as S152 and S154 to S156 — FSL-1.1-MIT (kinprove-original)
+- Judy G. Russell, OnGenealogy and Genealogy Trails, cited as S157 to S159 — Third-party sources for the Randolph County series and locators, paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Georgia Archives guidance cited as S160 — FSL-1.1-MIT (kinprove-original)
+- The Legal Genealogist’s certificate citation, cited as S161 — Third-party source note paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using FamilySearch and Texas State Library and Archives Commission guidance cited as S162 and S163 — FSL-1.1-MIT (kinprove-original)
+- Judy G. Russell and Roberta Estes, cited as S164 and S166 — Third-party posts paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using Texas, census and Kentucky reference sources cited as S163, S165 and S167 to S169 — FSL-1.1-MIT (kinprove-original)
+- Yvonne Fenster, Michael M. Wood, Randy Seaver and Caitlin Hollander-Waas, cited as S170, S174, S175 and S178 — Third-party works paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using New York, Rhode Island and South Carolina sources cited as S95, S171 to S173, S176, S177 and S179 to S181 — FSL-1.1-MIT (kinprove-original)
+- Legacy Tree Genealogists, community article cited as S182 — Third-party article paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Pennsylvania legislative report cited as S183 — FSL-1.1-MIT (kinprove-original)
+- Community video excerpt cited as S184 — Third-party work paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Pennsylvania State Archives and legislative sources cited as S143 and S185 to S188 — FSL-1.1-MIT (kinprove-original)
+- Virginia Pratt’s Family Locket article cited as S189 — Third-party work paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the archival, government and collection sources cited as S190 to S194 — FSL-1.1-MIT (kinprove-original)
+- Nicole Elder Dyer and Diana Elder, Research Like a Pro episode and transcript cited as S195 and S196 — Third-party works paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Texas State Library and Archives Commission and FamilySearch guides cited as S163, S197 and S198 — FSL-1.1-MIT (kinprove-original)
+- Lindsey Harner’s Family Tree Magazine interview excerpt cited as S199 — Third-party work paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Maryland State Archives guide and Montgomery History exhibit cited as S200 and S201 — FSL-1.1-MIT (kinprove-original)
+- Diana Elder’s advice in the Family Locket transcript cited as S202 — Third-party work paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Library of Virginia guide cited as S203 — FSL-1.1-MIT (kinprove-original)
+- Diana Elder’s Family Locket video excerpt cited as S204 — Third-party work paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using Wood County Probate Court, Bowling Green State University, FamilySearch and Ohio History Connection guidance, cited as S49 and S205 to S207 — FSL-1.1-MIT (kinprove-original)
+- Roberta Estes’s delayed-certificate comparison cited as S208 — Third-party article paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the Tennessee certificate cited as S209 — FSL-1.1-MIT (kinprove-original)
+- Frédéric Thébault’s Geneanet account cited as S210 — Third-party article paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using the National Center for Health Statistics guidance and standard-form comparison cited as S211 and S212 — FSL-1.1-MIT (kinprove-original)

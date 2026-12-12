@@ -109,6 +109,80 @@ narrative and named family conclusions are not adopted as verified claims.
 
 - **S51:** Criminocorpus, [Code civil, Des actes de mariage, version in force 24 March 1803](https://criminocorpus.org/fr/legislation/droit/civil/premier/ii/iii/1803-03-24/). Historical article 76 read 2026-12-07. It specifies that each spouse’s name, age, occupation and birthplace be stated in the marriage act.
 
+- **S52:** MyHeritage Blog, [Exploring French Surnames: A Guide to Unique and Traditional Last Names](https://blog.myheritage.com/2025/01/exploring-french-surnames/), published 2025-01-20. Community post’s surname transmission section read 2026-12-11. Describes the three surname choices. S53 establishes the reform’s effective date and S54 supplies the conditions of article 311-21.
+
+- **S53:** Légifrance, [Loi n° 2002-304 du 4 mars 2002 relative au nom de famille](https://www.legifrance.gouv.fr/loda/id/JORFTEXT000000593399), published 2002-03-05. Consolidated law’s articles 4 and 25 read 2026-12-11. They identify the creation of article 311-21 and the effective date as amended by the law of 18 June 2003.
+
+- **S54:** Légifrance, [Code civil, article 311-21](https://www.legifrance.gouv.fr/loda/article_lc/LEGIARTI000043895575/2026-03-14). Article in force on 14 March 2026 read 2026-12-11. Sets out the timing of the establishment of parentage and the available surname choices, including the order and limit when combining names.
+
+- **S55:** MyHeritage Blog, [MyHeritage Adds 794 Million Historical Records in March 2025](https://blog.myheritage.com/2025/04/myheritage-adds-794-million-historical-records-in-march-2025/), published 2025-04-01. Community post’s indexed Paris excerpt read 2026-12-11. The English page did not open directly. The excerpt lists examples of the documents among the scans. The publisher’s French edition opened as S56, and S59–S60 corroborate the distinction between reconstructed acts and supporting copies.
+
+- **S56:** MyHeritage Blog, [En mars 2025, MyHeritage a ajouté 794 millions de données historiques à sa collection](https://blog.myheritage.fr/2025/04/en-mars-2025-myheritage-a-ajoute-794-millions-de-donnees-historiques-a-sa-collection/), published 2025-04-21. French edition’s Paris collection description read 2026-12-11. Describes the MyHeritage index and images, its 1700–1859 scope and the fields to look for. The collection landing page did not yield a readable description. The exclusivity claim is outside the adopted method.
+
+- **S57:** MyHeritage Wiki, [France Other Vital Records Index](https://www.myheritage.com/wiki/France_other_vital_records_index), dated 2025-05-14. Public collection listing read 2026-12-11. Lists and links the Paris reconstructed civil status index under its exact collection title.
+
+- **S58:** Filae, [Archives généalogiques et historiques](https://www.filae.com/recherche-genealogique/sources). Public catalog listing read 2026-12-11. Lists the reconstructed acts from the sixteenth century through 1859 separately from another Paris reconstruction index with a similar title.
+
+- **S59:** Yann, Filae, [Paris : Nouvelles archives indexées du 16e siècle à 1859 : 7,2 millions d’individus](https://www.filae.com/ressources/paris-nouvelles-archives-indexees-du-16e-siecle-a-1859-72-millions-dindividus/), published 2024-05-14 and updated 2026-07-13. Public description of the indexed acts and image sequence read 2026-12-11. Explains that the indexed details can come from the act or its supporting documents and suggests paging forward for the supporting copies.
+
+- **S60:** Archives de Paris, [Actes de l’état civil reconstitué](https://archives.paris.fr/archives-numerisees/etat-civil-de-paris/etat-civil-reconstitue-xvie-1859/actes-de-letat-civil-reconstitue). Public collection guidance read 2026-12-11. Confirms that multiple views can show the reconstructed act and copies used to make it.
+
+- **S61:** Talya, MyHeritage Blog, [Historical Record Collections Added in July 2022](https://blog.myheritage.com/2022/08/historical-record-collections-added-in-july-2022/), published 2022-08-09. Community post’s Belgian marriage sections and example captions read 2026-12-11. Names the four provincial indexes with images, gives 1796–1961 for East Flanders, and identifies the marriage date, place, spouses and parents as fields to look for. The post gives 1774–1900 for Liège, while the French collection description in S64 gives 1621–1914. Its Namur example labels the marriage place Celles, Hainaut. The original act was unavailable for inspection, so the example prompts a locality check without establishing Hainaut coverage.
+
+- **S62:** MyHeritage, [Collection catalog for Belgian marriage and divorce records](https://www.myheritage.com/research/records-catalog/belgium/marriage-divorce/catid-2020). Public catalog listings read 2026-12-11. Lists the marriage indexes for Antwerp, East Flanders, Hainaut, Liège, Limburg and Namur separately from the national index and marks all six as containing images. The East Flanders landing page did not yield a readable description. Its stated date span comes from S61, and commune and year coverage remains to be checked in the registers.
+
+- **S63:** MyHeritage, [Belgium, Antwerp, Civil Registration of Marriages](https://www.myheritage.com/research/collection-20159/belgium-antwerp-civil-registration-of-marriages). Public collection description read 2026-12-11. Gives 1800–1910 for Antwerp and describes the spouses, marriage date and place, and parents in a typical entry.
+
+- **S64:** MyHeritage, [Belgique, Liège, état civil des mariages](https://www.myheritage.fr/research/collection-20157/belgique-liege-etat-civil-des-mariages). French collection description read 2026-12-11. Lists 1621–1914 for this index, instead of the release post’s 1774–1900. The dates describe the provider’s index. The starting year of civil registration and coverage of a particular commune require separate evidence.
+
+- **S65:** MyHeritage, [Belgium, Namur, Civil Registration of Marriages](https://www.myheritage.com/research/collection-20155/belgium-namur-civil-registration-of-marriages). German collection description read 2026-12-11 after locale redirect. Gives 1800–1912 and describes the marriage date, place, spouses and parents. The sample listing identifies the same example as S61. The individual record page did not open, and the province of that marriage remains unverified.
+
+- **S66:** Houet and Cleeren, [Livre des distances légales](https://justice.belgium.be/sites/default/files/downloads/Distances_legales_Wettelijke_afstanden.pdf#page=17), published 1970. Locality entries on p. 26 read 2026-12-11. Lists Celles near Tournai and Gendron-Celles near Dinant as distinct places. Used to distinguish the place names in a register lookup.
+
+- **S67:** Talya, MyHeritage Blog, [MyHeritage Accelerates Publication of Content, Adds 74 Collections with 130 Million Historical Records](https://blog.myheritage.com/2022/09/myheritage-accelerates-publication-of-content-adds-74-collections-with-130-million-historical-records/), published 2022-09-06. Community post’s Belgium section read 2026-12-11. Names and links the Hainaut and Limburg civil marriage collections. S62 confirms the catalog listings, and S68–S69 give their published date spans. The release-era subscription terms are outside the adopted lookup method.
+
+- **S68:** MyHeritage, [Belgium, Hainaut, Civil Registration of Marriages](https://www.myheritage.com/research/collection-20168/belgium-hainaut-civil-registration-of-marriages). Public collection description and search form read 2026-12-11. Gives 1781–1998 as the index span. The check covers the public page.
+
+- **S69:** MyHeritage, [Belgien, Limburg, standesamtliche Hochzeiten](https://www.myheritage.de/research/collection-20176/belgium-limburg-civil-registration-of-marriages). German collection description and search form read 2026-12-11. Gives 1798–1922 as the index span. The English landing page did not yield a readable description.
+
+- **S70:** MyHeritage Editorial, [Researching French Genealogy on MyHeritage](https://education.myheritage.com/article/researching-french-genealogy-on-myheritage/), dated 2023-12-25 on MyHeritage Magazine after redirect. Community article’s civil-record guidance and birth and marriage examples read 2026-12-11. The editors suggest looking for a death act when investigating a birth before 1792. The examples distinguish the registration and birth times, illustrate relative dates, point to witness relationships and the signatures at the end of the birth act, and show marriage-act particulars omitted from the index. The illustrated register images were not separately inspected. The marriage example glosses *sans profession* as “unemployed.” S75 and S76 support keeping the recorded occupation wording and leaving employment status unresolved.
+
+- **S71:** Archives départementales de l’Orne, [État civil : aide à la consultation](https://archives.orne.fr/etat-civil-aide-la-consultation). Parish-register and civil-act guidance read 2026-12-11. Identifies pre-civil baptism registers, birth dates and hours, and birth-act witnesses and stated kinship. Describes the age, birth date and birthplace to look for in civil death acts.
+
+- **S72:** Académie française, [Avant-hier ou Avant hier ?](https://dictionnaire-academie.fr/article/DNP1384), published 2025-01-23. Usage note read 2026-12-11. Defines *avant-hier* as two days before the reference date.
+
+- **S73:** Criminocorpus, [Code civil, Dispositions générales de l’état civil, version in force 1 March 1949](https://criminocorpus.org/fr/legislation/droit/civil/premier/ii/i/1949-03-01/). Historical article 39 read 2026-12-11. Gives the version in use from 1835 that calls for the parties and witnesses to sign or for the act to state why they could not sign.
+
+- **S74:** Archives départementales de Seine-et-Marne, [Aide à la recherche généalogique](https://archives.seine-et-marne.fr/fr/aide-la-recherche-genealogique). Civil marriage-act field guidance read 2026-12-11. Lists the spouses’ stated domicile alongside their birth details, and the parents’ names, domiciles and occupations.
+
+- **S75:** Cécile Alexandre, [Faire l’étude des professions féminines malgré les silences des sources à Charleville (1740–1890)](https://ed188.hypotheses.org/files/2022/04/2-1.-Cecile-Alexandre.pdf#page=8), *Enquêtes*, no. 7, January 2022. Marriage-act analysis on p. 8 read 2026-12-11. Distinguishes the label *sans profession* from a missing occupation and examines limits of the occupational evidence in the Charleville acts.
+
+- **S76:** Légifrance, [Instruction générale relative à l’état civil du 11 mai 1999, annexe, sections 108 and 121](https://www.legifrance.gouv.fr/jorf/article_jo/JORFARTI000001117935), published 1999-07-28. Instructions on the act date and occupation read 2026-12-11. Section 108 distinguishes registration and event dates and explains the registration hour. Section 121 distinguishes *sans profession* from the wording for unemployment. The latter distinction supports a conservative reading of the occupation label in an older act without applying the 1999 instruction retroactively.
+
+- **S77:** Jean-Bernard Laurent for SYGENE, [Retrouver l’emplacement d’un café-restaurant](https://www.geneanet.org/blog/post/2026/10/retrouver-lemplacement-dun-cafe-restaurant-2), published by Frédéric Thébault on Geneanet on 2026-10-26. Community advice read 2026-12-11. Laurent suggests getting a full address or at least the street from a birth act to guide urban research. The example concerns early-twentieth-century Paris and predates the citywide nominative lists described in S80.
+
+- **S78:** Criminocorpus, [Code civil, Des actes de naissance, article 57](https://criminocorpus.org/fr/legislation/droit/versions/698/57/diff/pdf/#page=1). Historical article 57 versions of 1803 and 1906 read 2026-12-11. Each specifies the child’s place of birth and the parents’ domicile as distinct particulars.
+
+- **S79:** Archives départementales du Finistère, [Les réponses à vos questions – Recensements de population](https://archives.finistere.fr/rechercher/aides-la-recherche/les-reponses-vos-questions-recensements-de-population). Census arrangement guidance read 2026-12-11. Describes the lists’ geographic arrangement and the grouping of houses and households by street or named locality.
+
+- **S80:** Archives de Paris, [Recensements de la population](https://archives.paris.fr/recherches/presentation-des-fonds/sources-genealogiques/recensements-de-la-population). Historical coverage and arrangement read 2026-12-11. The first regular citywide nominative list dates to 1926. The guide separately identifies earlier census material for two arrondissements.
+
+- **S81:** Roberta Estes, DNAeXplained, [Pierre Goicheau (c1652-after 1698) and the Silence of Famine – 52 Ancestors #482](https://dna-explained.com/2026/08/17/pierre-goicheau-c1652-after-1698-and-the-silence-of-famine-52-ancestors-482/), published 2026-08-17. Community post’s marriage-entry translation read 2026-12-11. The post takes the date in its translation from the preceding entry.
+
+- **S82:** Odile Halbert, [Retranscription intégrale des baptêmes, mariages et sépultures, Le Louroux-Béconnais (Maine-et-Loire)](https://www.odile-halbert.com/Genea/Table/Louroux_chrono.pdf#page=32). Chronological register transcription, p. 32, read 2026-12-11. Halbert identifies the earlier marriage entry that supplies the date for a marriage entered under the same-day formula.
+
+- **S83:** Frédéric Thébault, Geneanet, [Les mises en ligne de la semaine](https://www.geneanet.org/blog/post/2026/10/les-mises-en-ligne-de-la-semaine-293), published 2026-10-16. Community update’s Belgium section read 2026-12-11. It announces a batch of GéniWal birth extracts and links to collection 1036. It gives no years or commune breakdown for the batch.
+
+- **S84:** Geneanet, [Relevés partiel de l'état civil de Wallonie, Belgique, 1486-2014](https://www.geneanet.org/fonds/catalogue/collection/1036-releves-d-etat-civil-de-wallonie/?zone=benelux). Public catalogue description and search form read 2026-12-11. The catalogue credits Généalogie Informatique Wallonie and describes partial civil-registration extracts. The headline period refers to the collection as a whole. Individual hits and Premium access were outside the review.
+
+- **S85:** Thierry Sabot, Geneanet, [La Gazette du vendredi 11 septembre 2026](https://www.geneanet.org/blog/post/2026/09/la-gazette-du-vendredi-11-septembre-2026), published 2026-09-11. Community newsletter’s Cantal excerpt read 2026-12-12. The excerpt credits the Archives départementales du Cantal and transcribes the opening recital of a Chaudes-Aigues marriage act, including the date fixed by the decree. The original act image was outside this review.
+
+- **S86:** Gérard Bacot, Académie de Villefranche, [Le premier Empire à Villefranche – Les mariages de l’an 10](https://academievillefranche.simplybiblio.fr/catalogue/docweb/221.pdf#page=39), *Chroniques du Pays Beaujolais*, no. 23, pp. 36–37. Reproduced decree and marriage-register abstracts read 2026-12-12. Title IV, article 5, of the decree of 25 March 1810 (*Bulletin des lois*, no. 277, decree no. 5311) gives the scheduled date and the program’s scope. The abstracts record two Villefranche marriages celebrated under the decree on 23 April. The original register images were outside this review.
+
+- **S87:** Marc Charpentier, “Un mariage… original,” in Thierry Sabot’s Geneanet newsletter [La Gazette du vendredi 9 octobre 2026](https://www.geneanet.org/blog/post/2026/10/la-gazette-du-vendredi-9-octobre-2026), published 2026-10-09. Community newsletter’s marriage excerpt read 2026-12-12. Charpentier describes a marriage act whose opening places the ceremony at the bride’s home and cites a medical certificate stating her inability to leave home. The original act and certificate were outside this review.
+
+- **S88:** French Ministry of Justice, [Instruction générale relative à l’état civil du 11 mai 1999 (annexe), paragraph 416](https://www.insee.fr/fr/statistiques/fichier/1303477/IGREC.pdf#page=218), published 1999-07-28. Model wording in paragraph 416 read 2026-12-12 in the PDF hosted by INSEE. The model for a marriage outside the town hall records the ceremony venue in the officer’s opening recital and includes alternatives for citing a medical certificate or a prosecutor’s requisition.
+
 ## Credits
 
 - Archives du Gard, Fondation Napoléon, Heemkunde Nieuwerkerken, Belgian Chamber of Representatives and Criminocorpus (S9–S13) — Calendar tables, historical guidance and legal texts paraphrased (adapted)
@@ -128,3 +202,22 @@ narrative and named family conclusions are not adopted as verified claims.
 - Mickaël Mange and Maïwenn Bourdic (S47–S48) — Register guidance paraphrased with attribution (adapted)
 - WikiTree (S49) — Supplied transcript excerpts paraphrased with attribution (adapted)
 - Légifrance and Criminocorpus (S50–S51) — Civil-registration guidance and historical statutory text paraphrased with attribution (adapted)
+- MyHeritage Blog and MyHeritage Wiki (S52, S55–S57) — Surname and collection descriptions paraphrased with attribution (adapted)
+- Légifrance (S53–S54) — Statutory provisions paraphrased with attribution (adapted)
+- Filae and Archives de Paris (S58–S60) — Collection descriptions and image guidance paraphrased with attribution (adapted)
+- Talya and MyHeritage (S61–S65) — Collection descriptions and lookup guidance paraphrased with attribution (adapted)
+- Houet and Cleeren (S66) — Locality entries cited as geographic evidence (adapted)
+- Talya and MyHeritage (S67–S69) — Collection descriptions and lookup guidance paraphrased with attribution (adapted)
+- MyHeritage Editorial (S70) — Civil-record guidance and examples paraphrased with attribution (adapted)
+- Archives départementales de l’Orne and de Seine-et-Marne (S71, S74) — Archive guidance paraphrased with attribution (adapted)
+- Académie française (S72) — Usage guidance paraphrased with attribution (adapted)
+- Criminocorpus and Légifrance (S73, S76) — Civil-registration rules paraphrased with attribution (adapted)
+- Cécile Alexandre (S75) — Historical research paraphrased with attribution (adapted)
+- Jean-Bernard Laurent, SYGENE and Geneanet (S77) — Community advice paraphrased with attribution (adapted)
+- Criminocorpus, Archives départementales du Finistère and Archives de Paris (S78–S80) — Historical statutory text and archive guidance paraphrased with attribution (adapted)
+- Roberta Estes and Odile Halbert (S81–S82) — Register-reading method adapted with attribution (adapted)
+- Frédéric Thébault, Geneanet and GéniWal (S83–S84) — Collection announcement and catalogue description paraphrased with attribution (adapted)
+- Archives départementales du Cantal, Thierry Sabot and Geneanet (S85) — Published recital paraphrased with attribution (adapted)
+- Gérard Bacot and Académie de Villefranche (S86) — Reproduced decree and register abstracts paraphrased with attribution (adapted)
+- Marc Charpentier, Thierry Sabot and Geneanet (S87) — Community example paraphrased with attribution (adapted)
+- French Ministry of Justice, hosted by INSEE (S88) — Civil-registration model paraphrased with attribution (adapted)

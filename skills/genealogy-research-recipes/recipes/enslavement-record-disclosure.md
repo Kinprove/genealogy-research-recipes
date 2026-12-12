@@ -10,7 +10,7 @@ guardrails: [{"id": "ENSLAVEMENT-RECORD-DISCLOSURE-01", "text": "Prepare an extr
 handoff: ["us-freedpeople-record-recovery", "source-citation"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["publish", "upload"], "contact": ["contact"]}
+capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["publish", "upload", "link"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Slavery and the slave trade", "order": 3970}
 ---
 
@@ -22,9 +22,35 @@ Use this recipe to share privately held records of enslavement and relevant fami
 
 **Scope.** The community author suggests sharing names and details with genealogy groups or societies tied to the document’s place. The Beyond Kin directory takes the researched enslaver or institution as its entry point. [S1 @2026-11-18], [S2 @2026-11-18]
 
+For a deed or family paper, follow the advice from the available excerpt of Genealogy Just Ask’s deed-book guide and keep the record details with the names [S11]. Include recorded ages, other enslaved people named in the document, the associated enslaving family or household and any relationships the record states. Specify the county and state, the holding repository or family collection, and the book and page when available [S12].
+
+Use the “Repatriating Slavery-Era Records” section of Reparations 4 Slavery’s Reparative Genealogy page [S19 @2026-12-11] to find a project for the extract, following the advice from the available excerpt of “Say their names…” [S18† @2026-12-11]. Treat the listed sites and groups as leads. Check the project’s own submission guidance to confirm that it accepts contributions for the record type and locality.
+
 **Privacy gate:** <!-- privacy-gate: publish --> Names and details from the historical record and any living people named in the draft would go to the society, group and its audience. Apply the [privacy gate](../SKILL.md#privacy-gate) and redact unrelated living people’s data.
 
 Publish the source-cited historical extract through a genealogy society or descendant research group that covers the document’s locality. Put the enslaved people’s names in the searchable text, along with the record type, date, place and locator. Read the receiving project’s collection scope before preparing a submission. [S1]
+
+## Propose a local dataset to Enslaved.org
+
+**Privacy gate:** <!-- privacy-gate: contact --> The sender’s name and email address and the collection’s locality, years and record types would go to the Enslaved project team. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+Ask the Enslaved.org team at <enslaved.org@gmail.com> whether an existing collection of local enslavement-record abstracts fits its scope [S22 @2026-12-12], following Diana Elder’s suggestion from the available excerpt [S20† @2026-12-12], [S21 @2026-12-12]. Describe the collection’s coverage and leave individual entries and attachments out of the inquiry.
+
+Check the Journal of Slavery and Data Preservation’s Contribute page for its dataset review process [S23 @2026-12-12]. Use a spreadsheet of extracts from primary sources for the dataset and keep scans and free-text abstracts as supporting material [S22 @2026-12-12].
+
+## Publish a bill of sale profile on WikiTree
+
+**Privacy gate:** <!-- privacy-gate: publish --> The deceased person’s biography, bill of sale citation and locality category would go to WikiTree and its profile readers. The draft could identify a living record holder or descendants. Apply the [privacy gate](../SKILL.md#privacy-gate) and remove living-person details outside the cleared scope.
+
+**Privacy gate:** <!-- privacy-gate: link --> The profile identifiers for the enslaved person, seller and buyer and the documented sale association would go to WikiTree and its profile readers. Apply the [privacy gate](../SKILL.md#privacy-gate) before saving links.
+
+For a deceased person named in a bill of sale, draft a short biography giving the recorded age, date and place of sale, seller and buyer [S13 @2026-12-11], [S14 @2026-12-11]. Wrap the research-log citation in `<ref>...</ref>` after the sale statement and put `<references />` under **Sources** to display the footnote. Keep the record locator and include a direct record link when one is available to share [S13 @2026-12-11], [S15 @2026-12-11]. Publish the biography on a new WikiTree US Black Heritage profile or add the sale information to the person’s existing profile [S14 @2026-12-11].
+
+Link the seller’s and buyer’s verified WikiTree profiles from the biography, identifying each person’s role in the cited sale. Use biography links for the documented transaction and reserve family relationship fields for separately documented kinship. [S13], [S14]
+
+Read the provisional-surname banner if it appears. Carry each placeholder surname into the search for later records as a separate lead. Use those records to establish what surname the person used. [S13 @2026-12-11], [S16 @2026-12-11]
+
+Use the category picker to find the project’s existing category for the documented place of enslavement. Select that category and save it with the profile so the person appears on its category page. If no matching category exists, leave the locality tag off. [S13 @2026-12-11], [S17 @2026-12-11]
 
 ## Preserve access to the source
 
@@ -53,6 +79,16 @@ Use the family history questionnaire when the user has relevant family knowledge
 Submit a high-quality scan of the record when the family wants to keep the original. Use the form for family records from a religious text when it fits, and “I have something else to contribute” for other scans. Confirm the permissions and intended access before sending. [S8 @2026-11-21], [S9 @2026-11-21], [S10 @2026-11-21]
 
 Submit an estate record that lists enslaved people only by age and gender through “I have something else to contribute.” Give the enslaving household’s name, the recorded descriptions and the record locator. Treat those descriptions as leads for identification. [S10 @2026-11-21]
+
+### Propose a plantation-ledger dataset
+
+Index every person the plantation ledgers name as enslaved, including people outside the family under study, following André Kearns’s account from the available excerpt [S24†]. Use a spreadsheet as Kearns recommends in his National Genealogical Society interview [S25] and keep a ledger locator with each entry.
+
+Check the Making America page for the scope of 10 Million Names’ plantation and estate collections [S26 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: contact --> The sender’s name and email address and a summary of the ledger coverage would go to the 10 Million Names team. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+Email the 10 Million Names team at <10mn@americanancestors.org> to propose the dataset [S27 @2026-12-12]. Give the plantation or estate, locality, years covered and record types. Ask how to submit the dataset and keep it local while awaiting submission instructions.
 
 ## Describe a documented parent-child relationship
 

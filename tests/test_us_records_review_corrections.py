@@ -174,9 +174,11 @@ class UsRecordsIssue216CorrectionsTests(unittest.TestCase):
 
     def test_a_judge_directory_miss_does_not_rule_out_a_territorial_judge(self):
         text = recipe("us-federal-court-case-file-recovery.md")
-        item = between(text, "**A lead that names a judge but no court:**", "For a matter before 1912")
-        self.assertIn("lists only judges of the Article III courts and some former federal courts", item)
-        self.assertIn("a judge who sat only on a territorial court is not listed", item)
+        item = between(text, "**Federal judge named without a court.**", "**U.S. magistrate or commissioner named without a court.**")
+        self.assertIn("Biographical Directory of Article III Federal Judges", item)
+        self.assertIn("judges already included through an appointment to a covered court", item)
+        self.assertIn("Keep the federal lead open after a miss for a territorial judge", item)
+        self.assertIn("Service in those offices alone falls outside the directory's coverage", item)
 
     def test_federal_pardons_before_1853_have_a_route(self):
         text = recipe("criminal-court-prison-record-recovery.md")

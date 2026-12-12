@@ -151,9 +151,9 @@ class GermanMilitaryTests(unittest.TestCase):
     def test_hospital_book_enquiries_go_to_berlin_tegel(self):
         text = recipe("german-military-record-period-routing.md")
         note = between(text, "The surviving books of the Krankenbuchlager Berlin", "1. Give the archive")
-        self.assertIn("Since 1 September 2025 its Abteilung Deutsches Reich in Berlin-Tegel", note)
-        self.assertIn("the Prussian army's hospital books (PH 22-II) among them, move there from Freiburg [S21 @", note)
-        self.assertIn("Address a hospital-book enquiry to the Abteilung Deutsches Reich, not to the Abteilung PA", note)
+        self.assertIn("Address a hospital-book enquiry to the Abteilung Deutsches Reich at Berlin-Tegel", note)
+        self.assertIn("up to 1945 from Freiburg on 1 September 2025", note)
+        self.assertIn("Prussian army's hospital books (PH 22-II) among the holdings scheduled to move from Freiburg to Tegel from March 2026 [S21 @", note)
         self.assertIn("brought together at the Krankenbuchlager Berlin in 1964", note)
         self.assertNotIn("are in the Bundesarchiv (Abteilung PA)", text)
 

@@ -22,6 +22,10 @@ Start with a historical comune or cadastral municipality, an approximate year an
 
 Use the relevant State Archive’s guide to identify the cadastre and the dates it covers for that comune. Check the Teresian series in Austrian Lombardy, the Napoleonic or other predecessor cadastres where they applied, the Gregorian series in former Papal territory and the later Italian cadastre. Check which series has maps and which has only descriptions. In Latina, earlier Gregorian maps could be reused by the Italian cadastre, so match the date and series on the register and the map before joining them. [S1 @2026-11-22] [S2 @2026-11-22] [S3 @2026-11-22] [S4 @2026-11-22]
 
+For a locality in the eighteenth-century Kingdom of Naples, look for the *catasto onciario* compiled from the 1740s onward. Read this descriptive tax register by household for recorded property and assessed income. Use the written descriptions to identify candidate holdings and require separate evidence to place them on a map. [S1] [S6] [S7]
+
+For the Kingdom of Italy’s *Nuovo Catasto Terreni*, look for original survey sheets under *catasto d’impianto*. The 1886 law authorized the land survey. Choose the comune’s sheet by its survey and revision dates. [S1] [S8]
+
 ## Link a named holder or parcel to the map
 
 From a name, use the holder’s index or matricola for that series, then follow the account or partita to the listed properties. From a known location, use the correct cadastral map and its parcel number in the corresponding parcel book. Record map sheet, parcel number, place, type of property, assessed yield where given, and the literal holder name. Match the number on the map and in the book before locating the house or field. [S1] [S2] [S3] [S4] [S5]
@@ -32,4 +36,4 @@ Trace the parcel through the volture, trasporti or successor account. Follow cha
 
 To decide whether a documented occupier owned or rented, compare separately dated evidence of occupation with the recorded holder, the underlying deed or a lease. A missing holder entry leaves tenure open. Use verified tenure and the recorded assessment as separate clues when describing economic circumstances. [S1] [S3]
 
-Return a dated property chain with the cadastral series, folio and parcel for each entry, the map sheet, and the notarial instrument or other basis for each transfer and tenure claim.
+Return a dated property chain with the cadastral series and folio for each entry, the parcel number and map sheet where available, and the notarial instrument or other basis for each transfer and tenure claim.

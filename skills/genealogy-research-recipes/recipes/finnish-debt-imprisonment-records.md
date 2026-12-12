@@ -20,13 +20,19 @@ Use this recipe when a historical Finnish record, newspaper notice or family acc
 
 ## 1. Establish the date and execution authority
 
-Keep searching for debt imprisonment in 1896. Use the enforcement law’s commencement in 1897 to route a new proceeding around the reform. Compare the date a case began with the dates of individual orders and entries before assigning a later document to a new proceeding [S2] [S3].
+Keep searching for debt imprisonment through 1896. The enforcement law was issued on 3 December 1895 and took effect on 1 January 1897 [S1] [S2] [S3] [S7]. Compare the date the case began with the dates of its orders and entries. For an entry on or after 1 January 1897, check whether it records release or refers to earlier custody. Section 8 barred new debt imprisonment and continued confinement under earlier orders [S7].
 
 Use the locality and period enforcement official to find the relevant archive. Search Astia by the name of the creator, such as a town bailiff (*kaupunginvouti*), Crown bailiff (*kruununvouti*) or other authority named in the document. Read the order and its execution papers together [S4 @2026-11-22].
 
 ## 2. Read what the confinement record establishes
 
 Record the creditor’s application and legal basis separately from the commitment, admission and release. Treat confinement as evidence of enforcement pressure. Leave the debtor’s ability to pay, any concealed property, actual labor and the amount recovered open until the documents establish them. Distinguish upkeep charges from sums credited against the debt [S1] [S2] [S4].
+
+For confinement under the 1734 law, check who funded the debtor’s upkeep. The creditor had to pay unless they showed the debtor could provide for themselves. If the creditor failed to pay after being directed to do so, check whether that was the reason for release [S1] [S8].
+
+Under the 1868 decree, compulsory work to pay a debt was a separate enforcement option. If the enforcement papers order work, look for the wage and the deduction set by the authority. Count only amounts the records show were credited against the debt for work performed [S1] [S5].
+
+Keep searching later prison entries for release even for a small debt, as the Hämeenlinna recollection reported in Kyläkoski’s post describes prolonged confinement without relatives to pay [S6†]. Check whether payment or bankruptcy proceedings explain release [S2] [S5]. For cases under the 1868 debt-imprisonment decree, also check whether the creditor failed to pay for upkeep [S5].
 
 ## 3. Look for bankruptcy and a debt balance
 

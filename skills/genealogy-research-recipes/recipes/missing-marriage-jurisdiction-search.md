@@ -10,7 +10,7 @@ guardrails: [{"id": "MISSING-MARRIAGE-JURISDICTION-SEARCH-01", "text": "A verifi
 handoff: []
 checked: "2026-11-07"
 checked_basis: "checked 2026-11-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "United States", "group": "People, vital and church records", "order": 2620}
 ---
 
@@ -32,6 +32,12 @@ Use this recipe when a marriage is not found in the county where the couple live
 
 Log the residence-county search as one row: jurisdiction, office, record series (licence, bond, register, return), years covered, index or image, and outcome. Set the date window from evidence. Start with the years from about age 18 to the first child's birth, and widen the window when the evidence calls for it [S12], [S13]. A miss in this row is only a "no hit" for that series and those years. Do not write "no marriage" or "never married." Non-marriage is a real possibility, but it is a hypothesis to test after the search, not a conclusion drawn from one county [S10], [S11].
 
+When the eldest known child’s birth evidence supports more than one year, work backward from each plausible birth year and search the combined provisional marriage window [S74]. Keep the estimated years in the search log until evidence narrows the window.
+
+When a federal census and a local school census record the same woman under an earlier surname and a possible married surname, use the dated names to set an initial marriage search window, following the lead from the available excerpt [S116]. Check the year and reference date of each entry before narrowing the window. For the 1930 federal census, use 1 April 1930 [S120]. On the school return, distinguish the census reference date from the printed school year and the filing date [S121]. Keep the wider window open if an entry’s date or the sequence of the two names is unresolved.
+
+When a guardianship order names a prospective bride as a minor ward, use the appointment date as a provisional start for the marriage search only if the law in force would have ended that kind of guardianship on marriage [S87], [S89]. If a census gives age bands, link the eldest child to both partners through other records before assigning the child to a band. Work back from the census reference date and search through the full range of estimated birth years [S90].
+
 Before searching, record which series should contain an entry if the couple married in the jurisdiction and why, following the suggestion from the available excerpt [S47]. Weigh the absence of an expected entry only after checking recording practice, survival and search coverage. A miss in a neighbouring county searched as a long shot stays a search result [S48].
 
 Before searching, confirm which county the residence lay in at the marriage date, not today. Jurisdiction depends on when as well as where [S15]. The cut-off part of Conway County, Arkansas, described below, was itself part of Perry County from 1840 to 1873.
@@ -43,6 +49,16 @@ Then confirm which civil marriage records were kept there at that date. Some sta
 - **South Carolina:** marriage licences, issued by the county probate judge, began on 1 July 1911 [S24].
 
 For a marriage before licensing, list the civil series that survive for that place and date, such as registers, returns, bonds or city records. Search church registers, minister records and newspapers alongside them, not instead of them. A civil no-hit counts only for a series that covered that place and date.
+
+For a marriage lead in Orange County, Virginia, in 1756–1778, browse the marriage sections of Deed Book 17 on Library of Virginia reel 7. Check pp. 7–8 for 1756–1773 and pp. 1–4 after deed p. 468 for 1772–1778 [S83 @2026-12-11]. Use the marriage sections’ date spans when logging coverage.
+
+For a Shenandoah Valley lead when the place belonged to Orange County, check the marriage section of Stoever’s register [S82], [S84]. Read the entries by date and place as well as by name. The 1736 entry at Opecken describes two couples without naming either [S84]. Keep the Valley on the candidate list after a miss by name.
+
+For a marriage lead in Virginia’s Dunmore County, look under Shenandoah County in the Library of Virginia’s microfilm catalogue [S96 @2026-12-12], [S46 @2026-12-12]. Record Dunmore as the period county for records before the 1 February 1778 rename and look for *Shanando*, the spelling in the act, in period records after the rename [S97 @2026-12-12]. Browse the unindexed 1772–1788 marriage bonds on reel 68 and check the separately filmed ministers’ returns on reels 106–108 for the target years. Log the Dunmore years as outside the coverage of the marriage register on reel 65, which begins in 1781 [S46 @2026-12-12].
+
+For a pre-1777 lead in Prince George’s County, Maryland, log the date as outside the County Court’s marriage licence series, MSA CM783 (1777–1851) [S85 @2026-12-11]. Keep the county on the candidate list [S82 @2026-12-11] and use the Maryland State Archives’ religious records catalogue to find registers for the parish that served the place at the time [S86 @2026-12-11].
+
+For a late-1780s marriage lead in Washington County, Virginia, keep the county on the candidate list after a register miss [S87 @2026-12-12]. Browse both alphabetical parts of the 1785–1902 marriage register on Library of Virginia reel 31 and the separately filmed ministers’ returns and certificates (1786–1832) on reel 460 [S88 @2026-12-12]. Log coverage for each series from the pages you searched.
 
 When an early American marriage has no licence or return, do not write it off as a lost record or as a sign that no marriage took place; find out whether the jurisdiction then used banns, read in church or posted publicly, or marriage bonds [S28]. Do not assume licences only came later: North Carolina's 1715 act let couples buy a licence or have banns published, and in Virginia giving bond was the step for obtaining a licence [S29], [S30].
 
@@ -68,6 +84,8 @@ For Loudoun County, Virginia, search Patricia B. Duncan’s *Democratic Mirror* 
 
 Follow the abstract to its original newspaper issue. For the Leesburg *Mirror*, check drawer 12 (1865–1902) in the Thomas Balch Library microfilm index [S43 @2026-11-20].
 
+For a historical Alabama marriage, check *Marriage, Death and Legal Notices from Early Alabama Newspapers, 1819–1893* [S108]. Following the suggestion from the available excerpt [S107], [S74], give the abstract book its own search row alongside the county marriage series. Scope a miss to the book and log any original newspaper issues you examine separately.
+
 ## Rank adjacent and reachable courthouses by period access
 
 List every adjacent county, including those across a state line. Rank them by how easily someone could reach each courthouse at the time, not by straight-line distance:
@@ -81,6 +99,12 @@ List every adjacent county, including those across a state line. Rank them by ho
 After a miss in the neighbouring counties, add a larger city the couple could reach by period routes, especially when there is no known Gretna Green for the place and date, following the advice from the available excerpt of each talk [S47], [S49]. Give the city its own jurisdiction row.
 
 For a Northern Virginia search with a plausible route to Washington, DC, browse the licences and certificates for the relevant years in FamilySearch’s *District of Columbia, Marriages, 1811–1950* [S50 @2026-11-22].
+
+After a Texas marriage search misses in the residence counties and their neighbours, add reachable counties farther out in the region to the ranked list, including counties where neither partner lived [S94 @2026-12-12]. For each added county, use the FamilySearch Catalog’s **Place** search to find marriage volumes for the estimated years and browse the available images [S95 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An online marriage-index search sends both partners’ names and the estimated marriage years to the index provider. Clear the privacy gate in `SKILL.md` before submitting details about anyone who may be living.
+
+After a miss in the state where the couple appears in the census, search marriage indexes for both partners’ names within the estimated marriage window. Leave the marriage state open in a multi-state search and check other states’ own indexes for those years [S71], [S72], [S73]. Add an unexpected jurisdiction with a matching name pair to the ranked list. Use an uncommon surname in the pair to prioritise follow-up and keep the match provisional until the original record and the couple’s timeline support it [S71].
 
 ## Compare the marriage law in force at the marriage date
 
@@ -98,19 +122,41 @@ For a Pennsylvania search in the 1910s–1930s with a plausible elopement route,
 
 In the Maryland State Archives guide, use Cecil County Circuit Court’s marriage record MSA CM352 (1886–1928) and consult its bride index MSA CM353 (1928–1935) or groom index MSA CM354 (1928–1977) for the relevant years [S52 @2026-11-22]. Carry an index hit to the underlying marriage record.
 
+After a Michigan miss for a 1936 marriage with a lead to Howe, Indiana, add LaGrange County to the candidate list [S112 @2026-12-12], [S113 @2026-12-12]. Browse the relevant dates in marriage volumes 33–39 on Indiana State Library reels M-15 through M-17 [S114 @2026-12-12].
+
+For a Howe lead in 1936, compare the bride’s stated residence with the issuing county on any licence you find. Indiana’s statute directed couples who needed a licence to the circuit court clerk in the bride’s county of residence [S115]. Leave the reason for the crossing open until a source gives it.
+
 ## Add counties from the family timeline
 
 After a miss in the later home county, use dated personal property tax lists to trace each partner’s earlier residence. Keep same-name entries provisional until you can link them to the partner. When a tax-list lead like the one from the available excerpt places either partner in an earlier county during the marriage window, add that county to the ranked list [S44]. Search that county’s marriage register, bonds and returns for the overlapping years.
 
+When a historical deed or separately dated dower release identifies one partner as the other’s wife, cap the search at the earliest instrument date that names her in that role [S99], [S100]. If that date follows a documented move, include the former locality for the part of the window before the move and check its civil and, where applicable, Quaker meeting records [S99]. Leave the ceremony location open.
+
+When a historical criminal complaint calls a child a man’s stepdaughter, attribute the relationship to the complaint. Use the child’s recorded surname as a lead to a possible earlier spouse of her mother and the complaint date as a provisional latest date for that search [S101]. Find separate evidence for the child’s parentage and for any marriage to the candidate before entering either finding [S102].
+
 For a 1787 lead in Shenandoah County, Virginia, check the personal property tax list on reel 315 [S45 @2026-11-21]. Search the 1781–1850 marriage register on reel 65 and the marriage bonds on reels 68 (1772–1788) and 69 (1789–1791) for the years in the marriage window [S46 @2026-11-21].
 
+When a dated sheriff’s sale notice identifies either partner as a county officer during the marriage window, add the county where they held office to the ranked list [S74]. Compare the estimated marriage years with that county’s surviving civil series and keep the ceremony location open.
+
+For an 1833–1834 marriage lead in Cass County, Georgia, look under Bartow County [S75]. Georgia required marriage recording in the Court of Ordinary from 1805 [S76].
+
+The Etowah Valley Historical Society lists Bartow County marriage microfilm starting in 1836 [S77 @2026-12-11]. Log the earlier years as outside that microfilm’s coverage and check other series before weighing the absence.
+
 Map where siblings and close relatives lived at the likely marriage date, including the counties where other family members had married [S6]. Lisson reports locating an ancestor’s wedding in her sister’s home in another county after checking the home county and known elopement destinations [S14]. Add a relative’s county even when the couple never lived there.
+
+When earlier records suggest the couple were already spouses before their documented U.S. wedding, compare their passenger entries for a shared return voyage. Check the citizen list and the noncitizen manifest when the ship kept separate lists [S91], [S92]. Use the voyage dates and the family’s ties overseas to add jurisdictions to the ranked list, then browse their marriage registers for the trip dates [S91]. Read the 1930 census age at first marriage as a lead to that person’s first marriage [S93]. Keep the earlier ceremony provisional until a dated ceremony entry is linked to both partners.
 
 Match each partner’s service or work postings to the marriage window. Lefler reports that a Tennessee groom’s March 1951 Air Force enlistment and August air police training at Camp Gordon, Georgia, put him within reach of Aiken, South Carolina, where the couple married that August [S5]. Search across the state line from the posting and use the installation’s name at the time [S5], [S14]. For catalogue and map searches, the Army dates the change from Camp Gordon to Fort Gordon to 1956, the Fort Eisenhower name to 2023 and the return to Fort Gordon to June 2025 [S39].
 
 ## Investigate the county where the record should be
 
 When independent evidence points to one county, ask its clerk, historian or archive which returns actually entered the official series. Lisson relays a reader’s report of a justice who left town with his register unfiled [S9]. Search for a minister’s or circuit rider’s papers in denominational archives, museums and ArchiveGrid, and check church records and newspapers where county papers were lost [S9], [S11].
+
+Keep Muscogee County, Georgia, on the candidate list for a marriage before the October 1838 courthouse fire, following the lead from the available excerpt and the presenter’s later account [S78], [S79], [S80], [S81]. Check the earliest post-fire marriage books for earlier ceremonies. Martin found pre-fire marriages in the county’s records from 1839 onward [S81]. Record the ceremony date and recording date separately when both appear.
+
+For a late-1830s marriage in the area transferred from Izard County to Fulton County, Arkansas, in December 1842, use Izard as the period jurisdiction [S106]. Keep a supported Izard candidate on the list after a civil-record miss, following Elder’s suggestion from the available excerpt [S103] and her research report [S104]. The 1906 archives survey describes the 1869 Izard courthouse fire and reports courthouse losses affecting both counties [S105]. Log any confirmed gap by county, series and years, then check church records and newspapers for the same locality and period.
+
+For a pre-1889 marriage lead in Izard County, allow for courthouse record loss, following the suggestion from the available excerpt [S109 @2026-12-12]. The April 1889 fire destroyed the records kept in the Melbourne courthouse [S110 @2026-12-12]. Log pre-1889 years as outside the listed coverage of the county marriage books, which begin with Book 1 in 1889 [S104 @2026-12-12], [S111 @2026-12-12].
 
 If a marriage is missing from the alphabetical section of a register, check the last pages for a separate block of ministers’ returns before logging a no-hit, following the suggestion from the available excerpt [S53]. Search any separate return section for the full date window and distinguish it from the alphabetical section in the search log [S56].
 
@@ -135,11 +181,17 @@ Keep "not searched" and "unavailable" visibly separate from "no hit."
 
 Check that a hit is the right couple before accepting it, then follow it to the bond, licence, return or register itself. Do not stop at an index miss. Ancestry tends to hold indexes, while FamilySearch holds more original images, many of them unindexed [S12], [S13]. Browse the FamilySearch images for the county and years before recording "no hit."
 
+When a marriage transcription leaves the date blank, check the original for a date, a ditto mark or a shared date heading that applies to the entry [S96]. If the date remains blank, use the closest dated entry on each side as a provisional search window only if the original confirms that the transcription preserves a run ordered by those dates [S96], [S98]. Check what the dates refer to. A range of bond or filing dates leaves the ceremony date unresolved [S56].
+
 When entries in two jurisdictions give the same couple and date, compare both, using the fuller entry to recover details missing from a damaged one, as illustrated by the comparison from the available excerpt [S57]. Identify each record’s type and read the officiant’s return for the ceremony location [S58]. If the location is still unclear, use the officiant and date to check the church register and keep the venue unresolved.
 
 **Privacy gate:** <!-- privacy-gate: request --> A request for loose marriage papers sends the couple's names, the marriage date and the county to the clerk's office or archive, and the papers can hold ages, a parent's consent and blood-test results. A 20th-century marriage can concern a couple or parents who are still living. Answer the privacy gate in `SKILL.md`, including whether either spouse may be living and what access rules the office applies to recent records, before sending the request.
 
 Ask each county's clerk or archive for its loose marriage records as well as the bound books, both for a register hit and before recording "no hit" there. These are the papers of the licensing process, filed apart from the bound volumes and rarely online [S32 @2026-11-12]. They can include affidavits, parental consent letters for an underage bride or groom, bonds and blood-test results [S32 @2026-11-12], [S33 @2026-11-12]. The Houston County, Tennessee archivist reports that most of that county's packets, 1871–2010, also hold a copy of the licence [S33 @2026-11-12]. Bonds are documents separate from the licence, and guardians' consent affidavits, most common in the South and on the frontier, sit among town and county records [S34 @2026-11-12].
+
+**Privacy gate:** <!-- privacy-gate: request --> The Emmons County image request sends the series and any known volume and page to the State Historical Society of North Dakota through its request form, plus the couple’s names and marriage date if required. Clear the privacy gate in `SKILL.md` before sending details about anyone who may be living.
+
+For a 1930 Emmons County, North Dakota, marriage lead, request an image of the licence and return from the Clerk of Court’s *Marriage Record*, series 41399 (1888–1994) [S117 @2026-08-08]. Use the State Historical Society of North Dakota’s State Archives record request form [S118 @2026-08-08] and include the volume and page if known, following the locator from the available excerpt [S116 @2026-08-08]. The Emmons County Recorder handles certified copies [S119 @2026-08-08].
 
 Following the advice from the available excerpt, inventory the licence, bond and banns even when a return survives, and weigh them alongside dated evidence that the couple lived as spouses when the return is missing [S67]. Look for witness affidavits about the relationship in records such as a widow’s pension file [S68]. Keep the ceremony date and place unresolved until the evidence establishes them.
 

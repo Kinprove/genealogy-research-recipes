@@ -10,7 +10,7 @@ guardrails: [{"id": "IRISH-EMIGRANT-ORIGIN-LOCALITY-01", "text": "Do not record 
 handoff: []
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1720}
 ---
 
@@ -61,6 +61,21 @@ limited to the family's later church. Each step below blocks one of these errors
   Keep conflicting statements side by side as possibly different levels. Do not choose a winner
   at this stage [S2], [S3], [S4].
 
+**Use U.S. census birthplaces to choose whose destination records to follow.** Read the deceased
+person's own birthplace on federal population schedules from 1850. The 1870 parentage marks give
+only foreign-birth status [S67]. For a U.S.-born child, read the father's and mother's birthplace
+fields separately where asked, beginning in 1880 [S67], [S68]. If a field gives only “Ireland,”
+keep it at country level. Use the family's U.S. census residence to target local church and vital
+records for the person whose birthplace that field describes [S65].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An online census index query sends the deceased emigrant's name, stated U.S. residence and census year to the index provider. Apply the [privacy gate](../SKILL.md#privacy-gate) before entering the query.
+
+**Compare an Irish Catholic marriage residence with the U.S. census.** If the marriage entry
+gives a deceased emigrant's U.S. residence [S64], compare it with the residence on the earlier
+census schedule. Check the census index for other people of the same name across the whole
+place as stated, as reported by Diana Elder [S61†], [S62]. Treat a lone index hit as a lead and
+compare age, birthplace and other identifiers before relying on the link [S63].
+
 ## 2. Generate same-named and mis-transcribed candidates
 
 - Do not assume the famous place. Ireland has more than 60,000 townlands, and many names repeat
@@ -73,6 +88,12 @@ limited to the family's later church. Each step below blocks one of these errors
 
   Keep English and Irish forms in the candidate-place table. Logainm displays both forms [S25], [S31];
   search each relevant form.
+
+- **Browse the known barony after a blank place-name search.** If the recorded place name fails
+  to match, use the known barony, or the county if the barony is unknown, to bound the browse
+  [S65 @2026-12-12]. Open that public place entry in Logainm and follow its hierarchy links to
+  browse the available civil parish and townland lists [S66 @2026-12-12]. Compare listed names
+  with the recorded spelling before widening the search.
 
 - **Test an unfamiliar place on an Irish gravestone as a townland.** Copy the wording around the
   name [S49], [S50]. If an exact search is blank, compare older spellings in historical place-name
@@ -98,6 +119,33 @@ limited to the family's later church. Each step below blocks one of these errors
   absence from a name list ranks an area down but does not exclude it. Houser describes the same
   approach, using surname-distribution views from the 1850s and 1901. It works best for a
   relatively uncommon surname [S7], [S8].
+
+- **Plot the less frequent surnames first.** When prior DNA-match research suggests allied
+  historical families, plot their less frequent surnames on a local map using the 1766 religious
+  census returns that name household heads by townland [S59], [S60]. Overlay the common target
+  surname from the same returns. Search first where the names occur in the same or neighboring
+  townlands, even when the target surname is more numerous elsewhere [S60]. Keep areas without
+  named townland entries open.
+
+- **Follow a lone autosomal match one generation past the emigrant.** If the match's pedigree
+  gives a plausible line through a deceased Irish emigrant, trace that emigrant back to their
+  mother [S69]. Establish her birth surname and record her Irish residence and place of death
+  where stated [S69], [S71]. Compare her surname and locality with the family traced for a
+  separate autosomal cluster [S69]. Use agreement on both to prioritize local records and keep
+  the path of the lone match open.
+
+- **Compare autosomal townlands with Big Y ancestral places.** When the Big Y match pedigrees
+  point to a county and give places within it, plot their documented paternal ancestral places
+  and the townlands traced for autosomal cluster matches on the same local map [S69], [S72].
+  Where the two sets point to the same or neighboring townlands, search those townlands and
+  their parish records first. Keep the emigrant's origin open pending person-specific records
+  [S69], [S73].
+
+- **Compare baptismal sponsors with known associates overseas.** When several Irish Catholic
+  baptisms fit the emigrant's name and estimated birth year, compare the sponsors' surnames with
+  those of documented associates in destination records, as reported by Elder [S61†], [S62].
+  Allow plausible spelling variants. Use a match to look for records connecting the sponsor's
+  family with the associate [S64]. Keep the baptism open until records tie it to the emigrant.
 
 - Check which census years survive before you log a year as searched. The 1821–1851 returns were
   mostly destroyed in the 1922 Public Record Office fire at the Four Courts, leaving only fragments.
@@ -215,6 +263,12 @@ Run it for the surname and county first.
   in city, county and neighbourhood histories. Follow named associates or institutions into
   records that can link the emigrant to those places [S45], [S48]. Treat a shared settlement as a
   lead and require evidence that identifies the emigrant before adopting a place.
+
+- **Read a descendant's sketch for the subcluster's ancestral couple.** When an autosomal
+  subcluster points to a candidate couple, look for sketches of their deceased descendants in
+  the local histories of the descendants' settlements [S69], [S70]. Extract the couple's stated
+  Irish birthplace and sequence of settlements. Use the birthplace at the level given as a
+  locality lead for the subcluster and keep the link to the target emigrant provisional [S69].
 
 - **Use a likely sibling's village to search for the sibling's baptism.** If the emigrant's
   baptism is missing, look for a village or townland for a deceased sibling in family papers or

@@ -43,7 +43,7 @@
 The rule that a worldly name can give the children's surname while their patronymic follows the baptismal name is drawn from S28's one case; S29 supplies only the general practice of several names.
 
 - **S30:** Википедия (ru), [«Переписные книги»](https://ru.wikipedia.org/wiki/Переписные_книги), read 2026-11-16. Used for: 17th-century descriptions of a taxed household taking in all its males whatever their age, with kinship and ages, and women added only in the 18th century. Its general description does not cover named widow-householders in the 1646 Yarensk extracts (S12).
-- **S31:** История одной семьи. Юлия Новожилова, [«Из каких переписей населения вы узнаете о своих предках»](https://dzen.ru/a/XmtSXlZi_Fcsbxgs), a Dzen post dated 13 March 2020 on the captured page, read 2026-11-15 from a captured copy. Used for: a 1678 book listing males only, with names written as Мартышка, Якушко and Ивашка. Its statements that the book is a дозорная книга and gives ages only for children are not used.
+- **S31:** История одной семьи. Юлия Новожилова, [«Из каких переписей населения вы узнаете о своих предках»](https://dzen.ru/a/XmtSXlZi_Fcsbxgs), a Dzen post dated 13 March 2020 on the captured page, read 2026-11-15 from a captured copy. Used for a 1678 example listing males with names written as Мартышка, Якушко and Ивашка. The live post could not be opened on 2026-12-11. The supplied excerpts provide leads on recorded ages, vacant yards, newly built yards and early yard listings. Use S59 for the age criterion in Karin stan, S42 and S60 for the date of the book of newly built yards, and S61–S65 for the scope, type and custody of the other surveys.
 - **S32:** Перепись 1710 года (census1710.narod.ru), [«1710 год»](https://census1710.narod.ru/admin.htm), index page, read 2026-11-16. Used for: the eight guberniyas indexed with their census books and summaries. The latest update date it showed was 15.11.2015.
 - **S33:** Перепись 1710 года (census1710.narod.ru), [extract from М. Клочков, «Население России при Петре Великом по переписям того времени», т. 1 (СПб., 1911)](https://census1710.narod.ru/spravka/klochkov.htm), read 2026-11-16. Used for: the Kungur figures by sex, the Kiev table «обоих полов с летами» and a Moscow count of males aged 10 to 60.
 - **S34:** История одной семьи. Юлия Новожилова, [«Перепись 1710 года онлайн»](https://dzen.ru/a/YDoCMC1Obnlxog_W), a Dzen post dated 28 February 2021 on the captured page, read 2026-11-15 from a captured copy. Used for: 1710 entries naming men and women with ages and kinship, sometimes with the place and year a household came from, and the pointer to census1710.narod.ru. Its pointer to rodnaya-vyatka.ru for 1710 material is not used: it was not verified.
@@ -60,8 +60,83 @@ The rules on women and diminutive names in 17th-century books and on reading eac
 
 - **S39:** [Wikipedia, «Кадыйский уезд», revision of 8 January 2023](https://ru.wikipedia.org/w/index.php?title=Кадыйский_уезд&oldid=127753732). Article read 2026-11-19. Used for the three uezds named as successors. This is a list of candidates to check for a particular volost.
 
+- **S40:** [«Чешуины вглубь веков, или Как я с помощью ревизий до 1646 года докопалась»](https://dzen.ru/a/adIv8-x91iCNVzEt), Dzen community post, 2026-04-10. Article could not be opened on 2026-12-11. The supplied excerpts provide the reported 1678 and 1646 locators, the occupational and locality readings, and the same-church search lead. They do not establish the proposed household links.
+
+- **S41:** [RGADA, f. 1209, op. 1, part 1, inventory](https://rgada.info/opisi/1209-opis_1-1.pdf#page=40). Entries 520 and 521 read 2026-12-11. The inventory assigns both to Voeykov’s 1678 census and explicitly includes Khlynov town in d. 520. Its description of d. 521 is at uezd level. Entries 518, 520 and 521 read 2026-12-12. The inventory identifies d. 518 as the original of Otiaev’s 1646 census of Khlynov town and uezd, fols. 1–607. Its entry gives coverage at town and uezd level.
+
+- **S42:** [Rodnaya Vyatka editors, «Переписные книги 1659 – 1678 (текст)»](https://unpalsied68.rssing.com/chan-65993999/all_p82.html), 2020-01-12. Syndicated copy of the editors’ post read 2026-12-11. Used for the detailed heading of d. 521, including its territorial units and the two ecclesiastical estates, the Karin locality in d. 339 and the heading of the 1662 survey specifying yards built after the 1646 census. The original census images were not inspected.
+
+- **S43:** [P. Alekseev, «Церковный словарь», part III, p. 179](https://rsh.inion.ru/publications/download/3569/#page=181), 1794 edition. Entry «ТРАПЕЗНИКЪ» read 2026-12-11. It distinguishes the monastery table attendant from a church caretaker.
+
+- **S44:** [V. Dal, «Толковый словарь живого великорусского языка», vol. 4, «Трапеза»](https://ru.wikisource.org/wiki/%D0%A1%D1%82%D1%80%D0%B0%D0%BD%D0%B8%D1%86%D0%B0:%D0%A2%D0%BE%D0%BB%D0%BA%D0%BE%D0%B2%D1%8B%D0%B9_%D1%81%D0%BB%D0%BE%D0%B2%D0%B0%D1%80%D1%8C_%D0%94%D0%B0%D0%BB%D1%8F_(2-%D0%B5_%D0%B8%D0%B7%D0%B4%D0%B0%D0%BD%D0%B8%D0%B5)._%D0%A2%D0%BE%D0%BC_4_(1882).pdf/445), 1882 edition. Entry text read 2026-12-11. The dictionary marks the churchwarden sense as Vyatka usage. The dialect gloss alone does not identify the duties of any person in the 1678 census.
+
+- **S45:** [RGADA, f. 137, op. 1, inventory](https://www.rgada.ru/opisi/137-opis_1m.pdf). Orlov and Vyatka inventory entries read 2026-12-11. The Kotelnich section of the 1646 Otiaev–Ishchein survey is under Orlov, no. 1, part 2. The 1671 Vyatka no. 6 entry describes vacant households in Vyatka, Kotelnich and Orlov and their uezds. Census images were not inspected.
+
+- **S46:** [VGD GEDCOM, community transcription of a 1678 census household note](https://gedcom.vgd.ru/?fid=94ccfc5c6b053b8d1150e&id=I3). Census note in the tree entry read 2026-12-11. Used for the literal statement of former residence and for the two households appearing under one church heading. The underlying folio, the earlier entries and the tree’s relationship claims were not verified from this page.
+
+- **S47:** [Sovetsk Local History Museum, «История города Советска»](https://vyatkamuseums.ru/sovetsk/istoriya-goroda.html). Early history section read 2026-12-11. It identifies Кукарка with Кукарская слобода. The museum does not identify the person in the census or establish his connection to the place.
+
+- **S48:** [«Энциклопедия земли вятской», vol. 1, Kotelnich entry](https://pomnirod.ru/materialy-k-statyam/administrativno-territorialnoe-delenie-rossijskoj-imperii/gubernii-rossii/vyatskaya-guberniya1/%D1%83%D0%B5%D0%B7%D0%B4%D1%8B-%D0%B2%D1%8F%D1%82%D1%81%D0%BA%D0%BE%D0%B9-%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8/%D0%BD%D0%B0%D1%81%D0%B5%D0%BB%D0%B5%D0%BD%D0%BD%D1%8B%D0%B5-%D0%BC%D0%B5%D1%81%D1%82%D0%B0-%D0%B2%D1%8F%D1%82%D1%81%D0%BA%D0%BE%D0%B9-%D0%B3%D1%83%D0%B1%D0%B5%D1%80%D0%BD%D0%B8%D0%B8.-%D0%B2%D1%8B%D0%BF%D0%B8%D1%81%D0%BA%D0%B837/opisniya-gorodov-iz-enciklopedii-zemli-vyatskoj.-tom-1.-goroda.html). Quoted 1629 cadastre passage read 2026-12-11. It distinguishes the town from the monastery’s бобыль households on the monastery side. The 1646 subsection wording is from S40.
+
+- **S49:** [«Куда переселялись наши предки в 15-17 веке?»](https://dzen.ru/a/XiC6OUKwPQCua-da), Dzen community post, 2020-01-16. Article could not be opened on 2026-12-11. The supplied excerpts point to the Samarin reference book for settlers and to the Kazan census copy for the Zakamsk forts. The cited numbers «л. 00988» and «л.3972» fall outside the foliation in S50 and S51 respectively. The excerpts do not establish which manuscript leaves the numbers refer to.
+
+- **S50:** [RGADA, f. 1209, op. 1, part 2, inventory](https://rgada.info/opisi/1209-opis_1-2.pdf#page=207). Inventory entry 528 read 2026-12-11. It lists d. 15039, litera 10, as a 17th-century copy of the 1620 reference book for Solvychegodsk and Usolsky uezd, based on the survey of V. S. Samarin and S. Osokin. The inventory gives fols. 1–902. The manuscript was not inspected.
+
+- **S51:** [RGADA, f. 1209, op. 1, part 1, inventory](https://rgada.ru/opisi/1209-opis_1-1.pdf#page=84). Inventory entry 1167 read 2026-12-11. It dates Buturlin’s census to 1646, includes the Zakamsk forts in its coverage and labels d. 6445 a copy (список) in two parts with fols. 1–724 and 725–1349. The entry does not locate the forts within those ranges.
+
+- **S52:** [Rodnaya Vyatka, case heading for RGADA f. 1209, op. 1, d. 6445](https://rodnaya-vyatka.ru/censuses/rgada-1209-1-6445/3360236). Case heading read 2026-12-11 on the Nemdezh volost page. It reproduces the opening «Список с переписных Казанских книг» and names Buturlin and the clerk Griboyedov. The page labels short year 154 as 1646–47 in the heading. The underlying title leaf and the Zakamsk forts section were not inspected there.
+
+- **S53:** [«Условная родословная: мёртвые души и живые мертвецы»](https://dzen.ru/a/aM6Zg7GAjgQnU5jk), Dzen community post, 2025-11-08. Article could not be opened on 2026-12-11. The supplied excerpts give an Elfimovo household folio, the author’s comparison of the brothers across returns and the interpretation of the Nikulino arrival label. The parallel account in S54 was accessible.
+
+- **S54:** [Елфимовцы: открытый архив, «Ошибки в датах смерти»](https://elfimovo.ru/hard/03). Parallel account and census captions read 2026-12-11. The caption for TsANO f. 2013, op. 602А, d. 48, fol. 379v transcribes deaths reported since the 1710 count. The author compared the sibling group at RGADA f. 350, op. 1, d. 11, fol. 347v and op. 2, d. 84, fol. 115 and d. 101, fol. 181. The author questions the returns from flight in the Nikulino entries at TsANO f. 2013, op. 602А, d. 48, fols. 416v–429. The manuscript images could not be inspected. The author’s counts and explanation for the omissions were not independently verified.
+
+- **S55:** [Елфимовцы: открытый архив, «Ревизские сказки и переписные книги»](https://elfimovo.ru/rs). Elfimovo document table read 2026-12-11. It gives the 1710 census as RGADA f. 350, op. 1, d. 11 and lists the 1717 census under TsANO f. 2013, op. 602А, d. 48. The 1723 row points to d. 103, a different file from the d. 101 folio cited in S54. The table gives file-level leads.
+
+- **S56:** [I. V. Morozova, «Помещики села Юрьево Сергачского уезда Нижегородской губернии (XVII–XIX вв.)»](https://arz.unn.ru/files/nauka/izdaniya/202005_vier.pdf#page=55), 2020. Archival citation and discussion read 2026-12-11. The author identifies the same TsANO file as an Arzamas uezd census and labels it 1716 in the discussion of Yuryevo.
+
+- **S57:** [RGADA, f. 350, op. 2, part 1, inventory](https://rgada.info/opisi/350-opis_2-1.pdf). Inventory entries 84, 101 and 103 read 2026-12-11. The inventory dates d. 84 to 1719 and lists d. 101 and d. 103 as distinct Arzamas uezd files containing 1723 name lists. Its descriptions identify coverage by district, stan and estate category.
+
+- **S58:** [A. V. Polevaya, «Дворцовые карельские волости Бежецкого уезда в первой четверти XVIII в.: территория и население»](https://journal.tversu.ru/index.php/history/article/download/1254/889/1790#page=8), 2018. Discussion of the first revision read 2026-12-11. The author transcribes «пришлые из бегов» among the formulas used to report arrivals in the Bezhetsk uezd lists.
+
+- **S59:** [V. S. Churakov, preface to «Удмуртское Прикамье по писцовым описаниям и подворным переписям XVII — начала XVIII веков»](https://udmcensus.narod.ru/pred.html), 2009. Section on the 1678 census read 2026-12-11. It identifies the Karin stan return in RGADA f. 1209, op. 1, part 1, d. 339 and cites Luppov’s account of age recording for unmarried males in that return. The scope is Karin stan.
+
+- **S60:** [RGADA, f. 1209, op. 1, part 3, supplemental inventory](https://rgada.info/opisi/1209-opis_1-3.pdf#page=14). Entry 54 read 2026-12-11. It dates Ivanis Kaysarov’s Vyatka watch book to 1662 and lists Khlynov and its four satellite towns. For the 1646 baseline see the transcribers’ heading in S42.
+
+- **S61:** [RGADA, f. 137, op. 1, Vyatka inventory page](https://rgada.info/opisi/137-opis_1m.pdf#page=21). Vyatka no. 6 entry read 2026-12-11. It describes the 1671 survey of vacant town, peasant and bobyl yards in Khlynov, Kotelnich and Orlov and their uezds, with householders taken as soldiers or streltsy. The manuscript was not inspected.
+
+- **S62:** [RGADA, f. 1209, op. 1, part 1, inventory](https://rgada.info/opisi/1209-opis_1-1.pdf#page=73). Entry 1029 read 2026-12-11. It lists the sections of the 1615 watch book for the five towns and their uezds and identifies them as draft originals.
+
+- **S63:** [V. V. Nizov, edition of the 1615 Vyatka watch book, Khlynov extract](https://43.rosstat.gov.ru/storage/mediabank/%D0%BF%D0%B0%D0%BC%D1%8F%D1%82%D0%BD%D0%B0%D1%8F_2010.pdf#page=248), in «Памятная книжка Кировской области и календарь на 2010 год», 2010. Yard entries on printed p. 247 read 2026-12-11. The published text has entries naming a householder alone and entries also naming a son.
+
+- **S64:** [Russian State Library, Solikamsk and Cherdyn cadastral books, register entry 64372](https://knpam.rusneb.ru/kp/item64372). Catalogue description read 2026-12-11. It identifies the early nineteenth-century compilation as f. 256, no. 308 and describes material from Yakhontov’s 1579 and Kaysarov’s 1623–24 surveys. S65 supplies the district-level foliation.
+
+- **S65:** [S. A. Klimanov, «Расширение источниковой базы и новые результаты в изучении писцовых книг Перми Великой 1579 и 1623–24 гг.», part I](https://lk.pspu.ru/Shared/%D0%93%D1%83%D0%BC%D0%B0%D0%BD%D0%B8%D1%82%D0%B0%D1%80%D0%BD%D1%8B%D0%B5_%D0%98%D1%81%D1%81%D0%BB%D0%B5%D0%B4%D0%BE%D0%B2%D0%B0%D0%BD%D0%B8%D1%8F_2023_9_%D0%98%D0%A1%D0%A2%D0%9E%D0%A0%D0%98%D0%AF%20%D0%B8%20%D0%A4%D0%98%D0%9B%D0%9E%D0%9B%D0%9E%D0%93%D0%98%D0%AF.pdf#page=15), 2023. Table 1 and the discussion of the surviving copies read 2026-12-11. The study distinguishes the Solikamsk and Cherdyn folio ranges in the Russian State Library copy, and identifies the town and church-yard descriptions omitted from its Kaysarov sections.
+
+- **S66:** [«До какого века можно найти предков в России?»](https://dzen.ru/a/Zl4Lw0-NHASny0hb), Dzen community post, 2024-06-05. Article could not be opened on 2026-12-12. The supplied excerpts suggest looking for named peasants in late 15th-century Novgorod scribal books and retaining given names and bynames. S67 and S68 supply specific survey locators, and S69 distinguishes patronymics from bynames and identifies bynames as occasional. The advice to leave an unestablished surname blank applies to the entry being transcribed.
+
+- **S67:** [RGADA, Catalogue of Unique Documents, Derevskaya pyatina scribal book](https://rgada.info/kueh/index.php?Sk=300&T1=&page=1). Entries 1-1 and 1-2 read 2026-12-12. The entries identify the 1495–96 survey, date the surviving manuscript parts to 1499–1500 and list the pogosts and their starting folios. The manuscript images were not inspected.
+
+- **S68:** [Konstantin Baranov, description and transcription of Valuev’s Shelonskaya pyatina book, fol. 16v](https://gis.spbiiran.ru/cyrillic/cyrillic-alphabet-1217/acts/1881), St Petersburg Institute of History, Russian Academy of Sciences. Catalogue record and folio transcription read 2026-12-12. The record identifies the 1497–99 book and locates the leaf in RGADA f. 137, Novgorod, d. 2-b. The transcription places named peasants at Tureya in Pavsky pogost.
+
+- **S69:** [B. I. Chibisov, «Этническая картина Новгородской земли в XV веке (Неславянские этнические группы)»](https://iriran.ru/sites/default/files/Chibisov_Diss.pdf#page=22), dissertation, 2018. Discussion of identification in the scribal books on p. 22 read 2026-12-12. It identifies personal names, patronymics, occasional bynames and residence as the information used to identify taxpayers.
+
+- **S70:** [«Есть ли финал у родословной?»](https://dzen.ru/a/YLycoxs_XCImFjVI), Dzen community post, 2021-06-06. Article could not be opened on 2026-12-12. The supplied excerpt points to a 1646 Polom household in RGADA f. 1209, op. 1, d. 518. S41 verifies the file-level locator and S71 supplies the settlement heading and household transcription.
+
+- **S71:** [Yulia Novozhilova, «Поколение 4: семья Коробейниковых Вятская губерния»](https://yulianovozhilova.ru/kor-3/). Polom household transcription read 2026-12-12. It places the settlement in the Berezovsky stan and lists sons with stated marital status, followed by grandchildren of the householder. The linked manuscript image could not be opened.
+
 ## Credits
 
+- Dzen community post and Novozhilova’s published transcription (S70–S71) — Paraphrase and brief archival wording with attribution (adapted)
+- Dzen community post, RGADA catalogue, Baranov’s transcription and Chibisov’s dissertation (S66–S69) — Paraphrase with attribution (adapted)
+- Churakov’s preface, RGADA inventories, Nizov’s edition of the 1615 watch book, the Russian State Library catalogue and Klimanov’s manuscript comparison (S59–S65) — Paraphrase with attribution (adapted)
+- Dzen community post and Elfimovo project pages (S53–S55) — Paraphrase with attribution and brief archival wording (adapted)
+- Morozova and Polevaya research and RGADA inventory (S56–S58) — Paraphrase with attribution and brief archival wording (adapted)
+- Dzen community post (S49) — Copyright of its author, paraphrase with attribution (adapted)
+- RGADA inventories and Rodnaya Vyatka case heading (S50–S52) — Paraphrase and brief archival wording with attribution (adapted)
+- Dzen community post (S40) — Copyright of its author, short archival phrases and paraphrase (adapted)
+- RGADA inventory and Rodnaya Vyatka editorial headings (S41–S42) — Paraphrase with attribution (adapted)
+- P. Alekseev’s and V. Dal’s dictionaries (S43–S44) — Public-domain reference works, paraphrase (adapted)
+- RGADA f. 137 inventory, VGD community transcription, Sovetsk Local History Museum and the Kotelnich cadastre passage (S45–S48) — Paraphrase with attribution (adapted)
 - RGADA inventories, A. G. Ushenin’s transcription and the Kostroma regional assessment (S35–S38) — Paraphrase with attribution (adapted)
 - Wikipedia, «Кадыйский уезд» (S39) — CC BY-SA 4.0; paraphrase (adapted)
 - Kinprove original procedural synthesis drawing on forum threads cited as S1-S25 — FSL-1.1-MIT (kinprove-original)

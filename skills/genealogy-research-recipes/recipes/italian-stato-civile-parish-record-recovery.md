@@ -57,6 +57,8 @@ Gather these before searching:
 - the parish and diocese, if any record names them
 - any register, act number, Antenati image or FamilySearch image group already seen
 
+If you know only the province, use the name-index search in step 2 to identify a candidate comune before choosing a register.
+
 ## 1. Date the civil record by the state that ruled the place
 
 Fix who registered the event before you choose a series. Use the event year and the place's ruler in that year, not today's region.
@@ -100,6 +102,12 @@ Fix who registered the event before you choose a series. Use the event year and 
 - **Do not use an Antenati image as a certificate.** Antenati says the documents found on the portal have no legal value and cannot be used for legal or administrative purposes, in particular citizenship requests [S24 @2026-11-13]. For a certificate, ask the comune's Ufficio dello Stato Civile (step 6).
 - **Cite each layer separately:** the State Archive, the series, the comune, the register and year, the act number, and the Antenati image. Keep the act number even when the image number changes.
 
+### Find the comune from a name index
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A civil-index name query sends the person's name and any dates, places or relatives entered to Portale Antenati or FamilySearch. Clear the privacy gate in `SKILL.md` before submitting data about anyone who may be living.
+
+**Search by name to identify the comune.** When only the province is known, start with civil-registration indexes, according to the Prignano author's advice [S53† @2026-12-12]. On Antenati, leave the place field blank in *Cerca per nome* because a province name can restrict results to a comune of the same name [S75 @2026-12-12]. On FamilySearch, use **Find a Collection** under **Search > Records** to choose an indexed Italian civil-registration collection covering the province, then search it by name [S76 @2026-12-12], [S77 @2026-12-12]. Use the hit's comune and locator to open the register image where available [S75 @2026-12-12], [S76 @2026-12-12].
+
 ### Recover a birth act
 
 **Separate the birth from its declaration.** Take the birth date from the sentence that says when the child was born and record the declaration date separately. For an act under the 1865 Civil Code, inspect the margin for a waiver of presenting the newborn. Record any stated reason and leave the method of verification open when the act is silent. [S43], [S42]
@@ -108,7 +116,13 @@ Fix who registered the event before you choose a series. Use the event year and 
 
 The author reports that a surviving marriage annotation on a water-damaged Gonzaga birth act led to a certified extract made before the damage [S38†].
 
+**Switch to an earlier copy when the scan has no surviving strokes to enhance.** Leave the gap in the scan’s transcription and look for a photograph or microfilm made before the damage. Cite the copy that supplies the reading. [S71]
+
 **Check the parents’ comune of residence for a transcription.** If the birth was registered in a different comune, look in both registers and cite the birth entry and its transcription separately. Under the 1865 Civil Code, the office receiving the original declaration sent an authentic copy to the comune of domicile or residence. Under R.D. 1238/1939, look in Parte II, Serie A for the transcription of a birth that occurred and was registered during a temporary stay in another comune. [S43], [S32]
+
+### Find wartime birth and death transcriptions
+
+For a Second World War birth or death recorded in the operations zone by an officer designated under Italy’s Law of War, start with the municipal transcription, according to the community guide [S78†]. Article 11 of R.D. 1238/1939 covered births to women accompanying the armed forces and deaths of service members, people accompanying the forces, and prisoners of war [S32], [S79]. For a birth, search **Parte II, Serie B** (Article 66) in the comune of the father’s domicile, or of the mother’s if the father was unknown. For a death, search **Parte II, Serie C** (Article 137) in the comune of the deceased’s last domicile. Under Articles 51–52, check Rome if the relevant domicile in the Kingdom was absent or unknown. [S32], [S79]
 
 ## 3. Read the marriage's supporting file before chasing the previous generation
 
@@ -124,6 +138,8 @@ When an Italian record places fu before a parent’s name, read that parent as d
 
 **Read the part and series in the register for that year.** For years before 1940, use the printed title page to establish what its parts and series cover. Browse all of Parte II for a First World War proxy marriage when the index does not identify the series. Under R.D. 1238/1939, effective 1 January 1940, look in Parte II, Serie A for a religious marriage first transcribed in the celebrating comune and Serie B for its further transcription from another comune. Read the act in Serie C before classifying it because that series includes civil proxy celebrations and other acts, including marriages celebrated abroad. For a religious wedding, establish who appeared from the ceremony act. [S32], [S33], [S40], [S34]
 
+**Date an out-of-town civil marriage from the copied act.** Take the ceremony’s date and comune from the act copied into the receiving register [S69], [S70]. Record the transcription’s date, comune and act number separately. For a late-December wedding, check the following year’s volume in the receiving comune [S70].
+
 **Follow a religious transcription back to the ceremony.** Record the parish act and the civil transcription with their own dates and numbers. For a late-December celebration, include the next year’s civil volume. Where the required publications and dispensation are both absent under Law 847/1929, check for the Article 12 impediment review and a ten-day Article 13 notice of the celebration before civil transcription. Keep this notice out of the pre-wedding banns chronology. [S35], [S32]
 
 **Privacy gate:** <!-- privacy-gate: request --> A request for the second signed parish original sends the spouses’ names and marriage locator to the celebrating comune. Check access and clear the privacy gate in `SKILL.md` for anyone named who may be living before sending the request.
@@ -136,7 +152,13 @@ The author reports that in the Asiago case the registrar posted a notice after t
 
 **Search the civil pubblicazioni even when the wedding act is missing.** Record the request and posting dates separately, and keep parish banns separate from municipal postings. Use the marriage act or banns file to trace each place of publication, including a destination abroad named in a forwarding request. Distinguish the request from a certificate that posting took place. Check for a dispensation or opposition. Under R.D. 1238/1939, the banns papers moved to the marriage annexes once the marriage was celebrated. Use the celebration act to establish whether the wedding took place. [S32], [S35], [S34]
 
+**Use each comune’s own posting dates to find its banns entry.** For a marriage under the 1865 Civil Code, read the marriage act’s publication clause for the dates and any named comuni. If the act gives dates without naming all the comuni, identify the places from the banns request or the posting certificates in the marriage annexes. [S74], [S69]
+
+**Read the banns request for family details.** Under the 1865 Civil Code, use the civil banns to recover the prospective spouses’ recorded names, residences, occupations and parents even when there is no celebration act. Check whether a parent appeared in person to give consent or gave it in a separate act. Record the certificates the request says were presented. [S74], [S69]
+
 **Follow the record of consent to the parent’s act.** If the banns or marriage papers name a parent giving assent, record the name and relationship. Use a death certificate cited for the other parent to locate that parent’s death entry. [S32], [S37], [S42]
+
+**Attribute the oath of no impediment to the witnesses.** Under R.D. 2602/1865, read their oath as confirmation of the applicant’s declaration. If an earlier marriage is in question, find its civil act and check whether it remained in force on the date of the new banns request. Look in the banns papers for the earlier spouse’s death extract or a judgment annulling the marriage. [S69], [S74]
 
 The author reports a surviving Asti banns act for a proposed wedding that the registrar stopped after learning of a prior marriage [S39†].
 
@@ -150,9 +172,15 @@ The author reports a surviving Asti banns act for a proposed wedding that the re
 
 ### Use the attachments to recover earlier records
 
-**Match the separately bound attachments to the act.** Use the year and act number to find the cover, then confirm the spouses and compare the papers with the cover list or count when present. When the birth predates local civil registration, look for a parish baptismal certificate in the processetti. For each parish or civil extract, record its issuance date separately from the events it records. Use the issuing comune or parish and the cited register, year, part, folio or act number to find the entry it copies. [S37], [S32]
+**Match the separately bound attachments to the act.** Use the year and act number to find the cover, then confirm the spouses and compare the papers with the cover list or count when present. Look for each spouse’s birth extract even if you opened the packet to trace one spouse [S37], [S69]. When the birth predates local civil registration, look for a parish baptismal certificate in the processetti. For each parish or civil extract, record its issuance date separately from the events it records. Use the issuing comune or parish and the cited register, year, part, folio or act number to find the entry it copies. [S37], [S32]
 
 The author reports that an 1841 Piscopio marriage packet preserved a parish extract of a baptism from 1796, before local civil registration [S52†].
+
+**Use the civil marriage promise to test a disputed death age or father’s name.** For a marriage under the 1819 Code of the Two Sicilies, take the spouse’s age at the promise and the father’s name from the *atto di solenne promessa* [S80]. Following the comparison reported in Suardi’s account [S52†], check both details against the baptismal extract in the *processetti* and the civil death act. If the extract states a birth date, use it to calculate the age on the promise date and on the death date. Keep the calculated ages alongside the recorded ages. Check which birth proof the registrar used and count any detail copied from the extract only once, even if the spouse appeared in person [S80].
+
+**Check the end of the civil death certificate for the requester.** Article 147 of R.D. 2602/1865 required the registrar to name the *richiedente* (requester) at the end of a certificate issued free of charge on grounds of poverty [S73]. Record the requester and the stated reason with the certificate's issue date. Read the underlying death act separately for who reported the death.
+
+The author reports that a Torrita death certificate's *in carta libera per constatata povertà* clause identifies the prospective groom as the requester and gives his poverty as the reason for issuing the certificate on unstamped paper [S72†].
 
 **Search forward from a child’s birth when the parents’ marriage is missing.** Read any later recognition or legitimation annotation and follow it to the marriage entry. If the marriage act names children, use the recognition clause and the birth records in its annexes to find their original birth entries. Put their recorded birth dates and places in sequence to identify other comuni to search. [S32], [S37]
 
@@ -175,7 +203,17 @@ The author reports tracing a family across comuni through children’s birth act
 
 **Search the relevant MyHeritage parish index.** For the Diocese of Trento, use Catholic Church Baptisms (1548–1937) for birth and baptism details and parents [S45 @2026-11-22]. Use Catholic Church Deaths (1567–1911) for death place and date and any parents or spouse recorded [S46 @2026-11-22]. Use the death collection’s own dates when the roundup table gives the baptism range [S44 @2026-11-22].
 
+**Search the Trento Catholic marriage index.** Use MyHeritage’s *Italy, Diocese of Trento, Catholic Church Marriages* to locate the parish marriage entry [S64 @2026-12-11], [S63 @2026-12-11]. After a miss, check the parish and year in the Archivio Diocesano Tridentino’s on-site digital copies of pre-1924 marriage books from parishes in the present archdiocese [S65 @2026-12-11].
+
 **For Calabria, choose the index by event.** In Parish Births and Baptisms (1591–1963), note the baptism place and parents, and godparents where listed [S48 @2026-11-22], [S47 @2026-11-22]. In Parish Deaths and Burials (1593–1969), record death and burial separately and note parents or spouse where listed [S49 @2026-11-22], [S47 @2026-11-22]. For either region, use a hit to locate the parish book. After a miss, check the holder’s catalogue for the parish and year.
+
+### Read Latin names and dates in the act
+
+**Keep the written endings in the transcription.** In a Latin civil or parish act, copy each name as written and retain that form in the name register. For a local tree draft, follow Taddone’s convention by resolving the given name to its nominative form and using an established equivalent in the family’s language. [S66], [S67]
+
+**Compare the worked baptism examples.** Open the slides from Taddone’s RootsTech session page [S68 @2026-12-11] and use PDF pages 23 and 25 [S66 @2026-12-11], [S67 @2026-12-11]. Page 25 renders both *Vincentium* and *Vincentius* as *Vincenzo*. Follow the wording of the act to assign the first to the child and the second to the godfather [S67 @2026-12-11].
+
+**Read the month and birth clause in a Latin baptism.** Expand *7bris* to September [S81], as in the baptism date reported in Suardi’s account [S52†]. When *eodem die nata* (“born on the same day”) refers to the baptism date, enter that date for both events [S82]. Leave the birth date open if the entry dates only the baptism.
 
 ## 5. Search conscription lists and service rolls as two series
 

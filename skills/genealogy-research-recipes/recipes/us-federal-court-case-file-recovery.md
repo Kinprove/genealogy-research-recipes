@@ -10,7 +10,7 @@ guardrails: [{"id": "US-FEDERAL-COURT-CASE-FILE-RECOVERY-01", "text": "Decide wh
 handoff: ["court-case-file-recovery", "criminal-court-prison-record-recovery"]
 checked: "2026-11-07"
 checked_basis: "read 2026-11-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "United States", "group": "Land, courts, law and government", "order": 3280}
 ---
 
@@ -53,6 +53,15 @@ Check whether a federal bankruptcy act covered the filing date. Federal acts ope
 
 Transcribe the court name, parties, date, city and action from the newspaper notice. Where the notice names just a city, compare its parties and date with the court docket or case caption. Allen traced a Pittsburgh appearance to a federal suit in the Western District of Pennsylvania [S3].
 
+When an arrest report names the city where the federal court was sitting, match that city and
+the year to the court's historical meeting places. Record the arrest site separately [S59], [S60].
+Compare the defendant's name and reported charge with docket entries around the arrest date
+[S59], [S61].
+
+After a fatal incident, look for a separate civil damages suit even if the criminal search finds
+no charges [S43], [S44]. When a newspaper points to a federal suit, use the court and period to
+choose the civil series. In older finding aids, check for a series labelled *Law Records* [S45].
+
 ## Pick the court for the date and follow an appeal elsewhere
 
 The federal courts had four levels [S2]:
@@ -69,7 +78,36 @@ The federal courts had four levels [S2]:
   circuit courts.
 - **The Supreme Court** was established in 1789.
 
-- **A lead that names a judge but no court:** do not give up on the case or turn to state courts. If the judge was a federal judge nominated by the President and confirmed by the Senate, search the name in the Federal Judicial Center's Biographical Directory of Article III Federal Judges, whose entries give the federal court or courts served [S10], [S11], [S13]. Then use the National Archives' Guide to Federal Records to locate that court's records: RG 21 for district and circuit courts, RG 276 for courts of appeals and RG 267 for the Supreme Court [S12]. The directory lists only judges of the Article III courts and some former federal courts, and lists service on a territorial court only for a judge it already includes [S11]. So a miss does not show that the judge was not federal: a judge who sat only on a territorial court is not listed.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A judge or commissioner lookup sends the
+officer's name and any entered title, place or year to the Federal Judicial Center, a web search
+engine or a digitized-book service. Answer the privacy gate in `SKILL.md` before submitting a
+query about anyone who may be living. Use only the officer's name and case-era details of
+official service.
+
+**Federal judge named without a court.** Search the Federal Judicial Center's Biographical
+Directory of Article III Federal Judges by name or surname [S10 @2026-12-12], [S13 @2026-12-12].
+Match each candidate's listed court and dates of service to the case's place and date. Keep the
+court provisional if several entries fit [S11 @2026-12-12].
+
+**Read a directory miss within its coverage.** The directory includes recess appointees to
+its covered courts even without Senate confirmation. It may show territorial or magistrate
+service for judges already included through an appointment to a covered court [S11 @2026-12-12].
+Keep the federal lead open after a miss for a territorial judge, U.S. magistrate judge or U.S.
+commissioner. Service in those offices alone falls outside the directory's coverage
+[S11 @2026-12-12], [S13 @2026-12-12], [S47 @2026-12-12].
+
+**U.S. magistrate or commissioner named without a court.** Search the web or digitized books
+for the officer's name and title with the case place and year [S13]. Look for the earlier title
+*U.S. magistrate* in records from before the 1990 title change. Use a district court history with
+dates and duty stations to identify the magistrate's court at the time [S48]. For a commissioner,
+check a clerk's appointment register or the court minutes for appointment orders [S49], [S52].
+Check circuit court records before the 1896 transfer of appointment authority and district court
+records after it. For an appointment in 1896, check both [S47].
+
+Check the edition's scope before interpreting a commissioner miss in the *Official Register of
+the United States* [S51]. An 1896 House debate records commissioners listed in the Register [S50].
+Use the court-history route for magistrates. The Register ended in 1959 [S51], before Congress
+created the federal magistrate office in 1968 [S47].
 
 For a matter before 1912, search both district and circuit court records unless the lead names
 the court. An appeal does not stay with the trial file. Route it by the court that heard the
@@ -81,6 +119,9 @@ another state. Look up the appellate circuit that covered the trial district on 
 before you name a custodian.
 
 ## Map the court to its record group and custodian
+
+After identifying the court, use the National Archives' Guide to Federal Records to locate its
+record group [S12 @2026-12-12].
 
 Use this crosswalk [S2]:
 
@@ -174,6 +215,28 @@ that applies and mark it retrieved, requested, not found or not yet searched [S2
 - **Loose case file**: the largest body of papers, sometimes tied in a bundle.
 
 Keep a distinct locator for each series. Record the dates on the first and last surviving papers as well as the date of filing. Allen describes a loose federal suit file that began in the 1870s and continued into 1881 [S3].
+
+**Find the reported federal opinion.** Match a reporter abbreviation to its series with the
+Law Library of Congress’s *Federal Court Decisions* guide. Use *United States Reports* for
+`U.S.`, the *Federal Reporter* for `F.`, `F.2d` or `F.3d`, and the *Federal Supplement* for
+`F. Supp.` and its later series [S56]. Copy the deciding court, decision date and any docket
+number from the opinion for the filings search.
+
+**Find the filings separately.** Use the webinar lead from the available excerpt
+[S53† @2026-12-12]. Open *U.S. Case Law Research* from the Law Library of Congress’s
+*Past Presentations* [S54 @2026-12-12], [S55 @2026-12-12]. Use the library’s *Dockets and Court
+Filings* guide to choose the separate records-and-briefs guide for the U.S. Supreme Court or
+the federal courts of appeals [S57 @2026-12-12]. For a circuit appeal, check that circuit’s
+coverage before marking a brief missing [S58 @2026-12-12].
+
+For a civil suit reported in a newspaper, record the issue date with the clipping [S43]. Date the
+start of the case from the filing notation on the opening complaint or declaration, or from the
+docket entry that records its filing [S45], [S46].
+
+In a civil file, record the damages demanded in the complaint and any settlement offer as
+separate entries [S43], [S46]. Use the papers to mark each offer accepted, rejected or unresolved.
+If the case went to trial, use the entered judgment to record who prevailed and any relief
+awarded, including when a judge heard the case without a jury [S45], [S46].
 
 For the Amistad captives, go past the published decision to the depositions and testimony [S28]. Look in the 12 February 1841 certiorari return in Supreme Court case file no. 2161, *United States v. The Amistad* (RG 267, microfilm M2012), and check microfilm M1753 for the related Connecticut district and circuit court papers (RG 21) [S29].
 

@@ -10,7 +10,7 @@ guardrails: [{"id": "POLISH-INDEX-ORIGINAL-RECORD-RECOVERY-01", "text": "A regis
 handoff: ["galicia-bukovina-habsburg-record-routing"]
 checked: "2026-10-07"
 checked_basis: "checked 2026-10-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Central and Eastern Europe", "group": "Poland", "order": 710}
 ---
 
@@ -72,6 +72,24 @@ parish-wide range. [O27 @2026-11-22], [O28 @2026-11-22] Rerun the search for new
 If the earlier search stopped at the home parish, include nearby parishes with newly indexed
 coverage for the event. [S2 @2026-11-22]
 
+For Jewish vital events, follow the Geneteka lead from the available excerpt of Lustig's talk.
+[S11 @2026-12-12] In the indexed holdings, look for the locality's **(mojż.)** series and check
+its years separately for births, marriages and deaths. Include years before 1874 in this check.
+Geneteka lists Jewish marriages in Mława from 1828. [O28 @2026-12-12]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Geneteka receives the newspaper subject's
+given name or surname and the parish and year filters. Apply the privacy gate in `SKILL.md`
+before submitting either query.
+
+When a historical newspaper's fatality report and a plausible parish death act give different
+surnames, use Paczkowski's parish-index comparison [S10 @2026-12-12]. Search Geneteka for the
+printed surname with **Wyszukiwanie dokładne** (exact search) in the relevant parish. Check the
+fields where the spelling appears across the birth, marriage and death tabs. [O44 @2026-12-12] Then search
+the same parish in **Zgony** by the reported given name and event-year range, leaving the surname
+blank. [O44 @2026-12-12], [O45 @2026-12-12] Compare each candidate act's given name, locality and
+death date with the report. Limit a surname miss to the indexed records searched and keep a lone
+matching act provisional while the conflict is unresolved.
+
 Leave a death or remarriage inferred from a birth-index gap unresolved. In a Trzęsówka case,
 newly indexed births from Ostrowy Baranowskie named the same couple after the father's presumed
 death, prompting the researcher to drop the inferred death and remarriage. [S1]
@@ -88,6 +106,19 @@ Geneszukacz checks a surname only across Geneteka and three other Polskie Towarz
 Genealogiczne lists (1918–1920 soldier lists and the 1926 Polish declaration for the United
 States); it does not search the regional projects. Log each project searched and its coverage for
 the parish before you record NIL. [O5], [O6], [O7], [O8], [O9], [O10], [O11], [O12], [O13]
+
+Follow the Poznań Project coverage lead from the available excerpt of Lustig's talk.
+[S11 @2026-12-12] Open **Contents** and select the district. For localities outside the former
+Posen province, check **Eastern Greater Poland** and **Bordering areas**. [O46 @2026-12-12]
+Read **Years covered** on the row for the relevant parish or civil registry office and register type.
+[O47 @2026-12-12] Use the project for Catholic, Lutheran and civil marriages. Route births
+and deaths to a separate index or register. [O29 @2026-12-12]
+
+Start with a Poznań Project marriage when looking for the spouses' parents, applying Lustig's
+point about marriage entries from the available excerpt. [S11 @2026-12-12] Record the parents
+named for each spouse, including a mother's maiden surname where shown. Parent fields can be
+blank when the information is absent or unreadable. Check the original act for each parent
+before extending either line. [O48 @2026-12-12]
 
 In BaSIA's [alphabetical coverage list](https://www.basia.famula.pl/content-all.php?lang=pl),
 find the parish or civil registry office that served the village and check the event type and
@@ -154,6 +185,22 @@ fields. Its descriptions can identify locality, confession, years, record type a
 the supplied reference code into the archival fonds, then open **List of files**. The official
 instructions say that the file list shows available units and scan counts. [O1]
 
+For Bielsko–Żywiec parish books in Cyfrowe Archiwum Archidiecezji Krakowskiej, use
+**Zakres i zawartość** (scope and contents) to choose the bound section for the event type,
+village and year, following the catalogue-reading advice from the available excerpt of the talk
+[S9 @2026-12-12]. Note the folio range and any exceptional entries, such as a crossed-out
+entry or a section for people from outside the parish. [O37 @2026-12-12] Read **Daty skrajne**
+(inclusive dates) as the earliest and latest entries described for the unit. Choose the book
+by the section's own dates. In one Żywiec volume dated 1801–1838, the baptism section ends
+in 1819. [O38 @2026-12-12]
+
+When a Żywiec description gives both **Sygnatura** (the project shelfmark) and
+**Dawne sygnatury** (earlier shelfmarks), keep them together so an older reference can lead
+to the same volume. [O38 @2026-12-12] If the leaf numbers skip or restart, check the images
+for the original numbers and any foliation supplied by the project, following the distinction
+from the available excerpt of the talk [S9 @2026-12-12]. Record the numbering used alongside
+the image locator.
+
 For a map, photograph or technical drawing named in an archival lead, use Szukaj w Archiwach's
 main search and select **Mapy**, **Fotografie** or **Projekty techniczne** under the document-type
 filters. [P21 @2026-11-20], [O23 @2026-11-20] If the vital-record search or scan viewer stalls,
@@ -181,6 +228,15 @@ Open the unit that contains the required year and event type. Check its register
 identification pages and actual content before searching for the act. Use a photographed index
 where available, or define a bounded page range to browse. Record the act/page reference and
 the image locator separately.
+
+In early Bielsko–Żywiec parish books, follow **Zakres i zawartość** to the leaves with
+parish accounts, funeral expenses and local notices. [O39 @2026-12-12] [O40 @2026-12-12]
+If the cover carries a later label, select the leaves from the scope note and confirm their
+headings in the images. Record the supplementary material by its own document type.
+
+For the St. Catherine marriage register in Czechowice-Dziedzice, `PKCD 9`, treat the
+missal leaf as reused binding material. Take the register's dates and entries from its
+own leaves. [O41]
 
 For a hard-to-read Szukaj w Archiwach scan, try changing `_mid` to `_max` at the end of its
 `photos.szukajwarchiwach.gov.pl` image address. On one scan tested on 2026-12-06, `_mid`
@@ -247,10 +303,23 @@ indexed years for the village, keep the parentage provisional. Log the missing i
 and check the register listings for the target village and year. Leave the survival of the later
 books open until you have evidence about the books themselves. [S5]
 
+If Szukaj w Archiwach itself fails to open, log `access blocked` with the date, country of
+connection and any error shown. Check dated Polish State Archives service notices for an outage
+or restriction covering that attempt. During the interruption covered by CompGen [S12], general
+access resumed in Poland on 25 November 2022 [O49] and abroad on 25 January 2023 [O50]. Leave the
+register uninspected and retry from the same reference when access resumes.
+
 If the central portal does not expose the image, check the holding archive's own digital portal.
 The Eastern European research interview specifically describes regional Polish archival portals
 with digitized material not yet integrated into the central portal. Check the current regional
 catalog rather than assuming that this historical observation applies to every archive. [P3]
+
+After a Geneteka miss for a parish in southern Poland, check regional digital collections by
+parish, confession, event and year, using the regional-library lead from the available excerpt
+of the talk [S9 @2026-12-12]. For Bielsko–Żywiec parish books, open the Kraków Digital Archive's
+**Archiwum Diecezji Bielsko-Żywieckiej** collection and use the scope note in step 2.
+[O42 @2026-12-12] For the Evangelical-Augsburg parish in Cieszyn, open **Metryki** in the
+Silesian Digital Library and select the volume by event and year. [O43 @2026-12-12]
 
 In Szukaj's vital-record results, **no fonds** means that the fonds is currently unavailable on
 that website. It does not mean the archival documents never existed. If the needed unit has no

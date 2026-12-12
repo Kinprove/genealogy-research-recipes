@@ -311,7 +311,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/dnapainter-practical-dna-workflows.md` — Use DNA Painter to map segments, combine phased maps, estimate missing intervals, plan tests and check shared-cM ranges.
 - `recipes/myheritage-kit-processing-and-downloads.md` — Identify how MyHeritage processed a kit, distinguish its raw autosomal file from CRAM, and check options for a legacy result.
 - `recipes/banyandna-complex-pedigree-analysis.md` — Test a pedigree with more than one relationship path using BanyanDNA validation and alternative placements with documented autosomal comparisons.
-- `recipes/wikitree-dna-tester-links.md` — Register a DNA test on the actual tester's WikiTree profile and verify its FamilyTreeDNA or GEDmatch link destination.
+- `recipes/wikitree-dna-tester-links.md` — Register a DNA test on the actual tester's WikiTree profile and verify links to FamilyTreeDNA, GEDmatch or mitoYDNA.
 - `recipes/borland-genetics-ancestor-reconstruction.md` — Build and validate a reconstructed autosomal kit from a tested parent, their children and mapped segments assigned to the deceased ancestor’s two parental sides.
 - `recipes/dnagedcom-local-gather-workflow.md` — Stage match and shared-match gathers, check provider coverage and keep a recoverable local database for each authorized kit.
 - `recipes/ftdna-collection-kit-return.md` — Check a stored FamilyTreeDNA kit’s condition, consent forms and identifiers before returning the tester’s sample to the lab.
@@ -649,7 +649,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/dutch-civil-church-record-recovery.md` — Recover Dutch civil acts through ten-year indexes and marriage supplements, and the church registers kept before civil registration.
 - `recipes/filae-historical-record-search.md` — Choose the Filae collection that covers a French event, narrow by relatives and carry the result to the underlying record.
 - `recipes/french-belgian-civil-act-extraction.md` — Extract French or Belgian civil acts field by field, follow marginal notes and copies, and use Paris reconstructions for lost originals.
-- `recipes/french-maritime-registration-and-crew.md` — Use an inscription maritime entry and a French crew roll to test where a nineteenth-century sailor went or stayed ashore.
+- `recipes/french-maritime-registration-and-crew.md` — Use an inscription maritime entry and a French crew roll to test where a sailor went or stayed ashore in the nineteenth or early twentieth century.
 - `recipes/french-succession-and-absence-tables.md` — Use a French registration-office index to distinguish a recorded death from declared absence and retrieve the referenced succession declaration.
 - `recipes/swiss-place-of-origin-record-recovery.md` — Distinguish Swiss communal citizenship from birthplace and residence, then choose the municipal, cantonal or parish record for the question.
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
@@ -699,7 +699,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/spanish-civil-parish-record-routing.md` — Route a Spanish or Andorran vital, padrón, notarial, military or Civil War record to the body that holds it on the event date.
 - `recipes/merida-badajoz-clergy-ordination-records.md` — Find Mérida–Badajoz ordination packets by candidate, box and grade and use baptismal attachments and benefice files to reconstruct the cleric’s family and appointments.
 - `recipes/merida-badajoz-ecclesiastical-fonds.md` — Route a Mérida-Badajoz inquiry to episcopal, cathedral, parish or military-order records and interpret gaps in descriptions and survival.
-- `recipes/merida-badajoz-parish-household-lists.md` — Use ecclesiastical censuses and Easter observance lists to reconstruct Mérida-Badajoz households without turning an age label or omission into a vital event.
+- `recipes/merida-badajoz-parish-household-lists.md` — Use ecclesiastical padrones, censuses and Easter observance lists to reconstruct Mérida-Badajoz households and interpret age labels and absences.
 - `recipes/merida-badajoz-pastoral-visitation-records.md` — Find an ecclesiastical visitor or reconstruct parish conditions from the separate Mérida-Badajoz visitation and parish returns.
 - `recipes/order-of-alcantara-file-recovery.md` — Find Order of Alcántara files for a family, cleric or institution in the former priories of Magacela and Zalamea.
 - `recipes/portuguese-parish-civil-register-recovery.md` — Find a baptism, marriage or death in mainland Portugal, the Azores or Madeira in the parish books or the civil register.
@@ -820,7 +820,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/finnish-historical-passport-recovery.md` — Choose the passport records for a Finnish traveler or crew member by the period issuer, passport type and route.
 - `recipes/finnish-historical-population-table-recovery.md` — Recover Finnish parish or municipal population tables and read the observation date, geography and population categories before comparing figures.
 - `recipes/finnish-parish-residence-and-moves.md` — Distinguish a Finnish parish transfer from physical relocation by comparing moving certificates, communion books, population rolls and dated address directories.
-- `recipes/finnish-royal-marriage-permission-recovery.md` — Follow a Finnish parish marriage clue to the Crown’s decision, its supporting papers and the actual wedding.
+- `recipes/finnish-royal-marriage-permission-recovery.md` — Trace a Finnish marriage permission, its supporting papers and the wedding for Swedish-era cases and Grand Duchy first-cousin marriages.
 - `recipes/finnish-sailors-house-record-recovery.md` — Use Finnish sailors’ house indexes and original house records to distinguish enrollment from service on a vessel and identify voyages.
 - `recipes/helsinki-historical-population-counts.md` — Choose the correct Helsinki census or yearbook denominator before comparing historical districts, residents, subjecthood, birthplace or other population measures.
 - `recipes/helsinki-household-record-recovery.md` — Find a Helsinki or Viapori household across parish books, poll-tax rolls, property records and police address cards, and use dated returns to bound moves.

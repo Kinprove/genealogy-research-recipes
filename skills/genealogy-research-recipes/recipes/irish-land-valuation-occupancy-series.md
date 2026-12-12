@@ -50,7 +50,9 @@ Before comparing tithe and Griffith’s holdings, copy each volume’s acreage u
 
 ## Open every same-name entry as a candidate row
 
-1. Begin with the county’s Griffith’s Valuation surname search. The Ask About Ireland demonstration shows a route from an index result to the individual entry [S1], [S2]. Each entry describes a holding and its valuation. One occupier can appear on several lots [S3].
+Start with the [Griffith’s Valuation surname search](https://griffiths.librariesireland.ie/search/name) at Libraries Ireland and narrow by county [S35 @2026-12-12]. The Ask About Ireland route from the available excerpt [S34 @2026-12-12] now redirects to Libraries Ireland [S36 @2026-12-12].
+
+1. Follow the index result to the individual entry, as in the Ask About Ireland demonstration [S1], [S2]. Each entry describes a holding and its valuation. One occupier can appear on several lots [S3].
 2. Open every hit for the target name, including spelling variants. In the Limerick search for James Scully, the speaker read a house valued at 11 shillings under Thomas Noonan and a house with 15 acres, 3 roods and 29 perches under Thomas O’Grady [S1]. Record those values in separate rows. They are valuations rather than amounts of rent paid.
 3. Make one row per entry. Record these fields separately:
    - townland
@@ -64,6 +66,8 @@ Before comparing tithe and Griffith’s holdings, copy each volume’s acreage u
    Do not identify the family at this stage.
 4. Put family recollections in a separate note. A story about wealth led the Limerick search toward the larger Scully holding [S1]. Retain the smaller holdings and test each candidate against a parish, marriage or migration record that connects the person to the townland.
 5. Copy the occupier and immediate lessor into separate fields. In the same demonstration the speaker read one John Scully as junior and presumed the other was senior [S1]. Mark a qualifier as transcribed only if it appears on the page. A sublease between same-named men supplies a lead to their dealings, not a parent-child relationship.
+
+Use the children’s baptism parish to narrow the Griffith’s search for their father. Compare the earliest documented birth or baptism with the local valuation date [S28]. Check whether each candidate townland lay in the area served by the baptism parish and identify the civil parish under which Griffith’s lists it [S30]. If several same-name occupiers still fit, carry forward their shared locality as a search lead and keep each candidate open [S28].
 
 ## Keep distinguishers literal and allow for several lots
 
@@ -82,6 +86,10 @@ Before comparing tithe and Griffith’s holdings, copy each volume’s acreage u
 3. A cluster that turns up in both series narrows the search area. It does not identify any one occupier. The presenter's explanation that arranged matches kept land together [S2] is context for why clusters recur, not a kinship link between any two rows.
 
 **The National Archives of Ireland's tithe site named in step 2 is offline.** NAI lists the Tithe Applotment Books, 1823–37, among the collections that can still be viewed in its Reading Room while its genealogy microsites are offline [S14 @2026-11-13]. Until the site returns, run step 2 on the other copies that step names, or on the books in the Reading Room.
+
+If the 1766 Religious Census points to a locality, carry the same ancestral surnames into the local Tithe Applotment books and log which townlands recur. If a DNA cluster traces to later emigrants, check the dated tithe entries against the documented ancestors in your notes. Use the overlap to rank places and keep occupier identities open [S28]. Log missing returns and returns that give only totals as gaps in named coverage [S29].
+
+Compare the townlands in pre-emigration tithe entries for an autosomal cluster’s candidate ancestors with places already recorded in your notes for the direct paternal ancestors of Big Y matches [S31], [S32]. Mark places supplied by testers as reported [S33]. Use matching or nearby places to prioritize record searches and keep both the occupier and shared-ancestor identifications open [S31].
 
 ## Follow the same lot through the revision books
 

@@ -53,6 +53,8 @@ According to the presenter, search Pennsylvania under the label *Donation Land* 
 
 According to the presenter, search the Pennsylvania Donation Lands separately [S8† @2026-11-21]. Use the surname index in the Pennsylvania State Archives’ *Donation Land Register* (RG 17, series 17.174) to identify the lot and district, then follow them to the tract and patent listings [S21 @2026-11-21].
 
+When tracing title to a Pennsylvania tract held by a Revolutionary War soldier or a soldier’s widow, check whether the original grant was a military award. Follow any deed recital or patent reference back to the grant [S63 @2026-12-12]. For a Donation Land lead, match the patent and tract description to the application or conveyance in the Pennsylvania State Archives’ *Donation Claimant Papers* (RG 17, series 17.168) [S64 @2026-12-12]. Use those papers to distinguish a patent issued to a widow on the soldier’s entitlement from a later transfer to her [S64 @2026-12-12] [S65 @2026-12-12].
+
 For a Massachusetts Revolutionary War award in the District of Maine, check the Massachusetts resolve of 5 March 1801 [S7 @2026-11-21] [S14 @2026-11-21]. Search FamilySearch’s *Massachusetts, Revolutionary War Bounty Land Applications, 1805–1845* by applicant [S15 @2026-11-21].
 
 According to the presenter, use a statewide Maine search to follow a compiled bounty entry to the underlying record [S32† @2026-11-22]. Find the Maine Land Office’s *Revolutionary War Veterans Land Records*, filmed in 1954 as films 010249–010260 [S33 @2026-11-22]. Search the FamilySearch Catalog by film number without the leading zero and use the format icon on the matching entry to check access to the images [S34 @2026-11-22].
@@ -85,6 +87,12 @@ For an Ohio tract based on a Virginia award, trace the warrant in the Virginia M
 
 According to the presenter, use Clifford Neil Smith’s *Federal Land Series*, volume 4, parts 1 and 2, for the Ohio Virginia Military District [S25† @2026-11-22]. Record the federal patent and its underlying Virginia warrant separately. Use Smith to recover the survey number and warrant number when the patent search stalls [S26 @2026-11-22].
 
+For a Virginia Military District tract in Clermont or Hamilton County, Ohio, use the numerical survey index in Alma A. Smith’s *The Virginia Military Surveys of Clermont and Hamilton Counties, Ohio, 1787–1849* [S59] [S60]. Carry the number into the survey book to identify the tract and read the named crew [S26].
+
+In Ohio Virginia Military District survey entries, read D.S. as deputy surveyor, C.C. as chain carrier and M. as marker where the abbreviations label the crew [S59] [S61] [S62]. Record each person under the stated role. Require separate evidence of entitlement before crediting a crew member with a bounty award.
+
+When a family account calls an Ohio Virginia Military District tract a bounty grant, compare the survey number and land description with the estate’s purchase record and any later deed from an heir [S59] [S26] [S62]. Use the warrant to identify whose service earned the bounty. Record the estate’s purchase and distribution as separate transactions.
+
 According to the presenter, identify the unit before choosing Virginia’s award provisions [S8†]. For general Virginia state or Continental service, start with the 1779 Virginia act [S22]. For George Rogers Clark’s Illinois Regiment, check Virginia’s 1781 resolution and 1783 act, then trace the allotment in the plat of Clark’s Grant in present-day Indiana [S23].
 
 According to the presenter, check both the Virginia and Illinois Regiment coverage when using Bockstruck for a Virginia lead [S27†]. For Clark’s Illinois Regiment, check the separately listed Virginia-Indiana coverage as well as Virginia and follow the lead to the original allotment [S28] [S23].
@@ -106,6 +114,10 @@ According to the presenter, look for court papers and wills in the application a
 According to the presenter, extend a Virginia scrip search beyond the Ohio military district [S45†]. Follow the scrip holder or assignee into federal land that was open to private entry under the 1852 act [S24].
 
 ## Trace a French and Indian War warrant
+
+If the Kentucky Land Office’s Virginia and Old Kentucky Patent Series yields no French and Indian War grant, leave service unresolved [S56 @2026-12-11] [S57 @2026-12-11]. Check the Land Office’s *Unfinished Patents* and *Unused Warrants* searches, then follow the warrant and proof of service below. A warrant listed as unused can have a patent that the Land Office has yet to link [S57 @2026-12-11].
+
+Check where the claimant could take up the bounty. The 1763 proclamation authorized military grants and restricted governors from granting land in reserved areas [S55] [S48]. For a claim under the proclamation governed by Virginia’s 1779 land law, check section III for a prior warrant from Virginia’s colonial governor, residence in Virginia at the time of service, or service in a unit raised there [S58].
 
 According to the presenter, compare a French and Indian War bounty to the rank schedule in the proclamation of 7 October 1763 [S47†]. For qualifying claimants, the schedule specifies 50 acres for a private, 200 for a noncommissioned officer, 2,000 for a subaltern or staff officer, 3,000 for a captain and 5,000 for a field officer. Verify the authority before treating acreage as a rank clue [S48].
 

@@ -10,7 +10,7 @@ guardrails: [{"id": "GALICIA-BUKOVINA-HABSBURG-RECORD-ROUTING-01", "text": "**St
 handoff: ["austrian-confessional-register-routing", "bessarabia-moldova-record-routing", "corpus-seeded-name-search", "evidence-proof-judgment", "familysearch-practical-record-workflows", "historic-hungary-record-routing", "historical-map-record-recovery", "historical-place-name-resolution", "jewishgen-search-family-reconstruction", "polish-index-original-record-recovery", "russian-military-repression-record-episodes", "soviet-personal-file-recovery"]
 checked: "2026-11-02"
 checked_basis: "checked on 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": ["contact"]}
 router: {"section": "Central and Eastern Europe", "group": "Central and Eastern Europe by period state", "order": 676}
 ---
 
@@ -75,6 +75,8 @@ Transcarpathia is not covered. Link out for the shared steps:
 
 - **Look up the Galician town for 1900.** Open Gesher Galicia's [Galician Town Locator](https://www.geshergalicia.org/galician-town-locator/) and find the town in the table. Record the administrative district and the judicial district separately, along with the listed Jewish center and the Roman Catholic and Greek Catholic parish locations [S53 @2026-11-20], [S54 @2026-11-20]. For an event in another year, confirm the districts and the parish or Jewish center for that date before choosing books.
 
+- **Verify a cited Austrian act in its gazette.** When a parliamentary file cites an act affecting Galicia, use the Austrian National Library's [ALEX entry point](https://www.onb.ac.at/digitale-angebote) [S66 @2026-12-12]. For 1849–1918 use the *Reichsgesetzblatt* for imperial legislation and check the crownland gazette listings for provincial measures [S67 @2026-12-12]. Match the year and act number to the published text before applying it to the event.
+
 ## 2. Choose the books by confession
 
 - **Start an ethnic Ukrainian villager in Galicia in Greek Catholic books, not Orthodox ones.** The Habsburg authorities had the Roman Catholic and Greek Catholic clergy keep the vital records [S9]. For Lemko families the default holds until 1926 [S10]. In 1921 the five powiats of Kraków voivodeship where Lemkos lived counted 51,044 Greek Catholics and 142 Orthodox [S10].
@@ -85,13 +87,25 @@ Transcarpathia is not covered. Link out for the shared steps:
 - **Expect uneven Jewish books before 1877.** JRI-Poland's overview says the 1784 system did not work for Jewish records in most places, some communities complied in the 1850s, and Jewish record-keeping had no formal regulations or consistency until 1877. For 1784–1788 its table assigns responsibility to the Catholic Church but reports no Jewish entries found in Catholic books [S42]. Record the parish and years actually checked before treating that gap as local evidence. Until the law of 10 July 1868, Catholic parish priests supervised the Jewish books, which the communities kept from 1789 [S41], [S13].
 - **Do not take 1784 as every parish's first year.** At St. Nicholas in Kam’yanka-Strumylova, the Church Slavonic register described by a researcher begins in 1764 [S9], twenty years before Joseph II’s 1784 mandate [S13]. Take the first year from the parish's own inventory.
 
+- **Keep religion and language separate in the Austrian censuses of 1880–1910.** Transcribe religion and *Umgangssprache* (language of daily use) as separate fields and leave nationality unassigned from the census. Yiddish was unavailable as a census language choice, so a recorded Polish, German or Ruthenian answer for a Jewish resident leaves the person's use of Yiddish open [S68].
+
+- **Keep each person's rite, ancestry and declared nationality separate.** Record the rite from the parish entry and attribute any recorded national identification to the person who made it. Leave ancestry and nationality open when all you have is the rite. A Greek Catholic of Ruthenian ancestry could identify as Polish [S69]. Apply the rule to each family member.
+
+- **Add Evangelical books when a Galician branch has an Evangelical lead.** Earlier Roman Catholic entries for the same family leave this search open. Match the congregation and year in TsDIAL's Lviv Evangelical community fond 427 [S70 @2026-12-12]. Check item descriptions in the consistory holdings as well. The catalogue places an Evangelical register for the Szczerzec (Щирець) congregation in Roman Catholic fond 618, opys 2 [S71 @2026-12-12].
+
 ## 3. Read the register language, then build name lanes
 
 - **Read the book's language before its names.** Galician books were kept in Latin, Polish or Cyrillic, varying by parish and period, and a Latin book can mix in Polish, Ukrainian or Church Slavonic [S9], [S14]. Greek Catholic books moved from Church Slavonic to Latin to Ukrainian, with mixed-language stretches at each change [S9]. Cyrillic can therefore be early as well as late.
 - **Expect Polish spelling or a Latin equivalent.** A Latin book wrote names in Polish orthography [S9]: Wasyl for Василь, Iwan for Іван, and -czuk for the surname ending -чук. A given name can also appear in its Latin form, such as Gregorius for Григорій [S9] or Basilius for Василь [S15].
 - **Search the lanes, not only the Cyrillic form.** Generate Polish-orthography lanes (w for в, cz for ч, sz for ш, y for и) and a Latin given-name lane, and log each lane's results separately. A lane is a query, not an identity. For Latin case endings and lane logging, use the name-search recipe.
 
+- **Test a proposed residence-based origin for a Galician Jewish surname.** Follow Lustig's advice from the available excerpt and compare the earliest recorded forms with the place where the first bearer lived [S85]. The 1787 patent ordered Jews to drop existing place-based bynames that referred to where they had lived permanently or temporarily [S86]. Some such place names were registered in Galicia anyway [S87]. Keep the derivation open until a record connects the name to that place.
+
+- **Keep the candidate when the expected German given name is absent.** The 1787 patent required German given names in Jewish vital entries from 1 January 1788 [S86]. Give the recorded name its own search lane, following Lustig's caution from the available excerpt [S85]. Later Galician sources can give a traditional Jewish name in a birth entry and a different given name in other records for the same person [S88]. Compare relatives, locality and dates across the entries before ruling out the match.
+
 ## 4. Find who holds the books
+
+- **Check Archium for scans of a TsDIAL Roman Catholic book.** Match the parish, event type and year in [fond 618, opys 2](https://archium.tsdial.archives.gov.ua/inventories/1446/) [S83 @2026-12-12]. Open **Перегляд** (View) on the file page when it appears and inspect the register images [S77 @2026-12-12]. Keep a catalogue-only hit separate from an inspected register before planning an archive visit.
 
 **Privacy gate:** <!-- privacy-gate: request --> A request to the Warsaw civil registry office (USC) for a book under 100 years old can name people who are still living; answer the privacy gate in `SKILL.md` before you send it.
 
@@ -114,6 +128,12 @@ Transcarpathia is not covered. Link out for the shared steps:
 - **Check survival before an exhaustive search for a Jewish town.** Open Gesher Galicia's record inventories (geshergalicia.org/inventory/, including its inventory of AGAD Fond 300) [S17], [S39]. Then search the Routes to Roots Foundation Archive Database (rtrfoundation.org/search.php), which lists by town the surviving Jewish and civil records of Eastern European archives, with years and holding archive; use its "Begins With" town search so district-level records also appear [S40].
 - **A book on no list is "not located", not lost.** Record each archive and catalogue you checked.
 
+- **Follow the inventories with a search of *The Galitzianer*.** With member access, open the searchable back issues in the Gesher Galicia Members Portal from the [journal page](https://www.geshergalicia.org/the-galitzianer/) [S92 @2026-12-12]. Look for articles about the locality, as Lustig suggests from the available excerpt [S89 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: contact --> A JRI-Poland inquiry can disclose the researcher's contact details and a record subject's name or vital-event details to the town volunteer. Answer the privacy gate in `SKILL.md` before sending.
+
+- **Ask the JRI-Poland town volunteer about missing Jewish records.** If the town's source inventory leaves the target years unresolved, use **Contact Town Volunteer** on its Town Explorer card [S90 @2026-12-12], [S91 @2026-12-12]. Following Lustig's suggestion from the available excerpt, ask which records are known to survive [S89 @2026-12-12]. Give the locality, record type and years.
+
 - **Find Moldavian civil registers in today's Suceava County.** Browse the alphabetical commune headings in [Genealogica's Suceava list](https://genealogica.ro/blog/articol/registre-istorice-de-stare-civila-judetul-suceava) and check the years on the historical locality's own row [S63 @2026-11-23]. Follow its modern locality link to **Externe**, match the historical locality, year and event type, and open the eANR catalogue link for the volume. Record the archive call number (*Cotă arhivistică*) and check the archive entry for images [S64 @2026-11-23]. The shared Suceava page lists a Burdujeni Sat volume for 1869 (`SV-F-00012-1-040-009`), a year missing from that locality's row in the commune list, alongside a separate Burdujeni Târg volume for 1869 (`SV-F-00012-1-039-005`) [S63 @2026-11-23], [S64 @2026-11-23], [S59 @2026-11-23]. If the list skips the locality or year, check the archive catalogue and fond 12 inventory. For Habsburg parish books, choose the register by locality and confession.
 
 - **Use the Suceava inventory for a Southern Bukovina Orthodox register.** Check the locality in [Descoperă Arhivele Naționale](https://descopera.arhivelenationale.ro/) for a scan [S58 @2026-11-22], [S60 @2026-11-22]. If no scan is available, open the Suceava County Branch's *Colecția de stare civilă*, *Exemplarul I*, fond 12, inventory 513. Match the locality, Orthodox parish, event type and year. Record the inventory number, unit number and date span from the matching row [S59 @2026-11-22]. Consult the volume by its locator at a scheduled reading-room visit [S61 @2026-11-22]. Log the register as *not searched* until you can inspect it.
@@ -125,6 +145,16 @@ Transcarpathia is not covered. Link out for the shared steps:
 - **Search a Southern Bukovina Jewish event in JewishGen's Bucovina Vital Records index before the Suceava books.** The index covers the Jewish civil registers of Kimpolung (Câmpulung Moldovenesc), Gurahumora (Gura Humorului), Radautz (Rădăuți), Solka (Solca) and Suczawa (Suceava), with registrations from many neighbouring villages; the originals are at the Suceava County Branch [S52 @2026-11-16]. On 2026-11-16 it listed births of 1843–1909, marriages and divorces of 1834–1909 and deaths of 1855–1910, but each town covers only part of that span, and Kimpolung has no marriages [S52 @2026-11-16]. Check the town's years before you search; for a year the index does not cover, record the books as *not searched*, not as *searched without a match*. A birth entry can name grandparents, the mother's maiden surname, the declarant and witnesses, and every entry gives its register, page and record number and an archive reference [S52 @2026-11-16]. Record these in the Suceava holdings row as the locator of the original.
 
 - **Do not stop at MyHeritage's birth collection.** MyHeritage's "Bucovina, Jewish Birth Records" collection, announced in April 2022, was provided by JewishGen, and its description says a birth entry may also give grandparents' names, witnesses and a date of death [S51]. Treat it as JewishGen's birth data, and search the JewishGen index itself for marriages, divorces and deaths.
+
+### Galician administrative records in Vienna
+
+- **Choose the guide by the authority that handled the case.** Use Jerzy Gaul's *Polonika w Austriackim Archiwum Państwowym* (1772–1918) for the Austrian State Archives and his separate *Polonika w Archiwum Parlamentu w Wiedniu* for business of the Reichsrat's House of Deputies [S72], [S73]. For a local question raised by a deputy, follow the parliamentary inquiry in the parliamentary material and look for the implementing office's files through the state-archive guide.
+
+- **Trace parish establishment through the administrative files.** For a Galician parish or chapel proposal, browse *Pfarren in Galizien* under *Unterricht und Kultus* in Vienna's Allgemeines Verwaltungsarchiv [S82 @2026-12-12]. Match the historical locality and rite within the locality bundle. Look there for the establishment proposal, clergy appointments and financing [S73 @2026-12-12], [S74 @2026-12-12]. From the available excerpt, the presenter suggests pairing regional and Viennese parish files [S65 @2026-12-12]. For a place under the Kraków governor's commission, check TsDIAL fond 157 for the regional file, including reports on parish property and finances [S75 @2026-12-12].
+
+- **Use the cemetery files for a disputed Galician reburial.** For a Habsburg-era dispute about exhumation or burial outside the parish cemetery, check cemetery business in *Neuer Kultus* at the Allgemeines Verwaltungsarchiv. Match the locality, confession and year [S74 @2026-12-12]. Use any decision to establish what the authorities permitted and look for the burial itself in the local record.
+
+- **Compare Vienna's wartime press dossier with local accounts.** For an eastern Galician pogrom in 1914–1915, check the Foreign Ministry's dossier `AT-OeStA/HHStA MdÄ Zeitungsarchiv 168-1` at the Haus-, Hof- und Staatsarchiv. The 1914–1916 dossier description includes Galicia and anti-Jewish pogroms [S76 @2026-12-12]. Compare the dated reports with any parish chronicle or memoir for the same place and event. Keep the report's account of the perpetrators attributed to its source.
 
 ## 5. Decide the army before searching military records
 
@@ -140,6 +170,8 @@ Transcarpathia is not covered. Link out for the shared steps:
 - **Read every field as optional.** An entry can give the list number (Ausgabe) and date, officer or other rank (Offizier/Mannschaft), grade (Charge), unit (Truppenkörper), sub-unit (Unterabteilung), Land, district (Bezirk), Heimatort, birth year, status, and event date and place. Many fields are blank in a given entry. Cite the Ausgabe and its date.
 - **Treat a hit as a lead and a miss as narrow.** A Heimatort is not a birthplace. A miss means only that your queries matched no entry in the lists; it does not show that he never served. Carry any unit into step 7.
 
+- **Follow printed issues and original unit reports as separate searches.** Find the printed *Verlustliste* in the Czech National Library's Kramerius catalogue or through the Czech Military History Institute's guide to the Ministry of Defence's Digital Reading Room [S84 @2026-12-12], [S78 @2026-12-12]. Match the Ausgabe and date. If you know the formation and approximate loss date, browse the Kriegsarchiv's original reports, *Verlustlisten der Truppenkörper* (`AT-OeStA/KA VL VLl`), by war year, formation and month. Check the box list for wartime unit renamings [S79 @2026-12-12].
+
 ## 7. Find the Grundbuchblatt by birth cohort and domicile
 
 - **From November 1820 each soldier had a Grundbuchblatt** (GB, a personnel record sheet) kept by his regiment, replacing the earlier muster lists (Musterlisten) [S24]. For service before 1868, give the Kriegsarchiv the unit and the approximate discharge year, or search its online name indices, which cover all regiments together [S24].
@@ -147,6 +179,8 @@ Transcarpathia is not covered. Link out for the shared steps:
 - **For men born 1865–1900, route by domicile.** After the Treaty of Saint-Germain (1919), the GBs of these cohorts went to the successor state where the man held his right of domicile (Heimatrecht, Heimatzuständigkeit) [S25], [S26]. Domicile and birthplace need not match, so give the archive both [S25]. For these cohorts, Vienna holds GBs only for present-day Austria [S25].
 - **Search TsDIAL fond 780 first for a Galician or Bukovinian man.** The GBs of Galician and Bukovinian men from the 1865 cohort onward are in TsDIAL, fond 780. They are digitised and indexed alphabetically by the Wojak project [S25]. The index also covers other military documents in the fond [S25]. Do not record his GB as destroyed until you have checked that index.
 - **For a man born about 1850–1864, do not assume Vienna.** S25 places Galician and Bukovinian GBs in TsDIAL only from the 1865 cohort and lists no earlier Galician series in Vienna. A Kriegsarchiv reply quoted in S26 says the sheets of the 1850–1900 cohorts domiciled outside today's Austria did not stay in Vienna [S25], [S26]. Search the fond 780 index, and record a miss as "not located".
+
+- **Browse the fond 780 images after a Wojak miss.** The alphabetic lookup points into unordered bundles [S80 @2026-12-12]. Use the birth cohort to narrow the image search. Where nearby entries in the [Wojak index](https://wojak.genealodzy.pl/index.php) identify the relevant film and item, use those as locators [S81 @2026-12-12]. If the film labels a group by surname initial, browse the whole group. Record the range you actually inspected.
 
 ## 8. When no Grundbuchblatt is found, use the loss cards and hospital sheets
 

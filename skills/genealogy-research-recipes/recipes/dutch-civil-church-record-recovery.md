@@ -46,6 +46,14 @@ For a death in Zuid-Holland in 1900–1942, use MyHeritage's *Netherlands, South
 
 A miss can also mean that the act is not yet public. Throughout the Netherlands, birth acts become public after 100 years, marriage acts and their supplements after 75 years, and death acts after 50 years [S19]. The Zeeuws Archief gives the same terms and says registers with recent acts cannot be inspected [S12]. For an act still within its term, a miss in the public records says nothing about whether the event happened.
 
+For the Zuid-Holland birth and marriage indexes below, check the relevant collection's list of civil registration offices before searching [S42 @2026-12-11] [S43 @2026-12-11]. If the office is unlisted or the search yields no usable locator, check the available ten- or eight-year tables. Use an index or table hit to locate the full act in the municipal archive [S44 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> MyHeritage receives the names of the deceased birth subject or deceased spouses and any birth or marriage date or place entered. Compare parents' names locally.
+
+For a birth in Zuid-Holland in 1900–1942, use MyHeritage's *Netherlands, South Holland, Civil Births, 1900-1942* (collection 21022) [S41 @2026-12-11] [S42 @2026-12-11]. Search by the birth subject's name once you have confirmed the person is deceased. Add any known birth date or place. Compare the indexed birth date and place and both parents' names where given [S42 @2026-12-11]. Check the municipality's release of the birth register independently of the index's date range [S44 @2026-12-11].
+
+For a marriage in Zuid-Holland in 1900–1942, use MyHeritage's *Netherlands, South Holland, Civil Marriages, 1900-1942* (collection 21015) [S41 @2026-12-11] [S43 @2026-12-11]. Search by a deceased spouse's name and any known marriage date or place. Add the other spouse's name only if that spouse is confirmed deceased. Compare the indexed marriage date and place, each spouse's birth year and each spouse's parents' names where given [S43 @2026-12-11].
+
 When the birth act is still closed, check the person’s own public marriage act for named parents, according to the supplied project discussion excerpt [S34†]. Record the names with the marriage act as their source and leave the birth act marked unexamined.
 
 If the civil death act is closed, consider an independently accessible burial register. According to the supplied Dutch research excerpt, access restrictions can explain a missing death act [S38†]. Hoitink notes that post-1811 burial registers may remain with the church or municipality [S39]. If an entry identifies the same person, use its burial date as the latest possible death date. Preserve the separate burial date and leave the exact death date unknown unless the entry gives it.
@@ -78,6 +86,10 @@ If a surviving parent remarried with minor children, also ask whether a separate
 For a death from 1806 on, also look for the memorie van successie (estate-tax return) in the series of the tax office that covered the person's last place of residence. Record the years that office's series covers: the Zuid-Holland series runs 1806–1927, and other series differ. [S22], [S23] Heirs in the direct line paid no tax until 1878, so a return filed before then can be short. [S22], [S23] If no return turns up, record the result as "not found in that series".
 
 ## Choose the register by denomination and place
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> WieWasWie receives the deceased person's name. Keep living relatives' identifiers local.
+
+According to the CompGen post, WieWasWie provides a route to contributed church-register entries [S45† @2026-12-12]. Follow the WieWasWie link in CBG's DTB guide [S46 @2026-12-12] and search by the deceased person's name [S47 @2026-12-12]. Screen baptism, marriage and burial hits against the event's place and date range. On a miss, continue with the local or regional archive's register inventory, since many DTB registers are still unindexed [S46 @2026-12-12].
 
 Look up the town in W. Wijnaendts van Resandt’s *Repertorium DTB* or the local archive’s inventory of baptism, marriage and burial registers. Check the edition’s abbreviation key. In Robertson’s demonstration D marked baptisms and T marriages. A place cross-reference can take you to the town under which the book is described [S2]. Copy the denomination, years and reference before opening images.
 

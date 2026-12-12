@@ -34,15 +34,21 @@ In MyHeritage’s worked example, the same collection links an immigration card 
 
 ## Find the registration number and federal dossier
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The São Paulo state archive receives the registration subject’s name and search filters. Apply the privacy gate in the skill before sending details of anyone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The São Paulo state archive receives the registration subject’s name and search filters, which can include parents’ names and the subject’s nationality. Apply the privacy gate in the skill before sending details of anyone who may be living.
 
 **Privacy gate:** <!-- privacy-gate: request --> The Arquivo Nacional receives the subject’s name, parents’ names, city and any required RNE number. Apply the privacy gate in the skill, including the archive’s access rule, before sending information about anyone who may be living.
 
-According to the available excerpt from the community guide, use the foreigner registration card as a lead to the separate dossier [S5†].
+Use the police registration ficha as a lead to the separate federal dossier, as the community guide suggests [S5]. Keep the ficha distinct from the *carteira modelo 19*, the identity card introduced by the 1938 decree [S6].
 
-Search the São Paulo state archive’s Delegacia de Estrangeiros index if the registration took place in the city of São Paulo. The police registration series differs from the consular cards. Use the registration result to recover the RNE number [S3 @2026-11-22] [S4 @2026-11-22].
+Search the São Paulo state archive’s Delegacia de Estrangeiros index by name for registrations in the city of São Paulo. Use parents’ names or nationality to narrow the results. Copy the registration number for the federal dossier and keep the separately labelled identity-card number distinct [S3 @2026-12-12] [S4 @2026-12-12] [S7 @2026-12-12].
 
-For the Arquivo Nacional’s 1939–1987 prontuários, route by place of registration. The archive places Southern and Southeastern registrations in Rio de Janeiro and the other regions in Brasília. If requesting the federal file, provide the recorded full name, parentage and registration city, plus the RNE number for a registration in the city of São Paulo [S4 @2026-11-22].
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> FamilySearch receives the registration subject’s name or record identifiers used to find the image. Apply the privacy gate in the skill before submitting information about anyone who may be living.
+
+Check FamilySearch for the matching police registration ficha, which the state archive lists among its digitized records on the site [S8 @2026-12-12]. Use the issuing office and registration number to distinguish the police ficha from a consular card [S3 @2026-12-12].
+
+From the police ficha, record the name, parents’ names, nationality, occupation and historical address where shown. Record any stated arrival date at the precision given and keep it separate from the registration date. Use a declared arrival date as a lead to the passenger record [S9].
+
+For the Arquivo Nacional’s 1939–1987 prontuários, route by place of registration. The archive places Southern and Southeastern registrations in Rio de Janeiro and the other regions in Brasília. If requesting the federal file, provide the recorded full name, parentage and registration city, plus the RNE number for a registration in the city of São Paulo [S4 @2026-12-12].
 
 ## Handoffs
 

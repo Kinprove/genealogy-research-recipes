@@ -18,6 +18,13 @@ router: {"section": "United States", "group": "People, vital and church records"
 
 A missing registration cannot establish absence from the community.
 
+## Contents
+
+- Check eligibility in that election year
+- Search the surviving county lists
+- Read the entry in context
+- Handoffs
+
 ## Check eligibility in that election year
 
 Identify the state, territory or county, register date and election type. Apply the suffrage date in that jurisdiction. California adopted women's suffrage in 1911. For a woman missing from a California statewide-election register compiled before that change, pursue another residence series [S1] [S2].
@@ -44,6 +51,8 @@ Where women's eligibility was limited by election type, search that election's r
 
 For Black voters missing from Southern rolls after ratification of the Fifteenth Amendment in 1870, check the jurisdiction's poll tax, literacy requirements and discriminatory enforcement. Account for local intimidation or violence when assessing whether eligible residents could register or vote [S7] [S11] [S17].
 
+If the tax rolls name a man missing from Georgia's 1867 Return of Qualified Voters, check the oath book. According to Nicole Dyer's hypothetical, he may never have taken the required oath or affirmation, or he may have been disqualified [S52†] [S58]. Look for an oath certificate marked “excluded” and the registrar's reason [S57]. To test disqualification based on prior office, check whether he held an office covered by the Reconstruction Acts and whether he later participated in or aided the rebellion [S58] [S59]. Keep the cause of the omission open until the records establish it.
+
 For a Mexican resident who remained in territory ceded in 1848, check the citizenship choice under the Treaty of Guadalupe Hidalgo and the voting requirements for the place and year. In early twentieth-century Texas, check poll taxes and exclusion from white primaries when a Mexican American voter is missing [S7] [S15] [S16].
 
 For an immigrant missing where U.S. citizenship was required, establish how and when the person could have acquired citizenship. Check the Chinese naturalization bar under the 1882 law and its 1943 repeal, the restriction on Japanese immigrants upheld in Ozawa in 1922 and removed by the 1952 law, and the restriction applied to immigrants from India in Thind in 1923 before eligibility expanded in 1946. Determine the person's own citizenship basis before applying these naturalization rules [S7] [S19] [S20] [S21] [S22].
@@ -58,9 +67,19 @@ For the colonial elections for representatives of the city and county of New Yor
 
 For a California Great Register search, select the county and edition before using a name result. Compare the FamilySearch county clerk register collection with the California State Archives county holdings. Carry any recorded residence or birthplace into an independent directory or census search [S5 @2026-11-20] [S6 @2026-11-20].
 
+For a confirmed-deceased California voter, look in Ancestry's *California, U.S., Voter Registrations, 1900–1968* [S61 @2026-12-12]. Check coverage for the target county and year before interpreting a search miss. Use the county, official index year and precinct to locate the entry in the printed index [S60 @2026-12-12] [S62 @2026-12-12]. Record the precinct and any listed address for that edition. Keep the index year separate from any individual registration date [S62 @2026-12-12].
+
+For a confirmed-deceased Graham County voter, look for the Great Registers in Ancestry's *Arizona, U.S., Voter Registrations, 1866–1955* [S50 @2026-12-11], the collection used in the Graham County case reported in Price Genealogy [S49† @2026-12-11]. If the statewide search misses, check FamilySearch's *Arizona, Graham County, Voting Records, 1882–1920* for a county volume covering the year you need [S51 @2026-12-11]. Use the registration date and any local residence on the register image to place the voter [S51 @2026-12-11].
+
 For an Alabama man who may have been formerly enslaved, search the 1867 Reconstruction books within MyHeritage's Alabama, Voter Registration Books, 1857–1868, and read the row for the date and recorded residence. Check the county and surviving volume against the Alabama Department of Archives and History's 1867 holdings, and apply the Reconstruction requirements for male citizens aged 21 or older who took the required oath before interpreting an omission [S28 @2026-11-22] [S29 @2026-11-22] [S30 @2026-11-22].
 
+For a deceased Georgia voter, search Ancestry's *Georgia, U.S., Returns of Qualified Voters and Reconstruction Oath Books, 1867–1869* [S53 @2026-12-11] [S55 @2026-12-11]. Select the return by the county and precinct in its heading, following the example reported in Nicole Dyer's video [S52† @2026-12-11] [S54 @2026-12-11]. Follow the book designation and page in the return to the county's oath book. Cite the return for the geographic details it records and record the oath's own date and locality separately [S54 @2026-12-11] [S55 @2026-12-11].
+
+For a confirmed-deceased Texas voter, browse by county for the 1867 Reconstruction register in Ancestry's Texas voter registration collection (database 2274) [S65 @2026-12-12] [S66 @2026-12-12]. If the Ancestry images are unavailable, use the Texas Digital Archive reel for that county. For Falls County, select reel 3563 [S67 @2026-12-12]. Read the register image for the entry's registration date, recorded residence and any signature [S68 @2026-12-12]. Use the entry to place the registrant on that date and check a household record to place other family members.
+
 In MyHeritage's North Carolina, Voter Registration, 1900–1908, record the application date and place, birthplace, age when given, and any named relative and their residence. Check the card image for the application fields and the relative's role before using a machine-extracted entry as evidence of residence or kinship [S32 @2026-11-22] [S33 @2026-11-22].
+
+For a confirmed-deceased Cambridge, Massachusetts, resident, check the Cambridge Public Library's *Poll Lists* for 1904 and 1932–1947 before interpreting a name-search miss. Choose the men's or women's volume and browse by ward and street [S45 @2026-12-11]. In an entry from MyHeritage's *Massachusetts, Cambridge Voter Lists, 1904–1947* index, record the listed residence and former residence separately. Use the former residence as a lead to earlier records and compare the recorded birth year or age and any occupation or nationality to distinguish candidates [S44 @2026-12-11].
 
 For Craven County, open *Craven County Permanent Registration of Voters, 1902–1908* in North Carolina Digital Collections. Use the township and registration date to locate the entry. If the name search misses, check both Kellenberger Room transcriptions, one for 1902 and one for 1904–1908, for those locators [S7 @2026-11-23] [S37 @2026-11-23] [S38 @2026-11-23].
 
@@ -70,11 +89,17 @@ If an online name search misses, check the county's election-record inventory fo
 
 For anyone who may be living, follow the [Living people rule](../SKILL.md#living-people) and use the records the user supplied.
 
+For a confirmed-deceased voter, transcribe any occupation and party affiliation alongside the name and address [S63] [S64]. Check the column headings for that edition and leave the affiliation unknown if the column or value is missing [S64].
+
+For a voter registration application from a modern U.S. naturalization ceremony, record the form date separately. Allow for a form filled out before the Oath of Allegiance [S46]. Use the naturalization date on the supplied Certificate of Naturalization to date citizenship [S47]. For an applicant who took the oath, citizenship took effect on the oath date [S48].
+
 For a confirmed-deceased New York voter whose birth record is unavailable, check the original registration for a birth date and use any recorded date as a lead [S40] [S42]. For a name in New York City's printed 1924 list, use the borough, assembly district, election district and listed address to locate the underlying registration if it survives [S41]. Use a recorded age and the registration date to estimate the birth year. Seek the precise birthplace separately [S40] [S43].
 
 For North Carolina's 1902 registration, apply the male franchise and minimum age of 21. The grandfather clause exempted a registrant with qualifying voting eligibility on or before 1 January 1867, or a qualifying lineal ancestor, from the literacy requirement if he registered before 1 December 1908. Check the poll tax separately [S7] [S18].
 
 For the FamilySearch North Carolina voter-register and certificate collection, verify county and series coverage for the year you need. In the illustrated Pigeon Township, Haywood County permanent register headed Chapter 550, Public Laws 1901, record any father or grandfather named for the voting qualification and the state in the adjacent column. Treat the relationship as the registrant's claim. Keep 1 January 1867 as the eligibility reference date and take the application date from the rightmost column on the person's row [S7 @2026-11-22] [S18 @2026-11-22] [S31 @2026-11-22].
+
+For a Georgia Reconstruction return, record the duration and unit separately for the state, county and precinct columns [S54] [S55] [S56]. According to Nicole Dyer's worked example, subtract each duration stated in years from the registration year [S52†]. Use each result as an approximate start year for residence in that jurisdiction.
 
 Transcribe marginal annotations and their dates separately from the original entry. Use “moved” to check the next precinct and “dead” as a lead to a death record. For “removed” or “denied,” look for a recorded reason before inferring a move, death, conviction or change in voting rights [S7] [S34].
 

@@ -37,7 +37,7 @@ Open one observation record for each year, with these fields: observation date, 
 
 - **Census nights.** 6 June 1841, 30 March 1851, 7 April 1861, 2 April 1871, 3 April 1881, 5 April 1891, 31 March 1901 and 2 April 1911 [S16]. For 1921, see its own bullet below. Enter the year's census night as the observation date, and calculate ages and residence from it.
 - **1841–1901: the enumerator's copy.** The surviving returns up to 1901 are enumeration books that the enumerator copied from the household schedules. Most of those schedules were destroyed [S9]. Treat the books as a derivative source. Lines can be dropped, misread from poor handwriting or entered on the wrong line [S9]. Do not call such an entry the household's own statement.
-- **1841 ages.** Ages of people aged 15 and over were rounded down to a multiple of five, so a stated 35 means 35–39. Ages under 15 were to be exact, though some enumerators rounded children's ages too [S6], [S9]. Always carry an 1841 birth year as a range. **Do not extend the rounding to 1851.** One presenter says the 1851 instructions also called for rounding [S8], but that is wrong. From 1851 ages were recorded as age at last birthday, and rounding applied only in 1841.
+- **1841 ages.** Enumerators were instructed to round ages of 15 and over down to a multiple of five. Where the rule was followed, a stated 35 represents ages 35–39 [S92]. Ages under 15 were to be exact, though some enumerators rounded children's ages too [S6], [S9]. Always carry an 1841 birth year as a range. **Do not extend the rounding to 1851.** One presenter says the 1851 instructions also called for rounding [S8], but that is wrong. From 1851 ages were recorded as age at last birthday, and rounding applied only in 1841.
 - **1841 birthplace and household columns.** The birthplace column says only whether the person was born in the county of enumeration (Y, N or NK for not known), or marks S, I or F for Scotland, Ireland or foreign parts [S17]. Read F as foreign parts; where TNA's guide prints P, treat it as the same mark [S16]. It names no parish and no other county [S16], [S17]. An index value such as "1841 birthplace: Lancashire" is derived from that answer, not stated. 1841 also has no relationship-to-head or marital-status column; both start in 1851 [S16]. Do not label a wife or child from their position in the household. Take the birthplace and relationships from 1851 or later returns.
 - **1911 ages.** The household's original schedule survives [S9]. A presenter observed ages ending in zero in 1911 [S8]. Record the age as written and compare it with earlier returns or a birth record before treating it as exact. The 1841 rounding instruction does not govern a 1911 entry.
 - **1921: the household schedule plus later coding.** The householder usually filled in the form. Sometimes another family member, a neighbour or, rarely, the enumerator wrote it [S8], [S15]. Record the writer as unknown unless the form shows who wrote it. Green-ink annotations, including the occupation and industry codes, were added afterwards for statistical processing, not by the household [S12]. Findmypast's 1921 occupation-codes guide attributes them to the Census Office, while the S12 presenter calls them the enumerator's coding. Either way, keep them separate from the household's entries.
@@ -54,7 +54,9 @@ Collect every image attached to the household return [S12]:
 
 Cite the piece reference from the cover. Several families at one address each have their own schedule [S13], so record the schedule as well as the address.
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a 1921 census search to MyHeritage, answer the privacy gate in `SKILL.md`. Confirm that the person is deceased and send only the name, dates and place needed for the lookup.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a 1921 census search to MyHeritage or Ancestry, answer the privacy gate in `SKILL.md` for that provider. Confirm that the person is deceased and send only the name, dates and place needed for the lookup.
+
+For a household enumerated in England, search Ancestry's [1921 England Census](https://www.ancestry.com/search/collections/63150?redirectFor=db.aspx). The collection covers England only. The England and Wales title in its source citation names the archive series [S74 @2026-12-11], [S75 @2026-12-11]. Choose a collection that covers Wales if the household may have been enumerated there. Look up the full RG 15 piece reference in The National Archives catalogue to identify the original volume. Carry the enumeration district number and household schedule number with the piece to locate the return within it [S75 @2026-12-11], [S76 @2026-12-11].
 
 If another provider's 1921 index misses a deceased ancestor, try MyHeritage's [1921 England & Wales Census](https://www.myheritage.com/research/collection-20972/1921-england-wales-census) [S61 @2026-11-21], [S62 @2026-11-21]. If you can see the index entry but cannot open the full return, use the match to locate the schedule and its supporting images with another provider.
 
@@ -65,6 +67,8 @@ Read the schedule's other 1921 answers as well. Ages are given in years and mont
 ## Treat census night as a headcount of who slept where
 
 England and Wales censuses recorded everyone present on census night, wherever they were: visitors, guests at a sleepover, hotel guests, tourists, ships in port and institutions. Presenters report that some people were listed twice, at home and where they stayed, and some were missed because each household assumed the other would list them [S8], [S14]. Prisons and asylums often give initials only [S14].
+
+**1841 household boundaries.** When a family history places someone with a married sister, use the sister and her spouse's entries to locate their household on the census image [S90]. Check that the person's entry falls inside the same household marks. The enumerator's instructions used `/` to end a household and `//` to end a dwelling [S92]. Record a match as presence in the same household on census night. Use other records to establish usual residence and kinship.
 
 The example from the available excerpt concerns a 1921 household schedule that could list a person who spent census night there or arrived the next morning and had been counted nowhere else [S70], [S71]. Check the home and visiting schedules when both could describe the same person. Compare the piece and schedule references to distinguish two returns from two index hits for one return, then compare the names, ages and birthplaces on the images before recording a possible double enumeration.
 
@@ -77,9 +81,15 @@ When a person or household is missing from the expected address:
 3. Search the returns for vessels in port, children's homes and other institutions [S12]. Also search the police-collected returns for people sleeping in barns, sheds or the open air. These are placed at the end of the district's book [S12].
 4. Where a person appears twice, link both entries as one possible double entry. Do not create two people.
 
+**A father absent in 1841.** Browse nearby parishes in the same census for a separate entry [S98]. Take any recorded occupation for the candidate from his own line [S99]. Compare the trades on nearby lines with any trade remembered by descendants [S98]. Use the comparison to assess whether work could explain his absence and keep the reason open.
+
+**Boarders in 1901.** Record "boarder" as the reported relationship to the head and the address as the place of enumeration [S104]. For a death close to enumeration, compare the date and place in the death entry with the census date and address. Use the stated cause of death to test a suspected accident [S105]. Keep the duration and reason for the stay open when the clues are the head's occupation, a nearby station or the timing of the death, as in the case from the available excerpt [S103].
+
 Search an institution's return differently. A workhouse, prison or similar institution is enumerated as one household, with its master or governor as head and the inmates in adjacent entries [S27]. The head of the institution filled in the form for the inmates [S30], so the inmate did not write the entry and the form does not show who supplied each detail, and some institutions recorded inmates by initials only [S31], [S32]. Search institution returns by initials, with a wide age range and no birthplace, and confirm each candidate on the image.
 
 Search all sections of an institution's return before looking for the rest of the household elsewhere. Poor Law workhouses separated husbands, wives and older children on admission [S28]. In the 1841 St Andrew's Workhouse return, seven-year-old Henry Herbert and his father Richard appear in different places on one page. His mother and newborn brother were outside the workhouse [S29]. Record each person's location separately. Most institution schedules lack a relationship column [S16], so use other records to test kinship.
+
+**Children in the 1851 workhouse returns.** For a child listed as an inmate, record the workhouse as the child's residence on census night and leave the reason for admission unresolved [S102]. Keep orphanhood, parental inability to support the child, admission with family, and desertion open as possibilities [S100], [S101]. Check the union's admission and discharge registers for a stated reason [S101], [S102].
 
 Add refusal and absence to the reasons for a miss. In 1911 suffragettes boycotted the census: some refused to fill in the schedule or spoiled it with slogans, and others stayed away from home all night. Many were recorded all the same, and one evader was listed twice: at the place where she hid, and by her landlady at home [S32], [S33]. For a woman missing in 1911, look for her on another household's schedule and for a schedule annotated with a protest before recording a gap. A civilian abroad on business or travel that night is outside the returns, and for someone who may have been at sea, search the vessel returns as well as the home schedule (see [what the year covers](#check-what-the-year-covers-before-reading-an-absence)) [S32].
 
@@ -95,7 +105,23 @@ Use the clue from the available excerpt to read "D" in the marriage or orphanhoo
 
 **Reported marriage and widowhood.** Keep a census label such as "wife" or "husband" as the reported relationship to the head. A published 1891 case describes an unmarried couple appearing under one surname, with the man reported as her husband [S66]. Search the marriage index under the recorded surname and any other documented surname, then verify the event against the marriage entry [S67]. For an unexpected "widowed" entry, compare it with the condition in the known marriage entry and use it as a lead to look for an earlier marriage and a spouse’s death [S67], [S68]. Keep any earlier spouse or family tentative.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A 1901 spouse search sends the absent spouse's name and any age or historical locality filters to the census provider. Answer the privacy gate in `SKILL.md` before sending the query.
+
+**Spouses in different 1901 households.** Read "Living on own means" in the occupation column as reported income from private sources [S104]. Search the same 1901 census for the absent spouse when one spouse is listed with the children, as in the case from the available excerpt [S103]. Compare the addresses and each spouse's relationship to their household head. Record each address as a place of enumeration and leave marital separation unresolved [S104].
+
+**Surname after a mother's remarriage.** If the child's surname in a return after the remarriage differs from an earlier record, compare it with the stepfather's surname. Treat a match as a lead linking the child's entries [S93], [S94]. Keep both recorded surnames as search names when planning the historical descendant search.
+
 **Birth windows from conflicting ages.** Calculate a birth window from each stated age and its census date. Use the windows to estimate the age at a documented marriage and reopen a birth search narrowed by an assumed marriage age. If the windows disagree, search both and widen the range if neither yields a match. Keep the birth year unresolved. In one published case two ages for the same person advanced by one year over a decade [S68].
+
+**Unrounded ages in 1841.** When the image gives an age above 15 that falls between two multiples of five, keep it as written. The householder's instructions allowed an exact age [S91]. Calculate the birth window from that stated age on 6 June 1841. Compare it with the original baptism entry and the competing birth dates reported in a letter or on a headstone [S90]. A baptism date gives an upper bound if the entry supplies no date of birth. Record which proposed dates fit the window and keep the birth date open.
+
+**Privacy gate:** <!-- privacy-gate: request --> A marriage certificate order sends the spouses’ names and the marriage reference or date and district to the issuing register office. Answer the privacy gate in `SKILL.md` before you order.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a 1911 census or birth-index query to a provider, answer the privacy gate in `SKILL.md` for that provider. Send only the names, date ranges and places needed for the search. Check whose data you send, including any possible later-born children and their parents.
+
+**Marriage ages for a 1911 search.** If the certificate is missing, obtain it through the [civil-registration certificate workflow](england-wales-gro-index-recovery.md#order-the-certificate-and-close-the-packet). Use the marriage date and each spouse's stated age to estimate a birth window for the 1911 search, following the case from the available excerpt [S87], [S67]. Treat "full age" as a lower bound [S67]. Search the 1911 census separately for each spouse using that window and any known surname from census night. Read each candidate household's relationships to the head to identify possible parents and siblings [S88].
+
+**Children born after census night.** Read the 1911 child counts as of 2 April 1911 [S88]. Continue the [civil birth-index sweep](england-wales-gro-index-recovery.md#sweep-for-the-full-sibling-group) beyond census night for later births, as in the case from the available excerpt [S87]. Keep that window open even if every child in the count is accounted for. Start with the June quarter of 1911. For a candidate near the boundary, check the recorded date of birth against census night. The index quarter dates the registration [S89].
 
 ## Read sex, occupation, status, health and origin from their columns
 
@@ -131,9 +157,15 @@ Open [The National Archives' 1939 Register research guide](https://www.nationala
 
 Use **RG 101** to locate digital copies of the enumerators' transcript books. If the person was outside England and Wales on registration day, record a coverage gap for this series [S59].
 
+For someone who was in Scotland or Northern Ireland, use the registration records for that jurisdiction. Start with National Records of Scotland for Scotland and the Public Record Office of Northern Ireland for Northern Ireland [S11 @2026-12-11], [S79 @2026-12-11], [S80 @2026-12-11].
+
+Service personnel in military establishments or billeted in private homes were outside the civilian return. Keep RG 101 in the search for members on leave, retired personnel who were civilians and civilians on military bases [S11], [S78], [S84], [S85].
+
+If the person was on duty, consult the GOV.UK service-record guidance for the deceased person's branch and rank [S81 @2026-12-11].
+
 The Register was used to issue identity cards and ration books [S60], [S69]. Use it to place registered individuals between the missing censuses. On a private-household entry, record the enumerator as the copyist and the householder as the person who completed the underlying schedule [S21], [S64]. Leave the informant for an individual value unknown unless other evidence identifies them.
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before a 1939 Register search sends data to MyHeritage or Findmypast, answer the privacy gate in `SKILL.md` for that provider. Confirm the search subject is deceased and send only the name, birth date or historic address needed for the lookup. Apply the same check to any co-resident whose data you send.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before a 1939 Register search sends data to MyHeritage or Findmypast, answer the privacy gate in `SKILL.md` for that provider. Apply the same gate to searches sent to Ancestry or FamilySearch. Confirm the search subject is deceased and send only the name, birth date or historic address needed for the lookup. Apply the same check to any co-resident whose data you send.
 
 For a direct Register lookup, search the [1939 Register on Findmypast](https://search.findmypast.co.uk/search-world-Records/1939-register) for the entry and its image [S60 @2026-11-22], [S72 @2026-11-22]. The guidance from the available excerpt also points to Findmypast [S70 @2026-11-22].
 
@@ -141,7 +173,17 @@ If the first index misses a deceased person, try the [1939 Register on MyHeritag
 
 After a full-name miss, retry with the surname and birth date, leaving middle names out. If that misses, search by the known 1939 address or a known co-resident and examine the whole schedule on the image [S21], [S64].
 
-If you find an entry in the FamilySearch index, follow its link to Findmypast for the image [S60 @2026-11-20]. Record any barrier to viewing the page as an access gap.
+After a home-address miss, search known evacuation destinations and places of seasonal work for the deceased person [S11], [S78], [S85].
+
+For a deceased foreign civilian visiting England or Wales at registration, search the historic address where they were staying. The registration instructions included visitors in private households and hotels [S11], [S78], [S84].
+
+On Findmypast, use the birth year and registration borough or county to shortlist hits. If **Preview** is offered, use the household details shown to choose which image to open. Check the image for the full set of open entries on that schedule [S11 @2026-12-11], [S82 @2026-12-11].
+
+If the Findmypast result shows a map, use the historical layer to place the address by nearby streets and landmarks. Compare the modern layer to check for changes. Take the recorded address from the Register image [S11 @2026-12-11], [S82 @2026-12-11].
+
+If you find an entry in the [FamilySearch index](https://www.familysearch.org/en/search/collection/2836130), follow its link to Findmypast for the image [S60 @2026-12-11]. Record any barrier to viewing the page as an access gap.
+
+If you cannot open the Findmypast image, look up the entry in Ancestry's [1939 England and Wales Register](https://www.ancestry.com/search/collections/61596?redirectFor=db.aspx) for a copy of the same RG 101 page [S74 @2026-12-11], [S77 @2026-12-11]. Match the address, schedule number and sub-number wherever the index supplies them.
 
 - **Registration day.** 29 September 1939. Use it as the observation date.
 - **What the image is.** It is the master list the enumerator copied from numbered household schedules. Each person's sub-number matches their line on the schedule [S1]. A presenter reports that nobody knows what happened to the schedules and that they were probably destroyed after copying [S1]. Cite the schedule number and sub-number.
@@ -149,6 +191,14 @@ If you find an entry in the FamilySearch index, follow its link to Findmypast fo
 - **Relationships.** None are recorded. People listed together can include visiting nieces, nephews and others [S11]. Do not file them as a family without other evidence. Institutions use a column of codes for officer, visitor, servant, patient or inmate [S1].
 - **Birth dates.** Transcribe the full date from the Register [S1], [S2], [S3]. Search the civil registrations at least a year either side if the stated year gives no match [S23]. Test the month and day as well. Married twins in different households appear a month apart in entries made by different enumerators [S21]. A guide also notes that some men of conscription age reported another birth year [S22]. Use the birth registration's date, place and parents to test the identification [S3].
 - **Later annotations.** A crossed-out surname with another written above it, or a date in the margin, was added after 1939. The Register was updated for National Registration until 1952, and by the National Health Service (NHS), including deaths, from 1948 to 1991 [S1]. Record each annotation as a dated update event. A changed surname is a lead for a marriage search in the same district. The new surname is also a lead for a later death search matched on the stated birth date [S1], [S2]. **Do not record the margin date as the marriage date.** Search for a separately dated marriage registration under both surnames. A register entry can still say single beside a later surname, and a reported margin date differed from the marriage registration [S1], [S11]. Record the status at registration, the later annotation and any documented marriage as three observations.
+
+**Schedule identifiers.** Use the schedule number to group a household or institution. When an address repeats, keep differently numbered schedules as separate groups [S11], [S83], [S84]. For a person's full National Registration number, take the enumeration district letter code, schedule number and sub-number together [S11], [S83].
+
+**Prison entries.** Record the prison as the person's location on registration day. Check the institutional role before recording the person as an inmate [S85]. For an inmate, leave the reason for detention and the time spent in custody open, as in the case from the available excerpt [S106]. Carry the prison name and registration date into [prison-record recovery](criminal-court-prison-record-recovery.md) as leads for committal and discharge [S107].
+
+**Candidates born after the 1911 census.** Look up a known deceased family member in the 1939 Register and scan the open entries on that schedule for possible siblings, as in the case from the available excerpt [S87]. For each candidate, use the full birth date to test the civil birth match and the stated occupation as a lead to other records of their work [S85], [S89]. Check the parents in a separate record before adding a sibling [S89].
+
+**Facing page.** Record the omitted postings column as an access gap [S11 @2026-12-11], [S83 @2026-12-11], [S86 @2026-12-11]. Read the visible first column of the facing page for extra notes such as a civil defence role. Copy any reserve, auxiliary or civil defence role separately from the stated occupation and leave its employment status open [S11 @2026-12-11], [S83 @2026-12-11], [S84 @2026-12-11].
 
 - **Closed entries.** Record a black bar as a withheld entry. The National Archives explains that Findmypast regularly opens entries as the recorded birth date reaches 100 years. A deceased person's entry can still be closed if the death went unrecorded. For a documented death, the Archives' guide describes the opening procedure [S57 @2026-11-19].
 
@@ -172,6 +222,8 @@ All the censuses from 1841 to 1921 are on Ancestry and Findmypast, free to searc
 **Before 1841.** The 1801, 1811, 1821 and 1831 censuses were counts: lists of names were not collected centrally, though some survive in local record offices [S16]. Do not assume that no earlier census names anyone [S55]. Look the parish up in Richard Wall, Matthew Woollard and Beatrice Moring's guide, *Census schedules and listings, 1801–1831* (University of Essex, 2004, re-published 2012). It is arranged by county and parish and lists nearly 800 surviving English listings, most of them household listings, which often name only the head [S52], [S53], [S55]. Its authors say the guide is incomplete and many listings remain undiscovered [S52], so a parish missing from it is unresolved, not a lost return. Ask that county's record office as well.
 
 Brigham Young University's Early British and Irish Census database (ebic.byu.edu, formerly ebc.byu.edu) is a free transcription project in progress [S54 @2026-11-14]. First look up the county alone to see which parishes have entries. In February 2025 a Middlesex search under Groves, Graves, Grove and Grave missed the target family. In a separate Yorkshire search, only the household head Thomas Cass was named [S55 @2026-11-14]. Try each spelling and record the parish, year and naming coverage before treating a miss as evidence.
+
+**Parentage before 1841.** Start a national census name search in England with 1841 [S96 @2026-12-11]. For earlier parentage, look for a baptism that names a parent [S95 @2026-12-11]. In Cornwall, use the [Cornwall Online Parish Clerks baptism transcriptions](https://www.cornwall-opc-database.org/search-database/baptisms/) to find candidate entries [S97 @2026-12-11].
 
 ## Return the observation record
 

@@ -10,7 +10,7 @@ guardrails: [{"id": "STATE-ARCHIVES-COUNTY-RECORDS-GUIDES-01", "text": "A guide 
 handoff: []
 checked: "2026-11-16"
 checked_basis: "read 2026-11-16"
-capabilities: {"browse": ["state archives county guides, catalogues and finding aids", "FamilySearch catalogue"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["state archives county guides, catalogues and finding aids", "FamilySearch catalogue", "digitized county record books"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
 router: {"section": "United States", "group": "Land, courts, law and government", "order": 3170}
 ---
 
@@ -45,13 +45,23 @@ Use the archives' current online guide first, and its printed edition for detail
 
 **Pennsylvania.** The State Archives does not have copies of all county records, and county records are in general still held by the counties [S13 @2026-11-16]. Its Digitized County Records Guide lists, county by county in PDF files, the digitized county records viewable in its public search room [S14 @2026-11-16]. Humphrey's guide is *Pennsylvania Research: County and Township Records* (PA Genealogy Books, 2006); only its catalogue record was checked, not its contents [S15 @2026-11-16].
 
+**Maryland.** Open the Maryland State Archives' Guide to Government Records and choose **View By Agency** [S27 @2026-12-11]. Select the county under **Jurisdiction** and use **Form of Record** if you need to narrow the results by format [S23 @2026-12-11].
+
+According to Just Genealogy's presenter, use a printed Maryland guide to orient a county search [S1†]. In Henry C. Peden Jr.'s *A Guide to Genealogical Research in Maryland* (5th ed., 2001), start with the chapter for the record type, such as probate or land [S24]. Confirm series and formats in the archives guide.
+
 **Illinois.** Start with the Illinois State Archives for probate, military, vital and land research [S17 @2026-11-22]. For county series, select the county in the Illinois Regional Archives Depository (IRAD) Local Government Records Database. Leave **Title** blank for a county inventory or narrow it with a series term such as `PROBATE` [S18 @2026-11-22]. Try `birth`, `death` or `marriage` for local vital series [S21 @2026-11-22]. Copy the series title, accession number, date span and holding depository into the table [S19 @2026-11-22]. If the entry gives no format, mark it unknown and check in step 4.
 
 On the Illinois State Archives' Databases page, choose a military collection by conflict or open a statewide death or marriage index [S20 @2026-11-22]. For an initial public-land sale, use the Public Domain Land Tract Sales Database [S20 @2026-11-22], [S21 @2026-11-22]. For a later transfer, search IRAD for `deed` in the county and add the county recorder's deed holdings to the plan if IRAD lacks the relevant series [S21 @2026-11-22].
 
+**Kentucky.** For a mixed county-court series, use the dates in the catalogue note for the record type you need. Keep the span in the title as a locator for the collection. For Hardin County, follow Nicole Elder Dyer's lead to *County Court Papers, 1786–1899* (OCLC 907000272) [S28 @2026-12-12]. For an 1875 birth, also check the **Birth** column of the Kentucky Department for Libraries and Archives' *County Records Inventory*, whose Hardin entry includes 1874–1875 [S29 @2026-12-12].
+
+According to Just Genealogy's presenter, consult the National Genealogical Society's *Research in the States* series after the county guide [S1†]. Where the series has a volume for the state, use it to identify other repositories and record types to check [S25].
+
 ## 2. Fix the formation date and parent counties
 
 Take the county's formation date and parent counties from the guide before choosing records. For an event before that date, search the parent county: in Virginia the records for a new locality's area stayed with the parent locality [S2 @2026-11-16]. Highland County, for example, was formed in 1847 from Bath County and from Pendleton County, now in West Virginia [S3 @2026-11-16], so a family there before 1847 belongs in Bath or Pendleton records.
+
+When a county or state split affected the place you are researching, follow Roberta Estes's advice to check the archives of both the predecessor and the successor [S30 @2026-12-12]. Check both guides for the target series and years. Include the successor's holdings when looking for copies of records created before the split [S31 @2026-12-12].
 
 For Illinois, open the county under **County Fact Sheets** on the IRAD regional map [S22 @2026-11-22].
 
@@ -66,9 +76,19 @@ Let the format the guide gives choose the first route, then check whether that f
 - **Microfilm.** Look for the same volumes in the FamilySearch catalogue under the county. FamilySearch reported in September 2021 that it had digitized its whole microfilm collection of more than 2.4 million rolls; some images can be viewed only at the Family History Library, a FamilySearch center or a partner website [S16 @2026-11-16]. Many of the Pennsylvania State Archives' digitized county records are also on FamilySearch [S14 @2026-11-16]. A library can borrow Library of Virginia microfilm through interlibrary loan, the only way the Library circulates microfilm [S5 @2026-11-16].
 - **Original.** Check first whether the originals have been digitized since the guide appeared. For Virginia chancery causes, search the Library of Virginia's Chancery Records Index, which holds scanned images or index entries from over 100 of the state's 133 localities and concentrates on causes before 1913 [S6 @2026-11-16]. For a North Carolina county, open the county's catalogue page and its "Child Records", and any container list on the Archives' county records box-lists page [S11 @2026-11-16]. If nothing is online, list the series for a reading-room visit by the user.
 
+According to Kimball Carter in the transcript excerpts, open candidate digitized volumes before choosing where to search pre-1800 Virginia county records [S34†], [S35†]. Inspect the section headings and sample entries to see which record types each book contains and how they are arranged. Treat book titles as leads and verify the filing pattern for each county.
+
+Check books filed under another record type when the expected series misses your date. Essex County's *Orders Etc., No. 1* includes deeds and wills after the orders [S36]. In King George County, *Deed Book No. 6* opens with inventories from 1745–1765 [S37].
+
+According to Just Genealogy's presenter, the printed Highland County entry is a lead to coroners' inquests [S1†].
+
+For Virginia coroners' inquests, check the Library of Virginia's **Digital Availability** table for the locality's finding-aid listing and image coverage. For Highland County the table lists *Coroners' Inquisitions*, 1864–1924, and marks digital availability as **No** [S26 @2026-12-11]. Record the updated span and keep an original-record route in the plan unless you locate images for the dates you need.
+
 ## 5. Record a missing series as unlocated
 
 When no guide lists a series or the years you need, record "not listed in [guide, date]", not "not held" or "lost": a guide can cover only part of the holdings, as Pennsylvania's lists only digitized records. Record the archives as not holding the series only after its general catalogue or its staff confirm it. Then add the county's own offices to the plan: many Virginia county records remain in the locality [S2 @2026-11-16], and for a record the Pennsylvania State Archives lacks, it sends researchers to the county courthouse, county archives or municipal office [S13 @2026-11-16]. Add the parent county for years before the formation date (§2).
+
+For a gap in Virginia county records, follow Diana Elder's advice to check for record loss before drawing a conclusion from a missing entry [S32 @2026-12-12]. Compare the Library of Virginia's **Localities with Record Loss** entry with the series and years you need. If the entry gives only a loss classification, leave survival of the series open. The 1820 fire destroyed Gloucester County's records. The 3 April 1865 fire in Richmond destroyed most county records made in the intervening years. Those records had been moved there for wartime safekeeping [S33 @2026-12-12].
 
 ## Return packet
 

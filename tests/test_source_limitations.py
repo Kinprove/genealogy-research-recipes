@@ -44,8 +44,8 @@ LIMITED_CLAIMS = (
         r"Y2S38-s3tSc.*private when checked on 2026-10-22.*does not verify the parent-link types.*\[S47\]",
     )),
     ("23andme-match-research", "Request raw data early", (
-        r"usually after about one week but sometimes up to thirty days \[O8 @2026-11-12\]",
-        r"retain the request confirmation as preservation checks",
+        r"usually arrives in about a week and can take up to thirty days\. \[O8 @\d{4}-\d{2}-\d{2}\]",
+        r"Confirm the email address and retain the request confirmation",
         r"Read the current delivery instructions before promising a download time",
     )),
     ("japanese-koseki-honseki-recovery", "**Map certificates", (

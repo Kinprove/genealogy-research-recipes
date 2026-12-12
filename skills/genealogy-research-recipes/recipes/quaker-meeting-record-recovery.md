@@ -4,13 +4,13 @@ title: "Recover a Quaker ancestor from monthly-meeting minutes and removal certi
 summary: "Recover a Quaker ancestor from men's and women's monthly-meeting minutes and both removal-certificate series."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "QUAKER-MEETING-RECORD-RECOVERY-01", "text": "Before relying on Hinshaw, check that it covers the meeting. Decode the entry's meeting before you assign it to a place."}]
 handoff: []
 checked: "2026-11-07"
 checked_basis: "opened 2026-11-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "Records by type", "group": "Church records and civil registers", "order": 3670}
 ---
 
@@ -36,11 +36,21 @@ Some steps belong to other recipes. To test a disputed year against the document
 
 Use Thomas C. Hill’s Monthly Meetings in North America index at QuakerMeetings.com to identify candidate meetings, former names, parent bodies and reported record locations. Resolve the meeting for the date before selecting its books. The maintainers warn that not all website and record-location data can be kept current, so a listed repository is a custody lead to confirm, not a current holding proved by the index. [S19 @2026-11-16], [S20 @2026-11-16]
 
+According to Genealogy Just Ask, the Indiana Historical Society’s finding aid is a lead to Indiana Quaker records [S67† @2026-12-12]. In *Society of Friends Records, 1803–1962*, use Series Contents to match the meeting, branch, record type and years to a bound volume (BV) or microfilm reel (F) [S68 @2026-12-12]. Use the dates listed for the individual records to judge coverage [S68 @2026-12-12].
+
 For a colonial Mid-Atlantic family, include the minutes of monthly meetings that served its locality even if the family’s affiliation is unknown. Start with the best-supported candidate and search nearby monthly meetings that also fit the family’s dates and places. According to the supplied transcript excerpt, the presenter suggests both searches [S34†]. If a preparative meeting was set off as a monthly meeting during the period, check the former parent and the new monthly meeting on either side of the change, even if the family stayed put. For Goose Creek in Loudoun County, for example, check Fairfax Monthly Meeting’s minutes during Goose Creek’s preparative years from 1774 to its set-off in 1785 [S35].
 
 For Waterford families in Loudoun County, Virginia, check both spouses’ death notices in Patricia B. Duncan’s *Genealogical Abstracts from the Telephone, Loudoun County, Virginia* (1881–1896) [S41]. According to the supplied transcript excerpt, the presenter reads a statement of Society of Friends membership in one spouse’s notice and a Friends meetinghouse funeral in the other [S40†]. Attribute each clue to its own notice. Use a Waterford Friends meetinghouse reference to test Fairfax Monthly Meeting as a candidate [S42]. Keep the funeral venue separate from any claim about either spouse’s membership.
 
+In an eighteenth-century Virginia probate entry, use a solemn affirmation in place of an oath as a lead to Quaker affiliation [S69], [S72], [S73]. Record who affirmed, in what role and for what act. When the will book gives only an acknowledgment of the administration bond [S74], look for the administrator’s qualification entry in the court orders. Check who could affirm in that court at the time and confirm membership in the relevant monthly meeting’s minutes or removal certificates.
+
+For Hopewell Monthly Meeting in Frederick County, Virginia, use *Hopewell Friends History, 1734–1934* (1936) to identify meetings that reported to Hopewell [S78], [S79]. In the documentary section, check the separate marriage and removal entries for Hopewell and Crooked Run [S80].
+
+For a Hopewell search covering the years before 1759, record the fire loss of the early minutes as a coverage gap and leave membership open if the missing minutes were your only lead [S78], [S79]. Check the compiled marriage certificates, which reach back to 1748, and follow any named counterpart meeting into its own records [S85]. For 1795, check the separate certificates of membership and removal alongside the surviving Book 3 entries [S85].
+
 For a Hopewell Monthly Meeting family in Frederick County, Virginia, with a gap during the French and Indian War, look for Jesse Pugh and Isaac Hollingsworth’s November 1757 relief list [S49]. Search the miscellaneous papers of Philadelphia Yearly Meeting’s Meeting for Sufferings [S51] and check its *Minutes, 1756–1775*, HC.PhY.040.01.001, for related entries [S50]. The 1757 list describes families already back home and families still away [S49]. Follow any documented destination into the meeting records for that place and check surviving Hopewell minutes for the family during and after the war. According to the supplied transcript excerpt, the presenter describes wartime departures and later returns [S48†].
+
+For an Essex County, Massachusetts, locality, read “Quaker Meetings in Essex County,” *The Essex Genealogist*, vol. 18 (1998), pp. 11–13, for meeting leads [S53], [S54]. Confirm which monthly meeting served the locality at the date before selecting its books. According to the supplied transcript excerpt, the presenter lists this volume [S52†].
 
 ## Check compiled-abstract coverage before trusting silence
 
@@ -50,6 +60,10 @@ For a Hopewell Monthly Meeting family in Frederick County, Virginia, with a gap 
 4. Even inside its coverage, treat a Hinshaw abstract as a pointer back to the monthly-meeting books. It is not a substitute for them [S1].
 5. For Ancestry's Quaker minutes (titled U.S. Quaker meeting records, 1681–1935), read the database description before searching. The 2017 presenter reports that the description gives date-style tips and notes the 1827 split that affected record-keeping. In 2017 she gave the coverage as 20 states plus the District of Columbia, with nearly 6.5 million names indexed and many more people in the images left unindexed [S2]. Record the current description's coverage and name counts in your packet, and use those figures.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Only the published title or call number goes to the FamilySearch Library Catalog. Keep family names and private research details local.
+
+For a Salt Lake City lookup of Hinshaw’s *Encyclopedia* [S75 @2026-12-12], use the older Family History Library call number 973 D2he as a lead [S76 @2026-12-12]. Open **Browse the Library Catalog** and confirm the needed print volume and its location before relying on an onsite copy [S77 @2026-12-12].
+
 ## Decode the meeting code, then collect surname leads
 
 1. Read the meeting code at the top of each Hinshaw index entry. Translate it with the index's own key before you assign the entry to a meeting. If the entry itself does not explain the code, inspect the first card in the sequence: its key identified Walnut Ridge Monthly Meeting, Indiana [S1]. Do not guess a meeting from the surname's state distribution or from a nearby entry.
@@ -57,6 +71,8 @@ For a Hopewell Monthly Meeting family in Frederick County, Virginia, with a gap 
 3. Once the meeting is decoded, search the meeting name together with the surname to gather every entry for that family in that meeting [S1]. Keep these entries as leads. A shared surname within one meeting does not establish one household or kinship.
 4. Keep the literal code, the decoded meeting name, and the key you used side by side, so that another researcher can check a misread code.
 5. Before you read an event from an entry, decode its abbreviations with the list at the front of the Hinshaw volume (Volume I, page xv) [S7], [S8]. Common ones: rocf = received on certificate from; gct = granted certificate to; rq = requested; rqct = requested certificate to; dis = disowned (for); mou = married out of unity (one partner not a Friend, or of another branch); mcd = married contrary to discipline; con = condemned (the member acknowledged his or her own misconduct); rmt = reported married to; d = died; dec = deceased; dt = daughter. "dis mou" records a disownment for marrying out of unity, not a death or a move. Copy the abbreviation literally and put your expansion beside it.
+
+In a Quaker search result, expand “MM” in a meeting label to “Monthly Meeting” [S61]. Keep the literal label alongside the expanded name when identifying the meeting’s books. According to the supplied transcript excerpt, the presenter uses this expansion for Perquimans [S60†].
 
 In the Hinshaw collections, expand `exms` as “excused from military service” [S30]. According to the supplied transcript excerpt, the presenter suggests using the abbreviation as a cue for military-related entries [S29†]. Follow the cue to the meeting entry and record the excuse in the terms the entry uses.
 
@@ -84,17 +100,33 @@ In the Hinshaw collections, expand `exms` as “excused from military service”
 
 9. Read the intention preamble of a marriage certificate as well as its vows and witness list. The published 1769 preamble identifies Azariah Lewis as Nathan’s son of Newtown Township and Hannah Scott as James’s daughter of Easttown Township, both in Chester County. Assign each place to the person and role actually named; a witness’s place or surname does not supply a missing parent or birthplace. [S22]
 
+   On a historical Pennsylvania Quaker marriage certificate with the couple’s signatures above the rightmost witness column, start there for possible parents, siblings and other close relatives [S62], [S63]. Check the adjacent column too. Some early Gwynedd certificates grouped female relatives there [S64]. Record each witness’s column and order. Confirm any proposed relationship from the certificate’s wording or other records.
+
 10. Keep a removal certificate’s issue and receipt dates separate from the physical move. Some families obtained the certificate after migrating. Bracket the physical move only if evidence establishes the person’s presence at both endpoints; do not assign the certificate date as an exact departure or arrival date. [S23], [S24]
 
 11. Browse the selected meeting’s books in addition to searching its name index. Guilford College’s Ancestry guide describes the state → county → meeting → book route and warns that the viewer image number can differ from the record page. List the record types and books actually inspected; an indexed surname miss does not search every image or a neighbouring meeting. [S25 @2026-11-16], [S26 @2026-11-16]
 
+For a Hopewell school lead, use the schools chapter in *Hopewell Friends History* to identify the school and period [S80]. Record a pupil’s attendance as schooling and check the pupil’s and family’s membership separately in the monthly meeting’s records [S78], [S83]. Leave the pupils’ religious affiliations open when the evidence is only the languages of books the school ordered [S78].
+
 For a deceased ancestor’s Irish vital event, search the *Ireland, Society of Friends (Quaker)* births, marriages or deaths collection on Findmypast [S43 @2026-11-22], [S44 @2026-11-22], [S45 @2026-11-22], [S46 @2026-11-22]. If the name search misses, use *Ireland, Society of Friends (Quaker) Browse* to inspect volumes that fit the target meeting and years [S47 @2026-11-22].
+
+For a Dover Monthly Meeting marriage in New Hampshire, read the marriage installments in *The New Hampshire Genealogical Record*, vol. 1 (1903–1904), starting at pp. 49, 113 and 161 [S55]. Continue in vol. 2 (1904–1905), pp. 29–32 [S56]. According to the supplied transcript excerpt, the presenter points to both volumes [S52†]. The journal prints one full certificate as an example and abbreviates the others. Use the groom’s name in the meeting books’ indexes to find the original certificate and recover the full witness list and literal date [S55].
 
 ## Read disciplinary labels and emancipation instruments
 
 1. When a Revolutionary-era source labels a Friend a Loyalist, read the person’s entries in the monthly-meeting minutes for the act behind the label. Religious refusal to swear an allegiance oath, pay war taxes or support military action can differ from active support for the Crown. Keep the source’s label and the documented conduct separate; neither pacifism nor a label alone establishes the individual’s political allegiance. [S23], [S27]
 
 2. In North Carolina Quaker minutes, a statement that someone was freed “by instrument” is a lead to a separate emancipation paper. Search the meeting papers and relevant local court or deed records for the instrument itself. Hilty describes both court-issued deeds and private papers made without court approval; the phrase alone does not prove a recorded deed, immediate freedom or legal recognition. [S25], [S28]
+
+When an eighteenth-century Virginia record shows that someone held or inherited enslaved people, keep Quaker membership open [S69], [S70]. Identify the yearly meeting that governed the local meeting at the time and compare the record’s date with the date that yearly meeting made slaveholding grounds for disownment [S71]. Search the monthly meeting’s minutes for any inquiry, manumission or disownment. Require a recorded meeting decision before concluding that the person was disowned.
+
+When a probate record shows that someone held an enslaved person at death, leave the means and date of acquisition open [S78]. If a purchase is documented, compare its date with the yearly meeting’s rule for purchases. Use the monthly meeting’s decision to establish whether any disownment concerned purchase or continued holding [S71], [S84].
+
+Read “married contrary to discipline” as a report that the marriage breached meeting rules. Check the complaint and decision for the specific breach, which could concern marriage procedure or close kinship as well as a spouse’s standing [S81], [S82]. If the minutes put the spouse’s standing at issue, look for prior disownment and any restoration before the marriage. Leave open whether the spouse had ever been a member until the records establish their standing [S78], [S82].
+
+For a historical North Carolina Quaker family, treat a report that a Friend was “withdrawn from fellowship” for marrying a non-Friend as a lead to disownment [S65], [S66]. Use the monthly meeting’s decision in the minutes to record whether and when the meeting ended the person’s membership [S66].
+
+For a Hopewell marriage disownment, check the “Reinstatements” section of *Hopewell Friends History* separately from the disownment entries [S78], [S80]. Use the later meeting decision to date a return to membership. An acknowledgment alone leaves restoration open [S82].
 
 For a woman’s disciplinary case, start in the women’s minutes and compare the men’s entry for the same case. According to the supplied transcript excerpt, the presenter prefers to read the women’s minutes first [S34†]. In Dartmouth, the women’s minutes give the grounds for Katurah Peckham’s disownment, which the men’s concurrence entry omits [S38], [S39]. Record the stated conduct and each meeting’s action under their own citations.
 
@@ -105,6 +137,10 @@ When a case was appealed, identify the quarterly and yearly meetings for the mon
 Browse the monthly meeting’s minutes on both sides of a military-related disciplinary entry. Put the first complaint or report, committee visits and reports, and the meeting’s decision in date order wherever they survive [S31]. According to the supplied transcript excerpt, the presenter suggests tracing the case across entries and checking later minutes for a return to membership [S29†]. After a disownment, look for an acknowledgment and the meeting’s separate decision restoring membership before recording a return [S32].
 
 For a Revolutionary-era disownment, record the stated cause and distinguish enlistment from other support for the war effort [S31], [S32]. If the minutes say enlistment was reported, retain it as a report received by the meeting and identify the informant if named [S31]. Check the military records that fit the conflict and place for evidence of the service itself, including relevant compiled service records, pension applications and bounty-land applications [S33].
+
+When a Revolutionary-era Philadelphia source calls someone a “Free Quaker,” test for membership in the separate society organized there in 1781 [S58]. Use the label as a lead to possible disownment [S57]. Check the former monthly meeting’s minutes for its decision and stated grounds. Keep the person’s Free Quaker membership, disownment and military service as separate findings.
+
+For evidence of Free Quaker membership, check the society’s early minutes and 1785 membership book in the American Philosophical Society’s *Religious Society of Free Quakers records*, Mss.289.6.So22p [S59 @2026-12-11].
 
 If early U.S. military records are silent about religion, leave Quaker affiliation open and look for membership or disciplinary entries in the candidate meeting for the period of service [S31]. If a pension affidavit mentions affiliation, record who made the statement [S33].
 

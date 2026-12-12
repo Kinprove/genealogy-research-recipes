@@ -10,7 +10,7 @@ guardrails: [{"id": "JEWISHGEN-SEARCH-FAMILY-RECONSTRUCTION-01", "text": "Do not
 handoff: ["bessarabia-moldova-record-routing", "evidence-proof-judgment", "russian-empire-jewish-identity-attribution"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
-capabilities: {"browse": ["jewishgen", "myheritage"], "local_script": [], "extensions": [], "data_transfer": ["publish"], "contact": ["contact"]}
+capabilities: {"browse": ["jewishgen", "myheritage", "jri-poland"], "local_script": [], "extensions": [], "data_transfer": ["publish", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "Central and Eastern Europe", "group": "Jewish records", "order": 1140}
 ---
 
@@ -100,6 +100,10 @@ For D–F, verify whose father the field represents. For every batch, inspect wh
 
 **Open the collection title from the result group.** Record the dataset's source, coverage and directions for locating the original. Use the collection description even when the result row already gives an index citation. [N34 @2026-11-22] [N22 @2026-11-22]
 
+**Check the scope of the catalog's search link.** When a dataset link opens a search form, use the scope check reported in the interview excerpt [N56† @2026-12-12]. Log whether the form is site-wide, regional or limited to the named dataset. For example, JewishGen directs searches for the 1940 Kraków inhabitants index to its Poland Database or its site-wide search [N57 @2026-12-12]. Use the dataset credited on each result to identify hits from the catalog entry.
+
+**Test a given-name conflict across marriage and divorce entries.** When one spouse's given name differs, use the other spouse's full recorded name to pair candidate entries, following the suggestion reported in the livestream excerpt [N44†]. Check that the divorce follows the proposed marriage and compare both spouses' recorded ages against the time between events [N45]. Keep the two given names as recorded and leave the link provisional while the conflict is unresolved.
+
 **Count distinct entries, not rows.** A result list is a list of rows, and rows are not people. A household-list database returns every member of a matching household; a birth row can match on a parent's name, so its subject is the child; and one original entry can come back from more than one database or index. Before reporting any number, remove repeated rows: two rows are one entry only when they give the same person from the same original record, with the same record locator and the same line or name in it. Then mark which person in each remaining row carries the searched name, and say what the number counts: rows per database, distinct entries, or people after identity work. A row total is never the number of people who bore a name; counting people needs the identity rulings in [evidence-proof-judgment](evidence-proof-judgment.md).
 
 **Key a household on its original record, not on a household number in the results.** Unless the collection's instructions say that a household number in the results is copied from the original list, do not use it to join, merge or split households, and do not expect the same entry to carry the same number in another query. Key each household on the household number written in the original list or, where the list has none, on the line where the household's entry begins. Add the link to its original record, the archive reference (for example archive, fond, opis and file), the date and the image or page number to locate it. A page alone does not identify a household: several households can share one page, and one household can continue onto the next. Even a number copied from the list identifies a household only within that list; the former-number pivot below explains how to follow it.
@@ -131,11 +135,21 @@ Resolve ambiguous place names with historical jurisdiction, coordinates and near
 
 In the Jeff Malka Sephardic Collection, Is Exactly can expand town synonyms. Preserve both the submitted town and the place printed on the returned row. For example, the collection documents that Lodz can also return Litzmannstadt. [N34 @2026-11-22] [N40 @2026-11-22]
 
+**Use Exact for town aliases in the Poland Database.** Follow the exact-town search advice reported in the interview excerpt [N56† @2026-12-12]. The Poland Database's Exact mode includes JewishGen's town synonyms [N58 @2026-12-12]. Record the searched and returned town forms separately.
+
 When a record names an origin or transfer destination, pivot to that collection and its additional lists. When a family merely vanishes, leave migration, missing coverage and name changes as separate retrieval branches. Do not turn an unexecuted all-region search into a claim that the family was absent.
 
 Before treating a region- or town-limited search as negative, open the [Records Catalog](https://www.jewishgen.org/catalog/) and filter by country, sub-region (historical gubernia) and town. Each dataset's page has an **At a Glance** block with its date range, total records and Last Updated date, as on [Ukraine Vital Records](https://www.jewishgen.org/databases/Ukraine/VitalRecs.htm). Use it to confirm that the dataset covers your years, and to choose which saved queries to re-run after a later update. For border or disputed territory, also run the search at country level, not only the sub-region. The [GeneaVlogger interview](https://www.youtube.com/watch?v=KWtdlADparw) motivates this check.
 
 **Find datasets before deciding which names to query.** In the Records Catalog, combine Region / Country with Record Type and the target Date Range. Use Search Datasets to check for a town mentioned in dataset titles or descriptions, and verify locality coverage in the description. To revisit a saved search, use the Show filter for recently updated datasets, then compare the relevant collection's Last Updated date with the date of the saved query. [N34 @2026-11-22] [N36 @2026-11-22] [N39 @2026-11-22]
+
+**Verify the scope of a Romania search on the collection page.** Use the Romania Research Division's **Databases** page for discovery, following the advice reported in the interview excerpt [N56† @2026-12-12]. The division lists records and resources it maintains or considers relevant [N59 @2026-12-12]. Check **Databases in this Collection** on the separate Romania Database search page before counting a dataset as covered by the search [N60 @2026-12-12].
+
+**Include both Belarus and Poland for former Grodno gubernia.** Apply the wider search advice reported in the interview excerpt [N56† @2026-12-12]. JewishGen lists Grodno gubernia as shared by its Belarus and Poland databases [N61 @2026-12-12]. Check the town and year under both collection headings and keep a miss under either collection scoped to that pass.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The vital-record queries send the deceased person's name and any register-town or event-year filters to JRI-Poland and JewishGen. Answer the privacy gate in `SKILL.md` before submitting them.
+
+**Check Prussian Poland in both search systems.** Find the register town in JRI-Poland's Town Explorer and check its source inventory for the event type and year [N50 @2026-12-12]. Search JRI-Poland's vital-record index directly [N49 @2026-12-12]. Check JewishGen's Poland and Germany collections for the locality and record the dataset credited on each hit [N51 @2026-12-12]. This follows the two-site search advice reported in the lecture excerpt [N48† @2026-12-12]. Log each site's coverage separately and count entries from the same original once.
 
 **Compare the Ukraine revision-list indexes by host.** For a historical household search, use MyHeritage's [Ukraine, Revision Lists from JewishGen](https://www.myheritage.com/research/collection-20234/ukraine-revision-lists-from-jewishgen), whose description gives 1795–1904, and check the locality and year separately in JewishGen's own Ukraine Revision Lists. Read the ages and household relationships alongside the residence. Keep the town, district (uyezd) and governorate (gubernia) together when disambiguating towns or routing a follow-up search. Treat a matching entry on both sites as one lead when they index the same original. [N37 @2026-11-22] [N38 @2026-11-22] [N39 @2026-11-22]
 
@@ -161,6 +175,8 @@ For an attested double name such as Abram Moshe, create distinct retrieval lanes
 When an index gives two name-like tokens, preserve both readings until the original identifies a compound given name or a given name and patronymic [N7]. Compare the mother’s name in all available children’s entries. In the Cherniakhiv births, Yokheved’s father was variously named Yosef, Yosef-Yitzhak and Yaakov-Moshe, so one entry could select the wrong paternal family [N9].
 
 For Polish women, a name-like surname can represent the father's given name, a grammatical form of a surname, or an andronym identifying her through her husband. JewishGen gives Avram Moshe → Sara Abramówna or Sara Moszkówna: either component of the father's double name may supply the patronymic. Retain both component-derived Polish search lanes where the records warrant them. Preserve each raw form and check additional records before choosing its role. [Polish women's names, question 6](https://jewishgen.org/InfoFiles/Poland/Questions.htm).
+
+**Keep matching stems with *-ova* in play.** Retain an indexed *-ova* form when its stem fits the surname under study, following the suggestion reported in the livestream excerpt [N44†]. In Russian-language records, *-ova* can occur in a feminine surname or a patronymic [N46]. Check the original name field and any explicit wording about her father or husband before assigning the form's role. Leave the relationship open when the ending is the only clue [N47].
 
 If a metrical record has parallel Russian and Hebrew text, inspect the original names on both sides. J-Roots 4667 proposes this specifically when a woman's name changes between lists. A second language can supply another search form; it does not automatically resolve the identity or establish that the two halves agree. [Women's-name discussion](https://forum.j-roots.info/viewtopic.php?f=4&t=4667).
 
@@ -206,6 +222,22 @@ When a family's births and deaths appear in its home-town registers but no marri
 - **Privacy gate:** <!-- privacy-gate: contact --> Messaging a JGFF researcher or FTJP tree submitter contacts a living stranger and can reveal the user's family details and research; answer the privacy gate in `SKILL.md` first.
 - **Use researcher and tree matches as leads.** JGFF records research interests [N32]. FTJP submissions are not validated by JewishGen. Ask for the underlying record only if contact is authorized. [N33]
 - **Repeat a saved query after a relevant update.** Preserve the earlier date, fields and scope. If a collection has changed, rerun the search against the added years or towns and record what changed [N3], [N1]. A 2012 release notice itemized files distributed to LitvakSIG district groups before their planned public release [N14].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Family Tree of the Jewish People query sends the deceased person's name to JewishGen. Answer the privacy gate in `SKILL.md` before submitting that name.
+
+**Follow a People Finder reference.** When a reference uses the People Finder name reported in the CompGen excerpt [N53† @2026-12-12], follow the microfiche Jewish Genealogical People Finder to its online successor, the [Family Tree of the Jewish People](https://www.jewishgen.org/gedcom/) [N54 @2026-12-12]. After clearing the privacy gate, search the deceased person's name and log any hit as a submitted-tree lead [N55 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Family Finder search sends the ancestral town and any surname of the deceased family member to JewishGen. Answer the privacy gate in `SKILL.md` before submitting the query.
+
+**Find researchers by town first.** Search the JewishGen Family Finder for the modern town alone, then add the ancestral surname if known. This follows the advice on finding overlapping research interests reported in the lecture excerpt [N48† @2026-12-12]. Use the town-only pass to find researchers whose entries list other surnames from that town [N32 @2026-12-12] [N52 @2026-12-12].
+
+**Open Family Finder from the town page.** Use the locality-page route reported in the interview excerpt [N56† @2026-12-12]. Open **Connect & Share** for the town's additional references [N62 @2026-12-12]. After clearing the Family Finder privacy gate above, open the town's Family Finder results from its locality page and use the listings as research leads [N62 @2026-12-12].
+
+**Send a focused query through Family Finder.** After clearing the contact gate above, use the result's JewishGen contact form when offered. State the overlapping town or surname and ask about a specific historical record [N32 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: publish --> A listing sends the user's ancestral surnames and localities to JewishGen for discovery by other Family Finder users. The Display Option controls whether the user's name or postal address is shown with their ID [N32 @2026-12-12]. Answer the privacy gate in `SKILL.md` before listing anything.
+
+**Register the user's research interests.** If the user chooses to be discoverable and the publication gate is cleared, use Family Finder's Enter option to list each approved ancestral surname with the town's modern name and country [N52 @2026-12-12] [N32 @2026-12-12]. Use the ID-only Display Option when it meets the user's purpose [N32 @2026-12-12].
 
 - **Check for a district release before accepting a public-database miss.** LitvakSIG’s district page says qualifying contributors receive the district’s new translations at least 18 months before public release in the All Lithuania Database [N28 @2026-11-19]. Check the translated-record list for the series. Record the series and its public status. Obtain authorization before joining a group.
 

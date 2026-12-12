@@ -20,6 +20,14 @@ Use this recipe when a birth, marriage, death or land transaction for an early N
 
 **Inputs:** the person or couple, approximate dates, the recorded locality and any candidate town name, and any Torrey or other compiled entry copied exactly, including its brackets, parentheses, question marks and abbreviations.
 
+## Contents
+
+- Work out the towns before reading anything
+- Read each book whole, in order
+- Use early Boston compilations
+- Decode a Torrey entry before using it
+- Return the packet
+
 ## Work out the towns before reading anything
 
 Keep the village in the place field, then identify the town that recorded the event at that date. Check the register description or a dated town guide. For Avis Stone of Assonet, Rose cites Freetown’s Register of Births, 1843–1855, book 9, page 3 [S6].
@@ -33,6 +41,8 @@ Do not search only the town as it exists today. Look the town up in a New Englan
   - The American Ancestors town guides. The [town-guide page](https://AmericanAncestors.org/node/1535) lists seven state guides, including a Vermont Town Guide. The presenter described them as free [S4].
   - For Massachusetts, the presenter recommends *Historical Data Relating to Counties, Cities and Towns in Massachusetts* [S4]. The linked [Secretary of the Commonwealth page](https://www.sec.state.ma.us/divisions/cis/historical/information-data.htm) returned no readable text; the stated fifth edition (1997, NEHGS) and its town-chronology contents were not confirmed from that page [S10].
 
+For a Massachusetts death in 1841–1915 that may point to an earlier generation, browse Ancestry’s *Massachusetts, U.S., Death Records, 1841–1915* (collection 2101) by death year and town. Use the reported parents’ names and any locality the entry attaches to them to choose town books for the preceding generation. Keep the locality’s stated role, such as birthplace or residence, and record the death town separately. [S53 @2026-12-12], [S54 @2026-12-12]
+
 **Output:** a town list giving each town's role (current, parent, daughter or neighbour), its set-off or establishment date, and the guide entry that supports it. Keep any village-to-town mapping with its dated basis.
 
 ## Read each book whole, in order
@@ -44,6 +54,8 @@ Most town books are the clerk's running minutes [S3]. Treat such a book as a con
 - Compiled extracts, such as James N. Arnold's *Vital Record of Rhode Island, 1636–1850* (21 vols.), are useful but can contain transcription errors and may be too brief to identify a person (e.g. only a child's name and parents' names) [S2]. Use them to find the original page, then read that original.
 - Transcribe a narrative in the birthplace column before assigning an event place or naming a parent. Rose reports that Avis Stone’s Freetown entry says the birthplace was unknown, identifies Levi N. Baker’s doorstep and gives Dr. Sturtevant’s estimate that the child was two hours old [S6]. Record the finding place, stated date and estimated age separately. The name attached to the doorstep establishes neither who found her nor who her parents were.
 - Originals may also be held in historical societies or university special collections, and some may be unreadable because of their condition [S1], [S3]. Record a volume you could not read as **unread**, not as read with no result.
+
+When extracting a birth from an early Vermont town register, record the stated birth date and any explicit clerk’s recording date in separate fields under the same volume and page. Use the stated birth date in the birth chronology and the clerk’s date to judge whether the entry is retrospective. [S48], [S49]
 
 **Never report "not in the town records" without the coverage behind it.** Name the towns, volumes and page ranges actually read, and the volumes not read.
 
@@ -57,9 +69,29 @@ Treat Massachusetts Vital Records to 1850, the Tan Books, as compiled evidence d
 
 For colonial Massachusetts vital events, use American Ancestors’ *Massachusetts: Vital Records, 1620–1850* to look for a compiled entry. To locate the town book, check FamilySearch’s *Massachusetts, Town and Vital Records, 1626–2001* (collection 2061550) and Ancestry’s *Massachusetts, U.S., Town and Vital Records, 1620–1988* (collection 2495). Log the town, volume and range actually covered instead of using the dates in a collection title as coverage. [S27 @2026-11-22], [S28 @2026-11-22], [S29 @2026-11-22], [S30 @2026-11-22]
 
+For early Hopkinton, Massachusetts, vital events, use the town clerk’s FamilySearch catalog entry, film 954365, image group 7009783. Start with the catalogued 1712–1836 run for births, marriages and deaths. Use the volume’s page numbers in the coverage log. [S58 @2026-12-12], [S59 @2026-12-12]
+
+For an early Massachusetts christening, search FamilySearch’s *Massachusetts, Births and Christenings, 1639–1915* (collection 1675197). Copy the indexed christening date, place and any parents named, then follow the source reference to the underlying entry. Leave the birth date open if the entry dates only the christening. Limit a search miss to this partial index. [S60 @2026-12-12], [S61 @2026-12-12]
+
+For a Massachusetts marriage before statewide collection began in 1841, start with the town book. Use a spouse-name match in FamilySearch’s *Massachusetts, State Vital Records, 1638–1927* (collection 1928860) as a lead. Identify the series cited by the result and check the underlying marriage entry before assigning it to a town or state series. [S60 @2026-12-12], [S62 @2026-12-12], [S63 @2026-12-12]
+
+For eighteenth-century Andover, Massachusetts, vital events, look for *Births, Marriages, Deaths and Intentions, 1701–1800* in FamilySearch, starting with image group 7009715 [S64 @2026-12-12], [S65 @2026-12-12]. Record a date under *Intentions of Marriages Entered* as the intention date. Use the same volume’s marriage entries to establish the ceremony date [S64 @2026-12-12], [S66 @2026-12-12]. For another entry, check the separate Andover volume listed in Ancestry’s town records as *Marriages and Intentions, 1704–1850* [S67 @2026-12-12].
+
+For mid-eighteenth-century Concord, Massachusetts, use the event-type index to *Concord, Massachusetts Births, Marriages, and Deaths, 1635–1850*. In its *Concord Registers—Book II* section, extract the parents named in a birth and any spouse named in a death. Use the town’s genealogy guide to identify manuscript Vital Register II and log its locator separately from the printed page. Also check Register III for births from 1765 through 1843. Its death section begins in 1775. [S53 @2026-12-12], [S55 @2026-12-12], [S56 @2026-12-12], [S57 @2026-12-12]
+
+For early Acton, Massachusetts, births, marriages and deaths, open [Access Genealogy’s Acton page](https://accessgenealogy.com/massachusetts/acton-massachusetts-vital-records.htm) and check the surname list for the event type. Follow the PDF link to read the entries in *Vital Records of Acton, Massachusetts, to the Year 1850*, which includes eighteenth-century entries. If the PDF link fails, use the [Internet Archive full text](https://archive.org/stream/vitalrecordsofac00acto/vitalrecordsofac00acto_djvu.txt). Check the relevant section of the volume before reporting a miss for the book. [S50 @2026-12-12], [S51 @2026-12-12], [S52 @2026-12-12]
+
 For Massachusetts land, separate the town’s original allotment from the later conveyance record. Search town records for the distribution, then use the county or land district’s Registry of Deeds for recorded transfers. Select the registry that covers the town, rather than assuming the town clerk’s book contains the whole title chain. [S15], [S18]
 
+For land within old Cambridge’s bounds, including tracts later in Arlington, Brighton or Lexington, search the 1896 *Register Book of the Lands and Houses in the “New Towne”* (*Proprietors’ Records*). The printed volume transcribes three manuscript books with entries spanning 1634–1829. Use the name and subject index to find land entries. Log the dates and pages actually read in the proprietors’ records and give the 1901 town meeting and selectmen’s volume its own coverage entry. [S44], [S45], [S46], [S47]
+
 For seventeenth-century Providence land, start with volumes I (*Long Old Book with Parchment Cover*) and II (*Town Old Book*) of *The Early Records of the Town of Providence*. Use Bowen’s consolidated index and its date table to identify other volumes and to keep volume I in scope for dates outside 1650–1670. Cite the printed volume and page. Record the volume number with any book nickname because *Book with Brass Clasps* can refer to either the second or the third book. [S36], [S37]
+
+For New Castle, New Hampshire, check *The New Hampshire Genealogical Record*, volume I, pp. 21–28, for the 1720 Island Side tax list and extracts of births, marriages and deaths. Limit a tax-list miss to the side searched because the editor identifies a separate Sandy Beach side list. Continue the vital-record search in volume II at p. 83. [S38], [S39], [S40], [S41]
+
+For Portsmouth’s Strawberry Bank records, start at p. 1 of volume I of *The New Hampshire Genealogical Record* for land grants and deeds. Check the minister’s subscription lists under 1658 and 1666, then 1671. Record a subscription as its own event and use the grant or deed entries to trace land transactions. [S38], [S39], [S42], [S43]
+
+For Rye and Stratham births, marriages and deaths, read the instalments in volumes I and II of *The New Hampshire Genealogical Record*. For Rye, start at pp. 33, 81 and 129 in volume I and p. 185 in volume II. For Stratham, start at p. 183 in volume I and pp. 9, 49, 113 and 151 in volume II. Keep the printed page and any cited town-book locator separate. [S38], [S39], [S40]
 
 ## Use early Boston compilations
 

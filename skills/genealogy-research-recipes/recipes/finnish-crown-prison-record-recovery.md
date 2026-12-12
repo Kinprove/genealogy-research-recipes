@@ -24,11 +24,17 @@ In the *Prokuraattorin toimituskunnan arkisto*, choose *Kruununvankilain vankilu
 
 Open all units covering the relevant period and browse to the institution's heading and reporting month. An annual catalogue label can cover several units. For a worked locator, Kyläkoski cites Eoa:205, April–June 1866, and Eoa:249, May–June 1870. For the latter she identifies the separate June returns for *Kuopio Läns Arbetskompani* and *Åbo kronohäkte* [S1] [S3].
 
+Keep the reporting month separate from the admission date. When a later return carries forward an earlier admission, as reported by Kyläkoski [S15†], use the stated date to find the return for the admission month, even across a quarter or year boundary [S16].
+
 ## Reconcile the custody sequence
 
 At each institution record the date of an escape, recapture, detention, court action, dispatch, arrival or release only when the entry gives it. Compare the last outgoing entry with the first receiving entry and inspect the month of the reported movement as well as the next return. Keep searching by institution and reporting period across volume boundaries [S1] [S2].
 
+Use a release entry to close the named institution's stay. Before closing the custody sequence, check for a later governor's dispatch and an admission in the receiving prison's return [S1].
+
 A memoir's apparent direct Luosta-to-Liminka move omitted the Turku detention that Kyläkoski reports finding in the June 1870 return. Check the receiving prison's arrival month before relying on a miss in the following month's list [S1].
+
+Compare the memoir with each penalty the prison return records for the district-court judgment [S2]. Check for a fine or church punishment alongside any lashes or loss of honor, as in the comparison reported by Kyläkoski [S15†] [S17] [S18]. Follow later returns for the appellate disposition. If they stop at referral, leave the outcome open and look up the appellate ruling to establish which penalties stood [S19].
 
 ## Find parish registration and exile decisions
 
@@ -36,7 +42,13 @@ For a Kuopio life prisoner, check the prison parish's *Elinkautisvankien rippiki
 
 Record the parish of registration separately from the reported place of detention. Follow a named home or destination parish into its own [parish records](scandinavian-parish-record-recovery.md), retaining any discrepancy with the movement entries [S1] [S4].
 
+If a Crown prison return names the home parish but leaves the sentence unclear, check the person's entry in that parish's *rippikirja* for the decision date and penalties, as in the parish notation reported by Kyläkoski [S15†] [S17]. Use the court and date as leads to the ruling [S19].
+
+If the memoir names a parent parish and the prison communion book gives a chapel parish, follow the chapel parish's own books. Check which parish the chapel belonged to at the time before treating the place names as conflicting [S1] [S4] [S12].
+
 For a reported Siberian exile or a petition to go there, consult Juntunen's *Karkotetut suomalaiset Siperiassa autonomian aikana*. Copy the recorded locality and the Senate and VSV references. Keep petition, Senate consent, imperial approval and documented departure as distinct events [S1] [S5].
+
+Follow the Senate Judicial Department's `Da` reference into its *Päätöstaltiot* (decision records) [S5] [S13]. Follow `VSV` separately into the *Valtiosihteerinvirasto* archive [S5] [S14]. Keep any numbers in parentheses with the VSV reference [S1] [S5].
 
 Use the list to locate the records behind Juntunen's research cards. A 22 September 2009 capture of the Genealogical Society of Finland's page describes one card per exile and records that the cards were placed in Turun maakunta-arkisto in 2003. In the transcribed entries, record the name, parish or district, sentence, dates and archive references where given. Record a Siberian settlement only if the entry names one [S6].
 

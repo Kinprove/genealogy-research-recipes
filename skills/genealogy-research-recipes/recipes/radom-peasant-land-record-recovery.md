@@ -22,6 +22,8 @@ Use this recipe when a parish entry puts a household in a village in Russian-par
 
 If the parish route led you to Kielce, check Radom as well for the governorate's peasant-affairs files. Open the [Radom State Archive catalogue for 58/117/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/28668), `Urząd Gubernialny Radomski do Spraw Włościańskich`. Use the village, gmina and district to identify unit titles in the fond. Look for settlement files under `Urządzenia włościan` and for `tabela likwidacyjna` entries. The office's predecessors checked and corrected the tables and received complaints about measurements [S1 @2026-11-22] [S2 @2026-11-22] [S3 @2026-11-22].
 
+For an estate land-tax assessment or a house-tax adjustment, also search the Radom State Archive's [Izba Skarbowa Radomska, 58/111/0](https://www.szukajwarchiwach.gov.pl/zespol/-/zespol/28659) [S5 @2026-12-12]. Match both the tax and the estate designation to the unit title. For Bardo in 1881, use 58/111/0/1/1770 for the land-tax assessment on Dolne A and Górne B and 58/111/0/1/1730 for the house-tax adjustment on Bardo B [S1 @2026-12-12] [S6 @2026-12-12].
+
 ## Check each village division
 
 A village name alone does not identify the division covered by a peasant-affairs file. For Bardo, use the reported Górne, Dolne and `cz. poduchowna` titles as separate catalogue leads. Check each matching unit for resident correspondence and the `cz. poduchowna` unit for a liquidation table [S1].

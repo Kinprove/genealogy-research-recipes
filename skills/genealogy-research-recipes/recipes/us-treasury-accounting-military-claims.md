@@ -18,6 +18,19 @@ router: {"section": "United States", "group": "Military and maritime service", "
 
 Find Treasury audit, paymaster or pension-account records for a U.S. military payment or claim, using the office and transaction date.
 
+## Contents
+
+- Identify which office handled the transaction
+- Follow a paymaster or pension payment
+- Start with the pension payment ledger
+- Recover ordinary payment vouchers
+- Distinguish last payments from final settlements
+- Route Revolutionary War payment slips to the right series
+- Follow War of 1812 half-pay for widows and orphans
+- Trace a Civil War pension through later payment cards
+- Handoffs
+- Sources
+
 ## Identify which office handled the transaction
 
 Use the transaction and the accounting office to choose the series. Keep a claim, its settlement and its payment distinct. According to the presenter, route the transaction by the Treasury office that handled it [S1† @2026-11-21]. In RG 217, start with Inventory 14 and the Guide to Federal Records. Use the Register of the Treasury for central receipts and expenditure ledgers and journals. Check the First and Second Comptrollers for the audit route appropriate to the date, and the Accountant for the War Department and Second Auditor for War Department accounting across the 1817 reorganization. Test the Third Auditor for military subsistence or Quartermaster accounts. For postal accounting, check the Fifth Auditor descriptions and the related Sixth Auditor records in RG 28. [S2 @2026-11-21] [S3 @2026-11-21]
@@ -31,6 +44,8 @@ Use the paymaster’s name and date to locate a settled Army account. Search the
 For Revolutionary War and other early federal Army pensions covered by T718, take the pension act, payment agency and payment-start date from the application papers or payment index. Use the act, agency and period to select the ledger volume, then browse the relevant pages even if the name search misses. According to the presenter, use the application card's retroactive start date when it gives one [S5†] [S3].
 
 On Ancestry, open *U.S., Revolutionary War Pensioners, 1801-1815, 1818-1872* and select the T718 material under **Browse this collection**. The earlier payment roll in the same collection is M1786. According to the presenter, use **1818-1872** to locate the collection in the card catalog [S5† @2026-11-22] [S6† @2026-11-22] [S13 @2026-11-22].
+
+Treat the Ancestry title as a locator and identify the war from the pension papers. The T718 ledgers include some War of 1812 payments [S23 @2026-12-11] [S24 @2026-12-11]. For a War of 1812 widow whose papers point to Knoxville, Tennessee, check the T718 widow ledgers for that agency under the applicable act. Match the widow and soldier by name and check the payment entries against the pension papers [S22 @2026-12-11] [S23 @2026-12-11].
 
 Keep each installment's due date separate from its collection year and quarter. According to the presenter, in the illustrated layout March and September head the due-date columns, 1 through 4 mark collection quarters, and a two-digit year above the quarter gives a different collection year [S5†] [S6†]. Confirm that reading against the headings, annotations and voucher for the volume at hand. Where installments share a collection year and quarter, check for one voucher covering the arrears and the current installment before counting separate pickups [S3].
 
@@ -54,6 +69,8 @@ When two slips under different spellings may point to one pensioner, compare the
 
 Read the final account for named claimants, spouses, stated residences, and any widow, child, administrator or agent identified by role. Place grandchildren under a child only when the papers support that relationship. Treat a statement of no surviving widow as status at death and keep earlier marriages unresolved until independently established. The presenter reports a final account that names grandchildren through their mother and records the pensioner as leaving no widow [S5†] [S3] [S11].
 
+If the ledger shows restoration after a War of 1812 widow's documented death, look in her pension file for an estate administrator's application for restoration and arrears. Record who applied and in what capacity [S22] [S25]. Identify who collected the arrears from the voucher or receipt. Leave any distribution to heirs unresolved until the papers show it [S3] [S22].
+
 When a later federal payment reimburses last sickness or burial expenses, record the payee's documented role before inferring kinship. According to the presenter, check Civil War pension papers for medical and funeral receipts that identify who paid [S4†]. Under the Act of March 2, 1895, reimbursement applied in specified cases, including when there was no surviving widow or child and the estate lacked sufficient assets for those expenses [S20].
 
 ## Route Revolutionary War payment slips to the right series
@@ -71,6 +88,8 @@ In Craig R. Scott's revised *The ‘Lost’ Pensions*, capture each matching ent
 The Act of April 6, 1838 sent pension money unclaimed for eight months after it became payable to the U.S. Treasury for payment there. When the account shows Washington, D.C., record the original paying agency separately. According to the presenter, use the agency to trace where the installment first became available [S5†] [S14].
 
 ## Follow War of 1812 half-pay for widows and orphans
+
+When a record expressly gives the monthly half-pay rate under section 1 of the Act of April 16, 1816, double that rate to infer the soldier's monthly pay entitlement at death. Record the original five-year pension term separately [S22] [S26]. Use pay rolls or settled accounts to establish how much the soldier received [S3].
 
 Check the volume for the relevant state in the Paymaster General's registers (RG 217, NAID 2642341) and also search the related half-pay register (NAID 2642378). Carry the beneficiary, soldier, pension start and account references into *Settled Accounts of Pension Agents for Payments to Widows or Orphans of Veterans of the War of 1812* (July 1818–August 1825, NAID 605925). According to the presenter, examine the auditor's report, account current, abstracts and vouchers in the account [S9† @2026-11-22] [S16 @2026-11-22] [S17 @2026-11-22].
 

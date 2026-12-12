@@ -61,6 +61,19 @@ For a Catholic event with a Church of Ireland or unqualified parish label, use t
 townland or street to identify the Catholic parish that served the place at the event date.
 Confirm that jurisdiction before selecting a same-name register. [S9, S10]
 
+**Townland to Catholic parish.** Read the county and civil parish from the historical townland's
+entry in the Placenames Database of Ireland [S28 @2026-12-11].
+Choose **Civil Parish** in Shane Wilson's circa-1837 *Catholic Parishes and Civil Parish Links*
+and select the county and civil parish to find candidate Catholic parishes [S26 @2026-12-11].
+Compare those candidates with the NLI map as McKee suggests [S25 @2026-12-11]. Confirm which
+parish served the townland at the event date before choosing the register.
+
+**Adjoining townlands.** Compare the intended settlement named in a military discharge with
+the birthplace of the couple's earliest documented child. If the places are adjoining Irish
+townlands, start the search for the spouse's family in the Catholic baptism registers that
+served those townlands [S25]. Use the proximity to rank the search and leave the spouse's
+origin and parentage open.
+
 Read the selected parish's register information. Record microfilm/item, event type and available
 dates, then open the corresponding register image or microfilm link. A parish can have several
 volumes covering different events and years, as the Ancestry demonstration shows. [P3, O1]
@@ -83,6 +96,11 @@ than one name, so a lead's parish name may not match the NLI heading. Match the 
 to an NLI name or listed variant before concluding the parish is absent. [P4]
 
 If the target date precedes a parish’s surviving register, check when the parish was formed and which parish previously served the place. In the 2016 demonstration, a parish created after 1850 had a neighbor with earlier registers covering the formerly undivided parish [P3]. Record the dates and jurisdiction before choosing a volume.
+
+**Marriage missing near the later home.** After a miss in the surviving marriage registers
+around the couple's later residence, trace the bride's home before the wedding. Check the
+marriage register of the Catholic parish that served that place for the same date window
+[S25, S27]. Keep the wedding locality open until evidence places it.
 
 **Output:** `place lead | Catholic parish | diocese | register URL | microfilm/item |
 event type | described dates | parish-history question | next register`.
@@ -161,13 +179,28 @@ entry. [P1, P2, O1]
 Inspect pages whose dates differ from the main description. NLI explains that page-level filter
 metadata can include annotations outside the register's main described dates. [O1]
 
+**Browse for the family across entries.** When reconstructing a family, read the register page
+by page through the relevant date span for family surnames and associated names [S25]. Continue
+past the first hit and compare recurring names and roles across entries.
+
 Compare names, residence, event and date with the register image. Johnson reads Bridget’s surname as Smyth where the index has Smith [P1]. In a Molahiffe entry the index estimated a birth on 24 July 1852, the date the register gives for baptism [P2]. Preserve uncertain letters and enter a baptism date as such.
+
+**Month headings.** Read *Incipit Mensis Martius 1859* as the start of the March
+1859 entries [S21, S22]. Take the marriage day from the entry’s own day number,
+as in the example reported in Elder’s post and its companion transcript [S19†, S20].
+If the day is unreadable, keep the month and year and leave the day unresolved
+even for the first entry under the heading [S23].
 
 Treat matching Ancestry and Findmypast entries as one derived lead. Johnson describes a shared transcription and treats RootsIreland as separately transcribed. In the Galway example, the transcription gives the father as Martin Fitzgerald but the image records only Martin’s given name [P4]. A Findmypast speaker said the two vendors indexed the same images together and advised retrying a failed search on the other platform because the indexes differed slightly [P5]. Check any hit against the image.
 
 For faint text, try NLI's documented brightness, contrast or inverse-image controls. Label the
 adjusted view; retain the original locator. Route disputed readings to the documentary-records
 workflow. [O1]
+
+**Folded page edges.** If witness names appear to be missing or a residence is
+cut short, inspect the page edge for a fold, as reported in Elder’s example and
+the companion transcript [S19†, S20]. Copy the visible text and mark each portion
+hidden by the fold as obscured [S24].
 
 **Output:** `register | event/year/month filter | page range inspected | exact entry |
 raw names/roles | stated residence | baptism/marriage date | separately stated birth date |

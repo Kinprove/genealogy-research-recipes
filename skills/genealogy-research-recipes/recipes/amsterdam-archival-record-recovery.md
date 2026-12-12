@@ -33,6 +33,7 @@ For the general rule that an intention or banns entry is not a marriage, use [ev
 - Population register: a running household ledger
 - Civil-period follow-ups
 - Portuguese-Jewish material before and after 1811
+- Schepenen minutes and interrogation registers
 - Close with a register-entry packet
 
 ## Read the index hit before trusting it
@@ -147,6 +148,24 @@ Civil registration began in Amsterdam in 1811 [S13], [S14]. Do not give 1811 as 
   - Absence from the cards does not show that the person did not die in Amsterdam. Check the inventories and payment entries for burials, and consider a death elsewhere [S5].
 - **Date the last appearance in the matzah-baking lists.** Browse successive years in archive 334 under both name orders. If a death elsewhere is suggested, check the death register there. After the Amsterdam list entries ended, a presenter traced a tree’s Livorno lead to a March 1742 entry in its Jewish death register [S7], [S28].
 - **Index spellings by writer.** Keep the community’s and the Dutch clerk’s forms as separate search keys and cite the record for each, including variants such as *Barzilay* and *Barzilaij* [S2], [S12].
+
+### Rebuild the household from burial and estate records
+
+**Search Beth Haim for children missing from the household reconstruction.** Use the burial registers to look for children who died young, following the search reported in the supplied lecture excerpt [S30†]. Browse the relevant years for entries naming a parent, including entries without a child's given name. Record the stated age and relationship. Copy a death date only where the wording gives one, and keep the burial date in its own field [S31].
+
+**Follow an omitted child into municipal estate records.** According to the supplied lecture excerpt, the Weeskamer can supply a parent-child link missing from compiled trees [S30†]. For a documented candidate in a pre-1811 Portuguese-Jewish household, search the chamber's registers under the child's attested names and the deceased parent's name even without a remarriage note [S34]. Check Amsterdam notarial estate records under the attested names as well. If a will or estate inventory names the child, copy the relationship it actually states [S35].
+
+### Follow a documented name into church records
+
+**On a Beth Haim miss, check Amsterdam church burials under the documented Christian name.** According to the supplied lecture excerpt, a burial recorded under that name can turn up in a church register [S30† @2026-12-12]. Search the Stadsarchief's pre-1811 burial index and check the church register behind a candidate. If the records point to the Westerkerk, check its burial book for the period [S32 @2026-12-12], [S33 @2026-12-12]. Keep the burial place and the link between the two names open until the records support them.
+
+**For a possible conversion to the Dutch Reformed Church, check the Amsterdam church council minutes.** According to the supplied lecture excerpt, the presenter suggests starting with the minute-book indexes [S30† @2026-12-12]. In the *Hervormde Gemeente, Kerkenraad* records (archive 376), search any index to the relevant minutes under the documented names. If there is no index, browse by meeting date. Keep the name link open until corroborated. Record the council's action separately from the baptism and look for the baptism entry to establish whether it took place [S36 @2026-12-12].
+
+## Schepenen minutes and interrogation registers
+
+**Recover a decision when the loose papers of a pre-1811 Amsterdam estate dispute are missing.** According to the supplied lecture excerpt, a Schepenen minute and a notarial settlement can preserve different parts of the dispute [S30† @2026-12-12]. Look for the decision in the Schepenen minute registers (archive 5061). For decisions on petitions, check inventories 739–1165 for the relevant date [S37 @2026-12-12]. Check related settlements in the notarial records (archive 5075) for any quoted pleading or defense. Record the court's disposition and each party's statement with separate locators [S38 @2026-12-12].
+
+**Use the Confessieboeken to check for a recorded interrogation.** According to the supplied lecture excerpt, the presenter suggests checking this series for a suspected early eighteenth-century Amsterdam incident [S30† @2026-12-12]. Search the index under each documented name [S32 @2026-12-12]. Read the register to identify the person's role and distinguish an allegation or testimony from a finding. On a miss, report the names, index and period searched and leave the incident unresolved [S39 @2026-12-12].
 
 ## Close with a register-entry packet
 

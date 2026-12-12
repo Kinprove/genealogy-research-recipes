@@ -22,13 +22,23 @@ Open this recipe when a South Bohemian household appears under a farm name in on
 
 Start with the village, estate, approximate transfer year and holding name. For the Třeboň estate, look under *Velkostatek Třeboň* in the archive’s land registers and match the individual village to a volume [S2 @2026-11-22], [S3 @2026-11-22].
 
+When tracing the first holder of a cottage in a South Bohemian village formed from a manorial farm, read the land book’s founding entry. Count the newly allotted holdings separately from cottages already standing [S7], [S10].
+
+For Nová Ves (Temešvár), start at frame 3 of *Pozemková kniha vsi Temešvár* (1716–1738), *Velkostatek Chřešťovice*, inv. 51, V AU 1/8, in the Třeboň DigiArchiv [S7 @2026-12-12], [S8 @2026-12-12], [S9 @2026-12-12].
+
 Keep each holder’s recorded byname (*příjmí*) with the date and property that identify it. Follow the incoming holder back to the former village or holding and the outgoing holder forward to the next one if the entry gives that lead. A shared farm name does not establish descent. Test the transfer’s relationship clause for inheritance, purchase or entry through marriage [S1].
+
+To test continued tenure, compare the first holder listing with later land-book entries for the same holding [S7], [S11]. For a documented replacement, record any stated reason for the predecessor’s departure and any estate named as releasing the successor [S7].
+
+When tracing the incoming holder’s sons in later parish registers, search under his adopted farm name as well and verify their parentage from the entries [S1], [S5].
 
 For a Bošilec transfer near the boundary, open both *Pozemková kniha vsí Bošilec a Lhota*, IA 5AU 7 (1611–1707), and *Pozemková kniha vsi Bošilec*, OS Veselí 44 (1707–1881 with earlier material dated from 1669) [S2 @2026-11-22], [S3 @2026-11-22].
 
 In the reported 1704 Bošilec transfer, the shared farm name in the younger book suggested a father and son, while the older entry gave the incoming holder’s village and said he had married the previous holder’s foster daughter [S1].
 
 ## Recover the marriage under the names used then
+
+When a transfer clause gives a forename followed by two bynames joined by *neb* (“or”), record both bynames under the same party [S1], [S5], [S6].
 
 After a miss under the later farm name, use alternate names from the transfer as leads. If the groom has only a forename and village in the land book, search the parish marriages by that pair and the bride’s forename. Copy both fathers and places of origin. When the marriage village differs from both origins, check the transfer for *schovanka* (foster daughter or ward) and keep the foster household separate from the birth family [S1].
 

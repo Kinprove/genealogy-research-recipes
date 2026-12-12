@@ -10,7 +10,7 @@ guardrails: [{"id": "ENGLAND-WALES-GRO-INDEX-RECOVERY-01", "text": "These entrie
 handoff: ["uk-census-and-1939-register-interpretation"]
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1550}
 ---
 
@@ -96,6 +96,11 @@ wrong; the father named is not always the biological father [S43], [S47].
 
 ## Sweep for the full sibling group
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A sibling birth-index query sends the
+family surname, any mother's maiden surname used, and the date and district filters to the
+index provider. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting a query
+with data about anyone who may be living.
+
 1. Search by surname only (forename blank) plus the mother's maiden surname
    [S12 @2026-11-19], [S14 @2026-11-19], [S13 @2026-11-19], [S18 @2026-11-19], [S38 @2026-11-19]. Before you sweep, check that every window falls inside the GRO
    online index's birth years (step 5 of "Reconcile copies"). For births from 1935 to 1983, sweep a copy of the
@@ -106,6 +111,14 @@ wrong; the father named is not always the biological father [S43], [S47].
    marriage year. Run consecutive, non-overlapping windows, female and male, until the end of
    childbearing. Presenters stop 25–30 years after the marriage [S14 @2026-11-19] or at the census of
    interest [S7 @2026-11-19], [S13 @2026-11-19]. Log every window: year, ±, sex, district, maiden-name spelling.
+
+   When the mother's maiden surname cannot narrow the search for a common family surname,
+   use the wedding date and locality to set up a first pass, following the method reported in
+   the available *Heir Hunters* excerpt [S72† @2026-12-12]. Search for the family surname from the
+   wedding year in the districts serving the wedding locality and nearby places at the time,
+   using FreeBMD where it covers the window [S73 @2026-12-12]. Keep the hits as candidates.
+   Include earlier years and other plausible districts before calling the sweep complete
+   [S74 @2026-12-12].
 
 2. Presenters prefer the GRO "similar sounding" option to the broader phonetic option, which one
    finds too wide [S13], [S15]. These options changed over time. The September 2021 LostCousins newsletter reported that the GRO removed
@@ -163,7 +176,23 @@ wrong; the father named is not always the biological father [S43], [S47].
     entry's birth date, birthplace and mother's names with the workhouse lead. Keep the link
     provisional when names or dates disagree [S60], [S62].
 
+4. When a copy of the printed birth index shows the mother's maiden surname, compare it with
+    the child's indexed surname. According to the *Heir Hunters* presenter, an uncommon match
+    is a lead to a possible birth outside marriage [S63†]. Keep a marriage between people with
+    the same surname open as a possibility [S64]. Use the
+    [certificate workflow](#order-the-certificate-and-close-the-packet) to check which parents
+    the birth entry names. If the father's field is blank, record it as blank and leave the
+    parents' marital status open [S62].
+
 ## Treat a marriage page as a candidate list
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A marriage-index query sends the
+candidate parents' surnames to the index provider. Apply the [privacy gate](../SKILL.md#privacy-gate)
+before submitting a query with data about anyone who may be living.
+
+When the parents' marriage is missing, search for candidate marriages using the mother's
+maiden surname from the child's birth-index entry, as Michelle Leonard suggests [S65]. If you
+already have the other parent's surname, use both to narrow the candidate pages [S71].
 
 1. In marriage indexes such as FreeBMD's, everyone listed on the same quarter, district,
     volume and page is only a *candidate* spouse. The page can hold several couples, and the
@@ -175,12 +204,22 @@ wrong; the father named is not always the biological father [S43], [S47].
     [S23]. From 1912, a matching spouse surname narrows the page but still does not replace the
     record.
 
+Use the fathers named on the marriage certificate to check each spouse's identity, as Nicole
+Elder Dyer suggests [S75]. Compare each father's recorded name and occupation with the
+evidence for that spouse's family [S74]. Keep the paternal link provisional when the name
+is the only point of agreement.
+
 ## Reconcile copies of one index
 
 **Privacy gate:** <!-- privacy-gate: request --> An order for a marriage after the index copies
 end (step 5), or for a recent entry from a local register office (step 6), sends the names, the
 date and the place to the GRO or the office, and the people in the entry may be living. Answer
 the privacy gate in `SKILL.md` before you order it.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A repeat birth-index search sends the
+subject's name and any other identifying terms used, such as the mother's maiden surname, to
+the second index provider. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting
+a query with data about anyone who may be living.
 
 1. In Grant’s demonstrations, FamilySearch "England and Wales birth registration" entries and Ancestry's
     GRO-titled index reproduced the GRO index [S5], [S7]. Match copies by district, quarter,
@@ -207,6 +246,10 @@ the privacy gate in `SKILL.md` before you order it.
     likely to be unregistered [S15]. Entries can be misindexed or indexed under another form of
     the forename [S20], or under the mother's surname. Report the windows actually searched.
 
+    After a birth-index miss, repeat the search in a separately indexed copy covering the same
+    registration years, as Michelle Leonard suggests [S65]. A transcription can omit a line or
+    render a name differently [S64]. Log each index and its result.
+
 5. Check the GRO online index's range before a sweep. It covers births 1837–1934 and deaths
     1837–1957, then both again from 1984 to a recent year, so it has no entries for births 1935–1983 or
     deaths 1958–1983, and it has no marriage index [S24 @2026-11-19]. Read the current end year on the GRO
@@ -217,6 +260,12 @@ the privacy gate in `SKILL.md` before you order it.
     incomplete [S36 @2026-11-19]. Order a later marriage from the GRO without a reference by giving the date
     and place (extra search fee, slower dispatch), or from the register office for the district
     where it took place [S37 @2026-11-19].
+
+    When choosing a copy for a birth search, check FreeBMD's coverage for the registration
+    quarters in your window [S66 @2026-12-12]. If a quarter is partly transcribed or outside
+    its coverage, start with a copy that covers it, as Michelle Leonard suggests [S65 @2026-12-12].
+    Findmypast lists births through 2006 [S67 @2026-12-12]. Ancestry lists its later birth index
+    as 1916–2007 [S68 @2026-12-12].
 
 6. Before calling a miss final, search the local register-office index for the district,
     reached through the UKBMD county pages. Local indexes are transcribed from the district's own
@@ -259,8 +308,16 @@ privacy gate in `SKILL.md` before you ask the office for a copy.
 ## Order the certificate and close the packet
 
 **Privacy gate:** <!-- privacy-gate: request --> A certificate, PDF or image order sends the
-name and the index reference, and a birth, marriage or death of recent years can name people
-who are still living; answer the privacy gate in `SKILL.md` before you order it.
+name and the index reference to the GRO. A recent birth order also sends the subject's
+birth date and place and the names of parents who may be living. Answer the
+[privacy gate](../SKILL.md#privacy-gate) before you order.
+
+When preparing the GRO certificate order for a birth registered in the last 50 years, check
+that you have the identifying details, as Michelle Leonard advises [S65 @2026-12-12]. Use the
+subject's full name at birth, exact date and place of birth, and parents' names, including the
+mother's maiden surname [S69 @2026-12-12], [S70 @2026-12-12]. Supply these details even when you
+have a GRO index reference [S69 @2026-12-12]. Keep the request in draft if a required detail is
+missing.
 
 For a Church of England marriage, look for an image of the parish register before you buy the
 certificate. The church register holds the same details as the civil certificate [S45], [S50],

@@ -37,6 +37,7 @@ Link out for the shared steps:
 - 4\. Search Métis and First Nations series by series, not by name index
 - 5\. Trace a British Home Child through the party and the agency
 - 6\. Recover Ontario estate files through their indexes
+- 7\. Route Manitoba probate hits to the estate file
 - Close with a routing packet
 
 ## Inputs to gather first
@@ -50,7 +51,7 @@ Gather these before searching:
 - for a Home Child: the sending agency, the approximate arrival year and port
 - every index, database or image set already searched, with the date
 
-- for an Ontario estate: the approximate probate year and any known court or district
+- for an estate in Ontario or Manitoba, the approximate probate year and any known court or district
 
 ## 1. Fix the province and its coverage row for the event
 
@@ -64,6 +65,8 @@ Gather these before searching:
   | Nova Scotia | Births and deaths 1864–1877, then none until October 1908; marriages continuous [S4] | Nova Scotia Archives, online as of July 2025: births 1864–1877 and 1908–1924, delayed births 1830–1924, marriage bonds 1763–1864, marriage registrations 1864–1949, deaths 1864–1877 and 1908–1974; 1925 birth registrations transferred to the Archives but not yet online [S4] | Vital Statistics, Service Nova Scotia (as of March 2026): births from 1926, marriages from 1951, deaths from 1976 [S4] |
 
 - **For any other province, build the row from that province's custodian page** before you read a result: start date, gaps, archive cut-off per event type, and the office that holds later years.
+
+**Find the provincial or territorial archive in Library and Archives Canada's directory.** Use its *Provincial and territorial archives* list to reach the archive catalogue for the jurisdiction. Look for historical birth, marriage and death indexes and for divorce under court records. Record whether the archive offers an index, record images or a finding aid [S78 @2026-12-12] [S79 @2026-12-12].
 
 ## 2. Read a miss against the coverage row
 
@@ -86,9 +89,17 @@ Gather these before searching:
 
 Establish the denomination and actual register holder before selecting an archive. Anglican historical parish registers are with the diocese, sometimes housed in a university or provincial archive [S14 @2026-11-16]. Follow the parish-record recipe for the chosen denomination. Only a transcript excerpt was inspected for the video’s custody suggestion [S19 @2026-11-16].
 
+### Route adoption and divorce
+
+**Check the adoption-disclosure route.** For a Québec adoption, read the province's eligibility guidance for the applicant and the information sought. Identify the regional institution for an adoption within Québec or the Secrétariat aux services internationaux à l’enfant for an international or intergovernmental adoption involving Québec. The full adoption file remains confidential [S80 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Québec divorce-index query sends the parties' names and any case or judgment details entered to Bibliothèque et Archives nationales du Québec (BAnQ). If anyone named may be living, answer the privacy gate in `SKILL.md` before submitting the query.
+
+**Search the French-language Québec divorce index.** Use BAnQ's *Dossiers et jugements de divorce* for the districts of Québec, Beauce, Charlevoix, Montmagny and Thetford Mines. Check the years for the judicial district in the coverage table before searching by a party's name. Save the district, case number and any separate references for the judgment and the case file [S81 @2026-12-12].
+
 ### Search supplementary vital indexes
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a MyHeritage search sends the subject's or relatives' names, dates and places entered in the query to MyHeritage. If any of those people may be living, answer the privacy gate in `SKILL.md` before submitting it.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a MyHeritage search sends the subject's or relatives' names, dates and places entered in the query to MyHeritage. A Montréal district index query sends the spouses' names and any marriage year or congregation details entered to BAnQ. If anyone named may be living, answer the privacy gate in `SKILL.md` before submitting the query.
 
 Search the named collection for the province, event and year. Log its range separately from the province's official coverage row. Use the [French-Canadian register recovery](french-canadian-register-recovery.md) route to follow up Québec register leads.
 
@@ -100,9 +111,15 @@ Search the named collection for the province, event and year. Log its range sepa
 
 **Check Québec marriage entries for each spouse's birth details.** Search MyHeritage's *Canada, Quebec Marriages, 1820–1917* for the spouses and their parents. Check for a separate birth date and birthplace for each spouse, alongside the marriage date and place [S29 @2026-11-21] [S32 @2026-11-21].
 
+**Search Québec marriage returns for 1926–1997.** Use MyHeritage's *Quebec Marriage Returns, 1926–1997* for the spouses' birth dates and the marriage date and place [S65 @2026-12-11] [S66 @2026-12-11]. For marriages before 1975, search by the spouses and event details without requiring an indexed parent. From 1975, check for the parents' names and birthplaces [S66 @2026-12-11].
+
 **Choose the Québec index for the event and date.** Search MyHeritage's *Canada, People of Quebec* for birth, baptism, death or burial and the parents' names [S25 @2026-11-21] [S26 @2026-11-21]. For a Québec death from 1926 through 1997, choose the distinct *Canada, Quebec Civil Deaths, 1926–1997* index [S27 @2026-11-21] [S28 @2026-11-21]. Read the deceased person's birth date, residence, parents and spouse where recorded [S27 @2026-11-21].
 
+**Search Montréal's non-Catholic marriages separately.** In MyHeritage's *Canada, Montréal, Non-Catholic Marriages*, search by the spouses and any known marriage year or place [S75 @2026-12-11] [S76 @2026-12-11]. For a marriage in the Montréal judicial district from 1766 through 1899, search BAnQ's *Mariages non catholiques de la région de Montréal*. Use the parish, denomination, CE reference and folio (including the side where given) to locate the register entry [S77 @2026-12-11]. Keep a Catholic-index miss scoped to the Catholic series.
+
 **Search the Montréal synagogue index for Jewish vital events.** Use MyHeritage's *Canada, Montréal Jewish Synagogue Vital Records*, 1828–2007, for births, marriages and deaths. Include outlying entries when the locality fits, such as Québec City, Sherbrooke, Lachine or La Macaza. Read the image where available and check death entries for age, spouse and both parents' names [S41 @2026-11-22] [S42 @2026-11-22].
+
+**Use separate New Brunswick birth and marriage indexes.** Search MyHeritage's *Canada, New Brunswick Births, 1801–1921* for the birth date, birthplace and both parents' names [S68 @2026-12-11]. Search *Canada, New Brunswick Marriages* (1789–1950) for the marriage date and place, both spouses' ages and their parents' names [S69 @2026-12-11]. Compare the fields with any linked image. MyHeritage lists images for both collections (from the available excerpt of its release table [S67 @2026-12-11]). Use the provincial holdings guide for the archive coverage row. The two index start years precede province-wide vital registration in 1888 [S70 @2026-12-11].
 
 **Use Prince Edward Island's event-specific indexes.** Check the Public Archives and Records Office service notice before counting an archive lookup. If its database is offline, log the access problem and use the MyHeritage indexes as leads [S47 @2026-11-22]. In *Canada, Prince Edward Island Births and Baptisms* (from 1702), record the birth and baptism separately and use the parents, church and officiant to locate the register [S46 @2026-11-22] [S48 @2026-11-22]. In *Canada, Prince Edward Island Deaths and Burials* (from 1779), use residence to distinguish namesakes and record death and any burial date separately [S46 @2026-11-22] [S49 @2026-11-22]. In *Canada, Prince Edward Island Marriages* (1827–1920), match the couple and residence. Use any officiant as a lead and distinguish the ceremony from the licence and registration dates [S50 @2026-11-22] [S51 @2026-11-22].
 
@@ -162,6 +179,14 @@ For an Ontario estate before 1859, search the Archives’ name catalogue and cop
 
 For Ontario estates from 1859, find the estate-file number in the index, then retrieve the file [S18 @2026-11-16]. If the court is unknown, consult the *Application to Probate Book*, 1859–1982, as a courthouse finder [S18 @2026-11-16] [S21 @2026-11-16].
 
+## 7. Route Manitoba probate hits to the estate file
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Manitoba probate lookup can send the deceased person's name and any case details entered to MyHeritage, the Archives of Manitoba or Manitoba Courts. Use only the deceased person's details. If a query would include anyone who may be living, answer the privacy gate in `SKILL.md` before submitting it.
+
+**Search MyHeritage for the Manitoba probate court.** In *Canada, Manitoba Probate Registrations*, search for the deceased person's name among entries from 1870. Copy the court and probate year from the hit [S71 @2026-12-11] [S72 @2026-12-11].
+
+**Match the hit to Manitoba's official index.** Use the name, court and probate year to find the entry in the Archives of Manitoba's *Manitoba Estate File Index* for 1870–1984. Keep the death year separate and copy the estate-file number and any book and folio references [S73 @2026-12-11]. Use the Court Registry for later probate and check both indexes for 1984 [S73 @2026-12-11] [S74 @2026-12-11]. Use the Archives' guide to find the location code for a transferred estate file and any referenced probate book. For a file still held by the court, record Manitoba Courts as the custodian [S74 @2026-12-11].
+
 ## Close with a routing packet
 
 Return:
@@ -173,6 +198,6 @@ Return:
 - **Home Child rows:** the agency, the party code, the ship and arrival date, and the agency record request.
 - **Gaps:** registration gaps such as Nova Scotia 1877–1908, years past a cut-off, and restricted series.
 
-- **Ontario estate rows:** the court, index coverage, estate-file number and the file or register locator.
+- **Estate rows:** the court, probate year, index coverage, estate-file number and the file or register locator. For Manitoba, include any separate probate book and folio references.
 
 The model assembles this packet. The researcher decides identity and kinship.

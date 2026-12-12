@@ -66,6 +66,11 @@ for lineage-test interpretation. Follow your citation guide for record citations
 A tree path or inherited haplogroup label does not replace those
 investigations.
 
+To interpret a population-scale longevity estimate based on Geni, take the cohort and outcome
+from the published analysis. In Kaplanis et al., longevity is age at death minus expected
+lifespan. Use the count of collected Geni profiles only to describe the starting dataset.
+[S24, S25]
+
 Each schema below is an investigator-created register, not a Geni upload format. Record a dated
 observation, the input/profile URLs, the saved artifact, its scope and the next unresolved action.
 
@@ -101,6 +106,15 @@ farm name from the parish register. If the name search stalls, search the public
 documented farm and village together to find candidate Geni profiles. Compare the candidate's
 household and dates with the records before accepting the identity. [S5, S6, S7, S8]
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The lookup sends the deceased person's
+recorded name to Geni. Keep living people's details out of the query and answer the privacy gate
+in `SKILL.md` before submitting it.
+
+When a WikiTree branch is sparse, have the researcher use Geni's profile search for the same
+deceased person by recorded name [H29 @2026-12-12], following the comparison reported in the
+WikiTree kickoff discussion [S37† @2026-12-12]. Use additional branches to locate
+records that can test the proposed links [S38 @2026-12-12].
+
 **Artifact schema:** `observed_at, query, search_route, language, candidate_profile_url,
 recorded_name, name_source, family_comparison, disposition, next_action`.
 
@@ -108,6 +122,12 @@ recorded_name, name_source, family_comparison, disposition, next_action`.
 mistaken for a different person or a duplicate profile.
 
 ## 2. Pin the intended pair and inspect blood and in-law paths separately
+
+For a path from the researcher's own profile, have the signed-in researcher open **World Family
+Tree** and read their personal connected-person count in **Statistics**. Use a personal count
+in the millions as Geni's documented sign that the profile is connected [S39 @2026-12-12],
+[H30 @2026-12-12]. Use the page's overall count only for the size of the shared tree
+[H31 @2026-12-12].
 
 1. Open person A's profile and select its green pushpin as the relationship focus. Open person B
    and use the relationship button, documented as **How are they related?** Save both URLs and
@@ -132,10 +152,28 @@ reconstruction. For a child missing from the father's profile, look for named he
 stated relationships in the mother's estate inventory. Compare the full documented sibling group
 with the profile before attributing an omission to an editor. [S9, S10, S11, S12, S13, S14]
 
+When a Geni profile for Swedish-era Finland shows only the later marriage and records suggest
+an earlier spouse went missing, compare the earlier parish wedding entry with any royal
+permission to remarry. Use the spouses' names and any localities given in the permission to
+test the match to the wedding entry. Leave the earlier spouse's fate open if the permission
+gives only the last news. [S14, S31, S32]
+
+When comparing a historical newspaper death notice with a Geni family, record any total child
+count as a separate claim for the parent or couple the notice describes. If the notice counts
+surviving daughters, compare each listed daughter's lifespan with the father's death date.
+Verify the dates in the parish birth and death registers and count only daughters whose dates
+establish that they were alive when he died. A matching survivor count leaves any discrepancy
+in the total open. [S29, S14]
+
 If a household entry gives no clear departure, check the next volume at that locality. Use a
 later appearance cited on the profile to locate the entry. For a proposed family move, use both
 spouses' profiles and any compiled genealogy covering the family to locate dated entries on each
 side of the move. Record which people each entry actually places there. [S14, S15, S16]
+
+When a profile cites a historical Finnish poll-tax roll (*henkikirja*) and the subject has no
+entry as household head, look under the spouse's brother in the cited parish and year.
+Record who heads the household and any relationship the roll explicitly states. Leave kinship
+open when the entry only places the two people in the same household. [S26, S21]
 
 **Artifact schema:** `observed_at, focus_profile_url, target_profile_url, path_category,
 ordered_profile_urls, calculation_information, inconsistency_results, unsupported_links,
@@ -148,6 +186,51 @@ dated tree observation until its required links are supported.
 
 ### Audit the profile's existing sources
 
+If the signed-out view truncates **About**, obscures exact birth or death dates, or shows
+family links without links to original records, have the researcher reopen the same profile
+URL in their own signed-in session and check those fields and links again. [S30 @2026-12-11]
+Profile visibility depends on the viewer's permissions. [H26 @2026-12-11] Record any links
+you cannot inspect as unavailable in that view and leave the profile's sourcing unassessed.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Basic signup sends the
+researcher's name, email address, birth year and gender to Geni. [H28 @2026-12-11]
+Answer the privacy gate in `SKILL.md` before submitting the signup form.
+
+If the **About** preview leads to a Pro trial offer and the researcher chooses to register
+for this check, have them create a free Basic account first. [S30 @2026-12-11], [H27 @2026-12-11]
+
+When a historical Finnish Geni profile lists parents without sources and the subject's surname
+differs from the father's, compare the subject's surname at confirmation and marriage. Use birth
+details and household relationships in the parish books to link the entries and test the listed
+parentage. Keep the listed parents as candidates if the surname is the only discrepancy. Check
+any suspected HisKi match against the original parish entry. [S33, S14, S34]
+
+For a historical Geni profile, have the researcher check the earliest dated communion-book
+entries cited for the proposed parent and each listed child [S14]. If those entries begin
+after the children reached adulthood, check what relationship the entries actually state.
+Leave each link unresolved if the entries give no basis for it, as in the Paltamo case reported
+in Kyläkoski's search-result excerpt [S42†]. Check the parish's baptism coverage for those birth
+years and look for entries naming the parents where the register covers the period [S14, S43].
+
+When a profile cites a historical Finnish baptism for a godparent mention, browse the cited
+parish volume for the year and locate the entry under the baptized child's name. Check the
+godparent lines for the profile subject and record the name, role and any title as written,
+with the baptism date. [S28, S14]
+
+When a Geni profile cites only part of a historical Finnish communion-book run, have the
+researcher start with the latest relevant volume they can trace from those citations. When the
+surname differs from the one in a newspaper death notice, compare the birth and death years
+in the two sources. If the wife's name also differs, use the notice's approximate marriage
+start and stated duration to estimate when the marriage ended, then check whether her recorded
+death year fits. Verify the dates in the corresponding parish registers where available. Keep
+the name conflicts open when the chronology alone fits. [S29, S14]
+
+When a historical Geni profile gives a place of death and the evidence points to a Swedish
+parish, have the researcher compare the profile's claim with contemporary newspaper notices.
+Record any residence at death the notices report. Check the parish book and moving registers
+for registration at the time of death. Use the localities as leads into the death registers
+and leave the place of death open until a source explicitly locates the death. [S35, S36]
+
 When a profile biography repeats a Wikipedia article, trace the article's references and the
 profile's attribution back to the text they drew on. Count demonstrated copies or adaptations
 as one evidence chain and cite the earliest version you can inspect. [S17, S23]
@@ -159,6 +242,12 @@ evidentiary weight only when a source addresses them. [S18, S23]
 When a proposed death year follows the last listed child, look for a later dated record placing
 the parent alive. Kyläkoski reports that a royal decision placed a mother alive after her
 profile's proposed death year. [S19]
+
+When an unusual given name in a historical ironworks death notice suggests a Walloon connection,
+read the Swedish Walloon genealogy the candidate profile draws on. Check for other people with
+that given name, including within the same family. Compare the candidates' baptism dates and
+spouses with the chronology and family in the parish records before assigning the notice.
+[S26, S27]
 
 ### Attach or cite a document
 
@@ -235,6 +324,12 @@ can approve merges. Pending merges can be viewed, completed or undone in the Mat
 When same-name candidates share a birth year, identify the spouse in the later household entry
 and compare their marriage date with the dated end of the earlier marriage. If the dates overlap,
 test the two-person explanation before deciding whether to merge. [S14, S22, S23]
+
+When a historical Geni merge rests on an approximate birth-date match and a trade that recurs
+in the family, test the possibility of a namesake, as in the case reported in Kyläkoski's
+search-result excerpt [S40†]. Check the later candidate's occupation and marriage in dated
+parish entries [S14, S41]. Leave the identity unresolved until evidence connects that record
+trail to the earlier person.
 
 1. Preserve both candidate URLs, immediate families and sources. Open the second candidate before
    starting **Actions → Merge This Profile** on the first; the documentation recommends this to

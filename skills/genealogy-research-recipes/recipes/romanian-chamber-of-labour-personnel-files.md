@@ -28,7 +28,11 @@ The Harghita guide distinguishes the Brașov Chamber’s Miercurea Ciuc office u
 
 Capture the credential type and date, the trade and employer as written, and any recorded birth details, domicile, religion, ethnicity, signature or attached photograph. Keep the applicant's statements and the credential issuer's findings distinct. If the file carries a portrait, use the labelled attachment and file context to assess its attribution [S1] [S2].
 
-A miss in a single credential series cannot rule out the trade. Record the local office, the series and dates searched, and whether the inventory or underlying files were accessible. Check parallel applications, apprenticeship contracts and renewed credentials before reporting the result [S1] [S2].
+Check credential applications for trade or workplace attestations. Record who attested to the work and the dates they gave. Use the qualification commission’s minutes for the exam result [S1] [S3]. Confirm issuance from the credential or its entry in a register of issued books [S2]. Read receipts and fiscal stamps in the context of the application they accompany [S1] [S5]. A receipt can accompany an unsuccessful application [S4].
+
+For a workshop proprietor, look for the operating permit among the trade-license application’s supporting papers [S1] [S5]. Also check the office inventory for sanitary operating permits filed separately [S2].
+
+A miss in a single credential series cannot rule out the trade. Check the surviving dates and any gaps for the office’s credential series in the inventory. Record the office, series and dates searched. Distinguish gaps in the holdings, limits on access to the inventory or files, and a search of accessible records with no match. Check parallel applications, apprenticeship contracts and renewed credentials before reporting the result [S1] [S2].
 
 **Privacy gate:** <!-- privacy-gate: request --> Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the worker's name, file reference and any eligibility evidence to the archive for a file concerning someone who may be living.
 

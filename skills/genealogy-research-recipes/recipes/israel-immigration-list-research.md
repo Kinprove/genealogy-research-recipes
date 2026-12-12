@@ -33,6 +33,8 @@ Search the person’s pre-arrival name in its original spelling, then search the
 
 Narrow a common name with the guide's search fields: birth year, departure place, arrival date and place, gender, residence, and the father's, mother's or spouse's name. [S3 @2026-11-16]
 
+When several candidates share a name, compare each candidate's indexed age or birth year and former residence, where shown, with the evidence in your notes [S1 @2026-12-12], [S8 @2026-12-12]. Keep the former residence separate from the departure place. [S15 @2026-12-12]
+
 A child who came with the family can be recorded under the father's name. Search for the parents and look for the child beside them; a search by given name with the year of birth or of arrival can also find an entry. [S2], [S4]
 
 If a name search misses and you have the register scans for a known ship or flight, go to its arrival date in the chronological volume. Confirm the date and place in the heading and match the ship or flight wherever it is named before reading the passenger rows. [S3], [S6], [S8]
@@ -44,6 +46,8 @@ The record page shows the transcription above and the scan of the list below. Re
 Call the entry an immigration only when the list heading or the category column says the person arrived as an immigrant. Clerks did not always fill in every field [S3]; if neither says, record the category as unknown. A returning resident already lived in the country, so look for that person's own arrival in an earlier list, or for a birth there.
 
 On the full list page, record each accompanying relative's name and age where shown. Record parents and relatives awaiting the traveler in their stated roles and keep them distinct from the people who traveled. Capture the country of origin and intended destination when recorded, and distinguish the destination from the place of arrival. [S3], [S6], [S7], [S9]
+
+Check the passenger's row for an occupation even when the transcription omits it [S1 @2026-12-12], [S3 @2026-12-12], [S8 @2026-12-12]. Record the occupation as written on the scan.
 
 When several entries match the same person, compare the arrival dates, places and voyage headings on the scans. Keep separate trips as separate events and assign each its own arrival category. MyHeritage lists Golda Meyerson more than once, consistent with her documented travel after moving to Palestine in 1921. [S7], [S10]
 
@@ -66,6 +70,6 @@ Use 1944 to identify the IGRA collection and establish the arrival date separate
 ## Return packet
 
 - A search log: each name form and script searched, the filters used and the result.
-- For each hit: the list's heading (place, date, ship or flight), the row, the category as written, how the person arrived, the country of origin and intended destination, and the relatives' names, roles and any recorded ages of companions.
+- For each hit: the list's heading (place, date, ship or flight), the row, the category as written, how the person arrived, the country of origin and intended destination, and the relatives' names, roles and any recorded ages of companions. Include the passenger's indexed age or birth year and former residence where shown, and any occupation read on the scan.
 - A category conclusion for each arrival: immigrant, returning resident, tourist or unknown, with the words on the list that support it.
 - Explicit gaps: name forms not yet searched, a possibly missing list, deportation applications not yet checked.

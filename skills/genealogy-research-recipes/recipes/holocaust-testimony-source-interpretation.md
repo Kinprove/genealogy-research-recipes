@@ -10,7 +10,7 @@ guardrails: [{"id": "HOLOCAUST-TESTIMONY-SOURCE-INTERPRETATION-01", "text": "Rec
 handoff: ["dna-match-outreach-staging", "evidence-proof-judgment"]
 checked: "2026-10-18"
 checked_basis: "opened 18 October 2026"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool", "publish"], "contact": ["contact"]}
 router: {"section": "Central and Eastern Europe", "group": "Jewish records", "order": 1180}
 ---
 
@@ -24,6 +24,7 @@ router: {"section": "Central and Eastern Europe", "group": "Jewish records", "or
 - Recover separated evacuation household cards
 - Keep dated observations distinct from final fate
 - Choose the next retrieval action from the actual gap
+- Submit a Page of Testimony
 - Sources
 
 ## Goal
@@ -34,6 +35,24 @@ Use [evidence/proof judgment](evidence-proof-judgment.md) for resolving identity
 this recipe supplies the source-specific distinctions that must survive that process.
 
 ## Recover the source, not only the name result
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the subject’s name
+and any other names or identifying search terms to Yad Vashem. Answer the privacy gate in
+`SKILL.md` before submitting details about anyone who may be living.
+
+If a family story names a relative who may have been persecuted during the Holocaust, search
+Yad Vashem’s [Central Database of Shoah Victims’ Names](https://collections.yadvashem.org/en/names)
+[H28 @2026-12-11] using the story’s identifying details, following the Dzen author’s suggestion
+from the available excerpt [H27 @2026-12-11]. Treat each result as a lead to its underlying record
+and keep the person’s fate open until the evidence supports a conclusion.
+
+When a named Jewish relative’s local trail ends during World War II, search Yad Vashem’s
+names database for leads to possible Soviet military service [H36 @2026-12-11]. Read the
+wartime place and cause of death together, as in the example from the available excerpt of
+*Finding Your Roots* [H35† @2026-12-11]. When those fields say “the Soviet armed forces” and
+“Soldier,” check the record’s *Status According to Source* [H36 @2026-12-11]. Record “killed in
+military service” as the source’s reported fate when stated. Leave the exact circumstances of
+death open unless the source specifies them.
 
 1. Preserve the record ID, collection title, source type, archive/file/page locator and inspection
    date. Open the source image when available. Keep an uninspected index transcription labelled
@@ -60,6 +79,18 @@ this recipe supplies the source-specific distinctions that must survive that pro
 
 The last two steps are an extraction worksheet, not a claim about a permanent API schema or
 the present behavior of any search filter.
+
+If the names search leaves a gap in the person’s wartime record, search Yad Vashem’s
+[Documents Archive](https://collections.yadvashem.org/en/documents) separately [H42 @2026-12-12].
+For testimony that could mention the person, search by the witness’s name or by the place or
+event they could describe. Look in record group O.3 for written, audio or video survivor
+testimony [H43 @2026-12-12]. Record whether you inspected the testimony itself or only its
+catalogue description.
+
+If the names search turns up no photograph, search Yad Vashem’s
+[Photo Archive](https://collections.yadvashem.org/en/photos) separately [H41 @2026-12-12]
+[H42 @2026-12-12]. Use the caption and provenance to evaluate a candidate. Give facial
+resemblance no evidentiary weight. Record any recognition as the claim of the person who made it.
 
 In a mixed postwar bundle, classify each component instead of inheriting the container's
 “survivors” label or the first document's producer. A component may record deaths, burials,
@@ -174,6 +205,24 @@ Conversely, a later memorial submission does not overrule a wartime observation 
 it was filed later. Keep an unresolved conflict visible instead of choosing the tidiest timeline.
 These are reasoning consequences of the source types, not a reliability ranking for every record.
 
+Once you have matched the survivor across records, compare the stated birthplace and wartime
+episodes in an Arolsen tracing and documentation (T/D) file and a Yad Vashem interview,
+following the comparison from the available excerpt of Velkovich’s talk [H37†]. Use the tracing
+correspondence to identify who supplied the account, when and for what purpose [H38]. Use the
+interview itself, such as a recording in Yad Vashem’s O.3 collection, and retain its date and
+language [H39]. If one account names a camp stay and the other a ghetto escape, check whether
+the dates allow both episodes and whether either account explicitly denies an episode.
+
+If postwar repatriation to Poland is proposed as an explanation for a birthplace discrepancy,
+compare the birthplace and nationality entries in any dated repatriation papers with the two
+accounts [H40]. Leave the reason for the discrepancy open unless the person’s records support it.
+
+Keep a displaced-persons camp stay, a birth or emigration open when a wartime-focused
+survivor interview is silent about it [H33]. If the event appears only in passing, as in
+Velkovich’s example from the available excerpt [H32], keep the reported details as leads.
+Use the camp-period records in [Trace return and resettlement](holocaust-register-and-survivor-list-recovery.md#trace-return-and-resettlement)
+to fill the gap [H34].
+
 ## Choose the next retrieval action from the actual gap
 
 - If an index differs from the image, preserve both readings and identify the layer containing
@@ -220,6 +269,24 @@ contacting a submitter or submitting a correction.
 living. If the user asks to contact one, answer the privacy gate in `SKILL.md` first. Follow its
 Living people rule: use the consent, disclosure and log rules of
 [DNA match outreach staging](dna-match-outreach-staging.md) without its DNA-only items.
+
+## Submit a Page of Testimony
+
+For a confirmed Jewish Holocaust victim, check the names database for an existing Page of
+Testimony before preparing a submission. Prepare a Page if the victim is missing from the database
+or appears only in an archival listing. Prepare another Page only when you have significant new
+information to add [H30].
+
+**Privacy gate:** <!-- privacy-gate: publish --> A Page of Testimony submission sends the victim’s
+name and biographical details, any relatives’ details entered, and the submitter’s name, contact
+details and stated relationship to Yad Vashem. Some details may be visible to names database users.
+Answer the privacy gate in `SKILL.md` before entering data about anyone who may be living [H30].
+
+With the user’s authorization, submit the victim’s name and supported biographical details for
+commemoration in the names database, following the practice Rachel B. Gross describes in her talk
+(from the available excerpt [H29 @2026-12-11]). Use the Page of Testimony link on Yad Vashem’s
+[Remembrance page](https://wwv.yadvashem.org/remembrance.html) [H31 @2026-12-11]. Yad Vashem’s
+guide describes the preservation of signed paper Pages in the Hall of Names [H30 @2026-12-11].
 
 ## Sources
 
