@@ -11,7 +11,7 @@ handoff: []
 checked: "2026-10-21"
 checked_basis: "checked on 2026-10-21"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
-router: {"section": "United States", "group": "Military and maritime service", "order": 2970}
+router: {"section": "United States", "group": "Military and maritime service", "order": 2975}
 ---
 
 # Route pre-1900 U.S. military service by service type before searching or ruling it out

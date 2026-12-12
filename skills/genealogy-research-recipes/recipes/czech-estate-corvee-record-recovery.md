@@ -11,7 +11,7 @@ handoff: ["austrian-confessional-register-routing","historical-place-name-resolu
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Central and Eastern Europe", "group": "Czech lands", "order": 760}
+router: {"section": "Central and Eastern Europe", "group": "Czech lands", "order": 762}
 ---
 
 # Recover a Czech holding’s corvée obligation

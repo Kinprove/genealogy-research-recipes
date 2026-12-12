@@ -1,0 +1,41 @@
+---
+id: "stafford-county-early-record-recovery"
+title: "Recover early Stafford County, Virginia, records after a courthouse loss"
+summary: "Find Stafford County’s recovered court orders and follow locality, occupation or militia leads into surviving sources."
+kind: "records"
+scope: {"platforms":[],"tasks":["Aquia quarry payroll","Stafford County order book 1749–1755"]}
+privacy: "none"
+gates: []
+guardrails: [{"id":"STAFFORD-COUNTY-EARLY-RECORD-RECOVERY-01","text":"A miss in an older digest leaves the 1749–1755 order book unsearched."}]
+handoff: ["state-archives-county-records-guides","colonial-virginia-patent-and-northern-neck-recovery","us-military-service-type-record-routing"]
+checked: null
+checked_basis: null
+capabilities: {"browse":["public documentation, catalogues and historical sources"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2970}
+---
+
+# Recover early Stafford County, Virginia, records after a courthouse loss
+
+According to the presenter, use Jerrilynn Eby’s books to find leads in Stafford County’s scattered early records [S1†].
+
+## Recover the 1749–1755 order book
+
+A miss in an older digest leaves the 1749–1755 order book unsearched. The volume recovered in 2011 is a Stafford deputy clerk’s 1791 transcription of the court’s orders. Use Eby’s edition to locate the entry or go directly to the volume on film [S3] [S4].
+
+In the Library of Virginia’s Stafford County microfilm list, look under **Additional Records** for *Order Book, 1749–1755*, reel 59, 374 pages, marked for interlibrary loan. Check the filmed pages for the dated court session and record the page and the parties’ roles. Cite the filmed clerk’s transcription and the printed edition separately when you use both [S2 @2026-12-11].
+
+## Choose a book by locality or role
+
+Use Potomac Run to choose the locality history. Search *Land of Herrings and Persimmons* from Potomac Run north to Chappawamsic Run and *Land of Hogs and Wildcats* from Potomac Run south to the Rappahannock. Carry the named tract, mill or watercourse into land and court records. Use *Men of Mark* for an elected or appointed official or a listed license holder. Carry the office or license and its date to the issuing body’s records [S5].
+
+For work in the iron industry, start with *Laying the Hoe*. For Accokeek Furnace, check its transcription of the 1749–1760 business ledger and record the wording that links the person to the furnace [S5].
+
+For a freestone worker, start with *The Great Rock of Aquia* [S5]. Use the Frederick Manning Collection locator given by Jerrilynn Eby MacGregor for the public quarry in 1794, *Miscellaneous Records from 1794*, box 43. Check the July payroll and the surviving portions for June and August. Record the role given on the roll and keep the worker and any named enslaver or payee in separate fields [S7].
+
+## Read the militia abstracts by year
+
+Use Eby’s *45th Regiment of Virginia Militia* for the 1781–1856 reports. Search by name and follow each indexed year. The reports name officers and include lists of men who missed required musters. A miss in those lists leaves membership open. Check the dated report for the role it gives and follow a biographical note back to the record it cites [S6].
+
+## Sources
+
+[Source bibliography and credits](../sources/stafford-county-early-record-recovery.md).

@@ -11,7 +11,7 @@ handoff: ["dutch-civil-church-record-recovery"]
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1330}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1362}
 ---
 
 # Recover and read an Amsterdam City Archives register entry
