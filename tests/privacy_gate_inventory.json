@@ -6976,5 +6976,1157 @@
   "kind": "third-party-tool",
   "action": "Open the Bio Check link for the flagged deceased ancestor",
   "checkpoint": "Opening the person pop-up’s Bio Check link sends the selected deceased ancestor’s profile ID to the WikiTree-hosted BioCheck app for a biography check."
+ },
+ {
+  "recipe": "agelong-tree-filtered-branch-save.md",
+  "kind": "export",
+  "action": "Save the filtered people as a separate local file",
+  "checkpoint": "The filtered people and their attached records"
+ },
+ {
+  "recipe": "allen-county-genealogy-center-onsite-access.md",
+  "kind": "third-party-tool",
+  "action": "Run the planned database searches",
+  "checkpoint": "name and any other identifying terms entered"
+ },
+ {
+  "recipe": "altai-archive-digital-reading-room.md",
+  "kind": "third-party-tool",
+  "action": "Have the user sign in or register with the Altai archive",
+  "checkpoint": "The archive account receives the researcher’s login or registration details. A payment provider receives the researcher’s billing details and pass reference. Apply the privacy gate in the shared skill and have the user enter their own account and payment information."
+ },
+ {
+  "recipe": "americanancestors-collection-routing.md",
+  "kind": "third-party-tool",
+  "action": "Search the chosen American Ancestors database",
+  "checkpoint": "Submitting a named query sends the subject’s name and any entered dates, places or relatives’ names to American Ancestors."
+ },
+ {
+  "recipe": "americanancestors-collection-routing.md",
+  "kind": "third-party-tool",
+  "action": "Enter a named manuscript query",
+  "checkpoint": "A named manuscript query sends the subject’s name and any identifying terms to the Digital Library & Archives or the Wyner Center’s finding-aid search."
+ },
+ {
+  "recipe": "americanancestors-collection-routing.md",
+  "kind": "third-party-tool",
+  "action": "Submit a named newspaper query",
+  "checkpoint": "A named newspaper query sends the subject’s name and any entered dates and places to NewspaperArchive."
+ },
+ {
+  "recipe": "amsterdam-sephardic-notarial-deed-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the archive’s deed index under each recorded name",
+  "checkpoint": "The lookup sends the historical parties’ recorded names"
+ },
+ {
+  "recipe": "ancestry-duplicate-profile-reconciliation.md",
+  "kind": "link",
+  "action": "After authorization, open **Tools → Merge with duplicate**",
+  "checkpoint": "Identify the living people whose names, facts or family links could become visible"
+ },
+ {
+  "recipe": "arizona-pioneers-home-resident-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the **Arizona, Yavapai County, Pioneers’ Home Resident Ledger and Index",
+  "checkpoint": "A query sends the resident’s name and any entered birth, place or parent details to FamilySearch"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Search for the family in",
+  "checkpoint": "The subject’s name, birth details and parish terms"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "request",
+  "action": "For an eligible undigitized court book",
+  "checkpoint": "The archive and volume locator go to ArkivDigital"
+ },
+ {
+  "recipe": "austro-hungarian-wounded-list-recovery.md",
+  "kind": "publish",
+  "action": "Save the verified DES transcription",
+  "checkpoint": "Saving sends the historical soldiers’ names"
+ },
+ {
+  "recipe": "berlin-postwar-family-document-recovery.md",
+  "kind": "upload",
+  "action": "Add the cleared images through Mein Beitrag",
+  "checkpoint": "Family scans and contextual details about the people named or shown go to the Berlin 1945 project’s Transcribathon account."
+ },
+ {
+  "recipe": "berlin-postwar-family-document-recovery.md",
+  "kind": "publish",
+  "action": "Submit the cleared contribution with Veröffentlichen",
+  "checkpoint": "The contribution’s family images and descriptive fields about the people shown or named go to project reviewers and then to the public."
+ },
+ {
+  "recipe": "bochum-mining-workforce-record-recovery.md",
+  "kind": "request",
+  "action": "Request a check of the named employer’s staff records",
+  "checkpoint": "The worker’s name, known birth details and employment clues"
+ },
+ {
+  "recipe": "bordeaux-foreign-resident-register-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Use the collection’s own search fields",
+  "checkpoint": "The deceased resident’s name, commune and year range go to Geneanet."
+ },
+ {
+  "recipe": "borland-genetics-ancestor-reconstruction.md",
+  "kind": "upload",
+  "action": "Upload the consented input kits",
+  "checkpoint": "Raw autosomal files of the participating children"
+ },
+ {
+  "recipe": "borland-genetics-ancestor-reconstruction.md",
+  "kind": "export",
+  "action": "Export the existing chromosome map",
+  "checkpoint": "Each participating child's DNA Painter map CSV"
+ },
+ {
+  "recipe": "borland-genetics-ancestor-reconstruction.md",
+  "kind": "upload",
+  "action": "Upload each cleared phase-map CSV",
+  "checkpoint": "The selected segment intervals, side assignments"
+ },
+ {
+  "recipe": "borland-genetics-ancestor-reconstruction.md",
+  "kind": "link",
+  "action": "Link the phase map to the corresponding child's derived mono kit",
+  "checkpoint": "The link associates that child's segment assignments"
+ },
+ {
+  "recipe": "bremen-postwar-emigrant-card-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search Arolsen Archives’ online holdings for the emigrant",
+  "checkpoint": "The emigrant’s name and any birth details used to distinguish matches go to the Arolsen Archives online search"
+ },
+ {
+  "recipe": "bremen-testament-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the Die MAUS name index",
+  "checkpoint": "The historical testator’s name goes to the Die MAUS name index. Keep living people’s details out of the query."
+ },
+ {
+  "recipe": "bremen-testament-book-recovery.md",
+  "kind": "export",
+  "action": "Download the matching testament image",
+  "checkpoint": "The testament-book image and its named parties’ historical details go from Arcinsys to the user’s device."
+ },
+ {
+  "recipe": "british-army-list-officer-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search MyHeritage collection 21002",
+  "checkpoint": "A named index query sends the officer’s name"
+ },
+ {
+  "recipe": "british-army-wwii-service-reconstruction.md",
+  "kind": "third-party-tool",
+  "action": "Search Discovery by the soldier’s name",
+  "checkpoint": "Discovery receives the name and any birth details entered for a soldier who may be living. Apply the privacy gate in the shared skill before submitting those details."
+ },
+ {
+  "recipe": "british-army-wwii-service-reconstruction.md",
+  "kind": "request",
+  "action": "Request the matched service file under its access rules",
+  "checkpoint": "The selected archive or ministry receives the serviceperson’s identifying details and reference, the applicant’s details and any required supporting proof. Apply the privacy gate in the shared skill before requesting a file that may name a living person."
+ },
+ {
+  "recipe": "british-child-migrant-records-in-australia.md",
+  "kind": "contact",
+  "action": "Ask the Trust about a family-tracing referral",
+  "checkpoint": "The former child migrant's identity, the research question and any authorized migration or care details go to the Child Migrants Trust."
+ },
+ {
+  "recipe": "compgen-genealogienetz-source-search.md",
+  "kind": "third-party-tool",
+  "action": "Enter the historical name or locality",
+  "checkpoint": "query terms for the person under study"
+ },
+ {
+  "recipe": "connecticut-genealogy-index-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Enter the subject’s name in the index",
+  "checkpoint": "The Connecticut Genealogy Index receives each searched person’s name and any dates or places entered."
+ },
+ {
+  "recipe": "connecticut-genealogy-index-recovery.md",
+  "kind": "request",
+  "action": "Request the certificate from the eligible office",
+  "checkpoint": "A certificate request sends the named person’s event details and any required applicant identification or relationship proof to the town registrar or state vital-records office."
+ },
+ {
+  "recipe": "cyprus-detention-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the JDC Names Database for a missing detainee or relative",
+  "checkpoint": "JDC Archives receives the detainee or relative name and any locality or ship filters entered"
+ },
+ {
+  "recipe": "danish-1864-casualty-and-captivity-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the **1864-Arkivet** for the soldier",
+  "checkpoint": "A historical soldier's name or unit entered in the archive search goes to Historiecenter Dybbøl Banke"
+ },
+ {
+  "recipe": "danish-building-case-file-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Use DinGeo’s building-case lead",
+  "checkpoint": "A property query sends the historical property address"
+ },
+ {
+  "recipe": "depeve-person-search-and-identity-review.md",
+  "kind": "third-party-tool",
+  "action": "Submit a historical person query",
+  "checkpoint": "The query sends the historical subject’s entered name"
+ },
+ {
+  "recipe": "dnagedcom-local-gather-workflow.md",
+  "kind": "third-party-tool",
+  "action": "Gather matches for the authorized kit",
+  "checkpoint": "The tester’s kit and the matches’ names, identifiers, shared-DNA amounts and any selected shared-match links go from the testing account to DNAGedcom Client on the user’s device. Clear the gate before enabling any additional data types."
+ },
+ {
+  "recipe": "dutch-cabr-case-file-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search Oorlog voor de Rechter’s public name index",
+  "checkpoint": "The name and any birth details used in the public query"
+ },
+ {
+  "recipe": "dutch-cabr-case-file-recovery.md",
+  "kind": "request",
+  "action": "Reserve the paper dossier by its inventory number",
+  "checkpoint": "The dossier locator and any required identifying details"
+ },
+ {
+  "recipe": "dutch-cabr-case-file-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the onsite scans for a victim",
+  "checkpoint": "Identifying search terms about a victim"
+ },
+ {
+  "recipe": "dutch-red-cross-german-civil-record-recovery.md",
+  "kind": "request",
+  "action": "Request the relevant NRO extract from CBG",
+  "checkpoint": "The CBG receives the deceased subject’s name"
+ },
+ {
+  "recipe": "dutch-relinquishment-and-adoption-file-access.md",
+  "kind": "request",
+  "action": "Submit the applicant’s own file request",
+  "checkpoint": "The Nationaal Archief would receive the applicant’s identifying details"
+ },
+ {
+  "recipe": "dutch-relinquishment-and-adoption-file-access.md",
+  "kind": "request",
+  "action": "Arrange reading-room consultation",
+  "checkpoint": "A reading-room access request sends the applicant’s identifying details"
+ },
+ {
+  "recipe": "dutch-voc-personnel-and-pay-books.md",
+  "kind": "third-party-tool",
+  "action": "Search VOC: Opvarenden by the worker’s historical name",
+  "checkpoint": "The name or place entered goes to Nationaal Archief or Open Archives"
+ },
+ {
+  "recipe": "east-belgian-wartime-death-dossiers.md",
+  "kind": "request",
+  "action": "ask the State Archives in Eupen about access",
+  "checkpoint": "The deceased person’s name, known dates and any named relative’s identifying details go to Belgium’s Eupen archive office."
+ },
+ {
+  "recipe": "estonian-municipal-and-civil-status-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the Orthodox birth collection in Read&Search",
+  "checkpoint": "A Read&Search query sends a subject's or parents' names"
+ },
+ {
+  "recipe": "familio-locality-research.md",
+  "kind": "link",
+  "action": "Use the locality's **Люди** tab",
+  "checkpoint": "The profile's identity, event and locality go to Familio"
+ },
+ {
+  "recipe": "familio-locality-research.md",
+  "kind": "publish",
+  "action": "post **#хочуНП**",
+  "checkpoint": "The historical place names, coordinates and public source references go to the Familio chat"
+ },
+ {
+  "recipe": "familio-wartime-participant-map.md",
+  "kind": "publish",
+  "action": "Publish a documented participant profile",
+  "checkpoint": "The participant’s event details and linked birthplace or death place"
+ },
+ {
+  "recipe": "familio-wartime-participant-map.md",
+  "kind": "link",
+  "action": "Paste the public profile URL",
+  "checkpoint": "The participant’s public profile URL goes to Familio’s review queue"
+ },
+ {
+  "recipe": "familysearch-user-tree-research-staging.md",
+  "kind": "upload",
+  "action": "Upload the scoped GEDCOM through the working User Tree option",
+  "checkpoint": "The GEDCOM sends profile identities, relationships, facts"
+ },
+ {
+  "recipe": "findmypast-member-tree-search.md",
+  "kind": "third-party-tool",
+  "action": "Open **Search → Tree Search**",
+  "checkpoint": "The ancestor’s name and vital details"
+ },
+ {
+  "recipe": "findmypast-member-tree-search.md",
+  "kind": "contact",
+  "action": "select **Message Tree Owner** from the result",
+  "checkpoint": "the question about a deceased ancestor"
+ },
+ {
+  "recipe": "findmypast-us-catholic-baptism-search.md",
+  "kind": "third-party-tool",
+  "action": "Submit the approved baptism search",
+  "checkpoint": "Findmypast receives the baptism subject’s name"
+ },
+ {
+  "recipe": "finistere-genealogy-centre-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Search the CGF’s RECIF",
+  "checkpoint": "The deceased subject’s name and historical event details enter the CGF database being queried."
+ },
+ {
+  "recipe": "finistere-genealogy-centre-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Use BAGAD for member-submitted family trees",
+  "checkpoint": "The deceased subject’s name and historical event details enter the CGF database being queried."
+ },
+ {
+  "recipe": "finistere-genealogy-centre-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "For a named Breton papermaker follow",
+  "checkpoint": "The deceased subject’s name and historical event details enter the CGF database being queried."
+ },
+ {
+  "recipe": "finistere-genealogy-centre-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "check the CGF’s separate marriage-decree and guardianship resources",
+  "checkpoint": "The deceased subject’s recorded name and locality enter the CGF court-record index."
+ },
+ {
+  "recipe": "finnish-henrik-book-ownership-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Enter a historical person’s name or a book title",
+  "checkpoint": "A person-name search sends the historical person’s name to the Finnish Literature Society"
+ },
+ {
+  "recipe": "french-official-gazette-notice-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For 1806–1918, search MyHeritage collection 14013 as a name index.",
+  "checkpoint": "MyHeritage receives the subject's name and any birth details you enter."
+ },
+ {
+  "recipe": "ftdna-collection-kit-return.md",
+  "kind": "contact",
+  "action": "Draft a replacement inquiry",
+  "checkpoint": "affected tester’s kit identifier if needed"
+ },
+ {
+  "recipe": "ftdna-collection-kit-return.md",
+  "kind": "request",
+  "action": "mail the tester’s kit",
+  "checkpoint": "tester’s cheek samples, kit identifier"
+ },
+ {
+  "recipe": "gedbas-genonline-source-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search GEDBAS for the deceased person",
+  "checkpoint": "The deceased subject’s name and historical search terms go to GEDBAS"
+ },
+ {
+  "recipe": "genealogical-map-layering-in-qgis.md",
+  "kind": "export",
+  "action": "Export the map from Print Layout",
+  "checkpoint": "A map can contain the plotted addresses"
+ },
+ {
+  "recipe": "geneanet-ancestry-and-descendancy-charts.md",
+  "kind": "export",
+  "action": "Download the ancestry table",
+  "checkpoint": "into a PDF on the user's device"
+ },
+ {
+  "recipe": "geneanet-geographic-search.md",
+  "kind": "third-party-tool",
+  "action": "Submit the geographic search with the approved terms",
+  "checkpoint": "associated localities and any other identifying search terms go to Geneanet"
+ },
+ {
+  "recipe": "geneanet-historical-occupation-research.md",
+  "kind": "third-party-tool",
+  "action": "Run the approved occupation search",
+  "checkpoint": "Geneanet receives the occupation"
+ },
+ {
+  "recipe": "geneanet-historical-occupation-research.md",
+  "kind": "third-party-tool",
+  "action": "For suggestions in a profile, type an approved occupation prefix",
+  "checkpoint": "association with the tree subject go to Geneanet"
+ },
+ {
+  "recipe": "geneanet-legion-d-honneur-dossier-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the collection using the name",
+  "checkpoint": "The recipient's historical names and any date or place terms"
+ },
+ {
+  "recipe": "geneanet-legion-d-honneur-dossier-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For a known deceased recipient, use the Grande Chancellerie",
+  "checkpoint": "The deceased candidate's historical name and any award terms"
+ },
+ {
+  "recipe": "geneanet-posthumous-tree-visibility.md",
+  "kind": "third-party-tool",
+  "action": "Save the owner’s choice to retain or delete the tree",
+  "checkpoint": "The account owner’s preservation preference and any optional instructions go to Geneanet."
+ },
+ {
+  "recipe": "geneanet-research-follow-up.md",
+  "kind": "publish",
+  "action": "Use the pencil in the grey cell",
+  "checkpoint": "Saving a correction sends event dates, places or source details to Geneanet"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "third-party-tool",
+  "action": "Register the authorized FamilyTreeDNA profile",
+  "checkpoint": "The authorized tester’s kit and eligible matches’ identifiers"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "third-party-tool",
+  "action": "Have the account holder follow the current wizard’s sign-in prompts",
+  "checkpoint": "The authorized tester’s kit and eligible matches’ identifiers"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "export",
+  "action": "Download the report ZIP from the completion email",
+  "checkpoint": "The ZIP contains the selected tester’s and matches’ identifiers"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "third-party-tool",
+  "action": "Create the AutoLineage profile for the person who tested",
+  "checkpoint": "The selected tester’s and matches’ identifiers and shared-DNA amounts"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "third-party-tool",
+  "action": "Import the FamilyTreeDNA tree HTML",
+  "checkpoint": "Approved tree files, any names and shared cM in filenames"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "third-party-tool",
+  "action": "Import a separately researched match tree",
+  "checkpoint": "Approved tree files, any names and shared cM in filenames"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "link",
+  "action": "Confirm the association before linking",
+  "checkpoint": "Approved tree files, any names and shared cM in filenames"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "third-party-tool",
+  "action": "On the tester’s profile, add ancestors in the tree pane",
+  "checkpoint": "Approved tree files, any names and shared cM in filenames"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "link",
+  "action": "Select the tester as root",
+  "checkpoint": "Approved tree files, any names and shared cM in filenames"
+ },
+ {
+  "recipe": "genetic-affairs-autokinship-and-autolineage.md",
+  "kind": "third-party-tool",
+  "action": "Enter and enable **Include known relationships**",
+  "checkpoint": "Known relationships, proposed generational offsets and verified ancestor links"
+ },
+ {
+  "recipe": "genetic-affairs-autotree-report-reading.md",
+  "kind": "third-party-tool",
+  "action": "Start a FamilyTreeDNA AutoTree analysis",
+  "checkpoint": "The tester’s kit selection and eligible matches’ identifiers"
+ },
+ {
+  "recipe": "gensmarts-research-suggestion-triage.md",
+  "kind": "export",
+  "action": "Export a local GEDCOM",
+  "checkpoint": "Names, dates, places and relationships in the user’s online tree, including any data about people who may be living, leave the tree service for a GEDCOM on the user’s own device."
+ },
+ {
+  "recipe": "gensmarts-research-suggestion-triage.md",
+  "kind": "third-party-tool",
+  "action": "Follow the suggestion’s online link",
+  "checkpoint": "The subject’s name and any identifying dates, including any data about someone who may be living, go to the record provider opened by GenSmarts."
+ },
+ {
+  "recipe": "georgia-vital-record-access-and-copies.md",
+  "kind": "request",
+  "action": "Prepare the registrar request",
+  "checkpoint": "The subject’s identifying details and any required identity or eligibility proof go to the Georgia vital records office."
+ },
+ {
+  "recipe": "gephi-dna-shared-match-graphs.md",
+  "kind": "third-party-tool",
+  "action": "Import the authorized node and edge tables",
+  "checkpoint": "The tester’s and matches’ coded identifiers, shared-cM values and shared-match links go into Gephi Desktop on the user’s device. Use coded labels and keep the key and identifiable notes local."
+ },
+ {
+  "recipe": "german-adoption-birth-register-access.md",
+  "kind": "request",
+  "action": "request the certified birth-register printout",
+  "checkpoint": "The adoptee’s identifying details and required proof"
+ },
+ {
+  "recipe": "german-adoption-birth-register-access.md",
+  "kind": "request",
+  "action": "ask BAFzA for access to the sealed origins record",
+  "checkpoint": "The confidentially born person’s identifying details and any required proof"
+ },
+ {
+  "recipe": "german-allgemeiner-polizei-anzeiger-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the CompGen transcription for the historical notice",
+  "checkpoint": "The historical subject's name or other terms entered in the project search go to CompGen’s DES"
+ },
+ {
+  "recipe": "german-commercial-and-association-registers.md",
+  "kind": "third-party-tool",
+  "action": "Search the historical company or association name",
+  "checkpoint": "The historical entity name and any deceased person’s search terms go to the Länder’s Registerportal."
+ },
+ {
+  "recipe": "german-jewish-surname-adoption-records.md",
+  "kind": "third-party-tool",
+  "action": "Search JewishGen’s Germany database",
+  "checkpoint": "A deceased person’s historical surname and locality are sent to JewishGen."
+ },
+ {
+  "recipe": "german-postwar-family-tracing-records.md",
+  "kind": "request",
+  "action": "Send a Second World War tracing inquiry",
+  "checkpoint": "The sought person’s historical identifiers and last contact details"
+ },
+ {
+  "recipe": "german-postwar-family-tracing-records.md",
+  "kind": "request",
+  "action": "Submit a Heimatortskartei request",
+  "checkpoint": "The displaced family’s names, former home locality and migration clues"
+ },
+ {
+  "recipe": "german-reich-consular-register-recovery.md",
+  "kind": "contact",
+  "action": "Contact the Political Archive before arranging a first reading-room visit",
+  "checkpoint": "The Political Archive receives the researcher’s contact details, research topic and archival signature. Send only required third-party details after applying the privacy gate in the shared skill."
+ },
+ {
+  "recipe": "gramps-web-family-archive.md",
+  "kind": "upload",
+  "action": "Enter authorized person and event data",
+  "checkpoint": "Family names, dates, places and relationships go to the selected Gramps Web instance and its permitted users."
+ },
+ {
+  "recipe": "gramps-web-family-archive.md",
+  "kind": "link",
+  "action": "Connect the parent and child profiles",
+  "checkpoint": "Family relationships become linked between named profiles on the selected Gramps Web instance and visible under its permissions."
+ },
+ {
+  "recipe": "gramps-web-family-archive.md",
+  "kind": "upload",
+  "action": "Upload the archive image",
+  "checkpoint": "The photo file and metadata, including everyone pictured, go to the Gramps Web server and are subject to its media visibility settings."
+ },
+ {
+  "recipe": "gramps-web-family-archive.md",
+  "kind": "link",
+  "action": "Link a supported photo region",
+  "checkpoint": "The named profile and selected photo region become connected in the Gramps Web gallery under that instance's permissions."
+ },
+ {
+  "recipe": "gramps-web-family-archive.md",
+  "kind": "link",
+  "action": "Move the intended profile picture",
+  "checkpoint": "The photo chosen for the named person's profile will be displayed to viewers of that profile in Gramps Web."
+ },
+ {
+  "recipe": "gramps-web-family-archive.md",
+  "kind": "publish",
+  "action": "Publish an authorized family story",
+  "checkpoint": "The story, names and attached family material will be visible in the selected Gramps Web blog to the permitted audience."
+ },
+ {
+  "recipe": "guernsey-occupation-and-evacuee-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the Occupation forms by name",
+  "checkpoint": "The subject's name and any date or place filters go to Findmypast."
+ },
+ {
+  "recipe": "guernsey-occupation-and-evacuee-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the evacuee and passenger lists",
+  "checkpoint": "The evacuee's name and any year or route filters go to Findmypast."
+ },
+ {
+  "recipe": "hapi-dna-parent-side-detection.md",
+  "kind": "third-party-tool",
+  "action": "Paste the pair’s shared autosomal segments",
+  "checkpoint": "The two testers’ shared autosomal segment coordinates"
+ },
+ {
+  "recipe": "human-lineage-profile-and-relationship-search.md",
+  "kind": "third-party-tool",
+  "action": "Search Human Lineage by historical name",
+  "checkpoint": "The historical names, date bounds, places"
+ },
+ {
+  "recipe": "icapgen-four-generation-project-screening.md",
+  "kind": "third-party-tool",
+  "action": "Send the minimum cleared pedigree rows for screening",
+  "checkpoint": "A pedigree prompt can disclose dates and places"
+ },
+ {
+  "recipe": "indiana-adoption-record-recovery.md",
+  "kind": "request",
+  "action": "Use the registrar’s adoption forms to request",
+  "checkpoint": "The registry request sends the applicant’s identity"
+ },
+ {
+  "recipe": "indiana-adoption-record-recovery.md",
+  "kind": "request",
+  "action": "Request the specific court document",
+  "checkpoint": "A court-file request can disclose the requester’s identity"
+ },
+ {
+  "recipe": "irish-coastguard-service-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "plot the dated postings on a computer",
+  "checkpoint": "station and birthplace labels"
+ },
+ {
+  "recipe": "irish-coastguard-service-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "save an outline from a boundary",
+  "checkpoint": "station and birthplace labels"
+ },
+ {
+  "recipe": "irish-foreign-birth-registration-document-chain.md",
+  "kind": "third-party-tool",
+  "action": "use its birth-date, birthplace and ancestor questions",
+  "checkpoint": "The applicant's birth timing and birthplace and the qualifying relative's relationship and birthplace"
+ },
+ {
+  "recipe": "irish-foreign-birth-registration-document-chain.md",
+  "kind": "request",
+  "action": "prepare an unsent enquiry for the Foreign Births Registration section",
+  "checkpoint": "The parent's identifying details and the applicant's relationship to that parent"
+ },
+ {
+  "recipe": "irish-foreign-birth-registration-document-chain.md",
+  "kind": "request",
+  "action": "obtain an original civil birth certificate showing parental details",
+  "checkpoint": "The applicant's, parent's or grandparent's birth, marriage or name details"
+ },
+ {
+  "recipe": "irish-foreign-birth-registration-document-chain.md",
+  "kind": "contact",
+  "action": "Have the application-form witness certify the applicant's current state-issued photo ID copy",
+  "checkpoint": "The applicant's current photo ID goes to the application-form witness"
+ },
+ {
+  "recipe": "italian-nominative-census-household-recovery.md",
+  "kind": "request",
+  "action": "Request the identified family sheet",
+  "checkpoint": "The request sends the researcher’s contact information and the named household’s historical identifying details to the municipal archive"
+ },
+ {
+  "recipe": "jewish-displaced-persons-camp-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the Arolsen postwar card file for each parent",
+  "checkpoint": "Names and any identifying birth details go to the Arolsen Archives search"
+ },
+ {
+  "recipe": "jewish-displaced-persons-camp-record-recovery.md",
+  "kind": "request",
+  "action": "Request the civil entry from the registrar",
+  "checkpoint": "The child’s identifying details and any required parental details"
+ },
+ {
+  "recipe": "jewish-wimpel-inscription-and-provenance.md",
+  "kind": "contact",
+  "action": "Ask the known recipient whether the binder traveled with the scroll",
+  "checkpoint": "A transfer inquiry sends the researcher’s contact details and the historical scroll and binder identifiers to the known holder"
+ },
+ {
+  "recipe": "jewish-wimpel-inscription-and-provenance.md",
+  "kind": "third-party-tool",
+  "action": "Register with CJH Library Services",
+  "checkpoint": "Registration sends the researcher’s account details to the Center for Jewish History’s library service"
+ },
+ {
+  "recipe": "jewish-wimpel-inscription-and-provenance.md",
+  "kind": "request",
+  "action": "Select Request Item on the catalogue record",
+  "checkpoint": "The item request sends the researcher’s account details and the catalogue reference to the Center for Jewish History"
+ },
+ {
+  "recipe": "jewish-wimpel-inscription-and-provenance.md",
+  "kind": "request",
+  "action": "Submit a Photoduplication Request",
+  "checkpoint": "The copy request sends the researcher’s account details, title and page range to the Center for Jewish History"
+ },
+ {
+  "recipe": "krakow-house-number-and-mortgage-recovery.md",
+  "kind": "request",
+  "action": "Request consultation by fonds and unit",
+  "checkpoint": "The reading-room order sends the fonds and unit identifier"
+ },
+ {
+  "recipe": "krupp-workforce-card-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search CompGen’s Krupp-Werkstammrollen",
+  "checkpoint": "The worker’s name and any birth or employment filters"
+ },
+ {
+  "recipe": "krupp-workforce-card-recovery.md",
+  "kind": "request",
+  "action": "Request a check of the underlying card series",
+  "checkpoint": "The worker’s name, likely plant and approximate employment dates"
+ },
+ {
+  "recipe": "lakonia-village-church-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search for the deceased subject in the Lakonia index",
+  "checkpoint": "The deceased subject’s name and any search dates or identifying village information go to MyHeritage."
+ },
+ {
+  "recipe": "landesarchiv-nrw-digitized-and-reading-room-access.md",
+  "kind": "export",
+  "action": "When DFG-Viewer offers a whole-unit download",
+  "checkpoint": "The archive’s public scans and any names they contain are saved"
+ },
+ {
+  "recipe": "landesarchiv-nrw-digitized-and-reading-room-access.md",
+  "kind": "third-party-tool",
+  "action": "Register in Archive in NRW and use",
+  "checkpoint": "Registration sends the account holder’s identity and account fields"
+ },
+ {
+  "recipe": "landesarchiv-nrw-digitized-and-reading-room-access.md",
+  "kind": "request",
+  "action": "Choose the VERA request by the outcome needed",
+  "checkpoint": "The archive receives the reference, applicant details and any named subjects"
+ },
+ {
+  "recipe": "latter-day-saint-patriarchal-blessing-recovery.md",
+  "kind": "request",
+  "action": "prepare a request for the historical blessing",
+  "checkpoint": "requester’s identity, the deceased recipient’s identifiers"
+ },
+ {
+  "recipe": "leningrad-defence-medal-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the medal database",
+  "checkpoint": "A search sends the queried name"
+ },
+ {
+  "recipe": "leningrad-siege-residence-and-evacuation.md",
+  "kind": "third-party-tool",
+  "action": "Search the Book of Memory by the historical name",
+  "checkpoint": "search sends names, birth details or historical addresses"
+ },
+ {
+  "recipe": "leningrad-siege-residence-and-evacuation.md",
+  "kind": "third-party-tool",
+  "action": "Search the evacuation records for the named person",
+  "checkpoint": "evacuation search sends the queried person’s name"
+ },
+ {
+  "recipe": "leuven-aldermens-register-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the transcribed text for the recorded historical names",
+  "checkpoint": "The historical name or place entered goes to Leuven’s Itinera Nova portal"
+ },
+ {
+  "recipe": "lgbtq-historical-family-evidence.md",
+  "kind": "third-party-tool",
+  "action": "searching the Interactive AIDS Quilt by name",
+  "checkpoint": "A named memorial query sends the person’s name to the National AIDS Memorial"
+ },
+ {
+  "recipe": "lgbtq-historical-family-evidence.md",
+  "kind": "third-party-tool",
+  "action": "carry the quilt block number into",
+  "checkpoint": "A follow-up search sends the memorial block number to the Library of Congress"
+ },
+ {
+  "recipe": "lgbtq-historical-family-evidence.md",
+  "kind": "contact",
+  "action": "ask the living relative privately how they want",
+  "checkpoint": "A private wording request goes only to the living relative"
+ },
+ {
+  "recipe": "lgbtq-historical-family-evidence.md",
+  "kind": "publish",
+  "action": "Publish the agreed account only",
+  "checkpoint": "Publication sends the proposed account and any approved identifying details"
+ },
+ {
+  "recipe": "limburg-aezel-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Submit the person query",
+  "checkpoint": "any named relatives go to AEZEL"
+ },
+ {
+  "recipe": "living-dna-match-investigation.md",
+  "kind": "contact",
+  "action": "Use Living DNA’s in-site messaging only after",
+  "checkpoint": "A message through Living DNA exposes"
+ },
+ {
+  "recipe": "louisiana-adoptee-original-birth-certificate.md",
+  "kind": "request",
+  "action": "request an uncertified copy of the sealed original",
+  "checkpoint": "The adoptee’s identity, required identification"
+ },
+ {
+  "recipe": "mitoydna-legacy-kit-comparison.md",
+  "kind": "upload",
+  "action": "Open **Kits** and **Create New Kit**",
+  "checkpoint": "result file or manually entered marker values"
+ },
+ {
+  "recipe": "mitoydna-legacy-kit-comparison.md",
+  "kind": "link",
+  "action": "Add the tree URL only",
+  "checkpoint": "tree URL and its association with the tester’s kit"
+ },
+ {
+  "recipe": "mitoydna-legacy-kit-comparison.md",
+  "kind": "third-party-tool",
+  "action": "Enter authorized kit IDs",
+  "checkpoint": "compared testers’ kit IDs go into"
+ },
+ {
+  "recipe": "moscow-central-state-archive-reading-room.md",
+  "kind": "third-party-tool",
+  "action": "Submit the reading-room registration form",
+  "checkpoint": "The applicant’s own registration and identity details"
+ },
+ {
+  "recipe": "moscow-central-state-archive-reading-room.md",
+  "kind": "request",
+  "action": "Request the located case for reading-room consultation",
+  "checkpoint": "The archive receives the case locator"
+ },
+ {
+  "recipe": "myheritage-person-discovery-audit.md",
+  "kind": "link",
+  "action": "Apply the whole Person Discovery",
+  "checkpoint": "Imported profiles, relationships, facts and any photos become linked in the destination MyHeritage tree."
+ },
+ {
+  "recipe": "myheritage-site-member-profile-association.md",
+  "kind": "link",
+  "action": "Associate the site member by entering the tree profile name",
+  "checkpoint": "The association links the member’s MyHeritage account to the selected person’s profile"
+ },
+ {
+  "recipe": "myheritage-site-member-profile-association.md",
+  "kind": "link",
+  "action": "Correct an existing association with",
+  "checkpoint": "Correcting the link replaces the selected profile on the member’s MyHeritage account"
+ },
+ {
+  "recipe": "myheritage-tree-view-scope.md",
+  "kind": "export",
+  "action": "Download the Color mode fan chart",
+  "checkpoint": "The fan chart can carry the root person’s identity, ancestral surnames, branch information and any displayed country flags from MyHeritage to the user’s device."
+ },
+ {
+  "recipe": "nazi-biomedical-victim-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the public victims database by name",
+  "checkpoint": "A name search sends the historical subject’s name"
+ },
+ {
+  "recipe": "nazi-biomedical-victim-record-recovery.md",
+  "kind": "request",
+  "action": "Use the Information for Relatives form",
+  "checkpoint": "The relative’s identifiers, the requester’s identifying"
+ },
+ {
+  "recipe": "nazi-era-imposed-given-name-annotations.md",
+  "kind": "request",
+  "action": "Request the supporting notification",
+  "checkpoint": "A request sends historical names and a register locator plus any required identity or kinship proof to the Standesamt or its archival successor"
+ },
+ {
+  "recipe": "north-rhine-westphalia-denazification-file-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search Archive NRW for the person",
+  "checkpoint": "A name search sends the subject’s entered name"
+ },
+ {
+  "recipe": "north-rhine-westphalia-denazification-file-recovery.md",
+  "kind": "request",
+  "action": "Use the committee and file reference to request consultation or a copy",
+  "checkpoint": "A reading-room or copy request sends the subject’s identifying details"
+ },
+ {
+  "recipe": "polish-wwii-army-ussr-record-recovery.md",
+  "kind": "request",
+  "action": "Prepare a personal-file request",
+  "checkpoint": "A personal-file request sends the soldier’s identifiers and any required applicant details"
+ },
+ {
+  "recipe": "portuguese-grandparent-nationality-document-chain.md",
+  "kind": "request",
+  "action": "For a missing certificate, check the issuing registry’s access rule",
+  "checkpoint": "Names, birth details and any required eligibility evidence"
+ },
+ {
+  "recipe": "quebec-adoption-history-access.md",
+  "kind": "request",
+  "action": "Request the summary using the applicable form",
+  "checkpoint": "The applicant’s identity and required proofs and the adoptee’s identifying and adoption details"
+ },
+ {
+  "recipe": "reichsbahn-personnel-notice-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search VFFOW’s railway personnel database by name",
+  "checkpoint": "A named railway search sends the worker’s given name"
+ },
+ {
+  "recipe": "relatives-at-rootstech-match-scope.md",
+  "kind": "publish",
+  "action": "Opt in to Relatives at RootsTech",
+  "checkpoint": "The user’s name and home country, any optional state and portrait, and the relationship display go to FamilySearch and become visible to other participants according to the sharing settings."
+ },
+ {
+  "recipe": "rhineland-palatinate-forced-sterilization-files.md",
+  "kind": "request",
+  "action": "Ask the holding archive for a case-specific access decision",
+  "checkpoint": "The subject’s identifying details and any required kinship proof go to the holding archive"
+ },
+ {
+  "recipe": "rhineland-palatinate-forced-sterilization-files.md",
+  "kind": "publish",
+  "action": "Anonymize people in any findings prepared for publication",
+  "checkpoint": "Anonymized findings from the victim’s and relatives’ sensitive records go to the intended publication audience"
+ },
+ {
+  "recipe": "rio-de-janeiro-consular-immigration-card-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search for the deceased traveller by name",
+  "checkpoint": "The deceased traveller’s name and any identifying search dates go to MyHeritage or FamilySearch."
+ },
+ {
+  "recipe": "royal-navy-rating-service-and-ship-logs.md",
+  "kind": "third-party-tool",
+  "action": "Search the ratings’ registers by service number",
+  "checkpoint": "The naval records search site receives the sailor’s name"
+ },
+ {
+  "recipe": "russian-diaspora-obituary-index.md",
+  "kind": "third-party-tool",
+  "action": "Enter the Russian surname in",
+  "checkpoint": "A named query sends the searched person’s name and any entered biographical details"
+ },
+ {
+  "recipe": "russian-zags-death-record-recovery.md",
+  "kind": "request",
+  "action": "Draft the request for a repeat death certificate",
+  "checkpoint": "The deceased subject’s identifiers and any identity or kinship proof"
+ },
+ {
+  "recipe": "russian-zags-death-record-recovery.md",
+  "kind": "request",
+  "action": "Draft a written ZAGS request for Form 12",
+  "checkpoint": "The deceased subject’s identifiers and any identity or kinship proof"
+ },
+ {
+  "recipe": "ryazan-state-archive-reading-room.md",
+  "kind": "request",
+  "action": "Book the reading-room slot",
+  "checkpoint": "The Ryazan State Archive receives the researcher’s contact and booking details"
+ },
+ {
+  "recipe": "slovenian-genealogical-index-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the public Slovenian Genealogical Index",
+  "checkpoint": "sends the subject’s name and any place or date filters to the Slovenian Genealogy Society’s search tool"
+ },
+ {
+  "recipe": "soviet-1926-population-census-recovery.md",
+  "kind": "request",
+  "action": "draft a request naming the census form",
+  "checkpoint": "archive serving the census locality receives"
+ },
+ {
+  "recipe": "soviet-civilian-forced-labor-record-recovery.md",
+  "kind": "request",
+  "action": "Draft the forced-labor records request",
+  "checkpoint": "The applicant’s contact details, the subject’s identifying details and the recorded removal and work locations go to the State Archive of the Russian Federation. Clear the gate for anyone who may be living before sending the draft."
+ },
+ {
+  "recipe": "svenska-herrgardar-estate-and-owner-search.md",
+  "kind": "third-party-tool",
+  "action": "search for an estate or enter the surname of a confirmed deceased owner",
+  "checkpoint": "The estate name or the deceased owner’s or occupier’s surname goes to Svenska herrgårdar."
+ },
+ {
+  "recipe": "sveriges-dodbok-death-index-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search Sveriges dödbok on Rötter",
+  "checkpoint": "The subject’s name and any entered dates or localities go to Rötter for the web query"
+ },
+ {
+  "recipe": "swiss-historical-telephone-directory-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search a confirmed deceased subscriber by name",
+  "checkpoint": "The historical name and any entered place or date go to historic.localsearch."
+ },
+ {
+  "recipe": "synagogue-yahrzeit-plaque-evidence.md",
+  "kind": "publish",
+  "action": "Submit the cleared plaque index to JewishGen",
+  "checkpoint": "Publishing plaque transcriptions or images sends names, dates, and any family or dedication details to JewishGen and its readers."
+ },
+ {
+  "recipe": "texas-county-marriage-licenses-and-returns.md",
+  "kind": "request",
+  "action": "Ask the licensing county clerk for the loose marriage license and officiant’s return",
+  "checkpoint": "The couple’s names, approximate marriage date and any required proof go to the licensing county clerk"
+ },
+ {
+  "recipe": "treealive-migration-and-place-audit.md",
+  "kind": "third-party-tool",
+  "action": "Open a minimized GEDCOM in TreeAlive",
+  "checkpoint": "TreeAlive reads the GEDCOM in the browser"
+ },
+ {
+  "recipe": "treealive-migration-and-place-audit.md",
+  "kind": "link",
+  "action": "Authorize a FamilySearch read-only connection",
+  "checkpoint": "An authorized FamilySearch sign-in gives TreeAlive read-only access"
+ },
+ {
+  "recipe": "turkish-edevlet-lineage-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Have the eligible Turkish citizen open Alt-Üst Soy Bilgisi Sorgulama",
+  "checkpoint": "The user sends their own authentication details directly"
+ },
+ {
+  "recipe": "turkish-edevlet-lineage-recovery.md",
+  "kind": "request",
+  "action": "Request a separate civil-registration extract",
+  "checkpoint": "The civil-registration authority receives the applicant’s identity"
+ },
+ {
+  "recipe": "us-korean-war-missing-personnel-recovery.md",
+  "kind": "contact",
+  "action": "Ask the appropriate service casualty office",
+  "checkpoint": "The consenting family contact’s details and relationship to the missing service member go to the casualty office for that service."
+ },
+ {
+  "recipe": "us-korean-war-missing-personnel-recovery.md",
+  "kind": "export",
+  "action": "Return the labelled sample",
+  "checkpoint": "The consenting donor’s cheek swabs, identifiers and signed consent form go to the Armed Forces DNA Identification Laboratory in the office-approved return package."
+ },
+ {
+  "recipe": "us-social-security-earnings-recovery.md",
+  "kind": "request",
+  "action": "Use Form SSA-7050-F4 to request an itemized statement",
+  "checkpoint": "The request sends the earner’s identifiers"
+ },
+ {
+  "recipe": "us-war-babes-military-record-request.md",
+  "kind": "request",
+  "action": "Submit the completed request sheet",
+  "checkpoint": "The National Personnel Records Center receives the applicant’s identity and contact fields"
+ },
+ {
+  "recipe": "vienna-death-inspection-record-recovery.md",
+  "kind": "request",
+  "action": "Request the inspection finding under the archive’s access rules",
+  "checkpoint": "The Vienna City and Provincial Archives receives the deceased person’s name, death date or JA number and the researcher’s reply details. Apply the privacy gate in the shared skill before requesting a finding that may identify a living person."
+ },
+ {
+  "recipe": "virginia-douglas-register-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For a marriage before 1785, include FamilySearch",
+  "checkpoint": "The names of deceased spouses and their estimated marriage year and place go to FamilySearch."
+ },
+ {
+  "recipe": "vorarlberg-igal-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Search IGAL’s member trees",
+  "checkpoint": "A deceased subject’s historical name, locality or event window enters IGAL’s search."
+ },
+ {
+  "recipe": "webtrees-shared-note-tagging.md",
+  "kind": "publish",
+  "action": "Create one shared note for the research group",
+  "checkpoint": "Saving the tag associates each tagged person or family with a research group on the webtrees server and exposes the note to users who can see it under the tree settings."
+ },
+ {
+  "recipe": "wesel-citizenship-school-and-church-accounts.md",
+  "kind": "contact",
+  "action": "send the edition title and series number",
+  "checkpoint": "The edition details and the requester’s required contact or delivery information"
+ },
+ {
+  "recipe": "western-states-marriage-index-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search one spouse at a time",
+  "checkpoint": "BYU–Idaho or FamilySearch receives the spouses’ names and any locations, dates or other search fields entered."
+ },
+ {
+  "recipe": "westphalia-lippe-jewish-dissenter-registers.md",
+  "kind": "third-party-tool",
+  "action": "Search JuWeL by a historical name",
+  "checkpoint": "The deceased person’s search name, event and locality go to CompGen’s JuWeL index."
+ },
+ {
+  "recipe": "wikitree-dna-relationship-review.md",
+  "kind": "third-party-tool",
+  "action": "Enter the two permitted WikiTree IDs",
+  "checkpoint": "The selected people’s WikiTree IDs go to WikiTree Relationship Finder"
+ },
+ {
+  "recipe": "wikitree-living-notables-profile-access.md",
+  "kind": "contact",
+  "action": "Use the profile’s Trusted List request link",
+  "checkpoint": "the minimum eligibility details for the requester and notable"
+ },
+ {
+  "recipe": "wwii-liberated-prisoner-questionnaire-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search Ancestry’s Second World War liberated-prisoner questionnaire collection",
+  "checkpoint": "Ancestry receives the prisoner’s name"
+ },
+ {
+  "recipe": "zeitpunkt-nrw-newspaper-search-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the OCR for the historical name or event",
+  "checkpoint": "Check whose identifying search terms would go to the public zeit.punktNRW search"
  }
 ]

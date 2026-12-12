@@ -1,0 +1,26 @@
+## Sources
+
+- **S1:** [Family Locket, Back to the Basics with Marriage Records Part 1: Marriage
+  Bonds](https://familylocket.com/back-to-the-basics-with-marriage-records-part-1-marriage-bonds/).
+  Published 2022-12-11. Reviewed web-page, access read.
+  Article read 2026-12-11.
+- **S2:** [North Carolina Office of Archives and History, Overview of Marriage Bonds Filed in the North
+  Carolina State Archives, revised
+  2002](https://loyalist.lib.unb.ca/sites/default/files/Archives%20Informational%20Circular.pdf#page=1).
+  Reviewed pdf, access read.
+  Revised circular read 2026-12-11.
+- **S3:** [North Carolina Digital Collections, catalogue entry for the revised
+  Overview](https://digital.ncdcr.gov/Documents/Detail/overview-of-marriage-bonds-filed-in-the-north-carolina-state-archives/2601500).
+  Reviewed catalogue, access read.
+  Catalogue entry read 2026-12-11.
+- **S4:** [FamilySearch, North Carolina, Marriage Records,
+  1762–2011](https://www.familysearch.org/en/search/collection/1726957). Reviewed catalogue, access read.
+  Collection description and browse instructions read 2026-12-11.
+- **S5:** [State Archives of North Carolina, Marriage Bonds,
+  1741–1868](https://ncarchivesstore.com/marriage-bonds-1741-1868/). Reviewed catalogue, access read.
+  Bond description and index scope read 2026-12-11.
+
+## Credits
+
+- Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- Community guidance and official reference material — Paraphrased with attribution (adapted)

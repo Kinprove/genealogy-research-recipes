@@ -11,7 +11,7 @@ handoff: ["italian-stato-civile-parish-record-recovery", "catholic-parish-dioces
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical record catalogues and images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Western Europe", "group": "Italy", "order": 1430}
+router: {"section": "Western Europe", "group": "Italy", "order": 1438}
 ---
 
 # Recover an Italian emigrant proxy-marriage file across parish, comune and consulate

@@ -11,7 +11,7 @@ handoff: ["newspaper-finder-title-coverage"]
 checked: "2026-12-09"
 checked_basis: "Checked 2026-12-09"
 capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1340}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1363}
 ---
 
 # Recover a historical newspaper notice in Delpher

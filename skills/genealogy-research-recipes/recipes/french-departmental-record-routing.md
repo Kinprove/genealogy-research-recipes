@@ -11,7 +11,7 @@ handoff: ["archival-image-coverage-verification", "evidence-proof-judgment", "fr
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
-router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1320}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1361}
 ---
 
 # Route French records by département, creator, series and access rule

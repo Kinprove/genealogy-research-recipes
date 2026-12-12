@@ -1,0 +1,7 @@
+schema: 1
+sources:
+  - {"id":"S1","kind":"web-page","urls":["https://www.geneanet.org/blog/post/2026/09/toute-votre-genealogie-sur-un-tableau-a-imprimer"],"published":"2026-09-07","retrieved":"2026-12-11","access":"read","rights":null,"basis":"Read 2026-12-11","entry_sha256":"f396f84c3c141f98a5f03b484421a98eccf23b8bb8fe28e4c5e8425c2e7f7d02","claims":["C-e4ecd567652a","C-37f85974accb"],"review":"reviewed"}
+  - {"id":"S2","kind":"help-page","urls":["https://www.geneanet.org/aide/toutes-solutions-imprimer-genealogie-2eme-partie"],"published":null,"retrieved":"2026-12-11","access":"read","rights":null,"basis":"Read 2026-12-11","entry_sha256":"6754580d3b9973e5fdfb8bd3c98bcc198b60d51bdc3d8ff1bfeec7c6d48fa989","claims":["C-37f85974accb"],"review":"reviewed"}
+claims:
+  - {"id":"C-e4ecd567652a","kind":"platform-ui","anchor":"From the starting person's profile, open **Impressions**, choose **Ascendance** or **Descendance**, then open **Listes, tableau et états**. Select **Tableau**, pick the display options and generation count, and confirm [S1 @2026-12-11].","sources":["S1"],"checked":"2026-12-11","stated_as":"fact","review":"reviewed"}
+  - {"id":"C-37f85974accb","kind":"platform-ui","anchor":"Download the ancestry table using **Télécharger le PDF** at the upper right. Geneanet offers that button for ancestry tables. If the task requires a Geneanet-generated PDF of descendants, choose a written descendant list through the same menu [S1 @2026-12-11] [S2 @2026-12-11].","sources":["S1","S2"],"checked":"2026-12-11","stated_as":"fact","review":"reviewed"}
