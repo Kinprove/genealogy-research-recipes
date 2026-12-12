@@ -213,7 +213,7 @@ def pin_sources(name, text, base):
 
 def keep_platform(text, platform):
     """Keep one platform's marked README blocks; drop the other platforms' blocks and all markers."""
-    kept, block, seen, after_dropped = [], None, set(), False
+    kept, block, seen, skip_separator = [], None, set(), False
     for line in text.splitlines(keepends=True):
         marker = PLATFORM_MARKER.fullmatch(line.strip())
         if not marker and re.search(r"<!--\s*platform:", line):
@@ -224,14 +224,18 @@ def keep_platform(text, platform):
                 raise ValueError("README.md: misplaced platform marker: " + line.strip())
             seen.add(name)
             block = name if edge == "start" else None
-            after_dropped = edge == "end" and name != platform
+            skip_separator = edge == "end" and name != platform
+            # A heading below a marker needs a blank line in the source. When
+            # removing that marker, keep just one separator above the heading.
+            if edge == "start" and name == platform and kept and not kept[-1].strip():
+                skip_separator = True
             continue
         if block not in (None, platform):
             continue
-        # The blank line that separated a dropped block from the next one goes with it.
-        if after_dropped and not line.strip():
+        # Skip the separator contributed by a dropped block or a removed marker.
+        if skip_separator and not line.strip():
             continue
-        after_dropped = False
+        skip_separator = False
         kept.append(line)
     if block is not None:
         raise ValueError("README.md: platform block not closed: " + block)

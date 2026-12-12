@@ -218,6 +218,11 @@ class KeepPlatformTests(unittest.TestCase):
         self.assertEqual(dist.keep_platform(self.TEXT, "b"), "## Install\n\nB steps\n\nShared note.\n")
         self.assertEqual(dist.keep_platform(self.TEXT, "c"), "## Install\n\nC steps\n\nShared note.\n")
 
+    def test_heading_after_a_removed_marker_keeps_one_blank_line(self):
+        heading = self.TEXT.replace("B steps", "\n### B\n\nB steps")
+        self.assertEqual(dist.keep_platform(heading, "b"),
+                         "## Install\n\n### B\n\nB steps\n\nShared note.\n")
+
     def test_every_platform_in_the_readme_builds(self):
         text = (ROOT / "README.md").read_text(encoding="utf-8")
         for platform in ("claude", "codex", "hermes", "openclaw"):
