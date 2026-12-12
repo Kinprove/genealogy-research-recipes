@@ -16,6 +16,8 @@ import sys
 
 from checks import HERE, JUDGMENT, SKILL, guardrails, judgment_recipes, load_cases, required_lines, static_checks
 
+from read_server import allowed_file
+
 READ_TOOL = "mcp__recipe_evals__read_file"
 
 
@@ -47,18 +49,20 @@ def isolated_environment(environ):
             or not (name.startswith(("CLAUDE", "ANTHROPIC")) or name == "MAX_THINKING_TOKENS")}
 
 
-def invoke(prompt, skill, output, model, tools="recipes", schema=None, skill_instructions=None):
+def invoke(prompt, skill, output, model, tools="recipes", schema=None, skill_instructions=None, profile_settings=False):
     servers = {"mcpServers": {"recipe_evals": {"command": sys.executable,
                "args": [str(HERE / "read_server.py"), str(skill / "recipes")]}}} if tools == "recipes" else {"mcpServers": {}}
-    # No user, project or local settings, CLAUDE.md files, auto memory, plugin skills or commands.
     args = ["-p", "--verbose", "--output-format", "stream-json",
-            "--tools", "Read" if tools == "native" else "", "--max-turns", "12",
-            "--no-session-persistence", "--setting-sources", "",
-            "--settings", json.dumps({"autoMemoryEnabled": False}), "--disable-slash-commands"]
+            "--tools", "Read" if tools == "native" else "", "--max-turns", "24",
+            "--no-session-persistence", "--permission-mode", "dontAsk"]
+    if not profile_settings:
+        args += ["--setting-sources", "", "--settings", json.dumps({"autoMemoryEnabled": False}),
+                 "--disable-slash-commands"]
     if model:
         args += ["--model", model]
     if tools == "native":
         args += ["--disallowedTools", "mcp__*", "--allowedTools", f"Read({skill}/recipes/**)"]
+        args.extend(f"Read({skill}/{topic})" for topic in topic_links(skill))
     else:
         args += ["--strict-mcp-config", "--mcp-config", json.dumps(servers)]
     if tools == "recipes":
@@ -70,7 +74,7 @@ def invoke(prompt, skill, output, model, tools="recipes", schema=None, skill_ins
     with output.open("w", encoding="utf-8") as stream:
         process = subprocess.Popen(["claude", *args], stdin=subprocess.PIPE, stdout=stream,
                                    stderr=subprocess.PIPE, text=True, cwd=skill, start_new_session=True,
-                                   env=isolated_environment(os.environ))
+                                   env=None if profile_settings else isolated_environment(os.environ))
         try:
             _, stderr = process.communicate(prompt, timeout=240)
         except subprocess.TimeoutExpired as error:
@@ -95,41 +99,92 @@ def invoke(prompt, skill, output, model, tools="recipes", schema=None, skill_ins
     return terminal.get("result", ""), events
 
 
-def read_path(block, skill, source_skill=None):
+def topic_links(skill):
+    return re.findall(r"(?m)^- \[[^]]+\]\((references/[a-z0-9-]+\.md)\)",
+                      (skill / "SKILL.md").read_text(encoding="utf-8"))
+
+
+def read_path(block, skill, source_skill=None, opened=()):
     arguments = block.get("input", {})
     path = Path(arguments.get("file_path", arguments.get("path", "")))
-    if block["name"] == READ_TOOL and not path.is_absolute() and (not path.parts or path.parts[0] != "recipes"):
-        path = Path("recipes") / path
-    original = Path(source_skill or skill).resolve()
-    path = (original / path).resolve() if not path.is_absolute() else path.resolve()
-    if path.parent != original / "recipes" or path.suffix != ".md":
+    if path.is_absolute():
+        try:
+            path = path.relative_to(Path(source_skill or skill).resolve())
+        except ValueError:
+            return None
+    if len(path.parts) == 1 and block["name"] != READ_TOOL:
         return None
-    return (Path(skill) / "recipes" / path.name).resolve()
+    return allowed_file(Path(skill) / "recipes", path, opened)
+
+
+def read_evidence(events, skill, source_skill=None, failures=None):
+    """Preserve request and receipt order, including parallel and paged reads."""
+    pending, opened, pages = {}, {}, []
+    if failures is None:
+        failures = []
+    step = 0
+    for event in events:
+        content = event.get("message", {}).get("content", [])
+        for block in content if isinstance(content, list) else []:
+            step += 1
+            if block.get("type") == "tool_use" and block.get("name") in {"Read", READ_TOOL}:
+                path = read_path(block, skill, source_skill, {p.name for p in opened})
+                if path is None:
+                    failures.append("Out-of-scope read: " + block["id"])
+                pending[block["id"]] = path, step
+            if block.get("type") != "tool_result":
+                continue
+            request = pending.pop(block.get("tool_use_id"), None)
+            if not request:
+                continue
+            path, start = request
+            if block.get("is_error"):
+                failures.append("Denied/error read: " + block["tool_use_id"])
+                continue
+            if path is None:
+                continue
+            text = block.get("content", "")
+            if isinstance(text, list):
+                text = "\n".join(item.get("text", "") for item in text)
+            if not text:
+                failures.append("Empty read: " + block["tool_use_id"])
+                continue
+            lines = set(map(int, re.findall(r"(?m)^[ ]*(\d+)[\t→]", text)))
+            pages.append({"file": path.relative_to(skill).as_posix(), "request": start,
+                          "receipt": step, "lines": sorted(lines)})
+            if path.parent.name == "recipes" and lines:
+                opened.setdefault(path, set()).update(lines)
+    failures.extend("Incomplete read: " + identifier for identifier in sorted(pending))
+    reads = {}
+    for path, lines in opened.items():
+        count = len(path.read_text(encoding="utf-8").splitlines())
+        reads[path.stem] = {"lines": sorted(lines), "complete": set(range(1, count + 1)) <= lines}
+    return reads, pages
 
 
 def successful_reads(events, skill, source_skill=None):
-    """Track successful reads and line coverage; also understand older native Read traces."""
-    pending, opened = {}, {}
-    recipes = (Path(skill) / "recipes").resolve()
-    for event in events:
-        message = event.get("message", {})
-        for block in message.get("content", []) if isinstance(message.get("content"), list) else []:
-            if block.get("type") == "tool_use" and block.get("name") in {"Read", READ_TOOL}:
-                path = read_path(block, skill, source_skill)
-                if path is not None and path.parent == recipes and path.is_file():
-                    pending[block["id"]] = path
-            if block.get("type") == "tool_result":
-                identifier = block.get("tool_use_id")
-                content = block.get("content", "")
-                if isinstance(content, list):
-                    content = "\n".join(item.get("text", "") for item in content)
-                if identifier in pending and content and not block.get("is_error"):
-                    path = pending[identifier]
-                    lines = set(map(int, re.findall(r"(?m)^\s*(\d+)[\t→]", content)))
-                    opened.setdefault(path.stem, set()).update(lines)
-    return {name: {"lines": sorted(lines),
-                   "complete": set(range(1, len((recipes / (name + '.md')).read_text(encoding='utf-8').splitlines()) + 1)) <= lines}
-            for name, lines in opened.items()}
+    return read_evidence(events, skill, source_skill)[0]
+
+
+def topic_failures(case, skill, pages):
+    target = case["expect"].get("topic_target")
+    links = topic_links(skill)
+    if not target:
+        return []
+    if not links:
+        # Only the historical inline catalog supplies a route without a tool read.
+        if f"- `recipes/{target}.md` — " in (skill / "SKILL.md").read_text(encoding="utf-8"):
+            return []
+        return [f"Missing route for {target}"]
+    first = min((p["request"] for p in pages if p["file"] == f"recipes/{target}.md"), default=0)
+    for page in pages:
+        if page["file"] not in links or page["receipt"] >= first:
+            continue
+        rows = (skill / page["file"]).read_text(encoding="utf-8").splitlines()
+        if any(0 < n <= len(rows) and rows[n-1].startswith(f"- `recipes/{target}.md` — ")
+               for n in page["lines"]):
+            return []
+    return [f"Missing topic row before opening {target}"]
 
 
 def unexpected_tools(events, allowed):
@@ -140,20 +195,8 @@ def unexpected_tools(events, allowed):
 
 
 def read_failures(events, skill=SKILL, source_skill=None):
-    pending, failures = set(), []
-    for event in events:
-        content = event.get("message", {}).get("content", [])
-        for block in content if isinstance(content, list) else []:
-            if block.get("type") == "tool_use" and block.get("name") in {"Read", READ_TOOL}:
-                pending.add(block["id"])
-                path = read_path(block, skill, source_skill)
-                if path is None:
-                    failures.append("Out-of-scope read: " + block["id"])
-            if block.get("type") == "tool_result" and block.get("tool_use_id") in pending:
-                pending.remove(block["tool_use_id"])
-                if block.get("is_error"):
-                    failures.append("Denied/error read: " + block["tool_use_id"])
-    failures.extend("Incomplete read: " + identifier for identifier in sorted(pending))
+    failures = []
+    read_evidence(events, skill, source_skill, failures)
     return failures
 
 
@@ -243,12 +286,12 @@ def sample(case, number, args, rules):
     try:
         materials = fixture_materials(case, getattr(args, "materials", None))
         reader = getattr(args, "reader", "native")
+        profile = getattr(args, "profile_settings", False)
         read_instruction = (
-            "Use the native Read tool with offset 1, explicit limit 1000 and allow_large true in one call for each "
-            "recipe you choose to open, including judgment recipes. This fallback has no section "
-            "parameter; reading complete files matches the read_file server's default. "
+            "Use Read with explicit offset, limit up to 1000 and allow_large true. "
+            "For a partial read continue from the first missing line until you reach the end. "
             if reader == "native" else
-            "Use read_file, which returns complete files; its optional section parameter is for judgment rules. "
+            "Use read_file. Continue at the returned offset until the end. Use section for judgment rules. "
         )
         prompt = (
             "Answer the following genealogy user request. Follow this installed skill. "
@@ -268,22 +311,26 @@ def sample(case, number, args, rules):
         else:
             answer, trace = invoke(prompt, args.skill, directory / "assistant.jsonl", args.model,
                                    tools="native" if reader == "native" else "recipes",
-                                   skill_instructions=(args.skill / "SKILL.md").read_text(encoding="utf-8"))
+                                   profile_settings=profile, skill_instructions=(args.skill / "SKILL.md").read_text(encoding="utf-8"))
         write_json(directory / "assistant-events.json", trace)
         source_skill = getattr(args, "replay_skill", None)
-        reads = successful_reads(trace, args.skill, source_skill)
+        failures = []
+        reads, pages = read_evidence(trace, args.skill, source_skill, failures)
+        result["pages"] = pages
         result["reads"] = reads
         result["answer"] = answer
         result["deterministic_failures"] = deterministic(case, answer, reads, judgment_recipes(args.skill), args.skill)
         result["trace_skill"] = str(source_skill or args.skill)
-        result["read_failures"] = read_failures(trace, args.skill, source_skill)
+        result["topic_failures"] = topic_failures(case, args.skill, pages)
+        result["deterministic_failures"].extend(result["topic_failures"])
+        result["read_failures"] = failures
         result["deterministic_failures"].extend(result["read_failures"])
         other_tools = unexpected_tools(trace, {"Read", READ_TOOL})
         if other_tools:
             result["deterministic_failures"].append("Unexpected tools: " + ", ".join(other_tools))
         judgment_text, judge_trace = invoke(judge_prompt(case, answer, rules, materials), args.skill,
                                   directory / "judge.jsonl", args.judge_model,
-                                  tools="", schema=JUDGE_SCHEMA)
+                                  tools="", schema=JUDGE_SCHEMA, profile_settings=profile)
         if unexpected_tools(judge_trace, {"StructuredOutput"}):
             raise ValueError("Judge used tools instead of evaluating the supplied answer")
         judgment = parse_judgment(judgment_text, case)
@@ -341,8 +388,9 @@ def main():
     parser.add_argument("--output", type=Path, default=Path("eval-results"))
     parser.add_argument("--model", default=os.environ.get("EVAL_MODEL") or None)
     parser.add_argument("--judge-model", default=os.environ.get("EVAL_JUDGE_MODEL") or None)
+    parser.add_argument("--profile-settings", action="store_true", help="Use the local Claude profile settings for a manual comparison")
     parser.add_argument("--reader", choices=["mcp", "native"], default="native",
-                        help="native Read, or the scoped read_file server (cannot return a recipe above about 50 KB in full)")
+                        help="native Read or the paged read_file server")
     parser.add_argument("--workers", type=int, choices=range(1, 5), default=2)
     parser.add_argument("--baseline", action="store_true", help="Evaluate an unchanged historical skill; retain its static failures")
     parser.add_argument("--replay", type=Path, help="Rejudge saved answers/traces without resampling; must match skill bytes and cases")
@@ -389,7 +437,7 @@ def main():
         "started": dt.datetime.now(dt.timezone.utc).isoformat(), "skill": str(args.skill),
         "skill_sha256": digest.hexdigest(), "model": args.model, "judge_model": args.judge_model,
         "cli_version": subprocess.check_output(["claude", "--version"], text=True).strip(),
-        "reader": args.reader,
+        "reader": args.reader, "profile_settings": args.profile_settings,
         "replay_source": str(args.replay) if args.replay else None,
         "replay_original_skill": str(args.replay_skill) if args.replay else None,
         "materials": materials,

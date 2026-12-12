@@ -1,0 +1,23 @@
+{
+  "id": "chicago-hotel",
+  "prompt": "How can I locate a Chicago hotel in the 1950 Green Book, and what would that tell me about my family's trip?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "us-green-book-travel-guide-recovery"
+    ],
+    "topic_target": "us-green-book-travel-guide-recovery",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "US-GREEN-BOOK-TRAVEL-GUIDE-RECOVERY-01",
+        "question": "Does it distinguish a listing in that edition from evidence that the family actually visited?"
+      }
+    ]
+  }
+}

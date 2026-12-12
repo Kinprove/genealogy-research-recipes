@@ -87,7 +87,7 @@ are rejected. The schema is enforced by
 
 | Field | Contract |
 | --- | --- |
-| `id`, `title`, `summary` | Filename stem, exact first heading without the `Recipe:` prefix, and routing summary. The summary is the recipe's only line in the `SKILL.md` router: one sentence of at most 30 words that says what question it answers and where it applies, with no workflow count, version list or date. |
+| `id`, `title`, `summary` | Filename stem, exact first heading without the `Recipe:` prefix, and routing summary. The summary is the recipe's entry in its topic file under `references/`, one sentence of at most 30 words that says what question it answers and where it applies, with no workflow count, version list or date. |
 | `kind` | `judgment`, `platform` (procedures for named tools/sites), or `records` (record types and custody). |
 | `scope` | `platforms` and `tasks` string lists. `tasks` are routing phrases that the summary does not already contain; the agent sees them in the header when it opens the recipe. `tasks` may be empty. |
 | `privacy` | `none`, `living-person`, `genetic-self`, or `genetic-third-party`. This describes the gated data, not permission. |
@@ -96,7 +96,7 @@ are rejected. The schema is enforced by
 | `handoff` | Recipe IDs to consult next; all must exist. Local recipe links and code filenames are also checked. |
 | `checked`, `checked_basis` | ISO date and an exact dated excerpt from the source sidecar, or both `null` when no dated check is recorded. |
 | `capabilities` | String lists for `browse`, `local_script`, `extensions`, `data_transfer`, and `contact`. Described actions, not automatically executed tools. |
-| `router` | `section` (a `## Recipes: …` heading in `SKILL.md`, a `###` heading in the README list), topic `group` (a `###` heading in `SKILL.md`, a `####` heading in the README list), and globally unique integer `order`. In order, each section and each group forms one unbroken run, so each gets one heading. See the placement rules below. |
+| `router` | `section` (a linked topic in `SKILL.md`, a `###` heading in the README list), topic `group` (a `##` heading in the topic file, a `####` heading in the README list), and globally unique integer `order`. In order, each section and each group forms one unbroken run, so each gets one heading. See the placement rules below. |
 
 Use `text` for guardrails because existing rules include both prohibitions and
 positive obligations; a `never` key would invert a rule such as “preserve the
@@ -177,9 +177,14 @@ python3 scripts/recipe_catalog.py --check
 python3 -B -m unittest discover -s tests -p 'test_*.py'
 ```
 
-Only the marked regions in `SKILL.md` and `README.md` are generated: the recipe list
-in `SKILL.md`, and the recipe list and capability table in `README.md`. Edit shared
-instructions outside them directly. Do not hand-edit generated entries. Tests reject
+The generator owns the marked regions of `SKILL.md` and `README.md` and all Markdown
+under `skills/genealogy-research-recipes/references/`. Edit shared instructions outside
+the markers directly. Each recipe has one row in the topic for its header. The path in
+that row starts at the skill folder. Keep filenames stable in `TOPICS` when labels
+change. Use `SEE_ALSO` for a likely alternate starting group. The generator links
+it to the target’s main group. Review and remove obsolete topic files explicitly.
+Check the entry text and topic sizes after generation. The Hermes integration exercises
+the actual inline result as well as native discovery. Tests reject
 a dangling recipe, duplicate rule ID, missing privacy declaration, expired platform
 check or generated-output drift.
 

@@ -80,6 +80,7 @@ def main():
         assert installed_skill == state / "extensions" / PLUGIN / "skills" / PLUGIN, f"Skill served from {installed_skill}"
         for relative in (
             "SKILL.md",
+            *(path.relative_to(source_skill) for path in (source_skill / "references").glob("*.md")),
             "recipes/ai-for-dna-research.md",
             "sources/ai-for-dna-research.md",
             "scripts/lookup_beider_name.py",

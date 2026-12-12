@@ -65,7 +65,7 @@ class ClawHubPackageTests(unittest.TestCase):
             "skills/genealogy-research-recipes/LICENSE",
             "skills/genealogy-research-recipes/NOTICE",
         }
-        for directory in ("recipes", "sources", "scripts", "resources"):
+        for directory in ("recipes", "sources", "scripts", "resources", "references"):
             prefix = (skill / directory).relative_to(ROOT).as_posix() + "/"
             resources = {
                 path for path in tracked

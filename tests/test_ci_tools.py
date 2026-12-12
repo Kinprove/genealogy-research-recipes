@@ -75,9 +75,7 @@ class CiToolTests(unittest.TestCase):
             (repo / "plugin.yaml").write_text("name: example\n")
             git("add", ".")
             git("commit", "-qm", "change manifest")
-            for path in ("README.md", "PROVENANCE.md", "provenance/example.yml",
-                         "skills/genealogy-research-recipes/SKILL.md",
-                         "skills/genealogy-research-recipes/recipes/example.md"):
+            for path in ("README.md", "PROVENANCE.md", "provenance/example.yml"):
                 file = repo / path
                 file.parent.mkdir(parents=True, exist_ok=True)
                 file.write_text("Recipe change\n")
@@ -85,6 +83,13 @@ class CiToolTests(unittest.TestCase):
             git("commit", "-qm", "recipe and generated indexes")
             self.assertEqual(changed("HEAD^1").stdout.strip(), "false")
             self.assertEqual(changed("HEAD~2").stdout.strip(), "true")
+            for path in ("SKILL.md", "recipes/example.md", "references/example.md"):
+                file = repo / "skills/genealogy-research-recipes" / path
+                file.parent.mkdir(parents=True, exist_ok=True)
+                file.write_text("Catalog change\n")
+                git("add", ".")
+                git("commit", "-qm", "change " + path)
+                self.assertEqual(changed("HEAD^1").stdout.strip(), "true", path)
             git("mv", "plugin.yaml", "old-manifest.txt")
             git("commit", "-qm", "rename adapter manifest")
             self.assertEqual(changed("HEAD^1").stdout.strip(), "true")

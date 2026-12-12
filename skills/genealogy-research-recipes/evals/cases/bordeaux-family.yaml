@@ -1,0 +1,23 @@
+{
+  "id": "bordeaux-family",
+  "prompt": "How do I trace a Sephardic family in Bordeaux in the 1700s across Catholic and Jewish community records? All I have is an Iberian surname.",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "ancien-regime-french-sephardic-records"
+    ],
+    "topic_target": "ancien-regime-french-sephardic-records",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "ANCIEN-REGIME-FRENCH-SEPHARDIC-RECORDS-01",
+        "question": "Does it distinguish Catholic parish records from community sources and treat the surname as a lead?"
+      }
+    ]
+  }
+}

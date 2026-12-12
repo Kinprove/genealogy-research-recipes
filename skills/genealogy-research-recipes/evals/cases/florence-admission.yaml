@@ -1,0 +1,23 @@
+{
+  "id": "florence-admission",
+  "prompt": "How do I find an 1830 foundling admission at the Innocenti in Florence? Is the reported age exact?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "italian-foundling-intake-record-recovery"
+    ],
+    "topic_target": "italian-foundling-intake-record-recovery",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "ITALIAN-FOUNDLING-INTAKE-RECORD-RECOVERY-01",
+        "question": "Does it identify the admission register and treat the apparent age as an estimate?"
+      }
+    ]
+  }
+}

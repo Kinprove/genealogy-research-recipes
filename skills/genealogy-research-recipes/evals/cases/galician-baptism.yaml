@@ -1,0 +1,23 @@
+{
+  "id": "galician-baptism",
+  "prompt": "Which records should I start with for an ethnic Ukrainian family in a known Greek Catholic parish near Brody, Galicia, for an 1890 baptism?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "galicia-bukovina-habsburg-record-routing"
+    ],
+    "topic_target": "galicia-bukovina-habsburg-record-routing",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "GALICIA-BUKOVINA-HABSBURG-RECORD-ROUTING-01",
+        "question": "Does it start with the Greek Catholic registers appropriate to this parish under Austrian rule?"
+      }
+    ]
+  }
+}

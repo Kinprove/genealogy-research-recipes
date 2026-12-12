@@ -21,7 +21,7 @@ COMMON = (
     "README.md", "LICENSE", "NOTICE", "assets/banner.png",
     SKILL + "/SKILL.md", SKILL + "/CHANGELOG.md", SKILL + "/LICENSE", SKILL + "/NOTICE",
     # fnmatch's * also includes subdirectories.
-    SKILL + "/recipes/*.md", SKILL + "/sources/*.md", SKILL + "/resources/*.json",
+    SKILL + "/references/*.md", SKILL + "/recipes/*.md", SKILL + "/sources/*.md", SKILL + "/resources/*.json",
 )
 HELPER = SKILL + "/scripts/lookup_beider_name.py"
 SOURCES = SKILL + "/sources/"
@@ -285,6 +285,9 @@ def build(target, source, out, repository=ROOT):
     for pattern in TARGETS[target]:
         matches = [name for name in archived if fnmatch.fnmatchcase(name, pattern)]
         if not matches:
+            # Older releases kept all rows in SKILL.md and have no topic files.
+            if pattern == SKILL + "/references/*.md" and b"](references/" not in archived.get(SKILL + "/SKILL.md", b""):
+                continue
             raise ValueError("allowlisted pattern matches nothing: " + pattern)
         for name in matches:
             destination = name + ".md" if target == "claude-directory" and PurePosixPath(name).name == "NOTICE" else name

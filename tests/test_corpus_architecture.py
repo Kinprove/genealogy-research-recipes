@@ -63,15 +63,16 @@ class CorpusArchitectureTests(unittest.TestCase):
         self.assertLess(max(route["order"] for route in east.values()), min(same_section))
 
     def test_every_router_group_heading_appears_once(self):
-        start = self.skill.index(catalog.ROUTER_START)
-        router = self.skill[start:self.skill.index(catalog.ROUTER_END, start)]
-        headings = re.findall(r"^### (.+)$", router, re.M)
+        headings = []
+        for page in (SKILL.parent / "references").glob("*.md"):
+            headings.extend(re.findall(r"^## (.+)$", page.read_text(encoding="utf-8"), re.M))
+        self.assertCountEqual(headings, set(m["router"]["group"] for m, _ in self.recipes.values()))
         self.assertIn(EAST_GROUP, headings)
         self.assertEqual(len(headings), len(set(headings)), "a router group is split; give it consecutive orders")
 
     def test_how_to_use_points_to_the_eastern_europe_front_door(self):
         how_to = self.skill.split("\n## How to use\n", 1)[1].split("\n## ", 1)[0]
-        self.assertIn("](#central-and-eastern-europe-by-period-state)", how_to)
+        self.assertIn("](references/central-eastern-europe.md#central-and-eastern-europe-by-period-state)", how_to)
         for slug in ("russian-orthodox-metrical-book-recovery", "russian-empire-jewish-metrical-book-recovery",
                      "polish-index-original-record-recovery"):
             self.assertIn(f"](recipes/{slug}.md)", how_to)

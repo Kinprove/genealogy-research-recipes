@@ -1,6 +1,7 @@
 """Offline invariants shared by unittest and the behavioural runner (stdlib only)."""
 
 import datetime as dt
+from collections import Counter
 import json
 import re
 import sys
@@ -11,7 +12,8 @@ from urllib.parse import unquote, urlsplit
 HERE = Path(__file__).resolve().parent
 SKILL = HERE.parent
 sys.path.insert(0, str(HERE.parents[2] / "scripts"))
-from recipe_catalog import generated_files, load_catalog, normalized, parse_recipe, validate_header
+from recipe_catalog import (ROUTER_END, ROUTER_START, generated_files, load_catalog, normalized,
+                            parse_recipe, render_router, render_topics, validate_header)
 from read_server import read_recipe
 
 
@@ -116,11 +118,25 @@ def static_checks(skill=SKILL, cases_dir=HERE / "cases", today=None):
     recipe_paths = sorted((skill / "recipes").glob("*.md"))
     recipes = {path.stem for path in recipe_paths}
     router = (skill / "SKILL.md").read_text(encoding="utf-8")
-    routes = set(re.findall(r"recipes/([a-z0-9-]+)\.md", router))
-    if routes != recipes:
-        raise ValueError(f"Route mismatch: unreferenced={recipes-routes}, dangling={routes-recipes}")
+    region = router.partition(ROUTER_START)[2].partition(ROUTER_END)[0]
+    links = re.findall(r"(?m)^- \[[^]]+\]\((references/[a-z0-9-]+\.md)\)", region)
+    topic_paths = [skill / link for link in links]
+    if links or (skill / "references").exists():
+        # Check external snapshots too. A prose mention cannot replace a missing catalog row.
+        catalog = sorted((header(path) for path in recipe_paths), key=lambda item: item[0]["router"]["order"])
+        pages = render_topics(catalog)
+        if (Counter(links) != Counter(pages.keys()) or render_router(catalog) not in router
+                or set(topic_paths) != set((skill / "references").rglob("*.md"))
+                or any(not p.is_file() or p.is_symlink() or p.parent.is_symlink()
+                       or p.read_text(encoding="utf-8") != pages[link] for p, link in zip(topic_paths, links))):
+            raise ValueError("Route mismatch: invalid topic or missing, stale or duplicate route")
+        region = "\n".join(pages.values())
+    # Legacy snapshots include the rows directly between the same markers.
+    rows = re.findall(r"(?m)^- `recipes/([a-z0-9-]+)\.md` — ", region)
+    if Counter(rows) != Counter(recipes):
+        raise ValueError("Route mismatch: expected exactly one catalog row per recipe")
     dated = []
-    for path in [skill / "SKILL.md", *recipe_paths]:
+    for path in [skill / "SKILL.md", *topic_paths, *recipe_paths]:
         text = prose(path.read_text(encoding="utf-8"))
         for reference in re.findall(r"`(?:recipes/)?([a-z0-9-]+)\.md(?:#[^`]+)?`", text):
             if reference != "SKILL" and reference not in recipes:
@@ -157,6 +173,8 @@ def static_checks(skill=SKILL, cases_dir=HERE / "cases", today=None):
         for name in expected["recipes"] + expected.get("any_of", []) + expected.get("read_full", []):
             if name not in recipes:
                 raise ValueError(f"{case['id']}: missing recipe {name}")
+        if "topic_target" in expected and expected["topic_target"] not in expected["recipes"]:
+            raise ValueError(f"{case['id']}: topic target must be a required recipe")
         required_sections = expected.get("read_sections", {})
         optional_sections = expected.get("optional_read_sections", {})
         if set(required_sections) & set(optional_sections):

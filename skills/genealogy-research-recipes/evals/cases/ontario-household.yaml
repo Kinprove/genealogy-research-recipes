@@ -1,0 +1,23 @@
+{
+  "id": "ontario-household",
+  "prompt": "Does being listed on a Canadian census return for Ontario in 1911 prove that the person slept at home on census night?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "canadian-census-interpretation"
+    ],
+    "topic_target": "canadian-census-interpretation",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "CANADIAN-CENSUS-INTERPRETATION-01",
+        "question": "Does it check the form and explain usual residence rather than infer physical presence that night?"
+      }
+    ]
+  }
+}

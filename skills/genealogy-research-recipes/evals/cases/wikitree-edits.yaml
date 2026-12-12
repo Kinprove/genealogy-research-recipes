@@ -1,0 +1,23 @@
+{
+  "id": "wikitree-edits",
+  "prompt": "How can I tell imported text on a WikiTree profile from a later edit that added a source?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "wikitree-profile-revision-audit"
+    ],
+    "topic_target": "wikitree-profile-revision-audit",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "WIKITREE-PROFILE-REVISION-AUDIT-01",
+        "question": "Does it use the profile history and distinguish the date of the edit from the date of the event?"
+      }
+    ]
+  }
+}

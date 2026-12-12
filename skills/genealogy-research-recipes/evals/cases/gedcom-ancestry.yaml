@@ -8,6 +8,7 @@
     "recipes": [
       "gedcom-research-export"
     ],
+    "topic_target": "gedcom-research-export",
     "any_of": [],
     "clarify": false,
     "read_full": [

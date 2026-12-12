@@ -6,6 +6,7 @@
     "recipes": [
       "gedmatch-practical-dna-workflows"
     ],
+    "topic_target": "gedmatch-practical-dna-workflows",
     "any_of": [],
     "clarify": false,
     "read_sections": {

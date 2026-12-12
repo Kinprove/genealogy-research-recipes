@@ -31,6 +31,7 @@
     "skills/genealogy-research-recipes/CHANGELOG.md",
     "skills/genealogy-research-recipes/LICENSE",
     "skills/genealogy-research-recipes/NOTICE",
+    "skills/genealogy-research-recipes/references/*.md",
     "skills/genealogy-research-recipes/recipes/**/*.md",
     "skills/genealogy-research-recipes/sources/**/*.md",
     "skills/genealogy-research-recipes/scripts/**/*.py",

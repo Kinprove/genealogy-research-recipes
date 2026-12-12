@@ -1,0 +1,23 @@
+{
+  "id": "myheritage-branch",
+  "prompt": "How can I shortlist MyHeritage DNA matches for one branch when I manage several kits? The current list has no results.",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "myheritage-dna-match-investigation"
+    ],
+    "topic_target": "myheritage-dna-match-investigation",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "MYHERITAGE-DNA-MATCH-INVESTIGATION-01",
+        "question": "Does it check the selected kit and active filters before interpreting the empty result?"
+      }
+    ]
+  }
+}

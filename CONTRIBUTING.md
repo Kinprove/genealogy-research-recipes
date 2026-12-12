@@ -66,9 +66,9 @@ outbound action needs its privacy
 checkpoint, capability declaration and reviewed inventory entry. An existing
 inventory entry or a passing test does not itself establish permission.
 
-The marked recipe list in `skills/genealogy-research-recipes/SKILL.md` and the
-recipe list and capability table in `README.md` are generated. After changing recipe headers,
-regenerate them instead of hand-editing those regions:
+The topic links in `skills/genealogy-research-recipes/SKILL.md`, the Markdown files in
+its `references/` folder, and the recipe list and capability table in `README.md` are
+generated. After changing recipe headers, regenerate them with the commands below.
 
 ```sh
 python3 scripts/recipe_catalog.py --write

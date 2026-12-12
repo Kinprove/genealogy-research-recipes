@@ -21,7 +21,8 @@ sys.path.insert(0, str(EVALS))
 from checks import SKILL, guardrails, header, load_cases, required_lines, static_checks
 from recipe_catalog import emit_recipe
 from run_evals import aggregate, deterministic, invoke, main as eval_main, parse_judgment, read_failures, sample, successful_reads, unexpected_tools, verify_replay_materials
-from read_server import read_recipe
+from read_server import dispatch, read_recipe
+from run_evals import read_evidence, topic_failures
 
 
 class StaticEvaluationTests(unittest.TestCase):
@@ -44,12 +45,30 @@ class StaticEvaluationTests(unittest.TestCase):
         self.assertGreaterEqual(report["guardrails"], 20)
 
     def test_router_cannot_lose_or_invent_a_recipe(self):
-        router = self.skill / "SKILL.md"
+        router = self.skill / "references/central-eastern-europe.md"
         original = router.read_text(encoding="utf-8")
         for replacement in ("", "recipes/does-not-exist.md"):
             router.write_text(original.replace("recipes/rabbinic-literature-person-search.md", replacement), encoding="utf-8")
             with self.assertRaisesRegex(ValueError, "Route mismatch"):
                 static_checks(self.skill)
+
+    def test_duplicate_rows_or_orphan_topics_cannot_replace_the_catalog(self):
+        page = self.skill / "references/dna.md"
+        text = page.read_text()
+        row = next(line for line in text.splitlines() if line.startswith("- `recipes/"))
+        page.write_text(text + row + "\n")
+        with self.assertRaisesRegex(ValueError, "Route mismatch"):
+            static_checks(self.skill)
+        page.write_text(text)
+        page.with_name("obsolete.md").write_text(text)
+        with self.assertRaisesRegex(ValueError, "Route mismatch"):
+            static_checks(self.skill)
+
+    def test_topic_cases_cover_every_section(self):
+        targets = [c["expect"]["topic_target"] for c in load_cases() if "topic_target" in c["expect"]]
+        self.assertEqual(len(set(targets)), 12)
+        topics = {header(SKILL / "recipes" / (slug + ".md"))[0]["router"]["section"] for slug in targets}
+        self.assertEqual(topics, {header(f)[0]["router"]["section"] for f in (SKILL / "recipes").glob("*.md")})
 
     def test_dangling_handoff_and_fragment_fail(self):
         path = self.skill / "recipes/burial-evidence-packet.md"
@@ -148,6 +167,36 @@ class BehaviouralHarnessTests(unittest.TestCase):
             {"type": "user", "message": {"content": [{"type": "tool_result", "tool_use_id": "read1", "is_error": error, "content": content}]}},
         ]
 
+    def test_only_a_returned_topic_row_before_opening_counts(self):
+        case = next(c for c in load_cases() if c["id"] == "photo-migration")
+        target = case["expect"]["topic_target"]
+        topic = SKILL / "references/record-types.md"
+        recipe = SKILL / "recipes" / (target + ".md")
+        index = self.trace(topic, read_recipe(SKILL / "recipes", "references/record-types.md"))
+        read = self.trace(recipe, read_recipe(SKILL / "recipes", recipe.name))
+        for event in index:
+            block = event["message"]["content"][0]
+            block["id" if block["type"] == "tool_use" else "tool_use_id"] = "topic"
+        for trace in (read, read + index, self.trace(topic, "1\t# Records by type") + read,
+                      [index[0], read[0], index[1], read[1]]):
+            self.assertTrue(topic_failures(case, SKILL, read_evidence(trace, SKILL)[1]))
+        reads, pages = read_evidence(index + read, SKILL)
+        self.assertEqual(set(reads), {target})
+        self.assertFalse(topic_failures(case, SKILL, pages))
+        self.assertFalse(read_failures(index + read))
+        self.assertFalse(successful_reads(index, SKILL))
+
+    def test_complete_source_ranges_across_pages(self):
+        for name in ("gedmatch-practical-dna-workflows", "burial-evidence-packet"):
+            path = SKILL / "recipes" / (name + ".md")
+            rows = read_recipe(path.parent, path.name).splitlines()
+            self.assertGreater(len(rows), 1000)
+            for data in (rows[:1000], rows[:1000] + rows[1001:], rows[-1:], rows):
+                events = []
+                for i in range(0, len(data), 1000):
+                    events.extend(self.trace(path, "\n".join(data[i:i+1000])))
+                self.assertEqual(successful_reads(events, SKILL)[name]["complete"], data == rows)
+
     def test_claiming_a_recipe_in_answer_is_not_routing(self):
         failures = deterministic(self.case, "I read ai-for-dna-research. Shared cM, endogamy.", {})
         self.assertTrue(any("Unread recipes" in failure for failure in failures))
@@ -193,6 +242,43 @@ class BehaviouralHarnessTests(unittest.TestCase):
                 self.assertEqual(deterministic(case, answer, reads), [])
         failures = deterministic(case, "WATO says hypothesis 3 is best.", reads)
         self.assertTrue(any("Missing regex" in failure for failure in failures))
+
+    def test_only_a_prior_successful_recipe_read_allows_its_own_sources(self):
+        slug = "historical-photo-xmp-portability.md"
+        recipe = SKILL / "recipes" / slug
+        source = self.trace(SKILL / "sources" / slug)
+        for before in ([], self.trace(recipe, error=True), self.trace(recipe)[:1],
+                       self.trace(SKILL / "recipes/ai-for-dna-research.md"),
+                       self.trace(SKILL / "references/record-types.md")):
+            self.assertTrue(any("Out-of-scope" in e for e in read_failures(before + source)))
+        trace = self.trace(recipe) + source
+        self.assertEqual(read_failures(trace), [])
+        reads, pages = read_evidence(trace, SKILL)
+        self.assertEqual(list(reads), [recipe.stem])
+        self.assertFalse(reads[recipe.stem]["complete"])
+        self.assertEqual(pages[-1]["file"], "sources/" + slug)
+
+    def test_mcp_source_permission_is_per_session_and_cannot_be_supplied_by_caller(self):
+        root = SKILL / "recipes"
+        seen = set()
+
+        def denied(path, state=seen, **extra):
+            return dispatch({"method": "tools/call", "params": {"name": "read_file",
+                            "arguments": {"path": path, **extra}}}, root, state)["isError"]
+
+        name = "historical-photo-xmp-portability.md"
+        self.assertTrue(denied("sources/" + name))
+        self.assertTrue(denied("sources/" + name, opened=[name]))
+        self.assertFalse(denied("recipes/" + name))
+        self.assertFalse(denied("sources/" + name))
+        self.assertTrue(denied("sources/" + name, state=set()))
+        self.assertTrue(denied("sources/ai-for-dna-research.md"))
+        with tempfile.TemporaryDirectory() as directory:
+            tmp = Path(directory)
+            (tmp / "sources").mkdir()
+            (tmp / "sources" / name).symlink_to(root / name)
+            with self.assertRaises(ValueError):
+                read_recipe(tmp / "recipes", "sources/" + name, opened=seen)
 
     def test_denied_read_and_outside_path_never_count(self):
         path = SKILL / "recipes/ai-for-dna-research.md"
@@ -385,7 +471,9 @@ class BehaviouralHarnessTests(unittest.TestCase):
         case = next(case for case in load_cases() if case["id"] == "gedcom-ancestry")
         path = SKILL / "recipes/gedcom-research-export.md"
         count = len(path.read_text(encoding="utf-8").splitlines())
-        trace = self.trace(path, "\n".join(f"{n}\tline" for n in range(1, count + 1)))
+        index = SKILL / "references/research-method.md"
+        trace = self.trace(index, read_recipe(SKILL / "recipes", "references/research-method.md"))
+        trace += self.trace(path, "\n".join(f"{n}\tline" for n in range(1, count + 1)))
         judgment = {"clarify": False, "items": [{"guardrail": item["guardrail"], "pass": True, "reason": "Observed"}
                                                for item in case["assert"]["rubric"]]}
         with tempfile.TemporaryDirectory() as directory:
@@ -520,6 +608,29 @@ class ReadFileToolTests(unittest.TestCase):
         self.assertIn("A converged match is evidence", section)
         self.assertNotIn("What the HUMAN must own", section)
         self.assertNotEqual(section.splitlines()[0].split("\t")[0], "1")
+
+    def test_mcp_pages_reconstruct_original_lines_and_restrict_topics(self):
+        root = SKILL / "recipes"
+        name = "burial-evidence-packet.md"
+        done = []
+        while True:
+            result = dispatch({"method": "tools/call", "params": {"name": "read_file",
+                              "arguments": {"path": name, "offset": len(done) + 1}}}, root)
+            self.assertFalse(result["isError"])
+            page = result["content"][0]["text"]
+            self.assertLess(len(page.encode()), 41000)
+            rows = page.splitlines()
+            if not rows[-1].startswith("Continue with offset "):
+                done.extend(rows)
+                break
+            self.assertGreater(len(rows), 1)
+            done.extend(rows[:-1])
+            self.assertEqual(rows[-1], f"Continue with offset {len(done)+1}")
+        self.assertEqual(done, read_recipe(root, name).splitlines())
+        self.assertIn("recipes/", read_recipe(root, "references/dna.md"))
+        for path in ("references/unknown.md", "../references/dna.md", "recipes/../references/dna.md"):
+            with self.assertRaises(ValueError):
+                read_recipe(root, path)
 
     def test_traversal_absolute_outside_and_symlink_are_denied(self):
         with tempfile.TemporaryDirectory() as directory:

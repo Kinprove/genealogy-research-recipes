@@ -12,7 +12,7 @@ SELF_BLOB_URL = re.compile(
 
 class LocalRecipeLinkTests(unittest.TestCase):
     def test_skill_and_recipes_do_not_link_to_github_copies(self):
-        paths = [SKILL / "SKILL.md", *sorted((SKILL / "recipes").rglob("*.md"))]
+        paths = [SKILL / "SKILL.md", *sorted((SKILL / "references").glob("*.md")), *sorted((SKILL / "recipes").rglob("*.md"))]
         self.assertGreater(len(paths), 1, "no bundled recipes were found")
         for path in paths:
             with self.subTest(file=str(path.relative_to(SKILL))):

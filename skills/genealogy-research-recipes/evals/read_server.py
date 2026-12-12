@@ -7,22 +7,46 @@ import sys
 
 TOOL = {
     "name": "read_file",
-    "description": "Read a recipe in full by path recipes/<id>.md. For judgment recipes only, optionally name a section heading to read its rules. No writes, network or files outside recipes are accessible.",
+    "description": "Read references/<topic>.md, recipes/<id>.md or sources/<id>.md for a recipe already opened in this session. For a long file continue with the returned offset. For judgment rules you may name a section.",
     "inputSchema": {
         "type": "object", "additionalProperties": False, "required": ["path"],
-        "properties": {"path": {"type": "string"}, "section": {"type": "string"}},
+        "properties": {"path": {"type": "string"}, "section": {"type": "string"},
+                       "offset": {"type": "integer", "minimum": 1}},
     },
     "annotations": {"readOnlyHint": True, "openWorldHint": False},
 }
 
 
-def read_recipe(root, path, section=None):
+def allowed_file(root, path, opened=()):
+    """Map a path relative to the skill to a single regular, catalogued file."""
     candidate = Path(path)
-    if candidate.parts and candidate.parts[0] == "recipes":
-        candidate = Path(*candidate.parts[1:])
-    destination = (root / candidate).resolve()
-    if destination.parent != root.resolve() or destination.suffix != ".md" or not destination.is_file():
-        raise ValueError("Only existing Markdown files directly in recipes/ may be read")
+    if len(candidate.parts) == 1:
+        candidate = Path("recipes") / candidate
+    if len(candidate.parts) != 2 or not re.fullmatch(r"[a-z0-9-]+\.md", candidate.name):
+        return None
+    if candidate.parts[0] == "references":
+        control = root.parent / "SKILL.md"
+        if not control.is_file() or not re.search(
+            r"(?m)^- \[[^]]+\]\(" + re.escape(candidate.as_posix()) + r"\)", control.read_text(encoding="utf-8")
+        ):
+            return None
+    elif candidate.parts[0] == "sources":
+        if candidate.name not in opened:
+            return None
+    elif candidate.parts[0] != "recipes":
+        return None
+    target = root.parent / candidate
+    if target.parent.is_symlink() or target.is_symlink() or not target.is_file():
+        return None
+    return target
+
+
+def read_recipe(root, path, section=None, offset=1, *, byte_limit=None, opened=()):
+    destination = allowed_file(root, path, opened)
+    if destination is None:
+        raise ValueError("Only existing Markdown recipes, their paired sources and linked topics may be read")
+    if type(offset) is not int or offset < 1:
+        raise ValueError("Expected a positive line number")
     lines = destination.read_text(encoding="utf-8").splitlines()
     start, end = 0, len(lines)
     if section:
@@ -37,10 +61,23 @@ def read_recipe(root, path, section=None):
             if match and len(match[1]) <= level:
                 end = index
                 break
-    return "\n".join(f"{index+1}\t{lines[index]}" for index in range(start, end))
+    page = []
+    size = 0
+    for index in range(max(start, offset - 1), end):
+        line = f"{index+1}\t{lines[index]}"
+        size += len(line.encode("utf-8")) + 1
+        if byte_limit and size > byte_limit:
+            if not page:
+                raise ValueError("Line too long for the reader")
+            page.append(f"Continue with offset {index + 1}")
+            break
+        page.append(line)
+    if not page:
+        raise ValueError("No lines at this offset")
+    return "\n".join(page)
 
 
-def dispatch(message, root):
+def dispatch(message, root, opened=None):
     method, params = message.get("method"), message.get("params", {})
     if method == "initialize":
         return {"protocolVersion": params.get("protocolVersion", "2024-11-05"),
@@ -53,7 +90,13 @@ def dispatch(message, root):
         try:
             if params.get("name") != "read_file":
                 raise ValueError("Unknown tool")
-            content = read_recipe(root, **params["arguments"])
+            if opened is None:
+                opened = set()
+            args = params["arguments"]
+            content = read_recipe(root, opened=opened, byte_limit=40000, **args)
+            path = Path(args["path"])
+            if len(path.parts) == 1 or path.parts[0] == "recipes":
+                opened.add(path.name)
             return {"content": [{"type": "text", "text": content}], "isError": False}
         except (OSError, TypeError, KeyError, ValueError) as error:
             return {"content": [{"type": "text", "text": str(error)}], "isError": True}
@@ -61,14 +104,15 @@ def dispatch(message, root):
 
 
 def main():
-    root = Path(sys.argv[1]).resolve()
+    root = Path(sys.argv[1])
+    opened = set()
     for line in sys.stdin:
         request = {}
         try:
             request = json.loads(line)
             if "id" not in request:
                 continue  # notifications never receive replies
-            result = dispatch(request, root)
+            result = dispatch(request, root, opened)
             response = {"jsonrpc": "2.0", "id": request["id"], "result": result}
         except (ValueError, KeyError, TypeError) as error:
             response = {"jsonrpc": "2.0", "id": request.get("id"),

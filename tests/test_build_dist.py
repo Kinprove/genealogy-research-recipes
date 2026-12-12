@@ -22,10 +22,17 @@ class BuildDistTests(unittest.TestCase):
         self.addCleanup(self.temporary.cleanup)
         self.root = Path(self.temporary.name)
 
+    def check_topics(self, names):
+        prefix = SKILL + "/references/"
+        expected = {p.relative_to(ROOT).as_posix() for p in (ROOT / prefix).glob("*.md")}
+        self.assertEqual(len(expected), 10)
+        self.assertEqual({name for name in names if name.startswith(prefix)}, expected)
+
     def test_head_claude_tree_passes_policy_and_renames_notices(self):
         tree = dist.build("claude-directory", "HEAD", self.root / "claude")
         dist.check_claude(tree)
         files = dist.tree_files(tree)
+        self.check_topics(files)
         for name in (".claude-plugin/plugin.json", ".claude-plugin/icon.png", "README.md",
                      "LICENSE", "NOTICE.md", SKILL + "/SKILL.md", SKILL + "/NOTICE.md"):
             self.assertIn(name, files)
@@ -75,6 +82,7 @@ class BuildDistTests(unittest.TestCase):
     def test_head_hermes_tree_has_adapter_and_complete_skill(self):
         tree = dist.build("hermes-catalog", "HEAD", self.root / "hermes")
         files = dist.tree_files(tree)
+        self.check_topics(files)
         for name in ("plugin.yaml", "__init__.py", SKILL + "/SKILL.md", dist.HELPER,
                      SKILL + "/resources/beider-name-indexes.json", SKILL + "/NOTICE"):
             self.assertIn(name, files)
@@ -98,6 +106,7 @@ class BuildDistTests(unittest.TestCase):
         self.assertEqual(first.read_bytes(), second.read_bytes())
         with zipfile.ZipFile(first) as archive:
             names = archive.namelist()
+            self.check_topics(names)
             self.assertEqual(names, sorted(names))
             self.assertEqual(len(names), len(set(names)))
             self.assertIn("plugin.json", names)
@@ -124,7 +133,7 @@ class BuildDistTests(unittest.TestCase):
                  ".claude-plugin/plugin.json", ".claude-plugin/icon.png", "plugin.json",
                  "plugin.yaml", "__init__.py", dist.HELPER,
                  SKILL + "/SKILL.md", SKILL + "/CHANGELOG.md", SKILL + "/LICENSE", SKILL + "/NOTICE"]
-        for folder, extension in (("recipes", "md"), ("sources", "md"), ("resources", "json")):
+        for folder, extension in (("recipes", "md"), ("references", "md"), ("sources", "md"), ("resources", "json")):
             names.extend(path.relative_to(ROOT).as_posix()
                          for path in (ROOT / SKILL / folder).rglob("*." + extension))
         for name in names:
@@ -144,6 +153,16 @@ class BuildDistTests(unittest.TestCase):
         return self.git(repository, "-c", "user.name=Distribution test",
                         "-c", "user.email=distribution@example.invalid", "-c", "commit.gpgsign=false",
                         "commit", "--quiet", "-m", "Fixture")
+
+    def test_missing_topics_are_only_legal_when_the_skill_does_not_link_them(self):
+        repository = self.candidate_repository()
+        shutil.rmtree(repository / SKILL / "references")
+        self.commit(repository)
+        with self.assertRaisesRegex(ValueError, "references"):
+            dist.build("hermes-catalog", "HEAD", self.root / "missing", repository)
+        (repository / SKILL / "SKILL.md").write_text("# Old inline catalog\n")
+        self.commit(repository)
+        dist.build("hermes-catalog", "HEAD", self.root / "legacy", repository)
 
     def test_candidate_built_trees_and_zip_have_resolvable_links(self):
         repository = self.candidate_repository()

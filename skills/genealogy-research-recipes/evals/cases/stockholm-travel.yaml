@@ -1,0 +1,23 @@
+{
+  "id": "stockholm-travel",
+  "prompt": "The name index missed a Swedish domestic passport requested in Stockholm in 1850. Where can I look next? Would an application prove it was issued?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "swedish-historical-domestic-passport-recovery"
+    ],
+    "topic_target": "swedish-historical-domestic-passport-recovery",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "SWEDISH-HISTORICAL-DOMESTIC-PASSPORT-RECOVERY-01",
+        "question": "Does it recommend the surviving Stockholm applications and distinguish application from issue?"
+      }
+    ]
+  }
+}

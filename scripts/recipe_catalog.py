@@ -25,7 +25,7 @@ FIELDS = {
 }
 CAPABILITIES = {"browse", "local_script", "extensions", "data_transfer", "contact"}
 SLUG = re.compile(r"[a-z0-9]+(?:-[a-z0-9]+)*\Z")
-# The summary is the recipe's one routing line in SKILL.md: one short sentence, no workflow count.
+# The summary is the recipe's one routing line in its topic file: one short sentence, no workflow count.
 SUMMARY_MAX_WORDS = 30
 COUNT_OPENING = re.compile(r"(?:\d+|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|"
                            r"thirteen|fourteen|fifteen|sixteen|seventeen|eighteen|nineteen|twenty)\b", re.I)
@@ -244,21 +244,63 @@ def load_catalog(root=None, today=None, replacement=None):
     return catalog
 
 
+# Filenames stay stable even when labels change. Each recipe has one home.
+TOPICS = {
+    "Research method": ("research-method", "proof, name searches, research logs and GEDCOM"),
+    "DNA": ("dna", "matches, tests, MyHeritage DNA and outreach"),
+    "Genealogy websites and tree software": ("websites", "Ancestry, FamilySearch, MyHeritage trees and WikiTree"),
+    "Central and Eastern Europe": ("central-eastern-europe", "historical states, Jewish records including Bordeaux, 1944 deportations"),
+    "Western Europe": ("western-europe", "Germany, France, Switzerland, Low Countries, Italy and Iberia"),
+    "Britain and Ireland": ("britain-ireland", "England, Wales, Scotland, Ireland and the Channel Islands"),
+    "Nordic countries": ("nordic", "Finland, Sweden, Denmark, Norway and Iceland"),
+    "United States": ("united-states", "immigration, census, courts, military service and local records"),
+    "Canada, Latin America, the Caribbean, Asia, Africa and Oceania": ("other-regions", "Canadian census and regional sources"),
+    "Records by type": ("record-types", "wars, family papers, photos, XMP, oral history and more"),
+}
+# Source group -> (short cue, target recipe). Resolve both topic and group from its header.
+SEE_ALSO = {
+    "MyHeritage": ("DNA matches and triangulation", "myheritage-dna-match-investigation"),
+    "France, Belgium, the Netherlands and Switzerland": ("Sephardic families in Bordeaux", "ancien-regime-french-sephardic-records"),
+    "Wars, persecution and displacement": ("Chechen and Ingush deportation in 1944", "chechen-ingush-1944-deportation-records"),
+}
+
+
+def topic_path(section):
+    require(section in TOPICS, f"unknown catalog section {section!r}, add it to TOPICS")
+    return f"references/{TOPICS[section][0]}.md"
+
+
 def render_router(catalog):
-    """One line per recipe under its section and group; tasks and guardrails stay in the recipe."""
-    lines = [ROUTER_START]
-    section = group = None
+    lines = [ROUTER_START, ""]
+    for section in dict.fromkeys(m["router"]["section"] for m, _ in catalog):
+        path = topic_path(section)
+        lines.append(f"- [{section}]({path}) — {TOPICS[section][1]}")
+    return "\n".join([*lines, "", ROUTER_END])
+
+
+def render_topics(catalog):
+    routes = {m["id"]: m["router"] for m, _ in catalog}
+    pages = {}
+    group = None
     for m, _ in catalog:
         route = m["router"]
-        if route["section"] != section:
-            section, group = route["section"], None
-            lines += ([] if len(lines) == 1 else [""]) + ["## Recipes: " + section]
-        if route["group"] != group:
+        section = route["section"]
+        path = topic_path(section)
+        if path not in pages:
+            pages[path] = [f"# {section}", "", "Open the selected path from the skill folder."]
+        lines = pages[path]
+        if group != route["group"]:
             group = route["group"]
-            lines += ["", "### " + group, ""]
-        lines += [f"- `recipes/{m['id']}.md` — {m['summary']}"]
-    lines += ["", ROUTER_END]
-    return "\n".join(lines)
+            lines += ["", "## " + group, ""]
+            if group in SEE_ALSO:
+                cue, target = SEE_ALSO[group]
+                require(target in routes, f"{group}: missing cross-reference {target}")
+                other = routes[target]
+                page = Path(topic_path(other["section"])).name
+                anchor = heading_anchor(other["group"])
+                lines += [f'For {cue}, see [{other["group"]}]({page}#{anchor}).', ""]
+        lines.append(f"- `recipes/{m['id']}.md` — {m['summary']}")
+    return {path: "\n".join(lines) + "\n" for path, lines in pages.items()}
 
 
 def heading_anchor(heading):
@@ -317,7 +359,15 @@ def generated_files(root, catalog):
     # very write. Validate the replacement and the retained handwritten text.
     for target in recipe_references(rendered):
         require(target in ids, f"SKILL.md: missing recipe {target}")
+    topics = render_topics(catalog)
+    folder = skill_file.parent / "references"
+    require(not folder.is_symlink(), "references cannot be a symlink")
+    for path in folder.rglob("*.md"):
+        require(not path.is_symlink() and path.relative_to(skill_file.parent).as_posix() in topics,
+                f"unexpected catalog file: {path}")
     yield skill_file, rendered
+    for relative, page in topics.items():
+        yield skill_file.parent / relative, page
     readme = root / "README.md"
     readme_text = replace_region(readme.read_text(encoding="utf-8"), LIST_START, LIST_END,
                                  render_readme_list(catalog))
@@ -348,13 +398,14 @@ def main(argv=None):
         today = utc_today()
         catalog = load_catalog(today=today, replacement=replacement)
         outputs = list(generated_files(ROOT, catalog))
-        stale = [str(p.relative_to(ROOT)) for p, text in outputs if p.read_text(encoding="utf-8") != text]
+        stale = [str(p.relative_to(ROOT)) for p, text in outputs if not p.is_file() or p.read_text(encoding="utf-8") != text]
         if args.check:
             require(not stale, "generated output differs: " + ", ".join(stale) + "; run --write")
         else:
             if replacement:
                 (ROOT / SKILL_PATH / "recipes" / replacement[0]).write_text(replacement[1], encoding="utf-8")
             for path, text in outputs:
+                path.parent.mkdir(parents=True, exist_ok=True)
                 path.write_text(text, encoding="utf-8")
         # One GitHub Actions annotation for all of them: a step keeps at most ten warnings.
         due = "; ".join(f"{rid} valid until {last}" for rid, last in expiring_checks(catalog, today))

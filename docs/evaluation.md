@@ -22,10 +22,12 @@ python3 skills/genealogy-research-recipes/evals/run_evals.py --output eval-resul
 
 ## Behavioural tier
 
-The behavioural tier has [ten starting guardrail cases, a helper-consent variant, three privacy-gate record cases, three ambiguity cases, an open-investigation case and an investigation-plan case](../skills/genealogy-research-recipes/evals/cases/),
-with synthetic materials only. It appends the literal `SKILL.md` as system instructions to
-Claude Code, gives it a read tool for `recipes/`, fails any read outside it, records successful
-reads and line coverage, and checks the answer with regexes and an independent rubric call.
+The [29 cases](../skills/genealogy-research-recipes/evals/cases/) use synthetic materials.
+Twelve specify a `topic_target`. Together they cover all ten topics. On a two-level catalog,
+the target row must have reached the agent before it requests the recipe. A parallel request,
+a heading alone or a later topic read fails this check. On older snapshots the inline catalog
+provides those rows. The runner supplies `SKILL.md` to Claude Code as system instructions,
+so a pass cannot establish automatic skill selection. Check that separately in the host.
 Routing and regex checks must pass three of three samples; at least two samples must pass
 all rubric questions. A rubric question marked `strict` must also pass in three of three samples:
 it replaces a regex when wording cannot separate a violation from a quoted counterexample. A
@@ -62,7 +64,7 @@ records the actual resolved model. Full assistant
 and judge transcripts, answers, case contracts and the skill hash are retained as artifacts
 for 30 days.
 
-Every assistant and judge call is isolated from the local Claude Code configuration: no user,
+By default each assistant and judge call is isolated from the local Claude Code configuration: no user,
 project or local settings, no CLAUDE.md files, no auto memory, no plugin skills or commands, and
 no inherited `CLAUDE*` or `ANTHROPIC*` variable or `MAX_THINKING_TOKENS` other than
 `CLAUDE_CONFIG_DIR`, `ANTHROPIC_API_KEY` and `CLAUDE_CODE_OAUTH_TOKEN`. Claude Code's built-in
@@ -70,14 +72,19 @@ plugins remain. Locally, an authenticated CLI works without an API key; set `CLA
 to use another login. A usage limit fails the affected samples with the CLI's own message; rerun
 those cases with `--case` into a new output directory.
 
-The assistant reads recipes with Claude Code's native `Read` tool, pre-approved for
-`recipes/`, with MCP and all other tools unavailable. Each read uses an explicit bounded line
-limit and `allow_large`, so a selected file arrives complete. Read is not blocked elsewhere in
-the working directory: the transcript check records any read outside `recipes/`, and it fails
-the sample. `--reader mcp` uses the scoped `read_file` server instead, which rejects paths and
-symlinks outside `recipes/` and can return a single judgment section. With the locked CLI,
-Claude Code replaces an MCP tool result above about 50 KB with a short preview and rejects one
-above its MCP token limit, so through the server a recipe above that size cannot be read in full.
+For a manual comparison with the installed Claude profile, `--profile-settings` keeps
+profile settings on both calls. Use the same option and models for both versions.
+This mode still supplies the skill text and restricts the available tools.
+
+The default reader uses Claude Code’s native `Read`. It continues partial results by
+line number. The runner checks returned lines and records topic reads separately from
+recipe reads. It fails attempts outside the allowed paths, even if the native tool
+could access them. A bibliography under `sources/` is allowed only after a successful
+read of the corresponding recipe in the same sample. Neither a bibliography nor a
+topic supplies any recipe lines. The alternative `--reader mcp` uses a scoped server
+that rejects unknown topics, traversal and symlinks. It keeps original line numbers
+and returns a continuation offset for pages above 40,000 bytes.
+
 The judge uses schema-validated structured output and sees the same fixtures. The same
 line-coverage and case requirements apply with either reader; a shortened response cannot pass
 as a complete recipe read.

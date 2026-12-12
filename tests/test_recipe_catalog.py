@@ -107,15 +107,33 @@ class RecipeCatalogTests(unittest.TestCase):
         first = self.items[0]
         other = next(item for item in self.items if item[0]["router"]["section"] != first[0]["router"]["section"]
                      and item[0]["checked"] and item[0]["scope"]["tasks"])
-        router = catalog.render_router([first, other])
-        for m, _ in (first, other):
+        index = catalog.render_router(self.items)
+        pages = catalog.render_topics(self.items)
+        self.assertEqual(len(pages), 10)
+        router = "\n".join(pages.values())
+        for m, _ in self.items:
             route = m["router"]
-            self.assertIn(f"## Recipes: {route['section']}\n\n### {route['group']}\n\n"
-                          f"- `recipes/{m['id']}.md` — {m['summary']}\n", router)
+            path = catalog.topic_path(route["section"])
+            self.assertIn(f"]({path})", index)
+            self.assertNotIn(f"recipes/{m['id']}.md", index)
+            group = pages[path].split("## " + route["group"] + "\n")[1].split("\n## ")[0]
+            self.assertIn(f"- `recipes/{m['id']}.md` — {m['summary']}\n", group)
         m = other[0]
         self.assertNotIn(m["guardrails"][0]["text"], router)
         self.assertNotIn(m["scope"]["tasks"][0], router)
         self.assertNotIn(str(m["checked"]), router)
+
+    def test_related_groups_lead_to_the_target_row(self):
+        pages = catalog.render_topics(self.items)
+        for source, target in (("MyHeritage", "myheritage-dna-match-investigation"),
+                               ("France, Belgium, the Netherlands and Switzerland", "ancien-regime-french-sephardic-records"),
+                               ("Wars, persecution and displacement", "chechen-ingush-1944-deportation-records")):
+            page = next(body for body in pages.values() if f"## {source}\n" in body)
+            group = page.split(f"## {source}\n", 1)[1].split("\n## ", 1)[0]
+            name, anchor = re.search(r"\]\(([a-z-]+\.md)#([a-z0-9-]+)\)", group).groups()
+            groups = pages["references/" + name].split("\n## ")[1:]
+            dest = next(part for part in groups if catalog.heading_anchor(part.splitlines()[0]) == anchor)
+            self.assertIn(f"`recipes/{target}.md`", dest)
 
     def test_a_split_router_section_or_group_fails(self):
         m, body = copy.deepcopy(self.items[0])
@@ -156,6 +174,7 @@ class RecipeCatalogTests(unittest.TestCase):
                 + catalog.render_capabilities([keep, remove]))
             outputs = list(catalog.generated_files(root, [keep]))
             for path, text in outputs:
+                path.parent.mkdir(exist_ok=True)
                 self.assertNotIn(remove[0]["id"], text)
                 path.write_text(text)
             self.assertEqual(outputs, list(catalog.generated_files(root, [keep])))
@@ -181,19 +200,21 @@ class RecipeCatalogTests(unittest.TestCase):
             (skill / "SKILL.md").write_text(source + "\n**`recipes/not-a-recipe.md`**\n")
             with self.assertRaisesRegex(catalog.CatalogError, "SKILL.md: missing recipe"):
                 list(catalog.generated_files(root, self.items))
-        original = catalog.render_router(self.items)
+        original = catalog.render_topics(self.items)
         changed = copy.deepcopy(self.items)
         changed[0][0]["summary"] = "A different summary."
-        self.assertNotEqual(original, catalog.render_router(changed))
-        self.assertIn(f"`recipes/{changed[0][0]['id']}.md` — A different summary.", catalog.render_router(changed))
+        self.assertNotEqual(original, catalog.render_topics(changed))
+        self.assertIn(f"`recipes/{changed[0][0]['id']}.md` — A different summary.", "\n".join(catalog.render_topics(changed).values()))
         with tempfile.TemporaryDirectory() as directory:
             root = Path(directory)
             skill = root / catalog.SKILL_PATH
             skill.mkdir(parents=True)
             source = (ROOT / catalog.SKILL_PATH / "SKILL.md").read_text(encoding="utf-8")
             summary = self.items[0][0]["summary"]
-            self.assertIn(summary, source)
-            (skill / "SKILL.md").write_text(source.replace(summary, "A stale summary.", 1))
+            (skill / "SKILL.md").write_text(source)
+            (skill / "references").mkdir()
+            for path, page in original.items():
+                (skill / path).write_text(page.replace(summary, "A stale summary.", 1))
             (root / "README.md").write_text((ROOT / "README.md").read_text(encoding="utf-8"))
             with patch.object(catalog, "ROOT", root), patch.object(catalog, "load_catalog", return_value=self.items):
                 self.assertEqual(catalog.main(["--check"]), 1)
@@ -351,7 +372,8 @@ class RecipeCatalogTests(unittest.TestCase):
             readme = (root / "README.md").read_text()
             listed = readme[readme.index(catalog.LIST_START):readme.index(catalog.LIST_END)]
             self.assertIn(f"[{m['title']}]({catalog.SKILL_PATH.as_posix()}/recipes/new-recipe.md)", listed)
-            self.assertIn(f"- `recipes/new-recipe.md` — {m['summary']}", (skill / "SKILL.md").read_text())
+            self.assertIn(f"- `recipes/new-recipe.md` — {m['summary']}",
+                          (skill / catalog.topic_path(m["router"]["section"])).read_text())
 
     def test_command_check_runs_without_optional_host_dependencies(self):
         process = subprocess.run([sys.executable, "-B", "scripts/recipe_catalog.py", "--check"],

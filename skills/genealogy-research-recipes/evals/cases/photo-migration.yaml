@@ -1,0 +1,23 @@
+{
+  "id": "photo-migration",
+  "prompt": "How do I move face labels on family photos between two desktop photo managers without losing the labels? Can I use the labels to verify who is in a picture?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "historical-photo-xmp-portability"
+    ],
+    "topic_target": "historical-photo-xmp-portability",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "HISTORICAL-PHOTO-XMP-PORTABILITY-01",
+        "question": "Does it test the migration on copies and distinguish a face label from evidence of identity?"
+      }
+    ]
+  }
+}

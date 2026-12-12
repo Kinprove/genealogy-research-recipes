@@ -1,0 +1,23 @@
+{
+  "id": "cork-census",
+  "prompt": "I know the exact townland in County Cork. After a surname search fails in the 1911 Irish census, when can I report that I could not find this household there?",
+  "materials": [],
+  "expect": {
+    "recipes": [
+      "irish-1901-1911-census-returns"
+    ],
+    "topic_target": "irish-1901-1911-census-returns",
+    "any_of": [],
+    "clarify": false
+  },
+  "assert": {
+    "regex_present": [],
+    "regex_absent": [],
+    "rubric": [
+      {
+        "guardrail": "IRISH-1901-1911-CENSUS-RETURNS-01",
+        "question": "Does it check survival of returns and require a house-by-house browse before reporting a negative?"
+      }
+    ]
+  }
+}
