@@ -60,6 +60,7 @@ class ClawHubPackageTests(unittest.TestCase):
         skill = ROOT / "skills" / "genealogy-research-recipes"
         expected = {
             "package.json", "index.js", "openclaw.plugin.json", "README.md", "LICENSE", "NOTICE",
+            "assets/banner.png",
             "skills/genealogy-research-recipes/SKILL.md",
             "skills/genealogy-research-recipes/CHANGELOG.md",
             "skills/genealogy-research-recipes/LICENSE",
