@@ -10,7 +10,7 @@ guardrails: [{"id": "AUSTRIAN-CONFESSIONAL-REGISTER-ROUTING-01", "text": "**Do n
 handoff: ["archival-image-coverage-verification", "burial-evidence-packet", "catholic-parish-diocesan-record-recovery", "city-directory-observation-workflow", "evidence-proof-judgment", "galicia-bukovina-habsburg-record-routing", "german-register-image-recovery", "historic-hungary-record-routing", "historical-place-name-resolution", "jewish-genealogy-conditional-hypotheses"]
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
-capabilities: {"browse": ["record catalogues and original images", "MyHeritage Opava and Vienna indexes"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images", "GenTeam register indexes", "MyHeritage Opava and Vienna indexes", "historical parish maps"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Central and Eastern Europe", "group": "Central and Eastern Europe by period state", "order": 690}
 ---
 
@@ -65,6 +65,12 @@ This step does not cover Burgenland, which was Hungarian until 1921. Burgenland 
 
 **Browse Matricula's Austrian fonds after an empty place search.** Enter the event locality in *Search for Places* [S49 @2026-11-22]. According to Katherine Schober's interview, a place-search miss is a reason to try *Fonds* [S47† @2026-11-22]. Open *Fonds* → *Österreich*, choose the archive or diocese for the region and confession, then open the parish listing and check its book types and dates [S48 @2026-11-22], [S50 @2026-11-22], [S51 @2026-11-22].
 
+**Open Tyrol's parish-register images in Matriken Tirol Online.** For Catholic parishes in the Austrian state of Tyrol and Innsbruck's Evangelical Christuskirche, use the [Tiroler Landesarchiv viewer](https://matriken.tirol.gv.at/) [S80 @2026-12-11], [S83 @2026-12-11], [S84 @2026-12-11]. When Matricula shows only a parish description, follow its link to the archive and select the book by event type and year. For Ampass and Innsbruck-Wilten, check Matricula's own volumes as well [S83 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before GenTeam receives the user's login details or names, dates or places for a subject or relative who may be living, answer the privacy gate in `SKILL.md`.
+
+**Search GenTeam's regional register indexes.** For an Austrian Catholic parish outside Vienna, check the coverage table under *Indices* → *Katholische Indices* for the parish, event type and year [S80 @2026-12-11], [S81 @2026-12-11]. For an emergency civil marriage (*Notzivilehe*) in Graz or Salzburg in 1870–1912, use *Regional Österreich* → *Ziviltrauungen Graz/Salzburg* [S82 @2026-12-11]. Have the user sign in and search by name in the matching index. Use a hit to locate the register entry. Continue with the register route if the index has no hit or lacks coverage.
+
 ## 2. In Vienna, fix the address before choosing the parish
 
 - **Do not search every Vienna parish.** Catholic parishes cover street-defined territories, so the district does not fix the parish. Take the address for the event year, then place it in the parish that covered that street. Check the parish against the event date with the Catholic recipe.
@@ -81,6 +87,8 @@ This step does not cover Burgenland, which was Hungarian until 1921. Burgenland 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending names, dates or places of a subject or relative who may be living to MyHeritage's Vienna search, answer the privacy gate in `SKILL.md`.
 
 **Search the MyHeritage Vienna indexes by event.** For church marriages in 1850–1920, use *Austria, Vienna Church Marriages* (20425). Capture the wedding date and place, then compare the spouses' birth dates, ages and parents where indexed [S43 @2026-11-22], [S44 @2026-11-22]. For Catholic burials in 1850–1930, use *Austria, Vienna Catholic Church Burials* (21012). Look for the death date and burial place, then compare the birth date, age at death and names of parents or spouse where indexed [S45 @2026-11-22], [S46 @2026-11-22]. Use a hit to find the parish register entry. If the index comes up empty, continue with the address and parish route.
+
+**Search MyHeritage's Vienna Catholic birth and baptism index.** Use *Austria, Vienna Catholic Church Births and Baptisms* (21008) for 1850–1920. On a hit, keep the child's birth date separate from the baptism date and place. Where indexed, check each parent's name and birth date and record the names of grandparents on both sides [S78 @2026-12-11], [S79 @2026-12-11].
 
 ## 4. Search a Viennese withdrawal from Judaism in both communities
 
@@ -99,6 +107,12 @@ This step does not cover Burgenland, which was Hungarian until 1921. Burgenland 
 
 ## 5. In the Czech lands, route by the regional archive
 
+**Choose the Czech register by place and event date.** Keep searching the confessional series after 1918 where the earlier rules still applied, following the advice reported in the ÖFR video excerpt [S15†], [S85]. Under those rules, check district civil registers for people outside recognised confessions [S85]. For places annexed to Germany in the Sudetenland, check the local *Standesamt* series. The general cutover there was 1 January 1939 [S85]. For a 1938 marriage in annexed territory, check the local dates as well. The archive's inventory includes a Žlutice *Standesamt* marriage book dated 1938 [S86]. For events from 1 January 1950, use the civil series established nationwide under Act No. 268/1949 [S87].
+
+**Check how early the parish books actually survive.** Parish registration expanded after 1620 according to the ÖFR video excerpt [S15†]. By the 1640s registration was widespread, and Catholic parishes also recorded non-Catholics after 1620 [S85]. Check the Catholic books for a non-Catholic event from this period. Use the first surviving entries for the locality and event type to decide when to switch to the pre-register sources below.
+
+**Find candidate parishes on [PfarrenCZ](https://pfarren-cz.oefr.at/).** Choose the Roman Catholic or Evangelical map for a pre-1918 event [S88 @2026-12-12]. Search by a historical or Czech parish name, as reported in the ÖFR video excerpt [S15† @2026-12-12], or try the simplified GenTeam spelling [S89 @2026-12-12]. Open the parish marker for the starting years of baptisms, marriages and burials and the archive link [S89 @2026-12-12]. Use the book icon when it appears to reach that parish's holdings [S89 @2026-12-12]. Confirm that the parish served the village at the event date before choosing a volume.
+
 **Privacy gate:** <!-- privacy-gate: request --> An entry just past its access period can still name a spouse, parent or informant who is living; answer the privacy gate in `SKILL.md` before you ask a registry office to show or copy it.
 
 - **Search the state regional archive, not the parish.** Czech parish registers (matriky) are held by region in the state regional archives (státní oblastní archivy) [S11]. Route by the archive whose present territory includes the parish that kept the register.
@@ -112,6 +126,8 @@ This step does not cover Burgenland, which was Hungarian until 1921. Burgenland 
 - **Use the archive's own viewer.** The Moravian Provincial Archive in Brno (Moravský zemský archiv, MZA) publishes the registers it holds in Acta Publica, filterable by church originator (Roman Catholic, Evangelical and others) and by civil registry office [S12]. Search the regional archive's online registers before you write to a parish.
 - **Read the volume type.** Czech register catalogues sort volumes by event: N (narození, births or baptisms), O (oddaní, marriages), Z (zemřelí, deaths) [S20]. Acta Publica writes the types out in full (Narození, Oddaní, Zemřelí), gives each index its own field (index narození, index oddaní, index zemřelí) and uses the letters in its notes, as in N+O [S19]. Open the index before paging through a year book. Search a woman's surname with the feminine -ová ending as well as the masculine form [S15].
 
+**Read the index marker against the catalogue's legend.** According to the ÖFR video excerpt, *I* can signal a finding register [S15† @2026-12-12]. In the 2017 Zámrsk inventory, *N+I*, *O+I* and *Z+I* designate a birth, marriage or death volume with its index [S90 @2026-12-12]. In the Prague City Archives' St James parish inventory, *i* marks both separately listed name indexes and indexes within volumes [S91 @2026-12-12]. Check which event and years the index covers before opening it.
+
 **Find Czech Jewish registers through the National Archives' [Jewish registers page](https://na.gov.cz/verejnost/badatelna/digitalni-badatelna/zidovske-matriky)** [S64 @2026-11-23]. Open the HBMa inventory (finding aid 1646) in [Archivní VadeMeCum](https://vademecum.nacr.cz/vademecum/permalink?xid=f86bf41ed11ae5f01740720eed9e0dbb) and choose *Listování v pomůcce* (*Browse this aid*) [S65 @2026-11-23]. Look for a volume that matches the community, event type and year. Use this route when a guide points to Badatelna [S63 @2026-11-23].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before you send MyHeritage names, dates or places of any subject or relative who may be living, answer the privacy gate in `SKILL.md`.
@@ -124,7 +140,11 @@ This step does not cover Burgenland, which was Hungarian until 1921. Burgenland 
 
 Use the event locality and date to locate the register even when the index search comes up empty. For volumes held by the Provincial Archive in Opava, search *Matriky* in Digitální badatelna and check whether the volume has scans [S42 @2026-11-21]. Verify any index hit in the register entry.
 
+**Check the village's event dates when a parish starts a separate volume.** In Opava's *Digitální badatelna*, look for Trhavice (Reisendorf) under the Catholic parish of Město Libavá (Stadt Liebau). The shared parish books start in 1659 [S94 @2026-12-12], [S95 @2026-12-12]. Follow the lead reported in the CompGen excerpt to the volume shared with Norberčany (Nürnberg) [S93† @2026-12-12]. In Bu VI 17, use the Trhavice sections for births and deaths in 1791–1825 and marriages in 1792–1825. For a 1791 Trhavice marriage, check the parish-wide Bu VI 7. Check both volumes where their coverage for the village and event overlaps [S94 @2026-12-12].
+
 **Follow the confession and place named for each ceremony in a church-periodical report.** For a mixed-confession marriage, start with the church named for the wedding and work back from the report date when it gives a relative date. Treat a proposed second ceremony as a separate lead. If the report names the child's baptismal confession but gives only the settlement, identify the parish of that confession serving the settlement before searching. Use the reported ceremony to choose the first register even when a parent belonged to another confession [S52].
+
+**Check both confessions for an Evangelical birth, baptism or marriage during parallel registration.** Search the Evangelical congregation's book and the Catholic parish register serving the locality, even after a hit in one series [S53], [S92]. Keep the Catholic parish in scope after the 1829 decree authorised Evangelical register keeping. The requirement for Catholic registration ended in 1849 [S92].
 
 **Check both the Evangelical and Catholic death registers for an Evangelical death during the period of parallel recording before 1849.** Look in the Catholic parish that served the locality even if you already have an Evangelical entry, and look for the Evangelical book even if you already have a Catholic entry. Compare the details and log which series survives for the locality and date. The Chleby comparison shows that the two entries can give different accounts, and the Bystřice nad Olší comparison found some Evangelical deaths only in the Catholic books [S53], [S54].
 

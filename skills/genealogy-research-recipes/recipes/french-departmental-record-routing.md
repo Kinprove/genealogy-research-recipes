@@ -11,12 +11,12 @@ handoff: ["archival-image-coverage-verification", "evidence-proof-judgment", "fr
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
-router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1320}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1361}
 ---
 
 # Route French records by département, creator, series and access rule
 
-Use this recipe before you search for a French birth, marriage, death, census, military, property, notarial, decoration, consular or prison record. It identifies the relevant archive and series from the record's creator and period, and tells you when a civil act is open. It prevents failures such as looking for one national French index that does not exist; reporting "not in the census" after a name search of lists that are mostly unindexed; looking for a soldier's register under his birth year and birth département instead of his classe and recruitment bureau; calling a recent birth or marriage "missing" when it is closed but can be ordered; expecting a duplicate parish register before 1667; looking for a Paris-suburb notary at the Archives nationales; assuming a former Meurthe commune's present département without checking the 1871 annexation line; and stopping an early-1939 camp search at the Pyrénées-Orientales archives, which hold no lists for those months, when the Archives nationales do.
+Use this recipe before you search for a French birth, marriage, death, census, military, property, notarial, decoration, consular or prison record. It identifies the relevant archive and series from the record's creator and period, and tells you when a civil act is open. It prevents failures such as looking for one national French index that does not exist; reporting "not in the census" after an index miss without checking coverage; looking for a soldier's register under his birth year and birth département instead of his classe and recruitment bureau; calling a recent birth or marriage "missing" when it is closed but can be ordered; expecting a duplicate parish register before 1667; looking for a Paris-suburb notary at the Archives nationales; assuming a former Meurthe commune's present département without checking the 1871 annexation line; and stopping an early-1939 camp search at the Pyrénées-Orientales archives, which hold no lists for those months, when the Archives nationales do.
 
 It covers routing, access delays, the INSEE death file, the succession tables, the censuses, the registres matricules, ancien-régime duplicates, property registers, notarial minutes, the Pyrénées-Orientales camp files, the OFPRA Spanish refugee card file and prison admission registers. Link out for the shared steps:
 
@@ -78,11 +78,19 @@ Gather these before searching:
 - **Fix the 1871–1918 annexation before routing a north-eastern commune.** The Treaty of Frankfurt ceded Bas-Rhin, Haut-Rhin except the Belfort area, most of the pre-1871 Moselle département, about one-third of Meurthe (the Château-Salins and Sarrebourg areas), and the Vosges cantons of Schirmeck and Saales [S15]. Saales was partitioned: the part left in France became the canton of Provenchères-sur-Fave [S17].
 - **Place a former Meurthe commune before you route it.** The annexed Château-Salins and Sarrebourg areas joined Moselle [S16]. Do not assume which AD holds its pre-1871 registers: resolve the commune in the place-name recipe, then read the finding aid of its present AD.
 
+**Use the commune to select the civil register.** When a location label gives both a commune and a town or village, read the commune as the municipal jurisdiction and retain the town or village as a locality detail [S123], [S124]. Use the event-date commune to identify the register in the departmental finding aid [S125].
+
+**Use a département code to identify the département.** Match an explicit code using the record or index's coding scheme and geographic reference date [S123 @2026-12-11], [S128 @2026-12-11]. For INSEE codes, compare the full code with the appropriate edition or historical table of the *Code officiel géographique* [S126 @2026-12-11]. Preserve leading zeros and letters. Distinguish the former Corse département (20) from Corse-du-Sud (2A) and Haute-Corse (2B), and keep all three digits in an overseas code such as Guadeloupe's 971 [S127 @2026-12-11], [S128 @2026-12-11].
+
 **Savoie and Haute-Savoie have no civil registers for 1816–1860.** Savoy returned to Sardinian law in 1816 and joined France in 1860, and the mayors took up civil registration again on 1 January 1861. For 1816–1860, look for the event in the Catholic parish registers: duplicates or copies of them were sent to the lay courts and to the bishoprics, and extracts, then certified copies, of the acts of 1828–1860 were handed to the mairies after 1861. The parish registers that a Sardinian decree of 22 December 1815 handed to the priests did not go back to the mairies after 1860; a very large part of those of the Chambéry diocese was deposited in the Savoie departmental archives in 1972. [S57] Record which copy you read.
+
+**Browse Haute-Savoie’s registers by commune on Geneanet.** Open [*État civil – Haute-Savoie*](https://www.geneanet.org/registres/geo/FRA/F74/france-haute-savoie?category=archives%23acte_registre) and choose the commune [S211 @2026-12-12], [S217 @2026-12-12]. If the commune page opens in *Tout*, select *État civil* again [S218 @2026-12-12], [S219 @2026-12-12]. The category also lists volumes dated within 1816–1860 [S219 @2026-12-12]. For those years, use the cote to identify the parish register or copy and confirm the record type from the volume.
 
 **A marriage of 22 September 1798 to 26 July 1800 can be in another commune's register.** From 1 vendémiaire an VII to 7 thermidor an VIII, marriages were celebrated only in the canton's chief town (*chef-lieu de canton*). After the cantons were abolished on 17 February 1800, couples went on marrying in the former chief town for a while; the practice ended before 26 July 1800, but not everywhere on the same date. The communes' ten-year tables still list these marriages. [S56] So search the chief town's marriage register as well as the home commune's. The Maine-et-Loire guide says the first page of a commune's birth and death registers names its canton and chief town [S56].
 
 **Paris, 12th arrondissement:** the birth acts of 1 January 1870 to 25 May 1871 were also destroyed; look for them among the [reconstructed acts](french-belgian-civil-act-extraction.md#check-a-paris-reconstructed-record-branch) [S58].
+
+**Trace the local response to the 1956 Suez fuel shortage in Préfecture records.** For Aisne, start at the Archives départementales de l’Aisne [S193 @2026-12-12], [S194 @2026-12-12]. Browse the departmental finding aids by creator and date, using *rationnement* and *carburant* for 1956–1957 to look for prefectural instructions, fuel allocations and correspondence [S195 @2026-12-12]. Use the dated local measures as context for the household’s separately documented experience.
 
 ### Use a name index to locate the register
 
@@ -91,6 +99,22 @@ Gather these before searching:
 **Search the civil or parish index for the event type.** For a civil act in Nord, use MyHeritage's *France, Nord Civil Births, 1820–1915* or *France, Nord Civil Deaths, 1820–1935* within its stated span [S71 @2026-11-20], [S73 @2026-11-20], [S74 @2026-11-20]. For a broader search, select *France, Church Baptisms and Civil Births*, *France, Church Marriages and Civil Marriages* or *France, Church Burials and Civil Deaths* by event. Check place and year coverage even when the title says France. The marriage collection includes selected banns, so identify the entry type before using its date [S71 @2026-11-20], [S75 @2026-11-20], [S76 @2026-11-20], [S77 @2026-11-20].
 
 **Try the *France, Vital Records Index* as a separate transcription route.** It draws on genealogical-society transcriptions and supplies no scans [S71 @2026-11-20], [S78 @2026-11-20], [S79 @2026-11-20]. Use the hit's commune, event type and date to select the parish or civil register and cite the original entry with its page or image locator. If an index misses or its coverage is unclear, return to the departmental finding aid and ten-year tables where applicable.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An Oise name query sends the subject’s name, any relatives’ names and any commune, event dates or other filters entered to Geneanet. Answer the privacy gate in `SKILL.md` before submitting a query.
+
+**Search Geneanet’s Oise name index for parish and civil acts.** Use the Premium collection [*État civil de l’Oise*](https://www.geneanet.org/fonds/catalogue/collection/1225-Etat-civil-de-l-oise/) for baptisms, births, marriages, burials and deaths [S179 @2026-12-12]. Check coverage for the target commune, year and act type before interpreting a miss. The 1500–1930 span gives the collection’s outer dates, and coverage varies by commune [S178 @2026-12-12], [S179 @2026-12-12]. If the index misses or coverage is unclear, use the [Oise departmental archives’ civil registration guide](https://archives.oise.fr/rechercher/archives-en-ligne/etat-civil) to find the commune’s register or ten-year table where available [S180 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An index query for Eure-et-Loir sends the subject’s name and any relatives’ names, places or dates entered to Geneanet. Opening an image link from a result sends the subject’s linked record reference to FamilySearch. Answer the privacy gate in `SKILL.md` before either step.
+
+**Search Geneanet’s Eure-et-Loir name index for parish and civil acts.** Use the Premium collection [*État civil de l’Eure-et-Loir*](https://www.geneanet.org/fonds/catalogue/collection/953-etat-civil-de-l-eure-et-loir/) [S211 @2026-12-12], [S214 @2026-12-12]. Treat 1526–1902 as outer dates and check the commune, year and act type [S214 @2026-12-12]. Follow a hit’s FamilySearch image link if supplied [S215 @2026-12-12], [S216 @2026-12-12]. If the index misses or the image is unavailable there, look for the commune’s register at the Archives départementales d’Eure-et-Loir [S216 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A RECIF name search sends the subject’s name and any relatives’ names, commune or years entered to the Centre Généalogique du Finistère. Answer the privacy gate in `SKILL.md` before submitting a query.
+
+**Search RECIF for Finistère parish and civil acts.** Use the Centre Généalogique du Finistère’s [RECIF index](https://recif.cgf.bzh/cgf.php) for transcriptions of baptisms or births, marriages, and burials or deaths [S169 @2026-12-12], [S170 @2026-12-12]. Check the commune and event year in *Infos Localités* [S171 @2026-12-12]. Use the [public search](https://recif.cgf.bzh/rechercheform.php) for limited results [S172 @2026-12-12]. Full entries require membership in the CGF or a participating Geneabank association [S171 @2026-12-12]. Use a hit’s commune, event type and date to locate the original act. If RECIF gives no usable hit, browse the Finistère civil and parish registers by commune and year, following the departmental guide to the municipal archives where it directs you [S173 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Base de noms query sends the subject’s name and any other search terms entered to FranceArchives. Answer the privacy gate in `SKILL.md` before submitting a query.
+
+**Search FranceArchives’ *Base de noms* across record types.** Use the [name search](https://francearchives.gouv.fr/fr/basedenoms) when the commune or record type is uncertain [S46 @2026-12-12]. It searches participating indexes of parish and civil registers, military matricules and census lists [S166 @2026-12-12], [S167 @2026-12-12], [S168 @2026-12-12]. From a hit, use its record type, locality and date to select the original series at the named archive. After a miss, continue with the relevant commune or bureau and its own finding aids.
 
 ## 2. Work out whether the act is open yet
 
@@ -148,13 +172,27 @@ judgments registered at the Fort-de-France court [S44]. These are two record tar
 
 ### Check whether a name index covers the commune and year
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A census name search sends the subject's name and any birth or residence filters entered to MyHeritage or FamilySearch. A search in the Archives de Paris index sends the subject's name or historical address entered to the Archives de Paris. Answer the privacy gate in `SKILL.md` before submitting a query.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A census name search sends the subject's name and any birth or residence filters entered to MyHeritage or FamilySearch. A search in the Archives de Paris index sends the subject's name or historical address entered to the Archives de Paris. A Geneanet census query sends the census subject's name and any entered birth, residence or spouse details to Geneanet. A SocFace query sends the census subject's name and any other search terms entered to FranceArchives. Answer the privacy gate in `SKILL.md` before submitting a query.
+
+**Search the free SocFace census index on FranceArchives.** Use the [census search in the *Base de noms*](https://francearchives.gouv.fr/basedenoms_recensement?es_forenames=&es_locations=&es_names=&fulltext_facet=) for the project's 1836–1936 span [S168 @2026-12-12], [S174 @2026-12-12], [S175 @2026-12-12]. Check the commune and enumeration in the holding archive's inventory. Carry the cote, page and line from a hit, when given, to the original household list [S176 @2026-12-12]. A miss can reflect gaps in coverage or errors in the automatic transcription [S175 @2026-12-12].
+
+**Check the SocFace map before interpreting an index miss.** Read the status label on the [project's processing map](https://socface.teklia.com/) using its current legend [S182 @2026-12-12], [S183 @2026-12-12]. Treat the 2025 map as a dated snapshot [S181 @2026-12-12]. A département labelled *Available* still leaves coverage of the target commune and census year to verify [S184 @2026-12-12].
 
 **Search a year-specific census index when it covers the place.** MyHeritage's *1872 France Census* and *1906 France Census* each list the départements covered. In *1901 France Census*, check the eight listed départements: Charente, Creuse, Dordogne, Eure-et-Loir, Indre, Marne, Orne and Vienne [S71 @2026-11-20], [S80 @2026-11-20], [S81 @2026-11-20], [S82 @2026-11-20]. Check for gaps at commune level before interpreting a miss.
+
+**Skip MyHeritage's *1906 France Census* for the city of Paris.** The collection excludes the city [S82 @2026-12-11], and Paris produced no nominative census list for 1906 [S59 @2026-12-11]. Treat a street and house number attributed to that index for a Paris resident as an address lead [S115 @2026-12-11]. Confirm it in a dated record that names the person at that address.
 
 **Search the corresponding MyHeritage census collection for 1911, 1921 or 1931.** Each indexes selected départements and has associated images [S72 @2026-11-20], [S83 @2026-11-20], [S84 @2026-11-20], [S85 @2026-11-20]. From a hit, open the image and read the whole household. Record its commune, street or hamlet, page or image locator, and the birth years, birthplaces and relationships the list actually gives. Keep household membership distinct from kinship inferred by the index.
 
 **Try the département-specific census collection for its own years.** Use *France, Census of Corrèze, 1911* for Corrèze in 1911, *France, Hérault Censuses, 1836–1936* for Hérault, or *France, Côtes-d’Armor Censuses, 1872–1906* for Côtes-d’Armor [S71 @2026-11-20], [S86 @2026-11-20], [S87 @2026-11-20], [S88 @2026-11-20]. Check the exact enumeration and commune within a multi-year range. If coverage is unclear or the index gives no hit, browse the departmental list below.
+
+**Search Geneanet’s Côtes-d’Armor census index by name.** Use the Premium collection *Recensements des Côtes-d’Armor* for enumerations in its 1891–1911 span, including 1911 [S129 @2026-12-11], [S130 @2026-12-11]. After a miss or without Premium access, browse the commune and year in the Archives départementales des Côtes-d’Armor census lists [S131 @2026-12-11].
+
+**Search Geneanet’s Ariège census index by name.** Use the Premium collection [*Recensements de l’Ariège*](https://www.geneanet.org/fonds/catalogue/collection/1117-recensements-de-l-ariege/) when checking an earlier miss [S211 @2026-12-12], [S212 @2026-12-12]. Treat 1793–1921 as the outer dates and check the commune and enumeration before using a miss. Open the household image from a hit where available [S212 @2026-12-12]. For a gap, check the departmental inventory by canton and commune, including communal fonds for earlier surviving lists [S213 @2026-12-12].
+
+**Search MyHeritage's single-year Vienne or Dordogne census index.** Choose *France, Vienne, Census of 1856* or *France, Dordogne, Census of 1836* for the corresponding département and enumeration [S116 @2026-12-11], [S117 @2026-12-11]. After a miss, browse by commune and year in the Vienne departmental census lists [S118 @2026-12-11] or in Dordogne's sub-series 6 M [S119 @2026-12-11].
+
+**Search the city-specific Toulouse census index for 1886 or 1891.** On MyHeritage, choose *France, Haute-Garonne, Toulouse Census of 1886* or *France, Haute-Garonne, Toulouse Census of 1891* for the exact year [S116 @2026-12-11], [S117 @2026-12-11]. After a miss in the city, browse the year's lists at the Archives municipales de Toulouse [S120 @2026-12-11], [S121 @2026-12-11], [S122 @2026-12-11]. For a household elsewhere in Haute-Garonne, use its own commune's list.
 
 **For 1896 in present-day Seine-Saint-Denis, search the dedicated MyHeritage collection.** Check the commune and read the household image for ages, residence and stated relationships [S96 @2026-11-22], [S97 @2026-11-22]. If needed, search the separate FamilySearch collection for 1896, which identifies the Archives départementales de la Seine-Saint-Denis as the source [S98 @2026-11-22]. Use the archive and list's own commune, cote and image locator when citing the entry.
 
@@ -164,12 +202,26 @@ judgments registered at the Fort-de-France court [S44]. These are two record tar
 
 ### Browse the departmental lists
 
+Browse the original list for the commune and year when SocFace or another name index gives no usable hit, even if the index covers that enumeration.
+
 - **Expect a list every five years from 1836 to 1936, then 1946.** The 1871 census was taken in 1872 and none was taken in 1916 [S5].
 - **Find the lists by commune and year.** Up to 1936 they are often in sub-series 6 M [S5], [S6]; in the Côtes-d'Armor the 1946 lists are in a W series [S5]. Inside a commune they run by street and household [S6].
 - **Read the columns of the year you open.** The lists give names and occupations [S6]; the role in the household (head, wife, children) is given only from 1881 [S5]. Other columns change by year: birthplace and nationality are absent from 1856 to 1866, and from 1906 a birth date replaces the age [S5]. Do not expect a birthplace in every year.
 - **Browse, do not name-search.** Most years have no name index. A few have one, such as the Côtes-d'Armor 1906 census indexed by a local genealogy centre [S5]. Without an index, read the commune household by household, and record a miss only after reading every page of that list.
 
+**Check the communal holdings for a gap in the departmental list.** If the departmental inventory lacks the commune or enumeration, look for the municipal list in the commune's own archive or among its deposits at the AD (*E dépôt*) [S174 @2026-12-12], [S176 @2026-12-12], [S177 @2026-12-12]. For a year before 1836, check the communal and departmental holdings for a surviving local count [S176 @2026-12-12].
+
+**Use 1936 and 1946 to bracket a household search for 1941.** The scheduled 1941 French national census did not take place [S174], [S177]. Check which of the surrounding lists survives for the commune.
+
 **In Paris, expect nominative lists for 1926, 1931, 1936 and 1946 only.** The Archives de Paris say the five-yearly censuses produced nominative lists there only in those four years. The lists run by arrondissement, quartier and street, and the streets are not always in alphabetical order. For each building they group the members of a family and give each person's date and place of birth and occupation. The lists are online except those of 1946, which are seen only in the reading room [S59 @2026-11-13]. The same page names census records of 1856–1872 for the 5th and 10th arrondissements among the arrondissement mairies' records [S59 @2026-11-13].
+
+### Use voter rolls when the census cannot supply an address
+
+**Browse historical voter rolls (*listes électorales*) when the census is unavailable or you lack the street needed to find the household** [S135]. Copy the address as recorded, with the roll year and cote [S136]. Use the dated address as a lead when a census survives. Require separate evidence for other household members.
+
+**Take the series from the archive's inventory for the commune and year.** In Pas-de-Calais, check both the prefecture's series M and deposited communal records in E-DEPOT [S136 @2026-12-11]. Check the commune and year in the digitized holdings. For example, Ain lists online rolls for 1890–1939 [S137 @2026-12-11].
+
+**For Paris in 1900–1920, use the Archives de Paris finding aids.** Use the 2 Mi 19 reading-room microfilms for 1900–1919 and the D1M2 inventory for 1920 [S138 @2026-12-11]. Check which arrondissements and quartiers survive for the year, then browse the surname range and any additions or removals listed for it [S138 @2026-12-11], [S139 @2026-12-11].
 
 ## 6. Follow the military record created at each stage
 
@@ -177,13 +229,20 @@ Use the classe/bureau route for the matricule series it covers. For earlier recr
 retain each selection stage separately; for unit context, start from independently
 verified service dates.
 
+**Check the lottery list for classes recruited by lot.** Interpret the draw number from the lottery list [S202] under the rules for that classe. Before 1872 the draw helped decide who was called. Under the 1872 system it could determine the length of service [S203], [S204]. The law of 21 March 1905 abolished the draw [S203], [S204]. Where both records survive, take the recorded recruitment outcome from the canton’s list and trace the recorded service in the bureau’s matricule [S203].
+
 ### Find a man in the registres matricules by classe and bureau
 
 - **Compute the classe as birth year plus 20.** The registers run from the classe of 1867, so men born about 1847 onward [S9 @2026-11-13].
 - **Route by recruitment bureau, not by birthplace.** Registers are kept by classe and by recruitment bureau, and a man is recorded where he lived at age 20 [S9 @2026-11-13]. Some cantons belonged to a bureau in another département, and their registers can be in either département's archives. For the classes 1867–1929, the Doubs finding aid places the registers of listed cantons of the Montbéliard and Baume-les-Dames arrondissements, enrolled at the Belfort bureau, in the Territoire-de-Belfort archives, but the 1902–1928 registers of Dole and six neighbouring Jura cantons, enrolled at the Besançon bureau, in the Jura archives [S10 @2026-11-13]. Read the finding aids of both the canton's and the bureau's départements. Search the département of his residence around age 20 first, then his birth département.
 - **Open the alphabetical table for each classe and bureau** [S9 @2026-11-13], then the register entry. Check the classes either side if the birth year is uncertain.
 - **Use Grand Mémorial as a finder for the classes of 1887–1921.** It searches the departmental registre-matricule indexes nationally and links each hit to the departmental archive's record [S11 @2026-11-13]. Coverage depends on each AD's indexing. Cite the departmental register and image, not Grand Mémorial.
-- **Search Neogenea by name where no name index covers the soldier.** For a classe outside Grand Mémorial's 1887–1921, or a département whose AD site cannot be searched by name [S46 @2026-11-13], search [Neogenea](https://neogenea.fr) by surname. It indexes registres matricules that the ADs have put online without a name index [S47 @2026-11-13]. A vision model reads the names and volunteers check the readings [S46 @2026-11-13], [S47 @2026-11-13]; on 2026-11-13 its coverage page showed fewer than half of the images reread by hand [S61 @2026-11-13]. The classes covered differ by département, and the coverage page lists them for each one [S61 @2026-11-13]: check on that page that the soldier's département and classe are covered. Treat every hit as a pointer: open the register image on the AD site and confirm the classe, bureau and matricule there. A miss in Neogenea does not prove the man is absent, and neither does a failed name search in an AD interface that expects the classe first. Fall back to routing by classe and bureau.
+
+**Check online register coverage after a Grand Mémorial miss.** Use the département’s row in the [register coverage directory](https://neogenea.fr/cartographie.html) to check which classes have register images online and who supplies any name index [S46 @2026-12-12], [S165 @2026-12-12]. Use the portal listed there to confirm the actual bureau and classe in the archive’s finding aid. If the images are online without a name index for that classe, open the alphabetical table and use the matricule to find the image.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Neogenea name search sends the recruit’s surname and any other name or recruitment filters entered to Neogenea. Answer the privacy gate in `SKILL.md` before submitting a query.
+
+**Search Neogenea by surname for covered classes outside Grand Mémorial.** Use it when the departmental portal has no name search for the relevant classe [S46 @2026-12-12]. The [coverage table](https://neogenea.fr/couverture.html) lists indexed classes by bureau [S61 @2026-12-12]. Open the bureau’s entry and confirm your classe. The Jura listing includes class 1926 [S61 @2026-12-12]. A vision model reads the names and volunteers check the readings [S47 @2026-12-12]. On 2026-12-12 the coverage table showed fewer than half of the images reread by hand [S61 @2026-12-12]. Verify the classe, bureau and matricule on the AD image. If the index misses or lacks the classe, return to the AD’s alphabetical table by classe and bureau.
 
 - **Read a FamilySearch or MyHeritage copy of a departmental index by its own scope, not its title.** Both sites carry name indexes made from some ADs' registres matricules [S62 @2026-11-16], [S63 @2026-11-16], [S64 @2026-11-16]. Treat a hit as a pointer: carry its year, place and number to the AD's alphabetical table and register, and confirm the classe, bureau and matricule on the image. Do not read a miss as absence until you have checked the collection's own limits:
   - **Saône-et-Loire:** *France, Saône-et-Loire, Military Conscriptions, 1867–1940* was supplied by the Saône-et-Loire AD and, for legal reasons, holds only people born more than 120 years ago [S62 @2026-11-16], [S63 @2026-11-16]. An entry gives the soldier's name, birth year, date and place of enlistment and a registration number [S62 @2026-11-16]. Count the 120 years back from today's date: a man born after that date cannot be found there whatever the title's 1940, so go straight to the AD's table for his classe and bureau.
@@ -196,6 +255,8 @@ Read the matricule’s successive-address section after identifying the recruit.
 
 Continue through the reserve and later annotations rather than ending at discharge from active service. A matricule can add later residence and family-status information, including a reported number of children. Date the observation by its annotation and preserve exactly what it states: a child count does not identify the children, establish their birth dates or mean they were born during active service. [S69], [S70]
 
+**Read the full matricule for campaigns and other annotations.** Compare the parents’ names in *État civil* with the civil record, and check the sheet for recorded campaigns, decorations and convictions [S202], [S203]. If the sheet has an added paper slip (*retombe*), inspect images of both sides for further campaign or conviction entries [S202], [S204].
+
 ### Check military indexes by recruitment jurisdiction
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A recruitment name search sends the recruit's name and any birth or enlistment filters entered to MyHeritage. Answer the privacy gate in `SKILL.md` before submitting a query.
@@ -206,11 +267,21 @@ Continue through the reserve and later annotations rather than ending at dischar
 
 **Read the full Seine matricule.** Copy the occupation from *État civil* and the physical description from *Signalement* [S91], [S92]. Read *Détail des services et mutations diverses* with *Corps d’affectation* and record the mobilization date, each regiment and its assignment date when given, and the date and wording of any discharge [S91], [S92]. Record transfer to the reserve and final discharge as separate events. Cite the register cote and the image that supplies each detail [S92].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Geneanet military name query sends the recruit’s name, any relatives’ names and any dates, places or other filters entered to Geneanet. Answer the privacy gate in `SKILL.md` before submitting a query.
+
+**Search Geneanet’s military matricule collection.** Open [*Registres matricules (1816–1929)*](https://www.geneanet.org/fonds/catalogue/collection/159-registres-matricules-1816-1929/) [S205 @2026-12-12]. Check coverage for the recruitment département and classe. Indexing can be partial, and some entries point to images held outside Geneanet [S206 @2026-12-12]. Follow the hit to the full register image. After a miss or a gap in coverage, use the AD’s alphabetical table and register by bureau and classe [S203 @2026-12-12].
+
 ### Find a death connected to a conflict
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A military death index query sends the deceased candidate's name and any birth, death or relative filters entered to MyHeritage. Answer the privacy gate in `SKILL.md` before submitting a query.
 
 **Search the free France, Military Death Index, 1914–1961 on MyHeritage** for a conflict-related death, particularly in the First World War. It uses MémorialGenWeb data and can also include civilians killed in France and members of foreign armed forces killed fighting there [S111 @2026-11-22], [S112 @2026-11-22]. Compare the conflict, unit, death place and burial place when given. Use the index as a lead to a military death record or civil death act [S110 @2026-11-22], [S111 @2026-11-22]. Keep a miss limited to the coverage of the index.
+
+### Choose local recruitment records for the Revolution and Empire
+
+**For Revolutionary recruitment before 5 September 1798, look for volunteer enrolments and levies.** The Jourdan law introduced conscription on that date [S162 @2026-12-11]. Use the commune and département at the time of recruitment to select the local inventories [S161 @2026-12-11]. Look for *registres d’inscription des volontaires* in communal holdings or deposits and *levées* in the département’s Revolutionary records. Use communal H, deposited communal fonds (*E dépôt*) and departmental L as leads and take the cote from the local inventory [S163 @2026-12-11], [S164 @2026-12-11].
+
+**For conscription from the Jourdan law through the First Empire, look for *tableaux de conscription* covering the commune of residence and classe.** In the Tarn, the departmental tables for an VII–1814 (1R1/45–66) have an alphabetical table that points to the entry number. Read the recorded *corps d’affectation* when given [S164 @2026-12-11]. Check which recruitment stages the finding aid lists for the year before using the sequence below.
 
 ### Before classe 1867: follow the local recruitment stages
 
@@ -264,6 +335,18 @@ uncertainty. A blank departure field does not establish continuous presence.
 - **Expect patchy greffe copies from 1667 to 1736.** The royal declaration of 9 April 1736 restated the duty because it had been widely neglected, and required two registers, both authentic [S19]. In the Gard the greffe collection starts between 1667 and 1736 depending on the parish [S20].
 - **When one copy is lost or damaged, look for the other in a different series.** The parish original usually sits in the communal fonds (GG, then E) or E-dépôt; the greffe copy forms its own E sub-series [S18]. In the Côtes-d'Armor the greffe copy of the parish registers is in 6 E (7 E holds the civil registers) [S18]; read each AD's finding aid for both copies.
 
+**Check each commune behind a shared church dedication.** For a Poitou reference to Saint-Rémy, include Saint-Rémy-sur-Creuse, Chenevelles and Leigné-les-Bois in Vienne, and Saint-Rémy near Niort in Deux-Sèvres [S145], [S146], [S147], [S148], [S149]. Look up each candidate by commune in the departmental finding aid and check the first surviving year for the event type before browsing. Keep a parish with no register coverage for the target year open as a place candidate.
+
+**Check separate Protestant registers for a missing baptism or marriage in Poitou.** For a late-seventeenth-century event missing from the Catholic register, look for the local Reformed congregation's registers [S145], [S150], [S151]. Check which years survive on either side of the 1685 revocation of the Edict of Nantes. Allow for gaps and for registers kept clandestinely after 1685 [S150], [S152]. Require independent evidence before assigning a Protestant affiliation.
+
+**Browse Saint-Pierre de Laleu under Laleu.** Use the historical catalogue label even when the locality is given as La Rochelle [S142 @2026-12-11], [S144 @2026-12-11]. In the Archives départementales de la Charente-Maritime viewer, select the communal parish register G G 2 bis for baptisms, marriages and burials, catalogued as 1593–1663 [S143 @2026-12-11].
+
+**Check the Maine-et-Loire catalogue for gaps in baptism coverage.** For a Saint-Pierre baptism in Montreuil-Bellay, open *État civil et registres paroissiaux* and filter by commune, parish and *Baptêmes* [S158 @2026-12-11], [S159 @2026-12-11]. Read *Lacunes* and *Observations* alongside *Période* [S159 @2026-12-11]. Match any cited film reference against the viewer’s *Cote du microfilm* [S159 @2026-12-11]. Montreuil-Bellay’s early parish registers are incomplete [S158 @2026-12-11], [S160 @2026-12-11]. Treat a date that falls in a gap as unsearched.
+
+**Use a parish remarriage to find the earlier marriage.** In an ancien-régime marriage entry, copy each spouse's name and stated age, occupation and residence, the parents' names and any wording that says whether they were alive or deceased [S185], [S186], [S187]. If a widowed spouse's parents are unnamed, use the previous spouse's name where given to work back to the first marriage and check it for the missing parents [S185], [S186]. Record what the entry says about each witness's relationship and which spouse it concerns. If the relationship is unstated, keep the witness as a lead and leave kinship open [S185], [S186].
+
+**Follow explicit references into the other parish entry.** Check the margin and body for wording that points to another baptism, marriage or burial [S185]. A marginal *B*, *M* or *S* may simply label the adjacent entry's type [S188]. Use the stated event, parish and date to locate the referenced act. For a dated reference to a parent's burial in a marriage entry, open the burial register of the parish named in the reference [S189]. Record each act's locator separately.
+
 ### Before parish registers: a northern town’s civic admission book
 
 For a known northern French or Picard town and a lineage gap before parish registers,
@@ -286,7 +369,21 @@ of these books [S45]. Civic status itself does not establish the proposed parent
    Return the town/period → admission book → transcription/original entry chain and
    the relationship wording actually recovered.
 
+### A local dispute in the ancien régime courts
+
+**Search under the disputed parish as well as the court seat.** For a dispute involving inhabitants and a seigneur in Indre-et-Loire, use the departmental archives' *fichier documentaire ancien* for the locality and check the relevant court's series B inventory [S141 @2026-12-11]. In the judgment, look for the person among the named inhabitants and parties and copy their stated role [S140 @2026-12-11].
+
+**Follow a locality reference into an abbey’s papers.** For the forest dispute listed under Bourgueil in the departmental archives’ report [S207 @2026-12-12], use Massignon’s published reference to Indre-et-Loire H 45 to look among the abbey’s papers [S208 @2026-12-12], [S209 @2026-12-12]. Match the year 1634, the *maîtrise* of Chinon and the named parties to identify the judgment.
+
+**Use a house reference to narrow the parish search.** When a forest judgment links a defendant’s house to wood taken from a named forest, use the forest and the plaintiffs’ parishes to choose where to look for records of residence [S207], [S208]. Record the court seat separately. Keep the residence parish, house site and exact parcel open until a record places them.
+
+**Total the charges assessed to the individual.** Read the original wording for the defendant’s fine, any valuation or costs, and damages. Add the amounts charged to that defendant and exclude the general penalty for future cutting [S207], [S208]. Leave payment open until a receipt or collection entry records it [S210].
+
 ## 8. Find property transfers and notarial minutes
+
+**Start at the Archives départementales de la Gironde for Ancien Régime Bordeaux notarial acts.** Follow the presenters’ advice from the available excerpt of the Sephardic World talk [S190 @2026-12-12] and use the departmental finding aids for sub-series 3 E to locate the Bordeaux notary’s minutes or répertoire [S191 @2026-12-12], [S192 @2026-12-12]. A related record at the city archives leaves this departmental search open.
+
+**Browse Geneanet’s contributed notarial registers by commune.** Under *Registres*, open France and select the département. Choose *Archives notariales*, then select the commune [S153 @2026-12-11], [S154 @2026-12-11], [S155 @2026-12-11]. Check that *Archives notariales* is still selected on the commune page. Use the listed notary, date span and any cote to locate the liasse, and read its coverage notes before treating a listed year as covered [S156 @2026-12-11]. If the commune or year is missing or the images are incomplete, continue in the departmental finding aid [S157 @2026-12-11].
 
 ### When the notary is known
 
@@ -298,6 +395,38 @@ of these books [S45]. Civic status itself does not establish the proposed parent
 ### When the notary is not known
 
 If the répertoires of the place's notaries (see above) are lost for the period or do not lead to the act, use the registration records [S60]. From 1693 every notarial act had to be declared at a contrôle des actes office. In December 1790 the contrôle was replaced by the enregistrement, whose registers list in date order all the acts passed before the notaries of each office's area. The administration made tables of these registers by kind of act: sellers, buyers, marriage contracts, wills and others. [S60] In the Maine-et-Loire guide's example, a table entry gives the parties, the date of the act, the date of registration and the notary. The guide warns that some tables give only the registration date; then read the registration register at that date for the notary and the act date [S60]. The guide's AD keeps the ancien-régime records in series C and the later ones in sub-series 3 Q; take the cotes from your own AD's finding aid.
+
+### Medieval Provençal marriage contracts
+
+**Go directly to the notarial registers for a medieval Provençal marriage contract.** For a couple in the Bouches-du-Rhône whose marriage predates surviving parish entries, use the departmental notarial inventories to select registers by locality, notary and period [S230 @2026-12-12], [S231 @2026-12-12], [S232 @2026-12-12]. Browse both *protocoles* and *extensoires* where they survive [S231 @2026-12-12], [S232 @2026-12-12].
+
+**Look for a *constitution de dot* (dowry settlement).** Record the intended spouses and any parentage or other kinship the act states [S232], [S233]. Confirm the wedding separately [S233].
+
+### Poitou notarial records when parish registers have gaps
+
+**Use marriage contracts and property agreements to bridge a parish-register gap.** For a seventeenth-century Poitou household with a documented lease or other property, check the relevant notaries' minutes for marriage contracts, leases and property divisions [S220], [S221]. Copy any stated birthplace, the relationships the act gives for witnesses, and wording that places a parent's death before the act [S220], [S221]. Use those details to select the next parish searches.
+
+**Record the place of the contract separately from the wedding place.** Use Poitiers or another place named for the notarial act to locate the minute [S220], [S222]. Use the couple's stated residences or parishes to choose where to look for the ceremony. Leave the wedding place open until a marriage entry or other independent evidence establishes it [S221], [S222].
+
+**Follow an apprenticeship index entry into the notary's minutes.** For a Poitou apprenticeship with an Acadian lead, use the Société généalogique canadienne-française's *Contrats non transcrits* PDF to identify the notary and date [S223 @2026-12-12]. Its image number 26835 describes a *brevet d'apprentissage* dated 3 February 1642 before Hélye Maxias [S223 @2026-12-12]. Use the notary and date to select the bundle at the Archives départementales de la Vienne. GE86 lists Hélie Maxias's Poitiers minutes under 4 E 26/117–140 [S224 @2026-12-12]. Take 4 E 26/120 as the bundle lead from Estes [S220 @2026-12-12] and use the act date to locate the apprenticeship within it.
+
+### Lorraine notarial acts for Rehlingen and Merzig, 1699–1751
+
+For Rehlingen or Merzig in this period, read *tabellion* in the Amt Siersberg descriptions as the Lorraine notary [S196], [S198]. Look under that notary’s *minutes* for the retained originals [S200].
+
+**Check Reget after a miss in Deynet.** For these Lorraine offices, search Wolfgang Reget’s *Die Metzer Akten der Rehlinger und Merziger Tabellione 1699–1751* [S198]. Deynet’s extracts cover only part of the Metz material [S196]. Look for abstracts of marriage contracts, wills, inheritance exchanges and divisions, sales, leases, debts, pledges, gifts and settlements [S196].
+
+**Browse Reget by place.** For a person associated with a known locality, follow Junkers’s suggestion to use the place index after each archival group and browse the corresponding abstracts [S197].
+
+**Follow the abstract to the Moselle minute.** Use the date, subject and parties to identify the act [S197 @2026-12-12]. At the Archives départementales de la Moselle, use 3 E 6273–6286 for Rehlingen and 3 E 2583 or 3 E 2584 for Merzig, listed as *Mertzig* in Calbat’s inventory [S198 @2026-12-12], [S199 @2026-12-12].
+
+**Search neighboring offices separately.** For acts drawn up by a notary at Hilbringen, Berus, Bisten or Bouzonville (Busendorf), look up that office and period separately [S196], [S199], [S201]. Bound a miss in Reget’s volume to the Rehlingen and Merzig material searched [S198].
+
+### An Ancien Régime fief declaration
+
+**Find the *aveu et dénombrement* in the receiving authority’s fonds.** Search the finding aid by fief, parish and period even when the act names a notary. For declarations rendered to the king for fiefs under Loudun, check the Bureau des finances de Tours inventory at the Archives départementales d’Indre-et-Loire [S133 @2026-12-11]. Take the cote from that inventory. Within a liasse, match the fief and declarant, then verify the date and any named notaries on the piece [S132 @2026-12-11], [S134 @2026-12-11].
+
+**Read each holding’s entry for rents or dues, named payers, heirs and adjoining holdings.** Record the stated role of each person with the parish or *lieu-dit* and folio [S132], [S134]. Require explicit kinship wording or independent evidence before linking people who share a rent entry.
 
 ### From a cadastral case to a transfer deed
 
@@ -429,6 +558,12 @@ Confirm that context for the actual party and period; the label alone does not e
    Keep friends, relatives and consenting parties in their stated roles, and test identity
    and kinship under the evidence/proof workflow. A marriage act or a notarial-only search
    does not exhaust this separate judicial route.
+
+### A disputed family link in a Brest Revolutionary Tribunal judgment
+
+**Use the tribunal and its session date to find the judgment.** For a 1794 case at the *Tribunal révolutionnaire de Brest*, look up the session under its Republican date. For 13 messidor an II (1 July 1794), use the published references to the Finistère series L tribunal register, folios 26v–27 [S226 @2026-12-12], and to the printed judgment in Finistère 159 L 2 [S227 @2026-12-12]. Check the Archives nationales case papers in W//542–545 for a separate copy [S228 @2026-12-12]. The published dossier list for the 13 messidor case points to W 543, with the printed judgment at item 1 and the manuscript judgment at item 4 [S229 @2026-12-12].
+
+**Use the sentencing clause to identify which relative was condemned.** When later accounts disagree about a given name [S225], copy the given name and any kinship the court states in the clause that sentences that person [S226]. Leave kinship open if the judgment merely lists the defendants together.
 
 ## 11. Select the creator behind a medal or consular lead
 

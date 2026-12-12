@@ -24,9 +24,13 @@ Use a historical name, birth date and postwar residence to find a Spruchkammer f
 
 According to the community post, the catalogue offers name, birth date and residence as search criteria for the denazification files, and digitization was incomplete when the post appeared [S1† @2026-12-09]. Search the subject’s name in the Landesarchiv catalogue after clearing the checkpoint if required. Compare birth date and postwar residence with the hit, and record the Spruchkammer and file signature. The archive’s guide covers records from the former American and French occupation zones for what is now Baden-Württemberg. It organizes the records by screening chamber, usually the chamber for the subject’s place of residence after the war, approximately 1945–1951. The guide says many records are absent from the online catalogue to protect the people concerned [S2 @2026-12-09]. A catalogue miss leaves the file’s survival open.
 
+For a Spruchkammer Südbaden case, check both parts of the split holdings through the Landesarchiv catalogue [S6 @2026-12-12] [S7 @2026-12-12] [S4 @2026-12-12]. Use Staatsarchiv Freiburg’s D 180/2 for its chamber files and D 180/18 for scans of records held by the French Diplomatic Archives in La Courneuve [S8 @2026-12-12]. If D 180/2 yields only a slip marked *Interniert* or *Interné*, look in D 180/18 for the case file [S8 @2026-12-12].
+
 ## Record what the entry provides
 
 For each candidate, give the chamber, file reference and whether an image was actually opened. Keep the catalogue description, allegations in the file and any chamber disposition separate. In a report shared with others, refer to witnesses and other third persons by role.
+
+When you have the file, read past the chamber’s decision. Check questionnaires (*Fragebogen* or *Meldebogen*) and witness statements for biographical leads [S3] [S4]. Look for a résumé (*Lebenslauf*) as well [S3] [S5]. Keep self-reported details and witness statements as attributed leads until corroborated.
 
 ## Handoffs
 
@@ -35,4 +39,4 @@ For each candidate, give the chamber, file reference and whether an image was ac
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/baden-wuerttemberg-denazification-file-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/baden-wuerttemberg-denazification-file-recovery.md).

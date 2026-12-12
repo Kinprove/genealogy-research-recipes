@@ -42,6 +42,26 @@ The revisions are not the earliest layer. For the Ural and Siberian side, the Si
 
 Check the fond, opis and delo against an inventory before ordering. The RGADA inventories cited below identify Poskochin’s Tobolsk volume and the two 1748 Ekaterinburg books. Treat the other locators from posted extracts as leads. Several threads can repeat the same reader’s citation.
 
+**Choose the 1678 Khlynov volume by locality and estate.** According to the author, the Voeykov–Prokofyev census used here is RGADA f. 1209, op. 1, d. 521 [S40† @2026-12-11], catalogued for Khlynov uezd [S41 @2026-12-11]. Use d. 521 for Filippova slobodka, the Velikoretsky, Bobinsky and Volkovsky stany, Ishlanskaya volost and the estates of the Vyatka bishop and the Trifonov Dormition Monastery [S42 @2026-12-11]. For Khlynov town, start with d. 520 [S41 @2026-12-11]. For Karin stan, use d. 339 [S42 @2026-12-11], [S59 @2026-12-11].
+
+**Search outside the monastery enclosure in the 1646 Kotelnich census.** Use the Otiaev–Ishchein survey under Orlov in RGADA f. 137, op. 1, no. 1, part 2, fols. 260–656 [S45 @2026-12-11]. According to the author, look for бобыль households beyond the enclosure on the land of the St John the Baptist Monastery [S40† @2026-12-11]. Read the monastery-land entries as well as the town listings when tracing a lay household [S48 @2026-12-11].
+
+**Find the Polom settlement in the 1646 Khlynov census.** For the «Починок на Поломе» entry reported in the community post [S70† @2026-12-12], start with Otiaev’s census of Khlynov and its uezd, RGADA f. 1209, op. 1, d. 518, fols. 1–607 [S41 @2026-12-12]. Match the settlement under Berezovsky stan as given in the published transcription [S71 @2026-12-12]. Extract the named children and grandchildren and any stated marital status. When «внучата» gives a relationship to the householder alone, leave each grandchild’s parent open [S71 @2026-12-12].
+
+**Search Samarin’s 1620 reference book for an Usolsky uezd settler.** According to the community author, this book is a lead for tracing settlers [S49† @2026-12-11]. Use the 17th-century copy of the reference book (приправочная книга) based on Samarin and Osokin’s survey, RGADA f. 1209, op. 1, part 2, d. 15039, lit. 10 [S50 @2026-12-11]. Look for the settlement under the Solvychegodsk posad or Usolsky uezd and use the copy’s own foliation within the catalogued range of 1–902 [S50 @2026-12-11].
+
+**Search the Zakamsk forts in Buturlin’s Kazan census.** For a fort in Kazan uezd, use RGADA f. 1209, op. 1, d. 6445, catalogued under 1646. Find the fort’s heading within part 1, fols. 1–724, or part 2, fols. 725–1349 [S51 @2026-12-11]. According to the community author, the heading begins «Список с переписных Казанских книг» [S49† @2026-12-11], as reproduced by Rodnaya Vyatka [S52 @2026-12-11]. Use «Список с» to identify the book as a copy and cite its part and folio [S51 @2026-12-11].
+
+**Look for post-1646 yards in the 1662 Vyatka watch book.** The community post points to yards built since a previous count [S31]. In Kaysarov’s 1662 survey, look for yards put up after the 1646 census [S42]. Use the 1646 return to trace yards already there.
+
+For Khlynov, Orlov, Kotelnich, Slobodskoy or Shestakov, look under Vyatka in RGADA f. 1209, op. 1, part 3, d. 54 [S60 @2026-12-11].
+
+**Search early yard listings for the named householder.** The community post points to surveys from 1579, 1615 and 1623–24 [S31]. Read the yard entries under the settlement heading. As in the 1615 Khlynov watch book, an entry may name a householder alone or name relatives too [S63]. If only the householder is named, leave the rest of the household open.
+
+For the 1615 Vyatka watch book, start with the locality’s section of RGADA f. 1209, op. 1, d. 1029 [S62 @2026-12-11]. For the Perm cadastral books (писцовые книги), use the Russian State Library copy, f. 256, no. 308 [S64 @2026-12-11]. In Yakhontov’s 1579 survey, start at fol. 3 for Solikamsk uezd and fol. 13 for Cherdyn uezd. In Kaysarov’s 1623–24 survey, start at fol. 153 for Solikamsk uezd and fol. 46 for Cherdyn uezd. Use a fuller copy for Kaysarov’s town and church-yard entries, which this copy omits [S65 @2026-12-11].
+
+**Choose the Novgorod scribal book by pyatina and pogost.** For a departure locality in Novgorod land, check late 15th-century scribal books (писцовые книги) for named peasants, according to the community author’s advice [S66† @2026-12-12]. For the Derevskaya pyatina, find the pogost and its starting folio in the catalogue for the 1495–96 survey (RGADA f. 137, op. 1, Novgorod, dd. 1-1 and 1-2) [S67 @2026-12-12]. For the Shelonskaya pyatina, look under the locality’s pogost in Valuev’s book. The Tureya entry under Pavsky pogost names peasants (RGADA f. 137, Novgorod, d. 2-b, fol. 16v) [S68 @2026-12-12].
+
 - **Census books (переписные книги).**
   - Tobolsk uezd, L. Poskochin: RGADA f. 214, op. 5, d. 261. The inventory calls it a Tobolsk cadastral book and dates it 1683 [S35]. Posted extracts give its working years as 189–191 (1680/81–1682/83) [S1], [S2], [S5], [S7], [S19]. Use op. 5 when ordering; one thread prints op. 15 [S10].
   - Verkhoturye uezd, Poskochin, 1680: f.214 op.1 d.697. [S18]
@@ -66,7 +86,7 @@ Check the fond, opis and delo against an inventory before ordering. The RGADA in
   - Estate books (сотные) for the Stroganov estates are in the Stroganov fond at RGADA.
   - A sound 18th-century copy of the 1623/24 Solikamsk census is in GASO f.111.
   - For Stroganov estates, seek the 1735 copy of the 1678 Belsky census in the Dmitriev personal fond at GAPO. A researcher reported receiving an extract after a request to copy the whole Kishert estate section was refused [S4]. Confirm current copying terms for the material you need.
-  - The 1623/24 Kaysarov cadastral book for Cherdyn and Solikamsk is in ОР РГБ, cited as f.256 d.308.
+  - For the Russian State Library copy of the Solikamsk and Cherdyn cadastral books, see the early yard listings above.
 
   For each copy, record its date, holder and the part of the territory it covers. The GAPO copy covers only the Stroganov estates, not Solikamsk. [S4]
 - **Boyar and town books (RGADA f. 137).** If the territorial inventory misses a known book, check alternative inventory headings. A researcher reports the 1645/46 Dvina uezd census under Klin [S9]. Verify the book’s own heading before assigning its entries to either place.
@@ -99,6 +119,10 @@ For each head of household, record the following as written:
 
 Note the section heading as well. Siberian books group newcomers under headings such as захребетники newly charged obrok, or men newly enrolled to plough without exemption. [S1], [S5] Headings in 1719–1720 books can also place a household by registration unit ('чертежу X слободы') while it lived elsewhere. Record both places. [S24]
 
+**Keep Novgorod bynames out of the surname field.** Record the given name and any byname in a late 15th-century Novgorod peasant entry, according to the community author’s advice [S66†]. Preserve the full written name and record any patronymic separately [S69]. Leave the surname field blank unless the entry establishes a family surname.
+
+**Interpret «трапезник» under the institution’s heading.** According to the author, the title in the church listing describes a church attendant [S40†]. In a parish listing, check for a caretaker or, in Vyatka usage, a churchwarden [S43], [S44]. In a monastery listing, check for a refectory attendant [S43]. Require separate evidence of vows before recording someone as a monk.
+
 ## 3. Convert years without mixing year systems or folios
 
 - **Short anno-mundi years.** Before 1700, '189' means 7189. The year began on 1 September, so 7189 = September 1680 to August 1681. Write it as "189 [7189 = 1680/81]". If the month is given, subtract 5509 for September–December and 5508 for January–August (for example, 7206 in September = 1697). [S1], [S3], [S15]
@@ -122,7 +146,15 @@ Note the section heading as well. Siberian books group newcomers under headings 
 - **Do not infer an origin from a surname alone.** Carry the stated birth uezd to its own records. [S19]
 - **If no origin is stated, test surname clusters.** Tabulate every family of the destination village. Check each family against the 1710 and 1719 books of candidate source slobodas. Search first and deepest where a cluster appears, but do not require a cluster: a lone household from a more distant place can still be traced on its own. Allow for surnames that changed. [S11] One participant held that the Middle Urals were settled from the west and the southern Trans-Urals from the north, not the east. Use that to order the search, not to exclude a source area. [S11]
 
+**Resolve a place named through a demonym.** According to the author, «сказался кукаренин» pointed to Кукарка as a place to search [S40†]. Keep the demonym verbatim and use the contemporary locality heading, Кукарская слобода in this example, to choose which earlier books to search [S47]. Leave birthplace and dates of residence open.
+
+**Trace an associate from the same church when the direct search stalls.** According to the author, a same-surname household listed under the same church [S46] suggested another place to search [S40†]. If you can link that household to an earlier census entry, add its locality to the target’s searches. Require separate evidence for the target’s residence and any proposed kinship.
+
 ## 6. Confirm the origin on the departure side
+
+**Follow a statement of former residence to the earlier book.** According to the author, «сказался он преж сего жил» in the 1678 census supplied the locality for a backward search [S40† @2026-12-11]. Record the place as reported former residence and keep birthplace separate [S46 @2026-12-11]. For Khlynov, Kotelnich and Orlov and their uezds, check the locality in the 1671 book of vacant households, RGADA f. 137, op. 1, Vyatka, no. 6, parts 1–2 [S45 @2026-12-11], [S61 @2026-12-11]. Search nearby settlements if needed and limit a miss to the places and household categories the book covers.
+
+**Read the reason for a vacant yard in the 1671 return.** The community post singles out vacant yards [S31]. In the Vyatka book, look for householders taken as soldiers or streltsy [S61]. Record the stated reason for vacancy before treating the entry as a lead for migration.
 
 - **Look for the departure note.** Search the origin-side census or cadastral book for a deserted-homestead note naming the same man.
   - Match the departure interval, direction of travel, household, parish and village against the arrival statement. In the posted Solvychegodsk extract (RGADA f. 1209, op. 1, d. 1082), the two surveys bracket a family’s departure for Siberia between 186 and 190 (1677/78–1681/82). The Maslyanskaya entry gives arrival in 189, the origin village and a diminutive of the given name [S2]. Record the two folios separately.
@@ -143,6 +175,8 @@ Note the section heading as well. Siberian books group newcomers under headings 
 - **Look for a fugitive inquiry (сыск).** A posted 1703 extract (RGADA f. 214, op. 1, d. 1314) quotes the 189–191, 195 and 206 books and a copy of the 187 estate census, alongside testimony about origin, flight and marriages [S17]. Extract the speaker and locator for each statement and check each quoted entry against its book.
 - **Identify the person being questioned.** In that inquiry the witness was the son of the household head in the books, and the name forms differed between records [S17]. Compare the named father, household and route before linking the testimony.
 - **Check whether the enumerator named dependants.** The reported 1659 Beloslud entries name householders alone [S16]. Use another series to look for their spouses or children.
+
+**Read the departure notes inside Elfimovo’s household entries.** In the Arzamas census book at TsANO f. 2013, op. 602А, d. 48 [S55 @2026-12-11], [S56 @2026-12-11], use fol. 379v as a starting point for the 1717 entries, according to the community author [S53† @2026-12-11], [S54 @2026-12-11]. Read past the list of people present and extract each reported departure or death since the 1710 count with its stated year and relationship.
 
 ## 8. Compare parallel copies entry by entry
 
@@ -165,6 +199,8 @@ Log each copy as a separate observation with its own locator. Do not treat agree
 
 - **Search a father’s worldly and baptismal names separately.** One person could use both [S29]. A 1624 Venev cadastre names Завьялко, while a 1646 census gives two householders the form «Игнатов сын Завьялов» [S28]. The blogger attributes Игнатий as the father’s baptismal name to unidentified later records. Test the father’s worldly name as the sons’ surname and the baptismal name as the source of their patronymic.
 
+**Follow the named brothers through a reported death.** When a 1717 death note conflicts with a later entry, trace the brothers from the 1710 household into the later returns, following the comparison reported by the community author [S53† @2026-12-11], [S54 @2026-12-11]. For Elfimovo, use the 1710 census (RGADA f. 350, op. 1, d. 11) [S55 @2026-12-11], the 1719 revision (op. 2, d. 84) and the 1723 name list (op. 2, d. 101) [S57 @2026-12-11]. Check that the later entries place the candidate among the brothers at enumeration. Keep both a mistaken death report and a living namesake open until the relationships and dates distinguish them.
+
 ## 10. Classify an absence before reading it
 
 Before you write that a family was absent, record which of these applies:
@@ -176,6 +212,10 @@ Before you write that a family was absent, record which of these applies:
 - **The household was hidden or recorded under another household or name.** [S14], [S20]
 
 - **Check whom the 17th-century book names.** Taxed-household lists could concentrate on males [S30]. A published 1678 example uses male diminutives such as Якушко and Ивашка [S31], but extracts from the 1646 Yarensk census name widows as householders with their sons [S12]. Read the heading and household roles before interpreting a missing wife or daughter. Search diminutives alongside full given names.
+
+**Check unmarried males for ages in the 1678 Karin stan census.** The community post calls out children’s ages [S31]. In this return, also look for stated ages among unmarried males beyond childhood [S59]. Leave unstated ages blank.
+
+**Test a reported arrival after flight against prior omission.** Record «пришлые из бегов» as a reported arrival after flight [S58]. According to the community author, omission from the 1710 count could explain some 1717 Nikulino entries under that label [S53†], [S54]. When a person is missing in 1710, compare the named relatives across the books and look for dated evidence of the person’s whereabouts between counts before assigning a move.
 
 Only an inspected book that covered the place, with a hit-free reading of the relevant leaves, supports a negative result. Even then it is bounded to that book.
 

@@ -41,6 +41,8 @@ AI is a **language-prediction system, not a reasoning authority** — it produce
 
 ## What to delegate freely (AI is genuinely good at these)
 
+Apply the [match-list privacy rule](#verification--privacy-discipline) before preparing screenshots for AI.
+
 - **Restructuring** scattered notes / transcriptions into tables, outlines, timelines, drafts.
 - **Transcription** of documents — genuinely useful, but accuracy varies with the handwriting and image quality; *correct-and-verify* against the image, never trust a transcription blind. (Denyse Allen)
 - **Assembling citations from complete inputs** you supply (see prompt-craft). (Family Locket, 2025-02)
@@ -66,6 +68,14 @@ AI is a **language-prediction system, not a reasoning authority** — it produce
 - **DNA-estimated relationships as fact.** A tool's "estimated relationship" is a cM-based guess and routinely differs from the real one — AI parroting it will mis-group matches. (Family Locket, Leeds video)
 - **Final evidentiary judgment.** Proof validation is human work; AI drafts, you rule. (Denyse Allen)
 - **Source-type classification without explicit rules.** Ask AI to classify sources as *original / derivative / authored* and it will (a) confuse them with *primary / secondary* (which classify the *information*, a different axis), and (b) invent its own logic — unless you define the rules first. (Family Locket, 2026-03; the framework is Elizabeth Shown Mills methodology, so this is a real, checkable failure mode.)
+
+**Check who made a haplogroup infographic.** Look for a production credit on the graphic's publishing page or in the cited paper. A paper's author list on the graphic is insufficient evidence of authorship or endorsement. Check the depicted branch relationships against the cited study's tree. Mitotree co-author Roberta Estes disclaimed the graphic bearing the authors' names and flagged its placement of M and N under L4 [N99]. The published tree by van Oven and Kayser places both under L3 [N100].
+
+**Trace a repeated haplogroup claim to its evidence.** When a chatbot and a public post give the same branch placement, follow the post's citations to the original study or reference tree. Check whether the post supplies phylogenetic evidence or repeats a chatbot answer [N99]. Count only independent evidence toward corroboration.
+
+**Check an omitted DNA match in the testing account.** When the AI has not inspected the relevant signed-in or paywalled match view, direct the user to check the selected kit and test in their own testing account [N99] [N101]. Leave the comparison unresolved until that view is checked.
+
+**Check chatbot advice about DNA Painter inputs.** Reject instructions to upload the testing company's raw DNA file to DNA Painter [N112 @2026-12-12] [N113 @2026-12-12]. Check for pairwise match segment data when painting chromosomes and a tree with shared cM amounts when using WATO [N113 @2026-12-12].
 
 ## Inspect supplied region views before planning a locality search
 
@@ -260,9 +270,19 @@ Do not turn a small ethnicity percentage into one ancestor at one generation. Fi
 
     If the privacy gate clears, give the chatbot only the two columns of match codes and ask it for the exact codes present in both. Use the same code for the same match in both columns, keep the key on the user's device and check the result against both source lists.
 
+**Draft an Airtable match comparison from verified fields.** In an existing Research Like a Pro with DNA 4.0 match row, check the recorded cM against the testing report and keep the proposed relationship labeled as a hypothesis. Confirm that the lookup points to the reference row for that relationship [N102]. Check its range, mean and standard deviation against the named Shared cM Project release [N104]. Verify **Within Range** against the reference limits and **Within One Standard Deviation** against the mean plus or minus one standard deviation. Keep either check unresolved if its inputs are missing.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Airtable field agent sends the living testers’ shared cM and hypothesized relationship to the configured AI model through Airtable. People who can view the generated field may see those details [N103 @2026-12-11]. Clear the gate for the selected fields, rows and audience before using the agent, including previews.
+
+After clearing the gate, use **Insert field** in the long-text field agent’s custom instructions. Reference the checked cM, hypothesized relationship, reference values and both comparison fields on the match row [N103 @2026-12-11]. Ask the agent to describe both checks using those values and keep relationship odds out of the draft.
+
+Leave **Run automatically** off. Before generating a draft, check that each required prompt field on the match row holds its verified value [N114 @2026-12-12] [N103 @2026-12-12]. Hold the row if any required input is blank or unresolved. Reserve **Make optional** for fields the comparison can omit [N103 @2026-12-12]. Run the agent on the cleared match row using **Run agent** in its output cell [N103 @2026-12-12]. Expand that cell in the grid to read the full draft and verify it against the row [N114 @2026-12-12] [N115 @2026-12-12].
+
 ## Worked mini-examples (workflow logic, not clicks)
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool, export --> These workflows export match cM and segment data to files and hand match screenshots, CSVs and GEDmatch coordinates to AI tools and DNA Painter; answer the privacy gate in `SKILL.md` first.
+
+Apply the [match-list privacy rule](#verification--privacy-discipline) to these examples. After clearing the gate for the Leeds chart, use match codes in the AI working copy and restore names on the user's device.
 
 - **Leeds chart** — AI builds the match table (names, cM, tentative relationship) from Ancestry screenshots; *you* do the color-coding. The Leeds Method uses matches sharing **90–400 cM** to separate the four grandparent groups. The 400 cM ceiling is meant to **exclude first cousins** (who tie to two grandparents); still exclude any *known* match who shares two grandparents independently, rather than trusting the cap. The human-judgment step is spotting the **removed first-cousin descendants (1C1R, 1C2R)** that fall *inside* the 90–400 window but connect to two lines and skew the four-way split — **second cousins are the foundation you keep, not exclude.** AI front-ends; human judges. (Leeds Method = Dana Leeds, July 2018; 90–400 cM — *verified*.)
 - **A match wired into two color groups at once** — the same Leeds chart (or any ICW cluster) occasionally shows one match tangled into two of the four grandparent colors, because it may be related to the target through both lines at once (a shared ancestral couple reached two ways, or a second marriage; see the bridging-match bullet above for the other explanations). Don't have the AI silently pick a side or average the two. Pull that one match out, re-cluster on the rest, and reinstate it **flagged as belonging to both lines** once you've worked out — from the tree, not the cM — the two paths that put it there; where segment data exists, [evaluate each interval separately](#untangle-multiple-paths-without-discarding-the-useful-evidence) and retain unresolved ancestral assignments. (Family Locket, RLP 225, 2022-10-31; Dana Leeds, 2018-08-23)
@@ -283,6 +303,18 @@ Do not turn a small ethnicity percentage into one ancestor at one generation. Fi
 
 - Every AI-produced claim → **verify against the relevant evidence** — prefer *original* records and *primary* information where available, and correlate independent sources — before it enters a tree or report. Use AI to *think faster*, never to *decide*.
 - **Privacy gate:** <!-- privacy-gate: third-party-tool --> Pasting anyone's DNA or match data into an AI or other external tool moves living people's data; answer the privacy gate in `SKILL.md` first. **De-identify before you share data with any third-party tool, not just before publishing.** Strip direct identifiers before pasting a third party's DNA or match list into a cloud AI (or any external tool) — though raw DNA is inherently re-identifiable, so this is *pseudonymization*, not true anonymization. **Get the person's consent before processing their genetic data — make it a default, not a step you weigh** (it's the community norm, and legally required in many places). De-identify living individuals in anything public as well.
+
+**Keep original nonpublic DNA match lists on the user's device.** Keep match names from those lists out of AI prompts, screenshots and spreadsheet uploads [N110]. Treat an upload through a browser or VPN as disclosure to the receiving service [N110]. Require each affected match's explicit permission for the specific fields and destination before clearing the privacy gate for a transfer of their private match details [N110] [N111].
+
+**Use a redacted WATO tree to ask about next steps.** Replace names with codes in a local copy and retain only the family links, proposed placements and shared cM needed for the question. Keep the tree local if the remaining details could identify anyone. After clearing the privacy gate above for the chatbot, give it only the redacted WATO tree and ask which record or DNA comparison could distinguish the remaining placements [N112]. Keep the original and the code key on the user's device. Leave the scoring to WATO.
+
+**Turn off model training for the planned chatbot account.** When the user proposes using a personal chatbot with living people's DNA results or match data, have them verify that model training is off in the account they plan to use [N105]. Check this as part of the privacy gate above before any transfer. Keep the work local if the setting cannot be confirmed.
+
+- **Claude.** In **Settings** → **Privacy**, turn off **Help Improve our AI models** [N106 @2026-12-11].
+- **Gemini Apps.** If **History** is on, open **Settings** → **Gemini History** and turn off **Chat content including text & uploads** [N107 @2026-12-11]. Keep **History** off if it is already disabled [N108 @2026-12-11].
+- **ChatGPT.** In a personal workspace, open **Settings** → **Data controls** and turn off **Improve the model for everyone** [N109 @2026-12-11].
+
+Keep feedback on DNA chats in local notes. In Gemini Apps and ChatGPT, submitting feedback can make chat content available for training even after opting out [N108 @2026-12-11] [N109 @2026-12-11].
 
 Inspect the actual calculation, table or screenshot intended for the recipient: masking names
 in a tree view need not mask generated output. Keep the private original and the separately

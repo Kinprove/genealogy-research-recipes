@@ -90,6 +90,14 @@ Search these register types:
 - **Membership or soul registers.** [S1]
 - **Deaths and burials.** Distinguish birthplace, death place, age and date of death. If you derive a birth date from the age at death, label it as calculated [S2], [S3].
 
+**Pair the civil and church marriage entries.** For a late nineteenth- or early twentieth-century U.S. immigrant marriage, look for the congregation’s entry even when the civil record establishes the marriage [S34], [S35]. Compare the entries for each spouse’s stated place of origin and parents’ names, and copy any witnesses named in the church entry [S36], [S37].
+
+If the immigrant’s religion is known, look for a U.S. register entry by a priest or minister who spoke the immigrant’s language. According to Elder’s guidance, that entry can supply a name form to try in the country of origin [S27†], [S28], [S29]. Search the relevant denomination’s registers for the candidate hometown under the church spelling alongside the civil spelling [S28], [S30].
+
+If U.S. baptisms of a German immigrant’s children give no hometown for the immigrant, copy the sponsors’ names. Follow Beidler’s advice to consider sponsors as possible relatives or fellow immigrants [S31], [S32]. Check the sponsors’ own church marriage entries for a stated birthplace [S33]. Use a sponsor’s birthplace to choose parishes to search for the immigrant family’s own records [S31]. Keep the family’s origin and any relationship provisional until other records support them.
+
+In Scandinavian Lutheran baptisms of an immigrant’s children, copy the parents’ names as written, including any birth surname given for the mother. Use that surname to distinguish her in origin records [S24], [S25]. If the hometown is still unknown, copy named witnesses or sponsors with their roles and check their own membership or marriage entries for a stated origin [S24], [S25]. Use that place as a candidate for the immigrant family’s origin. Verify any relationship independently of the witness role.
+
 If a U.S. vital record for a Polish immigrant gives only a country or region, start the hometown search with the immigrant’s marriage and their children’s baptisms in candidate U.S. Polish Catholic parishes [S11], [S12]. Record the place stated for each spouse or parent and retain the broader civil label alongside it.
 
 Set expectations by confession and period:
@@ -125,6 +133,12 @@ If the American surname gives no reliable Swedish origin, copy the stated birth 
 For a candidate Swedish-American Lutheran congregation, open Ancestry’s ELCA [*Swedish American Church Records*](https://www.ancestry.com/search/collections/61584/) and check for membership volumes covering that church and the relevant years [S21 @2026-11-22], [S22 @2026-11-22].
 
 In the membership image, look for a Swedish birth parish and the stated year of arrival in America [S20], [S21], [S23]. Record the arrival year separately from the church admission date. If the entry gives an arrival year and no parish, use the year to narrow the passenger-list search and keep the parish unresolved.
+
+Record the dismissal date as a separate membership event. If the entry names a receiving congregation, check its register. If it gives only a dismissal date, leave the date and destination of any move unresolved [S24], [S26].
+
+**Check the congregation’s anniversary booklet.** According to the ArkivDigital Q&A transcript excerpt, a congregation’s listing can include anniversary publications [S38† @2026-12-12]. If the membership register gives no Swedish parish, browse the congregation’s other volumes for an anniversary booklet (*jubileumsskrift*), including volumes labelled **Printed documents** [S39 @2026-12-12], [S40 @2026-12-12]. Use a member sketch’s stated birthplace and birth date to guide the Swedish register search [S39 @2026-12-12].
+
+If the booklet includes photographs, copy any names or places given in the captions as leads [S41]. Record a person’s recognition only as their attributed claim. Give facial resemblance no weight in identifying anyone.
 
 If you cannot access a candidate Swedish-American register online, check the Swenson Swedish American Research Center’s church-record microfilm catalogue by state, town and congregation, including California congregations when the immigrant lived there [S17 @2026-11-21]. Match the register type and years, then copy the film number and any reel number.
 

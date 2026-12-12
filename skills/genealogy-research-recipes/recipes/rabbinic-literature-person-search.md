@@ -126,6 +126,14 @@ the body that kept metrical books is covered by
 - **Online trees and wikis.** Geni, Wikipedia and community wikis give leads only. Their
   child lists are assembled by editors, and many rabbinic descent profiles sit behind a login.
 
+**Find rabbis who served in a West Prussian town.** According to the webinar excerpt, Roger
+Lustig suggests starting with the town where the rabbi may have served [S36† @2026-12-12]. For
+1781–1871, use your browser's Find in the text of Part 1 of the *Biographisches Handbuch der
+Rabbiner* with the Polish and historical German town names [S37 @2026-12-12]. In volume 2,
+find the town in the *Ortsregister* (p. 935 onwards). Follow the asterisked entry numbers for
+places where the person held office, then read the biography for the title and dates of service
+[S37 @2026-12-12].
+
 **Reading a hit in the 1853–1854 personnel index.** JewishGen's index to G. M. Deych's book has
 four fields: surname, given name, guberniya and town. The year each person took up his duties,
 the size of the congregation, the office he held and his pay are in the book, not in the index.
@@ -246,6 +254,11 @@ are typed in, check a passage you cite against a printed edition or a scan. [S21
    indexed only under the person. Search both the place and the person indexes, and walk the
    chapters indexed under the person's relatives, teachers and in-laws.
 
+**Look for a family pedigree.** For a historical Moroccan Jewish family with a common surname,
+check the rabbi's own books for a family tree, following the advice reported in the webinar
+excerpt [S38†]. Read the full signature in the acknowledgments for a pedigree written out in
+prose, as in *Asher li-Shelomo* [S39].
+
 ## 8. Screen every hit before it becomes a person
 
 - **Words that are not names.** Given names inside book titles (*Gur Aryeh*, *Torat Chaim*),
@@ -285,6 +298,12 @@ are typed in, check a passage you cite against a printed edition or a scan. [S21
   and Gregorian dates. Add 12 days to a Julian date from 1 March 1800 to 29 February 1900,
   and 13 days from 1 March 1900 until the 1918 change. A book's printing year is not the date
   of a letter printed in it.
+
+**Check an apparent second given name.** When a historical Ashkenazi rabbi's recorded name
+looks like two given names, test for the patronymic pattern reported in the webinar excerpt
+[S32†]. Compare the extra element with the father's name stated on the rabbi's epitaph or in
+another entry [S34]. Keep the literal form and leave the element unassigned if the records
+cannot distinguish a patronymic from a second given name [S35].
 
 ## 9. Classify what each statement rests on
 
@@ -380,6 +399,18 @@ passage describes before you write it into a tree.
    second. For writing the competing versions, use
    [Jewish genealogy conditional hypotheses](jewish-genealogy-conditional-hypotheses.md); for
    the final judgment, use [evidence and proof judgment](evidence-proof-judgment.md).
+
+**Test surname transmission through marriage.** For an older rabbinic dynasty, test whether
+a pupil took his teacher's surname after marrying the teacher's daughter, a possibility
+reported in the webinar excerpt [S32†] and discussed in Gelles's surname study [S33]. If a
+possible son appears under another name, check for a stated father–son link before excluding
+him [S33].
+
+**Trace the published branches forward.** According to the Center for Jewish History webinar
+excerpt, some rabbinic genealogies are arranged by descent [S30†]. In a compilation arranged
+this way, locate the common ancestor in the contents and follow the branch and section headings
+forward to the family under study [S31]. Use a name hit to locate the branch, then read the
+intervening generations.
 
 ## 12. Record locators and limit every negative
 

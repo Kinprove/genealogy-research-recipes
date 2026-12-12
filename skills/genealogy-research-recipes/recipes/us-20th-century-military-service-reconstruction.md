@@ -10,7 +10,7 @@ guardrails: [{"id": "US-20TH-CENTURY-MILITARY-SERVICE-RECONSTRUCTION-01", "text"
 handoff: []
 checked: "2026-10-26"
 checked_basis: "checked 2026-10-26"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool", "link"], "contact": ["contact"]}
 router: {"section": "United States", "group": "Military and maritime service", "order": 3030}
 ---
 
@@ -40,6 +40,8 @@ Do not claim that the records burned and nothing survives. On July 12, 1973 a fi
 - Navy, Marine Corps and Coast Guard: NARA's fire page lists no losses for these branches. Strauss calls them largely unaffected [S11].
 
 A discharge date inside a range means the file *may* be lost, not that it is lost. These are exactly the ranges for which NPRC keeps a burned ("B") file registry of about 6.5 million recovered records and a reconstructed ("R") file registry ([NARA](https://www.archives.gov/personnel-records-center/fire-1973)). Request the file anyway.
+
+For WWI or WWII flying service remembered as “Air Force,” follow the presenter’s suggestion from the available excerpt and check Army personnel records first if the branch is unresolved [S177 @2026-12-12]. Use the designation in the dated records, such as Air Service, Air Corps or Army Air Forces. The separate U.S. Air Force dates from 1947 [S174 @2026-12-12]. NARA lists Army Air Corps and Army Air Forces personnel files under Army [S178 @2026-12-12]. Confirm the branch before recording it.
 
 Then check access. OMPFs become archival and open to the public 62 years after separation, on a rolling basis. Before that, full access is limited to the veteran or next of kin ([NARA, OMPF access](https://www.archives.gov/personnel-records-center/ompf-access)). Work out the cutoff from the discharge date. Do not reuse the presenter's example year [S11].
 
@@ -92,6 +94,10 @@ A payroll entry dates the end of service and names the last unit. It is not a fu
 
 Copy the character of discharge exactly as written, and read the discharge papers for the stated reason [S30]. During WWII about 50,000 people received "blue" discharges, named for the paper, for "undesirable habits and traits of character". About 9,000 of them were men and women discharged because of their sexuality, and African American men were the largest group of recipients. The practice ended on 1 July 1947, when the undesirable discharge replaced the blue discharge and the general discharge was created [S41]. The VA's reading of the GI Bill barred blue-discharge recipients from veterans' benefits [S31], so a missing VA claim file can follow from the discharge type, not from non-service. A blue or other-than-honorable discharge is a lead to the reason for separation; it does not by itself establish his sexuality or any other reason.
 
+In WWII Army papers, log “No time lost under AW 107” as a time-lost remark [S152]. Check the separate “By reason of” entry or the cited discharge authority before recording a discharge for underage enlistment [S151], [S152]. Date any claimed return to service from a later roll or enlistment record.
+
+For an unresolved birthplace, check the WWII Army separation papers in the returned OMPF [S156]. Read the “Born in” line on WD AGO Form 55 [S157] or item 11 on WD AGO Form 53-55 [S158], depending on which form survives. Use the printed form number and record AR 345-470 as a regulation reference [S157], [S158]. Copy the locality as written and compare it with any draft card or death certificate already in hand [S156]. Identify the informant for each entry before counting agreement as independent. A soldier’s signature alone leaves the source of the birthplace entry unresolved.
+
 Before closing a WWII Army decorations search, read the darkened pages of surviving
 copies for award references and use any order number in the award-order search below
 [H2], [S69]. One incomplete, darkened set of papers reportedly yielded a Good Conduct
@@ -132,6 +138,8 @@ as written. A broad category or a blank field leaves Quaker membership unresolve
   - FamilySearch lists the Washington State Archives collection of veterans’ compensation applications [H20 @2026-11-19].
   - Use: the state holds these files, so they can supply a dated residence and service details when the OMPF burned in 1973. Cite the state custodian and series, not the federal one.
 
+For a gap between federal censuses, use the WWI compensation application to check where the veteran lived when he entered service [S29]. On the Pennsylvania application, record legal residence at enlistment, legal residence at application and place of enlistment as separate fields. Date the first residence to enlistment and record the application’s signature date separately [S176]. On the same timeline, record the draft card’s home address, occupation and employer as of registration [S112]. Log named roster assignments as military service and use a roster for residence or civilian work only where the entry explicitly records those details [S172].
+
 - **BIRLS entry:** Reclaim The Records describes each entry as giving name, birth and death dates, branch of service, and enlistment and release dates [S48]; MyHeritage's 2025 release of the same index, *United States, Deceased Veteran Benefit Claims*, described the same date fields [S47]. When the OMPF burned, use these dates to bound the auxiliary, unit-record and claim-file requests. Log them as an index entry, not as a discharge document.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> FamilySearch receives the veteran’s name in the VA Master Index search. Answer the privacy gate in `SKILL.md` before entering it.
@@ -143,6 +151,20 @@ On a VA Master Index card, copy the birth and death dates, any address, rank, un
 Use the comparison from the available excerpt [S113]. Match the WWI service card to the VA Master Index card on the service number where recorded and the birth, entry and discharge dates. If the service card and gravestone leave the death date unresolved, check the index card for a recorded date and corroborate it separately [S96], [S91].
 
 Copy VA claim, service and insurance numbers with their prefixes. Use NARA’s *VA Master Index Codes* to select the right number for the record wanted. For an F-prefixed insurance file number, check the reverse for additional numbers [S97].
+
+### Check American Jewish Historical Society military records
+
+When the federal file is missing or damaged, follow the Center for Jewish History librarian’s suggestion from the available excerpt and check the American Jewish Historical Society’s military collections [S163†].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Center for Jewish History or Ancestry receives the veteran’s name during these searches. The collection searched can disclose a lead about religious affiliation. Answer the privacy gate in `SKILL.md` before entering the name.
+
+For WWI, select the American Jewish Committee’s *Office of Jewish War Records* (I-9) in the Center for Jewish History’s Family History Databases and search for the returned questionnaire [S164 @2026-12-11]. The committee sent questionnaires to soldiers it believed were Jewish [S165 @2026-12-11]. Record who supplied the information.
+
+For WWII, look for the veteran in the National Jewish Welfare Board’s *Bureau of War Records* (I-52). Start with the alphabetical master index cards (Series VI), listed on Ancestry in the Center’s military records guide [S166 @2026-12-11], [S167 @2026-12-11]. Use a matching card to locate the individual file in Series IV. The files focus on awards, casualties and other events that drew public attention, and include some non-Jewish personnel [S166 @2026-12-11], [S167 @2026-12-11]. Log the card and the file separately. For either war, corroborate religious affiliation separately and leave military service unresolved after a miss.
+
+**Privacy gate:** <!-- privacy-gate: request --> The Center for Jewish History receives the veteran’s name and file locator. The veteran may be living, and the request can disclose a lead about religious affiliation or injury. Answer the privacy gate in `SKILL.md` before submitting it.
+
+If the WWII individual file lacks an online image, check its access status and use the Center for Jewish History’s Photoduplication Request with the I-52 box and folder numbers [S168 @2026-12-11].
 
 ### A separate Army or Air Force court-martial trial file
 
@@ -228,6 +250,12 @@ Search by Army serial number when you have it. In a name search, enter surname, 
 
 Record the AAD result as an electronic extract of the Army’s microfilmed punch cards. Use the extraction fields from the available excerpt [S125]. Copy the enlistment date and place, grade, branch, term, education, civilian occupation and marital status as recorded at that event. Read an entry with a later enlistment date as a possible reenlistment, and check the source-of-personnel field before treating the date as first entry [S82], [S84], [S102].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> MyHeritage receives the veteran’s name in the WWII enlistment search. Answer the privacy gate in `SKILL.md` before entering it.
+
+If AAD is inaccessible, search MyHeritage’s *United States, World War II Enlistment, 1938–1946* (collection 20996) by the veteran’s name [S153 @2026-12-11], [S154 @2026-12-11]. Confirm that the collection search opens before recording a miss.
+
+Compare the indexed birth year, birthplace and residence with known details to distinguish same-name candidates. Record the enlistment date and place separately, along with any military status, branch, civilian occupation, education and citizenship given at enlistment [S153], [S155]. Verify later assignments in dated service or unit records.
+
 ## Test state and local routes before calling the claim unsupported
 
 If federal lists miss a WWI veteran, check the state National Guard and follow any transfer or attachment across state lines. In one account, the family held an Army discharge for a man whose route through the Guard had eluded the researcher’s federal searches [S1], [S2].
@@ -239,6 +267,10 @@ Search both states' Guard records. Search the unit's later federal designation, 
 Request the locally recorded discharge even when the family has Army papers. A reported Apache County copy contained details absent from the federal documents [S2]. Compare each field and retain the county’s own volume and page. Also check local veterans’ records in the state of residence [S11].
 
 Search school yearbooks for the war years as well as the graduation year [S32]. Bangor’s June 1944 yearbook named members of the graduating class in service without giving their units [S33]. An alumni roll can instead reach back across classes: a 1919 normal-school yearbook included students from as far back as 1892, with ranks and service locations [S34]. Verify any proposed service in a military record and confine a miss to the years and lists actually checked.
+
+For a WWII veteran from Cassia County, Idaho, check the Cassia County Historical Society and Museum’s WWII memorial room [S191 @2026-12-12].
+
+Use the veteran’s documented place of service to choose a display. Elder describes sections for places such as Normandy and the Philippines, with local newspaper clippings about soldiers and family-donated memorabilia such as medals [S189], [S190]. Look there for named clippings and labeled artifacts. Use them as leads for service or award records. Display placement alone leaves the veteran’s participation unresolved.
 
 Search the state archive's WWI historical-project questionnaires and Gold Star files as a
 separate product from the OMPF or federal burial file. Read the collection's own inclusion
@@ -281,6 +313,8 @@ Where two numbers appear at the top, copy each with its printed heading. NARA's 
 
 Use the staged check from the available excerpt when a WWI local board’s physical examination is the last entry you have [S111]. Look for the board’s classification docket and then a certified list of men ordered to report. Compare the order, camp report and acceptance or rejection before recording induction [S112], [S118].
 
+Browse the draft county’s local newspapers for the month of the WWI call. Look for draft-contingent notices naming the men ordered to report, their departure date and the camp they were assigned to. Check whether the paper lists the soldier as a substitute. Use the reported camp and date to find a named arrival or assignment in the unit records [S170], [S171].
+
 For WWII, the draft records in Record Group 147 cover men only. The Fourth Registration took men born from April 1877 to 16 February 1897. Its cards no longer exist for Alabama, Florida, Georgia, Maine, Mississippi, North Carolina, South Carolina and Tennessee. The other WWII registrations took men born from 17 February 1897 to 31 July 1927 ([NARA, Fourth Registration](https://www.archives.gov/files/research/military/ww2/draft-cards-fourth-registration.pdf); [NARA St. Louis, Selective Service](https://www.archives.gov/st-louis/selective-service)). NARA St. Louis also holds *Classification Records, 1940–1947* for many but not all states. Search the Catalog for his state's series before you rely on it ([NARA Catalog, example](https://catalog.archives.gov/id/2173095)). A classification entry, like a card, is not proof of service.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> FamilySearch or Ancestry receives the registrant’s name when you search the Fourth Registration. Answer the privacy gate in `SKILL.md` before entering it.
@@ -288,6 +322,8 @@ For WWII, the draft records in Record Group 147 cover men only. The Fourth Regis
 Read “Old Man’s Draft” as the Fourth Registration of 27 April 1942. Check coverage separately for that registration and the younger men’s cards. Ancestry’s collection guide identifies Maine as a loss in its younger-men’s series. For the Fourth Registration use the NARA state list above [S82], [S87], [S116], [S102].
 
 For a WWII draft card, look in the state where the person lived or worked on the registration date. Verify the card’s jurisdiction, follow the two-sided reading from the available excerpt [S126]. Keep residence, mailing address, employer’s address and contact address in their own fields. Copy birthplace and signature from the front and the recorded height, weight and eye color from the physical description [S82], [S88], [S102]. Compare the named contact with independent household evidence before assigning a relationship. Check the top margin for annotations that point to other records. One WWII draft card reportedly carried a typed Army discharge date, giving a lead to the separation record [S82]. Before using eye color to exclude a candidate, check which choices the actual form offered [S82].
+
+When WWII draft cards share a name, compare the contact name and address and the employer with each candidate’s documented household and work history. Check the recorded birth date and place against each candidate’s birth evidence [S187], [S88], [S188]. Compare the registrar’s recorded height, weight, eye color, hair color and complexion together [S187], [S188]. Use marked differences across several descriptors to help distinguish the men. Keep the cards separate while the identification is unresolved.
 
 For the Fourth Registration, check FamilySearch collection 1861144 for the state and the image, or select Ancestry’s separate 1942 collection. Check the selected site’s access and state coverage before logging a miss [S82 @2026-11-22], [S87 @2026-11-22], [S122 @2026-11-22].
 
@@ -314,6 +350,14 @@ Search *Alabama, Active Military Service Reports* (MyHeritage collection 20271) 
 
 Use the state-first search from the available excerpt [S89 @2026-11-22]. Start with the state of entry or documented wartime residence and check the series’ own inclusion rule. For Florida Army cards follow the state’s link to Florida Memory’s *World War I Service Cards* (series S1204). For North Carolina use FamilySearch collection 2568864. For Mississippi Army cards use the surname range in series 1731. Record the state, branch and dates actually covered. If card survival or coverage is unresolved, keep the service question open [S90 @2026-11-22], [S91 @2026-11-22], [S92 @2026-11-22], [S94 @2026-11-22], [S117 @2026-11-22], [S119 @2026-11-22].
 
+For a Texas service card, search FamilySearch collection 2202707, *Texas, World War I Records, 1917–1920*. Select the Statement of Service card from the Texas Military Forces Museum records [S173 @2026-12-12].
+
+To establish the date and place of final demobilization, compare the Texas card’s discharge entry with the last unit’s muster rolls. Log a transfer to the demobilization camp under its own date and look for the entry that establishes discharge [S170].
+
+For Tennessee WWI service, browse the relevant county volume in the Tennessee Virtual Archive’s *Record of Ex-Soldiers in World War I, Tennessee Counties, 1917–1919* (RG 36). Log the entry as a compiled service abstract and retain the county and page. Keep service open after a miss, particularly if the veteran entered service in another state [S183 @2026-12-12], [S184 @2026-12-12].
+
+Read the Tennessee abstract’s dated entry against the county volume’s key. Where it gives **Enl** for enlisted and **Ind** for inducted, record voluntary enlistment for **Enl** and induction for **Ind** [S182], [S185], [S186]. If the abstract gives only a date or the wording is ambiguous, leave the means of entry open.
+
 Use the timeline examples from the available excerpt on reading cards [S89] and the dated entries from the available excerpt of the case walkthrough [S113]. Read the dated organizations, ranks, overseas interval and discharge as recorded. Retain the serial number, birth details and residence as identity clues. On North Carolina cards, check for a separate earlier National Guard or federal card and record its dates separately from the later unit. Preserve strikeouts and underlining. Interpret race and service markings against the state’s guide and the printed fields. For a Florida Army card with only one image, keep the reverse uninspected. Florida Memory’s digitization used added remarks to select the backs it scanned [S91], [S92].
 
 For Army Form 724, identify the printed form number, revision and entry wording. Use any uncrossed entry wording with the series guide to read whether the person enlisted or was inducted. Read the suffix as an outcome code. The Mississippi series includes forms with the same suffix for enlisted and inducted soldiers. Mississippi’s series 1731 gives 1 for discharge without conditions, 2 for discharge with a disability percentage, 3 for discharge for the Army’s convenience, 4 for dishonorable discharge, 5 for desertion, 6 for killed in action, 7 for death from wounds, 8 for death from noncombat causes and 9 for wounded in action. The guide identifies 1 and 2 as white, 4 and 5 as buff, and 6 through 8 can be pink. The format reading from the available excerpt is a lead to the printed code [S89], [S113]. Use the code and recorded text when color is ambiguous. Check a separate dated record before assigning a return home to a wounded person [S90].
@@ -337,6 +381,8 @@ Use the entry numbers from the available excerpt as finding leads [S98]. Select 
 ## Place him with unit records without giving him the unit's events
 
 An OMPF is primarily an administrative record. NARA states that it does not contain detailed information about the veteran's participation in battles and engagements [S46]. Do not read the file's silence about a battle as evidence that he was not there; take engagements from the unit records below and log them as unit context [S42].
+
+In a WWI U.S. Army field artillery account, read “hostler” as a clue to horse-handling duties [S148], [S149], [S150]. Preserve the wording and use a named service entry to establish rank or a specific assignment such as driving a team.
 
 For WWI Army unit research, search the Center of Military History's *Order of Battle of
 the United States Land Forces in the World War* by title and volume. Use volume 3, part 2
@@ -370,6 +416,14 @@ on one day then does not show that the man was absent from the unit.
 
 If he served in the Navy, Army morning reports and AAD's WWII Army enlistment file do not cover him; his unit records are the muster rolls of each ship and station he passed through. A muster roll records the date a man reported on board or for duty. The personnel diaries, the Navy's equivalent of the Army's morning rosters, record reporting to and transfer from the activity. For 1939–1956 the rolls list enlisted men only; for an officer serving aboard a commissioned ship, use that ship's deck logs [S35 @2026-11-12]. NARA's muster-roll page points to the Ancestry collection *U.S. World War II Navy Muster Rolls, 1938–1949* [S36 @2026-11-12]. Log each "received" and "transferred" entry with its roll and month as a dated row, then add the Notice of Separation and the discharge certificate. Follow transfers through shore stations and naval hospitals as well as ships [S37 @2026-11-12]. The rolls are not daily lists, so a gap between two entries does not place him anywhere [S35 @2026-11-12].
 
+### Trace WWI Army assignments in muster rolls and rosters
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> FamilySearch receives the soldier’s name in the Army roster search. Answer the privacy gate in `SKILL.md` before entering it.
+
+Search by the soldier’s name in FamilySearch collection 3346936, *United States, Enlisted and Officer Muster Rolls and Rosters, 1916–1939*. Match the reporting unit and dates on the images [S172 @2026-12-12].
+
+Check the rolls of the departing and receiving units around each suspected move. Read the soldier’s remarks for the effective date and destination of a transfer, then follow that destination into the next roster. Keep the date of the move separate from the date at the head of the roll [S170], [S172].
+
 ### Find and read early Army morning reports
 
 Check the user's Fold3 account for *US, Morning Reports, 1912–1939*, listed by NARA
@@ -395,6 +449,8 @@ the remarks for individual names and serial numbers [S74]. Keep the itinerary in
 unit context unless an entry ties the person to the event. Follow any continuation sheets,
 including typed pages, and match them to the unit and date before reading the
 report as complete [S76], [S77].
+
+In a WWI Army unit report, expand AWOL as “absent without leave” and log the absence under the named unit [S93]. Read the narrative below the heading for any suspected destination or motive, following the report wording from the available excerpt [S159], [S160]. Attribute the assessment to the report writer and require a named entry placing the soldier at the destination before recording arrival.
 
 ### Trace an award reference
 
@@ -450,6 +506,10 @@ and next of kin across the two results and against the independent identity
 evidence. Record the ship, voyage date and port in the role each manifest gives
 them [S71 @2026-11-20], [S72 @2026-11-20].
 
+If the service number is unknown for a WWI Army passenger, read it from the matched
+transport manifest image [S22], [S169], [S72]. Use that number in the local
+[OMPF request draft](#find-out-the-files-actual-status-before-saying-it-burned) [H22].
+
 If the outbound manifest places him on a voyage overseas and the return search
 comes up empty, keep the return unresolved. When his fate is also unresolved,
 check the WWI burial-case series for a possible death in service [S61].
@@ -480,7 +540,31 @@ Ask the veterans’ association which repositories hold diaries or photographs, 
 - Search the unit number with its dates and station. Postwar Frankfurt results for the 97th General Hospital can obscure a search for its wartime records [S18], [S19].
 - Use a report of a unit action to identify the date to check for an individual posting, absence or transfer. A recorded unit action alone cannot place a named veteran there [S4].
 
+For a WWI Army medical assignment, check dated duty entries for where the soldier picked up the wounded and where he handed them over, using the example from the available excerpt [S159], [S161]. Compare those places with the unit’s evacuation route for the same dates. Distinguish work near the trenches or a forward aid station from transport between hospitals. Place the soldier only on the part of the route supported by his recorded duties [S162].
+
 For a treatment lead at Iwo Jima or Okinawa, check individual medical entries for combat fatigue as well as physical wounds. At Okinawa also look for neuropsychiatric entries. Preserve the recorded term and date. Use unit medical reports to identify treatment facilities and look for a named record before assigning a diagnosis [S108], [S145], [S146].
+
+### Search the records of fellow service members
+
+When a WWII personnel file leaves a gap, follow the wartime-associate suggestion from the available excerpt [S177]. Take candidate names from captions on inherited photographs and from other service papers. Check dated rosters or orders for the unit and dates each person shared with the veteran. Record any recognition in a photograph only as the recognizer’s attributed claim. Exclude facial resemblance from identity evidence.
+
+Look for the identified associates’ diaries or surviving service papers. Search within the Eisenhower Presidential Library’s *World War II Participants and Contemporaries* container list by associate name and check the unit and dates [S179 @2026-12-12]. Read passages covering the overlapping service dates for entries that name or otherwise document the veteran. Use entries about the associate or unit alone as context and leads for the veteran’s timeline.
+
+**Privacy gate:** <!-- privacy-gate: request --> An associate’s personnel-file request sends that veteran’s identifying details and any required authorization or proof of death to NPRC. The veteran may be living. Answer the privacy gate in `SKILL.md` before submitting it.
+
+If the search points to an associate’s OMPF, use the [file-status and access steps](#find-out-the-files-actual-status-before-saying-it-burned) for that veteran. Request only what the shared-service question needs.
+
+**Privacy gate:** <!-- privacy-gate: link --> Ancestry receives the wartime associates’ names and any service details entered. Some associates may be living. Check who can see the data in the Network and connected tree and answer the privacy gate in `SKILL.md` before adding anyone.
+
+If the user chooses Ancestry to organize the group, check for Networks in the account. Ancestry documents active Pro Tools membership and a tree you own as requirements [S180 @2026-12-12]. Create the wartime Network in a private, unshared tree you own. Add the documented associates through the **People** tab. New profiles also go into the connected tree, whose privacy settings govern their visibility [S181 @2026-12-12]. Keep the inherited photographs local.
+
+### Find and read WWI balloon company correspondence
+
+For a WWI Army balloon company assignment, check RG 18, *Records of the Army Air Forces*, under *Balloon and Airship Companies*, 1917–1930 [S174 @2026-12-12]. Look under the exact company and year for correspondence about individual soldiers [S175 @2026-12-12]. For the 39th Balloon Company in 1918, use *Enlisted Men: 1918* as the folder lead at Archives II in College Park [S170 @2026-12-12].
+
+In a furlough packet, take duty, training and fitness for overseas service from the covering memorandum. Date approved leave from the grant. Treat a commander’s recommendation or a later telegram asking for an extension as a separate event and look for approval before extending the recorded leave [S170].
+
+If the leave document cites an attached telegram as its reason, look for that telegram in the company correspondence. Record who sent it, whom it describes and what it says prompted the request. When an initial telegram describes a spouse as sick and an extension telegram names influenza in the soldier, record the spouse’s illness as unspecified and the influenza report under the soldier [S170].
 
 ## Treat WWII casualty lists as incomplete
 

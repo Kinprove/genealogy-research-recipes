@@ -16,8 +16,8 @@ router: {"section": "Research method", "group": "Search coverage and name search
 
 # Ask for a local repository's uncatalogued holdings before reporting a negative
 
-Use when a library, historical or genealogical society, museum or archive returns nothing in its
-catalogue or online search for the target surname, locality or item. This recipe covers asking about
+Use when a library, historical or genealogical society, museum, archive or county courthouse has
+no online listing for the target surname, locality, item or series. This recipe covers asking about
 uncatalogued holdings, recording each one's access state, and citing what a compiled file contains.
 The four named categories use US terminology. Use
 [research documentation](research-documentation.md)
@@ -59,6 +59,14 @@ For newspaper issues missing online, check the town's library, according to Anna
 [S15†]. Match the newspaper title and dates against the local history guide's microfilm and print
 listings [S18, S19]. Keep any uninspected dates on the worklist.
 
+**Privacy gate:** <!-- privacy-gate: contact --> Before asking the library to locate a newspaper run, clear the gate for the sender's details and the issue locator that reading-room, local-history and storage staff would receive. Send the title and issue dates with only the required sender details.
+
+If «Тульские губернские ведомости» is missing online for the target dates and the first print
+check comes up empty, ask the Tula Regional Scientific Library's reading-room staff to check
+the title and issue dates with the Center for Book Monuments and Local History and the Main
+Storage Department [S69 @2026-12-12] [S70 @2026-12-12]. According to the available community
+excerpt, staff in all three units helped locate one print run [S68† @2026-12-12].
+
 If the town library's holdings have a gap, check neighboring county libraries and, for a border
 town, historical societies across the state line. If the town's former county was absorbed, check
 the successor county's library too. Match the title and target issue dates against each
@@ -90,6 +98,11 @@ When remote, ask staff to check a named family and area and to say what they che
 After a failed library site search, ask the librarian which guide lists the collection or whether
 the library can do the specific lookup [S16].
 
+When the Tennessee State Library & Archives catalogue leaves a record's availability unclear, ask
+the reference desk about the holding via chat when offered, as Roberta Estes suggests
+[S71 @2026-12-12] [S72 @2026-12-12]. If chat is unavailable, choose **Submit a Question** on the
+archive's LibAnswers reference page [S73 @2026-12-12].
+
 For photographs of a local family, check surname and locality vertical files even when the catalogue
 lists no photographs [S13]. According to Lisa Lisson [S12†], you can inspect the folders on site or
 ask staff to search them remotely. Confirm that the repository offers vertical-file
@@ -114,6 +127,18 @@ Use the society's collection summaries and partial indexes to name the relevant 
 when you ask about material absent online. If the society runs a museum, ask the archivist about
 off-display records and whether to request a lookup or book a research appointment [S22–S25].
 
+For someone associated with the Cassia County Historical Society and Museum in Idaho, use the
+scrapbooks described in Bunker's collection guide as a lead [S80]. Browse the pages about the
+museum itself for newspaper coverage [S79]. Check the whole page for tribute letters beside the
+clippings even if you already have the newspaper articles, following the example reported in
+Diana Elder's account [S78†] [S79].
+
+Ask the county museum or local genealogy society to check for donated family histories by surname
+and locality when the resource list or catalogue yields no match [S51, S52].
+
+For Halifax County, Virginia, include the Genealogy and Research Center at the South Boston–Halifax
+County Museum of Fine Arts and History in the search [S52 @2026-12-11] [S53 @2026-12-11].
+
 For a historic property, check the local society's site for a house-plaque program. Ask for the
 house-history file or the plaque application and its supporting records by the property's period
 address [S22, S43].
@@ -125,12 +150,55 @@ only online access [S22, S45].
 For Elgin History Museum material, follow the Illinois Digital Archives collection links in the
 museum's *Museum Collections* guide [S45 @2026-11-23].
 
+If a general inquiry at a Finnish museum fails to identify the document, ask the person responsible
+for the museum archive to check for it [S24, S57, S58]. Keep the search open until you know what the
+archive staff checked.
+
 At Turku City Museum, ask which parts of the archive have detailed finding aids and whether staff
 can consult the 1996 inventory for the rest [S24, S26].
+
+For a nineteenth-century Chelyabinsk merchant family, ask the State Historical Museum of the
+Southern Urals to check its documentary collection by historical surname for trade papers
+[S48 @2026-12-11]. Ask specifically about sales receipts and about local studies of the city's
+merchants, both reported in a community account of a museum inquiry [S47† @2026-12-11].
+If the reply gives only a study, keep the trade-paper search open.
+
+Check the museum's historical articles even if the holdings search is empty. Follow the articles'
+references from family relationships and property descriptions to the records cited for them [S49].
+Use the office and dates named in an article to find the corresponding city records [S50].
 
 ## Check older finding aids and separate collections
 
 **Privacy gate:** <!-- privacy-gate: contact --> Before asking a repository to check a finding aid or holding, clear the gate for the sender's details and any titles, names, dates or places identifying the people being researched that repository staff would receive. Apply the record-request rules if the lookup concerns anyone who may be living.
+
+Before sending a search request for a known locality, check the Russian regional archive's
+online inventories (*opisi*) for the years each series covers [S75]. If the inventories are
+unavailable online, ask archive staff which years they hold for the locality [S76]. According to
+the available community excerpt, ask separately about family lists (*посемейные списки*),
+confession lists (*исповедные росписи*) and censuses (*переписи*) [S74†] [S77].
+
+When a county website gives no catalogue coverage for the historical series you need, call each
+likely holding office directly. Ask who holds the volumes for the target years, where they are
+stored, and where you can consult them [S64]. Log each reply against the office, series and years
+it covers.
+
+In Love County, Oklahoma, start with the County Clerk for recorded deeds [S65 @2026-12-12], the
+County Treasurer for property-tax inquiries [S66 @2026-12-12], and the Court Clerk for District
+Court records [S67 @2026-12-12].
+
+After a Jersey Archive catalogue miss for government records that may have been transferred in
+2025, check Appendix B of the *Jersey Archive Annual Report 2025*. Match the transferring
+institution and collection description, then log the accession number as a collection-level lead
+[S60]. Keep the catalogue miss provisional for physical and digital records. The 2025 transfers
+strained detailed cataloguing in both formats [S59, S60].
+
+For historical deeds in Chambers County, Alabama, keep an onsite lead open when the county's
+**Recording & Public Records** page gives no volume list [S62 @2026-12-12]. Ask the Probate
+Office at the LaFayette courthouse whether the deed books and indexes covering the target years
+can be consulted on site [S63 @2026-12-12].
+
+If the office confirms access, survey the records-room shelves for the relevant indexes and
+volumes [S61].
 
 If Astia misses the Finnish National Archives' bound *Lääninhallituksen kuulutukset*, ask the Turku
 branch to check its library holdings and confirm how to request the volume. The bound series cited
@@ -142,6 +210,11 @@ add [S27, S29].
 
 For an older Finnish Literature Society (SKS) Library publication missing from Finna and Helka,
 ask library staff to check the old main catalogue and the systematic subject card index [S30, S31].
+
+Email the National Library of Finland with the title, author and imprint if a Finna title search
+shows no copy of an older book at the library [S54 @2026-12-11] [S55 @2026-12-11]. Ask whether
+staff can locate that edition and arrange access in the Special Collections Reading Room
+[S54 @2026-12-11] [S56 @2026-12-11].
 
 If Fennica lists a serial but omits the issue, give the National Library of Finland the serial
 title, issue number and year and ask staff to check the holdings [S32, S33]. In Kyläkoski's 2023

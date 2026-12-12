@@ -28,10 +28,12 @@ A ticket documents an intention to travel. Look for an amended booking, a cancel
 
 Use a body number as a recovery identifier. Match it in the Nova Scotia Archives List of Bodies and open the linked Fatality Report where one survives. The files are in the Halifax and Dartmouth Medical Examiner records, RG 41, Series C, volumes 75, 76 and 76A. Copy the name as listed, identification basis and disposition as separate observations. Distinguish burial at sea, burial ashore and forwarding to a claimant. Some entries have a body number and disposition without a linked report [S4 @2026-12-09] [S5 @2026-12-09].
 
+For a possible Halifax burial, check the three cemeteries reported in Family Tree Magazine [S7†]. Use the recorded disposition to narrow the search to Fairview Lawn Cemetery, Mount Olivet Cemetery or Baron de Hirsch Cemetery [S8]. Some bodies brought to Halifax were forwarded elsewhere, so follow any forwarding entry to its destination [S9].
+
 ## Assign each date to its event
 
 The voyage chronology dates the iceberg collision to 14 April 1912 and the sinking to 15 April 1912 [S6]. Compare the event named by each account before entering a date. Keep the date reported for the person, the body recovery date and the later report or publication date in separate fields.
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/titanic-boarding-and-body-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/titanic-boarding-and-body-recovery.md).

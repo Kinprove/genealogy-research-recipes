@@ -10,7 +10,7 @@ guardrails: [{"id": "ANCESTRY-RECORD-SEARCH-RECOVERY-01", "text": "Keep three ob
 handoff: ["ai-for-documentary-records", "dna-match-outreach-staging", "evidence-proof-judgment"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
-capabilities: {"browse": ["ancestry"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request"], "contact": []}
+capabilities: {"browse": ["ancestry", "volksbund", "Pennsylvania State Archives", "Landesarchiv Berlin", "Szukaj w Archiwach", "Fold3", "Forces War Records", "Charleston County Public Library", "Digital Library of Georgia"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request", "third-party-tool"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 340}
 ---
 
@@ -52,6 +52,8 @@ from an already-attached census. That demonstration is a diagnostic clue; inspec
 the controls actually present in the current account before attributing missing
 results to this feature. Do not remove existing tree attachments to recover a hit.
 
+On an existing person-search results page, check the **Smart Filtering** status [S85 @2026-12-12] [S88 @2026-12-12]. It starts on automatically when the person already has an attached record and hides results already saved for that person [S88 @2026-12-12]. When a hit is missing, select **Active** at the top of the results, switch the filter off and compare the results [S88 @2026-12-12]. To focus on new leads, select **Inactive** and switch it back on [S88 @2026-12-12].
+
 ### 2. Clear catalog locality terms to recover nationwide collections
 
 **Trigger:** a town, province or county in the catalog's Title/Keywords finds very little.
@@ -64,6 +66,14 @@ requires the locality word. Neither search is an exhaustive inventory of records
 concerning the place.
 
 For a historically German locality now in another country, also try the present country in the catalog’s place filter [S28 @2026-11-22] [S29 @2026-11-22]. To narrow a large collection list, combine the place, record type and decade filters before adding title terms [S30 @2026-11-22] [S14 @2026-11-22]. If the catalog route misses, use **Search → All Collections → Explore by Location**, select the place and inspect its **Collections** tab [S30 @2026-11-22] [S29 @2026-11-22]. Check each candidate’s actual place and date coverage.
+
+For a U.S. federal census lookup with a known year, open the individual year’s collection [S85 @2026-12-12] [S87 @2026-12-12]. From **Search → Census & Voter Lists**, choose **U.S. Federal Census Collection** under **Narrow by Category** [S86 @2026-12-12]. Under **Included data collections**, select the population schedule for the target year [S87 @2026-12-12].
+
+After a broad search misses a U.S. baptism or burial, open **Search → Birth, Marriage & Death** [S56 @2026-12-11] [S58 @2026-12-11]. Under **Narrow by Category**, choose **Birth, Baptism & Christening** for baptisms [S57 @2026-12-11] or **Death, Burial, Cemetery & Obituaries** for burials [S58 @2026-12-11] [S59 @2026-12-11]. Select **USA** under **Browse catalog** where offered to list collections in that category [S56 @2026-12-11] [S57 @2026-12-11]. Check the congregation or cemetery and event years in each candidate collection before repeating the person search.
+
+For published colonial immigration records, open **Search → Card Catalog** and select the immigration category [S107 @2026-12-12]. Follow Elder’s suggested route under **Filter By Location** from the United States to the target state where listed [S106 @2026-12-12] [S14 @2026-12-12]. Check each candidate compilation for the target colonial years. If the state list misses, check Ancestry’s **Immigration & Emigration Books** for regional compilations covering the locality [S108 @2026-12-12].
+
+When a broad military search obscures the series you need, open **Search → Card Catalog** and select **Military** [S14 @2026-12-12]. Follow the presenters’ advice from the available excerpt and narrow by military record type, such as pension records or casualty lists, where offered [S101 @2026-12-12] [S102 @2026-12-12]. Use the place the records cover in **Filter By Location** [S14 @2026-12-12].
 
 ### 3. Search catalog titles and keywords separately
 
@@ -80,6 +90,10 @@ See [the Card Catalog guide](https://help.ancestry.com/hc/en-us/articles/5393330
 
 Try the singular and plural separately, then clear the text and compare a category-and-place search. In the Genealogy Gems demonstration, searching for “postcard” missed titles containing “postcards” [B16]. Log the date, terms, filters and count for each attempt so you can reproduce the difference.
 
+If the Card Catalog’s **Title** or **Keyword(s)** search for a U.S. county returns few collections, keep the geographic filter fixed while you retry the text [S14 @2026-12-11]. Test the full state name and its abbreviation separately, try known place-name variants, and run a pass without `County` [S65 @2026-12-11]. Open a relevant county history and use its own search form where offered. Start with the deceased person’s surname for a name lookup, or use **Keyword** for a historical topic [S65 @2026-12-11] [S66 @2026-12-11].
+
+For American Jewish Historical Society records held in New York, follow Moriah Amit’s advice from the available excerpt and open **Resources at the Center for Jewish History → American Jewish Historical Society** in the Center’s genealogy guides [S70 @2026-12-11] [S71 @2026-12-11]. Check the record-type page for Ancestry coverage and read the dates and notes beside the **A** label, which can also mark a browse-only collection [S72 @2026-12-11]. Use the title of a name-searchable collection in Ancestry’s Card Catalog [S71 @2026-12-11].
+
 For M841, enter `postmasters` in the Card Catalog’s Title field to find *U.S., Appointments of U. S. Postmasters, 1832–1971* [S14 @2026-11-21], [S20 @2026-11-21]. A 2022 Title search from the available excerpt missed the collection with `post office` [S19 @2026-11-21]. Compare the terms in the current account if the collection is missing.
 
 Do not take an empty Ancestry-wide search as proof that a newspaper item is absent. Ancestry's
@@ -93,9 +107,13 @@ When starting a different Card Catalog lookup, clear the previous place, record 
 
 For U.S. Regular Army returns, start with the unit and the month of service. If an artillery or cavalry title search misses, use the Title term `non-infantry` from the available excerpt of the 2022 demonstration, then check the current collection’s browse choices for the unit [S45 @2026-11-22]. The National Archives links M727 for artillery regiments, M728 for field artillery batteries and regiments, M744 for cavalry regiments, and M665 for infantry to the same Ancestry collection (1225) [S24 @2026-11-22]. For infantry, also try the title fragment `Returns from Regular Army Infantry Regiments` from the available excerpt [S45 @2026-11-22]. Match the film series, unit and month. M665 runs from June 1821 to December 1916, so check an earlier service episode against a different series [S24 @2026-11-22].
 
+If an immigration-filtered search misses a World War I U.S. Army crossing, open the Card Catalog, leave its record-type filter unset, and try `transport` in **Keyword(s)**, following the advice from the available excerpt [S76 @2026-12-11] [S14 @2026-12-11]. Use *U.S., Army Transport Service Arriving and Departing Passenger Lists, 1910–1939* (61174) for the named passenger manifest [S77 @2026-12-11]. Use a photograph from *U.S., World War I Troop Transport Ships, 1918–1919* (61464) for vessel context [S78 @2026-12-11].
+
 For a Boston Pilot notice, use the Card Catalog title fragment `Missing Friends` from the available excerpt of the 2022 walkthrough, or open collection 5060 directly [S51 @2026-11-22] [S52 @2026-11-22]. Search by name. If it misses, check whether the current account exposes the volume browse route from the available excerpt and select the volume covering the target years [S51 @2026-11-22].
 
 For a marriage announcement or obituary, open the corresponding regional index. Use the newspaper navigator’s category links or its state and territory links to match the event and region before searching the broader Stories and Events index [S3 @2026-11-22] [S36 @2026-11-22] [S37 @2026-11-22].
+
+For a U.S. newspaper birth announcement, open the *U.S. Newspapers.com Birth Index* (62945) [S98 @2026-12-12] [S99 @2026-12-12]. For a U.S. auction notice involving enslaved people or a bounty notice for a freedom seeker, open the *Auctions of Enslaved People and Bounties on Freedom Seekers Index* (50090) [S98 @2026-12-12] [S100 @2026-12-12]. Start with the index for the event before using the broader Stories and Events index.
 
 If a Newspapers.com index query misses, clear the subject’s birth year and search by publication date and place where those fields are offered [S3 @2026-11-22]. Check issues around the event and papers in other places tied to the people involved [S3 @2026-11-22] [S38 @2026-11-22]. For a married woman, also try `Mrs. [Husband’s Name]` alongside her own maiden and married names [S3 @2026-11-22].
 
@@ -127,6 +145,16 @@ zero results can reflect unindexed images, missing fields or restrictive setting
 Check the image inventory separately before deciding which material is absent.
 See [Ancestry's collection-information guide](https://help.ancestry.com/hc/en-us/articles/53933269983507-Source-and-Collection-Information).
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A military sample search sends the deceased person’s surname to Ancestry. Answer the privacy gate in `SKILL.md` before submitting it.
+
+For a military collection with unclear image contents, scroll below the search fields to its **About** section [S105 @2026-12-12]. Use the presenters’ advice from the available excerpt to look for companion records in the description and inspect a sample from the collection [S101 @2026-12-12]. Run a surname-only sample search for a known deceased person and open one result image where available. Compare the image with the index to see which fields you need to read on the original. Use the collection’s coverage notes to judge the scope of a miss.
+
+For Ancestry’s *Eastern Prussian Provinces* civil registers (collection 60749) [S94 @2026-12-12], check coverage before interpreting a name-index miss. In **Browse this collection**, select the historical **Civil Registration Office**, **Year Range** and **Register Type** where offered [S95 @2026-12-12]. Check each volume’s first and last registration dates and act numbers. Log gaps even within a listed year, as in Lustig’s Breslau example from the available excerpt [S93 @2026-12-12]. Check the same office and register type in Landesarchiv Berlin’s S Rep. 100 list, whose ranges can contain missing registers or years [S96 @2026-12-12]. For gaps in Breslau I births, also check the main and duplicate registers in the State Archive in Wrocław’s series 82/1425/0/1 [S97 @2026-12-12].
+
+After a name-index miss in Ancestry’s *Pennsylvania, U.S., Tax and Exoneration, 1768–1801* (collection 2497) [S90 @2026-12-12], check the collection description for the target county [S89 @2026-12-12]. Compare the available volumes with the Pennsylvania State Archives’ RG 4, series 4.61 container list by county, year and tax type [S91 @2026-12-12]. Confirm the township and year on the roll before relying on the indexed date [S89 @2026-12-12]. If the roll is missing from Ancestry, look for the county’s tax rolls in the Archives’ RG 47 inventory [S92 @2026-12-12].
+
+For *U.S., Federal Census Mortality Schedules, 1850–1885* (Ancestry collection 8756), use the year-first browse sequence from the available excerpt [S79 @2026-12-12]. Before a name query, open **Browse this collection**, select the schedule **Year**, then check the **State** list and county choices for that year [S80 @2026-12-12] [S81 @2026-12-12]. If the target state or county is missing, log a gap in this collection’s browse inventory.
+
 Compare the date spans of the listed volumes. Queue every relevant volume whose
 span overlaps the target period; keep each volume's inspected
 range separately. A gap in this inventory does not establish that the original
@@ -140,7 +168,21 @@ Keep three observations separate: no indexed candidate; no matching images in th
 available inventory; and documented absence in the original surviving records.
 Use the existing evidence-judgment recipe before drawing a genealogical conclusion.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A named grave search sends the historical subject’s name and any entered birth details or date of death or disappearance to the Volksbund [S83 @2026-12-12]. The requester’s name, address, birth date and email also go to the Volksbund if entered on the follow-up search form [S84 @2026-12-12]. Answer the privacy gate in `SKILL.md` before submitting either form.
+
+Log a miss in Ancestry’s Volksbund war-victim index (collection 62723) against that collection. CompGen flagged gaps for civilians, medical personnel and children in December 2023 [S82 @2026-12-12]. Search the Volksbund’s own **Gräbersuche online** and log its result separately. The Volksbund is still adding names, so leave the person’s wartime fate unresolved after a second miss [S83 @2026-12-12].
+
 For a name mentioned in a handwritten deed, probate record or other long text, check whether the account exposes **Search → Search full text** and whether the collection is included [S26 @2026-11-22] [S27 @2026-11-22]. Ancestry documents selected collections, handwriting recognition, transcription errors and beta access that can vary across All Access accounts [S27 @2026-11-22]. Use the collection’s own search or browse the relevant images after a full-text miss or when access or collection coverage is uncertain.
+
+When reconstructing an eighteenth-century Jewish household in Charleston or Savannah, check the colonial will books for named relatives. Include women among the testators you look for, following the cue about widows’ own wills from the available excerpt [S111] [S112].
+
+For Charleston, open Ancestry’s *South Carolina, U.S., Wills and Probate Records, 1670–1980* (9080) and look for Charleston will books covering the target years [S113 @2026-12-12]. If the volume is missing, use the *Index to Wills of Charleston County, South Carolina, 1671–1868* and the will transcripts at Charleston County Public Library [S114 @2026-12-12].
+
+For colonial Savannah, check **All Counties** in Ancestry’s *Georgia, U.S., Wills and Probate Records, 1742–1992* (8635) where offered. Look for the colonial volume covering the target years, such as *Wills, Vol A, 1754–1772* [S115 @2026-12-12]. If the volume is missing, use the Georgia Archives’ *Colonial will books, 1754–1779* through the Digital Library of Georgia [S116 @2026-12-12].
+
+When a deceased person’s profile has no hint for an expected probate record, inspect the probate hints already visible on a known same-name relative’s profile [S109 @2026-12-12] [S110 @2026-12-12]. Open a relevant hint even if its dates rule out the relative as the decedent. Determine whose estate the record describes from the image’s dates, court locality and named relationships.
+
+When a tree offers no hint for a U.S. city directory, open the U.S. City Directories collection listed under **City & Area Directories** [S67 @2026-12-11] [S69 @2026-12-11]. Treat the hint list as suggestions [S68 @2026-12-11] and use the edition check below to establish coverage.
 
 For a U.S. city directory, open collection 2469 and use the locality and year browse choices from the available excerpt of the 2023 walkthrough [S33 @2026-11-22] [S32 @2026-11-22]. Check the current account for the target city and edition before entering a name. If the edition is available, verify the locality and publication year on its title page [S33 @2026-11-22] [S34 @2026-11-22].
 
@@ -163,6 +205,10 @@ For a possible remarriage, search the previous married surname within the suppor
 Keep the candidate’s reported surname in the subject field. Where the collection offers a suitable field, search the hypothesized family surname as a keyword or associate, with the supported place and year. Read the recovered record for the stated roles, including any parent or stepparent, before drawing a kinship conclusion [B23].
 
 If sitewide search gives you no dedicated arrival field, open **Immigration & Travel** and enter the supported date or date range under **Arrival** [S55 @2026-11-22]. Use the collection-specific fields from the available excerpt as a cue to check the narrower **Passenger Lists** search before adding more life events [S54 @2026-11-22] [S55 @2026-11-22].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The passenger and crew searches send the traveler’s name and any entered voyage dates and places to Ancestry. Apply the privacy gate in `SKILL.md` before submitting those details.
+
+For a U.S. voyage missed by the tree-profile search method from the available excerpt [S76 @2026-12-11], run separate searches in **Passenger Lists** and **Crew Lists** under **Immigration & Travel → Narrow by Category** [S55 @2026-12-11]. Carry over the traveler’s name and the supported voyage dates and places.
 
 ### 7. Relax the place level and age separately
 
@@ -202,6 +248,8 @@ For a U.S. death search, separate the residence county from the hospital or inst
 
 **Trigger:** a name has plausible transcription or spelling variants.
 
+When an exact-name search stalls, follow Koch’s advice from the available excerpt and broaden the name match [S63 @2026-12-11]. Clear **Exact** for the given name or surname that may vary [S64 @2026-12-11]. Rerun with the same entered name, collection, place and year so you can see which candidates the broader match adds.
+
 Search recorded alternatives, initials and abbreviations; then use a pattern
 such as `Niels?n` or `Greenbla*`. Keep a stable fragment and test one uncertain
 part at a time. Ancestry's help pages say wildcards do not work with Soundex, so run
@@ -230,6 +278,10 @@ and [Searching with Soundex](https://help.ancestry.com/hc/en-us/articles/5393328
 **Trigger:** the right collection and locality exist, but variants still fail.
 
 Remove the target name and search with a distinctive combination of residence, birth year, birthplace, sex or known relatives. Try each parent’s name or a sibling or neighbour whose name is easier to distinguish. Open the image, locate the household and check nearby pages for an entry indexed under another spelling [B2].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Ancestry receives the deceased directory subject’s given name or surname and the historical residence county from each query. Apply the privacy gate in `SKILL.md` before submitting person-specific terms.
+
+After a full-name search misses a deceased person in U.S. City Directories, select the supported residence county and restrict both retries to it [S64 @2026-12-11] [S69 @2026-12-11]. Run one pass with only the given name and a second with only the surname [S67 @2026-12-11] [S69 @2026-12-11]. If both miss, use method 10 to inspect the available edition.
 
 For the T718 payment ledgers in *U.S., Revolutionary War Pensioners, 1801–1815, 1818–1872*, retry a failed full-name search in the same account with only the surname [S18 @2026-11-21]. Inspect plausible ledger images for an obscured given name and compare the locality with known places for the pensioner. Check whether the place names the paying agency [S18 @2026-11-21]. In the 2022 example from the available excerpt, the surname-only search recovered an entry whose given name was blotted out [S17 @2026-11-21].
 
@@ -280,6 +332,10 @@ Distinguish the book's page number from the viewer's image number, and check the
 volume named by the index. Maps can require direct browsing because labels are
 initials or are poorly indexed. If the original book has no usable index, specify
 a bounded image range and inspect it systematically.
+
+When Ancestry’s index to a published county marriage transcription misses an expected entry, read the book’s pages for the target period in order. Estes reports that the transcription contained 1775 entries the Shenandoah County index missed [S73].
+
+For Shenandoah County, check **Source Information** in Ancestry collection 49359 for the edition of Bernice M. Ashby’s *Shenandoah County Marriage Bonds, 1772–1850* [S74 @2026-12-11]. Browse the book there if page images are offered. Otherwise, locate a library copy and verify its edition before reusing page numbers [S75 @2026-12-11].
 
 If there is a separate probate index volume, copy its reference to the will book and printed page. Open the named book, verify its heading and locate the actual will before reporting what it says [B5].
 
@@ -364,6 +420,10 @@ fixed previous/next-image offset always retrieves the other side.
 If a target volume is missing or blocked before you get a hit, use the collection’s **Source Information** to find the credited repository [S35 @2026-11-22]. Follow the repository pivot from the available excerpt by checking its own catalog for the same publication and adjacent volumes [S32 @2026-11-22]. Verify the edition and coverage there.
 
 If access stops at a paywall, identify the exact collection and its scope from the Card Catalog without a paid membership [S29 @2026-11-22]. Use the signed-out route from the available excerpt if the catalog opens in that state [S53 @2026-11-22]. Carry the title and coverage into the library or repository lookup.
+
+Identify the site that hosts the record image before suggesting a membership change [S60 @2026-12-11]. World Explorer covers Ancestry’s U.S. and international records [S61 @2026-12-11]. The U.S. All Access membership adds Fold3 and Newspapers.com Publisher Extra [S62 @2026-12-11]. When a partner site blocks the image, check whether the user’s specific plan includes that partner access before suggesting a separate subscription.
+
+If the needed military series is missing from Ancestry, use the presenters’ suggested starting points from the available excerpt [S101 @2026-12-12]. Check Fold3’s collection listings for U.S. service [S102 @2026-12-12] and Forces War Records’ listings for UK or Commonwealth service [S103 @2026-12-12]. If the first site lacks the series, check the other by title and service dates. Fold3 also hosts British First World War pension cards and ledgers [S104 @2026-12-12].
 
 If you are working without a paid membership, open **Free Index Collections**. Use either route from the available excerpt to search the category or open **View all collections included in this search** and select a collection [S43 @2026-11-22] [S44 @2026-11-22]. Check image access separately if an index hit is all you can open.
 

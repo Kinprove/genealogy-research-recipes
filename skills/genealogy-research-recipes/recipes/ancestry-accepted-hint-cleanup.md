@@ -10,7 +10,7 @@ guardrails: [{"id": "ANCESTRY-ACCEPTED-HINT-CLEANUP-01", "text": "Changing hint 
 handoff: ["ancestry-record-search-recovery", "source-citation"]
 checked: "2026-12-09"
 checked_basis: "Checked 2026-12-09"
-capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
+capabilities: {"browse": ["public collections and documentation"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "link"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 350}
 ---
 
@@ -30,6 +30,12 @@ According to the community author, the matching record image disappeared after t
 
 According to the community author, reopen the Hints tab, expand **Accepted** and open the affected hint in a separate tab [S1† @2026-12-09]. According to the same account, No rejected the match and Maybe left it open [S1† @2026-12-09]. If these controls appear in the researcher’s account, submit the hint decision after clearing the checkpoint. Reopen the list and check where it filed the hint. Changing hint status alone leaves the attached evidence to be reviewed separately.
 
+When a will hint appears on the profile of a child named in the document, open the record and identify the testator. If the hint would add the parent’s will as the child’s own event, keep the record locator and decline the hint on the child’s profile [S4 @2026-12-12]. Use **No** or **Ignore** after clearing the checkpoint above [S5 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: link --> Saving the will sends the testator’s profile selection, the record association and any selected facts to Ancestry. Clear the gate in the skill before selecting the profile or saving if the record or facts concern anyone who may be living.
+
+Save the will to the testator’s profile even if that profile has no hint [S4 @2026-12-12] [S6 @2026-12-12]. On the record page, select the testator if listed. Otherwise, reopen the matching record from its collection. Use **Save → Save to someone in your tree**, choose the testator’s profile and verify the proposed facts before saving [S6 @2026-12-12].
+
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/ancestry-accepted-hint-cleanup.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/ancestry-accepted-hint-cleanup.md).

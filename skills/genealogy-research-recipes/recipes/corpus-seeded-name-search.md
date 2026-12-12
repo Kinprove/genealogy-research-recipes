@@ -4,13 +4,13 @@ title: "Corpus-seeded name searches across scripts and OCR"
 summary: "Recover attested name spellings that searches miss across scripts and OCR by separating encoding, orthography and field behaviour."
 kind: "judgment"
 scope: {"platforms": [], "tasks": ["Hebrew/Yiddish name misses, lossy search folds or uncalibrated zero results."]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "CORPUS-SEEDED-NAME-SEARCH-01", "text": "A completed zero-hit query describes that query and scope; it does not exclude a person whose record or spelling has not been tested."}]
 handoff: ["archival-image-coverage-verification", "beider-given-name-variants", "bessarabia-moldova-record-routing", "galicia-bukovina-habsburg-record-routing", "jewishgen-search-family-reconstruction"]
 checked: "2026-10-18"
 checked_basis: "opened 2026-10-18"
-capabilities: {"browse": [], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["public library catalogues", "Behind the Name surname index"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "Research method", "group": "Search coverage and name searches", "order": 80}
 ---
 
@@ -30,9 +30,27 @@ Use when a remembered spelling, transliteration or name dictionary fails to retr
 
 For German given names, add supported clipped forms to the query inventory. Beidler lists Klaus/Nikolaus, Stina/Christina and Trin/Katharina, illustrating loss of the opening part of a name [S49]. Try the short and full forms separately in the given-name field and log which form produced each hit [S53].
 
+When tracing a deceased `Wolff` or `Wolfgang` in early modern German parish records, test both
+given-name forms separately [S116, S117]. Include `Wolfgangius` and `Wolfgangus` as separate
+queries for Latin entries [S116, S118]. Preserve the recorded given name and compare dates and
+household relationships before linking entries.
+
 Read candidate-bearing passages in the available corpus before fixing the search pattern. Retain each literal surface form, source/page, surrounding words, possible name role and confidence. For a large corpus, use bounded discovery batches; report which portions were actually examined. With only a remote search interface, seed from returned passages and existing records rather than claiming a full-corpus pass.
 
 Keep observed spellings, dictionary forms and generated possibilities in separate columns. A remembered list is a starting set, not an exhaustive inventory; corpus discovery is also not a guarantee of completeness. Review matched surface forms with context before interpreting counts. Short stems can match ordinary words, place names and unrelated surnames.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A surname lookup sends the research subject’s surname to Behind the Name. If it identifies anyone who may be living, answer the privacy gate in `SKILL.md` before submitting it.
+
+When records supply too few surname spellings, look up the surname in Behind the Name, as
+Brewster suggests [S151 @2026-12-12]. Use the entry’s **Related Names** to pick spelling variants
+and forms from languages that fit the records. Use **Meaning & History** to understand the
+derivation [S152 @2026-12-12]. Keep the forms as dictionary candidates until a record attests them.
+
+When building a local index of seventeenth-century southern Russian service records, use separate
+given-name, patronymic and surname dictionaries. Link each standardized search form to its variants
+within the relevant dictionary [S130]. When importing a local table, review unfamiliar forms before
+linking them to existing search forms and updating the dictionaries. Preserve the literal imported
+name and leave unresolved mappings open [S130].
 
 Carry spellings between record types. Use each form attested on census pages as a separate query
 in vital records and obituaries, then feed forms from those records back into stalled searches
@@ -43,6 +61,37 @@ Use a newspaper hit to find other coverage of the same event by date and place. 
 across issues and titles, then check the contemporary parish register for another attested form
 to search [S73]. Keep each spelling tied to the source that printed or recorded it.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An online nickname query sends the person's printed nickname and any place or date filters to the newspaper archive provider. If the terms identify anyone who may be living, answer the privacy gate in `SKILL.md` before submitting them.
+
+When a historical newspaper explicitly ties a nickname to a merchant, record the printed nickname
+with the activity the article uses to distinguish that merchant from local namesakes [S135].
+Search the attested nickname separately and compare the reported trade, activity and issue date
+before assigning a hit to the same merchant [S135, S136].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An online spelling query sends the historical subject’s name variant and any place or date filters to the newspaper archive provider. If added terms identify anyone who may be living, answer the privacy gate in `SKILL.md` before submitting them.
+
+When a period newspaper article discusses competing spellings of a historical name, run a separate
+query for each spelling with the same language and date limits. For the Persian king in
+nineteenth-century Finnish newspapers, try `Dareios` alongside `Darius`, as reported in the
+community excerpt [S145†] and documented by Sazonov [S146]. Compare the earliest confirmed hits
+across the queries before dating the first mention found.
+
+When the Helsinki scrap-trade reminiscence excerpted by Kyläkoski gives `Parkoff` [S147], search
+for `Barkoff` as a separate surname. Toivanen documents several members of the `Barkoff` family
+in the scrap trade [S148]. Compare place, trade and dates before assigning a hit to the dealer
+in the reminiscence.
+
+When a historical Finnish newspaper prints a second surname in parentheses after a deceased
+person’s name, use each surname as a separate query. Match a published appeal account to the
+same case by locality and the event described, then add any different spelling as a separate
+query [S114]. Check a dated name-change notice or parish entry that identifies the earlier
+surname before assigning that role to the parenthetical form [S115].
+
+For the nineteenth-century owner of Jokioinen manor, search `Josef Bremer` [S156] and
+`Josef Brehmer` [S157] across the same date range. To investigate when the second spelling was
+adopted, start with the issue reported in the community excerpt, *Åbo Underrättelser* of
+16 July 1850 [S155†]. Keep both spellings in play across that date.
+
 For historical newspaper contributors, seed queries with the full byline, attested short
 signatures and documented pen names. Test the colon, hyphen and spacing as printed in each
 signature [S74]. When a punctuated alias fails in OCR, try another documented alias and browse
@@ -52,6 +101,13 @@ tentative when a short signature could belong to more than one writer [S74].
 In historical English-language records, search a written name abbreviation and its supported
 expansion separately. For `Wm.` or `Wm`, try the written form and `William` [S64, S66]. Keep the
 abbreviation as written in the attestation inventory.
+
+When a nineteenth-century U.S. record gives `Mahola`, add `Mahala` as a separate given-name
+query [S119, S120]. Keep `Mahola` as written in the attestation inventory.
+
+When comparing a late eighteenth-century American will with other family records, search `Martha`,
+`Patsy` and `Patty` as separate given-name candidates [S128, S129]. Check each person's stated
+relationship and locality before linking entries.
 
 Before comparing an immigrant’s names across records, record the original spelling and
 pronunciation. Add attested regional nicknames and relevant religious forms, such as Hebrew,
@@ -110,6 +166,13 @@ assigning a name role.
 | Orthography or name form | Attested language/script forms, compound-name components and dictionary candidates | A linguistic candidate is not a same-person link |
 | OCR/extraction | Distinctive shorter spans; observed line breaks, spaces or letter confusions | A repaired search string is not a corrected transcription |
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The researched person's name goes to the online transliteration provider, and each generated spelling goes to the genealogy database provider. If the name identifies someone who may be living, keep it local until the gate in `SKILL.md` is answered for both destinations.
+
+When you have a Latin-letter spelling but no attested spelling in the database's script, enter
+only the name in an online tool that offers phonetic transliteration into that script [S95].
+Search the database's name field with each generated spelling separately [S94]. Keep those
+spellings in the generated candidate column until a record attests them.
+
 For local Hebrew/Yiddish text, Unicode normalization can reconcile some encoding differences. Decomposition followed by removal of selected Hebrew combining marks is an additional, lossy search transform; normalization alone does not strip points. Apply any such transform to both pattern and search text, preserve the originals and verify retrieved passages. [S1]
 
 Hebrew final letters and Yiddish digraph characters are separately encoded. If needed for retrieval, explicitly test final-to-medial folding (`ךםןףץ` → `כמנפצ`) or digraph expansion (`װ/ױ/ײ` → `וו/וי/יי`) in a search copy. These are application choices, not effects guaranteed by NFC/NFKD or instructions to rewrite source spelling. They can merge distinct strings; inspect the resulting homographs. [S1, S2]
@@ -139,7 +202,65 @@ and to the years and pages that carry recognised text.
 
 Search the church-calendar, local pre-reform and modern forms separately. For Алексій, include Алексѣй, the spelling listed by a pre-reform orthography handbook, and modern Алексей [S43]. A count of 1875 entries in Efremov uezd reports that the spelling with ѣ predominated there and that the registers also used Антон, Ефим and Захар alongside Антоний, Евфимий and Захарий [S42]. Copy the actual spelling from the image.
 
+When comparing an early Russian census with parish records, test the forms in each group as
+separate queries in the local text or index. Start with these groups reported in the community
+excerpt on the 1710 Bogoroditsk census [S153†]. Petrovsky lists `Галактион`/`Лактион`,
+`Изот`/`Зот`/`Зотик`, `Полиевкт`/`Полуект`, `Андроник`/`Андрон` and `Флор`/`Фрол` [S139].
+Ganzhina’s Tver study pairs `Иов`/`Иев`, `Мефодий`/`Нефед`, `Самуил`/`Самойла` and
+`Феодосий`/`Федосей` [S154]. For `Харлампий`, test the older form `Харалампий` [S139] and
+its variant `Харлан` [S154].
+Compare patronymics, households and dates before linking entries.
+
+When one of the forms Евфимия, Афимья or Афинья appears in an eighteenth-century Russian record,
+search separately under all three [S97, S98]. The community author reports this set for one
+landowner across a revision tale, a confession list and a voevoda’s chancery return [S96†].
+Compare patronymics, places and dates before linking entries.
+
+For `Евфимия` in historical Russian records, add `Ефимья` to the query inventory. The form
+reported in the Tula excerpt [S138†] also appears in Petrovsky’s dictionary [S139].
+
+For `Синклитикия` in historical Russian records, add `Синклития` and `Секлетея` as separate
+query candidates, following the forms reported in the community excerpt [S137†] and listed
+by Petrovsky [S139]. Add `Сиклития`, `Секлетинья`, `Синклита` and `Синклитуша`, reported in
+the Tula excerpt [S138†] and supported by Porotnikov and Petrovsky [S140, S139].
+
+For `Епистимия` in historical Russian records, include `Пестемея` and `Эпистима` as separate
+query candidates, following the spellings reported in the Tula excerpt [S138†]. The museum
+study pairs `Пестемея` with `Епистимия` [S141], and the edition of the saint’s life gives
+`Эпистима` alongside the church form `Епистимия` [S142].
+
+For `Фелисата` in historical Russian records, include `Филисата` and `Филицата` as separate
+query candidates, using the forms reported in the Tula excerpt [S138†] and linked through
+`Фелицата` in Porotnikov and Petrovsky [S140, S139].
+
+For `Евпраксия` in historical Russian records, add `Апраксея` to the query inventory, following
+the form reported in the Tula excerpt [S138†] and paired with `Евпраксия` in Klimova’s edition
+commentary [S143].
+
+For `Каллиста` in historical Russian records, keep a separate query for the single-`л` form
+`Калиста`, reported in the Tula excerpt [S138†] and attested in the Slavonic hymnary edition
+[S144].
+
+When a historical Russian record gives `Анфил`, try `Амфилохий`, `Амфилофий` and `Анфилофий`
+as separate given-name queries, using the forms reported in the community post [S122†] and
+listed by Superanskaya [S123].
+
+When a historical Russian record gives `Аникандр`, keep it as written and try `Никандр` as
+a separate query, following the pairing reported in the community post [S122†] and listed in
+a biographical entry [S124]. Require a record linking `Александр` to the person before adding
+that form.
+
+When a nineteenth-century Russian index or uncertain transcription gives `Евил`, test `Евпл`
+as a separate query, following the alternate reading reported in the community post [S122†]
+and the paired index forms [S125]. Compare the disputed letters with other entries in the same
+hand before changing the transcription.
+
 In a transcribed index, search the given name and patronymic in reversed order. One LitvakSIG user reports finding Лейба Берков transcribed as Берк Лейбов and Йетта as Устина [S14]. A substituted given name can defeat even the reversed search. Browse by locality, year and relatives, then check the image before accepting either reading.
+
+If the full name misses in a local transcription of a seventeenth-century southern Russian service
+list, drop the surname and try the full and attested short given-name forms with the patronymic
+where known [S130]. Keep entries with a different surname or an omitted surname eligible [S130].
+Compare service dates, locality and named household members before linking a hit [S131].
 
 When a record was written in a language or dialect other than the family's, search the recording
 office's form of the name as a separate lane. Church entries may Latinize given names. A French
@@ -154,7 +275,49 @@ systematic conversion table. A matching form is a candidate, not proof of identi
 and Russian name lanes in Bessarabian records, see
 [Route a Bessarabian or Moldovan record by date, district and bank of the Dniester](bessarabia-moldova-record-routing.md).
 
+If another record gives a woman's name as `Magdalena`, test `Madeleine` and `Magdeleine`
+separately when searching historical French Reformed registers [S108, S109, S110].
+
 In Tula records, test х, хв and хф for ф, ф for хв, and а for unstressed о as separate variants. Descriptions of regional speech document х or хв for ф and аканье in parts of the southern dialect area [S46]. A researcher connects Хамин in an 1895 Dedilovo godparent entry to a family otherwise recorded as Фомины [S45]. Search village names the same way. The reported Belev uezd headings for Коровьи Хвосты are Каровьих Фастов in 1795 and Коровьих Фостов in 1782. The same author cites Хвилип and Хилип for Филипп in Bogoroditsk uezd parish descriptions [S44]. Verify a proposed match by locality, household and date.
+
+In local transcriptions of early Russian records, test `Кириак`, `Кирик`, `Кир`, `Кирилл` and
+`Кирей` separately when one of these forms turns up. The overlap is reported in the community
+excerpt on Bogoroditsk [S153†], and Ganzhina groups the forms in her Tver study [S154]. Keep each
+name as written and compare the patronymic, household and dates before linking entries.
+
+After a surname miss in a local copy of a historical Russian parish list, test the `-ин`/`-ов`
+variation reported in the community excerpt [S126†] when a surname dictionary derives the forms
+from the same baptismal given name [S127]. For `Антипин`, check `Антипов` and `Антипьев` separately
+[S127]. Compare patronymics and household members before linking entries.
+
+For Фотий in a historical Tula name search, test Хватей and Хатей as separate candidates
+[S44, S104, S105].
+
+When a historical Russian metrical entry or Soviet award listing for a deceased person gives
+`Фермин` or `Фирмин`, test both as separate given-name queries [S134]. According to the community
+post excerpt [S132†], the award listing uses `е`. That vowel also appears in OCR text from the inspected page
+of the decree [S133]. Keep each record's spelling and compare the surname, patronymic and dates
+before linking the entries.
+
+When comparing early twentieth-century Russian parish records with Soviet records for a deceased
+person, test `Гундаров` and `Гундарев` as separate surname candidates if either form is attested.
+Both spellings are reported in the Tula community excerpt [S162†] and listed under one case
+heading in a Saratov archive inventory [S163]. Compare patronymics, localities and dates before
+linking a Soviet hit to a parish entry.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Each surname spelling for the research subject goes to Память народа. If the query identifies anyone who may be living, answer the privacy gate in `SKILL.md` before submitting it.
+
+For Second World War military records, run a separate Память народа surname query for each
+form [S164 @2026-12-12].
+
+When a Tula spelling is hard to reconcile, follow the community author's lead to the Tula
+ethnographic descriptions [S44]. Match the description's village and uezd to the record before
+using the reported pronunciations to choose search variants.
+
+Start with the Russian Geographical Society collection in the Presidential Library catalogue
+[S102 @2026-12-11]. Use an Electronic Reading Room when the item carries the label «Доступно
+только в Электронных читальных залах», as Myasoyedov's Tula ethnographic notes do
+[S103 @2026-12-11].
 
 In English-language records, a German surname may be translated by meaning, not only respelled:
 Zimmermann as Carpenter, Schwarzwälder as Blackwelder, Becker as Baker [S34]. More often the
@@ -165,9 +328,21 @@ the translated surname as its own lane: a spelling-variant or Soundex search wil
 the literal form in the inventory, and treat a translated-name hit as a candidate until place,
 family and dates connect it.
 
+When comparing Dutch and English-language American records, test Derrick and Richard separately
+for Derk or Dirk [S100]. If a historical tax entry gives Derrick and other records suggest a
+Dutch naming context, test Richard in the warrant and deed indexes [S99, S100]. Use the tract,
+dates and other identifying details to check the match.
+
 When tracing a surname across a move, build separate queries from the complete forms attested in
 origin and destination records. Use the literal Cyrillic spelling where Russian-language records
 attest it, and keep any added or replaced suffix in the destination spelling [S62, S63].
+
+When a deceased person’s surname in a historical Russian record suggests a two-word nickname,
+search the recorded surname, the nickname as a phrase and joined forms with different
+derivational suffixes [S105]. According to the community author, «Божья Воля» is a possible
+source nickname [S106†]. For that nickname, test «Божьеволин» and «Божевольников» separately
+[S107]. Keep the derived forms as candidates and compare locality, dates and household
+relationships before linking entries.
 
 In Russian-language records an Armenian given name may appear as a Russian one. A 2024
 Familio.Media article by Nina Galishnikova describes a list of Moscow Armenian community members
@@ -231,6 +406,9 @@ For William in Irish church records, test the Irish `Uilliam` and the Latin `Gul
 `William` [S77, S78]. When tracing a Bridget across Irish records, also try `Bedelia` and `Delia`
 [S77, S79]. Use the rest of the entry to test the match before linking records.
 
+When tracing `Honora` from Ireland to the United States in historical records, add `Onóra` and
+`Onora` to the Irish query inventory [S119, S121]. Try `Nora` in both countries [S119, S121].
+
 ## Retrieve through another recorded participant
 
 When the target name may be misread, try an independently known co-listed household member
@@ -253,9 +431,38 @@ For an Irish surname with an `O’` prefix, also test the surname with the prefi
 `O’Sullivan` and `Sullivan`. A joined or punctuation-free spelling still contains the prefix
 [S81, S82].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An online variant query sends the searched person's surname or one component, along with any given name, place or date filters, to the index provider. If those terms identify anyone who may be living, answer the privacy gate in `SKILL.md` before submitting them.
+
+At the start of a Breton surname, read a capital K with a short stroke across its lower leg
+as `Ker` and preserve `Ꝃ` in the literal transcription [S159]. According to the community
+transcript, the sign is also called a *cabaret* [S158†].
+Run separate surname queries beginning with `Ꝃ`, `Ker`, `K’` and `K/` [S159, S160].
+
+For historical examples or leads to disputes over how the surname was recorded, consult Yann Riou
+and Jacques André’s *Le K barré, lettre interdite* (Locus Solus) [S159, S161]. The presenter
+recommends the book, according to the community transcript [S158†].
+
+When the full hyphenated surname misses in an older record index, run a separate query for each
+component alone [S111]. Search both components together with the hyphen replaced by a space, and
+again with the components joined [S112, S113]. Check the original entry before adding any query
+form to the attestation inventory.
+
+When two given names of a deceased person are attested in both orders, as reported in the
+community excerpt [S149†], run a separate civil-registration index query for each order [S150].
+Keep the surname, place and date filters fixed. Record the order that retrieved each candidate
+and check the underlying entry before linking it.
+
 When an exact given name blocks a U.S. census search, keep the surname, place and year fixed and
 try the first initial alone [S83, S84]. Where the form allows it, run a separate query with the
 given-name field empty so an initials-only or blank entry can qualify [S84].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The query sends the searched person's given name, any surname initial and the place and date filters to the database provider. If the terms identify anyone who may be living, answer the privacy gate in `SKILL.md` first.
+
+When uncertain surname spelling blocks a historical-record search, rerun it with the known given
+name and leave the surname field blank where the form permits it [S91, S92]. Keep the collection,
+place and date filters fixed. If the results are too broad, keep the given name and try a plausible
+surname initial followed by the documented wildcard only if the field accepts a one-letter prefix
+[S91, S93]. Use the blank-surname pass to keep entries filed under other initials eligible.
 
 Before interpreting zero results, try an independently known positive that the same field and scope should retrieve. Distinguish catalogue author/title, body-text OCR, typed name fields and free text. If the control fails, investigate scope, access or field behaviour; report the failed control rather than the target's absence. A functioning website does not establish a functioning within-book index.
 
@@ -326,6 +533,10 @@ installation's configurable limits. Other sites differ, and a stem can match unr
 
 When an alphabetical index yields no match, inspect the order used on its own pages. Test native letters and normalized spellings in both positions, and record the ranges browsed. Check Scandinavian and Icelandic letters such as á, ð and þ [S5, S58], and Spanish ñ or traditional ll where the index files them separately [S59]. Browse adjacent surname cards, then compare dates, place and relatives with independent records. A Maryland search for Murphy turned up an Ethel May Murray card in the next surname group, but its January 1908 death date preceded the daughter’s reported birth in May 1909 [S6].
 
+When an early Dutch or English surname has an ambiguous initial I or J, test both readings in
+the transcription and browse both letter headings in an alphabetical index [S99, S101]. Record
+the initial from the original entry if it can be resolved and mark it as uncertain otherwise.
+
 JewishGen's transcription rules allow hidden “Other Surnames” and “Other Towns” fields to make names in comments searchable in typed fields. Their existence does not show they were populated in a particular collection. Compare free-text and typed-field retrieval where supported. [S3]
 
 Phonetic search is another candidate lane: JewishGen's Belarus instructions explicitly document name forms that it misses. It cannot replace searches for attested alternatives. [S4]
@@ -348,4 +559,4 @@ Keep the corpus/index version or access date, field, exact Unicode query, filter
 
 A successful search can still have incomplete coverage. A completed zero-hit query describes that query and scope; it does not exclude a person whose record or spelling has not been tested. When a newly attested form changes an earlier negative, rerun the affected searches and amend that specific conclusion. Do not infer kinship from the rescued name hit.
 
-For checking the source images and unreadable gaps, use [archival-image-coverage-verification.md](archival-image-coverage-verification.md). Sources and synthesis limits: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/corpus-seeded-name-search.md).
+For checking the source images and unreadable gaps, use [archival-image-coverage-verification.md](archival-image-coverage-verification.md). Sources and synthesis limits: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/corpus-seeded-name-search.md).

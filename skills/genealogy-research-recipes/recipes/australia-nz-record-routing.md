@@ -97,6 +97,10 @@ Gather these before searching:
 - **A miss for an event still inside the window is out of scope, not negative evidence.**
 - **Search the NZ historical index at bdmhistoricalrecords.dia.govt.nz.** It needs no verified RealMe account [S8]. BDM Online (bdmonline.dia.govt.nz) is the certificate-ordering service for verified RealMe users and approved organisations [S9]. Do not use it as the historical index.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the child’s surname and both parents’ given names to Ancestry.
+
+**Search Ancestry’s Historical Birth Index for a couple’s children.** Use the presenter’s search pattern from the available excerpt [S99 @2026-12-11]. In *New Zealand, Historical Birth Index, 1840–1925* (collection 62563), enter the child’s surname in **Last Name**, leave the child’s given names blank and enter each parent’s given names in the corresponding **Father** and **Mother** fields under **Add family member** [S100 @2026-12-11]. The official New Zealand Birth Search form offers **Mother’s Given Name(s)** as its sole parent-name filter [S101 @2026-12-11]. Treat hits as candidate births and read a miss against the collection’s stated span and the names you entered.
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the subject’s name and any event year or place to MyHeritage.
 
 **Search MyHeritage’s Victorian indexes as a second pass.** Use the Victoria Birth Index for baptisms in 1837–1853 and birth registrations in 1853–1920 [S35 @2026-11-18] [S36 @2026-11-18]. Use the Victoria Death Index for burials in 1836–1853 and death registrations in 1853–1985 [S35 @2026-11-18] [S37 @2026-11-18]. For events outside those spans, check the Victorian registry’s historical index and its own release window [S38 @2026-11-18].
@@ -104,6 +108,10 @@ Gather these before searching:
 **Search MyHeritage’s Tasmanian birth and death indexes as a second pass.** Search *Australia, Tasmania Births* (1803–1933) for the child’s birth date and parents. Use the image to distinguish the place of registration from the place of birth when both appear [S45 @2026-11-22] [S47 @2026-11-22]. Search *Australia, Tasmania Deaths* (1803–1939) for the date of death and the separate registration year and place. Check the image for parents, spouse, burial and any reference to a will [S53 @2026-11-22] [S54 @2026-11-22]. In the official Tasmanian Names Index, the 1900–1933 birth and death search results cover baptisms and burials respectively. Use the record type when judging a miss [S48 @2026-11-22].
 
 **Search MyHeritage’s Queensland birth and marriage indexes as a second pass.** Use *Australia, Queensland Births* (1829–1922) for the birth date and parents’ names and *Australia, Queensland Marriages* (1839–1947) for the marriage date and both spouses [S53 @2026-11-22] [S55 @2026-11-22] [S56 @2026-11-22]. If a search falls beyond those end years, return to the Queensland registry’s rolling windows [S74 @2026-11-22].
+
+**Search MyHeritage’s ACT deaths collection as a second pass.** Start with Access Canberra’s Historic death index for ACT death registrations over 30 years old and record the registration number [S92 @2026-12-11]. MyHeritage’s catalogue for *Australia, Australian Capital Territory, Deaths* gives 1930 as the start year [S90 @2026-12-11] [S91 @2026-12-11].
+
+**Search MyHeritage’s Brisbane Hospital Death Records for deaths at Brisbane Hospital.** Its catalogue gives 1899–1963 as the outer span [S90 @2026-12-11] [S93 @2026-12-11]. Queensland State Archives lists two hospital indexes for deaths and special removals, 1899–1913 and 1933–1963 [S94 @2026-12-11]. For a death in 1914–1932 or to locate a civil registration, use the Queensland registry’s historical death index [S95 @2026-12-11].
 
 ## 4. Search both New Zealand registers for a Māori event
 
@@ -124,6 +132,14 @@ Gather these before searching:
 - **Do not read a pre-1912 roll as near-complete.** An absence from a pre-1912 roll is not evidence of non-residence.
 - **For Indigenous Australians, read the franchise steps.** The federal vote was extended in 1949 to ex-servicemen and to those already enrolled for state elections. In 1962 all Indigenous Australians gained the right to enrol, but enrolment stayed voluntary. Enrolment became compulsory in 1984 [S12], [S13]. Read an absence against the law for that person and date.
 - **Treat the recorded address and any recorded occupation as dated observations for that subdivision.** Rolls omit occupation after 1983 [S13]. An entry does not prove household membership.
+
+**Use historical rolls for deceased subjects.** For anyone who may be living, work from materials the user supplied under the [Living people rule](../SKILL.md#living-people), including when the question concerns a current address.
+
+**Check the National Library of Australia’s historical rolls for gaps in online coverage.** Its holdings extend to 2008 on microfiche and to 2009 in print [S102 @2026-12-11] [S103 @2026-12-11]. Confirm that the Library holds the target state or territory and roll year before interpreting a miss.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the deceased voter’s name and any locality or roll year to Ancestry.
+
+**Search Ancestry’s Australian electoral-roll collection** (*Australia, Electoral Rolls, 1903–1980*) [S102 @2026-12-11] [S104 @2026-12-11]. Narrow the deceased voter’s name search by place and electoral year [S104 @2026-12-11]. Check which rolls the index covers for the state or territory and year before treating a miss as evidence. South Australia has limited coverage [S105 @2026-12-11]. For an edition outside the index, check the Library’s holdings.
 
 ## 7. Route passenger lists by port and date, not by Federation
 
@@ -151,6 +167,10 @@ Gather these before searching:
 
 **Search MyHeritage’s Queensland Nominated Immigrants index by passenger name for 1905–1928.** Use birth year and ship as clues when shown [S49 @2026-11-22] [S50 @2026-11-22]. Keep an enquiry, sponsorship or nomination year under its own event type. Use the Queensland State Archives index to identify that event and seek a passenger arrival for confirmation before recording immigration [S44 @2026-11-22].
 
+**Search MyHeritage’s New Zealand, Auckland Area Arrivals by passenger name and voyage date.** MyHeritage gives an overall span of 1837–1921, and Auckland Libraries lists passenger-arrival coverage for 1838–1889 and 1909–1921 [S90 @2026-12-11] [S96 @2026-12-11] [S97 @2026-12-11]. For 1890–1908 or a name miss, use Archives New Zealand’s passenger-list guide to browse by port, year and ship [S98 @2026-12-11]. Check the recorded destination for onward travel. The index includes passengers in transit to other countries, so establish any New Zealand residence from separate evidence [S96 @2026-12-11].
+
+**After an arrival-list miss, search the Hamburg departure index.** For a plausible Hamburg departure in 1850–1879 to New Zealand or an Australian port outside Western Australia, search MyHeritage’s *Emigrants from Hamburg to Australasia, 1850–1879* by passenger name [S106 @2026-12-12] [S107 @2026-12-12] [S108 @2026-12-12]. Hamburg departure lists can fill gaps in Australasian arrival records [S106 @2026-12-12] [S108 @2026-12-12] [S109 @2026-12-12]. Use the [German emigration recipe’s departure-port steps](german-emigrant-origin-sources.md#check-the-departure-ports-coverage) to locate the original list. Keep the recorded destination as a lead and establish arrival separately.
+
 **If the Australian voyage has no complete passenger list, pivot to the ship and arrival date.** Search the port’s immigration or shipping registers, arrival indexes and newspaper shipping columns. Record which source establishes the voyage and which names the passenger [S63] [S40].
 
 **Check how the list counts steerage passengers and children.** A steerage total leaves the names unknown. When a child has no individual entry, search the parent or accompanying adult and read the original entry for a child count or a “child with” notation [S63] [S40] [S64].
@@ -174,6 +194,10 @@ Search the ship name and sailing date for another passenger’s diary, journal o
 - **Search Trove's government gazettes as a lane of their own, not only its newspapers.** The National Library of Australia lists certificates of naturalisation, employment notices and military service among what they hold [S27 @2026-11-12] [S29 @2026-11-12]. Its gazette guide adds bankruptcies, company registrations and Public Service appointments. On Trove the Commonwealth gazette runs 1901–2012 and New South Wales 1832–2001; Victoria's, for 1836–1997, are on a State Library Victoria site instead [S28 @2026-11-12].
 
 - **Give at least three letters before Trove's `*` wildcard** [S31 @2026-11-12]. A shorter stem is not a valid search of a variably spelled surname, so its zero is not a negative.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the notice subject’s name and any newspaper title, publication place or issue date to MyHeritage.
+
+**Search MyHeritage’s New Zealand Newspapers from OldNews.com for a missing family notice.** After a Papers Past miss, use this OCR collection for birth, marriage and death notices and obituaries in New Zealand publications from the mid-1800s through 1944 [S87 @2026-12-11] [S88 @2026-12-11]. Narrow by newspaper title or publication place and likely issue date [S88 @2026-12-11]. Read the notice on the OldNews page image. If the image is unavailable, look for the title and issue date in Papers Past [S88 @2026-12-11] [S89 @2026-12-11]. When a civil entry is missing, cite the notice as newspaper evidence and record any event date separately from the issue date.
 
 ## 9. Search Archives New Zealand in Collections Search
 

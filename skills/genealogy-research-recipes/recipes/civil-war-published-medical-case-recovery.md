@@ -22,6 +22,12 @@ Use this recipe when you know a Civil War patient's name, unit, hospital or inju
 
 Find digitised volumes by the work's full title. Search the NLM copy's searchable text or PDF for the surname, and browse the relevant part by the injury or disease when a name search fails. Use Civil War Washington's case index as another entry point and take a found case back to its printed page. [S2 @2026-11-22] [S3 @2026-11-22] [S4 @2026-11-22]
 
+According to the presenter, start with Part I, Volume I (*Medical History*) for a Union medical officer or a question about wartime reporting [S7†]. Read the preface and introduction to see how the returns were collected [S8]. For an officer's work in the field, browse the 289 reports in the separately paginated Appendix to Part I by date and match the officer and command named in the report [S9] [S10].
+
+According to the presenter, check the first medical volume for campaign maps [S7†]. Look for field-hospital maps in the Appendix to Part I for the battle in question [S11]. Treat each mapped hospital as a candidate and look for the patient's admission in the hospital records.
+
+According to the presenter, use the first medical volume for wartime medical statistics [S7†]. Read the tables in the main text for Union sickness, deaths and disability discharges. Match the reporting period, department or region, and troop group to the question before using a total [S8].
+
 ## Check the person and the type of entry
 
 According to the presenter in the available excerpt, read adjacent numbered cases separately and check each patient's initials, company, regiment and wounding event [S1†]. Compare these details with the service record before identifying the patient. Read the patient's service designation in the entry itself. A wound grouping can include patients from different armies. [S5] [S6]

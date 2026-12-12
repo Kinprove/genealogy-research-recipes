@@ -16,7 +16,7 @@ router: {"section": "Western Europe", "group": "Spain, Portugal and Andorra", "o
 
 # Find a pastoral visitation and parish return in Mérida-Badajoz
 
-Use this recipe to identify a visitor’s or priest’s dated role in Mérida-Badajoz, or to establish parish conditions at a particular date. Choose the fonds by the institution visited and the authority that made the visit.
+Use this recipe to identify a visitor’s or priest’s dated role in Mérida-Badajoz, or to establish parish or seminary conditions at a particular date. Choose the fonds by the institution visited and the authority that made the visit.
 
 ## Choose the fonds by the institution visited
 
@@ -24,9 +24,17 @@ Identify the parish and its arciprestazgo for the visit year. In the diocesan fo
 
 ## Extract the named roles and parish return
 
-According to the available article excerpt, check the lists of visitadores when tracing an official’s career [S1†]. In the dossier, distinguish the named visitor from the priest or institution assessed. Record the role, parish and date separately for each mention [S2].
+Pérez Ortiz and colleagues suggest checking lists of *visitadores* when tracing an official’s career [S1]. In the dossier, distinguish the named visitor from the priest or institution assessed. Record the role, parish and date separately for each mention [S2].
 
-Check the diocesan listing for estadísticas-parroquias as a separate route when a visitation file is silent [S5]. According to the available article excerpt, the forms describe the parish at a particular date [S1†]. Read the date, reporting parish and categories actually filled in. Distinguish a questionnaire prepared before the visit from the record of the visit itself. Record any named clergy separately from parish-level accounts, worship or sacrament counts. Use a named act or register entry for an individual marriage or sacrament [S2].
+Check the diocesan listing for *estadísticas-parroquias* as a separate route when a visitation file is silent [S5]. Record the reporting parish, the date the return describes and its preparer if named. Pérez Ortiz and colleagues describe these returns as questionnaires usually prepared by archpriests for the bishopric ahead of a pastoral visit [S1]. Use the visitation record to date the visit itself [S2]. In the fields actually completed, check accounts, inventories, worship, building condition, clergy and parishioner figures, reported civil or mixed marriages, divorces or marriage impediments, public school counts and associations of the faithful [S1]. Record named clergy separately from parish-level figures. Use a named act or register entry for an individual marriage or sacrament.
+
+## Find the San Atón seminary visits
+
+For Fernando Ledesma y Vargas’s 1777 visit to San Atón, read the report on the proposed teaching chairs in Blanco Cotano’s *Las primeras Cátedras de Filosofía y Teología (Badajoz-1777)*, Annex I, pp. 807–810 [S7]. Separate the conditions Ledesma describes from his recommendations on teaching and finance. For the wider account, follow the references to Rubio Merino, pp. 131–137, and Blanco Cotano, pp. 155–159, in the CHDE Trujillo article’s note 18 [S6].
+
+For the bishops’ visits to San Atón, use the seminary archive’s own *Gobierno*, Libro 8, *Libro de Actas de Visitas* [S10 @2026-12-12]. Use folio 1 for Ramón Torrijos Gómez’s 1900 visit [S9 @2026-12-12] and folios 2–3 for Félix Soto Mancera’s 1906 visit [S6 @2026-12-12], [S8 @2026-12-12].
+
+For the 1933–1934 apostolic inspection of San Atón, look up Marcelino Olaechea’s account in the 2006 edition of *Informe de la visita apostólica a los seminarios españoles en 1933-1934* [S11]. Start at the reference to p. 363 in the CHDE Trujillo article [S6]. Record the teaching stages and staffing as a snapshot at the time of the visit. Check the director’s reported residence separately from his role and use mentions of Comillas as leads to staff training [S6].
 
 ## Handoffs
 
@@ -35,4 +43,4 @@ Check the diocesan listing for estadísticas-parroquias as a separate route when
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/merida-badajoz-pastoral-visitation-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/merida-badajoz-pastoral-visitation-records.md).

@@ -24,9 +24,15 @@ Sweep every box whose date range covers the year, then search within each by exp
 
 For 1866–1902, cross-check the candidate in the Libro de órdenes identified in box 88 by the published study as well as in the individual expedientes. The archive’s posted consultation notice excludes expedientes after 1924. Keep any later inventory hit as a locator and check the applicable consultation rules before relying on access. [S1 @2026-11-22], [S2 @2026-11-22]
 
+For ordinations after 1980, use the Obispado de Badajoz’s *fondo diocesano intermedio* as the lead given in the study’s note 19 [S1 @2026-12-12]. The archive says newer records can remain in diocesan offices pending transfer [S6 @2026-12-12]. For 2002–2003, also check the historical series through its box 87 listing. The study identifies a single file for those years, and the archive lists box 87 through 2003. [S1 @2026-12-12], [S2 @2026-12-12]
+
+For a member of a religious institute, match the institute’s name and the target year to Table 3, *Otras órdenes sacerdotales*, in the published study. Keep a matching row as a diocesan search lead even when the name search returns no hit. [S1]
+
 ## Separate grades and read the attachments
 
 Date priestly ordination from the presbyterate entry. Keep each earlier grade and the petition as separate events. In the old Latin Church sequence, distinguish first tonsure, the minor orders of ostiario, lector, exorcista and acólito, and the higher grades of subdiaconado, diaconado and presbiterado. Group entries by identified person before counting clerics and retain individual grades in an event count. [S1], [S3], [S5]
+
+When a packet gives an ordination session such as *témporas de Adviento*, record it alongside the grade. Use the session to distinguish entries within the same year, and take the exact day from a dated entry for the rite. [S1], [S9]
 
 For records governed by Ministeria quaedam, effective 1 January 1973, date entry to the clerical state from the diaconate. Read lector and acólito as instituted ministries that can be entrusted to laypeople. Expect no first tonsure or major order of subdiaconate under these rules. Check any local use of subdiácono for an acolyte or separately authorized ministries before comparing sequences. [S1], [S5]
 
@@ -36,6 +42,8 @@ Open each surviving packet for its baptismal entry, seminary or home-parish cond
 
 After identifying the candidate, search the series for beneficios curados, congruas, retirement files and clergy statistics. Extract the appointment date, parish and type of action from the pertinent series. Use the ordination packet for the grade and the appointment record for where and when he served. [S1], [S4]
 
+Within the benefice files, trace selection through *concurso* and *oposición*, the award or appointment through *colación* and *nombramiento*, and an exchange or resignation through *permuta* and *renuncia*. For a change of diocesan affiliation, check the separate *incardinación* and *excardinación* files. Keep the date of an application separate from a recorded decision. [S1], [S7], [S8]
+
 For a baptismal copy in the packet, recover the original through [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md). Use [Spanish record routing](spanish-civil-parish-record-routing.md) for the diocese at the event date and for other civil or parish records.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).

@@ -4,13 +4,13 @@ title: "Source citation record"
 summary: "Write citations that let a reader retrieve the source and see which evidence each citation supports."
 kind: "judgment"
 scope: {"platforms": [], "tasks": ["source citations, repository and item locators, layered citations, shortened references"]}
-privacy: "none"
-gates: []
+privacy: "genetic-third-party"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "SOURCE-CITATION-01", "text": "An index entry and an inspected original image have different retrieval paths; record which one you used."}]
 handoff: ["evidence-proof-judgment", "research-documentation", "russian-empire-emigrant-origin-recovery"]
 checked: "2026-10-21"
 checked_basis: "checked 2026-10-21"
-capabilities: {"browse": [], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["MyHeritage family site", "Ancestry census record pages", "FamilySearch Family Tree", "library catalogues", "Cite-Builder", "RecordSeek", "Ancestry member trees"], "local_script": [], "extensions": ["Online Repository Assistant (ORA)", "Zotero Connector", "RecordSeek"], "data_transfer": ["link", "publish", "upload", "third-party-tool"], "contact": []}
 router: {"section": "Research method", "group": "Evidence and proof", "order": 40}
 ---
 
@@ -47,12 +47,26 @@ For each source you inspect, record:
 - The stable item URL or database identifier and date accessed.
 - Saved image filenames, including continuation pages.
 
+When a researcher defers full citations while learning how to cite, record the item's URL or
+the location of the saved copy in the user's files beside each entry as you build the local
+timeline. Complete the citation on that same entry during citation practice [B134].
+
 When you photograph material in a repository, also photograph the item's identifying pages and
 containers. For a book, that means the title page. For a manuscript collection or vertical file,
 it means the folder and the box-end label. Store these images with the target images so each one
 keeps its collection, box and folder context. A label photo records the arrangement at the time
 of your visit. It supports the citation but is not the citation. The
 [archivist's advice](https://www.youtube.com/watch?v=zNVSOhlUmgI) motivates this step.
+
+When making a local copy of a periodical article at the library, photograph or scan the issue's
+title page before the article pages [B137]. Use the issue cover if it carries the identifying
+details. Take the issue date and any printed volume and issue numbers from that capture
+when drafting the citation [B138].
+
+When using a physical microfilm reel, photograph the box and its side label for your local
+notes. Record the library's call number or barcode, the volumes listed for the reel and any
+filming dates shown [B61]. Keep the library identifier separate from any film number assigned
+by the producer [B62]. Distinguish the filming dates from the dates of the records [B63].
 
 When a working scan or printout may be copied one page at a time, put the full citation with
 the locator for that page on the same side as the image. Keep the unaltered capture separately.
@@ -61,6 +75,11 @@ Craig R. Scott describes placing the citation below the scan so it stays with a 
 For a courthouse book inspected in person, cite the specific court and the courthouse where
 you consulted the book, with the book title, number and entry page [B34, from the available excerpt].
 Record the office, room or vault where you found the volume [B35].
+
+Where photography is permitted, start each courthouse volume's local photo sequence with its
+identifying cover, inside flap or both. Photograph that volume's target entries before moving
+to the next book [B115] [B116]. Use the identifying photo, repository and recorded event to
+write a separate citation for each entry in the local research log [B115] [B117].
 
 Keep the record's creation date separate from the date you viewed it. Preserve a documented
 mapping between archive and film identifiers when available. An index entry and an inspected
@@ -77,6 +96,11 @@ the heading. Record the issue date and page or column as the retrieval locator [
 chronology, record the event's date or relative timing from the text. If a dispatch places a
 farewell a few days before its own date, keep that wording with the dispatch date and leave
 the exact day of the farewell unresolved [B56].
+
+While a historical newspaper item is open, record the issue date, any printed volume and issue
+numbers, and the page and column. Save the item URL when available and keep the text with its
+locators [B71] [B72]. For a short item on a crowded page, add the paragraph's position within the
+column to your local notes so the passage is easy to find on the full page [B71] [B73].
 
 When a U.S. National Archives finding aid identifies the series for a textual record, note the
 record group and full entry number. Include the inventory or preliminary inventory number when
@@ -120,6 +144,13 @@ same index entry, cite it as a second access path (see the two-provider rule bel
 [GRO index example](https://www.youtube.com/watch?v=QuCBcmiFGFg) motivate this step. Neither
 establishes how any site's links behave today.
 
+For a public Zenodo publication or dataset, record the version you used and give its version
+DOI in the local citation [B169 @2026-12-12] [B170 @2026-12-12]. The concept DOI takes you
+to the latest version [B170 @2026-12-12].
+
+If the saved URL for a Zenodo record fails, open the version DOI through `https://doi.org/`
+and confirm the version before using the record [B169] [B171].
+
 If a cited web URL no longer resolves, recover a dated capture with the
 [dead-citation procedure](research-documentation.md#recover-a-dated-page-behind-a-dead-citation).
 Cite the capture you inspected, retaining the original URL, archived-capture URL and timestamp,
@@ -132,6 +163,15 @@ When a volume has no printed page number, describe the entry by its actual inter
 For an Astia image, keep the viewer URL as an access link and record the archival unit
 reference and exact page or spread separately. If an assigned `URN:NAN` is supplied, save it
 separately and check whether it resolves to the unit or to the image you used [B40] [B41] [B42].
+
+When an Astia image heading directs you to **Tietosisältö** for the full title, open the
+archival unit card and take the catalogue title from that field for your local citation
+[B89 @2026-12-11] [B90 @2026-12-11] [B91 @2026-12-11].
+
+Keep a cited Digitaaliarkisto URL in the local access history as a legacy link, even when it
+redirects to Astia. The 2022 migration left gaps in the redirect mapping, including for
+rescanned material [B89] [B92]. Cite the image you verify and record any archive-assigned
+persistent identifier for that image separately [B42].
 
 Reimaging made saved locators unusable for some eighteenth-century Finnish provincial
 accounts in a 2024 report, so record the original page or folio with the link, or use the
@@ -167,9 +207,110 @@ Binding does not establish publication. If the "book" is an unpublished typescri
 
 ## Format the citation
 
+In an *Evidence Explained* reference note, italicize the title of the standalone book,
+journal or website. Put the title of a chapter, article or named website component in
+quotation marks. Apply this to a named file, database, page, collection or record group
+within a site [B166] [B167].
+
+For unpublished material in the same style, put the item's own title in quotation marks.
+For an untitled family group sheet, letter or interview, supply a short description in
+plain type [B166] [B167].
+
+In an *Evidence Explained* reference note, format the Ancestry access layer as *Ancestry*
+`(URL : accessed date)`. Place the parenthesis directly after the site name and keep the space
+before the colon [B166] [B168].
+
+When an article quotes a memorial preserved in meeting minutes, cite the publication and
+passage you read. Credit the quoted words to the memorial's named author and give the
+society's minutes and their date in a separate layer, as identified by the publication
+you consulted [B160] [B161].
+
+For an entry read on a borrowed preservation reel, cite the record reproduced on the
+reel first. Give its creator, title, date, repository when known, and entry locator
+[B126] [B127]. In a separate microfilm layer, name the supplying repository and give
+the film title and reel or call number it uses. Include the filming agency and filming
+date when documented [B126] [B127] [B62]. Reuse the format for other entries in the
+collection, updating the entry and reel details in their respective layers [B126].
+
+When a parish-register microfilm search returns no hits, cite the collection title, holding
+library, film number and item number. State the outcome, surname searched and years actually
+checked in the citation itself. Give the collection's full date span separately [B77] [B78].
+Keep the citation in the local research log for the report [B76, from the available excerpt] [B77].
+
+For a no-hit death-register search, log the name variants checked and record whether you
+inspected the register page by page. If the proof leaves the search narrative out, carry those
+details and the range checked into the citation [B172, from the available excerpt] [B173].
+
+When several cemetery searches support one statement in a local proof draft, summarize the
+result for the cemeteries and records actually checked. Give each cemetery search a separate
+citation in the supporting footnote [B172, from the available excerpt] [B174].
+
+Use a supplied FamilySearch citation as a draft for the layer you inspected. If the citation
+lacks a locator for a browse-only image you used, or there is no supplied citation, build the
+local citation from the volume and page or image number, with the item URL when available
+[B67] [B68] [B69].
+
+When reusing a supplied or automatically captured FamilySearch citation, compare the date
+after the URL with the actual inspection date. Use the inspection date as the access date in
+the local citation. Keep any identified collection publication or revision date separate, and
+leave the access date unresolved if you cannot recover it [B67] [B69] [B70].
+
+For a county history consulted as a FamilySearch scan, cite the book's full title,
+publication details and printed page first. Give FamilySearch, the scan URL and access date
+in a separate layer so the book keeps its own publisher [B97] [B98]. In the local research
+log, reuse the shared citation details on each finding's row and update its page and any
+page-specific URL, following Elder's example from the available excerpt [B96] [B97].
+
+For a bound-volume will read as a FamilySearch image, keep the will book and its page or
+page range in the citation. If a generated citation gives only the book and its holding court,
+add a separate digital access layer with FamilySearch, the direct image URL and the date
+you viewed it. Identify the court as the holder if documented [B146] [B149].
+
+For a numbered county or town marriage register in *Evidence Explained* style, lead with
+the jurisdiction that created the register, using its name and status when the entry was
+recorded [B175] [B176]. Keep the place of the ceremony separate when it differs from the
+recording jurisdiction [B175]. Give the series title followed by `volume:page`, using
+the register's printed page [B175] [B177].
+
+After the page, give both parties' full names as recorded. Use a hyphenated pair of surnames
+only after checking that it identifies one couple among that year's entries [B175]. If the
+series title omits the marriage year, give at least the year of the ceremony. The full date
+can go in the same position [B175] [B176].
+
+For a FamilySearch image of a bound marriage register, add a final source-of-the-source
+layer with the film number or the county office and location documented with the images
+[B175] [B176] [B177]. If the office is unclear, check the opening frames of the filmed
+section for a clerk's certification or digitization authorization. Use its letterhead to
+identify the office and place, and record the frame locator with that attribution [B175].
+
+Save the direct FamilySearch deed-image URL in the local log while the deed is open. Draft
+the digital layer before browsing away to identify the volume and printed page [B93].
+
+In the assembled citation, lead with the court or recording office, series, volume,
+printed page, grantor, grantee and deed date [B93] [B94]. Introduce the digital layer with a
+semicolon and “imaged,” then italicize *FamilySearch* and put the URL and access date in
+parentheses [B93] [B94]. Cite the route you used. For an image group, follow the parentheses
+with the image group number (DGS) and the image number [B93] [B94] [B95]. For a collection
+route, put the collection title before *FamilySearch* and give the browse path and image
+number after the parentheses [B94].
+
+When citing a deed as evidence about a witness, give the witness's name and role in the
+physical layer alongside the grantor and grantee [B133].
+
+For successive court orders in the same FamilySearch image group, duplicate the citation
+in the local research log. Carry forward the group number and verify the volume before
+reusing its title. Update the page, party names and order date for each entry, and match
+the image number and direct URL to the image you inspected [B141] [B142].
+
 Identify the digital copy you used when its format changed what you could examine or search.
 If that difference applies across a body of records, explain its effect in the description
 of those sources [B36].
+
+For a photograph of a privately held cemetery website printout, give the printout's title or
+description, entry, holder and printed date in the local citation [B64, from the available excerpt].
+If the originating website remains unidentified, record it as unknown [B65]. In a separate
+layer, identify the photograph as the copy consulted and give the photographer, date and place
+of capture when known [B66].
 
 Use the [Viittausohje](https://ylioppilasmatrikkeli.fi/viittausohje.php) for Yrjö Kotivuori's
 *Ylioppilasmatrikkeli 1640–1852*. Credit Veli-Matti Autio for the 1853–1899 continuation and
@@ -200,10 +341,198 @@ FamilySearch, include the provider and the specific item URL in the access layer
 If you start with an AI-generated template, fill the placeholders locally and leave unverified
 locators unresolved [B31].
 
+When a reference note in a local report draft cites AI-generated text, identify the tool,
+the company that made it and the date the response was generated. Give the prompt or a brief
+description of it if the report text omits it [B143] [B144]. Include the specific model or
+version when known [B143] [B144]. Add the name of the person who prompted the tool when it
+helps identify the exchange [B143] [B145].
+
+When crediting ChatGPT output in a Chicago-style note in a local report draft, use “Text
+generated by ChatGPT” if the report text already gives the prompt. Otherwise, give the tool
+name followed by “response to” and the prompt in quotation marks. In either form, put OpenAI
+before the date the response was generated. Give an existing public URL for the specific
+response when available. Omit a generic ChatGPT homepage as a response locator [B58] [B59] [B60].
+
+When the researcher supplied source material to generate the cited text, add a separate
+layer to the local AI reference note. Cite the exact input in the format for its source
+type, such as a tree profile that supplied facts for a generated biography [B143] [B145].
+
+When Claude analyzes a researcher's tax-roll abstract, credit its analysis in the local
+report draft. Give the model and version, the specific abstract it analyzed, who prepared it
+and the analysis date [B135] [B136]. If Claude also helped draft the narrative, credit that
+role explicitly [B135] [B136]. Cite the underlying tax rolls for the findings they support.
+
 To use the *Evidence Explained* model for a Facebook group post, start with the individual
 poster and give the group page title in quotation marks and *Facebook* in italics. Put the URL
 and posting date in parentheses, then identify the specific post or attachment you cited
 [B17, from the available excerpt] [B19].
+
+### Cite private emails and messages
+
+Cite the specific message you used. Lead with its sender, then name its recipient. For a
+reply, put the respondent first. Give the medium, such as email, and name the service for a
+message sent through a website [B129] [B130].
+
+Use the subject line to identify the message. For an untitled message, quote a short,
+distinctive opening and skip any generic greeting [B129] [B130]. Give the sent date as shown
+on the message. Include the send time when available to distinguish messages sent on the
+same day [B128, from the available excerpt].
+
+In the local citation for a site message, quote the display name as it appears in the
+message. Put a separately established name from the supplied materials in square brackets
+after it [B129] [B130]. If the displayed name is ambiguous, add a broad locality already
+given in the supplied correspondence or profile material to the local citation [B130] [B131].
+Apply the [Living people rule](../SKILL.md#living-people) when identifying a correspondent.
+
+For a message saved in local research files, give the holder, locality and folder
+[B129] [B130] [B131]. If the message remains only in the inbox, omit the private-file locator.
+If the sender also holds the copy, give their locality once in the holdings information
+[B128, from the available excerpt].
+
+For an edition of *Evidence Explained* with the personal email QuickCheck model on p. 113,
+use § 3.42 for the worked examples. Match the section title to the edition in hand
+[B130] [B131] [B132]. For an example using a site username, consult Mills's
+23andMe forum reply [B130](https://www.evidenceexplained.com/content/citing-correspondence-through-23andme).
+
+Keep the correspondents' email addresses or usernames from the supplied material in the
+local notes when needed to distinguish them [B130] [B131]. In a report draft for publication,
+omit private postal addresses, email addresses and usernames unless the people identified
+have explicitly permitted disclosure to that audience [B130].
+
+**Privacy gate:** <!-- privacy-gate: publish --> The publisher and report readers receive any names, account identifiers, localities and message excerpts retained in the citation, which can identify correspondents and people mentioned. Clear the [privacy gate](../SKILL.md#privacy-gate) for the final copy and its audience.
+
+If the user requests publication, publish the correspondence citation with the report
+after clearing that gate.
+
+### Build a draft in Cite-Builder
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Cite-Builder web form receives the names, dates, places and source locators you enter about the record subject and anyone else named [B151 @2026-12-12]. Clear the [privacy gate](../SKILL.md#privacy-gate) before entering citation data about anyone who may be living.
+
+Enter the cleared source details in the matching Cite-Builder form. Use the field examples
+and help for the expected input, choose the style offered for that template and click
+**Build Citation** [B150 @2026-12-12] [B151 @2026-12-12]. Check which of the first footnote,
+subsequent footnote and bibliography formats the selected template and style actually produce.
+Draft any required missing form locally [B151 @2026-12-12].
+
+### Capture book metadata with Zotero
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Zotero Connector reads the catalogue page and saves the book's metadata, including names such as authors and editors, to the selected Zotero library. Use the desktop library on the user's device with sync disabled and clear the [privacy gate](../SKILL.md#privacy-gate) before running the extension on a page about anyone who may be living [B152 @2026-12-12] [B153 @2026-12-12].
+
+On the public catalogue entry for the edition you used, click the Zotero Connector's book
+icon while Zotero desktop is open. Check that the saved type is **Book** and matches the
+edition. A generic web-page capture describes the catalogue page. Give the book its own
+item and its cited page when the evidence came from the book [B150 @2026-12-12]
+[B152 @2026-12-12].
+
+### Prepare citations in Evidentia
+
+In a local Evidentia 3 project, create the citation under **Identify a Source** before
+entering claims under **Catalogue Information**. Check the listing preview as you fill
+in the template and save the citation. Check whether the template supplies a short listing
+before relying on it for subsequent references [B150 @2026-12-12] [B156 @2026-12-12].
+
+To adapt a template in Evidentia 3, select it in **Template Manager**, choose **Copy**,
+give the copy a distinct **Short Title**, and edit and save that copy. Apply it only to
+records that need the variation. Edits to a template can affect existing listings still
+using that template [B150 @2026-12-12] [B156 @2026-12-12].
+
+### Format and reuse citations in Legacy Family Tree
+
+In a local Legacy Family Tree 10 file, select the record type under **Add a New Master Source**
+in **SourceWriter**. When prompted for the medium, choose how you consulted the record, such as
+microfilm or online images, before opening the template with **Go to Step 2**
+[B150 @2026-12-12] [B157 @2026-12-12].
+
+For a wording or punctuation change to the bibliography, use the master source's **Override**
+tab. For the full or subsequent note, use the **Overrides** tab in **Source Detail**.
+Prefill the relevant output, edit it and tick its override checkbox. Use **Output Preview**
+to confirm the change appears in the intended citation form [B150 @2026-12-12]
+[B157 @2026-12-12].
+
+To reuse a citation for another person, select it under **Assigned Sources** and choose
+**Copy Source to Clipboard**. Check that the **Source Clipboard** contains only the intended
+citation. If the person needs a different page or entry under the same master source, select
+**Prompt for Detail** and supply the new item details when assigning the citation to the
+supported fact [B150 @2026-12-12] [B157 @2026-12-12] [B158 @2026-12-12].
+
+### Format RootsMagic citations for a report
+
+When adding a source that needs a different report citation format, open **Sources > Lists >
+Source template list** in the full edition of RootsMagic 11 [N18 @2026-12-12] [N20 @2026-12-12].
+Choose **Copy** on the matching template. Give the copy a distinct name and edit the fields
+and punctuation in its **Footnote**, **Short Footnote** and **Bibliography** formats to
+match the report style [N15 @2026-12-12] [N18 @2026-12-12] [N19 @2026-12-12]. Select the
+named template when adding the source [N21 @2026-12-12].
+
+For an online image of a county deed or tax record, check whether the copied RootsMagic 11
+template can represent both the underlying record and the image you used. If it lacks the
+digital layer, use **Add field** for the missing access information. Mark fields that can
+vary per item, such as the image URL and access date, as source details. Insert the fields
+into the footnote format after the underlying record and its locator [B150 @2026-12-12]
+[N18 @2026-12-12].
+
+In **Edit Citation**, use the rendered **Footnote** for the first note and the
+corresponding **Short Footnote** or **Bibliography** output where the report calls for it
+[N17 @2026-12-12] [N19 @2026-12-12]. Copy the rendered text into the local report draft
+on the same device if the text is selectable [N15 @2026-12-12] [N22 @2026-12-12]. If it
+cannot be selected, transcribe it locally. Check the note's item locator and formatting
+in the draft.
+
+### Draft citations from source screenshots
+
+For an Ancestry census citation, open the record's source details. Open the collection's
+**Source Information** if the record view lacks the origin details you need [B119 @2026-12-12].
+
+Enlarge the source text and take a legible screenshot of the citation details and any
+attribution for the underlying record [B118, from the available excerpt]. Attribute any
+microfilm publication or roll known only from that information to Ancestry [B120].
+
+For a FamilySearch Family Tree citation, capture the direct profile URL, displayed name,
+person ID and relevant vitals in a legible screenshot [B121, from the available excerpt]
+[B122] [B123]. Label the cited item as a tree profile. Cite any underlying record you inspect
+separately.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The screenshots and any citation example send URLs, identifiers, names and vital details of people shown or mentioned to OpenAI through ChatGPT. Crop or redact unrelated people and account details. Clear the [privacy gate](../SKILL.md#privacy-gate) for each input, including any connected service that could receive it through a custom GPT [B125 @2026-12-12].
+
+After clearing the gate, paste the cropped screenshot into ChatGPT [B124 @2026-12-12].
+For profiles, use a citation GPT if the user already has one available [B125 @2026-12-12].
+
+Ask for the citation style the project uses, such as *Evidence Explained* or Chicago for
+the census draft [B118, from the available excerpt]. If the first profile citation needs
+correction, send the corrected citation as the format example after clearing the gate for it.
+Repeat the gated screenshot step in the same chat for each profile
+[B121, from the available excerpt] [B122]. Check the name, ID and URL of each draft against
+its own profile before filing it.
+
+### Draft 1880 census citations with ORA
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The ORA extension receives the record URL and indexed fields about the people named on each Ancestry record page it processes [B101 @2026-12-11]. Clear the [privacy gate](../SKILL.md#privacy-gate) for both test records before opening them with ORA enabled.
+
+With ORA already installed on Windows, open the target Ancestry census transcription, then
+open **OraSettings** from the extension icon [B99 @2026-12-11] [B100 @2026-12-11]
+[B101 @2026-12-11]. Confirm that **Service** is **Ancestry** and **Collection** is
+**1880 United States Federal Census** before editing. Select an already visited collection
+from the menu if needed. **Most Recent** selects the last collection whose record displayed
+OraPanel [B100 @2026-12-11].
+
+In **Text Templates**, click **+** and set the heading to **Citation**. Put Dyer's
+[1880 template](https://familylocket.com/how-to-use-online-repository-assistant-ora-for-automatic-source-citations/)
+in the template box as a draft [B99 @2026-12-11] [B100 @2026-12-11]. Fill any family-number
+placeholder from the schedule. The draft's numeric transform drops leading zeroes and leaves
+nonnumeric values empty [B99 @2026-12-11] [B103 @2026-12-11]. If it changes or omits the
+enumeration district, restore the value as written on the schedule.
+
+Use **Test...** to preview the template with the last record ORA saved for the selected
+collection [B100 @2026-12-11]. Then open a second transcription in the same collection
+and inspect its **Citation** field in OraPanel [B99 @2026-12-11] [B101 @2026-12-11]. Check
+that the generated name and locators now belong to that entry.
+
+Copy the **Citation** field with its clipboard icon into the local research log or report
+draft [B99 @2026-12-11] [B102 @2026-12-11]. **Auto Type** uses a separate template
+and sends its output to the configured target application [B100 @2026-12-11] [B101 @2026-12-11].
+
+In an *Evidence Explained* census citation, italicize *Ancestry* after pasting into the
+formatted draft [B99] [B104].
 
 ## Connect the citation to the evidence
 
@@ -216,6 +545,10 @@ When a book has no note marker for a passage, check the back matter for source n
 to the main-text page number or to words in the passage. Use the page of the claim to find
 its note under *Lähteet* in *Minne katosi Antti Järvi?* [B50] [B51].
 
+When a narrative nonfiction passage lacks a note marker, look in the prose for a researcher
+credited with the detail you are tracing. Record that attribution in the local notes.
+If the work itself is unidentified, keep the name as a lead [B50] [B162].
+
 When tracing a work in another author's bibliography, find its citations in the text and
 notes, then record where and how often the author cited it and which claims the citations accompany.
 Leave direct consultation unresolved unless you have evidence beyond the bibliography
@@ -224,6 +557,19 @@ entry [B54].
 Attach the citation or its local handle to each extracted observation. Preserve the literal
 reading, its field role and any uncertain letters in the working packet. Link additional pages
 and annotation or outcome records through their own locators.
+
+When a surname extract covers several people on the same dated tax list, cite the dated list
+once for the group in the local research log [B164] [B165]. When a finding in the local report
+uses one person's entry, give that person's recorded name and entry locator in the report
+note [B163, from the available excerpt] [B165].
+
+When a local report draft uses an AI-generated summary of a historical source, cite the
+source passage for the historical statements and credit the AI tool for summarizing it.
+Put both references in each section that uses the summary [B139] [B140].
+
+When a locality guide uses an AI summary of an inspected source, record both the source
+passage citation and the AI summary reference together in that source's local research log
+entry. Carry both references into the report section that uses the summary [B159] [B140].
 
 If the tree offers reusable sources, reuse the matching book/collection bibliography
 and put this entry's page, passage and item URL in its citation, using the fields above.
@@ -240,6 +586,161 @@ counting them as independent corroboration. Use
 [evidence-proof-judgment.md](evidence-proof-judgment.md) to assess the observation's effect on
 the research question, and [research-documentation.md](research-documentation.md) to retain
 the search and report.
+
+When a clearer image of the same record changes a reading, keep the old reading with the
+citation to the copy you used. Record the revised letters against the clearer image's own
+locator. Verify the record identifiers before treating it as a new view of the same item [B105].
+
+### Cite DNA comparisons and reports
+
+If a previously cited triangulation cannot be reopened, retain the dated observation and its
+source. Check for changes to the matching or processing method, the comparison feature and
+the availability of each kit [B108, from the available excerpt] [B109] [B112] [B113]. If the
+comparison cannot be rerun, record that access gap alongside the original citation. Cite any
+completed rerun under its own date.
+
+For a Leeds Method or other cluster chart, cite the dated chart and identify the focal test,
+the provider and the underlying match and shared-match lists used to build it. Mark the inputs
+that require authorized access or are unavailable to the reader
+[B109] [B110] [B111].
+
+When drafting a tree citation locally for a known close match, give the testing company, the
+match view and the access date. Record both testers, the documented relationship, the common
+ancestor and each tester's descent from that ancestor. Attribute the predicted relationship to
+the service and include the displayed shared cM and segment count when shown [B109] [B110].
+Keep unresolved matches in the local worklist [B108, from the available excerpt]. If a report
+relies on one of those comparisons, cite what was observed and leave the relationship and
+common ancestor unresolved [B109].
+
+In a local citation for a validated three-person triangulation, identify all three testers,
+the chromosome, the triangulated segment's cM, the tool and who verified the comparison.
+Give the documented common ancestor and the relationship for each of the three tester pairs.
+Keep the segment observation separate from the documentary basis for those relationships [B109].
+
+When a completed comparison showing no match bears on the hypothesis, cite it in the local
+report. Give the testers or match groups compared, the service, the view or tool and the
+access date. State exactly what the view showed, such as no match reported for the pair or
+no match in common in the shared-match view [B109] [B110]. Use the
+[DNA comparison controls](dna-comparison-controls.md) to distinguish a completed comparison
+from an unavailable one.
+
+**Privacy gate:** <!-- privacy-gate: upload --> The sharing copy sends genetic match details and any identifying pedigree or parentage information about testers and relatives to the selected tree service and its audience. Clear the [privacy gate](../SKILL.md#privacy-gate) and apply the [DNA consent and redaction rules](ai-for-dna-research.md#verification--privacy-discipline).
+
+If the user requests sharing and the tree accepts report media, prepare a dated sharing copy.
+Check whether pedigree paths, kit identifiers or match details could still identify anyone who
+may be living after names are redacted [B114]. Upload the cleared report copy as media only
+after the gate covers that copy and audience [B108, from the available excerpt] [B109].
+
+**Privacy gate:** <!-- privacy-gate: link --> The report citation and its association with the ancestor's conclusion can disclose genetic findings about testers and relatives to the tree service and its audience. Clear the gate for this association before saving it.
+
+Attach the report citation to the ancestor's supported conclusion. Give the report author,
+title and date, plus the locator for the sharing copy that the tree audience can open [B109].
+
+### Cite sources in a comparison table
+
+For a census comparison table, use a note below the table to direct readers to the narrative
+only if every entry can be matched to a citation there [B80, from the available excerpt] [B82].
+Put any missing citations with the table. For a land-record comparison whose records are
+omitted from the narrative, key one note to each person's row. Give distinct locators for the
+tract-book entry and the land-entry file in that note when you used both [B81].
+
+For table notes in a local report draft, mark each cited entry with a superscript letter.
+Put each citation beside its matching letter in a full-width row below the data [B83].
+
+In desktop Word for Windows, place the cursor in the last row and choose **Table Layout >
+Insert Below** [B84 @2026-12-11]. Select the cells across the new row, right-click and choose
+**Merge Cells** [B85 @2026-12-11]. Select each reference letter in the data and apply
+**Superscript** on the **Home** tab [B86 @2026-12-11].
+
+### Capture and attach a web source with RecordSeek
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> RecordSeek receives the page address, title, heading, selected text and any details it extracts about the record subject and relatives. Clear the [privacy gate](../SKILL.md#privacy-gate) for the page before clicking the extension [B154 @2026-12-12].
+
+With the authorized RecordSeek extension, select the relevant cleared passage and click
+**RecordSeek** on that page. Review the captured link, details and selected text. Correct
+the draft where needed and choose the citation style before saving [B150 @2026-12-12]
+[B154 @2026-12-12] [B155 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: link --> The source URL, any included citation text and excerpt, and the association with the selected person go to FamilySearch Family Tree or Ancestry and can identify the subject and others named to the destination tree's audience [B154 @2026-12-12] [B155 @2026-12-12]. Clear the gate for that destination and association before saving.
+
+After clearing the tree link gate, attach the citation to the intended person through the
+FamilySearch option or **Save to Ancestry**. Verify the destination tree and person before
+confirming the attachment [B150 @2026-12-12] [B155 @2026-12-12].
+
+For a written genealogy report that calls for *Evidence Explained*, draft a separate local
+citation for the actual source type if the saved webpage citation lacks its necessary
+layers or pinpoint locator [B150].
+
+### Add a manual citation in MyHeritage
+
+Select the pencil on the person card in the online tree and choose **Edit more** to open the
+full profile editor [B105 @2026-12-11] [B107 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: link --> The citation text and its link to the person or fact go to MyHeritage and may be visible to the family site's audience. Apply the [privacy gate](../SKILL.md#privacy-gate) to anyone who may be living whose data appears in the citation or is disclosed by the link.
+
+In the full profile editor, use **Source citations** for a source of general profile information
+[B74 @2026-12-11] [B79 @2026-12-11].
+For evidence of a specific fact, attach the citation at that fact's entry under **All facts**
+[B74 @2026-12-11] [B75 @2026-12-11].
+
+After clearing the link gate, enter the pinpoint locator in **Citation text**. Use a timestamp
+for a recorded interview passage, and add an exact quotation if it helps identify the passage.
+Put the online item's link in **Page/URL**. Use **Date** for when the information was recorded,
+such as the document's issue date or the interview date. Keep the access date in the local
+citation. Use **Confidence** to record your assessment of the cited information's reliability
+[B105 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: publish --> New source details can identify the subject, an interviewee or other people to MyHeritage and the family site's audience. Clear the gate before saving those details about anyone who may be living.
+
+If the source list lacks the work, choose **Add new source** and enter its identifying details.
+Reuse the matching entry when it is already listed [B74 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: upload --> The selected photo, scan or recording and data about the people it shows, names or records go to the MyHeritage family site. Clear the gate before uploading.
+
+Upload a relevant photo, document scan or audio recording through the source entry only after
+clearing the gate [B74 @2026-12-11].
+
+To keep a handwritten passage available for another reading, use the citation form's **Photo**
+field for the scan or screenshot of that item after clearing the upload gate [B105 @2026-12-11].
+
+### Save a MyHeritage historical record to a tree profile
+
+**Privacy gate:** <!-- privacy-gate: link --> Saving the record links the people it names and the person in the tree to that record on MyHeritage and can disclose the association to the family site's audience. Clear the [privacy gate](../SKILL.md#privacy-gate) for anyone who may be living.
+
+After clearing the gate, save the historical search result to the intended profile.
+MyHeritage creates a citation that points to the record [B105 @2026-12-11] [B106 @2026-12-11].
+Reopen the profile and check that the citation points to the record you inspected.
+
+### Add or trace citations in Family Tree Builder
+
+In a local Family Tree Builder 8 project with sync disabled, open the person's **Edit Details**
+window, select the supported fact under **Facts** and choose **Fact Citations**. Select the
+matching source or use **New Source** if it is missing [B87 @2026-12-11].
+
+To add a repository to a reused source, open **Edit Source**. In the source form, select the
+holding institution under **Repository** or use **New** beside it. Record the institution's
+location and public contact details in its repository entry. Keep the page or item URL in the
+fact citation [B87 @2026-12-11].
+
+To see which citations use a source, open **View > Sources**, select it and choose **Source Usage**.
+If you start with the holder, open **View > Repositories**, select the holder and choose
+**Repository Usage** to list its sources. Then check **Source Usage** for each relevant source
+[B88 @2026-12-11].
+
+### Reuse a citation in RootsMagic
+
+In a local RootsMagic 11 database, open **Sources** for the intended person or fact in
+**Edit Person**. When the same page or entry supports another person or fact, select the
+existing citation under its source for that attachment [N15 @2026-12-12] [N16 @2026-12-12].
+Open the citation's **Used** panel before editing. A change to **Citation Details** affects
+every attachment of that citation. Edit it once only when the correction applies to all of
+them [N15 @2026-12-12] [N17 @2026-12-12].
+
+For a different page or entry under the same master source, add a new citation or use
+**Tools > Copy selected citation** from the source's citation list. Edit the new citation's
+item details and attach it to the person or fact it supports [N16 @2026-12-12]
+[N17 @2026-12-12]. Edit the master source only for a correction that applies to all its
+citations [N17 @2026-12-12].
 
 ### Diagnose attachment scope and retain the source image during correction
 
@@ -265,6 +766,13 @@ other facts and relationships. A visible image alone is not attachment or
 successful-save evidence.
 
 ## Recheck shortened report references after editing
+
+For an *Evidence Explained* citation to a certified England and Wales GRO birth certificate
+with a quarterly volume-and-page reference, give the birth date and repository in the full
+note. Keep the certificate label, person's name, registration quarter and year, district,
+volume and page in the subsequent note. Where it helps identify the registration locality,
+add the subdistrict from the certificate heading to the full note. Keep the registration
+locality distinct from the birthplace recorded in the entry [B146] [B147] [B148].
 
 If a shortened note depends on the preceding note for its source, re-resolve that reference
 after moving, inserting or combining notes. It must identify the intended source and actual

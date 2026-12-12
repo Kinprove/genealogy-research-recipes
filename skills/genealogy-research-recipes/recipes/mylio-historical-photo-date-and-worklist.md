@@ -37,4 +37,4 @@ If using Mylio Photos+, designate an external drive you control as a local Vault
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/mylio-historical-photo-date-and-worklist.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/mylio-historical-photo-date-and-worklist.md).

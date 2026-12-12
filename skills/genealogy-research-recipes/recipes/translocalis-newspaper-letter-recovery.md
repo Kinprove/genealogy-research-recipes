@@ -10,7 +10,7 @@ guardrails: [{"id": "TRANSLOCALIS-NEWSPAPER-LETTER-RECOVERY-01", "text": "A sign
 handoff: ["historical-newspaper-section-search", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "export"], "contact": []}
 router: {"section": "Nordic countries", "group": "Finland: newspapers, letters and folklore", "order": 2520}
 ---
 
@@ -33,6 +33,10 @@ initialled form or pseudonym. Run a separate `translocalis_105` search for the a
 name. In a general clipping keyword list, use the Translocalis field code to identify the matching
 metadata rather than reading a similarly worded keyword from another collection as a Translocalis
 attribution [S3 @2026-11-22], [S4 @2026-11-22].
+
+When you know only the printed pseudonym, open the Translocalis clipping that matches the letter
+and read its `translocalis_105` author keyword if present [S3 @2026-12-12], [S4 @2026-12-12],
+as in the attribution reported by Kaisa Kyläkoski [S9† @2026-12-12].
 
 A signature search alone cannot close an inventory of a writer’s letters. Compare the abbreviated
 signature and the reported locality with the proposed writer’s names and known locality. Record the
@@ -58,8 +62,29 @@ highlighted. Verify the collection on a matching clipping before counting it as 
 highlighting in the 2023 interface [S1† @2026-11-22]. Check the issue in the current viewer and keep
 the letter in the research even if no Translocalis clipping is visible.
 
+## Group contributors by sending locality
+
+**Privacy gate:** <!-- privacy-gate: export --> The download copies the selected historical letters’ clipping rows, including any indexed signatures and author names, from Digi to the user’s device. Apply the privacy gate in the skill instructions before downloading and keep the spreadsheet and working copy on that device under its retention rule.
+
+To look for recurring contributors, check your Translocalis locality results for the spreadsheet
+export documented in the collection guide. If available, download the locality results to the
+user’s device [S4 @2026-12-12].
+
+If the export bundles keywords into one column, use Find and Replace in a working copy to remove
+only the leading locality tags shared by the rows. Sort the rows by the cleaned keyword column to
+group recurring signatures and inspect the author information attached to them [S10]. Use the
+groupings as leads for checking individual clippings.
+
+## Record the issue and clipping credits
+
 Return the issue date, title, page and clipping locator for each printing, with its literal signature,
 who supplied any author attribution and the evidence linking the printings. Keep a recorded reprint
 distinct from independent reporting.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).
+When citing a Translocalis clipping’s descriptive metadata, treat Heikki Kokko’s name in the 2023
+clipping citation example as project credit [S4]. Research assistants entered descriptive metadata
+for the project [S7], [S8]. Leave the individual contributor unidentified unless a source documents
+who entered that clipping’s metadata. In your local citation, follow Kaisa Kyläkoski’s suggestion to
+credit Kokko and the working group together [S6].
+
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).

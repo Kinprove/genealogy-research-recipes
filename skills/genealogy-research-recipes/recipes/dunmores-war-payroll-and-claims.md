@@ -32,4 +32,4 @@ Return each record’s county or district, ledger page or reel and entry, name, 
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/dunmores-war-payroll-and-claims.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/dunmores-war-payroll-and-claims.md).

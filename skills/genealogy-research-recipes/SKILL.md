@@ -94,7 +94,7 @@ below calls for one question first, ask only that question.
    [coverage as pages × targets](recipes/archival-image-coverage-verification.md#report-coverage-as-pages--targets)
    and the reader-workload step of
    [a bulk register run](recipes/ai-for-documentary-records.md#gate-a-bulk-handwritten-register-run).
-   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
+   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
    independently read source explicitly rather than treating an inaccessible additional citation
    as confirmation.
 3. Apply its "never trust / never delegate" boundaries as **hard constraints on your own output** —
@@ -111,6 +111,18 @@ below calls for one question first, ask only that question.
    the [privacy gate](#privacy-gate). Recipes mark such steps with a **Privacy gate**
    checkpoint; the gate applies to unmarked steps of the same kinds too. For a living person,
    also follow [Living people](#living-people).
+6. For Geni, MyHeritage and GEDmatch, briefly mention the relevant restriction once before a
+   covered action and leave the choice to the user. For the actions covered, see
+   [Geni, GENI-02](recipes/geni-practical-research-workflows.md#inputs-and-routing) and
+   [GEDmatch, GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting).
+   A notice already given to the user under a recipe counts. If the user has already chosen
+   after that notice, do not ask again for the same action and scope. Skip the notice for
+   general guidance and independent sources. For manual instructions, give it only when the
+   restriction also covers the requested manual activity. Keep all existing privacy checks.
+   For MyHeritage, mention that
+   [its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions) (checked 2026-12-12)
+   prohibit external AI access to the site or account and use of site content in AI tools.
+   Let the user decide how to proceed.
 
 Where the user's own project instructions or research conventions differ from a recipe, follow
 the user's, even where item 3 makes the recipe rule a hard constraint. The first time a
@@ -125,7 +137,7 @@ Permission item.
 A source marker identifies evidence, not a guarantee that the page was read or that it supports
 every sentence. Not every cited passage has a recorded review against its sources yet, and a
 marker or a date alone does not show that one was reviewed. When relying on a factual passage,
-read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
+read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
 limitations that entry states.
 
 `[S12 @2026-11-07]` gives the claim's last check date. A dagger such as `[S16†]` marks limited or
@@ -142,8 +154,9 @@ unknown, do not move the data: keep it local and tell the user what is missing. 
 repeats an earlier one whose gate was cleared, cite that written record instead of answering
 the items again; see [Reusing a gate record](#reusing-a-gate-record).
 
-- **People.** Name everyone whose data is involved. Treat anyone who may be living as
-  living. A minor's data needs a parent's or guardian's permission.
+- **People.** Identify each person using the user's own names or labels when appropriate. Ask
+  only if it is unclear who is meant. Treat anyone who may be living as living. A minor's data
+  needs a parent's or guardian's permission.
 - **Data.** Name the exact fields, files, segments, photos or records. Say explicitly when
   they show health status, a tentative relationship, unexpected parentage or another
   sensitive finding.
@@ -165,8 +178,10 @@ the items again; see [Reusing a gate record](#reusing-a-gate-record).
 - **Retention.** Keep exported match lists, segment files and record copies on the user's
   own device, not in shared folders or other services. Delete them when the research
   question is answered, unless the tester (for records, the user) asks to keep them.
-- **Jurisdiction.** Ask where the user, the tester and each named person live, and which
-  rules apply there. Data-protection law can apply: genetic data is "sensitive" data under
+- **Jurisdiction.** Use the jurisdictions already known for the user, the tester and each person
+  involved. Ask only for missing location details needed to identify which rules apply. Clarify
+  the applicable rules with the user if needed. Data-protection law can apply: genetic data is
+  "sensitive" data under
   the EU GDPR ([European Commission](https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en))
   and [UK GDPR Article 9](https://www.legislation.gov.uk/eur/2016/679/article/9); both laws
   exclude purely personal or household activity, which sharing or publishing can leave (see
@@ -259,11 +274,14 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/genealogy-standards-audit.md` — Audit a report, proof or documented tree against professional standards by tracing each claim to examined sources and reasoning.
 - `recipes/research-documentation.md` — Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume.
 - `recipes/source-citation.md` — Write citations that let a reader retrieve the source and see which evidence each citation supports.
+- `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
+- `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
 
 ### AI and long projects
 
 - `recipes/agent-research-project.md` — Keep a months-long AI-agent genealogy project honest: evidence rules, Markdown notes, status words, corrections and safe tree writes.
 - `recipes/ai-for-documentary-records.md` — Use AI safely on records: handwriting transcription and translation, OCR full-text search, AI-indexed records, record hints and photo restoration.
+- `recipes/printed-register-ocr-structuring.md` — Reassemble wrapped OCR lines from printed lists, split each entry into fields, and check disputed rows against their source images.
 
 ### Search coverage and name searches
 
@@ -272,6 +290,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/local-repository-uncatalogued-holdings.md` — Ask a local library, society or archive about its uncatalogued holdings after its catalogue returns nothing.
 - `recipes/maiden-name-recovery.md` — Find a woman's birth surname when records give her husband's, through marriage, children's, census, newspaper, probate and U.S. Social Security records and Italian, Chinese and Japanese naming customs.
 - `recipes/surname-distribution-locality-leads.md` — Rank localities to search from dated surname-distribution sources for an uncommon surname.
+- `recipes/historical-given-name-statistics.md` — Compare given-name frequency across years and places while accounting for publication cutoffs, spelling and the population counted.
 
 ### Trees, relationships and research planning
 
@@ -279,6 +298,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/descendancy-gap-worklist.md` — Turn "research the descendants" into a ranked list of gaps tied to the records each lifespan crosses.
 - `recipes/gedcom-research-export.md` — Export research findings to a GEDCOM file, or bring a supplied one into research, without changing what they prove.
 - `recipes/genealogical-numbering-systems.md` — Decode Ahnentafel, Henry, Register and NGSQ numbers when extracting people and relationships from a pedigree chart, descendancy list or compiled genealogy.
+- `recipes/icapgen-four-generation-project-screening.md` — Screen candidate pedigrees for ICAPGen’s regional, date and linkage requirements before choosing a line for original research.
+- `recipes/pedigree-graph-generation-layout.md` — Build a pedigree graph from parent–child pairs, audit conflicting generation ranks and reduce line crossings without changing the links.
 
 ## Recipes: DNA
 
@@ -289,6 +310,11 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/ydna-mtdna-interpretation.md` — Read a haplogroup, Y-STR or mtDNA match for what it can and cannot show about a relationship in genealogical time.
 - `recipes/xdna-phasing-judgment.md` — Judge X-DNA matches and visual or parental phasing: what a segment, X match or phased map can confirm or rule out.
 - `recipes/dna-comparison-controls.md` — Reconcile conflicting DNA results across testing companies and tools with exact tests, controls and marker coverage.
+- `recipes/ancient-burial-kinship-evidence.md` — Read study methods, burial placement and genetic relationships together when evaluating a pedigree reconstructed from ancient human remains.
+- `recipes/autosomal-brick-wall-kit-selection.md` — Choose which existing relatives' autosomal results to work from and shortlist documented matches when an ancestral line stops.
+- `recipes/dna-cluster-surname-candidate-testing.md` — Use saved match-tree surname occurrences and shared-match clusters to compare candidate ancestral couples and identify alternative paths that explain the matches.
+- `recipes/historical-hair-specimen-attribution.md` — Assess whether DNA from a historical hair specimen belongs to the attributed person using custody histories, reported genetic agreement and collateral comparisons.
+- `recipes/ped-sim-autosomal-sharing-validation.md` — Check simulated autosomal sharing against the selected genetic map, theoretical expectations and observed data before using it in relationship estimates.
 
 ### DNA testing sites and tools
 
@@ -300,7 +326,18 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/dnapainter-practical-dna-workflows.md` — Use DNA Painter to map segments, combine phased maps, estimate missing intervals, plan tests and check shared-cM ranges.
 - `recipes/myheritage-kit-processing-and-downloads.md` — Identify how MyHeritage processed a kit, distinguish its raw autosomal file from CRAM, and check options for a legacy result.
 - `recipes/banyandna-complex-pedigree-analysis.md` — Test a pedigree with more than one relationship path using BanyanDNA validation and alternative placements with documented autosomal comparisons.
-- `recipes/wikitree-dna-tester-links.md` — Register a DNA test on the actual tester's WikiTree profile and verify its FamilyTreeDNA or GEDmatch link destination.
+- `recipes/wikitree-dna-tester-links.md` — Register a DNA test on the actual tester's WikiTree profile and verify links to FamilyTreeDNA, GEDmatch or mitoYDNA.
+- `recipes/borland-genetics-ancestor-reconstruction.md` — Build and validate a reconstructed autosomal kit from a tested parent, their children and mapped segments assigned to the deceased ancestor’s two parental sides.
+- `recipes/dnagedcom-local-gather-workflow.md` — Stage match and shared-match gathers, check provider coverage and keep a recoverable local database for each authorized kit.
+- `recipes/ftdna-collection-kit-return.md` — Check a stored FamilyTreeDNA kit’s condition, consent forms and identifiers before returning the tester’s sample to the lab.
+- `recipes/genetic-affairs-autokinship-and-autolineage.md` — Open a FamilyTreeDNA AutoKinship report, rebuild its shared-match cluster in AutoLineage and test the proposed placements against documented relationships.
+- `recipes/genetic-affairs-autotree-report-reading.md` — Use AutoTree cluster icons and reconstructed trees to select ancestor hypotheses and trace them back to the DNA matches’ attached trees.
+- `recipes/gephi-dna-shared-match-graphs.md` — Use Gephi to test whether shared-match clusters persist when you change the included DNA matches, filters or community detection settings.
+- `recipes/hapi-dna-parent-side-detection.md` — Use autosomal segments from a known half-sibling or grandparent pair to evaluate the parent through whom they are related.
+- `recipes/living-dna-match-investigation.md` — Use Living DNA shared matches and autosomal segment tables to investigate a match, and stage any outreach through the privacy gate.
+- `recipes/mitoydna-legacy-kit-comparison.md` — Use a saved lineage test to recreate a mitoYDNA kit and compare the markers shared with a named reference kit.
+- `recipes/vcf-king-close-kinship.md` — Use local VCF, PLINK and KING files to screen pairs of human samples for close kinship and retain alternative pedigree relationships.
+- `recipes/wikitree-dna-relationship-review.md` — Use WikiTree’s Ancestor Confirmation Aid, alternative relationship paths and status indicators to review evidence for a specific parent-child link.
 
 ### Ethnicity, admixture and match outreach
 
@@ -317,12 +354,15 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/ancestry-accepted-hint-cleanup.md` — Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person.
 - `recipes/ancestry-pro-tools-tree-worklists.md` — Build place or tag worklists, audit Tree Checker flags, and review the scope of Ancestry Pro Tools maps and charts.
 - `recipes/ancestry-tree-navigation-and-scope.md` — Choose a pedigree, family or list view and inspect relationship visibility before interpreting missing people in an Ancestry tree.
+- `recipes/ancestry-duplicate-profile-reconciliation.md` — Confirm that two Ancestry profiles represent the same person, then reconcile their relationships and cited alternate facts through the web merge.
 
 ### FamilySearch
 
 - `recipes/familysearch-practical-record-workflows.md` — Recover FamilySearch catalog, image-only and full-text records, cite the exact view, and repair Source Linker and Family Tree errors.
 - `recipes/familysearch-research-wiki-locality-routing.md` — Use FamilySearch Research Wiki jurisdiction and record-type pages to locate online and offline holdings before running a name search.
 - `recipes/rootstech-on-demand-session-recovery.md` — Find a relevant RootsTech session across location, language and speaker filters and check for a recording or downloadable handout.
+- `recipes/familysearch-user-tree-research-staging.md` — Create a scoped FamilySearch User Tree, review who can see living profiles, and test record hints before connecting duplicate or directory-derived profiles.
+- `recipes/relatives-at-rootstech-match-scope.md` — Check the Relatives at RootsTech event, opt-in and FamilySearch tree scope before interpreting the displayed cousin list.
 
 ### MyHeritage
 
@@ -336,6 +376,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/myheritage-photo-tag-review-and-retrieval.md` — Find tagged MyHeritage photos, verify the identities and add supported tags by hand.
 - `recipes/myheritage-profile-hint-extraction.md` — Review the evidence behind a MyHeritage Hint, compare conflicting values and save only the supported facts or relationships.
 - `recipes/myheritage-tree-event-and-place-audit.md` — Use MyHeritage profiles, consistency flags, timelines and PedigreeMap to turn date and location anomalies into an evidence worklist.
+- `recipes/myheritage-person-discovery-audit.md` — Review the Smart Match and full roster behind a MyHeritage Person Discovery before adding the entire branch or choosing individual profiles.
+- `recipes/myheritage-site-member-profile-association.md` — Fix a missing or incorrect MyHeritage relationship display by matching a family-site member to their existing profile.
+- `recipes/myheritage-tree-view-scope.md` — Check collapsed branches, omitted relatives and hidden photos across the four MyHeritage tree views before recording a gap.
+- `recipes/myheritage-wiki-research-guide-routing.md` — Browse MyHeritage Wiki locality and record-type guides and distinguish localized articles from automatic translations.
 
 ### WikiTree and Geni
 
@@ -349,6 +393,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-profile-revision-audit.md` — Use WikiTree profile history to date a profile’s creation and distinguish imported text from later source-backed edits.
 - `recipes/wikitree-record-annotation-audit.md` — Follow existing WikiTree-linked image frames to verify an entry and assess a suggested citation.
 - `recipes/wikitree-suggestions-profile-audit.md` — Compare WikiTree+ suggestions within their report scope, verify the competing evidence and diagnose a stale or merged memorial link.
+- `recipes/wikitree-living-notables-profile-access.md` — Read a visible Living Notable biography and tree, interpret omissions, and check eligibility for access to private profile fields.
 
 ### Other websites and tree software
 
@@ -357,6 +402,31 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 - `recipes/rootsmagic-tree-reconciliation-workflow.md` — Reconcile selected facts and sources between RootsMagic, Ancestry TreeShare and FamilySearch.
 - `recipes/rootsweb-broken-link-recovery.md` — Recover a vanished RootsWeb publication, society page or tree lead through archived URLs and successor hosts.
+- `recipes/agelong-tree-filtered-branch-save.md` — Build the desired branch in Древо Жизни and verify the filtered people and attached objects before saving a separate local data file.
+- `recipes/americanancestors-collection-routing.md` — Choose among American Ancestors databases, digitized manuscripts, and member access to NewspaperArchive.
+- `recipes/arkivdigital-archive-and-index-search.md` — Switch between ArkivDigital’s person indexes and archive volumes, check the selected coverage and identify undigitized Swedish court books.
+- `recipes/behold-place-details-event-audit.md` — Use Behold’s place index to find dated GEDCOM events and check a family record when an expected event is missing.
+- `recipes/compgen-genealogienetz-source-search.md` — Choose a CompGen project or cross-project search, then trace each hit to its source set and bound what a miss covers.
+- `recipes/domus-house-history-recovery.md` — Use Domus to identify a historical building and follow its linked records, dated footprints and images when reconstructing a house history.
+- `recipes/facebook-memorial-profile-evidence.md` — Interpret Facebook’s Remembering label and trace accessible timeline posts and tributes to their authors and sources.
+- `recipes/familio-locality-research.md` — Use a Familio settlement page to find historical record leads and submit evidence for a missing mapped locality.
+- `recipes/familio-wartime-participant-map.md` — Find a Familio wartime participant by locality, interpret the map pin, and prepare a documented profile for inclusion.
+- `recipes/family-history-guide-resource-routing.md` — Use The Family History Guide to find county, colonial immigration, military and international resources, then follow the relevant collection link.
+- `recipes/findmypast-member-tree-search.md` — Use Findmypast Tree Search to compare deceased relatives across public trees and contact a tree owner through the displayed result.
+- `recipes/findmypast-us-catholic-baptism-search.md` — Choose the Catholic Heritage Archive’s local baptism collection and interpret a search miss against diocesan dates and register coverage.
+- `recipes/gedbas-genonline-source-recovery.md` — Identify a GenOnline-derived GEDBAS entry, follow its source to the webtrees profile, and interpret gaps in the public views.
+- `recipes/geneanet-ancestry-and-descendancy-charts.md` — Choose the starting person and generations for a Geneanet ancestry or descendancy table and save the ancestry PDF.
+- `recipes/geneanet-geographic-search.md` — Choose Geneanet’s geographic filters for a French ancestor and interpret what area an empty search covers.
+- `recipes/geneanet-historical-occupation-research.md` — Use Geneanet’s occupation glossary, variants, period charts and search fields to interpret an occupation and pursue local record leads.
+- `recipes/geneanet-lifespan-and-living-status-audit.md` — Use Geneanet’s two longevity lists to find date and living-status anomalies and test each profile against its underlying evidence.
+- `recipes/geneanet-posthumous-tree-visibility.md` — Interpret missing contemporary profiles in a retained Geneanet tree and locate the owner’s preservation settings.
+- `recipes/geneanet-research-follow-up.md` — Use Geneanet’s research follow-up to find incomplete ancestor events and correct the tree where you maintain it.
+- `recipes/gensmarts-research-suggestion-triage.md` — Read a local tree in GenSmarts and route its suggested records to a live database or a repository finding aid.
+- `recipes/gramps-web-family-archive.md` — Build linked people, events and media in Gramps Web, then attach image regions and control what the built-in blog reveals.
+- `recipes/human-lineage-profile-and-relationship-search.md` — Use Human Lineage to find historical profiles, identify the recorded relationship path and carry public source identifiers back to their origins.
+- `recipes/notable-people-map-and-dataset-lookup.md` — Use a notable-person map to find a locality lead, then check the multilingual dataset and the sources behind an individual identification.
+- `recipes/treealive-migration-and-place-audit.md` — Check TreeAlive’s place assignments, then use its film, period maps and historic crossings to frame research on migration and possible encounters.
+- `recipes/webtrees-shared-note-tagging.md` — Mark selected webtrees records with a structured shared note and verify membership in the tree or compatible extensions.
 
 ## Recipes: Central and Eastern Europe
 
@@ -367,6 +437,20 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/historic-hungary-record-routing.md` — Route a record from the pre-1920 Kingdom of Hungary by county, successor state and record type.
 - `recipes/austrian-confessional-register-routing.md` — Route an Austrian or Czech-lands birth, marriage or death to the confessional or civil register that legally recorded it.
 
+### Habsburg lands and successor states
+
+- `recipes/austro-hungarian-wounded-list-recovery.md` — Search the Austro-Hungarian wounded and casualty lists separately, and trace the result to the issue and the reported hospital or military unit.
+- `recipes/czolowski-manuscript-collection-recovery.md` — Search the Warsaw, Wrocław and Lviv finding aids for Czołowski manuscripts and identify the provenance of each copy or extract.
+- `recipes/galician-civil-official-personnel-recovery.md` — Route a Galician civil official by employer and service period to the Austrian State Archives’ personnel evidence and follow any later appointment separately.
+- `recipes/galician-permanent-cadastre-parcel-recovery.md` — Use the cadastral municipality, owner list and parcel protocols to locate a Galician house or landholding on the permanent cadastre.
+- `recipes/hungarian-citizenship-transmission-evidence.md` — Check a Hungarian citizenship claim through each birth, marriage and departure using historical status evidence and the applicable verification requirements.
+- `recipes/lemko-parish-and-resettlement-record-recovery.md` — Use the Lemko Apostolic Administration’s parish files and the documented resettlement destination to follow a household across displacement.
+- `recipes/luxembourg-banat-settler-records.md` — Follow a Luxembourg-area settler through the Vienna transit lists and the Danube Swabian compilation to an origin and settlement locality.
+- `recipes/silesian-karolinian-cadastre-recovery.md` — Find a Silesian locality in the Karolinian Cadastre and trace each taxable holding to the correct archival volume and page.
+- `recipes/slovenian-genealogical-index-recovery.md` — Use the Slovenian Genealogical Index to identify a contributing tree and follow its archive clues to a Matricula register.
+- `recipes/tyrolean-noble-pedigree-and-armorial-recovery.md` — Find a Tyrolean noble branch in Mayrhofen’s pedigrees and distinguish Staffler’s copy, the original and separate armorials.
+- `recipes/vorarlberg-igal-record-routing.md` — Choose IGAL’s member collections or public journals for a Vorarlberg family clue, then verify the event in the corresponding historical register.
+
 ### Poland
 
 - `recipes/polish-parish-and-civil-register-routing.md` — Identify the relevant Polish registration district by date and confession, then locate the parish, civil or archival copy.
@@ -375,6 +459,17 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/cmolas-estate-inventory-recovery.md` — Find the Cmolas estate inventory and compare its numbered entries, kinship terms and child counts with dated parish records.
 - `recipes/polish-district-commission-questionnaires.md` — Find postwar Polish district-commission questionnaires by locality and distinguish reported arrests, forced labour, returns and later fate.
 - `recipes/radom-peasant-land-record-recovery.md` — Find peasant land records for Russian-partition Radom Governorate by village division, office and file type.
+- `recipes/bialystok-1910-railway-police-households.md` — Use the police enumeration along the railway near Białystok to recover household members and separate the original listing from later changes.
+- `recipes/brzesc-interwar-police-report-recovery.md` — Use the Brześć provincial police command’s files to locate a reported incident by its historical district and date.
+- `recipes/klepacze-land-consolidation-records.md` — Find a historical Klepacze landholder or field name in the consolidation papers and distinguish proposed allotments from decisions after appeal.
+- `recipes/krakow-house-number-and-mortgage-recovery.md` — Match changes in Kraków house and mortgage numbers, then carry the property reference into the supporting title papers.
+- `recipes/ochotnica-settlement-and-holding-record-recovery.md` — Use the dated charter and Czorsztyn assessments to identify Ochotnica holdings and distinguish settlement terminology from proof of family origin.
+- `recipes/olpiny-village-court-record-recovery.md` — Use the Ołpiny court book, loose cases and estate correspondence to trace a holding or identify the people behind a dispute.
+- `recipes/polish-citizenship-transmission-evidence.md` — Trace Polish citizenship along the direct line and date foreign naturalization, military service and other events that may affect transmission.
+- `recipes/polish-repatriation-origin-document-chain.md` — Choose the generations and official records that can document Polish origin for a repatriation application and identify the applicable consular procedure.
+- `recipes/polish-wwii-army-ussr-record-recovery.md` — Distinguish the Anders and Berling formations and route a Polish wartime service lead to the relevant military, unit or refugee records.
+- `recipes/wieliczka-census-family-reconstruction.md` — Use the 1788 Wieliczka parish census to separate co-resident families and test competing baptism, marriage and burial links.
+- `recipes/zamoyski-estate-german-colonist-records.md` — Use the 1785 colonist inventory, estate contracts and parish records to connect a Zamoyski estate holding to a German colonist family.
 
 ### Czech lands
 
@@ -383,6 +478,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/czech-newspaper-criminal-case-recovery.md` — Recover Czech press coverage of an incident, trial, verdict and prison transfer, then carry the reported dates and court into the archival search.
 - `recipes/czech-parish-death-entry-reading.md` — Separate death, discovery, burial, rites and informants in Czech parish entries and follow a reported cause to its supporting record.
 - `recipes/south-bohemian-farm-name-recovery.md` — Resolve a South Bohemian farm-name change by linking land transfers, estate population lists and parish entries.
+- `recipes/czech-parish-baptism-entry-reading.md` — Read birth and baptism dates, nested parent and grandparent clauses and sponsor roles in historical Czech parish registers.
+- `recipes/czech-parish-byname-recovery.md` — Use linked bynames, household roles and successive parish entries to distinguish personal bynames from inherited surnames.
+- `recipes/czech-protestant-funeral-notices.md` — Use a funeral letter in Evanjelický církevník to recover surviving family members and distinguish affiliation from attendance.
+- `recipes/moravian-land-survey-holding-recovery.md` — Find a Moravian holding in the Lánové rejstříky and trace its occupiers into rectification files and the Theresian cadastre.
 
 ### Romania
 
@@ -398,6 +497,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/estonian-byname-and-surname-recovery.md` — Use Estonian revision lists, farm moves and surname assignments to distinguish a place-bound byname from a name a family carried.
 - `recipes/estonian-surname-and-household-recovery.md` — Connect an Estonian surname to its assignment record and trace the earlier household through manor revisions, parish books and farm bynames.
 - `recipes/riga-swedish-finnish-parish-recovery.md` — Route a Swedish–Finnish parish event or clergy appointment in Riga through the St James’s register gaps, language changes and career sources.
+- `recipes/estonian-manor-land-and-farm-records.md` — Identify an Estonian holding through manor records, land registers or agricultural census sheets and distinguish the parcel, farm and occupants.
+- `recipes/estonian-municipal-and-civil-status-records.md` — Choose the Estonian archive search and the appropriate parish, municipal or civil-status register for a household and date.
+- `recipes/reval-post-zeitung-issue-recovery.md` — Find surviving issues of the Swedish-era Tallinn newspaper and use parallel Riga editions to trace the wording and provenance of a report.
 
 ### Muscovy, Russian Empire and Soviet Union
 
@@ -419,6 +521,40 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/russian-volost-town-administration-records.md` — Find household-level lists in volost, village-society and town-administration fonds when metrical books or revision lists stop.
 - `recipes/school-university-record-recovery.md` — Find a pupil or student through school, educational-district, duplicate-copy, yearbook and later personal-file records.
 - `recipes/soviet-personal-file-recovery.md` — Rebuild a Soviet-era life from institutional personal files when ZAGS or metrical records are lost.
+- `recipes/altai-archive-digital-reading-room.md` — Find a digitized register in the Altai archive’s fonds catalogue and prepare the files before activating timed viewing.
+- `recipes/bookplaces-russian-locality-context.md` — Find literary and ethnographic descriptions of a Russian locality, then recover the passage and test its place, period and evidentiary scope.
+- `recipes/imperial-siberian-exile-list-recovery.md` — Find a Siberian exile’s imperial case list and distinguish sentence, notification, assignment and family travel.
+- `recipes/kostroma-settlement-trades.md` — Use the 1907 Kostroma settlement list and its derived trade map to identify a village’s recorded trades and test a seasonal work lead.
+- `recipes/leningrad-defence-medal-record-recovery.md` — Use the Defence of Leningrad medal database to identify a civilian recipient, recover the award papers and establish what participation they document.
+- `recipes/leningrad-siege-residence-and-evacuation.md` — Use the Leningrad Book of Memory, historical house registers and evacuation cards to trace residence, departure and possible return.
+- `recipes/moscow-central-state-archive-reading-room.md` — Check the Central State Archive of Moscow’s electronic reading room for cases missing from the public genealogy portal.
+- `recipes/moscow-okhrana-surveillance-diary-recovery.md` — Find Moscow Okhrana surveillance diaries, identify a recorded alias through dated observations and corroborate an event in independent records.
+- `recipes/nizhny-novgorod-archive-inventory-search.md` — Search volunteer-transcribed Nizhny Novgorod inventories for files and bound an empty search by the fonds and inventories entered.
+- `recipes/nizhny-novgorod-rural-trades-and-seasonal-work.md` — Use Nizhny Novgorod zemstvo trade surveys to interpret household occupations and choose places to test a seasonal migration lead.
+- `recipes/novgorod-gpu-operational-report-recovery.md` — Find Novgorod provincial GPU incident reports through the party archive and read their dates, places, named roles and investigation status.
+- `recipes/rsfsr-prisoner-return-questionnaire-recovery.md` — Find a Russian prisoner’s postwar return questionnaire by fond and surname, then distinguish a proposed return from a recorded arrival.
+- `recipes/russian-diaspora-obituary-index.md` — Search the Russian State Library’s diaspora obituary index by Russian name elements and follow each hit to its cited publication.
+- `recipes/russian-empire-first-world-war-refugee-lists.md` — Find displaced households in local registers and Central Reference Bureau lists, then distinguish a reported address from a relative’s search request.
+- `recipes/russian-empire-passport-and-exit-records.md` — Distinguish domestic travel, temporary foreign travel and assisted emigration, then trace the authorization to its office and surviving file.
+- `recipes/russian-empire-subjecthood-petitions.md` — Find an imperial Russian subjecthood petition in provincial and central files, recover the applicant’s family claims and verify the outcome separately.
+- `recipes/russian-historical-newspaper-issue-recovery.md` — Find a Russian Imperial or Soviet newspaper issue by title, issuing place and year across periodical guides, digitized runs and library holdings.
+- `recipes/russian-imperial-enlisted-service-record-recovery.md` — Trace a Russian Imperial soldier from the district intake roll to the unit’s service list and any later Gendarme Corps records.
+- `recipes/russian-imperial-uezd-court-land-files.md` — Find the county court’s property papers and distinguish the purchase deed, entry into possession and evidence of the parcel’s boundaries.
+- `recipes/russian-zags-death-record-recovery.md` — Use a Russian death certificate to recover a birth lead, or a Form 12 extract for additional information recorded in the death act.
+- `recipes/russian-zags-restored-birth-records.md` — Read the markings on a Russian birth certificate, test the birth facts against earlier evidence, and identify the basis required to restore an entry.
+- `recipes/russo-japanese-war-participant-record-recovery.md` — Find a Russian-side participant in the Russo-Japanese War through casualty notices, St George award records, and the records of the identified unit.
+- `recipes/ryazan-state-archive-reading-room.md` — Check whether a Ryazan archive file is available as paper or an on-site digital copy, then use the announced booking window.
+- `recipes/soviet-1926-population-census-recovery.md` — Choose the 1926 Soviet census form for a named person, rural household or urban family, then check whether the form survives.
+- `recipes/soviet-bezbozhnik-press-evidence.md` — Trace a Soviet clergy or village lead through the illustrated Bezbozhnik and distinguish dated local reporting from propaganda and fiction.
+- `recipes/soviet-civilian-forced-labor-record-recovery.md` — Find Soviet civilian forced-labor lists by place of removal, then trace the person through workplace, residence and postwar records.
+- `recipes/soviet-housing-allocation-evidence.md` — Trace a household through an RSFSR allocation order, tenancy and later privatization while distinguishing authorization, actual residence and ownership.
+- `recipes/soviet-wartime-military-family-benefits.md` — Identify the benefit recorded for a Soviet military family, find the supporting household papers and apply the rules at the award date.
+- `recipes/soviet-wartime-mobilization-deferment-records.md` — Use a wartime employer, residence and commissariat to trace a Soviet deferment and distinguish it from civilian labor mobilization.
+- `recipes/sunzha-cossack-household-list-recovery.md` — Find a Sunzha Line Cossack household list and use it to reconstruct kinship, property and service status on the list date.
+- `recipes/tula-1812-militia-roll-recovery.md` — Trace a reported Tula militia recruit from the historical district to the published rolls and distinguish a later non-return note from the original enrolment.
+- `recipes/tula-diocesan-marriage-permission-recovery.md` — Find a marriage-permission petition in the Tula consistory papers and use its attachments, ruling and parish entry to reconstruct the case.
+- `recipes/tula-scribal-and-census-book-recovery.md` — Use the 1884 Tula source edition to find dated household entries and test a link across scribal and census books.
+- `recipes/zvenigorod-podolsk-archival-guide-recovery.md` — Use the Zvenigorod and Podolsk finding aids to turn a historical settlement into candidate parish books and revision-list file references.
 
 ### Ukraine
 
@@ -426,6 +562,11 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/jewish-archival-list-triage.md` — Select Ukrainian archival cases that hold named Jewish lists, separating title, place and document evidence.
 - `recipes/nizhyn-greek-magistrate-records.md` — Find Nizhyn Greek community, passport, court and relief records in Fond 101 and replace missing files with the magistrate’s registers and decisions.
 - `recipes/north-azov-holodomor-household-evidence.md` — Find North Azov Greek village testimony and test reported deaths, confiscation and blacklisting against the surviving records.
+- `recipes/chernihiv-early-civil-divorce-registers.md` — Find a Chernihiv-area civil divorce entry from the 1920s and separate the registration, original marriage, court ruling and children’s arrangements.
+- `recipes/chernihiv-orthodox-consistory-divorce.md` — Use the parish annotation, consistory petition and decree to establish when a Chernihiv Orthodox marriage was dissolved and whether remarriage carried conditions.
+- `recipes/early-ukrainian-newspaper-title-discovery.md` — Use publication language, city and run dates to identify early Ukrainian newspaper titles and determine which issues a collection holds.
+- `recipes/nizhyn-greek-community-travel-accounts.md` — Use travel accounts to find leads on Nizhyn Greek merchants, schools and churches, then check residence and brotherhood membership in other records.
+- `recipes/ukrainian-metrical-book-portal-routing.md` — Route a historical register in present-day Ukraine from locality and confession to the correct archive inventory, regional portal or image collection.
 
 ### Jewish records
 
@@ -440,6 +581,16 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/lithuanian-jewish-household-registers.md` — Use LitvakSIG and MyHeritage household registers to trace dated residence and distinguish missing records from unindexed coverage.
 - `recipes/rabbinic-literature-person-search.md` — Find and interpret passages about a Jewish ancestor, rabbinic office or claimed lineage in rabbinic and Hasidic books.
 - `recipes/vienna-jewish-emigration-questionnaires.md` — Find a Vienna Jewish emigration questionnaire, recover dependents and overseas contacts, and test the household’s intended destination against evidence of departure.
+- `recipes/ancien-regime-french-sephardic-records.md` — Follow a Bordeaux or Saint-Esprit family across Catholic and Portuguese Jewish records and test cross-border links in Amsterdam.
+- `recipes/cyprus-detention-record-recovery.md` — Follow a refugee's Cyprus detention through aid, camp, rabbinical and release records while keeping the voyage and later admission separate.
+- `recipes/german-jewish-surname-adoption-records.md` — Link a Jewish household’s earlier name to an adopted or retained surname through the declaration, census or list for its historical jurisdiction.
+- `recipes/israel-aliyah-soviet-document-chain.md` — Use the applicable Nativ checklist and former Soviet records to document parentage, name changes and the claimed ancestry for an Aliyah packet.
+- `recipes/jewish-displaced-persons-camp-record-recovery.md` — Use a parent’s Arolsen registration to identify a Jewish displaced persons camp and locate civil records, camp committee files or relief records.
+- `recipes/jewish-landsmanshaft-record-recovery.md` — Use landsmanshaft constitutions, membership records, minutes and souvenir journals to document a person’s role in a Jewish immigrant hometown society.
+- `recipes/jewish-wimpel-inscription-and-provenance.md` — Extract names and dates from a Jewish Torah binder and trace a missing binder through synagogue and museum collections.
+- `recipes/obergrombach-jewish-burial-society-records.md` — Find Obergrombach burial society payments and grave records, and test a link to a household in the cemetery’s district.
+- `recipes/synagogue-yahrzeit-plaque-evidence.md` — Find a synagogue memorial plaque and distinguish the inscribed death date from the annual observance and the board’s lighting schedule.
+- `recipes/westphalia-lippe-jewish-dissenter-registers.md` — Find a historical birth, marriage or death in JuWeL and recover its separately filed register in the North Rhine-Westphalia archive.
 
 ## Recipes: Western Europe
 
@@ -454,6 +605,56 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
+- `recipes/berleburg-marriage-contract-recovery.md` — Find a Berleburg Weinkaufsbrief through the groom’s register and use the written terms to establish obligations affecting either family.
+- `recipes/berlin-postwar-family-document-recovery.md` — Look for contributed first-hand documents from postwar Berlin and use the collection’s separate review and publication steps when contributing a record.
+- `recipes/bochum-mining-workforce-record-recovery.md` — Match a historical mining employer to workforce lists or personnel cards at montan.dok, then bound any miss to the surviving records.
+- `recipes/bremen-postwar-emigrant-card-recovery.md` — Choose the Bremen postwar emigrant card series by date and program, then confirm the recorded departure against transport evidence.
+- `recipes/bremen-testament-book-recovery.md` — Find a historical Bremen will through the Die MAUS testator index or the Arcinsys volumes and bound a miss to what was checked.
+- `recipes/cologne-civil-death-record-recovery.md` — Choose the Cologne death certificate or name-register index, bound its transcription coverage, and carry the result to the corresponding civil register image.
+- `recipes/cologne-historical-church-and-street-recovery.md` — Resolve an old Cologne church, street or house number and carry the historical parish into the register search.
+- `recipes/darmstadt-municipal-record-recovery.md` — Find Darmstadt council minutes, administrative reports and subject files in the city archive, and distinguish accessible scans from federal preservation copies.
+- `recipes/depeve-person-search-and-identity-review.md` — Search historical German civil-register mentions in depeve and check whether linked profiles or duplicate suggestions represent the same person.
+- `recipes/dortmund-urkataster-parcel-recovery.md` — Identify a Dortmund house or parcel in the original cadastre, recover its underlying record and follow changes beyond the map’s survey date.
+- `recipes/east-prussian-beekeeping-dues.md` — Use an East Prussian beekeeping occupation or levy clue to find the relevant office files and distinguish the payer from the beekeeper.
+- `recipes/elberfeld-family-cards-and-property-transfers.md` — Trace early Elberfeld families through Kießling’s family cards and the Hofgericht property-transfer register, including years before the church books.
+- `recipes/frankenthal-french-period-record-recovery.md` — Find transferred tax rolls and civil-register notices for the canton of Frankenthal by the French-period mairie and record type.
+- `recipes/german-adoption-birth-register-access.md` — Route a German adoptee to the certified birth-register printout or, after a confidential birth, to the separately held record of origins.
+- `recipes/german-allgemeiner-polizei-anzeiger-recovery.md` — Use the CompGen transcription and Bavarian State Library issue scans to recover and read a nineteenth-century German police notice.
+- `recipes/german-citizenship-restitution-evidence.md` — Distinguish Nazi-era deprivation from other persecution-related loss or denial, then document the ancestor’s status and the descent chain.
+- `recipes/german-commercial-and-association-registers.md` — Choose the German register and printout that cover a company or association on the date under study.
+- `recipes/german-empire-millionaire-yearbook-recovery.md` — Find a named historical millionaire in Rudolf Martin’s yearbooks and test what the wealth, occupation or Cologne family map adds.
+- `recipes/german-farm-status-designations.md` — Use local record context to distinguish a farmholding designation from a military occupation and trace retirement terms to a possible farm transfer.
+- `recipes/german-local-persecution-memorials.md` — Use local memorial biographies, plaques and Gedenkbuch entries to recover historical addresses and persecution records in Munich or the Saarland.
+- `recipes/german-nazi-forced-labour-site-recovery.md` — Use German camp and memorial maps to distinguish a forced labourer’s accommodation, worksite and later commemoration before searching the records.
+- `recipes/german-ortsfamilienbuch-coverage-audit.md` — Check which parish registers a German local family book extracts and reconcile its event counts with the underlying entries.
+- `recipes/german-postwar-family-tracing-records.md` — Follow a wartime separation through Red Cross and church tracing cards or postwar notices, using the last known place, event and family details.
+- `recipes/german-printed-marriage-register-indexes.md` — Use Dornack’s Generalregister and published Trauregister volumes to locate a historical German marriage through their locality, period and index coverage.
+- `recipes/german-reich-consular-register-recovery.md` — Find a consular registration or passport entry in the German Political Archive by overseas post, register type and year.
+- `recipes/german-teacher-calendar-recovery.md` — Choose between Kunze and Mushacke to recover a German teacher’s post and follow the printed entry to personnel records.
+- `recipes/german-world-war-family-death-notifications.md` — Reconstruct how a German family learned of a World War death and compare the reported circumstances with independent evidence.
+- `recipes/gnd-person-place-authority-research.md` — Use DNB and GND Explorer to resolve a historical namesake and follow documented person, place and occupation links.
+- `recipes/gov-church-and-parish-verification.md` — Resolve a Saxon place’s historical parish before choosing registers by checking GOV’s building, affiliation and source dates against church references.
+- `recipes/griesbach-schuldbrief-recovery.md` — Find a Griesbach loan in the court books and distinguish borrowers, guarantors and the children whose inheritance funded a loan.
+- `recipes/hamm-charter-and-protection-record-recovery.md` — Use HammWiki’s charter abstracts and Jewish community references to find the surviving witness to a Hamm will, transfer or protection grant.
+- `recipes/herford-kerkerbuecher-recovery.md` — Find a Herford prisoner in surviving detention books and distinguish the indexed entry from its scan and companion food or transport lists.
+- `recipes/karow-manorial-land-register-recovery.md` — Use the Karow Hausbuch to recover a holding, its recorded possessors and obligations before parish-register coverage.
+- `recipes/krupp-workforce-card-recovery.md` — Search CompGen’s Krupp index, then use the Werkstammrolle at Historisches Archiv Krupp to check identity and employment dates.
+- `recipes/landesarchiv-nrw-digitized-and-reading-room-access.md` — Take a Landesarchiv NRW reference to a downloadable digital unit or route a reading-room order, reproduction or special-access application through VERA.
+- `recipes/leipzig-family-and-testament-card-recovery.md` — Use the Leipzig family and district-office testament card indexes and follow each hit to its own record series.
+- `recipes/mainz-birth-and-apprenticeship-letters.md` — Use a Mainz birth or apprenticeship letter to recover reported origins, training and the purpose for which the letter was issued.
+- `recipes/nazi-era-imposed-given-name-annotations.md` — Interpret a Nazi-era imposed given name, recover the supporting notification and date its cancellation in the German civil register.
+- `recipes/north-rhine-westphalia-denazification-file-recovery.md` — Find the responsible denazification committee and distinguish searchable descriptions, online scans and analog files in North Rhine-Westphalia.
+- `recipes/oberdeutsche-personendatenbank-recovery.md` — Find a southern German biographical entry in Rupp’s database and trace its abbreviated references to the material behind it.
+- `recipes/paderborn-digital-reading-room.md` — Choose the historical municipality and the Paderborn series for civic papers, council decisions and local or school chronicles.
+- `recipes/passau-pilgrimage-miracle-book-recovery.md` — Find a Passau diocese miracle book by shrine and date, then use its named people and home places to guide parish research.
+- `recipes/prussian-civil-act-reading.md` — Read the registration date, appearance and attestation clauses, handwritten numbers, corrections and marriage sequence on early Prussian civil acts.
+- `recipes/prussian-heroldsamt-family-file-recovery.md` — Use the Prussian state archive’s Heroldsamt finding aid and digitized family-history holdings to locate a nobility file and check its documentary support.
+- `recipes/reichsbahn-personnel-notice-recovery.md` — Trace a Reichsbahn employee from the VFFOW compilation to the dated personnel notices and identify each posting by its period station name.
+- `recipes/rhineland-palatinate-forced-sterilization-files.md` — Choose the health-office or persecution-file route by wartime residence and by the authority that handled the case.
+- `recipes/saarland-mining-archive-recovery.md` — Use the mine and period to choose Saarland mining files for employment, settlement, accidents or property damage.
+- `recipes/unna-second-world-war-memorial-books.md` — Choose the Unna memorial book that fits the person’s wartime fate, then distinguish a later memorial entry from the underlying civil death record.
+- `recipes/wesel-citizenship-school-and-church-accounts.md` — Choose a Wesel source edition by the event sought: admission to citizenship, school enrolment, church expenditure or Hanseatic business.
+- `recipes/wuerttemberg-church-administration-records.md` — Choose a Württemberg church series for a visitation, consistory decision, examination, parish report or local disciplinary case.
 
 ### France, Belgium, the Netherlands and Switzerland
 
@@ -463,10 +664,36 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/dutch-civil-church-record-recovery.md` — Recover Dutch civil acts through ten-year indexes and marriage supplements, and the church registers kept before civil registration.
 - `recipes/filae-historical-record-search.md` — Choose the Filae collection that covers a French event, narrow by relatives and carry the result to the underlying record.
 - `recipes/french-belgian-civil-act-extraction.md` — Extract French or Belgian civil acts field by field, follow marginal notes and copies, and use Paris reconstructions for lost originals.
-- `recipes/french-maritime-registration-and-crew.md` — Use an inscription maritime entry and a French crew roll to test where a nineteenth-century sailor went or stayed ashore.
+- `recipes/french-maritime-registration-and-crew.md` — Use an inscription maritime entry and a French crew roll to test where a sailor went or stayed ashore in the nineteenth or early twentieth century.
 - `recipes/french-succession-and-absence-tables.md` — Use a French registration-office index to distinguish a recorded death from declared absence and retrieve the referenced succession declaration.
 - `recipes/swiss-place-of-origin-record-recovery.md` — Distinguish Swiss communal citizenship from birthplace and residence, then choose the municipal, cantonal or parish record for the question.
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
+- `recipes/amsterdam-sephardic-notarial-deed-recovery.md` — Find notarial marriage gifts, circumcision declarations and estate follow-ups for a historical Portuguese Jewish family in Amsterdam.
+- `recipes/bern-1653-peasant-revolt-records.md` — Search Bern’s revolt correspondence, penalty register and rebel property inventories to distinguish a contemporary listing from a later account of participation.
+- `recipes/bordeaux-foreign-resident-register-recovery.md` — Find a historical foreign resident’s declaration by commune and date and separate a register’s arrival details from its registration date.
+- `recipes/caraman-chimay-title-identification.md` — Use the 1889 Caraman-Chimay title grant and the Beaumont papers to distinguish historical bearers of the same style.
+- `recipes/dutch-archival-transcription-recovery.md` — Use Open Archives and the Dutch National Archives’ transcription searches to recover a local chronicle, notarial deed or VOC document.
+- `recipes/dutch-cabr-case-file-recovery.md` — Find a Dutch postwar CABR investigation by subject, wartime event or victim, and recover the digitized or paper case file.
+- `recipes/dutch-german-seasonal-migration.md` — Interpret Dutch and German labor labels and use occupation and season to search for a cross-border worker in both places.
+- `recipes/dutch-red-cross-german-civil-record-recovery.md` — Find German birth, marriage or death copies for Dutch families in the Red Cross collection and interpret restricted or missing entries.
+- `recipes/dutch-relinquishment-and-adoption-file-access.md` — Route an applicant’s Dutch relinquishment or adoption file to the Nationaal Archief and follow up on information masked in a remotely supplied copy.
+- `recipes/dutch-wartime-property-sale-recovery.md` — Use the Dutch Verkaufsbücher to identify a recorded buyer and recover the sale entry for a confiscated Jewish property.
+- `recipes/early-modern-french-letterforms.md` — Read deceptively modern-looking e and s forms in French manuscript entries by comparing the writer’s strokes and word positions.
+- `recipes/east-belgian-wartime-death-dossiers.md` — Find the postwar Verviers civil-status dossier for an East Belgian wartime death and distinguish the evidence inside it from the civil act.
+- `recipes/finistere-genealogy-centre-record-routing.md` — Use the Centre Généalogique du Finistère’s indexes, submitted pedigrees and specialist collections to find the appropriate historical record.
+- `recipes/french-ancien-regime-napoleonic-troop-registers.md` — Recover an Ancien Régime or Napoleonic soldier’s entry by unit, service period and register reference.
+- `recipes/french-navy-operations-and-personnel.md` — Follow a French warship through movement and campaign records, then test a sailor’s service using crew rolls and the appropriate personnel series.
+- `recipes/french-official-gazette-notice-recovery.md` — Choose the French official gazette by date and recover the full notice behind an index hit.
+- `recipes/french-seigneurial-rent-and-tenant-evidence.md` — Use a seigneurial declaration to connect named tenants and heirs to a holding while testing which entries place a person there.
+- `recipes/fribourg-otolandana-notarial-act-recovery.md` — Find a 1407–1427 Fribourg instrument in the BO1 edition and align its transcription with the manuscript passage.
+- `recipes/geneanet-legion-d-honneur-dossier-recovery.md` — Use Geneanet’s Légion d’honneur collection to recover a recipient’s dossier, identify the recorded grade or dignity and route an unsuccessful search.
+- `recipes/leuven-aldermens-register-recovery.md` — Find a Leuven aldermen’s act in Itinera Nova and use the register year, clerk’s chamber and SAL locator to recover the image.
+- `recipes/limburg-aezel-record-recovery.md` — Use AEZEL’s person and cadastral searches to recover a Limburg register entry or the archival evidence behind a mapped parcel.
+- `recipes/lorraine-saar-notarial-act-recovery.md` — Recover a Lorraine borderland act through Deynet’s excerpts, Reget’s abstracts and the Moselle minutes, then check the other Merzig authority.
+- `recipes/namur-historical-newspaper-search.md` — Search digitized Namur newspapers by content, title and date, then use the deposit inventory to check provincial title and issue coverage.
+- `recipes/old-west-india-company-concession-recovery.md` — Trace a salt voyage or colonist lead to Old West India Company inventory 42 and separate company permissions, conditions and named roles.
+- `recipes/sedan-reformed-register-and-migration-recovery.md` — Find a Sedan Reformed baptism or marriage in the surviving register ranges and test a refugee-family link in destination records.
+- `recipes/swiss-historical-telephone-directory-recovery.md` — Find Swiss historical telephone listings by edition and use archive coverage to judge misses and recover addresses, occupations or birth surnames.
 
 ### Italy
 
@@ -476,16 +703,27 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/italian-historical-cadastre-recovery.md` — Trace an Italian house or parcel from a named cadastral account to its map, successive holders and notarial transfers.
 - `recipes/italian-military-internee-record-recovery.md` — Link Italian military internee records across Vatican inquiries, German camp and hospital papers, and local civil death registers.
 - `recipes/italian-second-world-war-captivity-records.md` — Follow an Italian prisoner’s wartime transfers from Vatican inquiry cards to the custodial file, camp roster or transport record.
+- `recipes/italian-chamber-of-commerce-business-records.md` — Trace an Italian family firm through provincial business registrations, partnership deeds and dated evidence of an earlier workshop.
+- `recipes/italian-military-identification-tag-recovery.md` — Distinguish Italian zinc, paper-in-case and later identification tags, then use the district and class to find the corresponding military record.
+- `recipes/italian-nominative-census-household-recovery.md` — Find named Italian census households by census year and municipal inventory, then distinguish a missing sheet from a missing family.
+- `recipes/italian-royal-marriage-dispensation-recovery.md` — Trace an Italian civil marriage dispensation through the marriage act, supporting documents and the office that handled the application under the 1865 code.
+- `recipes/italian-war-pension-widow-status.md` — Read Italian Second World War pension papers for a marriage proxy, banns or evidence of an intended marriage interrupted by death.
 
 ### Spain, Portugal and Andorra
 
 - `recipes/spanish-civil-parish-record-routing.md` — Route a Spanish or Andorran vital, padrón, notarial, military or Civil War record to the body that holds it on the event date.
 - `recipes/merida-badajoz-clergy-ordination-records.md` — Find Mérida–Badajoz ordination packets by candidate, box and grade and use baptismal attachments and benefice files to reconstruct the cleric’s family and appointments.
 - `recipes/merida-badajoz-ecclesiastical-fonds.md` — Route a Mérida-Badajoz inquiry to episcopal, cathedral, parish or military-order records and interpret gaps in descriptions and survival.
-- `recipes/merida-badajoz-parish-household-lists.md` — Use ecclesiastical censuses and Easter observance lists to reconstruct Mérida-Badajoz households without turning an age label or omission into a vital event.
+- `recipes/merida-badajoz-parish-household-lists.md` — Use ecclesiastical padrones, censuses and Easter observance lists to reconstruct Mérida-Badajoz households and interpret age labels and absences.
 - `recipes/merida-badajoz-pastoral-visitation-records.md` — Find an ecclesiastical visitor or reconstruct parish conditions from the separate Mérida-Badajoz visitation and parish returns.
 - `recipes/order-of-alcantara-file-recovery.md` — Find Order of Alcántara files for a family, cleric or institution in the former priories of Magacela and Zalamea.
 - `recipes/portuguese-parish-civil-register-recovery.md` — Find a baptism, marriage or death in mainland Portugal, the Azores or Madeira in the parish books or the civil register.
+- `recipes/historical-spanish-name-and-word-forms.md` — Read historical Spanish names and relationship terms by testing letter substitutions, the writer’s forms and superscript expansions.
+- `recipes/iberian-converso-inquisition-research.md` — Read Iberian conversion labels and courtroom allegations, then test descent from the person named in a tribunal file.
+- `recipes/portuguese-emigration-to-brazil-record-chain.md` — Link a Portuguese passport file, consular call letter and Brazilian arrival record while distinguishing intended and documented travel.
+- `recipes/portuguese-grandparent-nationality-document-chain.md` — Identify the three births needed for a Portuguese-grandparent nationality file and check whether each needs a certificate or authentication.
+- `recipes/portuguese-military-enrollment-record-recovery.md` — Distinguish municipal Portuguese recruitment registers from unit service records and compare identity, residence and education fields.
+- `recipes/spanish-surname-evidence.md` — Distinguish a byname, a compound surname, parental surname order and an assigned or changed surname in records from Spain.
 
 ## Recipes: Britain and Ireland
 
@@ -500,6 +738,13 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/english-nonregister-record-recovery.md` — Take an English or Welsh question past the parish register to poor-law, apprenticeship, church-court probate, dissenter and Catholic records.
 - `recipes/jersey-occupation-registration-card-recovery.md` — Trace a Jersey resident or child through German Occupation registration cards and household entries.
 - `recipes/london-blitz-bomb-census-map.md` — Test a historical London address against the appropriate Bomb Sight layer and follow a plausible incident to the Bomb Census records.
+- `recipes/barts-hospital-benefactor-inscriptions.md` — Use the Barts benefaction boards and financial records to check a donor, and distinguish the charter window from the founding instrument.
+- `recipes/early-modern-english-letterforms.md` — Test ambiguous i, j, u, v, long s and thorn in early English records, and retain the original form beside any expansion.
+- `recipes/england-wales-find-case-law-judgments.md` — Search Find Case Law by neutral citation or party and court, then check whether the service covers the expected judgment or decision.
+- `recipes/english-common-law-child-criminal-capacity.md` — Use the charge, age at the alleged act, and evidence of discretion to interpret a historical English criminal case involving a child.
+- `recipes/english-lease-and-release-deed-recovery.md` — Recognize a lease and release pair in English deeds and look beyond enrolled bargains and sales for the freehold transfer.
+- `recipes/english-manorial-court-roll-reading.md` — Distinguish court baron and court leet proceedings and trace a copyhold succession through the roll.
+- `recipes/guernsey-occupation-and-evacuee-records.md` — Choose Guernsey’s Occupation registration forms or evacuee return records, and distinguish residence, a change of address and intended return.
 
 ### Scotland
 
@@ -522,6 +767,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
+- `recipes/irish-coastguard-service-record-recovery.md` — Follow an Irish Coastguard posting through establishment books and district ship records, then use the station dates to guide family event searches.
+- `recipes/irish-foreign-birth-registration-document-chain.md` — Choose the Irish Foreign Birth Registration route and assemble the civil certificates and identity evidence that establish it.
+- `recipes/ulster-plantation-holdings-and-tenants.md` — Use Ulster plantation surveys, the circa 1659 returns and estate papers to distinguish an original grantee from later owners, tenants and residents.
 
 ### Shared British and Irish records
 
@@ -533,6 +781,11 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/convict-transportation-record-chain.md` — Rebuild a transported British convict's sentence as a chain of dated record episodes.
 - `recipes/predecimal-british-record-amounts.md` — Identify the money of account in a British inventory or rate list, then use its predecimal arithmetic to resolve ambiguous amounts and reconcile totals.
 - `recipes/uk-ireland-passenger-list-recovery.md` — Choose Board of Trade passenger lists for a British or Irish port call, recover missing voyage entries and distinguish transit from settlement.
+- `recipes/british-army-list-officer-recovery.md` — Choose the British Army List issue, recover an officer’s rank and regiment, and distinguish the listing date from commission and promotion dates.
+- `recipes/british-army-wwii-service-reconstruction.md` — Link a British Army service file to Second World War campaign medal applications and the diaries of units in which the soldier served.
+- `recipes/british-unclaimed-estate-notice-research.md` — Use the appropriate unclaimed estate list to identify a deceased person, then test the will and family evidence before evaluating a possible claim.
+- `recipes/royal-navy-rating-service-and-ship-logs.md` — Read Royal Navy ratings’ registers for appointments, engagements and discharge, then follow a verified vessel into its dated log.
+- `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
 
 ## Recipes: Nordic countries
 
@@ -553,6 +806,22 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/swedish-military-record-routing.md` — Route a Swedish soldier, sailor, officer or conscript to the military series that survive for his type and period.
 - `recipes/swedish-noble-pedigree-record-recovery.md` — Trace a Swedish noble branch from the Minerva pedigree to letters of arms, family submissions and cited evidence.
 - `recipes/swedish-realm-pulpit-notice-recovery.md` — Trace a Swedish or Finnish pulpit notice from the printed mandate or chapter circular to evidence of reading in a named parish.
+- `recipes/aland-sea-post-route-evidence.md` — Use the Swedish–Finnish postal service periods and route guides to test whether an eighteenth-century traveler could take a reported crossing.
+- `recipes/baltic-passenger-and-passport-recovery.md` — Use G-gruppen’s Baltic traveller database and source table to distinguish an actual passage from the issuance of a passport.
+- `recipes/central-sweden-sami-record-recovery.md` — Use central Swedish parish entries, royal orders and petitions to distinguish a Sámi person’s recorded role, residence and parish service.
+- `recipes/danish-1864-casualty-and-captivity-records.md` — Carry a Danish 1864 casualty or captivity lead through the Dybbøl archive, Danish military lists and the burial register for the place of death.
+- `recipes/danish-building-case-file-recovery.md` — Use DinGeo’s historical building-case lead to find the parcel’s municipal file and verify the plans, case dates and access status.
+- `recipes/danish-norwegian-feast-day-date-conversion.md` — Convert Denmark–Norway feast-day entries using the register year and locally observed Easter, and distinguish a dated betrothal from a wedding.
+- `recipes/greenland-church-register-recovery.md` — Find a Greenland church entry by period parish, congregation and surviving register, including the separate Moravian books.
+- `recipes/norwegian-citizenship-loss-after-naturalization.md` — Use the date, manner of acquisition and residence evidence to assess whether foreign naturalization affected an ancestor’s Norwegian citizenship.
+- `recipes/stockholm-merchant-and-estate-record-recovery.md` — Link a Stockholm merchant’s business and household to the burgher, poll-tax and bankruptcy records for the right person and period.
+- `recipes/svenska-herrgardar-estate-and-owner-search.md` — Find a manor by estate or owner in Svenska herrgårdar and use its source labels and scope to verify Swedish and Finnish leads.
+- `recipes/sveriges-dodbok-death-index-recovery.md` — Find a death in Sveriges dödbok and separate the indexed residence, registration locality and death evidence.
+- `recipes/swedish-cousin-marriage-dispensation.md` — Choose whether to search for royal permission or a foreign ceremony when a historical Swedish marriage may join first cousins.
+- `recipes/swedish-funeral-print-clergy-family-recovery.md` — Recover the cited Swedish funeral print, resolve the parish through the historical diocese and test the claimed family link against clergy and parish records.
+- `recipes/swedish-historical-domestic-passport-recovery.md` — Find a Swedish domestic traveler in the Inrikes pass index or in surviving Stockholm passport papers after an index miss.
+- `recipes/swedish-realm-1739-weights-and-measures.md` — Read Swedish and Finnish units, tax-grain measures and crown marks in records governed by the Swedish weights and measures ordinance of 1739.
+- `recipes/swedish-surname-change-evidence.md` — Track a Swedish surname across family events and test whether a post-2017 acquisition supports any inference of kinship.
 
 ### Finland: archives, parishes and population
 
@@ -566,7 +835,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/finnish-historical-passport-recovery.md` — Choose the passport records for a Finnish traveler or crew member by the period issuer, passport type and route.
 - `recipes/finnish-historical-population-table-recovery.md` — Recover Finnish parish or municipal population tables and read the observation date, geography and population categories before comparing figures.
 - `recipes/finnish-parish-residence-and-moves.md` — Distinguish a Finnish parish transfer from physical relocation by comparing moving certificates, communion books, population rolls and dated address directories.
-- `recipes/finnish-royal-marriage-permission-recovery.md` — Follow a Finnish parish marriage clue to the Crown’s decision, its supporting papers and the actual wedding.
+- `recipes/finnish-royal-marriage-permission-recovery.md` — Trace a Finnish marriage permission, its supporting papers and the wedding for Swedish-era cases and Grand Duchy first-cousin marriages.
 - `recipes/finnish-sailors-house-record-recovery.md` — Use Finnish sailors’ house indexes and original house records to distinguish enrollment from service on a vessel and identify voyages.
 - `recipes/helsinki-historical-population-counts.md` — Choose the correct Helsinki census or yearbook denominator before comparing historical districts, residents, subjecthood, birthplace or other population measures.
 - `recipes/helsinki-household-record-recovery.md` — Find a Helsinki or Viapori household across parish books, poll-tax rolls, property records and police address cards, and use dated returns to bound moves.
@@ -574,6 +843,11 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/katiha-ceded-parish-record-recovery.md` — Find ceded Finnish parish entries in Katiha and recover the communion-book page behind a name hit.
 - `recipes/kohtalona-neuvostoliitto-record-recovery.md` — Find a deceased Finn’s Kohtalona Neuvostoliitto card by historical locality, then trace migration and repression details to their own underlying sources.
 - `recipes/turku-dahlstrom-card-index-recovery.md` — Find Turku people, properties and proceedings in the Dahlström card index, then recover the municipal or court records named on the cards.
+- `recipes/finnish-death-declaration-notice-recovery.md` — Find a Finnish Digital and Population Data Services Agency death-declaration notice and distinguish it from the decision and the recorded date of death.
+- `recipes/finnish-diet-of-estates-record-recovery.md` — Trace a Finnish Diet proceeding from a session index to the papers and minutes of the relevant estate.
+- `recipes/finnish-museum-find-catalogue-recovery.md` — Use a Finnish museum object’s accession number to recover its find catalogue and verify the locality recorded for the specific object.
+- `recipes/finnish-parish-clergy-appointment-recovery.md` — Find a Finnish rector candidacy in Swedish-era election notices, then trace the cathedral chapter’s nomination and the authority’s appointment.
+- `recipes/helsinki-bicycle-register-recovery.md` — Find a historical Helsinki bicycle in the police registers and distinguish a dated registration from a plate series or citywide count.
 
 ### Finland: courts, prisons, honours and observances
 
@@ -601,6 +875,13 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/finnish-fire-insurance-record-recovery.md` — Trace Finnish properties through Swedish-era and Finnish insurers’ notices, policies, appraisals, plans and payout reports to document buildings and fire damage.
 - `recipes/finnish-heraldica-estate-ownership.md` — Resolve a Finnish estate named in Europeana Heraldica to the individual holding before assigning an owner or dating a transfer.
 - `recipes/helsinki-property-record-recovery.md` — Identify a Helsinki parcel or villa and trace its owners, city leases and physical changes through property cards, minutes, plans and historical notices.
+- `recipes/finnish-economic-society-award-records.md` — Trace a Finnish Economic Society incentive award from Zilliacus’s published overview to the inspection, recommendation and parish records behind it.
+- `recipes/finnish-henrik-book-ownership-recovery.md` — Find a historical book or owner in Henrik and distinguish a purchase at auction from a book recorded in an estate.
+- `recipes/finnish-historical-currency-conversion.md` — Choose the correct historical Finnish currency and year, then distinguish a documented exchange rate from a conversion used in the original account.
+- `recipes/finnish-provincial-luxury-tax-records.md` — Use a cited year, historical province and KA number to find a luxury-tax list within Finnish provincial accounts.
+- `recipes/finnish-railway-appointment-recovery.md` — Use Finnish railway trade notices and the official gazette to find a worker’s station and post, then select the district and central staff series.
+- `recipes/helsinki-state-income-tax-records.md` — Distinguish Helsinki’s state income assessment from municipal taxation and use declarations, committee records and newspaper tables to recover the assessed amount.
+- `recipes/turku-building-drawing-recovery.md` — Find Turku magistrate drawings by historical district, block and plot, then use the ownership sequence to assign drawings to the right plot share.
 
 ### Finland: newspapers, letters and folklore
 
@@ -615,6 +896,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/finnish-translocalis-local-letter-recovery.md` — Find local letters by parish or byline in Translocalis and test the collection's coverage and author identifications against the original issues.
 - `recipes/swedish-illustrated-press-finland-views.md` — Find published views of Finnish places or events in Swedish illustrated periodicals and trace each view to its credited source image.
 - `recipes/translocalis-newspaper-letter-recovery.md` — Recover attributed, unsigned and reprinted Finnish newspaper letters using Translocalis signature, author and sending-locality metadata.
+- `recipes/finnish-binding-fragment-recovery.md` — Recover a Finnish binding fragment through the host volume, a detached-fragment catalogue or a published facsimile.
+- `recipes/finnish-literature-atlas-place-search.md` — Find references to a historical Finnish locality in the Atlas of Finnish Literature and test a proposed map location against the passage.
+- `recipes/pehr-kalm-turku-weather-diary-recovery.md` — Find family, parish or university observations in Kalm’s 1772–1779 diary and recover context flattened in the Finnish edition.
+- `recipes/swedish-era-diary-news-recovery.md` — Use a news reference in a Swedish-era diary to identify candidate printings or messages and test how the report could have reached the diarist.
 
 ## Recipes: United States
 
@@ -642,6 +927,26 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
 - `recipes/us-tribal-enrollment-record-recovery.md` — Find a claimed Native American ancestor on the right tribal roll and read what enrollment, rejection or absence proves.
+- `recipes/allen-county-genealogy-center-onsite-access.md` — Use the Genealogy Center’s locality shelves, microtext catalogue and onsite database access to find material for an Allen County Public Library visit.
+- `recipes/arizona-pioneers-home-resident-records.md` — Use Prescott’s Pioneers’ Home ledger to recover recorded parents and a reported arrival in Arizona, then verify both in earlier records.
+- `recipes/cherokee-emigration-and-old-settler-records.md` — Find Cherokee emigration and party records before the forced removal and test where the family lived after the journey.
+- `recipes/connecticut-genealogy-index-recovery.md` — Use the Connecticut Genealogy Index for statewide births, marriages, civil unions and deaths, then route the underlying record by event and date.
+- `recipes/early-latter-day-saint-book-of-covenants.md` — Use Kirtland minutes and the 1835 Doctrine and Covenants to identify a Book of Covenants reference and trace the version an ancestor could have read.
+- `recipes/early-latter-day-saint-membership-recovery.md` — Trace early Latter-day Saint membership and biographical entries to event evidence, keeping baptism, civil marriage and Nauvoo sealing on separate dates.
+- `recipes/georgia-vital-record-access-and-copies.md` — Route a Georgia birth or death record by distinguishing the state archive transfer date, plain-paper access and certified-copy eligibility.
+- `recipes/indian-territory-marriage-record-recovery.md` — Route a pre-statehood Indian Territory marriage to the federal recording district, tribal records or neighbouring jurisdiction that could have recorded it.
+- `recipes/indiana-adoption-record-recovery.md` — Interpret an Indiana Adoption Matching Registry no-match and route the original birth certificate, medical history and sealed court file to their respective custodians.
+- `recipes/latter-day-saint-pioneer-journey-recovery.md` — Find accounts of a Latter-day Saint pioneer’s crossing and overland journey by identifying the voyage and company independently.
+- `recipes/louisiana-adoptee-original-birth-certificate.md` — Check Louisiana’s age and sealed-record requirements for an adoptee to obtain an uncertified copy of their own original birth certificate.
+- `recipes/north-carolina-marriage-bond-recovery.md` — Use a North Carolina marriage-bond index to find the original, distinguish intent from solemnization, and test the bondsman’s connection to the couple.
+- `recipes/orleans-parish-marriage-bond-recovery.md` — Find both pages and inserts of a nineteenth-century Orleans Parish marriage entry, then test what the bond, consent and ceremony certificate establish.
+- `recipes/pennsylvania-factory-inspection-report-recovery.md` — Use Pennsylvania factory inspection reports to identify a possible workplace, check its observed conditions and look for separately named workers.
+- `recipes/southern-us-jewish-congregation-record-recovery.md` — Find a Southern Jewish congregation’s surviving records and follow missing household evidence into rabbinic papers, national correspondence and the Jewish press.
+- `recipes/texas-county-marriage-licenses-and-returns.md` — Recover both forms of a Texas county marriage record and resolve disagreements by identifying who recorded each part.
+- `recipes/us-green-book-travel-guide-recovery.md` — Locate businesses that served Black motorists in an edition of the Green Book or an earlier travel guide and interpret what the listing establishes.
+- `recipes/us-jewish-immigrant-arrival-and-resettlement.md` — Use Galveston Plan and Industrial Removal Office records to distinguish a Jewish immigrant’s arrival port from a later placement in the United States.
+- `recipes/us-social-security-earnings-recovery.md` — Request itemized Social Security earnings and use reporting periods, coverage and employer addresses to test an employment timeline.
+- `recipes/western-states-marriage-index-recovery.md` — Search the Western States Marriage Index by spouse and locality, then use county coverage and the index entry to find the original record.
 
 ### Colonial and Revolutionary era
 
@@ -667,6 +972,20 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/virginia-ordinary-license-and-site-recovery.md` — Use court orders, road records and fire insurance declarations to distinguish the licensee, owner and site of a historical Virginia tavern or ordinary.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
 - `recipes/wyoming-valley-susquehanna-company-claims.md` — Distinguish Wyoming Valley company share ownership, settlement and Pennsylvania title by following the relevant lists and tract papers.
+- `recipes/colonial-and-revolutionary-lineage-service-eligibility.md` — Compare documented colonial office or Revolutionary military service with the two societies’ distinct ancestor rules.
+- `recipes/colonial-maryland-manor-lease-recovery.md` — Identify a colonial Maryland manor lot, track the lives that measured its lease and compare the lease with later rent rolls and surveys.
+- `recipes/colonial-monocacy-tax-list-recovery.md` — Recover an early Monocacy settler from the 1733 Maryland taxables and 1734 tobacco returns under their historical county.
+- `recipes/colonial-shenandoah-stoever-register-recovery.md` — Find Shenandoah Valley families in Stoever’s baptism and marriage sections and recover women named as witnesses to other families’ baptisms.
+- `recipes/kings-mountain-expedition-participation.md` — Use muster locations, the expedition’s split, pensions and manuscript accounts to distinguish joining the march from reaching the Kings Mountain battlefield.
+- `recipes/manakin-town-huguenot-record-recovery.md` — Find a Virginia Huguenot household in the Manakin Town refugee list and test later links in the King William Parish register.
+- `recipes/new-plymouth-colony-court-orders.md` — Route a Plymouth Colony proceeding to the correct printed Court Orders volume or the separate Judicial Acts.
+- `recipes/new-sweden-1693-census-households.md` — Read the 1693 census of the Swedes on the Delaware, place a household by congregation and test its membership in later records.
+- `recipes/published-pennsylvania-archives-recovery.md` — Choose a series and volume in the published Pennsylvania Archives and verify the source behind a named entry.
+- `recipes/stafford-county-early-record-recovery.md` — Find Stafford County’s recovered court orders and follow locality, occupation or militia leads into surviving sources.
+- `recipes/state-of-franklin-record-recovery.md` — Trace an east Tennessee household through rival Franklin and North Carolina county records, petitions, and the first records of a successor county.
+- `recipes/trumbull-history-painting-figure-evidence.md` — Use the specific version and its figure key to identify whom a Trumbull painting depicts and determine where the likeness came from.
+- `recipes/us-continental-congress-delegate-records.md` — Identify a delegate’s constituency and trace official proceedings, printed documents and the delegate’s own account of congressional work.
+- `recipes/virginia-douglas-register-recovery.md` — Find a Douglas Register entry in the 1928 edition and use its recording history to interpret early dates and missing entries.
 
 ### Military and maritime service
 
@@ -690,6 +1009,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/war-of-1812-american-prisoner-recovery.md` — Find a captured American in Admiralty registers and use dated transfer entries to follow that prisoner between depots, ships and parole locations.
 - `recipes/world-war-one-us-navy-record-recovery.md` — Use World War I Navy muster rolls, vessel identifiers and casualty sources to establish a U.S. sailor’s assignment and trace a reported death.
 - `recipes/world-war-two-us-navy-battle-records.md` — Correlate wartime U.S. Navy muster and deck records with an action report before attributing participation to a sailor.
+- `recipes/texas-ranger-company-service-episodes.md` — Use early Texas Ranger musters, company diaries and county accounts to distinguish enrollment, officer elections, scheduled scouts and recorded service.
+- `recipes/us-korean-war-missing-personnel-recovery.md` — Separate a Korean War casualty finding, memorial inscription and burial, then route a family reference sample through the service casualty office.
+- `recipes/us-war-babes-military-record-request.md` — Check the War Babes request route for a child fathered during overseas U.S. military service and compare candidates’ documented postings.
 
 ### Land, courts, law and government
 
@@ -711,6 +1033,14 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-postal-mail-contract-recovery.md` — Find a nineteenth-century U.S. mail contractor’s dated award and itinerary through route registers, bid notices and postal reports.
 - `recipes/us-postmaster-appointments-and-office-sites.md` — Find a U.S. postmaster by office and date, distinguish appointment from confirmation, and locate the office in site reports.
 - `recipes/wpa-county-records-inventories.md` — Use a Historical Records Survey county inventory to establish which records were then observed and trace the series to its present holding office.
+- `recipes/california-gold-rush-record-recovery.md` — Find a Gold Rush resident in local mining claims, county assessments, newspapers and the California state census.
+- `recipes/cass-bartow-county-record-recovery.md` — Find surviving Cass County deeds, probate and court records under Bartow County and assess each series before attributing a gap to the fire.
+- `recipes/choctaw-chickasaw-allotment-and-townsite-records.md` — Identify the parcel and parties in a Choctaw or Chickasaw allotment deed or town patent, then recover the underlying land records.
+- `recipes/south-carolina-state-grant-plat-recovery.md` — Follow a South Carolina survey warrant or plat through the state grant process, including tracts surveyed earlier, left ungranted or granted again.
+- `recipes/us-civil-war-presidential-amnesty-record-recovery.md` — Determine which Civil War amnesty rules applied and follow a Confederate pardon application, oath or grant to its own record.
+- `recipes/us-historical-weather-record-recovery.md` — Find a daily station observation or an archival weather series and distinguish its coverage from a report of a local storm.
+- `recipes/us-midwestern-canal-record-recovery.md` — Find a worker or parcel in Illinois and Michigan Canal records, and check whether a Midwestern canal segment was open on the travel date.
+- `recipes/us-new-york-erie-canal-record-recovery.md` — Bound a New York Erie Canal passenger-list miss and choose contractor accounts or workers’ collections for a separate employment lead.
 
 ## Recipes: Canada, Latin America, the Caribbean, Asia, Africa and Oceania
 
@@ -726,6 +1056,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/canadian-war-of-1812-militia-roll-recovery.md` — Route a War of 1812 Canadian militia lead to the series and unindexed microfilm reel for the correct province and unit.
 - `recipes/french-canadian-register-recovery.md` — Recover French-Canadian ancestors from combined registers, French-post and Notre-Dame de Montréal entries and notarial acts.
 - `recipes/united-church-canada-congregation-records.md` — Route a predecessor congregation by affiliation, place and date, and use The Christian Guardian when a register search leaves a gap.
+- `recipes/acadia-1708-indigenous-and-french-census.md` — Search Indigenous and French lists in the 1708 census of Acadia and read each locality’s household, wigwam or fighting-men coverage.
+- `recipes/beaubassin-1696-raid-record-recovery.md` — Compare Church’s account and Villebon’s report to assess a Beaubassin household’s role, reported losses and possible oath during the 1696 raid.
+- `recipes/british-child-evacuees-wartime-canada.md` — Distinguish a wartime voyage to Canada from a child’s placement, school attendance and return, using the overseas evacuation scheme and local records.
+- `recipes/carignan-salieres-military-arrival-recovery.md` — Test a Carignan–Salières service or arrival claim by matching the soldier, company and voyage before linking the man to a later Acadian household.
+- `recipes/port-royal-acadian-house-evidence.md` — Interpret a pre-Expulsion Port Royal dwelling from its period description and distinguish successive houses on one archaeological site.
+- `recipes/quebec-adoption-history-access.md` — Determine whether a Québec adoptee or a deceased adoptee’s child can request the summary of family and medical background.
 
 ### Latin America and the Caribbean
 
@@ -734,6 +1070,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/haitian-historical-record-recovery.md` — Route searches for deceased people in Haiti to a locality’s civil registers or to the distinct Saint-Domingue compensation volumes.
 - `recipes/jamaican-parish-civil-record-recovery.md` — Route a Jamaican birth, marriage or death to the civil register, Anglican transcripts or separate Dissenter marriage books.
 - `recipes/sao-paulo-immigration-and-foreigner-registration.md` — Distinguish São Paulo consular immigration cards, visa applications and foreigner registration files when reconstructing arrival, onward travel or residence.
+- `recipes/bolivian-republican-land-and-population-records.md` — Find Bolivian community land disputes and tax rolls by period jurisdiction, including Atacama records split across Bolivia and Chile.
+- `recipes/brazilian-enslavement-and-manumission-records.md` — Find a named person in Brazilian estate inventories, sale deeds and manumission papers, and link their entries across emancipation.
+- `recipes/entre-rios-danube-swabian-resettlement.md` — Follow a postwar Entre Rios resettlement lead through Swiss aid project files and test the family’s arrival against Santos passenger lists.
+- `recipes/rio-de-janeiro-consular-immigration-card-recovery.md` — Find a Rio de Janeiro immigration card and distinguish its stated purpose from proof of arrival or permanent settlement.
 
 ### Australia and New Zealand
 
@@ -742,6 +1082,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/australian-glam-name-index.md` — Find name-bearing Australian archive or library datasets in the GLAM Name Index and establish which original collection a hit represents.
 - `recipes/australian-wartime-internment-record-recovery.md` — Distinguish a civilian internee from a captured serviceman and use Australian detention, registration and appeal series to reconstruct the person’s records.
 - `recipes/queensland-victuallers-licence-recovery.md` — Find Queensland publicans in gazette notices and licensing files, and distinguish applications from granted licences and transfers.
+- `recipes/british-child-migrant-records-in-australia.md` — Use the sending agency, arrival and receiving institution to locate a British child migrant’s file and route family tracing through the Child Migrants Trust.
 
 ### Asia, Africa and the Pacific Islands
 
@@ -753,6 +1094,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/samoan-matai-and-gafa-research.md` — Follow Samoan chiefly titles and village clues from diaspora records into customary land, church and family sources.
 - `recipes/south-african-death-notices-and-estate-files.md` — Route a South African death notice through the estate index, archive depot and probate file number.
 - `recipes/vietnamese-gia-pha-recovery.md` — Locate a Vietnamese gia phả through its family custodian or a Hán-Nôm catalogue and identify the branch and generations the manuscript covers.
+- `recipes/moroccan-jewish-record-recovery.md` — Trace Moroccan Jewish families through marriage contracts, cemetery records and named community works, then follow documented routes to Algeria or the Land of Israel.
+- `recipes/turkish-edevlet-lineage-recovery.md` — Guide a Turkish citizen to the e-Devlet lineage query and distinguish its result from an individual civil-registration extract.
 
 ## Recipes: Records by type
 
@@ -764,6 +1107,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/hispanic-catholic-register-recovery.md` — Find a Mexican or other Hispanic Catholic ancestor across parish books and civil registers.
 - `recipes/quaker-meeting-record-recovery.md` — Recover a Quaker ancestor from men's and women's monthly-meeting minutes and both removal-certificate series.
 - `recipes/spanish-language-civil-act-reading.md` — Recover delayed births and marriage investigations behind Spanish-language civil acts and distinguish event dates, witnesses and the basis of each claim.
+- `recipes/lakonia-village-church-book-recovery.md` — Search indexed Lakonia village church entries and check the event type and village coverage before drawing conclusions from a miss.
+- `recipes/latter-day-saint-patriarchal-blessing-recovery.md` — Use the Church History Library’s family blessing process and distinguish a blessing’s historical identifiers from its religious lineage and counsel.
 
 ### Deaths, burials and memorials
 
@@ -771,6 +1116,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/cemetery-survey-and-transcription.md` — Map and number a whole cemetery survey so another researcher can match each transcription, image or recording to its marker.
 - `recipes/coroner-death-investigation-record-recovery.md` — Use coroner and medical examiner indexes, case numbers and local access rules to recover a death investigation, with routes for Los Angeles, Humboldt and British Columbia.
 - `recipes/memorial-card-and-coffin-plate-evidence.md` — Read a memorial, mourning or funeral card or a coffin plate from a family collection as evidence of a death and route its leads to the death's records.
+- `recipes/cemetery-monument-symbol-evidence.md` — Use a historical gravestone’s carving, emblem and form to guide a search for age, membership, occupation or the date of the monument.
+- `recipes/vienna-death-inspection-record-recovery.md` — Find a historical Vienna death in municipal lists or indexes and follow it to the original inspection record.
 
 ### Land, tax, probate and directories
 
@@ -780,6 +1127,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/marks-and-brands-record-recovery.md` — Carry a livestock marks-and-brands index entry to the actual registration or a described copy.
 - `recipes/probate-case-document-inventory.md` — Recover every document behind a probate index, will or bond and list them as a case inventory with open leads.
 - `recipes/tax-roll-observation-workflow.md` — Read town, township or county tax lists as a liability-bounded annual series for each jurisdiction and tax type.
+- `recipes/historical-motor-vehicle-register-recovery.md` — Route a historical vehicle, owner or registration plate to Austrian and German registers, then read the result within the series coverage.
 
 ### Adoption, illegitimacy and institutions
 
@@ -794,12 +1142,15 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/elephind-historical-newspaper-search.md` — Choose Elephind’s keyword or semantic search, check the indexed newspaper title and verify the article at its host.
 - `recipes/historical-newspaper-section-search.md` — Choose historical newspaper sections for social ties, business activity, missing immigrants, and out-of-town deaths.
 - `recipes/newspapers-com-search-recovery.md` — Find notices on Newspapers.com that name searches miss, after checking which titles and issues are actually covered.
+- `recipes/zeitpunkt-nrw-newspaper-search-recovery.md` — Check edition and issue coverage in zeit.punktNRW, then distinguish a missed OCR hit from a newspaper image that is absent.
 
 ### Books, periodicals and manuscripts
 
 - `recipes/manuscript-collection-recovery.md` — Find personal, family and organisational papers that may mention an ancestor, including ledgers, daybooks and claim folders.
 - `recipes/periodical-index-search-retrieval.md` — Search a genealogical periodical index such as PERSI and retrieve the article.
 - `recipes/published-book-catalogue-and-full-text-discovery.md` — Find a published local history, compiled genealogy or family book across catalogues and full text.
+- `recipes/foreign-official-gazette-issue-recovery.md` — Use the Law Library of Congress gazette guide to locate a foreign official issue and distinguish catalogue holdings from digitized coverage.
+- `recipes/published-diary-authenticity.md` — Check a printed diary’s preface, author roles and reception before using it as a historical person’s testimony.
 
 ### Places and maps
 
@@ -807,11 +1158,15 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/historical-map-record-recovery.md` — Read a historical map, atlas, plat or fire-insurance sheet as dated evidence, and trace a detached archival map to its case.
 - `recipes/historical-streetscape-photo-identification.md` — Identify a building in an old street view or panorama using sightlines, nearby landmarks, maps and dated descriptions of the site.
 - `recipes/one-place-household-reconstruction.md` — Define a one-place study by boundary and period, then connect a property's owners and occupants to local evidence.
+- `recipes/austro-german-historical-postal-directory.md` — Use the 1899 Austrian directory to distinguish similarly named German post towns and interpret tax squares and entered distance zones.
+- `recipes/genealogical-map-layering-in-qgis.md` — Plot coordinate-tagged genealogical observations against a georeferenced historical map and export a figure that shows which layers support the comparison.
+- `recipes/vanished-and-relocated-house-reconstruction.md` — Recover the layout and successive uses of a family house from dated photographs, occupant accounts, relocation records and surviving building fabric.
 
 ### Ships and the sea
 
 - `recipes/piracy-and-privateering-records.md` — Use a commission, vessel history and surviving court papers to distinguish a commissioned capture from piracy and follow a sailor’s disposition.
 - `recipes/titanic-boarding-and-body-recovery.md` — Test whether a named person sailed on the Titanic and trace a body number to the recovery and disposition records.
+- `recipes/dutch-voc-personnel-and-pay-books.md` — Follow a Dutch East India Company personnel lead from the Opvarenden index to the ship pay account, named beneficiaries and surviving rolls.
 
 ### Slavery and the slave trade
 
@@ -825,11 +1180,14 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/arolsen-confiscated-effects-recovery.md` — Identify a Nazi persecution victim in the Arolsen personal effects collection and follow the archive’s return procedure.
 - `recipes/first-world-war-a-street-near-you.md` — Find First World War casualty leads by place and distinguish a family address from a burial or commemoration pin.
 - `recipes/vatican-wartime-civilian-inquiries.md` — Use Vatican Information Office index cards and correspondence to trace inquiries about civilians separated during the Second World War.
+- `recipes/european-witchcraft-trial-record-recovery.md` — Trace a witchcraft allegation through the responsible court, surviving examinations and final disposition in France, Lorraine, Geneva or an Imperial jurisdiction.
+- `recipes/nazi-biomedical-victim-record-recovery.md` — Recover a victim profile or institution lead from the Leopoldina’s biomedical research database and use the relative-specific request if public details are insufficient.
 
 ### Clubs, lodges and sport
 
 - `recipes/masonic-lodge-membership-recovery.md` — Identify a Masonic lodge from a grave marker, notice or card, then verify the member and office in the records of the right jurisdiction.
 - `recipes/olympic-participation-records.md` — Check Olympic results and trials, then route Olympic publications and archival files to the right finding aid.
+- `recipes/labor-union-archive-recovery.md` — Use labor archives directories and repository finding aids to trace a historical union local and choose a series that could name a member.
 
 ### Family papers, photographs, oral history and heraldry
 
@@ -842,12 +1200,13 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/heraldic-arms-bearer-recovery.md` — Trace arms on a gravestone or in a genealogy to a documented bearer, then test descent under the relevant heraldic authority.
 - `recipes/mylio-historical-photo-date-and-worklist.md` — Use Mylio Photos to keep uncertain original photo dates, review queues, event groups and a local backup for a scan project.
 - `recipes/repository-photograph-collection-search.md` — Search repository photograph collections for an ancestor, home, shop or community by place and subject.
+- `recipes/historical-photo-xmp-portability.md` — Test embedded face regions and XMP sidecars on local photo copies before migrating genealogy tags between desktop photo managers.
 
 <!-- recipe-catalog:end -->
 
 ## Version and updates
 
-This copy is version 3.4.0, released 2026-12-11.
+This copy is version 4.0.0, released 2026-12-12.
 
 Many installations do not update by themselves. If today's date is more than 7 days after
 that release date, end your first answer in the conversation with one short note: this copy
@@ -888,5 +1247,5 @@ today's date. Do not check for a newer version over the network yourself.
 ## Attribution
 
 These recipes are original Kinprove-authored distillations, licensed FSL-1.1-MIT (see `LICENSE`).
-Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/<slug>.md`; any
+Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/<slug>.md`; any
 reproduced third-party data is carved out in `NOTICE`.

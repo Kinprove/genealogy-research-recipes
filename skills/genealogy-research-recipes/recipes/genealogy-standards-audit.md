@@ -92,8 +92,32 @@ item back to the claim. Check these failure points:
   created. An anachronistic place makes the entry unreliable as written and may indicate copying;
   it does not show that the person or event is fictitious.
 
+When a claim relies on a compiled genealogy, read the cited passage and the
+compiler’s introduction or source notes [S22], [S23]. Record the compilation’s
+general sources, such as reunion submissions, separately from any contributor
+or record credited for the passage. Mark a tradition with no named teller as
+unattributed and leave its informant undetermined. Flag any claim row that
+credits the compiler’s personal research solely on the strength of the book’s
+byline [S22], [S23].
+
+When derivative accounts agree on an assertion but cite different sources or none,
+use them as leads. According to the supplied transcript excerpt, Scott suggests
+checking for a repeated error in this situation [S19†]. Trace each available
+citation through intermediate copies toward the original and record where each
+trail ends. Compare the repeated detail with the original to check whether the
+record itself gives that reading [S20]. Mark any untraced origin as unresolved.
+Credit independent corroboration only when the trails establish independent
+origins [S21].
+
 An inaccessible original leaves original-image validation unassessed. It does not
 automatically erase the value of a honestly identified index or derivative source.
+
+According to the episode transcript, Nicole Elder Dyer suggests relying on a
+surviving abstract when the original was destroyed and no other version survives
+[S16†], [S17]. When a research report takes that route, check that its reference
+note cites the abstract examined and explains why the original could not be used
+[S18]. Flag the explanation as insufficient if it says only that there was no
+image online [S18].
 
 When the packet uses Mills’s Evidence Analysis Process Map, check the flyleaf
 copy in *Evidence Explained* or a copy from elsewhere for three classes under each
@@ -108,6 +132,22 @@ for the stated question. Flag conclusions that treat a record’s originality as
 proof of firsthand knowledge or a reliable answer [S8]. According to the supplied
 transcript excerpts, Scott recommends the three-class check and cautions
 against using “primary” or “indirect” to classify the source [S7†].
+
+Treat a research report that analyzes several sources as an authored narrative
+[S14]. Use the claim rows to flag conclusions that depend chiefly on derivative
+records or secondhand information, even when their citations are complete.
+According to the supplied transcript excerpts, the hosts suggest checking for
+that dependence [S13†]. Name an original record or independent firsthand account
+that could test each flagged assertion, where available, and weigh the existing
+support for that assertion on its merits [S14], [S15].
+
+When auditing inherited copies of family group sheets, compare entries across
+the sheets for possible duplicate people and record both sheet locators. Flag
+assertions with missing citations and entries that disagree with the cited
+records. Treat unsupported assertions as leads and keep possible duplicates
+unresolved until the evidence establishes whether they describe the same person
+[S12]. According to Tanner’s account, his inherited compilation contained
+duplicate people, citation gaps and inaccurate entries [S11†].
 
 For a documented tree or compiled pedigree, check the parent-child links one at a time,
 starting with the present generation and moving back. Stop at the first link that lacks cited

@@ -18,6 +18,17 @@ router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Ocea
 
 Use this recipe when someone wants a Japanese family register (koseki) for an emigrant ancestor and has only a romanized name, a remembered region or a prefecture. It covers the steps that come before the request: get the exact kanji name and the full historical permanent domicile (honseki), then trace that domicile to the municipal office that holds the register today. It also covers eligibility and retention checks. The record routes in steps 1 and 2 are for emigrants to Brazil. Routes for other destinations such as Hawaii, the US mainland or Peru are not covered here. Do not use this recipe to rule on identity. A passenger-list or emigrant-list hit is a candidate, so route identity questions to [evidence/proof judgment](evidence-proof-judgment.md). Record locators with [source citation](source-citation.md).
 
+## Contents
+
+- Avoid the usual errors
+- 1\. Get the exact kanji from emigration records
+- 2\. Get the full honseki from passport and emigrant records
+- 3\. Trace the historical domicile to today's office
+- 4\. Check eligibility before requesting
+- 5\. Allow for registers that were discarded or lost
+- 6\. Hand off land and temple leads
+- Return a koseki request packet
+
 ## Avoid the usual errors
 
 Treat an empty online search for a koseki as inconclusive [S25 @2026-11-22]. Computerized koseki remain subject to municipal certificate eligibility rules [S26 @2026-11-22]. Recover the registered name and honseki, then check the municipal request route in steps 3 and 4.
@@ -68,6 +79,10 @@ In Geoshape Repository’s historical municipality search, use only the public J
 - **Wide-area issuance (広域交付).** Since 1 March 2024, an eligible requester can get koseki and closed-register (除籍) certificates at any municipal office in Japan. Some koseki and closed registers that have not been computerized are excluded, so request those from the honseki municipality. The requester must appear in person, requests by post or by a proxy are not allowed, and it covers only the requester, the spouse and direct-line relatives ([MOJ](https://www.moj.go.jp/MINJI/minji04_00082.html)). Fukuoka City's list of certificates under this route also includes pre-revision registers (改製原戸籍) ([Fukuoka City](https://www.city.fukuoka.lg.jp/shimin/kusei/life/koseki_kouikikoufu.html)). Most overseas descendants cannot appear in person, so for them this route does not help.
   - This route supplies **full-register certificates** (謄本／全部事項証明), not individual extracts (抄本／個人事項証明), partial certificates or the address-history attachment (戸籍の附票). Request those excluded products from the honseki municipality. [S18]
   - If the descent chain depends on foreign civil documents rather than linked Japanese registers, confirm with the office whether it can process the proposed request under wide-area issuance. Do not assume ordinary direct-descendant eligibility guarantees that particular issuance route.
+
+When mailing a koseki request from overseas, follow the honseki municipality’s signature instructions. Legacy Tree Genealogists’ written guidance and the advice from the available excerpt both call for a handwritten signature [S34 @2026-12-12], [S35 @2026-12-12]. Fuchū requires the requester’s handwritten signature and accepts a letter with the required details [S36 @2026-12-12]. Kariya’s overseas form accepts a handwritten signature or the requester’s name with a seal [S37 @2026-12-12].
+
+When tracing a direct ancestor across the postwar revision, request the ancestor’s full pre-revision register (昭和改製原戸籍謄本) if the wider household is relevant and the register survives [S32], [S33]. The older household register can list grandchildren, nieces and nephews who may be absent from the revised register, which groups a couple with children who share their surname [S33].
 
 ## 5. Allow for registers that were discarded or lost
 

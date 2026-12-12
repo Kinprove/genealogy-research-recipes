@@ -26,8 +26,10 @@ Use *Ufficio Informazioni Vaticano (Prigionieri di Guerra, 1939–1947)*. Despit
 
 Follow the card’s box reference into the correspondence or lists. Look for the original request, any internee list or third-party communication it cites, and the reply. In the community case a Vatican reply notified a civilian internee’s family months after the event. Treat the inquiry, the reply and the person’s actual fate as separate findings. [S1], [S2].
 
+When a Vatican dispatch reports an *Arandora Star* death, record the sinking date, the dispatch date and when the relative learned of the death separately [S1], [S4]. Preserve any stated interval. Leave the date the relative learned the news unknown if the only evidence is the date on the dispatch.
+
 Use *Inter arma caritas*, volume I, for the fonds inventory. Use volume II’s *Ricerche di civili* for examples of civilian inquiries. Record a miss in the printed selection as a miss in that selection and keep the card search open [S2].
 
 ## Return packet
 
-Give the deceased person’s identifying details, the inquiry and reply dates, the card and box locators, and the exact statement that supports each event. If wartime persecution or survivor registration is also at issue, follow [Holocaust registers and survivor lists](holocaust-register-and-survivor-list-recovery.md).
+Give the deceased person’s identifying details, the inquiry and reply dates, any documented date or interval for when the relative learned the outcome, the card and box locators, and the exact statement that supports each event. If wartime persecution or survivor registration is also at issue, follow [Holocaust registers and survivor lists](holocaust-register-and-survivor-list-recovery.md).

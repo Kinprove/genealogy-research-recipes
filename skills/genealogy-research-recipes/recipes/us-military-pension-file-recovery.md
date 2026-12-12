@@ -4,13 +4,13 @@ title: "Recover and inventory a U.S. military pension file"
 summary: "Carry a service clue or pension index card to the right application file and inventory its documents."
 kind: "records"
 scope: {"platforms": [], "tasks": ["pension-card identifiers, record custodians, complete versus abbreviated copy products, widow/dependent applications, household and means statements, objections or later claim decisions."]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "US-MILITARY-PENSION-FILE-RECOVERY-01", "text": "Preserve the distinction between an index, a service record, a pension file and an abbreviated copy product."}]
 handoff: []
 checked: "2026-10-07"
 checked_basis: "checked 7 October 2026"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
 router: {"section": "United States", "group": "Military and maritime service", "order": 2980}
 ---
 
@@ -38,6 +38,12 @@ between an index, a service record, a pension file and an abbreviated copy produ
 List the person's supported name forms, residence, approximate service period, branch and unit
 when known. Mark a family story or uncertain service identification as a lead. Keep competing
 soldiers separate. Choose a research question that the pension documents could answer.
+
+For an 1840 census pensioner entry, use the named pensioner as the search lead, following the
+advice from the available excerpt [S203]. The entry can name a veteran or a widow. Establish
+whose service the pension was based on and which war it was before assigning a series [S204],
+[S205]. Use M804 for a Revolutionary War lead [S204]. For a War of 1812 lead, check the Old Wars
+index (T316) and, for a widow or orphan, the early half-pay route in section 5 [S205], [S33].
 
 If the man appears in the 1910 or 1930 census, read its military column before you choose a war to search. In 1910, column 30 marks a survivor of the Union or Confederate army or navy as UA, UN, CA or CN; in 1930, column 31 names a veteran's war or expedition, with CW for the Civil War and WW for the First World War [S48], [S58]. In 1910, columns 30–32 are often overwritten with tabulators' figures such as 2-1-0-0, which are not answers [S48]. Carry a marked answer into a routing row as a service lead.
 
@@ -87,6 +93,18 @@ or replace the current instructions for requesting recent military personnel rec
    For a transferred file or uncertain repository, ask the custodian with the copied identifiers
    instead of treating a historical storage rule as a current guarantee. [S1, S3, H1, H2]
 
+For the original file of an approved Union Army widow's pension [S231 @2026-12-12], match
+the Widow's Certificate (WC) number to the Widows' Certificate files (RG 15, NAID 300020)
+at Archives I in Washington, D.C. [H5 @2026-12-12]. If a C or XC number supersedes the WC
+number, follow the cross-reference in section 2.
+
+Before interpreting a miss for a widow or child, read the collection description for the
+claimants and outcomes it includes [S211 @2026-12-12]. For Civil War and later Navy claims
+in the 1861–1910 series, a search of the veteran's files leaves dependent applications
+open. A miss in the Navy Widows' Certificates (M1279) leaves disapproved claims open.
+Check M1391 under the veteran's name for a lead to the dependent's disapproved application
+in the Navy Widows' Originals (M1274) [S212 @2026-12-12], [S213 @2026-12-12].
+
 Extend the index search to the soldier's brothers, sisters, sisters-in-law, widows and other
 dependent claimants, and give each of them a separate candidate row. A relative's file can hold
 family Bible pages, dates, or an affidavit in which a woman gives her married name and her
@@ -102,11 +120,40 @@ man's account of a shared tour as that man's claim about the target.
 
 List every conflict that overlaps the person’s lifetime, including regional and Indian wars. A Confederate veteran’s earlier Mexican War pension file held affidavits about the second wife’s disputed marriage [S84]. For each Confederate application, establish the applicant’s residence at filing, which can differ from the unit’s state. Search each later state of residence and check its eligibility requirements with the custodian [S1], [S85].
 
+When column 30 of the 1910 census shows CA or CN [S179], copy the wife's name from the same
+household as a lead to a later widow's claim [S177], [S178]. Check the Confederate pension
+index under her name in the state where she may have filed, even if the veteran's name yields
+no entry [S178], [S180].
+
+For an Oklahoma Confederate widow, search Oklahoma Digital Prairie's
+[Confederate Pension Records](https://digitalprairie.ok.gov/digital/collection/pensions) under
+her name [S182 @2026-12-11]. Use the companion Confederate Pension Index Cards as a finding aid
+and open the application images in the pension record [S182 @2026-12-11], [S183 @2026-12-11].
+Use the marriage date and place stated in her application to target the search for the marriage
+record [S181 @2026-12-11], [S183 @2026-12-11].
+
+When an Ancestry tree points to an Oklahoma Confederate widow's pension index entry, follow
+the lead from the available excerpt [S239 @2026-12-12]. Match the widow and any spouse named
+in the state index. Use the application number to locate the file in Digital Prairie's
+Confederate Pension Records and keep the pension number in its own field [S240 @2026-12-12],
+[S182 @2026-12-12]. In the file, record the widow's stated birth date and birthplace, including
+the county if given, and cite the papers that give her husband's unit or place of service
+[S183 @2026-12-12].
+
 **Artifact:** A routing row: candidate ID, service evidence, conflict/branch/unit, record type,
 claimant category, index/series coverage, current custodian, retrieval route and date checked.
 
 **Check:** A service record is not a pension file. A pension-index miss describes that search,
 not proof that no application exists in any series.
+
+For a Revolutionary War pension or bounty-land application, search FamilySearch's *United
+States, Revolutionary War Pension and Bounty Land Warrant Applications, 1800–1900*
+(collection 1417475) [S221 @2026-12-12], [S222 @2026-12-12]. Use the veteran's name and any
+file number in the result to identify the matching M804 file images on Fold3
+[S221 @2026-12-12], [S223 @2026-12-12]. If you need another way to open the papers, follow the
+FamilySearch Catalog link in the collection description and browse the alphabetically arranged
+images. FamilySearch credits Fold3 for the index, so count the same index entry on both sites
+as one lead [S222 @2026-12-12].
 
 Where an available pension-abstract or full-text collection covers the question, search
 supported target-name forms in the text as well as the claimant index. The target may appear in
@@ -144,6 +191,11 @@ that supplies the evidence.
 **Before you call a miss "no pension", check whether any act covered the man or his widow while
 they lived** (section 5), then search the routes a federal pension index does not cover.
 
+Search the Old War Index to Pension Files (T316) for a peacetime posting in the Regular Army,
+Navy or Marine Corps from 1783 to 1861 even when you have no war to search under
+[S211 @2026-12-12], [S138 @2026-12-12]. Use a hit to investigate a claim based on death
+or disability incurred in service [S33 @2026-12-12].
+
 For service in the Creek War of 1813–1814, check M313 when the service evidence
 identifies a federal War of 1812 unit. Compare the unit on the pension jacket with
 M602 or the specific compiled service records, such as M1830 for McIntosh's Company
@@ -159,9 +211,36 @@ is "US, Bounty-Land Warrant Applications Index, 1812-1855" [H5 @2026-11-14], [S3
 When the name is not found there, order the file from NARA (section 3) instead of recording a
 miss.
 
+After a Creek War pension search comes up empty, look for a later benefit claim by an heir.
+Use the veteran's name and try the heir's name in finding aids that index claimants
+[S227], [H5]. Take the benefit sought and the reason for any denial from the papers.
+Leave the veteran's own filing history open when the decision addresses the heir's claim
+[S227]. If the decision says an officer was “cashiered,” read it as dismissal from service
+and check the court-martial proceedings for the sentence [S228], [S229].
+
+When a citation for a federal War of 1812 service pension gives RG 15 without a National
+Archives identifier [S197 @2026-12-11], carry the applicant's name and application or certificate
+number into the *War of 1812 Pension and Bounty-Land Warrant Application Files* (NAID
+564415) at Archives I in Washington, D.C. [H5 @2026-12-11]. The National Archives Catalog
+has selected applications from that series [H5 @2026-12-11]. Keep NAID 567388 as the
+locator for the separate bounty-land application series [H5 @2026-12-11].
+
 Search the War of 1812 pension files on Fold3 before paying for a copy. The
 Preserve the Pensions project makes the digitized images free to view there
 (S156 from the available excerpt) [S156 @2026-11-22], [S133 @2026-11-22].
+
+After a War of 1812 pension search misses on Fold3, drop the surname cutoffs from older
+digitization updates [S209 @2026-12-12]. Preserve the Pensions completed digitization of the
+War of 1812 pension series in November 2026. Try Fold3's full-text search across the files
+[S210 @2026-12-12]. Check M313 under the veteran's name, including cross-reference cards, and
+use the claim or file number on the envelope to look for the file [S74 @2026-12-12].
+
+From a War of 1812 bounty-land certificate, copy the veteran's name and any stated rank,
+company or captain, militia and war [S207 @2026-12-11], [S208 @2026-12-11]. Search Fold3's
+War of 1812 pension files by the veteran's name [S207 @2026-12-11], [S133 @2026-12-11]. Compare
+the certificate's service details with the jacket and the service verification inside. Keep the
+warrant number separate from the pension identifiers and take the pension decision from its own
+papers [S74 @2026-12-11].
 
 For a Revolutionary War claim, M804 holds only federal applications, approved or rejected;
 pensions that a state granted and paid are not in it [S26], [S34]. Under the resolution of 26 August 1776 the states examined, granted and paid
@@ -294,6 +373,13 @@ a certificate number, open that numbered card too. Resolve a number only
 when the veteran's name, unit and claimant category agree. One number can index
 unrelated applications and awards (S157, S158 from the available excerpt of each source) [S157 @2026-11-22], [S158 @2026-11-22], [S136 @2026-11-22].
 
+Read “Old War” on an A1158 card as a lead to a claim based on pre–Civil War service. The
+early numerical cards distinguish the Old War and War of 1812 categories [S242], [S243].
+Keep an otherwise plausible match when the person's death predates the 1860 start date
+in the index title [S241], [S242]. Test the match against the dates in the claim papers.
+Cross-check T316 when the evidence points to a claim based on a death or disability
+tied to service between 1783 and 1861 [S138].
+
 In FamilySearch's T316 *United States, Old War Pension Index, 1815–1926*, open
 each candidate card. Its event date and place locate the first filing by the veteran
 or a dependent [S138 @2026-11-22]. Compare rank, company and regiment with the Register of
@@ -332,6 +418,16 @@ Carry the matched T316 locator into the NARA Catalog's Old Wars case files, NAID
 6. When copies arrive, record what was received and any stated omissions. Follow up on a
    disclosed page limit or incomplete delivery when the missing material affects the question.
    [S1, H1]
+
+**Privacy gate:** <!-- privacy-gate: request --> The pension inquiry sends the veteran's name, file identifiers, relevant referral details and the requester's contact details to the receiving NARA or VA office. Clear the [Record requests gate](../SKILL.md#record-requests) before sending anything about a claimant who may be living, and keep the request unsent until cleared.
+
+When Washington refers a Civil War pension file to St. Louis, check the Deceased Veterans
+Claim Files with the XC number if present [S236 @2026-12-12]. If NARA points to VA custody
+and the offices send you back to one another, follow the suggestion from the available excerpt
+[S235 @2026-12-12] and prepare a Veterans Benefits Administration FOIA request for the pension
+file [S237 @2026-12-12], [S238 @2026-12-12]. Give the veteran's name and any confirmed C or XC
+number and cite the dated referrals. Leave legal custody open if the only clues are a storage
+location or the veteran's death year [S236 @2026-12-12], [S237 @2026-12-12].
 
 **Artifact:** A retrieval receipt: file identifiers, product requested, online/download/request
 route, request date/ID, expected scope, received files/images and disclosed limits.
@@ -448,6 +544,43 @@ same office heading for the period beginning in 1798 [S122 @2026-11-21].
 6. End with a claim-action timeline, source-linked leads and explicit gaps. Send identity,
    relationship or conflicting-evidence conclusions to the evidence/proof workflow. [S1, S2]
 
+In a Union Civil War pension file, inspect the margins, backs and imaged folds for annotations
+[S211], [S214]. Link any claim number, filing stamp or routing note on the reverse to the
+document it annotates and record that side's image locator [S214]. If the endorsement side
+is missing from the images, record it as uninspected.
+
+When a Confederate widow's application names a division without identifying the regiment,
+preserve the wording and record any proposed reading separately. For “Marme Dukes Division,”
+test John S. Marmaduke's command [S184]. Use a dated order of battle to identify candidate
+regiments, such as those listed under Marmaduke's 1st Missouri Division for Price's 1864
+expedition [S185]. Check the soldier's company, regiment and dates in his compiled service
+record. Limit the division assignment to periods when the soldier's documented service overlaps
+the regiment's documented attachment [S185], [S186].
+
+When a Confederate widow received a pension after an official service search came up empty,
+record the award and the search result as separate actions, following the case
+from the available excerpt [S203], [S178], [S206]. Attribute each service detail to the widow
+where she supplies it. Check for comrades' affidavits and other proofs of service in the packet,
+and mark details that rest on her statement alone as uncorroborated [S183].
+
+When a Confederate widow describes her husband's service, compare when and where she knew
+him with where his company formed and served. Use the company or division she names to
+locate each episode, then check whether she was there. Test local service and later movements
+separately. If they first met after his service, look for a later retelling. Leave her basis
+of knowledge undetermined when the only clue is how specific her account is [S224], [S226].
+
+When a widow's application says how long she had lived in a place, copy the place and
+the stated start date or duration [S183]. Following the example from the available excerpt
+[S200†], [S201], enter the earlier residence in the migration timeline as the widow's
+statement and link it to the dated application image. Leave the date of the move open
+until the evidence establishes it.
+
+For an Oklahoma Confederate widow's death date, read the post-award correspondence in
+her pension file for a family member's letter to the pension board [S224], [S183], [S225].
+Record the reported death date with the writer and the letter's date. Classify the date as
+primary information only if the writer witnessed the death. Leave the writer's basis of
+knowledge open if the evidence establishes only kinship [S224], [S226].
+
 In a Revolutionary War file, sort the papers by claim before you build the timeline. One file can
 hold the applications of more than one claimant: the soldier, his widow or his children [S34],
 [S66]. A veteran rejected under one act could reapply years later under another, so a rejected
@@ -472,6 +605,24 @@ widow's pension and bounty-land applications by the benefit named on each form. 
 her evidence of her husband's service, their marriage and his death to the filing
 it supports, even when the forms look alike [S114], [S33].
 
+When the county marriage license and return cannot be found, look in the War of 1812
+widow's pension application for her own affidavit or sworn declaration about the marriage
+[S197], [S198]. Record the date and place she gives as her claim, with the statement's date
+and locator. Look for corroboration in the other papers [S198].
+
+In the widow's marriage statement, record who she says performed the ceremony. If she gives
+only a description of the officiant, preserve it and leave the name unresolved [S215], [S216].
+
+Check the veteran's War of 1812 pension papers for his wife's maiden name and their marriage
+date, even when the jacket lists only the veteran's pension claim [S217], [S218]. Use any name
+or date on the jacket as a lead to its supporting paper in the file.
+
+When a War of 1812 soldier's pension declaration uses a spouse's nickname and he married
+more than once, preserve the nickname as written and check which wife used it [S197].
+Compare the declared marriage date and place with the widow's declaration and any
+statements about earlier marriages [S199]. If the nickname and the marriage details
+point to different spouses, leave the assignment unresolved until further evidence identifies the spouse.
+
 For a War of 1812 widow's account of enlistment, record the widow as the informant.
 Attribute the enlistment age, birthplace, occupation, height, complexion, and eye and hair
 color reported about her husband to the veteran. Use the veteran's age and the date on a
@@ -481,11 +632,62 @@ reported enlistment age and test any claim of full-war service against dated enl
 discharge entries. In the magazine's example, the widow recalled full-war service and the
 file gave a shorter dated term [S114].
 
+When a War of 1812 service record and a widow's application give different surnames, look
+for a fellow serviceman's affidavit that expressly links both forms to the same soldier.
+Copy both names and the affiant's stated connection to the soldier. Compare the company or
+regiment named in the affidavit with the service record before linking the entries [S19].
+
+When a Treasury service verification and a War of 1812 widow's declaration give different
+death dates, record each date with its source. Identify which servicemen expressly attested
+to seeing the death. Follow the widow's reference to the company's muster rolls and check
+the compiled service record for an entry drawn from those rolls. Record which date the
+roll entry supports, if any. If the Treasury verification cites a roll, check whether
+it is the same entry [S19], [S74], [S33].
+
+If a War of 1812 widow appears to have signed one declaration and made a mark on another,
+check who the attestation says signed or made the mark. Compare the surname letterforms
+with signatures of relatives who witnessed or filed other papers in the packet. Use any
+similarity as a lead to who wrote the name and leave authorship open without further
+evidence [S19].
+
+When a War of 1812 widow's payment summary gives only later commencement dates, trace
+references in her applications and depositions to earlier benefits, including half pay.
+Enter the summary's commencement dates and each earlier benefit separately in the
+timeline. Label an earlier payment as reported when it appears only in later testimony [S19].
+
+For a Civil War gap in a War of 1812 widow's pension payments, compare her wartime
+residence and paying agency with the Pension Office's restoration instructions of
+10 June 1865. Under the act of 4 February 1862, the office struck from the rolls
+pensioners who had lived in the insurrectionary states during the war and whose
+pensions were payable at listed agencies, including Knoxville [S192], [S193].
+Use the restoration papers to determine whether the gap reflects wartime suspension
+[S19], [S193]. Leave the reason open when only the gap survives.
+
+For a War of 1812 widow's pension suspended during the Civil War, look in the postwar
+arrears papers for statements about loyalty [S19], [S188]. Record who made each statement.
+If the widow died before restoration, look for the estate administrator's claim and oath of
+allegiance [S19], [S193]. When a writer reports disloyalty and disclaims personal knowledge,
+preserve the report with that disclaimer [S19].
+Copy each descendant's stated relationship, including any parent named for a grandchild [S19].
+When a mother married two men with the same surname, use those stated links to test which
+marriage a child belongs to. Leave the father unresolved if the only clues are a shared
+surname and a place in the later husband's census household [S187].
+
 For a Union Civil War packet, compare the jacket and enclosed papers with the locator
 row for each veteran, widow and minor claim. If a claim is missing, keep its number
 and name variants in the retrieval queue. The pension office left Robert Jabo's
 unsuccessful applications under two names separate from his widow's approved claim
 under a third name (S160 from the available excerpt) [S160], [S140].
+
+In a Union Civil War pension file, classify a document headed “Declaration for
+Original Invalid Pension” as the veteran's application for a disability pension
+[S20], [S76]. Look for the decision before recording an award [S76].
+
+When tracing a formerly enslaved Union Civil War veteran's father, look in the pension file
+for the mother's affidavit. Record the father's name as her statement [S219]. If her account
+points to a place where he could have been around conception, log it as a search lead and label
+any inference [S219]. Leave his residence and enslaver open unless the evidence identifies
+them [S219], [S220].
 
 When a Union widow's claim gives conflicting birth dates, enter each date under its
 own document. Use the attestation and the name beside each signature or X to
@@ -494,6 +696,11 @@ dated records, such as a
 sibling's appearance in a census or the action in which the veteran died. Record
 which parts agree before weighing the birth-date assertions, following the example
 from the available excerpt (S155 from the available excerpt) [S155], [S140].
+
+For a Union widow's marriage evidence, read the complete application file (section 3)
+for the marriage date and place she reported and the proof she filed [S231], [H5]. Inventory
+a marriage certificate marked “true copy” as a copy submitted with her claim [S231], [S40].
+Record the certifier if named and give the certification, marriage and filing dates separate fields.
 
 For a Union widow's claim involving earlier marriages, make a separate row for each
 marriage and its alleged ending. Look for divorce or death evidence in the pension
@@ -520,6 +727,12 @@ of enlistment, dates, officers, campaigns and engagements. Treat those dates as 
 recollection made decades later, following the caution from the available excerpt [S117]. Compare
 dates and sequence with service records and the dates each supporting witness actually
 attests to [S66].
+
+To trace a Revolutionary War battlefield death, check the M804 file of a relative who served
+with the soldier. Read the relative's service testimony, including any declaration filed with
+his widow's claim [S195], [S196]. Record the casualty's name, stated kinship, engagement and any
+date given, with the speaker and image locator. Treat the account as eyewitness testimony only
+if the speaker says he saw the death [S195].
 
 If the applicant's reported age appears too young for service, read the veteran's
 and witnesses' accounts even in a rejected file. Record the age and date each
@@ -604,6 +817,21 @@ Use the example from the available excerpt on Daniel Waldo to keep the dates cov
 collection date and any death notation in separate fields [S111]. If a year is written
 above a quarter mark, copy both and check the collection date in the voucher [S29].
 
+When using a last payment to date a Revolutionary War veteran's death [S227], check
+the voucher for the collector and the dates covered [S29]. Section 4 of the act of
+7 June 1832 allowed the veteran's widow, or his children if he left no widow, to
+collect accrued pay after his death [S112]. Keep those arrears separate from a
+widow's own pension under the act of 4 July 1836 [S230]. Use a dated receipt that
+shows the veteran collected in person as evidence he was alive on that date.
+Leave the latest possible death date open if the only later date is the next
+scheduled installment [S29].
+
+To narrow a Revolutionary War pensioner's death interval after verifying the last
+in-person collection [S29], look for the earliest quitclaim in which the heirs conveyed
+their interest in the pensioner's land [S232]. Use the execution date as a latest bound if
+the deed places the death before the conveyance [S233]. Keep a deed-index entry as a lead
+when it leaves the execution date or the pensioner's death unclear [S232], [S234].
+
 If a grayscale image leaves a Treasury ledger annotation ambiguous, compare it with a
 color image or the original. Check later marks for a stated death date or a reference
 to an accrued-pension account, following the example from the available excerpt [S118].
@@ -643,6 +871,11 @@ a clerk's certificate or an affidavit that states the date and record
 who supplied it. Count a date copied from the ledger onto the slip as one evidence chain
 [S29], [S30]. William McCullar's death was recorded a year late in both pension
 records and the 1835 roll [S29].
+
+The *Pension Roll of 1835* includes some pensioners who died before compilation
+[S29]. When the remarks give no death date, leave survival at compilation open
+[S227]. Check the pension papers and payment vouchers for a stated death date
+[S29].
 
 Fold3's "US, Final Payment Vouchers Index for Military Pensions, 1818-1864" indexes final and
 last payments to more than 65,000 pensioners of the Revolutionary War and some later wars. Each
@@ -691,7 +924,7 @@ the main acts; the act the file names governs.
 
 | Act | Who qualified |
 | --- | --- |
-| Resolution of 26 August 1776 | Officers, soldiers and sailors disabled in service, at half pay; the states examined, granted and paid the claims until the federal government took over payment under an act of 29 September 1789 [S25], [S27] |
+| Resolution of 26 August 1776 | Disability relief for officers, soldiers and sailors under the branch-specific terms below [S202]. The states examined, granted and paid the claims until the federal government took over payment under an act of 29 September 1789 [S25], [S27] |
 | 24 August 1780 | Widows and orphans of officers who died in service, at half pay for seven years; not the families of enlisted men [S25] |
 | 18 March 1818 | Nine months' service, or service to the end of the war, in the Continental Line or the Navy, and need; militia service did not count [S25], [S35] |
 | 1 May 1820 | The 1818 pensioners had to file certified schedules of income and property; those found not in need could be struck off [S25] |
@@ -701,6 +934,16 @@ the main acts; the act the file names governs.
 | 29 July 1848 | A widow married before 2 January 1800 [S25] |
 | 3 February 1853 | No limit on the date of the widow's marriage [S25] |
 | 9 March 1878 | The widow of a man who served 14 days or was in any engagement [S25] |
+
+For a half-pay claim under the 26 August 1776 resolution, check the branch before
+applying the disability test. For Army officers and soldiers, look for loss of a
+limb in an engagement or a service disability that prevented the claimant from
+earning a living [S20], [S202]. For Navy claimants, look for an engagement in which
+the claimant lost a limb or sustained a disability that prevented earning a
+living. If the engagement yielded a prize, count the claimant's share of net
+prize profits toward half pay [S202]. For either branch, if a wound suffered in
+an engagement made the claimant unable to serve but left some earning capacity,
+check for a separate state-set subsistence allowance of up to half pay [S202].
 
 Read the bracket for the widow's marriage date from the act she applied under, and take the date
 itself from her proof. A widow pensioned under the 1853 act may have married the veteran long
@@ -747,6 +990,14 @@ looking for another reason [S36], [S50].
 If a War of 1812 file suggests a separate pension for service-connected disability, check the
 Old Wars index (T316) and confirm the pension type from the papers. Keep that search open even
 when you already have a service-pension jacket [S33], [S74]. The Morgan cover prompted a separate disability-pension search, but the cover alone did not identify a disability award [S73].
+
+For a War of 1812 bounty-land claim under the act of 28 September 1850, compare the acreage
+with the term of engagement and the service credited in the file. The ordinary 40-acre tier
+required one month's service for a fixed or indefinite engagement. The 80-acre tier required
+four months' service on a six-month engagement [S194]. Check the act's exceptions before
+inferring duration from the acreage. If the file shows two warrants, look for a canceled
+certificate and a later approval to determine whether the larger award replaced the
+smaller one [S19].
 
 For a War of 1812 death lead, follow the route from the available excerpt and use the M313
 index to find the widow's application and supporting papers [S103], [S74].
@@ -811,6 +1062,13 @@ militia service, check M313 as well as T316 and classify any hit by the act and 
 identifies [S104], [S33], [S74].
 
 ### Mexican War
+
+For a rejected Mexican War veteran's claim, carry the application number into the National
+Archives' *Case Files of Mexican War Pension Applications* (RG 15, NAID 1104361) at
+Archives I in Washington, D.C. [H5 @2026-12-11], [S190 @2026-12-11], [S191 @2026-12-11].
+
+Look for the Survivor's Brief in the rejected application. Record any birth information as
+reported in the brief, and keep any conflict with other records open [S189].
 
 For a Mexican War Quartermaster teamster's claim under the act of 29 January 1887,
 check for enlisted service, civilian employment, or a Congressional resolution

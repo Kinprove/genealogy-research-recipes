@@ -71,6 +71,8 @@ Link out for the shared steps:
 - **Read check marks as the office's checks.** Surviving SS-Ahnentafeln are covered with check marks (Prüfvermerke) [S1]. They show what the SS marriage office checked, not what the register says.
 - **Log every line as a derivative.** A stamp makes a line a certified copy, not a verified original.
 
+**Read the NSLB review marks.** For a chart handled under the Pomeranian NSLB's 1938 instructions, check the back for the district reviewer's signature. A red tick marked a line checked against supporting papers. An unticked line lacked supporting papers at that review. Log the NSLB review separately from any civil or parish certification. Use the employing authority's decision to establish whether the teacher stayed in service [S25], [S53].
+
 ## 3. Open the register entry behind each line
 
 - **Inspect the baptism entries for witnesses omitted from the chart.** At several children's baptisms the same man appeared first as a forester's assistant and later as a priest. The researcher followed that change in occupation to investigate paternity [S36]. Transcribe the witnesses, their roles and any marginal legitimation separately. Repeated appearances suggest an inquiry and do not establish parentage on their own.
@@ -104,7 +106,11 @@ Link out for the shared steps:
 - **Doubtful case.** The Reichssippenamt holding, R 1509, contains few individual cases; the office gave assessments [S1]. Look for the Abstammungsbescheid in the family's papers and in the person's personnel file.
 - **Jewish household in 1939.** The Bundesarchiv holds the census supplementary cards on descent and education of 17 May 1939 [S1], [S2].
 
+**Interpret NSLB affiliation.** Use the membership entry to establish affiliation. Membership was legally voluntary, and teachers faced pressure to join as their professional associations were brought into line. The league's figures put membership at about 97 percent of teachers in 1937. Use other evidence to establish why the individual joined or what they did in the league [S25], [S52].
+
 **Allgemeine SS applicant.** Use the applicant search in section 6 to locate the RuSHA file. Check it for an SS-Aufnahmegesuch (admission application) and any accompanying Ahnentafel even if you have no evidence of a marriage [S47], [S48]. For applications from December 1937, look for the kleine Ahnentafel documenting the applicant's line through the grandparents [S49]. Verify admission separately using evidence such as an SS membership card [S49].
+
+**SS officer's personnel file.** If you have the officer's personnel file, look for *Ahnennachweis* on its cover list [S48]. Check the file for an attached *Ahnentafel* and use the names on it as leads for the register checks in section 3 [S54].
 
 **Family certificates from the Protectorate of Bohemia and Moravia.** If the family holds birth certificates from several generations that were all issued during the Protectorate, keep them together as a possible ancestry-proof packet [S50], [S51]. Look among the accompanying papers for a matching *Prohlášení o rodovém původu* (declaration of ancestry). For a public employee, check the personnel file for that declaration. The 1940 instructions directed offices to file the declaration with the personnel papers and return the supporting certificates to the employee [S51]. Record the purpose of the bundle only when its paperwork identifies it.
 

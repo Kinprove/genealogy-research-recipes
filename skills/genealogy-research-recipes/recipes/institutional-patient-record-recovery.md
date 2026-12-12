@@ -124,6 +124,36 @@ If the entry gives a length of residence in South Australia, count back from adm
 estimate an arrival window. Search passenger lists by the recorded ship name and likely year.
 Compare the passenger entry with the admission details before identifying the traveler. [S25] [S26]
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Privas register search sends the
+deceased patient’s name and any search dates or places to the Archives départementales de
+l’Ardèche. Answer the privacy gate in `SKILL.md` before searching. Keep the records’ health
+details on the user’s device, along with any data about people who may be living.
+
+**Sainte-Marie de Privas.** Search for the deceased patient in the Archives départementales
+de l’Ardèche’s [*registres de la loi*](https://archives.ardeche.fr/archive/recherche/2246w1/n:416)
+and open the register image when available [S39 @2026-12-12] [S42 @2026-12-12]. Check the
+volume’s closing date before logging a miss. The online access rules can show a notice
+without an image or withhold both [S42 @2026-12-12].
+
+In the registers prescribed by the law of 30 June 1838, match the identifying details to the
+patient and record the stated grounds for placement or discharge [S39] [S40] [S41]. Read
+*placement d’office* as placement by prefectural order and look for the *arrêté préfectoral*.
+Read *placement volontaire* as placement requested by a third party. Record who made the
+request if named. Leave the patient’s consent unresolved unless another record establishes it
+[S39] [S40] [S41].
+
+Record the death or discharge date and the outcome as written in the register. Use both to
+look in fonds 2246 W under *décédés* for a death or *sortis* for a discharge. Keep the register
+entry and patient dossier as separate records [S39] [S40].
+
+**Kamianets-Podilskyi.** Browse the State Archives of Khmelnytskyi Oblast’s Podolian Board of
+Public Welfare records (fond 232) for admission correspondence and collection of treatment
+charges (*стягнення платні за лікування*) [S48 @2026-12-12]. For cases around the 1904
+handover, also check the successor Podolian Provincial Zemstvo Administration (fond 233)
+[S48 @2026-12-12] [S49 @2026-12-12]. In fond 233, inventory 1, look for arrears
+(*недоїмка*) in case titles. Files 1106 and 1108 concern Kamianets hospital arrears.
+File 1175 includes requests for treatment at the zemstvo’s expense [S50 @2026-12-12].
+
 ## 2. Ask for the complete file and record what actually came back
 
 - **Privacy gate:** <!-- privacy-gate: request --> Asking for a complete patient file, or for
@@ -138,13 +168,70 @@ Compare the passenger entry with the admission details before identifying the tr
 - Ask whether other relatives were patients too. Norwich staff identified three additional relatives whose files Mangin subsequently obtained [S2]. Apply the checkpoint above to each separate request.
 - Check dated visits and correspondence against the family account. The family said a husband had abandoned his wife; her Norwich file recorded his visits and letters to the superintendent after her 1908 admission [S2]. Those entries document contact. His motives remain unknown.
 
+If an out-of-state address on a World War II draft card appears to conflict with a hospital
+stay, identify the address field and copy the registration date written on the card [S52] [S53].
+Compare that date with any dated parole, escape and return entries in the hospital papers
+[S52] [S54]. Test for a temporary absence before ruling out the card. Keep parole and escape
+open if the hospital entry leaves both possible.
+
+**Privacy gate:** <!-- privacy-gate: request --> For a discharge ledger or a relief file, the
+archive receives the names and any known admission or application dates of the patient, children
+or spouse named in the request. Answer the privacy gate in `SKILL.md` before sharing the request.
+
+If an infirmary admission gives no exit date, check for a separate discharge ledger [S56].
+Request the infirmary’s discharge ledger for the relevant years. Make the request onsite if the
+custodian requires it. Use the approach from the available excerpt [S55] and search the ledger
+for the patient and any of the patient’s children, together or under their own names. Keep the
+discharge date open if the search misses.
+
+If an infirmary resident’s death date is missing and their spouse may have applied for relief,
+request the spouse’s relief papers if you cannot consult them directly. Follow Elder’s suggestion
+from the available excerpt [S55] and look for the reported year or length of widowhood. If the
+entry gives a duration, count back from the date of the statement. Use the resulting year or
+interval to narrow the death-record search [S58].
+
+For Wood County, Ohio, use Bowling Green State University’s County Home listing for
+*Applications for Relief* and *Case Files re: Applications for Relief*. Check which volumes
+cover the application year [S57 @2026-12-12].
+
+If the patient file is missing or incomplete, follow the lead from the available excerpt [S31]
+and check the commitment petitioner's papers for letters arranging admission or restricting
+visitors [S32] [S33]. Record who sought the restriction. Use dated visit records to establish
+who actually saw the patient.
+
+If the petitioner says the patient accepted confinement, compare that account with letters the
+patient wrote to a lawyer or another outside correspondent during the same period [S34]. Record
+a request for a visit separately from a request for help leaving. Leave the patient's wishes
+unresolved when the petitioner's account is all that survives.
+
 Check the case papers, including loose sheets, and admission forms for sibling and child counts. Preserve the
 field wording, especially when it counts only living children. Use differences between the
 recorded counts and the working family group to look for missing relatives. [S27]
 
+If the count points to a missing child, check the examining physicians' case histories for
+birth clues [S29] [S30]. Read the admission notes and statistical sheets from each admission,
+including readmissions, and use any birth year or place to narrow the birth-record search [S29].
+
+Record each child's stated sex alongside the birth notation in the admission papers [S43] [S44].
+When a birth notation gives no outcome, leave open whether the child was born alive and how
+long the child lived [S43] [S44].
+
+If the birth year is hard to read, keep each plausible reading. Compare those readings with
+the dates of the mother's other documented pregnancies to set a provisional birth search
+window [S43] [S44]. If the child is absent from the next household census, check first for an
+early death between the estimated birth and that census's reference date [S43] [S44]. Keep
+the death date open on a household omission alone. The child could have been missed or
+enumerated elsewhere [S45] [S46].
+
 Use a child's stated age at death to narrow the death-record search. If the age survives as
 an uncertain recollection, as in the account from the available excerpt [S28], carry forward
 the possible ages until the case papers or a death record resolves them.
+
+For a Podolia patient, use the lead from the available excerpt [S47] to check upkeep disputes
+for stated family relationships, property and the reason given for any almshouse placement
+after treatment. In a care or burial bill, record the amount charged. Read the collection
+order for the parties pursued, including any named relatives or community. Use a receipt or
+an account entry recording the payment to establish who paid [S51].
 
 ## 3. Search the committing court and newspaper court recaps
 
@@ -159,6 +246,31 @@ the possible ages until the case papers or a death record resolves them.
   the name forms used, and the result (hit, no hit, unavailable or not searched). For
   newspapers, record the title and issue range. A missing court entry is bounded by what you
   actually searched.
+
+For a married woman admitted at Jacksonville before February 16, 1865, check the hospital
+papers for the husband's request and the medical superintendent's finding. Illinois's 1851
+and 1853 laws allowed admission on that basis without a jury verdict [S60]. Use the admission
+entry to document the stay. Attribute the recorded finding and any account of a family
+disagreement to the people who made those statements. Leave the diagnosis open on the admission
+entry alone [S59] [S60].
+
+That earlier route also allowed continued detention. Leave outside review unresolved when
+the file gives only the superintendent's decision [S59] [S60]. For a Jacksonville patient
+still confined when Illinois passed its March 1867 law, look for a later jury verdict or a
+discharge if the admission papers lack a verdict. The law required trial or discharge for
+patients still held without a qualifying verdict. Search the county of confinement as well
+as the patient's former county of residence for the later proceeding [S60].
+
+For a Texas commitment, follow Duncan's suggestion to use The Portal to Texas History
+[S36 @2026-12-11]. Browse **Texas County Inventories** by committing county [S37 @2026-12-11].
+Look under *lunacy* for case papers and dockets and compare their date ranges [S38 @2026-12-11].
+Verify present custody and access for each series you identify.
+
+If a clinician reports improvement during a court-ordered commitment, read the assessment
+alongside the commitment order [S32]. Use dated permission to establish when the patient was
+allowed to leave. Record who gave permission and on what terms, such as going into a relative's
+care [S35]. Date the actual departure from a discharge entry or other evidence of the move.
+Keep the date of any later ruling on legal status distinct [S32] [S35].
 
 For a Dutch case, also check the relevant municipality's archival descriptions for
 admission-related correspondence. Hoitink identifies municipal correspondence about forced

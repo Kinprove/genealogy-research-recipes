@@ -3,14 +3,14 @@ id: "scottish-high-court-precognitions-trial-papers"
 title: "Find and read Scottish High Court precognitions and trial papers"
 summary: "Find a Scottish High Court of Justiciary criminal case in the precognitions, trial papers and minute books, and read what each record does and does not show."
 kind: "records"
-scope: {"platforms": ["Scottish Indexes", "National Records of Scotland catalogue"], "tasks": ["Scottish criminal ancestor, victim or witness", "Lord Advocate or Crown precognition", "AD14, AD15 or JC26 reference", "habit and repute"]}
+scope: {"platforms": ["Scottish Indexes", "National Records of Scotland catalogue", "MyHeritage"], "tasks": ["Scottish criminal ancestor, victim or witness", "Lord Advocate or Crown precognition", "AD14, AD15 or JC26 reference", "habit and repute"]}
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "SCOTTISH-HIGH-COURT-PRECOGNITIONS-TRIAL-PAPERS-01", "text": "Take the verdict and sentence from the minute book, never from the precognition."}, {"id": "SCOTTISH-HIGH-COURT-PRECOGNITIONS-TRIAL-PAPERS-02", "text": "Do not infer the seriousness of the offence from the court."}, {"id": "SCOTTISH-HIGH-COURT-PRECOGNITIONS-TRIAL-PAPERS-03", "text": "Search the minute books before you call the case untraced."}, {"id": "SCOTTISH-HIGH-COURT-PRECOGNITIONS-TRIAL-PAPERS-04", "text": "Before you order copies, buy a research package or ask for a closed file, answer the privacy gate in writing."}]
 handoff: ["convict-transportation-record-chain", "criminal-court-prison-record-recovery"]
 checked: "2026-11-16"
 checked_basis: "read 2026-11-16"
-capabilities: {"browse": ["Scottish Indexes and NRS catalogue searches"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["Scottish Indexes and NRS catalogue searches", "MyHeritage High Court index search"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Britain and Ireland", "group": "Scotland", "order": 1670}
 ---
 
@@ -29,13 +29,17 @@ For a sentence of transportation, continue with [convict transportation record c
 
 ## 1. Search the indexes for the accused and any victim
 
-Search the accused’s given name with each surname or alias separately. Scottish Indexes illustrates why a quoted phrase can miss: “Jane Scott” is absent as a phrase from “Jane Mitchell alias Scott”. An unquoted Jane and Scott can also match two different people in one description. Read the full entry before linking it. Scottish Indexes’ free High Court index covers part of 1800–1916, with more than 133,000 entries for accused people and some victims. Copy the full NRS reference from each candidate and identify details, such as ages, that Scottish Indexes drew from additional sources [S4 @2026-11-16].
+Search the accused’s given name with each surname or alias separately. Scottish Indexes illustrates why a quoted phrase can miss: “Jane Scott” is absent as a phrase from “Jane Mitchell alias Scott”. An unquoted Jane and Scott can also match two different people in one description. Read the full entry before linking it. Scottish Indexes’ free search includes accused people and some victims [S4 @2026-12-11]. Its coverage page lists High Court entries from 1790–1919 within Scotland’s Criminal Database, which also includes sheriff court and prison records [S9 @2026-12-11]. Copy the full NRS reference from each candidate and identify details, such as ages, that Scottish Indexes drew from additional sources [S4 @2026-12-11].
 
 Then search the NRS online catalogue. Put the accused's name in the "Search For" field and AD14, AD15 or JC26 in the "Reference" field; a year is optional. NRS has catalogued the trials in full for 1800, 1833–37 and 1840–1930, and its cataloguing of early 19th-century case papers is incomplete. An accused person's entry includes previous convictions where known. Victim names are incomplete and stop with the trials of 1905, because NRS left victim details out of cases less than 100 years old [S2 @2026-11-16].
 
 Search for a crime by its Scots name: housebreaking, not burglary; culpable homicide, not manslaughter; assault to the injury of the person. [S2]
 
-MyHeritage announced its "Scotland, High Court Precognitions and Trial Papers" collection in April 2022 as a 138,934-record index of the same three series [S1]. This rests on the announcement alone; carry any hit there to its NRS reference and catalogue entry before you cite it.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A search sends names and identifying case details about people who may be living to MyHeritage. Keep those terms local until you have answered the privacy gate in writing.
+
+Search MyHeritage’s *Scotland, High Court Precognitions and Trial Papers* by name [S8 @2026-12-11]. MyHeritage announced the collection in April 2022 as a 138,934-record index of AD14, AD15 and JC26 [S1 @2026-12-11].
+
+Use the full name, age and residence where shown to distinguish same-name candidates. Record the event date and place and the court as indexed [S1 @2026-12-11]. Keep the event date and place separate from the date of first court appearance and place of trial in the NRS catalogue. Match each candidate to its full NRS case reference using the court, charge and place of the alleged offence [S2 @2026-12-11].
 
 Older guides and citations name the custodian as the National Archives of Scotland. It merged with the General Register Office for Scotland in April 2011 to form NRS [S5].
 

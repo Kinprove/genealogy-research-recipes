@@ -60,6 +60,8 @@ Gather these before searching:
 
 **Privacy gate:** <!-- privacy-gate: request --> A certificación literal of a civil entry from 1871 onward can name people who are still living; answer the privacy gate in `SKILL.md` before you order it.
 
+**Keep the February 2026 FamilySearch agreement separate from Spain's national Registro Civil.** The Ministry of Culture agreement covers genealogical material held in state-owned archives, including state-owned provincial archives [S92 @2026-12-11]. Follow Spanish Genealogy's advice from the available excerpt [S91 @2026-12-11] and use the Ministry of Justice route below for national civil births, marriages and deaths [S93 @2026-12-11].
+
 - **Expect the national Registro Civil only from 1 January 1871.** It rests on the Ley provisional del Registro Civil of 17 June 1870 [S1], [S2]. Before that date, use the parish books and the municipal registers below.
 - **For 1841–1870, look for a municipal civil register as well as the parish books.** A decree of 24 January 1841 ordered civil registers in the provincial capitals, the district seats (cabezas de partido) and the towns of more than 500 vecinos (households) [S3]. Read the municipal archive's inventory for a surviving civil-register series.
 - **Do not expect a register for every town.** Smaller towns were outside the 1841 decree [S3]. Read the inventory before you request a volume, and record a missing series as a coverage gap.
@@ -77,11 +79,15 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 
 **Search MyHeritage's municipal birth and death indexes by province and event.** Start with Córdoba births or deaths (1509–1947) [S55 @2026-11-22], [S56 @2026-11-22], [S58 @2026-11-22], Málaga births or deaths (1760–1956) [S59 @2026-11-22], [S60 @2026-11-22], Sevilla births (1293–1966) [S61 @2026-11-22], or Asturias births (1470–1897) or deaths [S62 @2026-11-22], [S63 @2026-11-22], [S64 @2026-11-22]. In births, look for the date and place and the parents. In deaths, log the place and the date precision supplied, then look for birth year, age at death, parents and spouse. Use the catalogue spans to pick an index, and check the municipality, record type and year in the underlying series. Open the Asturias register image when the result includes one. For a Córdoba index miss, browse the municipality and series in FamilySearch's broader *Spain, Córdoba, Municipal Records* collection [S57 @2026-11-22].
 
+**Search MyHeritage's municipal marriage collections by province.** Use *Spain, Córdoba, Municipal Marriage Records* (1840–1873) [S98 @2026-12-11], [S99 @2026-12-11] or *Spain, Málaga, Municipal Marriage Records* (1666–1951) [S98 @2026-12-11], [S100 @2026-12-11]. Search by the spouses' names and narrow by marriage place or year. Check the underlying series before treating a hit as a national Registro Civil entry. If the search misses or record access is restricted, check FamilySearch's broader Córdoba [S57 @2026-12-11] or Málaga [S101 @2026-12-11] municipal collection for marriage volumes covering that municipality and year.
+
 **Use a historical wet-nurse advertisement to narrow a birth-register search.** If it gives the duration of nursing, count back from the issue date to estimate a birth window. Search the advertised locality and estimated month. Use the named contact to identify candidate families and prioritize entries naming a documented daughter of that contact as the mother. Keep the date window and family connection as leads until the records establish them [S69].
 
 ## 2. Find the diocese that held the parish on the event date
 
 **Privacy gate:** <!-- privacy-gate: request --> A letter to a diocesan archive with names, parish and date (the last step in this list) can concern people who may be living; answer the privacy gate in `SKILL.md` before you send it.
+
+**Resolve a “Basque Country” lead to the town and country before choosing an index.** The historical region includes Araba, Bizkaia, Gipuzkoa and Navarre in Spain and Labourd, Lower Navarre and Soule in France [S102], [S103]. Keep the French localities in play after a miss in the Spanish collections below. For a French locality, use [French departmental record routing](french-departmental-record-routing.md).
 
 - **Do not infer the diocese from the modern province.** Spanish dioceses do not follow provincial lines, and parishes have moved between dioceses. Fix the diocese for the event date before you write.
 - **Examples:** on 19 September 1956 a decree moved a list of parishes in the Omaña, La Lomba and Páramo areas of León province from the Diocese of Astorga to the Diocese of León, and ordered the curia's papers on them sent to León [S7]. The Cantabrian municipality of Valle de Villaverde (Trucíos) belongs to the Diocese of Bilbao, while the Valle de Mena, in Burgos province, belongs to the Diocese of Santander [S8].
@@ -89,6 +95,14 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 - **Search the Archivo Histórico de Euskadi's Registros Sacramentales index for a Basque event.** It indexes baptisms, marriages and deaths of all the historical Basque parishes, about 1490–1900, under a cooperation programme with the three dioceses [S4], [S5]. The portal shows index entries only. Each entry is linked to the digitized image held by the owning diocesan archive (for Bizkaia, the Archivo Histórico Eclesiástico de Bizkaia), and copies come from that archive [S4].
 - **Test an index miss in the book.** Use the rules in [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md), step 4, and the surname lanes in [Hispanic Catholic register recovery](hispanic-catholic-register-recovery.md), step 3.
 - **Where a diocese has no online index, write to its archive.** Give the parish, the record type, the approximate date and the names.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a Basque-area parish search sends names and any dates, places or other identifying details you enter about the subject or relatives to MyHeritage. Some relatives may be living. Answer the privacy gate in `SKILL.md` before submitting it.
+
+**Search MyHeritage's Basque-area parish collections by locality and event.** Use the catalogue spans to pick a collection [S102 @2026-12-11]. Confirm that the index covered the parish and year before using a miss as negative evidence.
+
+- **Vitoria Diocese indexes:** marriages (1559–1899) [S104 @2026-12-11], baptisms (1535–1903) [S105 @2026-12-11] and deaths (1573–1904) [S106 @2026-12-11]. Each index includes some records earlier than its title span [S104 @2026-12-11], [S105 @2026-12-11], [S106 @2026-12-11].
+- **Bilbao Diocese Catholic Parish Records (1501–1900):** baptisms, marriages and deaths, chiefly from Bizkaia, with some records from Cantabria [S107 @2026-12-11].
+- **Navarre indexes:** marriages (1577–1940) [S108 @2026-12-11], baptisms (1559–1910) [S109 @2026-12-11] and deaths (1592–1986) [S110 @2026-12-11]. Include the Navarre marriage and baptism indexes for candidate parishes in Gipuzkoa or Bizkaia, since both indexes have some records from those provinces [S108 @2026-12-11], [S109 @2026-12-11].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting this search sends the historical spouses' names and any marriage date or parents' names you enter to MyHeritage. Answer the privacy gate in `SKILL.md` before you submit it.
 
@@ -196,6 +210,8 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 **Search MyHeritage's Disciplinary Labour Battalions, 1937–1942 index** for a name and capture both the registration and case numbers [S67 @2026-11-22], [S83 @2026-11-22]. Look up the corresponding personal file in the Archivo General Militar de Guadalajara's alphabetical BDST indexes [S84 @2026-11-22]. BDST expands to *Batallones Disciplinarios de Soldados Trabajadores*. Workers classified as politically disaffected and guards can appear in the same index. Establish the person's role from the file before attributing a political classification [S83 @2026-11-22], [S84 @2026-11-22].
 
 **Search MyHeritage's Republican Army Casualties, 1936–1939 index** for a Republican Army member. Record any listed occupation and copy the casualty type. Treat death, injury and disappearance as separate outcomes. Use a casualty hit as a lead to a death record only when the entry indicates death [S85 @2026-11-22], [S86 @2026-11-22].
+
+**Search MyHeritage's Republican Armed Forces Appointments, 1936–1939 index by name** [S95 @2026-12-11]. Use the appointment year and official gazette title from a hit to find the published notice [S94 @2026-12-11]. For the *Gaceta de la República*, browse the BOE's historical Gazeta by publication title and year [S97 @2026-12-11]. Keep the service search open after a miss. The index covers published appointments [S94 @2026-12-11], [S96 @2026-12-11].
 
 ## 11. Search the Spanish departure side for an emigrant
 

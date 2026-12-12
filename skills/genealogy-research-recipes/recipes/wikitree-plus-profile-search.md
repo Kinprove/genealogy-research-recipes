@@ -10,7 +10,7 @@ guardrails: [{"id": "WIKITREE-PLUS-PROFILE-SEARCH-01", "text": "A WikiTree+ resu
 handoff: ["evidence-proof-judgment"]
 checked: "2026-12-09"
 checked_basis: "Read on 2026-12-09"
-capabilities: {"browse": ["WikiTree", "WikiTree+"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
+capabilities: {"browse": ["WikiTree", "WikiTree+"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "publish"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 570}
 ---
 
@@ -26,11 +26,31 @@ For births in Cornwall, the published worklist pairs `birthregion=Cornwall` with
 
 When both a birthplace and a place of death define the question, preserve their separate conditions in the same query. The Cornwall worklist combines birth conditions with a `deathcountry` condition and uses individual `not deathcountry` terms to separate broad United Kingdom wording from named constituent countries. Check how a blank or broad death location affects a candidate before interpreting the subset [S1 @2026-12-09].
 
+## Check index coverage and search a Connect-a-Thon cohort
+
+For a missing recent profile, compare its creation date with the database dump date shown below the search log. If the dump predates creation, record the miss as a coverage gap. Treat an event window that extends past the dump as incompletely covered [S9 @2026-12-11]. According to the January 2024 livecast excerpt, the upcoming release would omit late-event additions, and a separate event search was planned [S8† @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> WikiTree+ receives the public event token and any names or profile identifiers entered for people in the case. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting case data.
+
+When a Connect-a-Thon has a prepared profile list, use that list to define the cohort. Once the checkpoint is clear, submit the prepared event query in **Text search** using its `profilelist` term, such as `profilelist="ConnectAThon\202401"` for January 2024. For surname counts by last name at birth, choose `LNAB` in the **Group** field below the results. Record any grouping-limit notice alongside the counts [S9 @2026-12-11].
+
+## Find a WikiTree Challenge profile for parentage research
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The prepared link sends WikiTree+ the public challenge cohort token and missing-parent filter. Keep names and profile identifiers for people in the case out of the query.
+
+According to the kick-off presenter, the prepared no-parents query gives participants a starting point [S10† @2026-12-12]. If the active challenge’s free-space page offers the query under **Resources**, open the prepared challenge query once the checkpoint is clear. Keep the challenge’s profile list and `noparents` together to limit the worklist to profiles in that cohort with neither parent linked in the index [S9 @2026-12-12]. Choose a deceased candidate for parentage research and confirm the missing links on the live profile.
+
 ## Identify the unconnected group to investigate
 
 Open the unconnected report for the research locality and record its visible issue date or update notice and the linked tree token. The project guidance explains that a locality report can include a branch on the strength of a member’s reported birth or death there. Identify the event and person that supply the locality. Check candidate relationship links on live profiles and use [the proof workflow](evidence-proof-judgment.md) to evaluate an independently documented connection [S2 @2026-12-09] [S3 @2026-12-09].
 
 For research scoped to the U.S. Black Heritage Project, use the `USBH` entry in the WikiTree+ unconnected-report index. Select the appropriate report in that folder and record its scope before using it as a worklist [S4 @2026-12-09].
+
+To connect a notable, use the [Unconnected Notables worklist](https://www.wikitree.com/wiki/Space:Notables_Project_Unconnected_Profiles) listed on Notables Misc Project [S6 @2026-12-11], following the approach reported in the supplied livecast excerpt [S5† @2026-12-11]. Verify the candidate’s connection status on the live profile.
+
+**Privacy gate:** <!-- privacy-gate: publish --> WikiTree and viewers allowed by the profile settings receive the deceased relatives’ names, dates, places, source citations and proposed relationship links. Those links may disclose family connections of living people. Apply the [privacy gate](../SKILL.md#privacy-gate) before publishing.
+
+Trace a documented path from a deceased relative in the unconnected branch to a profile already connected to the Global Tree. Check which relatives on the path already have profiles and leave unsupported relationships unresolved. Once the checkpoint is clear and the user approves the edit, publish sourced WikiTree profiles for the missing deceased relatives with their documented relationship links along that path [S7].
 
 ## Inspect the group before refining a locality
 
@@ -40,4 +60,4 @@ Once the checkpoint is clear, open the report’s linked tree search using its c
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/wikitree-plus-profile-search.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/wikitree-plus-profile-search.md).

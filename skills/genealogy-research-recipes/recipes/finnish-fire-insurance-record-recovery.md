@@ -38,6 +38,8 @@ Open *Inrikes Tidningar* by issue date in the National Library of Sweden’s *Sv
 
 Copy the issue date and page, the leading policy number after *N:o*, the named owners or holders, the historic town or parish, and the insured structures. Record each plot number in its own field and distinguish an extension, an individual building and a group of buildings. For a notice listing several policy numbers, keep each number. For Åbo, label *gammal* and *ny* plot numbers as old and new, even when their order varies, and search with both [S6], [S7], [S14].
 
+When an Åbo notice explicitly links one new plot number to several old ones, keep the full set under the same policy number [S6].
+
 When consecutive numbered entries name owners in the possessive and end with a shared *Gårdar i* phrase, read the full run. Carry that closing property and locality wording back to the entries it governs and keep each owner and policy on its own row [S7].
 
 ### Dated notice runs
@@ -48,7 +50,13 @@ Use these issue leads from Kaisa Kyläkoski’s lists to choose what to browse. 
 
 **2501–3000.** Check 26 October 1796, then 21, 22 and 24 February, 19 and 21 April, 25 July, and 1 and 4 August 1797, then 16 February, 8 and 12 June, and 14 August 1798 [S6].
 
-**3001–3250.** According to the supplied excerpt from Kyläkoski’s 1798–1799 selection, policy 3172 is a lead for a digitized file [S16†]. Confirm the number and property in the notice and look for the assessment and any drawings.
+**3001–3250.** For Kyläkoski’s Finnish selection, browse *Inrikes Tidningar* for 14, 18 and 21 September and 3 October 1798, then 6, 15 and 27 February and 13 March 1799 [S16], [S31]. For policy 3172, use her digitization flag as a lead to the assessment and any drawings after matching the number and property in the notice [S16].
+
+Check Helsingborg first for the hospital-owned property in policy 3024, following Kyläkoski’s correction of the Helsingfors listing [S16], [S32]. For policies 3038–3041, check both Helsingfors and Helsingborg by individual policy number and leave each locality open until the insurer’s records identify it [S16], [S33].
+
+**3251–3500.** For Kyläkoski’s Finnish selection, browse 15 and 20 March, 28 and 31 May, 7 June and 26 July 1799, then 5, 11, 19 and 25 February, 14 March and 1 April 1800 [S24], [S25].
+
+When a digitization flag names specific policy numbers in a grouped entry, apply it only to those numbers. In Kyläkoski’s Jockis Gård entry, use 3355 and 3356 as digitized copy leads and leave the digitization status of 3357 open [S24].
 
 **3501–3750.** According to the supplied excerpt, the cited issues are 1, 2, 4 and 9 April, 13 and 16 May, and 4, 5, 7 and 14 November 1800, then 12 and 17 June and 3 July 1801 [S18†]. Use the named holder, locality and all listed policy numbers to check the originals.
 
@@ -64,7 +72,9 @@ Kyläkoski reports that policy 4500 dates to 1803 and was publicized late in 180
 
 Open *Sök i arkivet online* at Brandförsäkringsverkets stiftelse för bebyggelsehistorisk forskning and follow the link to the digital reading room at Centrum för Näringslivshistoria. With collection access, search by policy number. If the number is unknown or yields no result, try the period town or parish, property, owner or valuation year. Check the appraisal for a sketch and search maps and drawings separately. The foundation describes access activation for first-time accounts. If access is unavailable, record the access limit and take the locator to the inventory. The recorded check covered the documentation only [S8 @2026-11-22].
 
-Kyläkoski’s 2022 posts point to Riksarkivet’s separate [Brandförsäkringar](https://sok.riksarkivet.se/brandforsakringar) and [Brandförsäkringar kartor](https://sok.riksarkivet.se/brandforsakringar-kartor) searches and report overlapping results with Centrum för Näringslivshistoria for the early policies she tried [S6], [S7]. According to her September 2023 post and supplied excerpts from the series, Riksarkivet directed readers to the foundation [S14], [S16†], [S17†], [S18†]. Carry the number to the foundation if an older link fails. Treat misses in the overlapping early searches as a coverage limit.
+Kyläkoski’s 2022 posts name Riksarkivet’s former *Brandförsäkringar* and *Brandförsäkringar kartor* searches and report overlapping results with Centrum för Näringslivshistoria for the early policies she tried [S6], [S7]. According to her April and September 2023 posts and two supplied excerpts from the series, Riksarkivet directed readers to the foundation [S14], [S16], [S17†], [S18†].
+
+If an older reference points to Riksarkivet for a policy or map, take the policy number straight to the foundation’s reading-room route. Riksarkivet withdrew its fire-insurance search on 25 August 2022 and directs readers to the foundation [S36 @2026-12-12]. Use the foundation’s link to search for appraisals and maps at Centrum för Näringslivshistoria [S8 @2026-12-12]. Count the old link and the reading-room search as one lead.
 
 After a notice gap, an online miss or an access block, use the published archive inventory. Check the card and register entries for Finland in D 1, including volume 117 for urban and rural property, insurance numbers 138–15913. Check the separate Finland map inventory under D 2 for a plan. Use the inventory entries as locators and record the series actually inspected. Keep the policy number in the citation even if the catalogue normalizes the place name. The check covered the finding aid entries. Volume 117 itself was outside that check [S9].
 
@@ -79,6 +89,10 @@ For Turku (Åbo), check the City Archives for the property and period. The city�
 For Suomen palovakuutuskonttori (1816–1833), search Astia for `palovakuutuskont*` and open series H Vakuutusasiakirjat. Look by locality and year or by the named owner. For its successor Suomen Yleinen Paloapuyhtiö, follow the Tarmo finding aids [S4 @2026-11-22], [S3 @2026-11-22].
 
 Use the Arkistojen Portti guide to choose a locality finding aid. For Helsinki, start with the paper catalogue used at Rauhankatu in Kyläkoski’s 2024 account. For Helsinki and the other cities listed under 602:163a, match the historic block and lot within the printed city list in chronological order. Use Turku’s separate 602:163b, ordered by block and lot. For other towns or rural properties, follow the guide’s microfiche route. Record the application number with the label used in the list [S2 @2026-11-22], [S3 @2026-11-22].
+
+If the archive says a Helsinki Tarmo file is being digitized, log it as temporarily unavailable and keep the locality and file number [S2 @2026-12-12]. Check the corresponding Astia unit for a scan after later digitization releases [S3 @2026-12-12].
+
+For early Finnish policy notices, browse *Åbo Allmänna Tidning* under ISSN 1457-4799 [S45]. Start with Kyläkoski’s lead to the 3 October 1818 issue [S12]. Match the issuer in the notice before choosing a policy series.
 
 ### Carry a newspaper number to the Tarmo policy books
 
@@ -102,7 +116,21 @@ Keep the notice, insurance application and policy document as separate records. 
 
 Search digitized newspapers using the period Swedish property and place names. Browse annual reports of the General Fire Insurance Fund in *Fahlu Weckoblad* and *Weckoblad för Gefleborgs län*, including for Finnish properties. Start with the expected payout year and the next year, then check adjacent reports as needed [S20], [S21], [S22].
 
+Check published governors’ proclamations alongside the newspapers for Swedish-era fund reports [S46]. For the 1797 results, start with Kyläkoski’s lead to the Turku Province governor’s proclamation, Digi binding 2997713. Compare it with her lead to *Weckoblad för Gefleborgs län* of 12 October 1798 [S20].
+
 Record the payout year, issue date and any stated fire date in separate fields. Copy the place, named party or property wording, currency and amount. Check adjacent reports for payments to the same property before counting separate fires. Limit a search miss to the compensation reports inspected and leave the occurrence of a fire open [S20], [S22].
+
+For anonymous payout entries, keep the building type and the place at the level printed. Treat *Åbo län* as a county locator and use any stated building type to narrow the search. Leave the owner and lot unresolved until a record identifies them [S20].
+
+For an early twentieth-century Helsinki villa fire, look for *Tulipaloja* in *Uusi Suometar*. Match the villa number and the period property names in the report, including both Finnish and Swedish forms when given. Keep the villa number in the property locator and leave the policy number open unless the notice gives one [S39]. For the 27 July 1909 issue cited by Kyläkoski, use reel JYK 3029 [S39], [S40].
+
+When a newspaper reports a fire, record the named insurer, the reported amount insured and the newspaper’s estimate of total damage in separate fields. Preserve the currency and any estimated range [S34]. Leave the payout amount open until a source explicitly records a payment [S35].
+
+When a fire report estimates one insurer’s loss before assessment, record that preliminary figure separately from total damage and any payment. In the 23 August 1834 *Sanan Saattaja Wiipurista* report transcribed by Kyläkoski, put the nearly 60,000 paper rubles under the Finnish fire association’s preliminary loss [S43].
+
+Assign each insured amount to the property the newspaper says it covered. Record coverage separately for the building, the owner’s belongings and the tenants’ belongings. Mark belongings as uninsured when the report says so, and leave coverage open when it is silent [S37], [S38].
+
+When the Finnish insurer’s records yield no match, leave damage and coverage open for the property. For the 16 August 1834 Viipuri fire [S44], use the *Sanan Saattaja Wiipurista* report cited by Kyläkoski to check for losses to uninsured buildings and to tenants’ belongings [S43]. Follow the report’s St Petersburg insurance lead for both buildings and movable goods. Identify the insurer before choosing a record series [S43].
 
 Kyläkoski’s transcription traces payments to the same Göteborg sugar refinery in 1792–1794. Her transcription of the 1801 Björneborg (Pori) entry in *Fahlu Weckoblad*, 14 August 1802, gives 8,508 riksdaler for eight properties. Keep the property count with the group total and leave the individual sums open [S20].
 
@@ -112,7 +140,13 @@ Search building histories and local accounts for the same property and fire year
 
 Pull each dated policy or application for the same historical lot. Use descriptions of relative position and use to place main and outbuildings even when there is no sketch. For changes in condition, start with the successive descriptions of the buildings. Compare those descriptions with any dated plans to trace changes in layout, materials and uses. Record the locator for each observation [S2], [S3], [S5].
 
+Check each insured building’s description for a stated completion year. Record it as the year reported for that building and keep the policy date in a separate field. If the description gives only approximate dating, preserve its wording [S29], [S30].
+
+To identify what preceded a later wing, locate its footprint on the earlier fire-insurance plans. Match the outlines at that spot to the accompanying descriptions before naming what stood there at each date [S27], [S28]. Kyläkoski reported in her Wolkoff account that the paired plans and descriptions answered this question [S26†].
+
 Use the insurance document for the policy date and record the newspaper issue date separately. If the file includes a valuation, record its date and what it covers. Keep appraisals, claims, maps and drawings separately locatable. Match the property and number before pairing the notice and file [S12], [S13].
+
+When a property sale notice ties an insured amount to an earlier policy, record the amount as of the date the policy was taken out [S41]. Record later alterations the notice says increased the property’s value as separate events. Leave any revised insured amount open until an insurance record gives it [S41], [S42].
 
 Return the property wording, owner or holder as stated, historic locality and plot numbers, document dates, and the notice and record locators. Include a separate plan locator and, when relevant, the payout year, issue locator, amount, group count and damage citation. Say which issue, supplement, series or volume was unchecked, unavailable or searched without a match.
 
@@ -123,4 +157,4 @@ Return the property wording, owner or holder as stated, historic locality and pl
 - [Check title and issue coverage](newspaper-finder-title-coverage.md)
 - [Find a section of a historical newspaper](historical-newspaper-section-search.md)
 - [Trace parcel ownership through land books](land-index-book-series-recovery.md)
-- [Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/finnish-fire-insurance-record-recovery.md)
+- [Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/finnish-fire-insurance-record-recovery.md)

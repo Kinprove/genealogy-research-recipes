@@ -4,13 +4,13 @@ title: "Trace a household in Finland's historical city censuses"
 summary: "Check whether a Finnish city was enumerated, locate surviving household forms by city and block, and interpret gaps using the census report."
 kind: "records"
 scope: {"platforms":[],"tasks":["Finnish city census of 1870","historical Finnish census apartment forms"]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id":"FINNISH-CITY-CENSUS-HOUSEHOLD-RECOVERY-01","text":"A published block total does not establish that a named household was enumerated."}]
 handoff: ["finnish-astia-archival-image-recovery","scandinavian-parish-record-recovery","city-directory-observation-workflow","historical-newspaper-section-search"]
 checked: null
 checked_basis: null
-capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
+capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":["request"],"contact":[]}
 router: {"section": "Nordic countries", "group": "Finland: archives, parishes and population", "order": 2060}
 ---
 
@@ -42,6 +42,24 @@ without a viewable image, use [Finnish archival image recovery](finnish-astia-ar
 Keep a missing catalogue unit, an unseen form and an inspected form with no
 entry as separate outcomes.
 
+For Helsinki, open the *He Helsingin väestönlaskennat* series in Finna
+[S8 @2026-12-12]. Before planning a reading-room visit, verify where the exact
+unit can be consulted. If identifying it requires a census-district list, check
+access to that list before scheduling time for the forms [S7 @2026-12-12].
+
+If the unit is supplied at Mikkeli, check the reading room's opening days
+before travelling [S6 @2026-12-12] [S9 @2026-12-12]. For off-site holdings,
+allow until the next open day for retrieval of material ordered by 14:00
+[S10 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: request --> The National Archives of Finland receives the historical locality, census year, any public list reference and any reply details the requester supplies through Astia [S11 @2026-12-12]. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep household names and other personal research details local.
+
+If you need to identify the Helsinki census folders remotely, submit an
+information request through **Muu tietopyyntö** in Astia
+[S11 @2026-12-12] [S12 @2026-12-12]. Ask for the district-list entry for the
+historical locality and census year. Use the district number to select the
+folders for that year [S7 @2026-12-12].
+
 ## Read a Helsinki gap against the 1870 enumeration account
 
 Open the Helsinki section of the published *Wäenlasku maaliskuussa 1870* before drawing
@@ -56,8 +74,8 @@ count [S1] [S2].
 
 Carry each recorded status and occupation with its date, source and informant. For
 example, in the report's Katajanokka account, read *ent.* as a former status and
-treat traveling and selling *spitting* as self-reported. Keep a stated livelihood
-separate from a verified occupation [S1] [S2].
+treat traveling and selling *spitting* (a mixture of syrup and water) as self-reported.
+Keep a stated livelihood separate from a verified occupation [S1] [S2].
 
 ## Return
 

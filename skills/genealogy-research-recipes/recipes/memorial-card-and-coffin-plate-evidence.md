@@ -10,15 +10,22 @@ guardrails: [{"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-01", "text": "The o
 handoff: ["burial-evidence-packet", "family-papers-and-bible-register-dating", "family-collection-intake-and-capture", "evidence-proof-judgment"]
 checked: "2026-11-16"
 checked_basis: "read 2026-11-16"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Deaths, burials and memorials", "order": 3720}
 ---
 
 # Read a memorial card or coffin plate kept by the family
 
-Use this recipe when the user holds, or shows an image of, a funeral, mourning, memorial or prayer card, or a coffin (casket) plate, from a family collection. For an object made for a death, transcribe what it states, weigh each statement by when and by whom it was supplied, and turn its names and places into leads to the records of that death. The object points to those records; it does not replace them.
+Use this recipe when the user holds, or shows an image of, a funeral, mourning, memorial or prayer card, a funeral program, or a coffin (casket) plate, from a family collection. For an object made for a death, transcribe what it states, weigh each statement by when and by whom it was supplied, and turn its names and places into leads to the records of that death. The object points to those records; it does not replace them.
 
 Neighbouring steps belong to sibling recipes. Capture both faces and the item's place in the collection with [family collection intake](family-collection-intake-and-capture.md). Read a funeral guest book with [family papers and Bible register dating](family-papers-and-bible-register-dating.md#address-books-and-card-lists) and [burial evidence packet](burial-evidence-packet.md#4-carry-the-hit-to-the-plot-and-cemetery-records). The burial evidence packet also takes an undertaker, church or cemetery lead to its records, and any request to a funeral home, church or cemetery goes through its privacy checkpoint. Send identity rulings and conflicting dates to [evidence/proof judgment](evidence-proof-judgment.md).
+
+## Contents
+
+- What goes wrong
+- 1\. Read a memorial or funeral card
+- 2\. Read a coffin plate
+- Return packet
 
 ## What goes wrong
 
@@ -36,6 +43,8 @@ Neighbouring steps belong to sibling recipes. Capture both faces and the item's 
 
 **Mass and prayer cards.** Check for wording dedicating the card to the deceased. Read a personalized Catholic Mass or prayer card for the decedent's dates and other particulars. A saint's name or image by itself gives no identity for the deceased [S15] [S16].
 
+**Cards kept in prayer books.** Check between the pages of the family’s prayer books for loose funeral cards, even when the books have no written family entries [S40] [S42].
+
 Transcribe both faces in the language on the card. Give each statement its own field, including the person’s name, dates, places, age, relatives, prayers and any printer’s or undertaker’s line [S1]. On the two French cards for Sister Louis-Bertrand and Emilia Perron in Fall River, the fronts carry portraits, ages and death details, while the backs carry prayers [S3]. On James Ingram’s card (London Museum 93.160/26), transcribe the death as 3 February 1862, age ten, and the stated burial place as Abney Park Cemetery. Look for his entry in the cemetery’s register. The undertaker’s line gives a separate lead to J. Dix senior at 3 Aylesbury Street, Clerkenwell Green [S4].
 
 **Undertaker's line.** Copy the firm's name and address and the card's date exactly as printed. Undertakers used such cards to advertise and often supplied them free [S4], so take the named firm as the first candidate for the funeral home's file, and follow the funeral-home route in burial evidence packet.
@@ -44,11 +53,55 @@ Transcribe both faces in the language on the card. Give each statement its own f
 
 **Weight of each statement.** Log the death date and place as information supplied at or soon after the death. Log any birth date, birthplace or age as information supplied at the death about an earlier event, and look for a birth or baptism record before relying on it. A relative named with a relationship ("wife of …") is a lead to that relationship, to be tested in records made for it.
 
+**Funeral program music.** Copy song and hymn titles as listed for the service [S35]. Record who chose the music if the program says. Family or friends can choose the music, and the service can shape the selections [S36]. Keep any inference about the deceased’s beliefs or musical tastes provisional until a firsthand recollection or other independent evidence supports it.
+
 ### Search for a World War memorial card
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The user’s account details go to GenTeam, along with the deceased person’s name as the search query. Clear the gate for the actual fields on the sign-in or registration form [S10 @2026-11-22] and have the user enter credentials directly on GenTeam.
 
 Have the user sign in to GenTeam or register for their own account if needed [S7 @2026-11-22] [S9 @2026-11-22]. For a death in either World War, have them search by surname and, if known, given name under **Sterbeanzeigen/Grabsteine → Sterbebilder Soldaten** [S8 @2026-11-22] [S9 @2026-11-22]. The collection covers soldiers, priests and some civilian victims, so keep the person's role open until the record identifies it [S8 @2026-11-22]. Have the user inspect the record and any image in their account. GenTeam bars automated extraction and forwarding of account credentials or database records to third parties [S11 @2026-11-22]. Record the collection and entry locator and use the card's particulars to look for the death or burial record.
+
+### Search regional memorial-card collections
+
+**Privacy gate:** <!-- privacy-gate: contact --> The user’s reply address and, if needed for a lookup, the decedent’s name and known death date go to the Heimatverein Altenberge. Keep survivors’ details in the private research log.
+
+For a death linked to Altenberge, ask the Heimatverein Altenberge’s [Ortsgeschichte und Genealogie group](https://www.heimatverein-altenberge.de/aktivit%C3%A4ten/genealogie-und-ortsgeschichte/) how to consult its *Totenzettel* collection, even if the online *Ortsfamilienbuch* has no entry [S17 @2026-12-11] [S18 @2026-12-11].
+
+For a lead in the Oldenburger Münsterland, download the Oldenburgische Gesellschaft für Familienkunde’s *Totenzettel und Sterbebilder* name indexes for [DVD 1](https://www.familienkunde-oldenburg.de/wp-content/uploads/2014/07/totenzettel_personenregister.pdf#page=2) [S19 @2026-12-11] and [DVD 2](https://www.familienkunde-oldenburg.de/wp-content/uploads/2014/07/totenzettel2_personenregister.pdf#page=1) [S20 @2026-12-11], then search both PDFs locally. Use a matching index entry to choose the disc and read the card image [S17 @2026-12-11] [S19 @2026-12-11] [S21 @2026-12-11]. Bound a miss to those two indexes.
+
+**Collection terms.** Look under *bidprentjes*, *doodsprentjes* and *rouwprentjes* in Dutch-language catalogues [S22] [S25] [S26]. Check *rouwbrieven* or *doodsbrieven* for a separate set of death notices [S22] [S26]. In Germany use *Totenzettel* and *Sterbebilder* [S22] [S27] and include *Sterbezettel* [S40] [S41]. In Austria also check *Partezettel* for death notices [S22] [S28].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased person’s name goes to the BLF for a guest lookup. Clear the privacy gate in `SKILL.md` before submitting the query and keep survivors’ details local.
+
+For a death linked to Bavaria or the adjoining Austrian border regions [S29 @2026-12-11] [S34 @2026-12-11], choose **Gast** in the [BLF *Sterbebilder* database](https://www.blf-sterbebilderprojekt.de/) to search the free index [S30 @2026-12-11] [S27 @2026-12-11]. Record any guest hit as an index entry [S27 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased person’s surname goes to CompGen’s Metasuche and the BLF database for this lookup [S31 @2026-12-11]. Clear the gate for both destinations before submitting the query.
+
+To search through [CompGen’s Metasuche](https://meta.genealogy.net/), select only **Sterbebilder (Bayerischer Landesverein für Familienkunde e.V.)** and enter the deceased person’s surname [S29 @2026-12-11] [S31 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The user’s name, email address, association, membership number and username go to the BLF on registration [S32 @2026-12-11]. The user’s username and password go to the BLF on sign-in [S30 @2026-12-11]. Clear the gate for the actual fields and have the user enter them directly on the BLF site.
+
+To inspect a scan, have the user sign in to their own BLF account [S30 @2026-12-11]. Members of the BLF, the Gesellschaft für Familienforschung in Franken (GFF) and the Gesellschaft für Familienforschung in der Oberpfalz (GFO) can [register for access](https://www.blf-online.de/user/register) if needed [S27 @2026-12-11] [S32 @2026-12-11]. Check whether the scan is available under the BLF’s 70-year display restriction [S33 @2026-12-11]. If the scan is unavailable, cite the index entry and use its details as leads.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased person’s name goes to the Westdeutsche Gesellschaft für Familienkunde (WGfF). Clear the privacy gate in `SKILL.md` before submitting the query and keep survivors’ details local.
+
+Search the [WGfF *Totenzettel* database](https://www.wgff-tz.de/suchen.php) by the deceased person’s name without signing in [S40 @2026-12-12] [S43 @2026-12-12] [S44 @2026-12-12]. Open the scan alongside the transcription when the entry supplies both [S43 @2026-12-12].
+
+For a Tyrolean lead, browse the surname-initial albums in Christine Schwemberger’s [Sterbebilder Nord- Ost- und Südtirol gallery](https://www.sterbebilder.schwemberger.at/) and open the matching card image [S40 @2026-12-12] [S45 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Open Archives receives the deceased person’s name as the search query. Keep survivors’ details local and clear the privacy gate in `SKILL.md` before submitting the query.
+
+For a death linked to the Netherlands or Belgium, search by the deceased person’s name in the [Open Archives *Bidprentjes* index](https://www.openarchieven.nl/indexen/10/) [S22 @2026-12-11] [S23 @2026-12-11]. Read its source list, keep the contributing collection with each hit, and bound a miss to the collections indexed there [S23 @2026-12-11].
+
+Use [Eric Hennekam’s collection directory](https://www.hennekam.net/bidprentjes-en-rouwbrieven-zijn-vaak-vergeten-bronnen-terwijl-ze-daarvoor-worden-gemaakt/) to find collections for the locality, including collections outside the Open Archives index [S22 @2026-12-11] [S24 @2026-12-11]. Keep the search open if the directory omits the locality [S24 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased person’s surname goes to Genealogie in Limburg. Clear the privacy gate in `SKILL.md` before submitting the query and keep survivors’ details local.
+
+For a Limburg lead, search the [Genealogie in Limburg *Bidprentjes* collection](https://genealogie-limburg.net/bidprentjes) by the deceased person’s surname [S40 @2026-12-12] [S46 @2026-12-12]. Leave the scan filter at **Elk** (all) on the first pass so the results include entries without scans. Open any scan offered for a matching card [S46 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased person’s name goes to CBG Verzamelingen. Clear the privacy gate in `SKILL.md` before submitting the query and keep survivors’ details local.
+
+Look up the deceased in the *Bidprentjes* collection listed in the [CBG collections guide](https://cbg.nl/onderzoeken-starten/cbg-collecties/) [S40 @2026-12-12] [S47 @2026-12-12]. Bound a miss to the searchable descriptions. CBG distinguishes scanning the cards from making them searchable online [S48 @2026-12-12].
 
 ## 2. Read a coffin plate
 
@@ -61,6 +114,10 @@ Have the user sign in to GenTeam or register for their own account if needed [S7
 **A plate that names nobody.** Gorr reports plates engraved only with an endearment such as "Our Darling" or "Baby" [S1]; no independent source opened for this recipe confirms it. Keep such a plate as an unidentified death in the family until a death, burial or cemetery record of a fitting date names the person, and do not assign it from family tradition alone.
 
 **Burial and provenance.** Compare the inscription with the catalogue’s account of recovery. Catherine Mary Harriet Saunderson’s lead plate gives her death as 2 May 1828 at nine months. London Museum records that it was removed from a coffin buried at St Pancras Churchyard (NN3661) [S5]. The churchyard comes from that recovery history. If neither a recovery record nor a family account survives for your plate, leave the route into the collection open and search the burial register independently.
+
+**Missing modern plate.** If the family has no plate among its keepsakes, leave open whether the coffin bore one [S1 @2026-12-12]. For example, South Australia requires an identifying nameplate to stay affixed to a coffin interred in a cemetery or natural burial ground [S49 @2026-12-12].
+
+**Copied coffin inscriptions.** When a parish note reproduces a coffin inscription, as reported in the supplied Předcůvky excerpt [S37†], cite the note as the copy you read. Attribute the stated death date and kinship to the inscription, and take the discovery date and place from the surrounding account. Keep conflicting readings with their locators and compare them with the engraving or a facsimile. For the coffins uncovered at Turnov in 1825 [S38] [S39], Šimák’s transcription of one plate gives 30 August 1612 for the death and points to a facsimile in figure 285 [S38].
 
 ## Return packet
 

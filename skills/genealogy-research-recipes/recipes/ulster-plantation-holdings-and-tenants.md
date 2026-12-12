@@ -1,0 +1,41 @@
+---
+id: "ulster-plantation-holdings-and-tenants"
+title: "Trace an early Ulster holding from plantation grant to tenant evidence"
+summary: "Use Ulster plantation surveys, the circa 1659 returns and estate papers to distinguish an original grantee from later owners, tenants and residents."
+kind: "records"
+scope: {"platforms": [], "tasks": []}
+privacy: "none"
+gates: []
+guardrails: [{"id": "ULSTER-PLANTATION-HOLDINGS-AND-TENANTS-01", "text": "Record the original grant, later tenure and actual residence as separate claims."}]
+handoff: ["irish-probate-and-deed-recovery", "ulster-freeholder-poll-records"]
+checked: null
+checked_basis: null
+capabilities: {"browse": ["plantation documents, circa 1659 returns and estate inventories"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1793}
+---
+
+# Trace an early Ulster holding from plantation grant to tenant evidence
+
+## Identify the grantee and the land
+
+Record the original grant, later tenure and actual residence as separate claims. Read *servitor* in the Ulster plantation scheme as a grantee drawn from Crown military or government service in Ireland. Distinguish that category from English or Scottish undertakers and Irish grantees. Copy the grantee, grant date, barony and named lands. Use a dated survey to check occupation separately. Compare the stated grant conditions with the survey’s evidence of who was actually there [S1] [S2].
+
+For the surveyed plantation, use PRONI’s *Plantations in Ulster, 1600–41* to identify a document and its original reference. Start with document 5 for the surviving excerpt of Carew’s 1611 survey of Strabane. If your clue is to a tenant, use a rental or lease as a separate source. Document 29 illustrates the 1636 Balfour rental in County Fermanagh [S2].
+
+## Read the townland return
+
+Use Séamus Pender’s *A Census of Ireland, circa 1659* and the British Library’s Add MS 72876 A–DD catalogue to choose the county and barony before interpreting a missing townland. For Fermanagh, the manuscript reference is Add MS 72876 E [S3 @2026-12-11] [S4 @2026-12-11].
+
+For a listed place, copy its total, named *tituladoes* and the English and Scots and Irish counts under the headings the return uses. Keep a recorded zero, a blank and an omitted townland distinct. Use the named column for person leads, and keep conclusions from the counts at townland level [S1] [S3].
+
+## Follow a Castle Coole holding into estate papers
+
+For a Castle Coole lead, use the Coole or Manor Atkinson sections of the Earl of Belmore’s 1881 *History of the Two Ulster Manors of Finagh and Coole*. The passage on page 149 explicitly leaves some under-tenants unidentified. Carry the dated holding and its townland into the estate papers even when the book gives no name for the household [S1] [S5].
+
+Open PRONI’s Belmore Papers under D3007. Check D3007/A for title deeds and leases, D3007/B for rentals and accounts, and D3007/D for maps, surveys and valuations. Verify that a file covers the townland and period before interpreting a missing name [S6 @2026-12-11] [S7 @2026-12-11].
+
+When an estate changes hands between the earliest townland return and the first named tenant entry, compare nearby settlement evidence to choose other townlands to search. Treat timing from the ownership change as a hypothesis until dated leases or rentals place the family on either side of the proposed move [S1] [S6].
+
+## Sources
+
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/ulster-plantation-holdings-and-tenants.md).

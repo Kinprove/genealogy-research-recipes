@@ -45,6 +45,11 @@ Search the FamilySearch outward index as a second way to locate a BT 27 entry [S
 
 For Irish emigration to America via England, record the Irish Sea crossing and the transatlantic sailing as separate legs. According to the supplied Claire Bradley excerpt, emigrants could travel overland before the ocean crossing to a different English port, such as Portsmouth or Southampton [S9†]. Use ports that served the destination in the travel window as search leads.
 
+In accounts of Eastern European emigration before the First World War, read *transmigrant* as a
+traveler passing through Britain on the way elsewhere [S19]. Allow for a rail transfer to a
+different departure port. Liverpool and Glasgow are onward port leads according to the supplied
+Emily Garber excerpt [S18†] [S19].
+
 ## Recover a missing list or entry
 
 Check the whole ship itinerary before logging a miss. Use BT 26 for arrivals from beyond Europe
@@ -52,9 +57,23 @@ and the Mediterranean and BT 27 for sailings whose final destination lay beyond 
 Check intermediate ports on a qualifying itinerary, including passengers who left outward ships
 at those ports [S2] [S8].
 
-Apply MyHeritage’s Irish-port cutoff at independence in 1922 to both collections [S1]. A miss for
-an 1878–1888 inward voyage may reflect sparse survival. The Board of Trade destroyed many of those
-early lists in 1900 [S1] [S2].
+For a separate sailing that started in continental Europe and ended in Britain, treat a BT 26
+miss as a coverage gap. Browse by ship and date in surviving lists from the continental departure
+port and use BT 27 for the qualifying onward sailing [S8] [S21].
+
+Test a direct Atlantic sailing against a British transfer. Use the Hamburg–Hull and
+Liverpool–United States pairing reported in the supplied Garber excerpt as a candidate route
+when the itinerary fits [S18†] [S20]. Browse Hamburg’s direct lists for an overseas sailing and
+its separate indirect lists for 1854–1910 for a Hull crossing [S21]. For a candidate transfer,
+compare the passenger details on the Hull-bound list and the Liverpool BT 27 list and check that
+the dates allow the connection before linking the voyages [S8] [S20].
+
+After Irish independence in 1922, MyHeritage’s stated Irish-port coverage in both indexes is
+limited to Northern Ireland [S10 @2026-12-11] [S11 @2026-12-11]. Log a miss for an arrival at or
+departure from any other Irish port after the cutoff as a coverage gap.
+
+A miss for an 1878–1888 inward voyage may reflect sparse survival. The Board of Trade destroyed
+many of those early lists in 1900 [S1] [S2].
 
 When a name search misses and the ship or port is known, use the port arrangement and BT 32 registers for 1906–1951 to locate a candidate list. For dates before 1908, the registers cover only Southampton, Bristol and Weymouth. Use the month before 1920 and check the sailing date where the register gives one [S2].
 
@@ -75,6 +94,11 @@ missing from other records. MyHeritage’s 1957 inward example shows all three f
 Keep current or permanent residence separate from the proposed address and intended residence.
 A proposed address and intended length of stay describe plans for this voyage. Look for a later
 historical record showing where the passenger actually lived [S3] [S4] [S5].
+
+Use the agency or theatre named in the performer’s own proposed U.K. address on the inward list,
+even when other performers on the sailing give different destinations [S15] [S16]. Browse
+contemporary programmes or trade papers by agency or venue name around the arrival date to look
+for evidence of an engagement [S17].
 
 For an inward list, test a visit, return or onward journey before inferring settlement. MyHeritage
 describes lists filed at each U.K. stop on qualifying voyages, so an entry can record a transit
@@ -116,6 +140,13 @@ Search the destination’s arrival records and next relevant census using the st
 lead. Search contemporary newspapers by ship and sailing date for evidence of the trip’s purpose
 [S4] [S6].
 
+On an outward list, copy any strike-through or tick beside the name and any accompanying note.
+Corroborate boarding before recording the crossing [S13]. According to the supplied *Heir Hunters*
+excerpt, the presenters read a strike-through as a possible missed sailing and used a tick on a
+later list as a boarding clue [S12†]. If the crossed-out entry is for a sailing scheduled on the
+day of a fatal accident, browse later outward lists by port, date and ship where known. Use a
+corroborated later crossing to establish that the same person was alive after the accident [S14].
+
 Report each leg’s direction, vessel, date, ports, archive series and page or image locator. Include
 the literal field labels, stated travel plans, candidate companions and any missing sheets or
 voyages. Record which lists you checked and which gaps reflect coverage or survival. Leave
@@ -130,4 +161,4 @@ identity, residence or travel purpose open where corroboration is missing [S1] [
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/uk-ireland-passenger-list-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/uk-ireland-passenger-list-recovery.md).

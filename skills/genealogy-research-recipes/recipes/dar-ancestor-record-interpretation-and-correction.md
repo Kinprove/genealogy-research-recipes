@@ -7,7 +7,7 @@ scope: {"platforms": ["DAR Genealogical Research System"], "tasks": ["future app
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "DAR-ANCESTOR-RECORD-INTERPRETATION-AND-CORRECTION-01", "text": "When a red notice requires new proof, record what the next applicant on that patriot must prove."}, {"id": "DAR-ANCESTOR-RECORD-INTERPRETATION-AND-CORRECTION-02", "text": "Do not infer from the notice that a member has lost membership."}, {"id": "DAR-ANCESTOR-RECORD-INTERPRETATION-AND-CORRECTION-03", "text": "Do not look up or contact living members admitted on a flagged paper."}]
-handoff: ["evidence-proof-judgment", "us-military-pension-file-recovery"]
+handoff: ["evidence-proof-judgment", "us-military-pension-file-recovery", "virginia-revolutionary-public-service-claims"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["DAR Genealogical Research System Ancestor records", "DAR Genealogical Research System Descendants index", "DAR Genealogical Research System Member records", "DAR Library Catalog", "FamilySearch Revolutionary War rolls"], "local_script": [], "extensions": [], "data_transfer": ["upload", "request"], "contact": ["contact"]}
@@ -39,7 +39,11 @@ For proving the generations themselves, use [evidence/proof judgment](evidence-p
 
 ## 1. Extract the record field by field
 
+When a source gives a patriot's **Ancestor #** [S31 @2026-12-11], search by that identifier in the **Ancestor Number** field on the GRS Ancestor tab [S32 @2026-12-11]. If several results share a name, select the full Ancestor record by its matching number [S33 @2026-12-11].
+
 Search the Ancestor tab by a surname prefix if the family's spelling misses the entry, and record DAR's standardized surname separately from the form in the underlying records [S8 @2026-11-20]. Start with a known deceased descendant in the Descendants tab when you have a later generation but no patriot number. Search for names as they could have been filed, including nicknames, and follow the result to the full Ancestor record. From that record, follow the lineage links for the historical branches you need. [S17 @2026-11-20], [S18 @2026-11-20]
+
+Check whether the matched person is the qualifying patriot or appears elsewhere in the lineage, following the advice reported in the community excerpt [S30† @2026-12-11]. For a Member or Descendants hit, open the linked full Ancestor record [S18 @2026-12-11]. Use a descendant match as a lineage lead and attribute the listed service only to the patriot named on the Ancestor record [S8 @2026-12-11].
 
 If the Ancestor search yields no match, keep looking for service independently. A patriot enters the index through a verified DAR application or supplemental, so a miss only describes the result in that index. [S8 @2026-11-20], [S10 @2026-11-20], [S15 @2026-11-20]
 
@@ -49,9 +53,15 @@ DAR describes its databases as proprietary information not to be redistributed, 
 
 Read the service description to see what DAR credits. Check military, civil and patriotic service, including supplies, loans of money and care for the wounded outside the person's immediate family. DAR lists Boston Tea Party participation as patriotic service. For a claimed participant, check whether the record credits that act or a different service. [S13 @2026-11-20], [S16 @2026-11-20]
 
+When an Ancestor entry lists a single contribution, look for other wartime roles, following the advice reported in the supplied livestream excerpts [S1†]. When a Virginia entry credits someone for supplying goods, use [Virginia public service claims](virginia-revolutionary-public-service-claims.md) to check for a separate role as commissioner. Evaluate the office and supply evidence separately [S34].
+
 For a military lead, use the listed service dates and any company or regiment number to narrow the search, following the advice reported in the interview excerpts [S14† @2026-11-20]. Browse FamilySearch's *United States, Revolutionary War Rolls, 1775–1783* (National Archives microfilm M246) by state and military unit. Compare the dates and unit in the underlying record with the DAR entry before treating it as corroboration. [S19 @2026-11-20]
 
+Use a captain named in the **Service Description** to locate the company in the underlying service records, even when the DAR entry gives no unit number. [S33 @2026-12-12], [S36 @2026-12-12]
+
 Open the full Ancestor records when several patriots share a name. The **Pension Number** field, when present, can refer to a pension granted to the patriot or the spouse [S8 @2026-11-18], [S9 @2026-11-18]. In the verified application and supplemental listings, look for the patriot's child through whom each applicant descended and that child's spouse [S8 @2026-11-18], [S10 @2026-11-18].
+
+Check the linked descendant listing for a birth date for the patriot's child. If it gives a date, record it as a transcription from the filed paper [S17 @2026-12-12] and use it to look for the child's birth record [S36 @2026-12-12].
 
 Compare the likely place and period of service from independent records with the service description and wartime residence in each full Ancestor record [S8 @2026-11-22]. Use the fit to rank same-name candidates, following the method reported in the case-study excerpts [S21† @2026-11-22]. Keep candidates open when the source evidence cannot distinguish them.
 
@@ -91,9 +101,13 @@ The 2014 edition of DAR's Genealogy Guidelines (partially read) describes the me
 
 Record the paper's approval date and check which links the evidence actually supports. Some older papers used DAR's short form, which can omit intermediate generations even on a verified application. Mark omitted or unsupported links for evidence review. [S10 @2026-11-20]
 
+Check older papers for gaps in their supporting files, following the advice reported in the supplied livestream excerpts [S1† @2026-12-12]. DAR returned supporting documents on request until about 1984, so many earlier papers lack those documents on file [S10 @2026-12-12]. When a needed document is absent, follow the paper's citations to the underlying records.
+
 Inspect the space above a marriage date on the record copy, following the advice reported in the livestream excerpts [S27†]. Based on the inspected section of SAR's application guide, read a check or slash directly above the date as a mark of verification for that date and a center check over “married” as an indication of earlier verification [S28]. Follow the supporting citation or earlier paper as appropriate, and leave an omitted place unresolved.
 
 A lineage notice reports a lineage error; do not read it as a finding about the patriot's service. The same tutorial notes that the general notice "Problems Have Been Discovered With At Least One Previously Verified Paper" may or may not apply to the user's lineage [S5 @2026-11-16]. Compare the papers named in the comments and the paper numbers marked "EL" with the paper the user's own line rests on [S2 @2026-11-16]. Record the result as applies, does not apply, or not yet known.
+
+When earlier and later papers disagree on lineage, compare them side by side at the disputed parent–child link, following the advice reported in the supplied livestream excerpts [S1†]. Use the record copies and supporting documents from §1 to trace each version to its evidence and test both against the underlying records [S35]. Keep the link open until the evidence resolves the disagreement.
 
 DAR does not retroactively change information on previously accepted applications or supplementals. It notes the error in the database and leaves the paper as it was verified, because the papers are the historical record of DAR membership. [S2 @2026-11-16] Do not infer from the notice that a member has lost membership. Report that the notice governs new applications and supplementals and leaves the member's paper as verified, and state no conclusion about the member's standing.
 

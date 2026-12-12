@@ -4,13 +4,13 @@ title: "Recover land instruments through indexes, book series and entry files"
 summary: "Trace a land record through both index directions to the right instrument and book, or a federal patent to its entry file."
 kind: "records"
 scope: {"platforms": [], "tasks": ["grantor/grantee indexes, ambiguous book locators, separate book series, delayed recording, a surname search that missed the alternative index entry, Swedish property-book room/successor references and changed parcel designations, Bavarian property-protocol creators and tax-book identifier/volume handoffs, or cash-sale, bounty-land and homestead supporting packets."]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "LAND-INDEX-BOOK-SERIES-RECOVERY-01", "text": "Keep both index directions, the instrument and recording dates, and the original locator visible, so one missed surname entry or guessed book does not become a false absence."}]
 handoff: ["historical-map-record-recovery", "tax-roll-observation-workflow", "us-federal-land-entry-file-recovery"]
 checked: "2026-11-05"
 checked_basis: "checked 5 November 2026"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Records by type", "group": "Land, tax, probate and directories", "order": 3750}
 ---
 
@@ -125,9 +125,33 @@ If the taxpayer is missing, check whether the roll uses the payer’s or estate 
 
 **Maryland parcel leads.** When a deed search misses a known historic site, use a modern tax map to locate a candidate parcel, following the advice from the available excerpt [S129 @2026-11-21]. Pan to the known locality in the Maryland Department of Planning's FINDER Online map and turn on Tax Maps or Parcel Boundaries [S132 @2026-11-21]. Use Parcel Boundaries in Baltimore City, which has parcel data but no state tax maps [S133 @2026-11-21]. Record the county, map and parcel numbers where shown. Verify the historic tract against deed descriptions or recorded plats before carrying a modern outline back in time [S133 @2026-11-21].
 
+**Jersey Settlement deeds, North Carolina.** For a tract around Swearing Creek in the Yadkin valley, start with Bladen for the early 1740s [S187], [S188], [S189]. Search both Bladen and Anson for the 1748–1750 transition. The governor proclaimed Anson in 1748, and the Assembly established it by statute in 1750 [S189]. Continue in Anson, then use Rowan from 1753 for the tracts it took from Anson north of the Granville line [S189].
+
+If the Bladen index misses an early acquisition, keep it unresolved because the early deed record has gaps [S187 @2026-12-11], [S190 @2026-12-11]. Browse the 1738–1779 Bladen deed transcript using the journal's State Archives locator 11.002 [S191 @2026-12-11]. Check the whole transcript for the parties because its deeds are out of date order [S191 @2026-12-11]. If the transfer is still missing, read later conveyances of the same tract for a recital of the earlier grant or deed [S190 @2026-12-11].
+
+**Granville District, North Carolina.** John Carteret’s proprietary land office closed on his death in 1763 [S198]. Keep settlement during the gap open [S197]. For a tract occupied in that interval, follow the historical county into the state land entries created under the November 1777 act, which gave certain earlier occupants who had improved vacant land priority to enter it. If the entry was contested, look in the county court records for evidence of the bounds and priority of occupation [S199].
+
 **North Carolina grants.** Follow a hit in Ancestry’s North Carolina land-grant files [S112 @2026-11-18] to the matching grant in NC Land Grant Images and Data, which includes North Carolina grants for land now in Tennessee [S113 @2026-11-18]. Match the county and file number where available. Open the grant’s Virtual Shuck and look for the survey among the loose-document images even if you already have the envelope summary or patent-book page [S114 @2026-11-18].
 
 Record the county, file and image for the survey actually retrieved. The cross-site match reported in this livestream is known from the available excerpt and still needs confirmation against the grant and survey images [S111].
+
+**Early North Carolina proprietary grants.** Follow Russell’s suggestion from the available excerpt [S235 @2026-12-12] and use **Query** in NC Land Grant Images and Data to search by grantee [S237 @2026-12-12]. Repeat searches made before the January 2022 addition. Leave the county filter blank on the first pass because some of the added grants omit the county or use an older jurisdiction name [S236 @2026-12-12], [S237 @2026-12-12].
+
+If the search still misses, browse the State Archives of North Carolina’s **No County Given** index cards under **Cards** [S238 @2026-12-12]. Check Margaret M. Hofmann’s *Province of North Carolina, 1663–1729: Abstracts of Land Patents* as a separate finding aid [S236 @2026-12-12], [S239 @2026-12-12].
+
+Use the patent book and page from a query result or Hofmann abstract to open the recorded entry under **Books** [S237 @2026-12-12], [S239 @2026-12-12], [S240 @2026-12-12]. Compare its grantee and tract with the research lead before assigning the grant.
+
+**North Carolina state land entries.** For a late eighteenth-century state grant, record the county land-entry number and date separately from the grant number and issue date [S199], [S269], [S270]. Use the entry number to find the claim in the county’s land-entry book [S199]. Place the recorded claim on the timeline using the entry’s stated date, even if the grant issued years later [S269], [S270]. Compare that entry date with the county’s formation date to establish how soon the claim was recorded [S199].
+
+When a county split falls between entry and issuance for a late eighteenth-century North Carolina state grant, look for the entry in the parent county’s land-entry books [S199]. Search for the issued grant under both historical county names [S209], [S210]. Record the county named in each record. Compare the watercourses and adjoining tracts across the entry, survey and grant before linking them [S199].
+
+If two Wilkes County grant entries for the same grantee give the same acreage and county file number but different grant numbers, flag a possible duplicate [S197], [S200]. Compare the file and grant numbers as written and read each cited patent-book entry and any surviving surveys for the tract calls and location. Count the acreage once if the records point to the same grant, and leave the total open if they do not resolve the match [S201].
+
+**Southwestern Pennsylvania and Virginia claims.** When a Virginia claim surfaces for a tract in the former disputed area, check for a later Pennsylvania resurvey and patent [S211 @2026-12-11]. The boundary compact preserved qualifying earlier rights [S212 @2026-12-11]. Take the claimant and tract description from the Land Office’s *Virginia Entries* (series 17.209) or *Returns for Virginia Claimants* (series 17.210) to the Pennsylvania warrant registers to locate the survey return [S213 @2026-12-11]. Record each instrument’s date and issuing authority. Compare the tract descriptions before linking them.
+
+When a Pennsylvania patent describes adjoining land as vacant and a survey names an adjoiner, compare the shared boundary calls and the dates the records describe [S211]. Use any tract references on a warrantee township map to retrieve the adjoining tract’s own warrant and survey [S214]. Leave vacancy unresolved if the evidence does not establish the tract’s status at the date in question.
+
+For a Pennsylvania warrant that gives an interest start date, copy that date separately from the issue date [S211]. For an application under the 1784 land-office act, look for the justices’ certificate stating whether and when the tract was improved. The act used the timing of improvements to set interest [S215]. Require separate evidence placing the warrantee on the tract before dating residence.
 
 **South Carolina.** Records were kept by district for long periods, so search a place under both "X District" and "X County" [S65]. The seven judicial districts date from 1769, not 1766 as a community post gives [S65], [S66]. The 1785 act laid out counties inside the districts; in 1800 most counties became districts, and from 1 January 1800 to 16 April 1868 the districts were the principal administrative units while counties survived mostly as geographical names; the 1868 constitution renamed the districts counties [S66], [S67]. For 1769–1799, also search the district that contained the county; for 1800–1868, read "district" as the county-level unit.
 
@@ -172,12 +196,42 @@ versions differ. Read the key table printed at the front of the actual volume an
 instructions; do not substitute a Soundex code or assume a Campbell or Cott index uses the
 same key. [S37]
 
+**Jefferson County, Ohio.** In a deed index arranged by surname initial, scan the shared pages once for all target surnames that begin with that letter, following the presenter's advice from the available excerpt [S231†]. Apply any given-name subdivisions and repeat the scan in each relevant date range and index direction [S234]. The Ohio Genealogical Society's microfilm inventory lists a Jefferson County grantee–grantor index dated 1800–1869 [S233].
+
+**Pennsylvania deed indexes.** When the key uses a two-letter surname prefix, combine it with the given-name initial to find the entry page [S223], [S224]. If the index has surname-initial sections with given-name letters across a key table, open the section and select the given-name column [S223]. If the page groups full surnames, find the surname group before scanning the given-name column [S223]. When a surname section runs by recording date, scan every row in the relevant span after applying any given-name subdivision [S223], [S225].
+
+**Philadelphia historical deeds.** Browse the recording-year groups for the surname initial and use the given-name subdivision where shown [S223], [S226]. Copy the series designation with the book and page [S226].
+
+**Love County, Oklahoma.** For an early Marietta City land-tax lead, use the tax year and tract description to select the Township 7 South, Range 2 East deed index. Include the county recordings from November 1907 when the search reaches statehood [S244], [S245]. If the indexes in hand start in 1914, check the titles and opening pages of volumes shelved with their spines turned in for the earlier run [S244].
+
+For a Love County deed executed from 1904 to statehood, start with the tract index for county recordings from November 1907 and search through the likely filing window [S245], [S247], [S248]. Record the deed's execution and recording dates separately.
+
+Check the coverage on the County Clerk’s **Search Land Records** link before interpreting a miss [S247 @2026-12-12], [S249 @2026-12-12]. The linked search lists index data and scanned images from January 1979 [S250 @2026-12-12]. Use the clerk’s tract indexes and deed books for a recording window earlier than the portal covers [S247 @2026-12-12], [S249 @2026-12-12].
+
+For western tracts covered by *6-7-8 South 1-2-3 West – Book 1*, search that combined index through November 1913. For later recordings, select the separate run for Townships 6–8 South in Range 1 West or Range 2 West, or for Townships 6–7 South in Range 3 West. Search both arrangements when the recording window crosses the change [S244].
+
+When a Love County tract description is missing, use the township and range supplied in the 1900 Chickasaw Nation census heading to narrow the index search [S3]. Check the division’s opening sheet for a named town or village and verify that the household’s sheet belongs to that place before assigning it [S258]. Plot supported places from the census and period newspaper reports on a map with section lines [S3], [S259]. Search each section the locality spans. Use the resulting sections as search leads and leave the household’s parcel unresolved.
+
+Once you have a known town or tract, browse the entries for adjoining sections within the same date window [S3]. Pick those sections from the map [S259] and record each section searched, even if it yields no matches.
+
+If the tract index misses a deed announced in a newspaper, retain the notice's grantor and grantee names and test the opposite east or west range when the other tract evidence supports it [S247]. In Dyer’s Love County example the notice gave Range 1 East and the deed gave Range 1 West [S247]. Compare the parties and full land description in the retrieved deed and preserve the notice's wording separately.
+
+Use the newspaper’s publication year to start the search, then check earlier index entries if that year yields no match [S3]. In the Love County example, a 1914 notice led to a deed executed in October 1913 [S3]. Match the deed’s parties and legal description to the notice and record the execution date from the deed.
+
+**Westmoreland County, Pennsylvania.** Select the index film that covers the surname initial. On a film with several index books, find their title pages in the viewer’s thumbnail grid. Choose the book that covers the surname initial and any stated given-name range [S223 @2026-12-12], [S123 @2026-12-12].
+
+In a Westmoreland single-key Russell volume with given-name rows, skip the surname initial and take the first L, M, N, R or T in the rest of the name. Use that column or **Misc.** if there is no key letter. Read the section number where the column meets the given-name row [S223], [S228]. Find that number in the upper corners of the index pages. Read the number beneath it as the page within the section. Use the surname list on the section’s opening page to find where the target surname’s entries begin [S223], [S228].
+
 Do not screen deed-index entries down to land sales. A county's deed books may also hold
 mortgages, leases, powers of attorney, sales and manumissions of enslaved people, bills of sale,
 indentures and apprentice papers, adoptions, livestock brands, wills and tax lists [S44].
 Retrieve each instrument under the target name. Look for releases of siblings’ claims [S44] and divisions of land among heirs [S45]. Extract the parties and their stated interests even when the index gives only one name.
 
 Many clerks' grantor and grantee indexes list only the first-named grantor and the first-named grantee [S80], [S81], [S82]. A co-heir, co-seller or partner named second may have no entry under their own name, and deeds that settle inheritances, estate disputes and partnerships may have several parties [S80]. When the target is missing, search the index under each relative by blood or marriage, and each partner, who could have been named first; if that also fails, read the deed books page by page for the relevant years [S80], [S82].
+
+If a FamilySearch microfilm search of the Chambers County, Alabama, deed index misses a supported transfer, recheck the relevant surname pages in the courthouse index through the last line [S220]. Follow an *et al.* entry under a plausible co-seller to the deed and check whether it names the target as a party [S220].
+
+For a pre-1850 U.S. county, browse the surname in both deed-index directions for the bounded period, following the presenters’ advice from the available excerpt [S192†]. List same-surname candidates and keep identical names separate until you compare the deed dates, tracts and adjoining owners [S193]. Use the entries as leads to people named in recorded transactions. Verify residence and kinship separately [S193].
 
 ## 2. Copy the locator, then reconcile the alternative entry
 
@@ -196,6 +250,8 @@ book-series label, book/page as written, tentative reading, correction basis and
 
 **Check:** The fetched document matches the indexed parties and locator. The second index entry
 checks retrieval; it does not create independent evidence of the underlying transaction.
+
+In the Westmoreland Russell index, when the entry gives a township, record it as the tract location. Keep the index date as the recording date and take the volume and page to the deed book [S223]. In the Westmoreland example, a match on name and township led to a deed naming a different spouse [S223]. Compare any spouse named in the deed with independent evidence for the transaction date before assigning a same-name hit.
 
 Align the entry and page or sequence in parallel registers, translations and compiled indexes. In a Texas index, bracketed notes added by the compiler identify final grants [S24]. Attribute such a locator to the compiler, then retrieve the grant. The repeated entry supplies no independent confirmation of the original statement.
 
@@ -223,23 +279,47 @@ result, verified document extent and any conflict between the supplied and retri
 **Check:** A miss in deed volume 12 does not settle an index reference to an unspecified volume
 12. Record which series was tested and what makes an alternative series plausible.
 
+**Chambers County, Alabama.** Read `M` in the historical combined deed and mortgage index as a mortgage marker [S220]. Take the volume and page to the separate mortgage books before treating a deed-book miss as a missing or misindexed record [S220], [S221].
+
+**Privacy gate:** <!-- privacy-gate: request --> A mortgage lookup sends the series, volume and page and any required party names to the Chambers County Probate Office and may disclose the requester's identity. Apply the privacy gate and Record requests rules in `SKILL.md` before sending it.
+
+If you have left the courthouse, request the indexed mortgage by series, volume and page from the Probate Office's Recording & Public Records staff [S220 @2026-12-12], [S222 @2026-12-12].
+
 **Clay County, Minnesota.** In FamilySearch's *Minnesota, Clay County Land and Property Records, 1872-1947*, open **Browse All … Images** [S127 @2026-11-21]. Use the separate grantor and grantee index groups, deed books or tax deed book that fit the instrument and date [S128 @2026-11-21]. For a purchase, choose the grantee surname range and take the **Book/Page** reference to the matching deed-book volume [S126 @2026-11-21], [S128 @2026-11-21]. In your own viewer, use the printed page to confirm the location before citing the viewer image number [S126 @2026-11-21].
 
 **Frederick County, Maryland.** Use the *1792–1795* abstracts for libers WR 11 through WR 13, following the lead from the available excerpt [S134 @2026-11-21], [S135 @2026-11-21]. Keep `WR` in the book reference. It identifies the books kept under clerk William Ritchie, and 11, 12 and 13 are deed-book numbers [S135 @2026-11-21], [S136 @2026-11-21]. Take the full liber and page to the Frederick County Court Land Records, Maryland State Archives series C814, where WR 11, WR 12 and WR 13 are C814-41, C814-42 and C814-43 respectively [S136 @2026-11-21]. Search WR 13 itself for 1796 entries because the archive dates that book 1794–1796 [S136 @2026-11-21].
 
 **Belmont County, Ohio.** Follow the deed-abstract lead from the available excerpt to find the book and page [S137 @2026-11-21]. Choose by original volume and recording period. Heritage Books lists A–C (1800–1811), D–F (1811–1817), G (1817–1820) and H and J (1820–1824) [S138 @2026-11-21], with later books K and L (1824–1828) and M and N (1828–1830) [S139 @2026-11-21], [S140 @2026-11-21]. Use the Recorder's **Historic Indexes** when an abstract gives no lead, and take the volume and page to the Recorder's deed images [S141 @2026-11-21].
 
+**Jefferson County, Ohio.** Start an early county deed search with Deed Book A, following the lead from the available excerpt [S231†], [S232]. Mary E. DiThomas's extracts include deeds dated 1788–1806 in Book A [S232]. For an instrument dated in 1806, check Book B as well because both books contain deeds dated that year [S232].
+
 **Highland County, Virginia.** Follow the presenter's advice from the available excerpt to find both the general deed indexes and the deed books [S121 @2026-11-20]. Look up FamilySearch Catalog entry 533216 for deed books dated 1847–1885 and general deed indexes dated 1847–1981 [S122 @2026-11-20]. In your own account, open the access notice for the index film and the deed film separately. Use a FamilySearch center or affiliate library if the notice allows that location [S123 @2026-11-20]. Affiliate libraries have access to only some restricted films [S124 @2026-11-20]. If the needed film is inaccessible or the index points beyond the listed deed-book years, match the index or book to a reel in the Library of Virginia's Highland County microfilm inventory [S125 @2026-11-20].
+
+**Isle of Wight County, Virginia.** For an older citation to “Great Book,” follow the deed-record lead from the available excerpt of the interview and check mixed deeds-and-wills volumes [S260† @2026-12-12]. If the cited date fits 1715–1726, check *Deeds, Wills, Great Book*, volume 2, parts 1 and 2, on Library of Virginia reel 3 [S261 @2026-12-12]. For FamilySearch, check the *Deeds and wills* listing cited under Catalog entry 372417 [S262 @2026-12-12]. Match the record type, date and printed page, keeping the separate wills pagination at the end of part 2 distinct [S261 @2026-12-12]. A title-only miss leaves the citation unresolved.
+
+**North Carolina state grants.** For a late eighteenth-century grant, check the deed books of the county where the tract lay for the county registration even when the state patent-book entry is in hand [S263], [S264]. If a later deed conveys part of the grant, retrieve the registration and the later deed by their own county book and printed page references [S263]. Compare their land descriptions. Keep the county registration and state patent locators and dates separate.
+
+For Rutherford County, start with the copies cited as FamilySearch digital film 7517762 for Deed Book 7–9 and 7517764 for Deed Book 22–23 [S265]. Verify the book label and printed page on the image.
 
 **Casey County, Kentucky.** Search party names in both index directions and carry the recording date, tract description and book/page into the deed lookup [S166 @2026-11-22]. For historical deeds, check your eligibility and date coverage in the clerk's CCLIX route before using it [S167 @2026-11-22]. If the online route does not cover the search, use the Casey County deed books listed by the Kentucky Department for Libraries and Archives [S168 @2026-11-22].
 
 **Richmond County, Virginia.** Use the *1714–1715* abstracts identified from the available excerpt as a locator for entries from Deed Book 6 [S169 @2026-11-22]. The publisher describes the volume's deed extracts as pages 194–274 through 1 September 1714 [S170 @2026-11-22]. Use reel 2 for Book 6 and check Book 7 on reel 3 for later recordings, including 1715 [S171 @2026-11-22].
 
+For a Richmond County deed in Deed Book 7, choose Ruth and Sam Sparacio's abstract volume by court session and page range. The *1718–1719* volume identified from the available excerpt [S181† @2026-12-11] covers pages 274–457 and court sessions from 16 August 1717 through 4 November 1719 according to Heritage Books [S182 @2026-12-11]. Search that volume's name or place index and copy any Deed Book 7 page the abstract gives [S182 @2026-12-11]. For the December 1719 session, use the *1719–1721* volume, which picks up Book 7 at page 458 with the 2 December court [S183 @2026-12-11]. Take the deed-book page to Book 7 on the Library of Virginia's reel 3, and use the book's own index if the abstracts give no lead [S171 @2026-12-11].
+
 **Richmond City, Virginia.** Use the *1790–1794* Hustings Court abstracts identified from the available excerpt and listed in the local bibliography [S172 @2026-11-22], [S173 @2026-11-22]. Carry the recorded book and page to the city's Hustings Deeds series at the Library of Virginia. For 1792, consult both No. 1 on reel 1 and No. 2 on reel 2 if the abstract gives no definite book reference [S174 @2026-11-22].
 
 **Westmoreland County, Virginia.** Use Michael R. Marshall's abstracts identified from the available excerpt [S175 @2026-11-22]. Select the volume for Deed Book 12 part 3 and Book 13 [S176 @2026-11-22], Book 14 [S177 @2026-11-22] or Book 15 [S178 @2026-11-22]. Carry the book and page of the underlying entry into the Library of Virginia's Deeds & Wills series. The inventory lists all of Book 12 on reel 11, Books 13 and 14 on reel 12, and Book 15 on reel 13 [S179 @2026-11-22].
 
+**Westmoreland County, Pennsylvania.** Use the catalog title *Deeds, 1773-1886; Index* to find deed books and both index directions in FamilySearch [S223 @2026-12-12], [S227 @2026-12-12]. Check the book and index coverage separately. If the needed volume falls outside the listing or the film cannot be viewed, use the Pennsylvania State Archives’ Westmoreland County microfilm inventory. It lists deed books from 1773 to 1897 and separate grantor and grantee indexes [S229 @2026-12-12].
+
 Search the recorder’s miscellaneous books by family name. In Hamilton County, Ohio, miscellaneous instruments went into deed books until 1859 and then into Miscellaneous Books, with powers of attorney and partnerships among the types given separate books. The county guide lists decrees, marriage certificates, name changes, depositions, dower, wills and patents, and places Army discharges to 1865 in Miscellaneous Book 1 [S83]. An out-of-state divorce decree or medical licence may also have been recorded locally [S84]. Check the book’s own index and the county’s coverage dates.
+
+**Love County, Oklahoma.** Include the miscellaneous series when following early tract-index entries for leases or mortgage releases. For a lease indexed to volume 1 or a mortgage release to volume 5, test the indexed page in *Miscellaneous Records 1* or *Miscellaneous Book 5*, respectively [S244]. If the tract index gives no lead, check any surviving grantor and grantee indexes to the miscellaneous records [S246].
+
+Treat `Cert` in the early Love County tract index as a lead to a certificate of purchase. When the index gives a volume and page without a series, test that locator in both *Deeds* and *Miscellaneous Records*. Confirm the document type on the retrieved page [S3].
+
+When an early Love County instrument identifies a co-buyer or other associate, follow entries under that person alone for the same section and date window. Read the full party list in each relevant instrument, including any leases and right-of-way contracts in *Miscellaneous Records* [S3].
 
 After you find a deed, read the deeds recorded the same day and several pages before and after it, for other transactions by the same people or for nearby land [S85]. Deeds that one grantor brought in together can be recorded one after another, and Genealogy Tip of the Day warns that some of them may not have been indexed [S86].
 
@@ -263,9 +343,57 @@ original grant. [S5, S6]
 
 Before accepting that "the courthouse burned", find out what was lost: some courthouses lost all their records and others only some, so establish the record types and years destroyed, office by office [S89], [S90], [S91]. Ask the county genealogical society, the public library and the courthouse; search the state archives and state library, which may hold copies of county records, and the National Archives for federal records about the same people [S89], [S90]. Then look for the records made to replace the lost ones. Texas acts of 1874 and 1876 required the re-registration of original deeds whose records had been destroyed [S92]. A North Carolina private act of 1873 provided for restoring Watauga County's burned records, and an owner could instead prove a burned deed in court by their own affidavit and other secondary evidence [S93]. Search the later recording books, the court records of such proofs, and any affidavits or depositions about ownership [S90], [S93]. Record each as a later statement about the earlier instrument, as for a re-recorded deed above.
 
+**Hancock County, Tennessee.** Allow for gaps from the two courthouse fires [S194 @2026-12-11], [S196 @2026-12-11]. The Tennessee State Library and Archives inventory lists the deed index and volumes J–L starting in October 1879 [S195 @2026-12-11]. For an earlier acquisition, check the later deed books and the separately filmed loose chancery files [S195 @2026-12-11]. Use the TNGenWeb index to reel B-1801 for earlier deed and land-dispute leads [S196 @2026-12-11]. If the surviving evidence establishes residence alone, leave ownership and acquisition unresolved [S194 @2026-12-11].
+
+When a chancery pleading mentions a land entry, record separately what the filer says about whether the claimant took the entry out of the land office and whether a grant issued [S271]. Use the claimant’s name and tract description to look for the entry and the issued grant as separate records [S208]. Keep grant issuance unresolved when the pleading is the only evidence.
+
+### New York City deeds filed before 1966
+
+For deeds filed before 1966 with the City Register for the Bronx, Brooklyn, Manhattan or Queens,
+start at the Land Records Research Library in the Queens City Register Office [S252 @2026-12-12].
+For Staten Island, use the Richmond County Clerk [S252 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The ACRIS lookup sends the property's borough and street address to the NYC Department of Finance. If those fields identify someone who may be living, apply the privacy gate in `SKILL.md` before submitting them.
+
+For a historical property address in the four City Register boroughs, open **Find Addresses and
+Parcels** in ACRIS. Enter the borough, street number and street name, then select **Find BBL**
+[S252 @2026-12-12]. Carry only the borough, block and lot into the historical search. Apply the
+[Living people rule](../SKILL.md#living-people) to any inquiry about a present-day owner who may
+be living.
+
+If the historical street name returns no match, follow Moriah Amit's suggestion
+from the available excerpt and identify the present name before retrying [S251†]. Compare the
+house number and site on dated fire insurance maps, then check the modern parcel against the
+period block and lot before selecting an index entry [S253].
+
+For Brooklyn recordings from about 1900 to 1959, look up the block and lot in the *Brooklyn Real
+Property Books* at the Queens City Register Office [S254 @2026-12-12], [S255 @2026-12-12]. Copy
+the indexed buyers and sellers and the **liber and page** for each candidate deed
+[S254 @2026-12-12]. Keep any miss bounded to the books and years searched.
+
+**Privacy gate:** <!-- privacy-gate: request --> A Brooklyn deed copy request sends the indexed locator, recording date, document type, page count and any required identifying details to the Brooklyn City Register. Apply the privacy gate and Record requests rules in `SKILL.md` before sending a request about anyone who may be living.
+
+For a Brooklyn microfilm copy, take the liber or reel and page, recording date, document type
+and page count to the Brooklyn City Register Office [S255 @2026-12-12]. Compare the parties
+and parcel description in the deed with the index entry before marking the locator resolved.
+
+### Polish land books: verify custody volume by volume
+
+For a historical Polish land book (*księga gruntowa* or *księga wieczysta*), check the relevant state archive’s inventory and the district court’s land-register division (*Wydział Ksiąg Wieczystych*), following the advice from the available excerpt of the conference discussion [S216† @2026-12-12]. For the Przemyśl area, check the State Archive in Przemyśl’s fond `56/2400/0`, the collection of land books and files assembled by the Przemyśl courts [S217 @2026-12-12]. Court rules provide for inspection of old and unmigrated books held by the division [S218 @2026-12-12]. Record the holding institution and reference for each volume. An archive hit for one volume settles only that volume’s location.
+
+If you find an electronic successor, keep its number separately and continue tracing the paper volume. The 2003 migration rules excluded deleted entries [S219].
+
+**Privacy gate:** <!-- privacy-gate: request --> A volume request sends its historical locality and book number to the state archive or court division and may disclose the requester’s identity and the record subject’s name. Apply the privacy gate and Record requests rules in `SKILL.md` before sending it.
+
+If a needed volume is still unlocated, check the access rules and request the historical volume by locality and book number from the archive or court division that may hold it. Record any referral against that volume.
+
 ### Danish property registers: follow the parcel and the earlier folio
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Danish property lookup sends the supplied address or cadastral district and parcel number to Tinglysningsretten. If that locator identifies anyone who may be living, apply the privacy gate in `SKILL.md` before submitting it. Follow the [Living people rule](../SKILL.md#living-people) for any inquiry about a present-day owner who may be living.
+
 For a known historical property, open **Fast ejendom** on [Tinglysning.dk](https://www.tinglysning.dk/) and use its supplied historical address or *ejerlav* and *matrikelnummer* [S142 @2026-11-22], [S180 @2026-11-22]. For pre-digital deed and encumbrance copies, look for the scanned *akt* under **Øvrige oplysninger** [S180 @2026-11-22]. For an older deed or cancelled right, look in the historical *tingbøger* [S144 @2026-11-22]. The digital register shows some historical title entries, and the scanned file can retain some cancelled documents. Other cancelled rights were withdrawn before scanning [S144 @2026-11-22], [S145 @2026-11-22].
+
+In the signed-in lookup, select the property's address in the results to see its current registrations. Look under **Adkomster** for the latest deed and **Servitutter** for easements and any declarations listed there [S142 @2026-12-12], [S180 @2026-12-12], [S267 @2026-12-12]. Open a digitally registered document from its linked date and serial number [S180 @2026-12-12]. For a scanned easement, start with the entry's own file reference (*akthenvisning*) when given. A shared easement's copy may be filed with another property [S267 @2026-12-12].
 
 In Rigsarkivet's Arkivalieronline, open **Ejendomme → Digitaliserede tingbøger** for 1927–2000. Choose the property's judicial district, then its cadastral district and parcel number [S142 @2026-11-22], [S143 @2026-11-22], [S146 @2026-11-22]. If the leaf is a replacement and the entry predates it, look for the earlier leaf in *omskrevne tingbogsblade*. Look separately under *skøde servitut* for historical deed or easement copies [S143 @2026-11-22]. Use the archive's separate regional guide for South Jutland [S143 @2026-11-22].
 
@@ -278,6 +406,8 @@ Carry a register's volume and page or registration date into the *skøde- og pan
 If the party's name in the deed index is uncertain, find the historical property in *Historiske Kort*. Read any named cadastral map and look up the parish protocol (*sogneprotokol*) and *hartkornsekstrakt* by parish or *herred*. Compare the names written there with the church-book name, then search each supported form in the *navneregister* [S142 @2026-11-22], [S148 @2026-11-22], [S149 @2026-11-22].
 
 For a historical transfer, read nearby protocol folios for separately entered mortgages, declarations, parcel sales or probate extracts. Follow the *realregister's* separate references as well, including entries for leases, marital or lifetime-support agreements and any other indexed document. In the Ulfborg example the *realregister* points to a baptismal certificate at volume 45, page 115 [S142].
+
+If the historical title chain points to inheritance, look for a registered will extract or probate attestation (*skifteattest*) among the protocol entries for that parcel [S142], [S268]. Record the type and locator of the protocol entry separately from any original will or probate record it cites.
 
 If a register or protocol marks an entry *udslettet*, record the cancellation against the specific registration and copy its date. Follow any separate volume and page to the cancellation entry [S142].
 
@@ -557,13 +687,23 @@ local transfer records decide [S55].
 **Check:** A later registration does not move the underlying transaction to that year.
 Do not fill an absent date from an index column whose meaning remains unknown.
 
+Date fieldwork from the surveyor’s statement of when the tract was surveyed, and record any later survey filing separately [S207]. For a historical Tennessee purchase grant, use the surveyor’s certificate to establish the field date and keep the land-entry and grant-registration dates in their own fields [S208].
+
 Sort sales by instrument date and record the filing date separately. Deeds entered the books as delivered to the recorder [S94], [S95]. If an instrument is missing near its date, search again around a resale, estate settlement, court case, child coming of age or surviving parent’s remarriage [S85], [S94], [S95]. For a power of attorney, also check the date the resulting deed was filed. A relinquishment could surface when the land became the subject of litigation in another state [S96].
 
+When a nineteenth-century federal patent identifies a tract and a later census places the household in another county, use the patent's land description to search the deed books for the county that had jurisdiction over the tract [S43], [S205]. Search from the known acquisition through a bounded period past the later census [S43], [S206]. Match the deed to the patent by legal description. Keep the census as a dated residence observation and use the deed's own dates for the transfer and recording [S43], [S206].
+
+When a forward search misses the expected transfer of an identified tract, follow Estes’s suggestion and work backward from the latest deed already in hand for that tract [S241], [S242]. Follow prior-deed references and compare the land descriptions before linking each earlier deed [S242], [S243]. Leave the transfer open if the deeds fail to connect it to the earlier holding.
+
 When several deeds concern the same landowner and the expected instrument is missing, use an acquisitions-and-disposals table, following the presenter's advice from the available excerpt [S155]. Match rows by legal description first [S158]. For each side record acreage or fractional interest, date, other party, means of transfer and locator. Use an unmatched tract or share to target the next search. Check splits and conflicting descriptions before treating an acreage imbalance as evidence of a missing transfer.
+
+After a partial sale of a historical North Carolina grant, search the county grantor index under each spouse named as a seller from the sale through the grantee’s lifetime [S263]. Extend the search under the surviving spouse and identified heirs for a bounded period after the grantee’s death to look for deeds covering the rest of the tract [S263], [S266].
 
 Check how, where and when a deed had to be acknowledged. When acknowledgment took place in open court, the grantor had to wait for a session [S97]. In Burke County, North Carolina, the January 1807 minutes preserve an acknowledgment of a July 1805 deed even though the deed books were destroyed [S98]. Search the later sessions before interpreting a delay as absence or dispute.
 
 Compare the opening roster with the names and roles at execution. In one reported deed a woman signed even though she was omitted from the opening list [S26]. Preserve both readings and page references. Verify the role independently before inferring widowhood, incapacity, death or kinship. Signatures copied into a recorded book may be in the clerk’s hand [S85].
+
+If the index says only “Heirs of” and the cited deed book is unavailable, copy the collective wording and locator as written. Leave the individual grantors and any widow’s signature unresolved [S256 @2026-12-12]. The 1835 Claiborne County example points to Deed Book L [S256 @2026-12-12]. The Tennessee State Library and Archives microfilm inventory goes from Book K to Book M in that part of the deed series [S257 @2026-12-12].
 
 Before reporting a grantor's wife absent from a sale, read the recorded instrument through its
 acknowledgments for a release or separate-examination clause. If none appears, search later index
@@ -596,7 +736,11 @@ Before that page-by-page read, test the two routes by which land often left an o
 - **Title by will or descent.** If the last recorded deed predates several later owners, search the probate records of each in turn. A series of wills can account for successive transfers without another recorded deed [S102]. Intestate descent also may leave no separate instrument of transfer [S82].
 - **A forced sale.** Land sold for unpaid taxes or to satisfy a judgment was conveyed by an officer, so the deed is not under the owner's name in the grantor index [S82], [S103], [S104]. Search the grantor index under "Sheriff" and under the sheriff's own name, look for separate sheriff's or treasurer's deed books, such as the Laramie County, Wyoming, treasurer's deeds for property sold at tax sales, and look for the sale in the court records [S82], [S104], [S105].
 
+For an intestate Pennsylvania landowner, pair earlier purchases from the grantee index with post-death distribution instruments from the grantor index [S223]. Match the legal descriptions in the retrieved instruments. If the deed search leaves the distribution unresolved, look for the tract and the parties with an interest in it in the county’s Orphans’ Court partition records [S230].
+
 When tracing a mortgage payoff, search the release or satisfaction index and read the original mortgage entry through its margins. Pennsylvania provides for indexing the satisfaction and annotating the mortgage, in the margin when the record format permits [S107]. Check the left-hand column where a clerk could enter payment [S104]. If no release appears, search for a foreclosure in court and for the resulting sheriff’s deed or other sale in the deed indexes [S104], [S106]. Document the missing release and leave the payment status open.
+
+When a historical U.S. deed-book entry is in hand and you need the signed instrument, check the grantee's surviving papers [S186]. Use this lead where local practice returned the signed deed to the purchaser after recording [S185], as Neill describes in the search-result excerpt [S184†].
 
 When an original deed survives outside the recorded book, read any clerk's endorsement giving
 the book, page or acknowledgment date. Use it to find the recorded copy, then compare the two
@@ -604,6 +748,8 @@ texts instead of assuming the transcription is exact. Where a court ordered reco
 order or minute book for that entry and keep its date in its own field. The
 [deed-process explanation](https://www.youtube.com/watch?v=gWPPN9DUUSc) motivates this crosswalk.
 Endorsement and court-order practice varied, and the source shows no example endorsement. [S4]
+
+Inspect both sides of a surviving historical deed for the grantor’s signature or mark and any recording endorsement, and log any side you could not inspect [S202], [S204]. Classify a handwritten deed-book transcription as a recorded copy even if it includes the grantor’s name in the signature line [S203], [S204].
 
 ## 5. Carry a U.S. federal patent lead into its separate entry file
 

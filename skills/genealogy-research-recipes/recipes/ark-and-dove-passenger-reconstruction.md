@@ -11,7 +11,7 @@ handoff: ["published-book-catalogue-and-full-text-discovery", "land-index-book-s
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2750}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2761}
 ---
 
 # Test an Ark or Dove passenger claim in early Maryland records

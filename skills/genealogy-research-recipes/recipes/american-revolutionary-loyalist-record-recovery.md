@@ -22,6 +22,12 @@ Use this recipe to follow a suspected American Revolutionary Loyalist from a col
 
 If a source mentions an oath, read the text and record the government or authority to which allegiance was sworn. Search local repositories for civilian oaths under the jurisdiction and year, and use the oath as a dated act of the signer [S1].
 
+In a postwar Loyalist affidavit, attribute each wartime duty to the witnesses who describe it. For forwarding dispatches, record the stated sender and recipient. If a later account suggests the person also tracked Patriot forces, attribute that inference to the later account, as in the case reported in the Ancestry transcript excerpt [S16†] and the original PBS episode transcript [S17].
+
+Record what a British military promissory note or certificate for civilian provisions promises to pay. On occupied Long Island, a demand for supplies could produce a certificate for later payment. Require separate evidence of actual payment and of the supplier’s allegiance [S8] [S9].
+
+In a cattle-raid account from Westchester’s Neutral Ground, use “Cowboys” as a lead to Loyalist raiders. “Skinners” can refer to Patriot raiders. Verify the band or its commander before using the label to assign a person’s allegiance [S8] [S10].
+
 Use the Library and Archives Canada Loyalist guide to identify the relevant regiment and search muster records under its unit name and dates. Check its War Office 28 Headquarters route and the Maritime Loyalists’ Muster Master’s Office collection where relevant. Record the roll’s unit and period before weighing a miss [S1 @2026-11-22] [S3 @2026-11-22]. For state confiscation and United States service searches, use [military service routing](us-military-service-type-record-routing.md) and [state legislative petitions](state-legislative-private-act-petitions.md).
 
 For wartime New York City activity, use Timothy M. Barnes’s *Loyalist Newspapers of the American Revolution 1763–1783* to choose the title variant and the dates to search. In a property notice, record the person’s stated role alongside the house or lot. If the notice describes a planned sale or departure, look for a later conveyance or arrival before adding it to the chronology [S1] [S5].
@@ -29,6 +35,10 @@ For wartime New York City activity, use Timothy M. Barnes’s *Loyalist Newspape
 ## Recover the compensation papers
 
 Search the Loyalist Claims Commission in both AO 12, the bound records, and AO 13, the unbound papers. For a missing or thin entry in one series, check the other using the claimant, residence and quoted evidence. Use the University of New Brunswick guide to select an index, then carry the reference into the relevant papers [S1 @2026-11-22] [S2 @2026-11-22] [S7 @2026-11-22].
+
+For a Loyalist who fled to New York, search for the compensation claim in Ancestry’s *UK, American Loyalist Claims, 1776–1835* [S11 @2026-12-11] [S12 @2026-12-11]. When browsing AO 13, choose the colony where the loss occurred, even if the claimant took refuge elsewhere [S13 @2026-12-11].
+
+Use the claims search for a possible loss in the September 1776 New York City fire. Check the date, place and stated cause of the loss before assigning it to the fire [S11] [S14]. Record former residences, named relatives and belongings as the claimant listed them [S11] [S15].
 
 Read the claimant, property, witness and decision separately, including when the claimed loss was rejected. Search widows and other women by their own names as possible claimants or witnesses. Record any explicit relationship in testimony with its speaker and context [S1] [S2].
 

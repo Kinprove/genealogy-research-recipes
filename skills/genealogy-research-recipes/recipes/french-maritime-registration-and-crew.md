@@ -1,7 +1,7 @@
 ---
 id: "french-maritime-registration-and-crew"
-title: "Trace a nineteenth-century French sailor through maritime registers and crew rolls"
-summary: "Use an inscription maritime entry and a French crew roll to test where a nineteenth-century sailor went or stayed ashore."
+title: "Trace a French sailor through maritime registers and crew rolls"
+summary: "Use an inscription maritime entry and a French crew roll to test where a sailor went or stayed ashore in the nineteenth or early twentieth century."
 kind: "records"
 scope: {"platforms":[],"tasks":[]}
 privacy: "none"
@@ -14,7 +14,7 @@ capabilities: {"browse":["record catalogues and original images"],"local_script"
 router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1380}
 ---
 
-# Trace a nineteenth-century French sailor through maritime registers and crew rolls
+# Trace a French sailor through maritime registers and crew rolls
 
 Use this recipe when a French military recruitment entry says the man was a sailor, or when a ship or port supplies the first clue to his career or apparent emigration.
 
@@ -28,10 +28,14 @@ For a ship departing Bordeaux, use its name, approximate sailing date and port t
 
 Check the sailor’s whereabouts on the ship’s departure date before placing him aboard. In the case reported by MyHeritage, a sailor remained on the Bordeaux roll for pay while he was still in hospital ashore. [S1]
 
+Use the 4 E crew-roll index for warship rolls dated 1904–1961 at the Service historique de la Défense in Brest [S5 @2026-12-11]. For a *Friant* lead dated 1910–1912 [S4 @2026-12-11], match the ship’s name and the dates of the individual rolls to the service period.
+
+Verify the vessel’s type in a naval finding aid before narrowing the search. Look for *Friant* under *croiseur* even if the lead calls it a *cuirassé*. [S4] [S6]
+
 ## Test the overseas identity
 
 Compare the French record’s occupation and release or disembarkation dates with the proposed emigrant’s dated records. If the chronology conflicts, check the maritime record for later annotations or an inquiry. Keep a relative’s reported overseas town and trade as attributed leads and verify both in records from that place. [S1]
 
 Return the district and registration number, ship and voyage locators, dated proof or uncertainty for the relevant leg, and the evidence joining the two identities. Use [French departmental routing](french-departmental-record-routing.md) for the recruitment register, [U.S. immigration search](usa-immigration-search-recovery.md) for arrival evidence and [evidence judgment](evidence-proof-judgment.md) to resolve conflicts.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/french-maritime-registration-and-crew.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/french-maritime-registration-and-crew.md).

@@ -10,7 +10,7 @@ guardrails: [{"id": "23ANDME-MATCH-RESEARCH-01", "text": "The expensive mistake 
 handoff: ["ai-for-dna-research", "evidence-proof-judgment", "unknown-parentage-wato", "xdna-phasing-judgment", "ydna-mtdna-interpretation"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
-capabilities: {"browse": ["23andme", "dna-painter"], "local_script": [], "extensions": ["Genea browser extension (optional)"], "data_transfer": ["export", "link", "third-party-tool", "upload"], "contact": ["contact"]}
+capabilities: {"browse": ["23andme", "dna-painter"], "local_script": [], "extensions": ["Genea browser extension (optional)"], "data_transfer": ["export", "link", "publish", "third-party-tool", "upload"], "contact": ["contact"]}
 router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 210}
 ---
 
@@ -50,6 +50,16 @@ kind of evidence.
 Open the relevant profile and make a short capability sheet. Record the date, account/profile,
 available tools, and any eligibility or sharing message shown on screen.
 
+**Privacy gate:** <!-- privacy-gate: link --> A shared 23andMe account gives everyone who uses
+the account access to each sibling's genetic data and full DNA Relatives list. [O36 @2026-12-11]
+Answer the privacy gate in `SKILL.md` before registering a kit to the shared account.
+
+Register siblings' kits in one family account only with each tester's permission for that access.
+Under the shared sign-in, use the profile menu to select each sibling and check DNA Relatives
+for that profile. A sharing connection can appear in **Your Connections** across profiles.
+Verify that DNA Relatives lists the person as a match to the selected sibling before recording
+the match. [S46 @2026-12-11] [O36 @2026-12-11]
+
 | Capability | What to check | Useful output |
 | --- | --- | --- |
 | DNA Relatives | Participation, available list and filters | Match identities and displayed amounts |
@@ -67,6 +77,26 @@ regional availability, and match-list limits change. A missing button deserves a
 check; a withheld comparison belongs in the worksheet as **unavailable**. Participation and
 ancestry sharing disclose different fields; record both. [O1]
 
+**Privacy gate:** <!-- privacy-gate: publish --> Opting in makes the tester's display name
+visible to their 23andMe matches. Each match can see their predicted relationship to the
+tester and the percentage they share.
+[O1 @2026-12-12] Check which other profile details and ancestry results the settings
+expose, and answer the privacy gate in `SKILL.md` before enabling matching.
+
+If the tester wants to enable DNA Relatives, open **Manage Preferences** in **DNA Relatives**
+or go to **Account Settings → Privacy/Sharing** for the selected profile. Opt in after
+the privacy gate clears. [S19 @2026-12-12] [O1 @2026-12-12]
+
+To check the chip requirement for the expanded DNA Relatives list, open the selected profile's
+**Account Settings → Personal Information** and read its genotyping chip version. Premium
+Ancestry requires V5, so a profile tested on an older chip needs a chip upgrade to qualify.
+[S41 @2026-12-11] [O34 @2026-12-11]
+
+For a side-by-side comparison, choose a separately purchased kit only if it can
+have its own profile and the original will stay accessible.
+[S60 @2026-12-12] A **Chip Upgrade** applies the new results to the existing profile
+and combines raw data from both analyses in the same file. [O53 @2026-12-12]
+
 Read DNA Relatives as a capped list of the closest matches, not a roster of everyone who tested.
 23andMe's Premium Ancestry page advertises up to 5,000 DNA Relatives for members
 [O28 @2026-11-12]; practitioners reported a 1,500-match list without a membership from 2021 to
@@ -77,16 +107,62 @@ distant cousin missing from a full list may sit below the cap: record `not in th
 not `not tested` or `not related`. One endogamous side can fill the list with distant matches.
 In Perl’s 1,500-match list, just 88 matched his mother even though both parents had tested [S32 @2026-11-12]. Count that as the maternal representation in the retained list, not a count of maternal relatives who tested.
 
+When two DNA Relatives rows are confirmed as separate kits from the same tester, count
+both toward the displayed list size and count that person once in the distinct-person
+total. Keep unconfirmed duplicates unresolved. [S60, O28]
+
+When an expected relative is missing, keep their opt-in status open even if their 23andMe
+test is confirmed. DNA Relatives compares only profiles that opt in.
+[S43 @2026-12-11] [O33 @2026-12-11]
+
+For a managed profile with matching off, check **Family Tree** separately. After opt-out,
+the tree can retain directly connected or manually entered relatives. Record those
+placements independently of the DNA Relatives list.
+[S56 @2026-12-11] [O48 @2026-12-11]
+
+When a branch has ties to Russia or Ukraine and few matches appear, check who can enter
+the pool. DNA Relatives excludes tests from other labs. [S50 @2026-12-11] [O45 @2026-12-11]
+The direct-shipping list omits both countries, and international kits must be used and
+returned from the country they were shipped to. [O46 @2026-12-11] Limit the finding to the
+visible matches and leave the branch connection open.
+
+For an adoptee's birth-family search or another search for an unknown close relative, check
+any already authorized 23andMe DNA Relatives list even if another database yielded only
+distant matches. A person who tested for 23andMe's health reports can also opt in to DNA
+Relatives. [S49 @2026-12-11] [O39 @2026-12-11]
+
+Treat a missing autosomal match as **no match reported** and keep the relationship open.
+Use the 7 cM figure cited by Family Locket [S40 @2026-12-11] to check individual segments.
+23andMe's published detection criterion calls for at least one continuous matching segment
+longer than 7 cM with at least 700 matching SNPs [O33 @2026-12-11]. A sum of shorter
+segments can exceed 7 cM while leaving that criterion unmet.
+
 For a requested visibility pause, check matching participation, existing Connections and the
 actual ancestry/health sharing scope for each managed profile separately. Record the states
 actually offered; do not assume a matching opt-out stops established sharing or deletes data.
 The [2023 Connections correction](https://dna-explained.com/2023/10/29/23andme-dna-relatives-connections-event-history-report-and-other-security-tools/)
 motivates this check without guaranteeing current controls or invisibility.
 
+For an authorized matching pause, select the tester's profile and opt out through
+**DNA Relatives → Manage Preferences** or **Account Settings → Privacy/Sharing**.
+Reopen the participation setting on that profile and verify it is off. Expect the profile
+to lose access to its DNA Relatives list during the pause. [S68 @2026-12-12] [O1 @2026-12-12]
+
+If the tester also wants to end established sharing, open **Your Connections** for that
+profile. Use the gear beside each connection the tester wants to end and choose **Remove
+Connection**. Recheck the list and record which connections remain.
+[S68 @2026-12-12] [O68 @2026-12-12]
+
 Practitioners described a returned chromosome browser and newly introduced clustering in
 2026; current official help describes both tools. Check access for this profile; help pages can retain
 outage banners alongside feature documentation. A returned browser does not establish that
 an all-match segment export also returned. [S1, S3, O2, O3]
+
+When **Historical Matches** is available, open the individual match profile. Use the
+period, burial site and grave goods, where given, to place the person in historical
+context even if the profile has no name. [S59 @2026-12-12] [O51 @2026-12-12]
+Leave the exact relationship open even when **Your Genetic Relationship**
+shows **Significantly related**. [O52 @2026-12-12]
 
 Choose the output before choosing a tool: use recipes 1–3 for family leads and pairwise
 amounts, recipe 4 for matching segments, recipe 5 for parent-side information, and recipes
@@ -105,6 +181,8 @@ everyday procedures alongside the less obvious permission and data-format distin
 | --- | --- | --- |
 | Build an anchor worksheet | Record each match's amount with you and with an identified anchor | 1 |
 | Recover family clues | Capture profile surnames, locations and an external tree link | 1 |
+| Share the tester's tree link | Verify the hosted tree's audience before saving its URL in the profile | 1 |
+| Shortlist by geography | Filter by reported grandparent birthplaces or open profiles from the DNA Relatives Map | 1 |
 | Search archived notes | Filter the actual notes field in a dated relatives CSV | 1 |
 | Find a willing contact | Work newest/activity information and another member of the target cluster | 1 |
 | Maintain a connection queue | Record requests and find accepted partners with Connections filtering | 1 |
@@ -160,6 +238,92 @@ everyday procedures alongside the less obvious permission and data-format distin
    likely to respond. Ask for a specific connection or a specific ancestry question.
    Record the request date and the permission still needed. [S1]
 
+When building out the tester's tree, first work matches you can place through the tester's
+parents to second-great-grandparents. [S71] Keep a proposed line through a fifth-great-grandparent
+open when a distant cousin is missing. The two testers can inherit too little DNA in common
+to be detected as a match. [O33]
+
+When checking for new matches, open **DNA Relatives** and choose **Sort by → Newest
+Relatives**. [S65 @2026-12-12] The order surfaces relatives who opted in recently.
+[O4 @2026-12-12] Keep their test dates open unless established separately.
+
+On the selected match's profile, scroll to **Relatives in Common** and choose
+**View Relatives in Common** if shown. [S55 @2026-12-11] [O5 @2026-12-11] [S2 @2026-12-11]
+
+Check the headings before reading the percentages. In the layout with the shared relative's
+name first, the second column gives the percentage shared between you and that relative.
+The third gives the percentage shared between the selected match and that same relative.
+[S55 @2026-12-11] [S1 @2026-12-11] Treat the provider's predicted relationships as estimates.
+[O5 @2026-12-11] If the table offers no sort by sharing with the selected match, scan that
+match's column for the highest percentages throughout the list. [S55 @2026-12-11]
+
+When your anchor is a tested full sibling, use the current sharing settings to check the
+percentage they share with each mutual match in **Relatives in Common**. [S42 @2026-12-11]
+Family Locket describes pairwise percentages appearing without Open Sharing. [S1 @2026-12-11]
+Check sharing permissions separately for the **Shared DNA** overlap field. [O5 @2026-12-11]
+
+To find an external tree link, open each shortlisted match and inspect that person's side
+of **Family Background**, on the right in the two-column view. The link is optional. Check
+the individual profile before marking its link field empty.
+[S35 @2026-12-11] [O31 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: link --> Saving an external tree URL gives the tester's
+DNA Relatives the link through 23andMe and can expose any living relatives visible at
+the destination. Answer the privacy gate in `SKILL.md` before saving.
+
+Copy the URL of the intended hosted tree and check what a match would see at that address.
+For MyHeritage, check guest and member access separately. For a collaborative tree,
+review the linked branch's current entries before sharing it. Save the verified URL in
+**DNA Relatives → Edit Profile**.
+[S57 @2026-12-11] [O31 @2026-12-11] [O49 @2026-12-11] [O50 @2026-12-11]
+
+In **Family Background**, use any labeled grandparent birthplace to choose which side of
+the match's family to investigate. Leave the **Family surnames** entries unassigned to a
+grandparent until other evidence places a name on that branch.
+[S50 @2026-12-11] [S51 @2026-12-11] [O47 @2026-12-11]
+
+Search DNA Relatives for the target surname. Check each promising profile's displayed name and
+reported family surnames to see where the name appears. Try the **Family Names** filter separately
+when it offers the surname. Keep leads from either field when looking for a tester on the target
+line, including matches who display a different surname.
+[S44 @2026-12-11] [O4 @2026-12-11] [O31 @2026-12-11]
+
+When you have no target surname yet, scan **Family Names** for recurring names reported by
+matches. Select one that could help trace the branch and inspect the resulting profiles.
+Frequency alone gives no branch assignment. [S50 @2026-12-11] [S51 @2026-12-11] [O4 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: publish --> Adding a family surname to the tester's profile
+makes that family information visible to their DNA Relatives on 23andMe and can disclose a living
+relative's surname. Answer the privacy gate in `SKILL.md` before saving it.
+
+Use the DNA Relatives **Search** box for a surname missing from the **Family Names** choices.
+If the tester wants a documented family surname visible on their profile, add it with
+**Edit** in **Family Background**, where offered, and check whether it appears in **Family Names**.
+Treat the resulting matches as leads for the named branch.
+[S35 @2026-12-11] [O4 @2026-12-11] [O31 @2026-12-11]
+
+To shortlist by grandparent birthplace, select the country under **Ancestor Birthplaces**.
+The country selection includes matches who report at least one grandparent born there.
+Use the secondary choices for two, three or four grandparents when the question calls for
+that narrower group. [S50 @2026-12-11] [O4 @2026-12-11]
+
+If a known match drops out under a surname or birthplace filter, clear that filter and check
+the match's **Family Background**. These filters depend on information that matches can
+leave blank. [S50 @2026-12-11] [O4 @2026-12-11] [O31 @2026-12-11] Treat an empty field as
+unknown and keep the match under consideration if other evidence supports the branch.
+
+When investigating a named ancestor, record the match's descent as **unassessed** if your
+review is limited to **DNA Relatives** surname or place searches [O4 @2026-12-11] and
+automatic **Family Tree** placements [O29 @2026-12-11]. Keep that status when the search
+returns no hits. [S58 @2026-12-11] Check an accessible pedigree for the specific line and use the
+permitted comparisons in recipe 4 to assess segment sharing while descent remains open.
+[O2 @2026-12-11]
+
+If the authorized account offers the **DNA Relatives Map**, zoom to the region of interest.
+Select an individual marker and open the match's profile from its summary. The map shows
+locations the matches chose to report. Use **Ancestor Birthplaces** to check where their
+grandparents were born. [S50 @2026-12-11] [S52 @2026-12-11] [O4 @2026-12-11]
+
 **Privacy gate:** <!-- privacy-gate: link, contact --> Connection requests open further DNA
 comparisons between the tester and living matches, and the questions below ask those matches for
 family details; answer the privacy gate in `SKILL.md` before sending either.
@@ -177,6 +341,21 @@ these clues directly in the worksheet, keyed to the match ID. A compact note suc
 `branch=unknown; place=Tulchin; tree=URL; question=grandparents; evidence=reported` makes
 later filtering practical without upgrading a reported clue into an identified ancestor.
 The note format is synthesis; the historical export is not a current availability promise. [S7]
+
+To recover an existing match note, open the individual profile and scroll to the bottom.
+Check there before marking the worksheet's note field empty.
+[S35 @2026-12-11] [S36 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: export --> Copying match notes and tree links takes living
+matches' tree URLs and any family information in the notes into the user's local worksheet.
+Answer the privacy gate in `SKILL.md` before copying.
+
+Copy useful notes and any external tree URL into the local worksheet under the match ID. Keep the
+worksheet on the user's own device so later review can start there.
+
+For a review queue, use the star for completed reviews if it is free for that purpose. Open
+**Profile features → Favorites** to retrieve starred matches. Keep branch and relationship
+assignments in the worksheet. [S35 @2026-12-11] [O4 @2026-12-11]
 
 **Privacy gate:** <!-- privacy-gate: contact --> Approaching another cluster member contacts a
 living DNA match about the family question; answer the privacy gate in `SKILL.md` first.
@@ -198,6 +377,12 @@ The latter follows the provider's relationship prediction, which can incorporate
 structure. These are different orderings, not interchangeable measurements. The dated 2022 practitioner example highlights
 this particularly for endogamous match lists. [S4]
 
+Read the shared amount in **DNA Relatives** in its displayed unit, usually a percentage.
+[S72 @2026-12-12] [O31 @2026-12-12] If you need cM and only the percentage is shown, use
+recipe 4 to check whether the selected profile has **Advanced DNA Comparison** and whether
+the pair has the required segment-sharing access. [O34 @2026-12-12] [O32 @2026-12-12]
+If the comparison is unavailable, keep the reported cM field blank.
+
 Before selecting a match by an autosomal cutoff or entering an amount into an autosomal
 relationship calculator:
 
@@ -213,21 +398,79 @@ account nor the checked official sorting help establishes that. Avoid transferri
 analysis. Use the provider's labeled amounts and a calculator suited to the quantity you
 actually have. [S4]
 
+For a relationship estimate that calls for cM, prefer the pair's reported cM total when its
+chromosome scope and half/full IBD convention fit the input. Preserve the original percentage
+and the reported cM with their units. [S72, O2]
+
+If only the 23andMe percentage is available and the chromosome scope fits the intended
+comparison, multiply the displayed percentage points by 74.5 for a rough local estimate
+(2% gives about 149 cM). Keep it labeled **estimated cM** alongside the original percentage.
+Use the estimate to shortlist relationships. If X sharing is present or unresolved, leave
+autosomal cM unavailable. [S72, O71]
+
 For close sibling comparisons, also retain the browser's half/full IBD distinction. Before
 using a percentage or total in another calculator, check how both tools count fully identical
 regions. The 2022 sibling article describes a historical 23andMe counting difference; do not
 apply its conversion automatically to a current output. Preserve the original amount and
 tracks instead of silently treating unlike totals as equivalent. [S9, O2]
 
+When a supplied DNA Painter Shared cM Tool result for a close 23andMe match favors
+parent–child or omits full sibling, keep full sibling in play. Counting fully identical
+regions twice can put a sibling total in the parent–child range. [S73, O71]
+Check the same pair's available autosomal comparison for fully identical regions as in
+recipe 4, and use the pedigree to test both candidates. [O72]
+
 The practical question is why this match changed rank, and whether its available evidence
 helps the named branch. A provider prediction remains a prediction even when its ordering
 is convenient. The current help defines the available sorts; check that definition rather
 than reverse-engineering a biological relationship from the order. [O4]
 
+Open the match entry and record the specific prediction and any displayed relationship
+range. Use 23andMe's *Relationship Ranges* and *Detecting Relatives and Predicting
+Relationships* help to explain discrepancies. At the same shared percentage, 23andMe
+generally predicts a closer relationship for longer segments than for more short segments.
+[S47 @2026-12-11] [O37 @2026-12-11] [O33 @2026-12-11]
+
+When DNA Relatives predicts **2nd Cousin**, keep half-cousin and removed-cousin relationships
+that fit the observed sharing in play. Trace both lines of descent to test where each
+candidate relationship would place the common ancestor. [S19, O33, O48]
+
+For the original Relative Finder method, read Henn et al.'s 2012 study of how shared segment
+lengths and counts vary with cousin degree. [S47, S48, O38]
+
+For a close match near 25% shared DNA, keep half-sibling, aunt or uncle to niece or nephew,
+and grandparent to grandchild among the candidates. These relationships overlap in the
+amount of DNA they share. [S64, O33]
+
+Use the testers' self-reported age gap to rank those candidates. Keep the aunt or uncle
+hypothesis open even when the niece or nephew is older. Check the pedigree through the
+connecting parent before discarding a candidate on age. [S64, O65]
+
+For a close match, take the segment count shown in **DNA Relatives** for the same pair
+and report as the shared amount. If **Segments Shared** gives only the sort order, leave
+the count unknown. [S62 @2026-12-12] [O4 @2026-12-12]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The shared DNA amount and segment
+count describe the tester and match and go to DNA Science's SegcM calculator. Answer the
+privacy gate in `SKILL.md` before entering them. Include any required tester sex fields in
+the gate and keep names, kit IDs and segment coordinates local.
+
+After the gate clears, enter the compatible shared amount and segment count in **SegcM**
+if its 23andMe inputs accept both. Check the input rules for X sharing and half/full IBD.
+If the percentage is the only amount reported, use a 23andMe percentage input that also
+accepts the count, or leave the count-based estimate unavailable. Save the inputs and use
+the model's probabilities to prioritize candidate relationships for pedigree checks. [S62, O57]
+
 ## Recipe 3: turn a cluster into a numeric research matrix
 
 Where clustering is available, begin with a known anchor or a target's Relatives in Common.
 Record the selected target and all thresholds before generating the chart. [S1, S2]
+
+On the target match's profile, choose **Cluster Relatives in Common** if it appears beside
+**View Relatives in Common**. [S54 @2026-12-11] [S2 @2026-12-11]
+If the shortcut is absent but clustering is available, open **DNA Relatives Clustering**,
+select the match in the **Relatives in Common** controls, and choose **Update clustering**.
+Check that the chart is focused on the intended match's shared relatives. [O3 @2026-12-11]
 
 **Privacy gate before steps 2 and 4:** <!-- privacy-gate: export, third-party-tool --> The cluster
 CSV holds the listed matches' names and pairwise shared amounts, and loading it into DNA Painter
@@ -260,6 +503,13 @@ permission is unclear, or the matrix cannot be used with handles, keep it in the
    people as exported; do not relabel them as measured biological non-matches. A matrix
 generated under different filters needs its own date and settings.
 
+For step 2, export the current chart's cluster CSV. [S54 @2026-12-12] Look for **Download**
+at the bottom of **DNA Relatives Clustering**. [S2 @2026-12-12] If the control is absent,
+record the cluster export as unavailable for this run.
+
+For step 4, once the privacy gate clears, open **Load → Import CSV** in DNA Painter's
+Matrix tool and select the cluster CSV copy with local handles. [O55 @2026-12-12]
+
 Use two runs for two different questions. A chart centered on you surveys the available
 groups; a chart focused on one relative explores that target's shared-match cohort. Keep
 the target selection with each matrix. If useful known cousins are absent, check the selected
@@ -271,6 +521,23 @@ Use the matrix to select the next identifiable person or willing comparison part
 cluster can guide branch research without naming the common ancestor or establishing a
 same-segment group. Keep that attribution open until the required comparisons and family
 identities are available.
+
+**Privacy gate:** <!-- privacy-gate: export --> A manual matrix copies the tester's and living
+matches' identifiers and shared DNA amounts from 23andMe to the user's local spreadsheet.
+Answer the privacy gate in `SKILL.md` before copying.
+
+Build a manual numeric matrix if the cluster CSV is unavailable or omits useful pairs. Put
+the same match IDs on both axes and add a left-hand column for each match's sharing with
+the tester. Start with a known relative and open their **Relatives in Common**. Copy each
+displayed between-match amount and its unit into the intersection for that pair. Repeat
+with other matches as needed, leave unobserved pairs blank, and use color for identified
+family lines. Update the grid with dated observations as new matches appear.
+[S5 @2026-12-12] [S55 @2026-12-12] [O5 @2026-12-12]
+
+If one anchor is labeled a second cousin to both you and another match, test shared
+great-grandparents as a candidate. Trace each pair through the anchor's pedigree
+independently. The two paths can lead to different great-grandparents of the anchor.
+[S5, O5, O61]
 
 ## Recipe 4: get the segment comparison you can actually perform
 
@@ -286,6 +553,17 @@ a shared genealogical ancestor. A permission-limited result remains unavailable.
 supports a segment hypothesis without identifying the ancestor; inspect the permitted pairwise
 comparisons before assigning an interval. [O5]
 
+On a saved **Relatives in Common** view, keep the date, exact column heading and displayed
+value together. Treat an archived **DNA Overlap: Yes** as a lead. In a 2021 example from
+Estes, both matches overlapped the tester on the same interval and showed no match to each
+other there. Confirm the interval with the three permitted pairwise comparisons below.
+[S68, S69]
+
+If **Advanced DNA Comparison** is missing, check whether the selected profile has a Premium
+membership that includes it. [S67 @2026-12-12] [O34 @2026-12-12] When the match
+profile shows only a chromosome graphic, use the permitted **Advanced DNA Comparison** for
+that pair to obtain numerical start and end positions. [O32 @2026-12-12]
+
 **Privacy gate:** <!-- privacy-gate: link, export --> A connection request asks a living match to
 share more DNA data, and copying the comparison table takes living people's segment data out of
 the account; answer the privacy gate in `SKILL.md` before either.
@@ -300,6 +578,46 @@ before requesting a connection. [S1, O2]
 Where allowed, use the overlap's comparison link or **Compare with more relatives** to reach
 Advanced DNA Comparison. Scroll to the numerical table and copy the selected rows into a
 local spreadsheet. This route is described in the 2026 practitioner accounts. [S1, S3]
+
+If the profile shortcut stalls, open **Ancestry → DNA Relatives** without selecting a match,
+then use **Family & Friends → Advanced DNA Comparison**. Confirm the focal profile, select
+the match as the comparison partner and click **Compare**.
+[S35 @2026-12-11] [O32 @2026-12-11]
+
+If the menu route stalls, open the individual match from **DNA Relatives** and look under
+**Your genetic relationship** for **Compare with more relatives**. Confirm that both profiles
+are selected before clicking **Compare**. If a name fails to load, reopen **DNA Relatives**
+and retry the shortcut. Record unavailable comparisons if access remains blocked.
+[S35 @2026-12-11]
+
+If the current comparison leaves the pair's coordinates unavailable, check the tester's
+saved pre-October 2023 relatives CSV locally. Use chromosome and start/end positions actually
+present for the same pair as dated segment evidence. Keep the current result marked
+**unavailable**. [S67, O59]
+
+If DNA Relatives offers no longest-segment sort, open each shortlisted match in
+**Advanced DNA Comparison** where sharing permits. [S53 @2026-12-11] [O32 @2026-12-11]
+Use the largest reported segment length in cM for that pair. [O2 @2026-12-11]
+The **Segments Shared** sort orders matches by segment count. [O4 @2026-12-11]
+Leave the length unknown for unavailable comparisons.
+
+Read each colored track as sharing with the selected primary profile. Two autosomal
+tracks can overlap on different parental copies. Return to **Compare**, choose one match
+as the primary profile if eligible and compare it directly with the other match. Record
+triangulation only for the interval reported in all three pairwise comparisons.
+[S35 @2026-12-11] [O2 @2026-12-11]
+
+When the direct comparison runs but shows no match at the overlap, record **no segment
+reported** for that pair and interval. If the anchor's segment is phased, investigate the
+other parental copy as a candidate. Check the comparison's reporting limits and seek
+positive transmission evidence before assigning a side. [S35, S37]
+
+To test an aunt or uncle placement with a tested full sibling, use the three permitted
+pairwise comparisons. Look for substantial autosomal sharing across intervals where both
+siblings match the candidate and the siblings share neither copy with each other. This
+IBD011 pattern supports fully identical sharing between the candidate and the siblings'
+parent. Check the comparison's reporting limits and whether the candidate could be related
+through both parents before using the pattern to favor an aunt or uncle. [S64, O64]
 
 Preserve the focal profile, comparison partner, chromosome, start/end positions, cM, SNP count
 if supplied, units, genome build if supplied, and retrieval date. Preserve half/full IBD
@@ -365,14 +683,60 @@ relative and check their placed branch. Do not assume that the left/right order 
 mother's and father's sides. The 2023 unknown-grandparent workflow combines these anchors,
 tree placements and Relatives in Common. [S8]
 
-Treat an automatic Family Tree placement as a hypothesis. 23andMe estimates placements
-from shared DNA and ages, considering the predicted relationships among matches when it
-chooses which tree to show. [O29 @2026-09-04]
+Open **Family & Friends → Family Tree** and treat an automatic placement as a hypothesis.
+23andMe estimates placements from shared DNA and ages, considering the predicted
+relationships among matches when it chooses which tree to show.
+[S57 @2026-12-11] [O29 @2026-12-11]
+
+When a DNA Relative is missing from the generated tree, check whether they fell outside its
+initial selection of up to 20 opted-in matches predicted to be third cousins or closer.
+[S19 @2026-12-12] [O29 @2026-12-12] [O30 @2026-12-12] Close relatives with an existing sharing
+connection can also appear. [O29 @2026-12-12] If a second cousin or closer opted in after the
+tree was generated, look for them in the unplaced list under **Add a relative**. [O30 @2026-12-12]
+
+Check the match's placement against your researched tree and look for new historical records
+outside 23andMe. [S66 @2026-12-12] The U.S. Family Tree's **Records & Archives** search was
+retired in July 2025. Check any relevant records already saved to the tree, which remain
+accessible in the account. [O29 @2026-12-12]
+
+If your account shows who placed you in their **Family Tree**, record the placement as that
+person's proposed relationship. 23andMe documents both predicted placements and manual edits
+and describes edited relationships appearing in **Relatives in Common**. Check separately for
+access to the full tree. [S35 @2026-12-11] [O30 @2026-12-11]
+
+Look for the match's placement in your own tree first. Inspect a match's full tree only
+if the owner has granted viewer access. For a tree you manage, review the audience in
+**Invite viewers** if the control is available.
+[S56 @2026-12-11] [O29 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: upload --> Entering relatives' names sends those names
+and their Family Tree positions to 23andMe. Check visibility to DNA Relatives, connections
+and authorized tree viewers, and answer the privacy gate in `SKILL.md` before saving.
+
+Label documented ancestors from the parents upward. Select a known, non-genotyped
+ancestor's circle, choose **Add basic info**, and enter the verified name. Leave
+unidentified circles unnamed. [S57 @2026-12-11] [O30 @2026-12-11]
 
 A large age gap can occur within one generation, according to the podcast excerpt. [S33†]
 When one branch repeatedly had children at younger ages than the other, keep a
 same-generation relationship in play. Count the parent-child links from each match to
 the candidate common ancestor to test the predicted generation. [S34]
+
+**Privacy gate:** <!-- privacy-gate: export --> The local backup copies relationship labels and
+tree edits about the tester and living relatives from 23andMe to the user's own device.
+Answer the privacy gate in `SKILL.md` before copying.
+
+If the signed-in profile offers a tree recalculation request for a disputed close match,
+copy the earlier prediction, tree placement and manual edits to a dated local worksheet.
+[S64 @2026-12-12] [O30 @2026-12-12]
+
+**Privacy gate:** <!-- privacy-gate: contact --> The recalculation request identifies the tester's
+profile to 23andMe. Answer the privacy gate in `SKILL.md` before submitting it.
+
+Have the account holder submit the recalculation request only if they accept having to
+review the placements again. Afterward, compare the same match's DNA Relatives prediction
+and tree placement with the earlier record. Check **Add a relative** for manually added
+relatives moved to the unplaced list. [S64 @2026-12-12] [O30 @2026-12-12]
 
 **Privacy gate:** <!-- privacy-gate: contact --> Asking a candidate family for a tree and
 grandparents' details approaches living people about a possible grandparent line; answer the
@@ -401,6 +765,23 @@ files searched. The [keyword-search discussion](https://genarchivist.net/showthr
 and [a saved-download search thread](https://genarchivist.net/showthread.php?tid=275) report
 these failures without establishing their cause. [S24]
 
+If the haplogroup search gives no usable shortlist, open the individual profiles of
+matches who may descend from the target line. Compare the maternal or paternal haplogroups
+if the match shows ancestry results or shares reports with the tester. Leave unavailable
+results unresolved.
+[S50 @2026-12-11] [O47 @2026-12-11]
+
+To investigate the tester's direct maternal line, start with an autosomal shared-match group
+already narrowed to the target branch. If you are starting from an autosomal match who shares
+the tester's fine mtDNA subclade, open that match's **Relatives in Common** to build a candidate group.
+[S61 @2026-12-12] [O5 @2026-12-12] Check each candidate's **Maternal Haplogroup** on their
+profile where sharing allows. [O47 @2026-12-12]
+
+Prioritize candidates who share the tester's fine mtDNA subclade for direct maternal pedigree
+follow-up. Leave unavailable and broader calls unresolved. Even a shared subclade can follow a
+different path from the autosomal match. Keep the common ancestor and the source of the autosomal
+sharing open until the pedigrees and DNA evidence establish those connections. [S61, O56]
+
 To estimate a target ancestor's haplogroup, search DNA Relatives for that family's rare
 surnames and places. For each hit, document the match's direct female line (for mtDNA) or
 male line (for Y) back to the ancestor. Use profile fields such as grandparents' birthplaces
@@ -414,6 +795,13 @@ woman comes from a linked male relative's result, such as her father's or brothe
 it as his call. 23andMe offers no Y or mtDNA matching: DNA Relatives compares shared chromosome
 segments, so this is not a measured haplogroup match. For a deeper call or the next test, use
 [ydna-mtdna-interpretation](ydna-mtdna-interpretation.md). [S30, O1, O21, O22]
+
+If the DNA Relatives profiles you searched yield no usable haplogroup, limit that finding
+to those profiles and leave the ancestor's assignment open. Build a candidate list by
+tracing the required inheritance path forward from the ancestor's documented children in
+records and trees you already have. [O35] Use the
+[lineage and test coverage workflow](ydna-mtdna-interpretation.md#inventory-lineage-and-test-coverage-before-choosing-another-tester)
+to check those lines for existing results before choosing a tester. [S30]
 
 ## Recipe 6: preserve the five different data products
 
@@ -429,16 +817,57 @@ A raw genotype download does not preserve your match identities or private conve
 A matrix CSV does not preserve matching-segment coordinates. Ancestry Composition coordinates
 describe ancestry assignments; they do not establish a match's shared segment. [S1, S3, S5]
 
+Before a raw-data or account-closure request, have the account holder verify access to the
+inbox on file. 23andMe sends the raw-data ready notice and the closure confirmation request
+to that address. [S49 @2026-12-11] [O41 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: link --> Changing the sign-in email gives 23andMe the
+account holder's replacement address and directs account notices to that inbox. Answer the
+privacy gate in `SKILL.md` before the change.
+
+If the address is stale, have the account holder update it in **Account Settings** and confirm
+the replacement address from the new inbox. For a Google- or Apple-linked sign-in, follow
+23andMe's instructions for that sign-in method before changing the address.
+[S49 @2026-12-11] [O42 @2026-12-11] [O43 @2026-12-11]
+
 **Privacy gate:** <!-- privacy-gate: export --> The raw data download is a copy of the tester's
 genome; answer the privacy gate in `SKILL.md` before requesting it, and keep the file on the
-user's own device.
+user's own device. Other preservation exports may include living relatives' match or tree
+details. Apply the same gate to those files and keep them on the user's own device.
 
-Request raw data early if preservation matters. 23andMe's raw-data help asks for the profile's
-date of birth before the request and again before the download. It says a notification email
-follows when the file is ready, usually after about one week but sometimes up to thirty days
-[O8 @2026-11-12]. Confirm the email address and retain the request confirmation as
-preservation checks. Read the current delivery instructions before promising a download time.
-This is a separate genotype request, not a backup of DNA Relatives.
+Request raw data early if preservation matters. According to the Q&A excerpt, Jenny Rappaport
+suggests starting in Settings [S45† @2026-12-11]. Open **Account Settings**, choose **View**
+under **23andMe Data**, and submit the raw-data request after confirming the profile's date of
+birth. Follow the instructions in the ready email and verify the birthdate again to download.
+23andMe says the email usually arrives in about a week and can take up to thirty days.
+[O8 @2026-12-11] Confirm the email address and retain the request confirmation. Read the current
+delivery instructions before promising a download time. Keep this genotype file separate from
+DNA Relatives exports.
+
+From the profile menu, choose **Resources → Browse Raw Genotyping Data → Download** as an
+alternate entry to the same raw genotype request. After confirming the profile's birth date,
+read the warnings, check the acknowledgment at the bottom, and choose **Submit request**.
+Retrieve the file using the ready email as above. [S5 @2026-12-12] [O8 @2026-12-12]
+
+Before submitting a closure request, download the files each affected tester wants to keep
+and open the local copies to check that they are readable. For a pending genotype request,
+wait for the ready email and retrieve the file before submitting the closure request.
+[S49 @2026-12-11] [O8 @2026-12-11] [O40 @2026-12-11]
+
+For an authorized closure involving a deceased tester, check the preservation inventory for
+the raw genotype file, dated match records and ancestry-coordinate CSV before confirmation.
+Record each as saved, unavailable or declined. Confirmation ends access permanently, and
+the deceased tester cannot provide a new sample. [S5 @2026-12-12] [O40 @2026-12-12]
+
+**Privacy gate:** <!-- privacy-gate: export --> A PDF or screenshot copies the tester's report,
+including any visible ancestry or health results, from 23andMe to the user's own device.
+Answer the privacy gate in `SKILL.md` before saving and include anyone else shown in the report.
+
+Save the displayed report as a dated local copy if its charts or labels matter to the research.
+Use the report's **Print** control if offered. [O69 @2026-12-12] Choose the local **Save as PDF**
+destination where available and open the saved copy to check the relevant panels. Save local
+screenshots of results the PDF omits or when PDF saving is unavailable.
+[S70 @2026-12-12] [O70 @2026-12-12] Keep the report copy separate from the ancestry-coordinate CSV.
 
 Preserve profile clues, external tree links, useful communications, and the match worksheet
 alongside exported files. Start with the closest identified matches and the branch relevant
@@ -449,6 +878,58 @@ snapshot instead of overwriting them. A missing person in today's displayed list
 participation, access, or list limits; inspect those conditions before using the absence in
 an analysis. The 2024 preservation article describes an outage-era workflow and historical
 exports, not the current feature set. [S5, S6]
+
+For snapshots across the October 2024 rollout, distinguish a changed relationship label
+from a change in which matches are listed. 23andMe announced improved predictions for all
+customers and a separate match detector, HybridIBD, for new ancestry customers and existing
+Premium and Total Health members. Existing Ancestry and Health + Ancestry customers needed a
+qualifying upgrade at launch. Check when the tester became a customer and which service the
+profile had before attributing a change in distant matches to HybridIBD. [S64, O66]
+
+Check **Account Settings → 23andMe Data** for **DNA Relatives Data** on the selected profile.
+If the CSV is offered, save it locally and inspect which match and segment fields it contains.
+[O41 @2026-12-12] [O58 @2026-12-12]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Pasting match JSON gives the Genealogy
+Explained browser tool the tester's and living matches' identifiers and shared DNA fields present
+in the file. Answer the privacy gate in `SKILL.md` and verify local-only processing before pasting.
+If either check is unresolved, keep the file on the user's own device.
+
+If the needed match records survive only in an authorized 23andMe JSON file, paste the approved
+fields into the Genealogy Explained converter after the gate clears. Choose **Convert to CSV**
+and save the CSV locally beside the original JSON. Compare identifiers and amounts against the
+original and carry over its date and scope. Leave fields absent from the source file unavailable.
+[S27 @2026-12-12] [O67 @2026-12-12]
+
+If the native CSV is unavailable, transcribe the visible **DNA Relatives** rows into a dated
+local worksheet and save a local screenshot when it helps preserve the context. Start with
+the closest matches. Use recipe 1's fields and add a displayed birth year or shared ancestry
+report detail only if it helps the research question. Label any generated tree placement
+as a prediction. [S5 @2026-12-12] [O31 @2026-12-12]
+
+Use a working copy of the same tester's archived `*_relatives_download.csv` as the starting
+worksheet if one exists. Append newly observed rows from the dated worksheet and keep the
+original CSV intact. Leave segment fields blank until you have a segment comparison for
+that pair. [S5, O59]
+
+Check saved Genetic Affairs **AutoCluster** results for the same tester. Use the local
+workbook for match rows and the chart for recorded shared-match pairs. Carry the report date
+and any run thresholds into the worksheet. Leave pairs absent from the archived chart
+unassessed. [S5, O60]
+
+If a match is missing from an archived relatives CSV, record `not found in this export`.
+Allow for a restricted download count [S38] and check the candidate separately in any saved
+DNA Relatives list for the same tester and date. One historical download contained fewer
+matches than the on-screen list [S39], so keep the displayed-list status open without that check.
+
+If a previously logged match disappears, retain the last date seen and the saved notes.
+Check for confirmed DNA Relatives opt-out or test deletion, either of which can remove a match
+from the list. Record the cause as unknown when all you have is the missing row.
+[S35 @2026-12-11] [S36 @2026-12-11] [O31 @2026-12-11]
+
+When a useful match is missing from the current list, search the same tester's earlier relatives
+exports locally. Keep any recovered row with its export date and use it as a lead for clustering
+or family research. [S41]
 
 **Privacy gate before any transfer:** <!-- privacy-gate: upload --> Uploading the genotype file
 gives another service the tester's genome and, under its settings, can show the tester in other
@@ -474,6 +955,31 @@ Make the user's preservation choices before any separately authorized irreversib
 A confirmation records what the provider reported; it is not independent verification of
 destruction, deletion or an effect on completed research. Where the current request route
 or effect is unavailable, leave it unresolved. [S27]
+
+Inventory every profile before account closure. The **Permanently Delete Data** control
+covers all profiles still in that account, subject to the provider's stated retention rules.
+[S49 @2026-12-11] [O41 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: link --> A profile transfer gives the authorized
+destination account holder access to the tester's genetic data and reports in 23andMe.
+Answer the privacy gate in `SKILL.md` before initiating the transfer.
+
+Transfer any tester profile marked for preservation to an authorized 23andMe account before
+closing the original account. Establish the destination account first. Use the transfer
+portal to select the profile, confirm from the original inbox, and have the destination
+holder accept from another device. Verify that the profile opens in the destination account
+before proceeding with closure. A transfer drops existing and pending Sharing Connections and
+cancels pending data requests. Finish wanted downloads first or request them again from the
+destination account.
+[S49 @2026-12-11] [O44 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: contact --> A support message gives 23andMe Customer
+Care the sender's details and may identify a living tester whose profile is in question.
+Answer the privacy gate in `SKILL.md` before sending it.
+
+For one-profile removal, leave the account-wide deletion control untouched. Ask 23andMe
+Customer Care which option removes the selected profile while keeping the others accessible.
+Confirm the scope before authorizing a deletion. [S49 @2026-12-11] [O41 @2026-12-11]
 
 23andMe's owner changed in 2025. On 30 June 2025 23andMe announced that the U.S.
 Bankruptcy Court for the Eastern District of Missouri had approved the sale to TTAM Research
@@ -518,6 +1024,12 @@ If permission is unclear, keep the coordinates in a local spreadsheet.
    from the colors alone. Official help explains that Ancestry Composition and DNA Relatives
    use different phasing treatments. Check the actual matching evidence separately. [O7]
 
+For steps 1–2, open **Ancestry → Ancestry Composition → Scientific Details** if shown.
+At the bottom, select the confidence level in the download panel and choose **Download Raw
+Data**. Repeat for each confidence level you want to keep. This button saves ancestry
+coordinates for the selected level. Use recipe 6 for the genotype file.
+[S5 @2026-12-12] [S13 @2026-12-12] [O7 @2026-12-12]
+
 Inspect population categories before summarizing imported rows. One 23andMe export included both Northwestern European and the narrower British & Irish label [S11].
 Keep the original rows and choose a consistent category level for a summary; do not add
 nested labels as if they were independent tracts. Record that filtering choice. [S11]
@@ -529,6 +1041,11 @@ parent's painted label may be on the copy that was not passed on. Unless phasing
 establishes which parent passed on the child's segment, it may come from the other parent. A
 [version-update discussion comparing parent and child paintings](https://genarchivist.net/showthread.php?tid=1972)
 motivates this check without validating any category. [S26]
+
+If the geographic map omits a population you are checking, read the profile's **Ancestry
+Composition** percentages and inspect **Chromosome Painting** for the assigned intervals.
+A blank area on the map alone cannot establish that the report has no trace assignment.
+[S60 @2026-12-12] [O54 @2026-12-12]
 
 Before relying on a small or trace assignment, open 23andMe's Ancestry Composition white
 paper, matching the result's version where identifiable (our precaution; the video does not
@@ -652,6 +1169,11 @@ It depends on DNA relatives placed in the Family Tree. The October 2025 tutorial
 an early beta; the March 2026 official launch describes parents and grandparents. Check
 current eligibility rather than copying the tutorial's beta-enrollment requirement. [S12, O11]
 
+Read the ancestor profile's estimated population percentages alongside its reconstruction
+completeness. [O63 @2026-12-12] For match research, use the tester's **DNA Relatives** list and
+the worksheet in recipe 1. [O62 @2026-12-12] According to the October 2026 livestream excerpt,
+the reconstructed profile itself offers no database match search. [S63† @2026-12-12]
+
 1. Save the ancestor label, displayed reconstructed amount/completeness, available ancestry
    view and listed contributing relatives before changing the tree.
 2. **Privacy gate:** <!-- privacy-gate: link --> Placing a DNA Relative attaches a living
@@ -667,6 +1189,21 @@ current eligibility rather than copying the tutorial's beta-enrollment requireme
    a change is not guaranteed for every added person. [O11]
 4. Inspect contributing relatives where that view is offered. Resolve misplaced donors
    before using the ancestor's population breakdown in further research. [S12]
+
+Apply the privacy gate in step 2 to both placement procedures below. When checking
+who can see the placement, include edited relationship labels in **Relatives in Common**.
+[O30 @2026-12-11]
+
+For a verified correction in step 2, first create the empty circle for the correct
+relationship if needed. Select the relative's circle, choose **Edit** beside the
+relationship label, select **Move person**, then select that empty circle.
+[S57 @2026-12-11] [O30 @2026-12-11]
+
+For a verified match missing from the tree, open **Add a relative** at the bottom right
+and check the unplaced list. Select the actual DNA Relative and then the correct empty
+circle. If the match is absent from the list, open their DNA Relatives profile and use
+**Manually add to tree** below the relationship information.
+[S57 @2026-12-11] [O30 @2026-12-11] [O48 @2026-12-11]
 
 Tree placement is an input. Do not move an uncertain relative between candidate brothers
 and treat a fuller reconstruction as proof of which brother was the ancestor. Endogamy and
@@ -733,6 +1270,11 @@ When native Clustering is unavailable but Relatives in Common is accessible, org
 visible matches in a manual color chart. The March 2022 tutorial demonstrates spreadsheet
 seed iteration; its former bulk-download route and fixed percentage conversions are dated
 examples. Start with the quantities and access checks in recipes 1–2. [S16]
+
+Before shortlisting Leeds seeds by shared amount, sort DNA Relatives by **Percent Related**
+and inspect the displayed amount for candidates ranked low by **Strength of Relationship**.
+Use the autosomal scope check in recipe 2 before applying a cutoff.
+[S47 @2026-12-11] [O4 @2026-12-11]
 
 1. Make one row per selected match with its stable ID/link, displayed amount/unit, predicted
    and identified relationships, and retrieval date. Choose the cohort for your branch

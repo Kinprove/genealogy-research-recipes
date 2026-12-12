@@ -44,7 +44,19 @@ In the FamilySearch Explore Historical Images web viewer, open the image group a
 
 Scroll through the thumbnails to gauge the group's extent and look for a later title page, a cue from the available excerpt [S68]. Open each candidate title page and its neighbouring frames at readable size. Record the starting image number for each volume you confirm.
 
+On a film with several county marriage books, check the first frame of each candidate
+section for a handwritten volume number and date span if the film shows neither cover nor
+spine [S135]. Match a loose index to the book number on its opening sheet [S135]. If the
+heading is unclear, check the repository's reel inventory [S136]. Leave the index's coverage
+unresolved if its position on the film is the only link to the book.
+
 For the requested item, inspect opening and closing material and representative interior pages. Reconcile its covers, title boards, headings, foliation and entries with the catalogue. A readable copy's own page count is not independent evidence that it contains the whole case. If an inventory, certification or other copy establishes a boundary, cite that evidence; otherwise report inspected pages with completeness unresolved.
+
+For a thick stack of handwritten court records, count archival units by matching the cover
+references to the inventory. Check the listed date span against the dates in the proceedings
+[S133]. One file can account for the whole stack, as reported in the Altai archive tour excerpt
+[S132†]. Count distinct court cases from the entries when the unit is a register of decisions
+[S134].
 
 When using a scan of a loose document, check both faces and the full margins even if the visible face is legible. Inspect any face or margin the scan omits in another exposure or the original when available. Record any area you still cannot inspect as a coverage gap [S70].
 
@@ -86,6 +98,16 @@ If a later minute cites a missing earlier minute, record the cited date and sect
 For historical building-permit drawings, use the property or project identifier to group the catalogue entries, such as district, block and plot [S77]. Date each relevant sheet from its approval stamp or drafter's annotation before using it to establish a building sequence. If a sheet shows only the floor plan, search the other entries for its elevation and verify that both sheets belong to the same project [S76].
 
 Check sequence independently from totals. Compare foliation, headings and entries continuing across pages, including transitions between digital parts. Repeated page labels can represent recto/verso, restarted numbering or another section. A complete image set can still be in the wrong order. Do not renumber or merge items from filenames alone.
+
+When photographing an entry in a bound deed or miscellaneous record book, turn to the next
+page before returning the volume, even if the opening page looks complete [S117]. If the
+entry continues, photograph each continuation page through the end of the entry [S118].
+
+If the facing pages of a register were filmed separately, check the film and item references
+for both sides [S110]. Open the two runs in separate browser windows, according to Lustig's
+advice in the transcript excerpt [S109†]. Match the pages by original spread number or entry
+continuity before combining the readings [S110]. Record both frame locators and leave any
+unpaired side unresolved.
 
 Check a newspaper page's printed title, date or issue number against the issue under which it appears. Use printed pagination and continuations to check the order of neighbouring images. If the grouping conflicts with the printed identifiers, resolve the issue and page from another copy or hold the citation open [S78].
 
@@ -133,13 +155,47 @@ For each assigned page, retain its source locator, target-name set, inspected ar
 - inspected with a specific unreadable area;
 - unavailable or not inspected.
 
+Check the RGADA fond 350 images in your viewer session for watermarks over the text,
+as reported in September 2025 [S104†, S105]. If a watermark prevents a reading, log
+the frame and mark the affected lines or fields as unreadable in that rendition [S106].
+Limit any no-hit to the portions you could read.
+
+When a deed abstract flags damaged text or missing pages, carry the note into the coverage log
+as a lead [S99]. Use the book-and-page references of the affected or neighbouring entries to
+locate the stretch in the deed book or its images [S100]. Check the page sequence and limit
+any no-hit to the legible portions you inspected.
+
 A frame seen only at thumbnail size, in a gallery grid, contact sheet or reduced montage, stays unavailable or not inspected: handwriting legible on the full image may not be legible at that size. Exclude a candidate or report an entry absent only after opening each frame of the range singly at a size where the script can be read. FamilySearch's 2015 viewer announcement offers its thumbnail gallery as a way to browse a collection, with any thumbnail opening the single image view [S48].
 
 A completed reader session establishes execution coverage, not transcription accuracy. A new surname was not searched merely because its pages occurred in an earlier sweep for other names. Reconcile existing page/target coverage before repeating or expanding work. For a visual-only request, inspect images; OCR candidates can be a separately labelled channel only when compatible with the requested method.
 
+When extracting a register's name column locally for a whole-register search, keep each crop
+bound to its leaf and reconcile the output against the full leaf list. Open the full image of
+every leaf the extraction skipped or could not read. Read the name entries by hand where
+legible. Log each verified divider with no entries and each remaining unreadable area [S116].
+
+When planning a repeat archive search, use the earlier researcher's list of checked files,
+including files with no hits, according to the advice in the Belarus archive search excerpt
+[S111†]. Match the planned files against that list by fond, inventory and case number, and
+cross-check the file titles, date ranges and sheet counts [S112]. If you have only the
+findings report, leave coverage of unlisted files unknown.
+
+When a negative archive reply lists files searched, match each reference to the inventory
+[S114]. For a parish-year, mark which exemplar and record part the reply covers. Verify the
+exemplar from the book when the inventory leaves it unclear [S115]. According to the Tula
+excerpt, staff used parish copies selectively where consistory copies were poorly preserved
+[S113†]. If a reply names both copies but covers only part of one, leave the rest of that
+copy open.
+
 Where a register carries running numbers or a clerk's summary, use them to check your own tally, for the inspected stretch only. Fix the unit of count first: a repeat photograph of an entry adds nobody. Keep three values apart: the written total, the arithmetic sum of its columns and your own count. A written 85 against columns summing to 83 is recorded as 85 with a note. Never add, drop or reclassify entries, or change anyone's sex or estate, to make the totals agree. A match supports coverage of that stretch, not each reading or the completeness of the file.
 
 Before reporting an expected entry absent from a metrical book, check whether a leaf is missing. Trace boys’ and girls’ birth-entry numbers separately [S61]. A jump from girls’ entry 286 to 289 in a 1909 Bogoroditsk uezd book led a researcher to look for the intervening leaf [S59]. A clerk may also have skipped a number, so confirm the loss from page continuity, the dates of the neighbouring entries or another copy before you report a leaf missing. A gap in the archive's leaf numbers, or a spread whose birth entries on the left do not pair with the godparent entries on the right, is also a reason to look for a lost leaf [S60]. Read the certification sheet (лист-заверитель) at the end of the file: it gives the number of leaves and records lettered leaf numbers and numbers skipped in error, so a skipped number listed there is not a lost leaf [S62], and archive staff sometimes list missing leaves there [S60]. A leaf lost before the file was numbered leaves no gap in the leaf numbers, so check the entry runs as well [S60]. Check the other churches bound in the same file. The researcher found the missing Bogoroditsk leaf among another church’s entries at the very end [S59]. A leaf that stays missing is a coverage gap, not negative evidence.
+
+When a page cited by an index does not turn up, compare its number with the printed
+numbers on the adjoining images from the same volume [S101, S102]. If the sequence jumps
+over the cited page, log the adjoining image locators and a possible omitted spread in
+that copy. Leave the original page and the entry unresolved until you can inspect the
+original or another copy [S103].
 
 If a numbered spread appears to be missing and the register carries totals forward, compare the total at the foot of the preceding spread with the corresponding figure at the head of the following one. Check that both are for the same column or category. Use a mismatch with a break in sequence to flag a suspected omission and compare with another copy or the original to distinguish it from a clerk's error. Keep other flagged spreads unresolved until checked individually [S79].
 
@@ -154,6 +210,15 @@ After a jump to the expected date in a chronological roll or image group, and be
 In a revision list or other listing of several places, a place need not form one continuous block. It can have a main section, a separate section for those who died or departed since the previous count, or a short later entry under its heading that continues another place's numbering. Before reporting a household absent or counting a place's households, read the case's full leaf sequence and record every leaf range bearing its heading. A compiler's place index is a finding aid; verify its ranges on the images. In the coverage statement, record a missing beginning or end, or missing old-numbered leaves, as ranges in both old and current leaf numbering. The [revision-list leaf discussion](https://rodgersforum.borda.ru/?1-14-0-00000057-000-0-0-1768992933=) and [1744 revision-list place index](https://rodgersforum.borda.ru/?1-7-0-00001243-000-0-0-1778141289=) motivate this. Each concerns one case, and the index's leaf numbers were not checked against images.
 
 When one parish's registers for successive years sit in different files, keep a per-year row: file locator, the first image of each part (births, marriages, deaths), and what that year's book actually covers and records. Note a part that stops mid-year, poor legibility, a viewer binding that differs from the file label, and the first year a field such as surname or mother's name appears. A field missing before that year, or an event after a part stops, is a coverage gap, not negative evidence. A [metrical-book year ledger](https://rodgersforum.borda.ru/?1-7-0-00001315-000-0-0-1780134215=) motivates this. It covers one parish; its starting years do not transfer elsewhere, and it does not explain the gaps.
+
+Within each metrical-book part, check the dated entries and page sequence for gaps inside
+the listed years [S119, S120]. Log the months inspected for the target event type and any
+missing intervals. Limit a no-hit to the portions with verified coverage.
+
+When a jump in entry dates coincides with an apparent change in leaf size [S130], compare
+the headings, covers and physical descriptions on either side for a change of register
+[S131]. Log the intervening dates as unsearched and leave the cause open until the finding
+aid, the original or another copy accounts for the gap.
 
 In a volume covering several settlements, check the end of each settlement’s section for a surname list as well as the front and back of the volume. Record the section and leaf of any list you find. The NIAB discussion includes a search for a surname list in revision returns [S21]. Verify which sections in your volume actually have one, and read the underlying entries even when a surname is missing from a list.
 
@@ -175,6 +240,18 @@ Issue 341 reports an older note linking the same wife’s name and patronymic to
 ## Adjudicate each field against the image
 
 Open a native-resolution passage with preceding words, the complete entry and any continuation line. Keep the full page for headings and context; a tight surname crop can conceal the given name or patronymic. Distinguish an entry's subject from an owner named inside an address, witness, institution or place.
+
+When a facsimile and a transcription reproduce the same document, align their overlapping text
+and mark where each copy has gaps. Check the scanned transcription for cut-off clauses,
+including any text beyond the facsimile [S96]. If neither copy shows the needed words,
+follow the archival reference in the publication or finding aid and read the complete clause
+in the original or a full image [S97, S98].
+
+When a published court-file transcript mixes literal readings with summaries, label the
+summaries as editorial and use the transcriber's notes to identify marks for omitted text
+and uncertain words [S125, S126]. Read those passages and any skipped attachments in the
+scans before counting them as inspected. Record the PDF part and page alongside any
+manuscript page number visible on the scan [S125].
 
 When an archival file sits on Wikimedia Commons as one PDF, download the original file under the site's rules and extract its embedded page images in their native format, for example with poppler's `pdfimages -all` (this catalog ships no script for it). Keep the page-to-image map (`pdfimages -list`, or `-p` for page numbers in file names) and the file's licence statement. Commons serves page renders only at standard widths and throttles thumbnail rendering under load, so a render is a resampled derivative: transcribe from the extracted images, and use renders or thumbnails only to find the cover and contents. [S30, S31, S32] The model reading an image may itself receive a downscaled copy; see [ai-for-documentary-records.md](ai-for-documentary-records.md).
 
@@ -202,9 +279,19 @@ A catalogue entry, a working scan and a searchable name index establish differen
 
 For a partly digitised series, enumerate the catalogue units across the required dates and open the scans for each one. Log isolated units without accessible scans and longer gaps between units that open [S81]. When the archive announces an addition or completion, reopen the exact unit and check the previously missing pages before changing their coverage status [S82].
 
+Check what a digitisation percentage counts. Use the share of cases digitised within a
+fond or inventory to describe that group [S127, S128], and keep case counts and sheet counts
+separate [S129]. Establish coverage within the target case from the leaves actually inspected.
+
 If a web archive recovers a lost image directory, open the links for the pages you need and verify each image and its capture date independently of the directory snapshot [S84]. If only the directory was captured, cite it for what was listed and seek the actual pages in another copy [S83].
 
 If previously available images stop opening, recheck the same unit and look for a repository notice that identifies it for rephotography. Check for the earlier film or another copy while a confirmed replacement is pending. Reopen the target frames before marking them available again [S85].
+
+When a reading-room outage blocks a digitised file, log the file locator and the unexamined
+range, then queue a retry. Some originals were withheld for their condition during
+a Rostov Oblast archive outage, as reported in the available excerpt [S107†]. Before relying
+on the paper original as a fallback, check the archive's rules for issuing originals when a
+use copy exists or a file is in poor physical condition [S108].
 
 **Privacy gate:** <!-- privacy-gate: request --> A request about a file withheld for its condition tells the archive whose records you are researching and why; answer the privacy gate in `SKILL.md` before you send it.
 
@@ -261,6 +348,11 @@ An upload for a case does not establish that its supplementary, merchant or othe
 
 Before reading a no-hit in a name index as an absence, test what the index covers against the original. Pick a few entries at random in the original pages, including people in minor roles such as witnesses or neighbours, and look each one up in the index; then check a few index entries against their originals. Record which roles are indexed, how names were transcribed and which sampled entries are missing. An index can include a baptism's child and parents but not its witnesses, or a deed's grantor but not its grantee or neighbours. [S53], [S54] A no-hit counts only for the roles and spellings the sample shows the index covers.
 
+If a county volume’s handwritten surname index has an unexpectedly sparse heading or omits
+an expected family, search the relevant pages in order even if the index yielded a hit [S123].
+In the same pass, log relevant entries for collateral families already under investigation
+with their page or image locators, following the practice reported by Carter [S121†, S122†, S124].
+
 Before ending a card-index search at the expected alphabetical position, compare the order of the headings at several points in the relevant filing block. If the sequence breaks, browse the block by image and log the range you actually checked [S88]. In the Dahlström card index, follow reference cards from the name section to the relevant subject, topographic or probate section [S89].
 
 Before ordering or citing a file by an index's fund/inventory/file reference, query an archive holdings database or published inventory by place, year and record type. Compare the returned file number and description with the citation. A file of a different record type at the cited number signals a likely citation error; keep both references until the file is opened. A holdings database lists surviving files and their references, not their entries. A surname search there therefore fails, and a matching file does not show that the person's entry exists. The [Vilnius holdings-database exchange](https://forum.j-roots.info/viewtopic.php?f=164&t=5924) motivates this from one example.
@@ -279,4 +371,4 @@ Record which sides of loose documents an image copy shows; filming can miss a pa
 
 Deliver the literal passage and verified fields, the exact inspected locator, coverage actually achieved and remaining gaps. For OCR retrieval use [corpus-seeded-name-search.md](corpus-seeded-name-search.md); for household reconstruction use [jewishgen-search-family-reconstruction.md](jewishgen-search-family-reconstruction.md).
 
-Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).
+Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).

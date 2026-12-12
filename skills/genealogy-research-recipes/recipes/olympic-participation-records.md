@@ -28,6 +28,10 @@ According to the author, use Olympedia for athlete profiles and the editions and
 
 Use Olympedia to identify the athlete, edition, country and event. Compare its event result with the Olympic organizing committee report where the claim needs confirmation. [S3 @2026-11-18], [S4 @2026-11-18]
 
+## Trace related Olympians
+
+For a historical claim that relatives competed, browse Topend Sports’ *Olympic Families* for leads at the Summer Games. The list gives selected examples from the same edition and across editions. Check each athlete’s edition and event against Olympic results and verify the relationship in independent family records. [S15 @2026-12-11], [S16 @2026-12-11]
+
 ## Identify the event and check invitations
 
 When a newspaper calls an event “Olympics,” match its date, place and organizer to the edition’s official program before recording Olympic participation. For the *Boston Herald*’s May 1924 report of Moscow’s “own Olympics,” search *Red Sport International* as an organization name and look for a dated program or results to identify the event. [S7], [S8], [S10]
@@ -39,6 +43,14 @@ For a Chicago reference to the 1904 Summer Games, distinguish the original award
 When a newspaper says a delegation chose to stay away, check the organizing committee’s invitation correspondence and the IOC minutes. Record the invitation, reply and eligibility decision separately. [S8], [S9]
 
 For Paris 1924, record the *Boston Herald*’s May account of a Soviet decision to stay away separately from the IOC’s decision against Soviet representation. [S7], [S9]
+
+## Read references to the ancient Games
+
+Read an Olympiad in ancient Greek dating as the four-year interval between Games at Olympia. If the source gives no year within the Olympiad, record the interval. Match a victor’s name used to date an Olympiad to the *stadion* footrace winner in an ancient victor list, including for Games with multiple events. [S15], [S17], [S18]
+
+Record the named ancient Olympic chariot-race victor as the team’s owner. Check separate evidence for who drove the chariot before recording the driver. [S15], [S19]
+
+If a woman is absent from ancient Olympic results, account for the rules barring women from competing in person. Check chariot results for women credited as owners. For a claim about a footrace, check for evidence of the separate Heraean Games. Pausanias, *Description of Greece* 5.16.2–3, describes those races for unmarried girls at Olympia. [S15], [S19], [S20]
 
 ## Separate published reports from held archival files
 

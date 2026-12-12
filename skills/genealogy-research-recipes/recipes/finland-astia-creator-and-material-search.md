@@ -11,7 +11,7 @@ handoff: ["scandinavian-parish-record-recovery", "tax-roll-observation-workflow"
 checked: "2026-11-22"
 checked_basis: "Read 2026-11-22"
 capabilities: {"browse": ["public catalogues and historical record images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Nordic countries", "group": "Finland: archives, parishes and population", "order": 2030}
+router: {"section": "Nordic countries", "group": "Finland: archives, parishes and population", "order": 2037}
 ---
 
 # Find Finnish archival material in Astia by creator and record type
@@ -20,9 +20,17 @@ Open this recipe when a Finnish record citation names a creator and document typ
 
 ## Separate creator from material
 
-Run the institution’s name in the actor search (*toimijahaku*) and the document or series term separately in the material search (*aineistohaku*). Once the creator is identified, try it as a restriction on the material search and apply the date range. After a material-search miss, search for the creator separately. [S2 @2026-11-22].
+Search Astia for the document or series term. Once the creator is identified, try narrowing the material results by creator and date [S14 @2026-12-12]. After a material-search miss, search for the creator separately. Run the institution’s name by itself in the shared search box and open **Toimijat** (Creators) in the results [S13 @2026-12-12] [S4 @2026-12-12].
+
+If the expected institution is missing from the material results’ creator filter, run a new search with a distinctive stem of its name followed by `*` and check **Toimijat** [S13 @2026-12-12] [S4 @2026-12-12] [S14 @2026-12-12]. For the Finnish Meteorological Institute lookup described by Kyläkoski, try `Ilmatiet*` [S1 @2026-12-12].
+
+If a variant of the document or series term misses in Astia’s material search, keep the holding unresolved and retry with the exact spelling from the public catalogue description [S7 @2026-12-11] [S2 @2026-12-11].
+
+For a direct search, use the catalogue title of the series or unit you want [S8 @2026-12-11] [S2 @2026-12-11]. If a query combining a collection name and a locality misses, keep the unit unresolved. Search by collection name alone, open its card and check the unit descriptions in the relevant series for the locality [S8 @2026-12-11] [S9 @2026-12-11].
 
 Open each plausible same-name actor card and inspect the linked material, including results farther down the list. Match the record group by creator, title and dates before following the hierarchy to series and unit [S4 @2026-11-22].
+
+If the creator card’s related materials don’t show the unit, keep it unresolved and open the linked archive card [S10 @2026-12-12]. In *Puunäkymä* (Tree view), expand the relevant series and subseries to look for the unit [S11 @2026-12-12] [S12 @2026-12-12].
 
 In Kaisa Kyläkoski’s January 2023 lookup, two cards headed *Ilmatieteen laitos* led to maps, while *Ilmatieteen laitos (1918)* led to the target archive. Recheck the linked material in your own Astia session [S1].
 

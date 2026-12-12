@@ -56,6 +56,8 @@ When Virginia land faced escheat, search the session laws for both the deceased 
 
 The Library of Virginia's Legislative Petitions collection holds nearly 25,000 items from 1776 to 1865, searchable by name, locality and keyword, and petitions can include wills, deeds, affidavits and judgments. Its search is moving to a new platform, and Virginia Memory holds the full collection [S11 @2026-11-14].
 
+In Virginia, start with the Colonial Papers for colonial matters and Legislative Petitions for state-era matters within its date range [S53 @2026-12-12], [S11 @2026-12-12]. Search both if the petition may date to the 1776 transition, since Legislative Petitions also includes some petitions presented to the House of Burgesses and the Revolutionary Conventions [S11 @2026-12-12].
+
 For a Revolutionary-era Virginia Loyalist claim, take the presenter's advice from the available excerpt [S16] and check Virginia legislative petitions for a possible appeal to the General Assembly [S19]. Record any Virginia legislative petition and any application to Britain's Loyalist Claims Commission as separate proceedings [S21].
 
 Search the Library of Virginia website separately for “loyalist claims” and for the Revolutionary-era claimant's name [S20 @2026-11-18].
@@ -64,7 +66,11 @@ For any other state, search its session laws and the legislature's own petition 
 
 For a historical divorce, check the law in force in the state and year to determine whether to search session laws and legislative papers, court records, or both. Use the jurisdiction-first approach from the available excerpt [S29]. In Delaware, include the *Laws of the State of Delaware* for 1773–1897 and check court records for years when courts also had jurisdiction [S30]. Use the 1897 constitution's court-only rule to date the end of the legislative route [S31].
 
+When a remarriage is the only date available for a suspected early Tennessee divorce, use it as a provisional upper bound on the search [S44]. For plausible dates before 27 March 1835, include General Assembly acts and petitions [S46]. Also search superior court records for years governed by the 1799 act [S45] and the circuit court of the petitioner's county of residence for years governed by the 1809 act [S46]. For plausible dates on or after 27 March 1835, search court records for the decree. Article XI, section 4 ended the legislature's power to grant divorces when the new constitution took effect on that date [S47], [S48].
+
 For an Alabama divorce governed by the 1819 constitution, follow the two-record lead from the available excerpt [S29]. Match the chancery decree to the General Assembly's sanction. Article VI, section 13 required the sanction of two-thirds of both houses before the decree took effect [S32].
+
+For a Georgia total divorce governed by the act of 1 December 1802, start with the Superior Court petition required by section 2 [S50]. Read the cause stated in the petition as the applicant's alleged grounds for divorce [S49], [S50]. Treat a favorable jury verdict as preliminary and look for the General Assembly's divorce act to establish the grant [S50].
 
 For a suspected annulment, include private acts where the legislature had authority to void a marriage [S27], [S28]. Search the session laws under both spouses' names and title terms such as “annul the marriage contract.” Read the operative clause to determine what the act did [S28].
 
@@ -89,9 +95,15 @@ Treat the index as a finding aid only [S2]. Retrieve the act from the session la
 
 For a legislative divorce, follow the petition-first method from the available excerpt [S29]. Search the petition series even when the session laws contain no divorce act. Record the claimed marriage date and place, grounds, children mentioned, and any proposed division or restoration of property as statements or requests in the petition [S33]. Connecticut's *Lotteries and Divorces*, Second Series, indexes Margaret Waldo's denied petition (September 1806–May 1807, II:108) [S33].
 
+If the loose petition for a Georgia divorce under the 1802 act [S50] is missing, check for a recorded copy in any surviving county Superior Court writs, proceedings or final record books [S52]. Record the petitioner's marriage date at the precision given [S51].
+
 If a private divorce bill was introduced, follow the advice from the available excerpt [S29] and trace it through the published journals or proceedings of both chambers. Use the session and bill number or title to trace referrals, votes and the last recorded action. Capture any debate the volumes report and cite each chamber separately [S34].
 
+For a North Carolina private bill seeking a Revolutionary War pension, check the House and Senate journals for its introduction, referrals and last recorded action even when the session laws yield no act. Use the session, introduction date and committee name to look for the bill, committee report and petition in the General Assembly Session Records [S55 @2026-12-12]. Record any stated grounds for denial separately from testimony and explicit findings about service. A denial by itself leaves the service question open [S54 @2026-12-12].
+
 When a North Carolina land grant may have followed a legislative petition, follow the presenter's suggestion from the available excerpt [S16] and look for the authorizing act alongside the petition. Start with the grant year and follow references to earlier acts [S17]. For the 1784 session laws, open volume 24 of the *State Records of North Carolina* [S18]. Choose by record type as well as by year. The *Colonial Records* (volumes 1–10) extend through 1776, and the *State Records* (volumes 11–26) also include laws from 1715 through 1776 in volume 23 [S18].
+
+For a colonial Maryland land petition, look for the committee report in the Lower House proceedings [S36], [S37]. Record the parties, dates and acreage of each grant and deed the committee describes, then use those details to look for the underlying instruments [S36], [S38]. Keep the acreage of the original grant separate from the acreage of each later conveyance. If the act substitutes one parcel for another, match each parcel by tract name, location and acreage. Read the operative clause to determine which parcel was released from entail and which was settled in its place [S39], [S40].
 
 Keep a separate extraction for each document.
 
@@ -101,6 +113,8 @@ Keep a separate extraction for each document.
 Brady obtained the Cantrell petition in person in Nashville [S2]. To request that file, give the archive the act’s year, chapter and names under both surnames [S6], [S22]. Keep the repository’s reply and any petition locator beside the session-law citation.
 
 TSLA’s petitions guide indexes subjects and names in the petition text, excluding people listed only as signers. Most petitions went back to their petitioners, and the legislature retained some. The guide gives a route for ordering an indexed record [S7 @2026-11-19]. Record which index and spellings you searched and whether you obtained the petition.
+
+For an early Tennessee county-formation petition, search the petition index by the county being divided and the proposed change. Use the year, session and petition number to keep similar petitions separate [S42]. If a reported signer is missing from a transcribed list, check the matching petitions’ original signature sheets for the name and any mark [S41]. Log omissions the transcriber identifies, such as illegible names [S43]. Keep the reported signature unresolved while the signature sheets remain unchecked.
 
 ## Check the act against the application
 

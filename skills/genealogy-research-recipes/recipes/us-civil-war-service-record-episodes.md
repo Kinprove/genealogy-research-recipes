@@ -4,13 +4,13 @@ title: "Read Civil War registration, service cards and unit events as separate e
 summary: "Read Civil War draft registration, service cards, roster remarks and unit events as separate episodes."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "US-CIVIL-WAR-SERVICE-RECORD-EPISODES-01", "text": "It prevents four common errors: treating registration as service, giving the soldier every battle his regiment fought, guessing a transfer's date or meaning, and treating a database miss as proof of non-service."}]
 handoff: []
 checked: null
 checked_basis: null
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "United States", "group": "Military and maritime service", "order": 3070}
 ---
 
@@ -64,7 +64,11 @@ Related recipes:
 
 **Test age and any extended term against the dated Confederate act.** According to the presenter’s advice, use the conscription statutes to test for local defense [S75†]. Read the 16 April 1862 act for the initial call of nonexempt white male residents aged 18–35. For a man already serving in that age band, count the three-year retention from his original enlistment and check the act’s provisos [S81]. The 27 September 1862 amendment authorized calls up to age 45 [S82]. Under the 17 February 1864 act, check reserve and detail records for the 17–18 and 45–50 age bands before inferring field service [S83].
 
+**Verify how the soldier entered Confederate service.** According to the lecture excerpt, men entered Confederate service through conscription or voluntary enlistment [S128†]. Compare the earliest enlistment or muster entry with the enrolling officer’s records for explicit evidence of how the soldier entered. The order of 23 January 1864 allowed men liable to conscription to volunteer before enrollment under specified conditions and required an enrolling officer’s certificate [S132]. Leave the mode of entry open when the papers give only a service date. Require separate evidence for the soldier’s motives.
+
 **Verify the grounds and outcome of a Confederate exemption or detail.** According to the presenter’s advice, use occupation or disability to choose which records to search [S75†]. Compare the dated entry with the applicable law. The October 1862 act names specified railroad and telegraph jobs, civil offices, some artisans and suppliers, certain plantation owners or overseers, and people found unfit under the rules [S106]. Check the recorded job, conditions and decision. For later agricultural cases, check the February 1864 act and any bond or supply obligation associated with the exemption [S83]. Record eligibility, an exemption granted, a detail and a military muster as separate events.
+
+**Follow a Georgia ministerial exemption petition into the governor’s correspondence.** According to the lecture excerpt, a petition to Georgia’s governor can describe the synagogue duties claimed as grounds for exemption [S128† @2026-12-12]. Browse the Georgia Archives’ *Governor’s Subject Files* (series 1/1/5) by date for the incoming petition [S129 @2026-12-12]. Copy the congregation and duties as the applicant describes them, and check the governor’s outgoing letterbooks for a reply [S130 @2026-12-12]. If the petition cites Georgia’s militia act of 14 December 1863, use §§ 21 and 24 to distinguish a state militia exemption from a Confederate conscription decision [S131 @2026-12-12].
 
 **Find Confederate conscription records by creating office.** According to the presenter’s advice, search federal and state or local holdings [S75† @2026-11-22]. Search the Adjutant and Inspector General’s conscription, exemption and detail records in RG 109, §109.7.1 [S86 @2026-11-22]. For a Virginia case, also search the Library of Virginia’s indexed 1862–1863 Conscript Journal (accession 34000) for the ruling and named authority. For the 10th Virginia Congressional District, use its 1863–1865 register (accession 43957, miscellaneous reel 5495) for the enrollment, exemption or company assignment [S84 @2026-11-22].
 
@@ -74,7 +78,7 @@ Related recipes:
 
 ## Build the soldier's card timeline before writing a narrative
 
-- **Confirm a CMSR should exist.** CMSRs exist for volunteers only. Nineteenth-century Regular Army men have no CMSR [S5]. For enlisted regulars, the service is in the Registers of Enlistments. For Regular Army officers, start with Heitman's *Historical Register* and then, for service from 1863, the Commission Branch and ACP files in RG 94 (NARA, *Prologue*, Fall 2002). If the man was a regular, finding no CMSR tells you nothing, so go to the records that match his rank.
+- **Confirm a CMSR should exist.** For Union Army service in volunteer organizations, start with a CMSR. Nineteenth-century Regular Army men have no CMSR [S5]. For enlisted regulars, the service is in the Registers of Enlistments. For Regular Army officers, start with Heitman's *Historical Register* and then, for service from 1863, the Commission Branch and ACP files in RG 94 (NARA, *Prologue*, Fall 2002). If the man was a regular, finding no CMSR tells you nothing, so go to the records that match his rank.
 - **Sort the cards by date.** One presenter says CMSR images are not filmed in date order, so sort them before reading them as a story [S4].
 - **Copy each card's source note and dates.** For every card, record the source note at the bottom (the original muster roll, payroll, hospital record or book it was taken from) and its dates. Plan to look at that underlying roll [S4].
 - **Check a separate medical-card source when the hospital is unidentified.** If a Union volunteer's CMSR reports sickness but its source note only names a muster roll, check the custodian's finding aid for a separate carded-medical series covering the supported unit and period. If a matching series is available, search for the soldier there and follow any actual hospital or ledger reference supplied, retaining the medical card's own locator and date [S8].
@@ -88,11 +92,19 @@ Related recipes:
 
 - **Leave a soldier's fate open when the cards end in desertion.** Record the date and wording, then check later casualty, prisoner and family records and newspapers in nearby towns. Mrs. Smelcer's obituary appeared 66 years later in a town where she did not live. Its wording attributed her husband's wartime death to hearsay [S9]. Keep the two observations separately until a dated record establishes what happened after his disappearance.
 
+**Check which branch the Confederate cards cover.** When a widow’s pension application describes infantry service followed by cavalry service, compare her account with the units and branches on the CMSR jacket and cards. If the cards cover cavalry alone, log the infantry episode as the widow’s claim and keep it open pending independent evidence [S117]. Use any infantry unit she names to look for a separate jacket under that unit [S118].
+
+**Keep the Confederate card compilation dates separate from service dates.** For a Texas Confederate CMSR image viewed on Fold3, name Fold3 as the image provider [S115] and identify the source as National Archives microfilm M323, Record Group 109 [S116]. Record 1903–1927 as the compilation span of the carded series (NAID 586957) and 1861–1865 as the period it documents [H5]. Date each service episode from the entry that records it.
+
+**Date a teamster detail separately from muster-in.** When a Confederate cavalry roll records a detail as teamster to the regimental team master, enter the assignment with its own start and end dates when given [S117]. Keep the cavalry unit and rank in their own fields. Treat driving supply wagons as a possible duty [S117] [S119]. Leave the specific work open until a record describes it.
+
 **Follow a Charlottesville hospital entry into the hospital's register.** If a CMSR names the Confederate General Hospital at Charlottesville, Virginia, follow the register lead from the available excerpt [S13 @2026-11-18]. Use the index (chapter VI, volume 216) to find the patient entry in the National Archives register, 1861–1865 (volumes 214–215) [S18 @2026-11-18]. Record the disposition with its date when given. Distinguish death, return to duty and discharge from service [S19 @2026-11-18]. Where entries give an organization and admission date, group by both fields to count a unit's admissions on the same date. Label the count as admissions in this register.
 
 **Inventory the inner personal-papers jacket.** Separate the muster-roll abstracts from the individual documents filed inside the CMSR [S31]. Follow the example from the available excerpt [S17] and count the enclosures you can actually inspect. Use the outer jacket count as a lead when enclosures appear to be missing. Match any listed card numbers to the numbers on the backs of the cards before assigning a meaning to a jacket number [S42].
 
 **Check the jacket for correspondence before searching for a separate file.** Use the filing lead from the available excerpt [S59]. Read the CMSR's inner personal papers for a letter or reply, and compare its subject and reference with any inquiry notation on the jacket [S60]. If the correspondence is missing or the jacket only records the inquiry, follow the separate correspondence index below.
+
+**Separate a general furlough request from individual leave.** Date each High Holiday leave request reported in the lecture excerpt [S128†] separately from the reply. In 1861 and 1864 Robert E. Lee’s replies to Richmond rabbi Max Michelbacher refused blanket leave for Jewish soldiers and left individual applications open [S133] [S134]. Record an individual grant from the named soldier’s pass or order. Require a muster remark or other dated evidence before placing the soldier away from his unit.
 
 **Use jacket ranks as endpoints and read the dated entries between them.** Follow the example from the available excerpt [S17]. If the jacket gives a rank in and a rank out, record them as endpoints and use dated cards to establish changes [S42]. Read the bookmark for capture, confinement, parole and the orders behind a desertion remark. For restoration without trial, record the order and any absence the record explicitly retains. For a court-martial, record each offense, finding and sentence separately. Follow the cited order when the disposition is unclear [S33].
 
@@ -113,6 +125,10 @@ Related recipes:
 **Follow a missing muster entry into the prisoner records.** According to the presenter’s advice, check casualty sheets for capture [S89†]. According to the presenter, the upper-right notation identifies the underlying record on the forms shown in the POW and Union medical examples [S89†] [S90†]. Copy it when the form supplies one. Record capture, confinement and any death in prison with their own dates and places. Use the memorandum to identify prisons, and check the jacket for a separate casualty or death report [S91] [S105].
 
 **Check enclosures when successive musters still say missing.** The presenter reports a case in which enclosures recorded hospitalization and parole while the company muster still said missing [S90†]. Check the prisoner memoranda, hospital cards and disability discharge certificate together. Read both sides of the prisoner memoranda and disability discharge certificate. Look on the certificate’s reverse for the wound account and save both informative sides when making a local copy. Use each enclosure’s own date and check any underlying hospital record it names [S105] [S92].
+
+**Keep disappearance, captivity and discharge on separate rows.** Record the missing-in-action date as a muster observation and date captivity from the prisoner records [S91]. If only a family account names the prison, record it as that account’s claim and leave the confinement location unconfirmed [S108]. Record parole and discharge or muster-out on separate rows using the date for each event [S71].
+
+**Keep muster-out and receipt of discharge papers on separate rows.** Date a Union volunteer’s muster-out from a service entry for the individual [S71] [S114]. Record when and where he received his final papers and when he reached home from evidence of each event [S112]. Leave those dates open when only the muster-out is documented.
 
 **Choose the medical-card route by army.** According to the presenter’s advice, check a Confederate jacket for medical abstracts and search a separate series for Union volunteers [S89†]. Look for hospital-derived cards in the Confederate CMSR [S86]. For a Union volunteer, check RG 94, entry 534, by state, organization number and surname initial even when the jacket already gives a hospitalization lead [S92].
 
@@ -135,6 +151,8 @@ Make one row per muster period: muster period | status as written (present, abse
 - **Do not add battles from outside his time in the unit.** Never attach to him engagements from before he joined a unit, or from after he left it.
   - In the 5th Florida, Tipton's promotion to Fourth Corporal is dated 25 January 1864. The cited records give no transfer date placing him with that regiment at Gettysburg in 1863 [S1]. Leave earlier battles on the unit timeline until a dated personal record supports the link.
 - **A death or casualty card is direct evidence for that event only.** It does not prove presence at earlier engagements [S4].
+
+**Date the news as a camp event.** When a soldier’s diary describes news of a surrender, record when the camp heard it and how the diarist describes the reaction [S112]. Attribute any prisoner and gun totals to the news the camp received [S112]. Use independent evidence to date the surrender on its own row [S113]. Require separate evidence before placing the soldier at the surrender.
 
 **Count repeated Dyer histories once.** Use the check from the available excerpt [S17]. The Civil War Soldiers and Sailors System used Dyer's *Compendium* for Union regimental histories [S32]. Compare wording and source credits before treating another site's account of the unit as independent evidence.
 
@@ -174,6 +192,8 @@ Check the current CMSR digitization listing for the supported army, state and or
 
 **Use a state roster when the Union CMSR images are unavailable.** Identify the candidate unit from a state adjutant general's roster or report, using the approach from the available excerpt [S15]. For Wisconsin, start with the *Roster of Wisconsin Volunteers, War of the Rebellion, 1861–1865* [S25]. Use the unit as a lead into the separate carded medical records for Union volunteers in RG 94, entry PI-17 534. Look under state, organization number and surname initial [S26].
 
+**Check the enslaver’s surname after a civilian-name miss.** According to the presenter’s example [S125†], the former enslaver’s surname can lead to the enlistment name of a Kentucky United States Colored Troops recruit. If the civilian surname yields no hit, browse the CMSR index under a documented enslaver’s surname [S126]. If the regiment is known, browse its jackets under that surname. Check any known company or recruiting place against the candidate’s cards and enlistment papers [S105]. Keep the match provisional until dated evidence links the names.
+
 **Check MyHeritage for Confederate service abstracts.** Search *Service Records of Confederate Soldiers*, which MyHeritage labels Free [S43 @2026-11-21] [S44 @2026-11-21]. The catalog lists images [S61 @2026-11-21]. Open a hit in your own account to see which cards you can inspect. Use the unit to locate the full CMSR when the hit supplies only an index entry or part of the jacket.
 
 **Check county enrollment books for Confederate veterans.** Follow the courthouse lead from the available excerpt [S49 @2026-11-21]. Search under the county in the clerk-of-court records, including holdings transferred to an archive. For Anderson County, South Carolina, use the *Confederate veterans' enrollment books*, 1902–1930 (series L 04015) [S50 @2026-11-21]. For Lancaster County, use Winthrop University's accession 4, a compilation from the clerk's list [S51 @2026-11-21]. Treat the county entry as a lead back to the wartime unit and preserve the date of the veterans' list separately from any service dates.
@@ -192,13 +212,23 @@ Check the current CMSR digitization listing for the supported army, state and or
 
 **Use the 1890 veterans schedule’s unit to select wartime records.** On a surviving M123 return, take the company and regiment or vessel from the military columns [S66]. Search the organization’s state even when the veteran or widow lived elsewhere in 1890. Crume’s New York schedule pointed to a Pennsylvania regiment [S65].
 
+**Test a different service name against the 1890 veterans schedule.** Follow the comparison reported in the presenter’s excerpt [S125†] when the schedule and a candidate CMSR use different surnames. Compare rank, company, regiment, enlistment date and discharge date for the same term of service [S66] [S127]. Preserve both recorded names and log agreements and conflicts. Keep the identification provisional until corroborating evidence connects the names.
+
+**Keep incomplete 1890 veterans-schedule entries as leads.** According to the Family Locket excerpt, names on the veterans schedule can remain legible under a strike-through or appear with blank service fields [S122†]. Copy the legible name and any remaining details from the M123 image in either case [S123] [S124]. Use the entry as a service lead and verify allegiance in separate military records.
+
 **Search the soldier indexes on both sides.** Family Tree Magazine recommends the NPS search [S102 @2026-11-22]. According to the presenter’s advice, check both sides and use state indexes when needed [S75† @2026-11-22]. Search the Civil War Soldiers and Sailors System or the FamilySearch *United States, Civil War Soldiers Index, 1861–1865*. Both use the general service index cards, so a matching hit across the two sites gives one lead [S103 @2026-11-22] [S67 @2026-11-22]. If the combined index misses, check the separate Union or Confederate index for the state [S71 @2026-11-22]. The National Archives lists digitized indexes on Fold3 or Ancestry [S104 @2026-11-22]. Follow a hit to the full jacket and leave the other side open until searched.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> MyHeritage receives the historical soldier’s name entered in the collection search.
+
+**Search MyHeritage’s Civil War soldier index by name.** Following Levy’s collection suggestion [S120 @2026-12-11], search *U.S. Civil War Soldiers, 1861–1865* for a Union or Confederate soldier [S121 @2026-12-11]. MyHeritage uses the same general CMSR index cards as the National Park Service and FamilySearch [S121 @2026-12-11] [S103 @2026-12-11] [S67 @2026-12-11]. Count a matching index entry across sites as one lead and use the unit to find the full jacket.
 
 **Retry a middle-initial miss and test a brother’s unit.** Run the same Civil War Soldiers index search in your own account without the middle initial. Use a brother’s known unit to pick candidate hits and compare company and enlistment year in the underlying entries. Crume’s search missed with the middle initial but found a plausible hit without it in the brother’s unit [S65]. Use that overlap as a lead to identity-matched records.
 
 **Find Pennsylvania volunteers in the card file, then open the unit history.** Search the Civil War Veterans Card File by surname through the Pennsylvania State Archives route or Ancestry collection 62200 [S68 @2026-11-22] [S69 @2026-11-22]. Use the unit on the card to select the regiment in Samuel P. Bates’s *History of the Pennsylvania Volunteers, 1861–1865* and compare the company’s enlistment entries, following Crume’s use of the history [S65 @2026-11-22]. Search both 13th Pennsylvania Reserves and 42nd Pennsylvania Volunteers for that unit [S70 @2026-11-22].
 
 **Follow an Indiana muster index hit back to the roll.** Search MyHeritage’s *Indiana, Civil War Muster Rolls* [S72 @2026-11-22] [S73 @2026-11-22]. Record age, place and date of enlistment, discharge date, branch, regiment and company when given. The state adjutant general’s office made the cards after the war to index original rolls [S74 @2026-11-22]. Use the company and regiment to locate the underlying wartime roll and cite the index with its own date.
+
+**Check Baker’s roster for Hancock County residents.** According to the presenter in the available excerpt, the book offers soldier sketches and unit histories [S109†]. Search the alphabetical soldier list in Sue Baker’s *Hancock County, Indiana Civil War Soldiers Plus Related Facts* (ISBN 9780788421815) for men who lived in the county before, during or after the war [S110] [S111]. Check the Home Guards, Union Guards or Mississippi Marines section when the lead names one of those groups. Carry the candidate unit from the sketch or history into a dated service-record search [S110].
 
 **Check New York’s state muster abstracts when you lack a federal jacket.** According to the presenter’s advice, use the New York muster cards as a second route [S97† @2026-11-22]. Use the New York State Military Museum’s volunteer unit roster or muster-roll route and the New York State Archives’ Civil War Muster Roll Abstracts [S99 @2026-11-22]. Compare the state entries against any federal index hit and keep each source’s coverage separate.
 
@@ -209,7 +239,7 @@ For the Navy pension route above, approved pension files of Navy veterans themse
 ## Return the episode packet
 
 1. **Registration-versus-service note:** the registration line as written, whether its class fits its age and marital status, and whether an identity-matched service record exists.
-2. **Card timeline table:** one row per muster period, with source locators, gaps left blank, and any identity concerns about mixed cards. If the cards end in "deserted", mark his fate open and log any later family account as a conflicting claim. Also record whether the man was a volunteer (CMSR), an enlisted regular (Registers of Enlistments) or a Regular Army officer (Commission Branch/ACP files).
+2. **Card timeline table:** one row per muster period, with source locators, gaps left blank, and any identity concerns about mixed cards. If the cards end in "deserted", mark his fate open and log any later family account as a conflicting claim. Record the service organization and the evidence for how the man entered service. For Regular Army service, identify whether the supporting record is a Register of Enlistments or an officer file.
 3. **Unit-event rows:** each labelled as an inference with its bracketing muster status, plus the unit's designations and the dates each was used.
 4. **Transfer-bounds note:** if a transfer is involved, including any roster date that conflicts with the bounds.
 5. **Database coverage note:** search date, stated scope, confirmation that birthplace and citizenship were not used to rule out service, and the next sources for uncovered men (Navy enlistment records, vessel muster rolls, local lists, the original rolls behind the cards, the R&P bookmark file).

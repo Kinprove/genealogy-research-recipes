@@ -20,6 +20,8 @@ router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1780}
 
 According to the presenter, start with Patrick Woulfe’s 1923 surname dictionary to gather documented English forms for an Irish name [S1†]. Check the explanatory note before reading the entry. Woulfe distinguishes historical spellings printed in italics, modern anglicised forms, substitutions commonly placed in parentheses and some equivalents in square brackets [S2]. His discussion of anglicisation includes supposed translations and other substitutions. Use such entries to choose search forms and keep the number of families affected open unless a source counts them [S3].
 
+When *Mac* precedes a vowel in the Irish name, check Woulfe for a *Mag* form and use the complete spellings listed in the entry [S6]. For the pairs Jim Brewster highlights [S5], search both MacGuire and Maguire for *Mag Uidhir* [S7] and both MacGuinness and Magennis for *Mag Aonghusa* [S8].
+
 ## Follow one family through the records
 
 According to the presenter, compare dated parish and land entries along a documented family line to see whether the same household appears under two different surname forms [S1†]. Check people, townland, parish and dates before linking the entries. Keep each candidate Irish name attached to its own locality and record trail. Woulfe shows why a reverse lookup can return several candidates: his examples give Coffey as an English form of several different Irish names [S3].
@@ -30,4 +32,4 @@ According to the presenter, try documented renderings even where the English wor
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/irish-surname-rendering-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/irish-surname-rendering-recovery.md).

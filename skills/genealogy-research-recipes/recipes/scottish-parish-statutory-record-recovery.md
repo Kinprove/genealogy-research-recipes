@@ -61,7 +61,21 @@ Some steps overlap with other recipes; use those recipes for them:
 - **Do not treat "Jr" or "Sr" as father and son.** The labels can mark a grandfather, an uncle or a more distant relative. [S4 @2026-11-07]
 - **Search the minor records for a death at sea.** A Scot who died at sea on a British-registered merchant ship is recorded in the Marine Returns, not a district death register. [S24 @2026-11-07], [S25 @2026-11-07] To find them, search statutory deaths on ScotlandsPeople and choose Minor Records. [S24 @2026-11-07] The Marine Returns cover merchant seamen, including Second World War losses. They also cover some wartime Royal Navy, Royal Marines and naval reserve deaths at sea. [S24 @2026-11-07], [S26 @2026-11-07] The Second World War War Returns cover only members of the armed forces, and they are incomplete. [S25 @2026-11-07] Search them as well for a serviceman, but not for a merchant seaman. Do not treat a missing district death entry as survival until you have searched the minor records. [S23 @2026-11-07]
 
+**Match the Marine Return to the voyage.** According to the episode excerpt, the team treated the return as evidence of a possible death at sea [S23]. Compare the seafarer’s name, vessel, and reported date and place of death with the voyage under investigation. Preserve any qualification such as “presumed drowned” [S24].
+
+**Distinguish marriage candidates by their parents.** According to the conference recap excerpt, the parent names in Scottish marriage entries provide another clue when linking records [S59†]. For each spouse in a Scottish statutory marriage entry, compare both parents’ names, including the mother’s maiden surname, with those in candidate birth and death entries for that spouse [S60] [S61]. Keep the link open if the parent names conflict or fit more than one candidate.
+
 For a person born before 1855 whose parents are unknown, search for a Scottish death from 1855 onward, including for someone who married before statutory registration. Most death entries give the father's name, surname and occupation, the mother's name and maiden surname, and whether each parent had died [S34]. Read them as the informant's statements, like the other fields. John Dawson was 67 in the 1861 Scottish census, but Perl traced him to Pennsylvania, where he died around 1869 [S35]. Use the last known residence and emigration evidence to redirect the death search.
+
+**Privacy gate:** <!-- privacy-gate: request --> A recent statutory lookup sends the subject’s name, event year and registration area, plus any index reference or parent’s name used, to Scotland’s People or the local family history centre. Before submitting a lookup about anyone who may be living, follow the privacy gate and Record requests rule in `SKILL.md`.
+
+**Search the online statutory index for recent entries.** Scotland’s People indexes Scottish births, marriages and deaths through the present [S54 @2026-12-12]. Some events registered in the last two years may still be unavailable to view or order [S31 @2026-12-12]. Use the names, indexed year, county or city and registration district as shown to locate each candidate’s register entry [S53 @2026-12-12], [S55 @2026-12-12].
+
+**Keep same-surname birth candidates open.** Leave the mother’s maiden surname field blank for modern births online. Scotland’s People withholds the field for modern births, while some older entries include it [S53 @2026-12-12], [S56 @2026-12-12], [S44 @2026-12-12]. At the centres below, the index can be searched by the mother’s maiden surname for births registered from 1929 onward [S44 @2026-12-12]. Keep each plausible match unresolved until the register entry or another record distinguishes it.
+
+**Find other children of the couple.** According to the episode excerpt, start the sibling search at the parents’ marriage date given on the statutory birth entry [S23]. Compare both parents’ names and any recorded marriage date and place on candidate birth entries [S44] [S60]. Keep births before the marriage in scope [S44].
+
+**View recent register images in person.** If the online result has no image because the entry is too recent, view the full entry at the Scotland’s People Centre in Edinburgh or a local family history centre in Glasgow, Inverness, Hawick, Alloa or Kilmarnock [S53 @2026-12-12], [S55 @2026-12-12], [S57 @2026-12-12]. Edinburgh requires advance online booking and charges £15 for a day seat [S58 @2026-12-12]. For a remote copy, use the certificate route above. Postage options appear at checkout [S31 @2026-12-12].
 
 ## Classify each OPR entry from the image
 
@@ -79,6 +93,8 @@ For a person born before 1855 whose parents are unknown, search for a Scottish d
 - **Read the rough draft as well.** Where a rough draft ("blot" or scroll) register survives alongside the fair-copy register, compare them entry by entry; it can hold entries missing from the OPR. Keep each reading and locator separate. [S7]
 - **Treat an entry marking a nonconformist as a lead to that church's records.** Nonconformist and seceding congregations kept separate record sets. [S7]
 
+**Search both surnames when an OPR entry pairs them for one person.** Transcribe both names as written and preserve any linking word such as *alias*. Search the baptism and marriage registers under each surname separately [S50], [S51]. Compare the spouse’s name, residence and sequence of children’s baptisms before linking entries found under different surnames [S51].
+
 ## Test gaps before reporting absence
 
 - **Stamp duty years, 1783–1794.** The Stamp Duty Act 1783 charged 3d on each register entry until its repeal in 1794. Marriages largely survive, but many baptisms are missing and burials are nearly absent. Some families waited for the tax to end and then had entries made. A burial register from those years can be mainly a record of tax paid. [S2], [S4], [S7]
@@ -92,6 +108,8 @@ For a person born before 1855 whose parents are unknown, search for a Scottish d
 **Search the selected Scottish births and baptisms index.** For a missing Scottish birth or baptism, search MyHeritage’s *Scotland, Selected Births & Baptisms, c. 1640 - c. 1860* (collection 10321), listed as free, and open plausible matches [S46 @2026-11-21], [S47 @2026-11-21]. Use any parish and event details to locate the underlying church record. Continue searching the relevant parish and denominational registers after a miss.
 
 **Use children’s baptisms to trace a census household before 1855.** Record any stated abode separately from the parish of baptism [S49]. Compare the parents named in the baptism entries with the names and relationships in the census before linking the records [S48], [S49]. If the family drops out of the parish registers, search church registers in places where relatives are documented and in nearby industrial communities that fit the family’s work history [S48].
+
+**Use Rothesay Library’s microfilm for Bute entries.** When tracing a known Isle of Bute family back through baptisms and marriages [S50 @2026-12-11], use the library’s microfilm of Bute Old Parish Registers up to 1854 if you need another way to read the entries [S52 @2026-12-11].
 
 ## Follow corrections and church-court records as later sources
 

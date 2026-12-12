@@ -26,11 +26,15 @@ Search the Arolsen Archives’ effects collection, DE ITS 1.2.9, for the prisone
 
 The published restitution case describes a Belgian prisoner’s effects surfacing among records associated with Dutch prisoners. When a nationality-filtered search fails, also check the documented transfer destination for the effects [S1].
 
+In Arolsen’s #StolenMemory material, read *Effekten* as the prisoners’ confiscated personal belongings [S7], [S8]. Treat an *Effektenkarte* as a camp property record [S8].
+
 Keep the surviving object, the camp’s property register entry and the ITS individual document envelope as separate records. The last is an archival wrapper for documents. Read the description and check whether it identifies belongings or describes paperwork [S2], [S4], [S6].
 
 ## Identify the owner and document the kinship
 
 When the name on an effects envelope is hard to read, start from the birth date as written and cross-check it with the prisoner number, camp or other legible identifiers. Compare any signature or named papers with the detention records before attaching the item to a person [S1], [S3], [S4].
+
+Establish the owner’s birthplace and last known residence before tracing relatives. Reconstruct the path of persecution from documented places of arrest and detention, leaving gaps open [S3], [S7]. Use the birthplace and last known residence to choose local collections for the family search [S3].
 
 For a return case, identify the captive’s family from documented relationships. If the person had no children, follow siblings’ descendants and other collateral branches using [descendancy gap worklists](descendancy-gap-worklist.md). Treat an online tree as a lead to historical evidence. Apply the [Living people rule](../SKILL.md#living-people) to any living relative [S1], [S3], [S5].
 

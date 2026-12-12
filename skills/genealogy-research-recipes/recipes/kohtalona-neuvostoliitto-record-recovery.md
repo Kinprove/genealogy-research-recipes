@@ -20,9 +20,13 @@ router: {"section": "Nordic countries", "group": "Finland: archives, parishes an
 
 Use Kohtalona Neuvostoliitto for confirmed-deceased research subjects. Try the advanced birthplace and registered-municipality fields separately, and retain the field used for each query. Open the matching person record and distinguish the birthplace, registration in Finland or abroad, border crossing, work, arrest, sentence and death. The project covers Finns in the Soviet Union in 1917–1964 and includes some people listed in Russia in 1917. Read its coverage notes before using a miss. [S1 @2026-11-22], [S2 @2026-11-22], [S3 @2026-11-22]
 
+For a card showing Russia as the country of registration, check whether that entry comes from the 1917 *henkikirja* (population roll). If it does, record the roll’s registration wording and date. Require separate evidence for a border crossing or later Soviet residence. [S2], [S6]
+
 ## Decode each source group
 
 Open Ohjeet and use Lähdetunnukset to find the source list. Copy each card’s own source labels as written, including an item such as Geni if the card cites it. Check unexplained initials against the source list and the original record. Keep an unlisted or ambiguous code unresolved until you can identify what it refers to. [S1 @2026-11-22], [S2 @2026-11-22]
+
+If the card reads “Aimo Ruususen tutkimustiedot TT”, preserve the wording in the transcription and separate TT from Ruusunen’s label in the analysis notes. Use Kyläkoski’s identification of TT with Tauno Tukkinen’s information as a lead when tracing the source group. [S2], [S6], [S7]
 
 Treat each card as a compilation. A grouped citation cannot assign a source to every field. If the card provides distinct groups for Lahti-Argutina and Gildi–Braudze on one hand and Ruusunen’s research on the other, compare their entries field by field and preserve disagreements. Trace each claim to the underlying document before promoting its attribution from group to specific record. [S1], [S2]
 
@@ -32,4 +36,4 @@ For a card that points to EK-Valpo, inspect the police person card and look for 
 
 Keep allegations, statements made under interrogation, sentences and executions as distinct claims. Apply the skill’s privacy rule for third persons in sensitive files. Use [Russian military and repression records](russian-military-repression-record-episodes.md) and [Soviet personal files](soviet-personal-file-recovery.md) for the underlying episodes.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/04fde50a35800e959a5b1b95562609550fd1d00a/skills/genealogy-research-recipes/sources/kohtalona-neuvostoliitto-record-recovery.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/kohtalona-neuvostoliitto-record-recovery.md).
