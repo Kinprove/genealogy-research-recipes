@@ -42,6 +42,16 @@
 
 - **S21:** National Archives, [Selected Records Pertaining to Union Civil War Service in Organizations from the District of Columbia](https://www.archives.gov/files/research/military/civil-war/service-from-dc.pdf). Reviewed reference report. The Civil War pension sources and M850 payment-card description read 2026-11-22.
 
+- **S22:** Roberta Estes, [Sarah Cook (1774/1775-1863), Epitome of Perseverance – 52 Ancestors #386](https://dna-explained.com/2023/01/09/sarah-cook-1774-1775-1863-epitome-of-perseverance-52-ancestors-386/). Reviewed community blog post. Published 2023-01-09. The public post's Knoxville ledger discussion, arrears application account and Treasury letter summary read 2026-12-11. Estes reports the Knoxville entry and the administrator's application. The original ledger image and application were not independently inspected, and payment to the heirs is the author's inference. The half-pay calculation establishes a rate of entitlement under S26. The Ancestry collection page could not be opened during this review.
+
+- **S23:** FamilySearch, [United States, Revolutionary War Pension Payment Ledgers, 1818-1872](https://www.familysearch.org/en/search/collection/2069831). Reviewed catalogue. The public T718 collection description, War of 1812 coverage and fields for widow entries read 2026-12-11. The description confirms mixed coverage without specifying the Knoxville widow entry.
+
+- **S24:** National Archives, [Digitized Records: Army Team](https://www.archives.gov/files/dc-metro/washington/digitized-army-records.pdf#page=13). Reviewed finding aid. The RG 217 table identifying Ancestry as a host for T718 read 2026-12-11.
+
+- **S25:** U.S. Department of the Interior, [Pensioners Dropped from the Rolls, H. Ex. Doc. 153, 39th Cong., 1st sess.](https://www.govinfo.gov/content/pkg/SERIALSET-01267_00_00-020-0153-0000/pdf/SERIALSET-01267_00_00-020-0153-0000.pdf). Reviewed congressional document. Transmitted 1866-07-27. The Commissioner's letter distinguishing restoration from allowance of arrears and the enclosed restoration instructions read 2026-12-11.
+
+- **S26:** United States Congress, [Act of April 16, 1816, ch. 55, 3 Stat. 285, 286, § 1](https://www.govinfo.gov/content/pkg/STATUTE-3/pdf/STATUTE-3-Pg285-3.pdf). Reviewed statute. Section 1 on the monthly pay entitlement at death and the original five-year survivor benefit read 2026-12-11.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)

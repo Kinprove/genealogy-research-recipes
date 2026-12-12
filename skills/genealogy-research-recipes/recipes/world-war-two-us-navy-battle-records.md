@@ -32,11 +32,15 @@ Search for the sailor by name in MyHeritage’s *United States, World War II Nav
 
 If you need another name index, search for the sailor by name in the *World War II Navy Muster Rolls* at Ancestry or Fold3. [S7 @2026-11-22], [S10 @2026-11-22], [S11 @2026-11-22]
 
+Use any middle names recorded on the rolls to distinguish FamilySearch Simple Search hits that share a first name and surname. Keep the hits as separate candidates if the place filter is their only other match. [S27 @2026-12-12], [S28 @2026-12-12]
+
 Use the enlistment date and any recorded enlistment place on the roll to distinguish same-name hits. Take the ship or station from the roll heading and keep the enlistment date separate from the date the sailor reported for duty. [S8], [S13], [S14]
 
 For each posting, record the ship or station, the date the sailor reported or the change occurred, and the date of the roll. Sort the postings by reporting or change date before deciding which assignment spans the battle. Leave gaps in the dated evidence unresolved. [S7], [S8]
 
 If a report of changes records a transfer to a naval hospital, enter the transfer date and destination before deciding whether the sailor was aboard on the battle date. [S15], [S16]
+
+Use a named entry in a naval hospital’s *Report of Changes (Patients)* as evidence that the sailor was a patient. If the entry gives no reason for the stay, check the sailor’s own account or a history based on their recollections. Attribute any reported illness to that account. [S27], [S29]
 
 For an officer aboard ship, look in the deck log for officer lists and changes of assignment. Use the same deck log’s daily entries to track movements and any named casualties or personnel changes. [S2], [S3]
 

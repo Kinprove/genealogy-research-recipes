@@ -24,6 +24,8 @@ Open More → Manage parents from the child’s profile. On the tree card, +1 an
 
 For a temporary view, select Show in tree on the required parent card. To make adoptive parents the default display, use the Settings cog, open Other options and enable Display adoptive parents by default. Confirm the setting in the user’s tree before relying on the display [S1 @2026-11-22] [S3 @2026-11-22].
 
+When both biological and adoptive parents are recorded, set the child as the root in Pedigree view or Fan view [S4 @2026-12-11] [S5 @2026-12-11]. The view starts on the biological branch by default. Click the root’s card to open the left-hand profile panel, then select **Biological parents** or **Adoptive parents** below any partners or children to display the branch you need [S4 @2026-12-11].
+
 ## Add or correct a parent relationship
 
 **Privacy gate:** <!-- privacy-gate: publish --> Saving parent names or a corrected relationship records the child’s and each parent’s data in MyHeritage, visible according to the tree settings. Apply the privacy gate before saving data about anyone who may be living.

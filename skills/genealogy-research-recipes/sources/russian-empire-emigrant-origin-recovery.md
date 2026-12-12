@@ -207,9 +207,87 @@
 - **S27:** Odessa Digital Library, [About the Odessa Library](https://odessa3.org/about.html),
   read 2026-12-06 from the maintainer's script fetch of that day. Used for the terms on personal,
   nonprofit use, republication and inclusion in public databases.
+- **S28:** Lara Diamond, FamilyTreeDNA Blog,
+  [Family Finder Helps Reunite Jewish Family Torn Apart by Holocaust](https://blog.familytreedna.com/holocaust-survivor-grandchild-resdicover-family-finder-dna/),
+  published 2023-05-22. Reviewed community source. Migration account read on 2026-12-11. Diamond
+  describes reading a letter transcript that supplied an arrival date and described the traveling
+  family, then finding the family and a birth town. The post gives neither the exact search query
+  nor the arrival record citation.
+- **H28:** U.S. National Archives, [Passenger Lists](https://eservices.archives.gov/orderonline/help/passenger.htm).
+  Reviewed archival help page, read on 2026-12-11. The guidance uses the exact arrival date and
+  accompanying passengers to identify an arrival and distinguishes birthplace from last residence
+  in the description of immigration passenger lists.
+- **S29:** PBS, *Finding Your Roots*, [In the Blood](https://www.pbs.org/video/in-the-blood/),
+  aired 2024-04-02. Reviewed community source, web page. Relevant transcript passages read on 2026-12-12.
+  The episode reports a sibling's court-notice lead after unsuccessful arrival searches and treats
+  departure before and after publication as possibilities. It also reports a sibling's birth entry
+  naming grandparents, without identifying the register series in the transcript. The episode
+  transcript corroborates the passages supplied for the Ancestry clip (S19), whose YouTube page
+  could not be opened on 2026-12-12. Neither original record from the episode was inspected.
+- **H29:** David R. Brill, [Where Did They Run To? Tracing Ancestors Who Fled Conscription in the Russian Empire](https://www.jgscv.org/pdf/handouts/Where%20Did%20They%20Run%20To.pdf#page=35).
+  Reviewed PDF. Provincial gazette example and its translation read on 2026-12-12. The reproduced
+  Mogilev notice identifies the person sought by name and town designation and names siblings and
+  other family members in a conscription matter.
+- **H30:** Routes to Roots Foundation, [Introduction to the Ukraine and Moldova archive guide](https://www.rtrfoundation.org/webart/UK-arch-IntroFreeze.pdf#page=5).
+  Reviewed PDF. Metrical-book discussion and Odesa birth-register example read on 2026-12-12.
+  The caption of the reproduced entry identifies a grandfather through the father's identification.
+- **S30:** Emily Garber, Center for Jewish History, [Family History Today: It's Hard to Say Goodbye](https://www.youtube.com/watch?v=vZnhNmjzrZU),
+  published 2024-08-29. Reviewed community video source. Relevant supplied transcript passages read
+  on 2026-12-12. The video page could not be opened. Garber describes a consent letter and a later
+  family arrival, distinguishes Russian exit paperwork from arrival records and discusses Libau.
+  The consent and arrival images were not inspected. The recipe uses the U.S. scope for arrivals
+  and adopts neither the passport percentage nor the claim that no Libau departure lists survive.
+- **S31:** Gur Alroey, [Out of the Shtetl: In the footsteps of Eastern European Jewish emigrants to America, 1900–1914](https://easteurotopo.org/articles/alroey/alroey.pdf#page=5),
+  *Leidschrift*, April 2007. Reviewed PDF. Passport discussion read on 2026-12-12. Alroey uses
+  contemporary emigration publications to document the notarized affidavit, consular certification
+  and departures without passports. The cited estimates differ in what and whom they count.
+- **S32:** U.S. National Archives, [Records of Imperial Russian Consulates in the United States, 1862–1922, M1486](https://www.archives.gov/files/research/microfilm/m1486.pdf#page=6),
+  1992. Reviewed PDF finding aid. Philadelphia description and roll list read on 2026-12-12.
+  Identifies Record Group 261, the U.S. microfilm copy and the return of the originals to the
+  Soviet Union. The Philadelphia individual-file and legalization rolls are places to look for
+  a consent letter. The roll list does not identify the letter pictured in the talk.
+- **S33:** U.S. National Archives, [Digitized Microfilm Available in the National Archives Catalog](https://www.archives.gov/files/college-park/r-digitized-microfilm-9.29.26.pdf#page=11),
+  updated 2026-09-29. Reviewed PDF. M1486 listing read on 2026-12-12. The table lists M1486 as fully
+  available in the catalog and gives Archives 2 Textual Records as the custodial unit.
+- **S34:** U.S. National Archives, [Inventory of the General Records of the Department of State, Part II](https://www.archives.gov/files/research/foreign-policy/state-dept/finding-aids/inventory15-part2.pdf#page=108).
+  Reviewed PDF. Visa Division introduction read on 2026-12-12. It distinguishes prewar U.S. entry
+  practice from wartime visa requirements. It does not cover British entry or passport translations.
+- **S35:** Marian L. Smith, U.S. National Archives, [The Creation and Destruction of Ellis Island Immigration Manifests, Part 1](https://www.archives.gov/publications/prologue/1996/fall/ellis-island-manifests-1),
+  fall 1996. Reviewed archival article. Manifest and inspection discussion read on 2026-12-12.
+  Explains the immigration manifest as the official arrival record and its use in inspection.
+- **S36:** Latvian Ministry of Finance, Marine Department, [Latvian Ports](https://dom.lndb.lv/data/obj/file/17436748.pdf#page=88),
+  1930. Reviewed digitized PDF. Liepāja passenger traffic section read on 2026-12-12. The port
+  account identifies Libau as Liepāja and documents direct sailings to New York beginning in 1906
+  and a subsequent direct service to New York and Halifax.
+- **S37:** Library and Archives Canada, [List of microfilm reels by port and date](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/immigration/passenger-lists-1865-1935/microfilm-reels-port-date.html).
+  Reviewed archival help page. Ship and date search guidance and Halifax listing read on 2026-12-12.
+  Supplies the ship-and-arrival-date route to the microfilm and the Halifax arrival series.
+- **S38:** Carl Kaplan and Vasily Zaitsau, Center for Jewish History, [Family History Today: Belarus Archive Searches](https://www.youtube.com/watch?v=8Nue_IhZHBg),
+  published 2024-05-13. Reviewed community video source. Relevant supplied transcript passages read
+  on 2026-12-12. The video page could not be opened. The speakers suggest testing given-name
+  substitutions and describe finding relatives in origin records, looking for them in manifests
+  and comparing the origin and destination contacts. The examples' original records and motives
+  for changes to names or ages were not independently verified.
+- **S39:** Jason H. Greenberg, [From Rochel to Rose and Mendel to Max: First Name Americanization Patterns Among Twentieth-Century Jewish Immigrants to the United States](https://academicworks.cuny.edu/gc_etds/1820/),
+  2017. Reviewed repository abstract page, read on 2026-12-12. The abstract describes pairings derived
+  from Brooklyn naturalization records and passenger-list names, including non-cognate substitutions.
+  The thesis download could not be opened. Its frequency estimates are not used.
+- **S40:** Warren Blatt, JewishGen, [Jewish Genealogy FAQ](https://jewishgen.org/InfoFiles/faq.html).
+  Reviewed web page. Given-names discussion read on 2026-12-12. Blatt gives Moshe and Morris
+  among possible same-initial substitutions and explains that they do not follow a fixed mapping.
+- **S41:** U.S. National Archives, [List or Manifest of Alien Passengers for the United States, 1907–1917](https://www.archives.gov/files/research/genealogy/charts-forms/1907-1917-immigration.pdf#page=1).
+  Reviewed PDF. Both manifest pages read on 2026-12-12. The headings distinguish the relative or
+  friend in the country the passenger came from and the person the passenger was going to join.
 
 ## Credits
 
+- Emily Garber, Carl Kaplan and Vasily Zaitsau, Center for Jewish History (S30, S38) — Transcript passages paraphrased with attribution. Rights remain with their holders (adapted)
+- Gur Alroey, Jason H. Greenberg and Warren Blatt (S31, S39, S40) — Historical research and name guidance paraphrased with attribution. Rights remain with their holders (adapted)
+- U.S. National Archives, Latvian Ministry of Finance and Library and Archives Canada (S32–S37, S41) — Finding aids, route evidence and form headings paraphrased with attribution (adapted)
+- PBS and Ancestry (S19, S29) — Episode research paraphrased with attribution. Rights remain with their holders (adapted)
+- David R. Brill (H29) and Routes to Roots Foundation (H30) — Documentary examples cited and paraphrased with attribution. Rights remain with their holders (adapted)
+- Lara Diamond, FamilyTreeDNA Blog (S28) — Third-party content, all rights reserved by the rights holder. Account paraphrased with attribution (adapted)
+- U.S. National Archives (H28) — Archival search guidance paraphrased with attribution (adapted)
 - Ralph E. Wiseman and coworkers (S26) and Odessa Digital Library (S27) — Source facts paraphrased with attribution. Document copyrights remain with their holders (adapted)
 - Ancestry / PBS Finding Your Roots (S25) — Account paraphrased with attribution (adapted)
 - GeneaVlogger (S24) — Account paraphrased with attribution (adapted)

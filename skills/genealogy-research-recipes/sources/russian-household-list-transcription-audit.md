@@ -39,16 +39,20 @@
 - **S36:** Wikipedia, [«Митрофан»](https://ru.wikipedia.org/wiki/%D0%9C%D0%B8%D1%82%D1%80%D0%BE%D1%84%D0%B0%D0%BD), opened 2026-11-15. Used for: Митя among the derived forms of Митрофан.
 - **S37:** Александр Деревщиков, [«Уточняю дату рождения и имена предков св. Варнавы Гефсиманского»](https://dzen.ru/a/Zm1sJuHkalUCV5VO), Dzen channel «Поиск предков: Тульская губерния», read 2026-11-15 from a captured copy. Used for: a son of Меркул written Меркулов in church records rather than Меркурьевич, and the surname Меркуловы.
 - **S38:** Знание.Россия, [«Меркулов»](https://znanierussia.ru/articles/%D0%9C%D0%B5%D1%80%D0%BA%D1%83%D0%BB%D0%BE%D0%B2), opened 2026-11-15. Used for: the surname Меркулов from Меркул, the everyday form of Меркурий.
+- **S39:** Dzen community post, [«Рассказы старушки Агриппины о жизни в XVIII веке (часть 3)»](https://dzen.ru/a/ZQ1T5TWMpiHuLHwE), page inaccessible on 2026-12-12. The supplied excerpt reports a widower reading where the publication gave a widow, with differences in the given name and final name ending. The manuscript reading and the exact printed wording remain unverified.
+- **S40:** И. Ивашковский, [«Полный русско-латинский словарь», part 1, pp. 177–178](https://www.philol.msu.ru/~classic/knigi/Slovar-Ivasch/Iwashk_1_az-47-136.pdf#page=6) (1849), opened 2026-12-12. The dictionary glosses «вдова» as *vidua* and the masculine «вдовъ» as *viduus* and *uxore orbus*.
+- **S41:** Dzen community post, [«Поиск фамилии предка в Ревизской сказке, или Как я умею себе жизнь усложнять»](https://dzen.ru/a/aIzBMYs8iiGup-Tj), page inaccessible on 2026-12-12. The supplied excerpt reports comparing the letters with other words and then asking a handwriting-help chat to read the surname. The manuscript reading and the suggested surname remain unverified.
+- **S42:** ВГД forum, [«Помогите прочитать текст в документах ДО 1917г. - 2026»](https://forum.vgd.ru/27/186452/), opened and read 2026-12-12. The thread instructions ask researchers to mark the passage they need help reading and explicitly include revision lists among the document types. This supports the focused request for a reading of the disputed word.
+
+### What is authored and what the sources supply
 
 S34 to S38 were opened or read on 2026-11-15 and checked by matching the passage cited; S34 and S37 are Dzen posts read from captured copies, because Dzen refuses automated fetches. Not verified: the entries behind S34 and S37.
-
-**What is authored and what the sources supply.**
 
 The order of the audit, counting people before comparing fields, confirming a reference sample, putting two disputed glyphs side by side, keeping a stroke rule per scribe, anchoring an age on the running number, adding a name level for a relationship chain, the cross-year table for each item, logging finds for other sheets, the classes of the audit log, and the arithmetic on a wide crop are authored synthesis. The sources supply the record formulas and examples, the palaeography advice, the name and kin-term meanings, the editing rules and the model documentation.
 
 S1 to S5, S7 to S9, S13, S19 to S24 and S28 to S32 are guides, reference works and documentation. S6, S10 and S27 are forum posts and are single participants' reports. S11, S14 to S18, S25 and S33 are published transcriptions or translations of individual lists, and they show what one list says, not a general rule. S26 is Kinprove's own private audit record and is not public; the recipe cites it only beside a public source.
 
-Every public entry was opened on 2026-11-10 and checked by matching the passage cited.
+The public sources among S1 to S33 were opened on 2026-11-10 and checked against the cited passages.
 
 The following were NOT verified: any public report of Максим and Михаил confused with each other; any public source for an age written above or below the line of its name; any public source for twins marked with a bracket, or for a margin note on a household split into a separate house; and how widely the fixed-interval ages shown in S11 and S27 occur outside those lists.
 
@@ -61,4 +65,8 @@ The following were NOT verified: any public report of Максим and Миха�
 - Transcriptions and articles by Н. Торопцева, В. Куковенко, Н. Иванова, Familio and JewishGen KehilaLinks cited as S11, S12, S14 to S18, S25 and S33 — Copyright of their authors; short quotation of record wording (quoted)
 - ВГД and SmolBattle forum posts cited as S10 and S27 — Forum posts, copyright of their authors; short quotation and paraphrase of participants' reports (adapted)
 - Федеральное архивное агентство and ВНИИДАД, publication guidance cited as S28 — Official guidance, paraphrased with short quotation (adapted)
+- Dzen community post cited as S39 — Copyright of its author, supplied excerpt paraphrased (adapted)
+- И. Ивашковский’s dictionary cited as S40 — Public-domain dictionary, short quotation and paraphrase (adapted)
+- Dzen community post cited as S41 — Copyright of its author, supplied excerpt paraphrased (adapted)
+- ВГД forum guidelines cited as S42 — Copyright of their authors, paraphrased (adapted)
 - Kinprove original procedural synthesis drawing on the sources above — FSL-1.1-MIT (kinprove-original)

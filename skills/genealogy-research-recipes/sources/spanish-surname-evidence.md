@@ -1,0 +1,16 @@
+## Sources
+
+- **S1:** Colleen Brewster, FamilyTreeDNA Blog (community), [A Guide to Spanish Surnames and Forenames — History, Structure, and Genealogy](https://blog.familytreedna.com/spanish-surname-forename-guide/). Published 2024-09-18. Read 2026-12-11. Used for the byname alternatives, joined surnames, widow notation and foundling-name clues. The laws and the cataloguing guide establish narrower rules than the post’s generalizations.
+- **S2:** María Rosa Fort Cañellas, [Sobre onomástica aragonesa medieval](https://ifc.dpz.es/recursos/publicaciones/09/23/22fort.pdf). Read 2026-12-11. Used for examples of medieval patronymics, place-names and other surname types in primary documents.
+- **S3:** Universidad Nacional de Educación a Distancia, [La identidad personal en el tránsito de la edad media a la moderna en la corona de Castilla — la génesis de los apellidos](https://portalcientifico.uned.es/documentos/5f63fc8d29995274fc8e8dba?lang=en). Read 2026-12-11. Used for the study abstract’s discussion of reference names and their relationship to relatives, places and affiliations in medieval Castile.
+- **S4:** Boletín Oficial del Estado, [Ley 40/1999, de 5 de noviembre, sobre nombre y apellidos y orden de los mismos](https://www.boe.es/eli/es/l/1999/11/05/40). Published 1999-11-06. Read 2026-12-11. Used for the parents’ surname-order choice, the rule for children of the same filiation and the commencement provision.
+- **S5:** Boletín Oficial del Estado, [Ley 20/2011, de 21 de julio, del Registro Civil](https://www.boe.es/eli/es/l/2011/07/21/20). Published 2011-07-22. Read 2026-12-11. Used for arts. 49, 51 and 53 on parental surname order, given names and the use of particles.
+- **S6:** Bibliothèque nationale de France, [Usages nationaux — noms espagnols et hispano-américains](https://kitcat.bnf.fr/consignes-catalogage/usages-nationaux-noms-espagnols-et-hispano-americains). Read 2026-12-11. Used for the catalogue entry conventions for compound surnames, prefixes and forms established by usage.
+- **S7:** Real Academia Española, [Ortografía, §1.4.2](https://www.rae.es/diccionario-estudiante/docs/ortografia.pdf#page=5). Read 2026-12-11. Used for the conditions in which the conjunction y takes the form e.
+- **S8:** Gaceta de Madrid, [Royal order of 13 July 1921 on applications to remove Expósito and similar surnames](https://www.boe.es/gazeta/dias/1921/07/21/pdfs/GMD-1921-202.pdf#page=3). Published 1921-07-21. Read 2026-12-11. Used for the first-instance court route and the condition on the waiver of charges.
+- **S9:** Gaceta de Madrid, [Order concerning descendants of people who bore the surname Expósito](https://www.boe.es/gazeta/dias/1934/09/26/pdfs/GMD-1934-269.pdf#page=46). Published 1934-09-26. Read 2026-12-11. Used for its account of earlier naming practice and surname correction procedures, and its provisions for descendants.
+- **S10:** Real Academia Española, Archivo, [Colección de fotografías de la Real Academia Española](https://archivo.rae.es/uploads/r/archivo-de-la-real-academia-espanola-2/9/8/6/9867d123b60a6174a8e3759ba8350c049d3f12433a2e5f53e406c8680ec5f0ba/2018_09_03_Cat__logo_Ana_Lemoine_optimizado.pdf#page=17). Read 2026-12-11. Used for an example of a widow designation in a printed name.
+
+## Credits
+
+- Recipe text — Original synthesis by Kinprove (kinprove-original)

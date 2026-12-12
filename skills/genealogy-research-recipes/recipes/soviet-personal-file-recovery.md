@@ -78,6 +78,8 @@ no «Иные сведения» line. [S66] Death справки from Soviet re
 the place of work, marital status and education, where the record held them. [S67] Ask for each of
 those lines by name in a form No. 12 application.
 
+**Check Soviet marriage and birth acts for workplace leads.** For the civil-register lead from the available excerpt [S156], read «Место работы» for each spouse where the marriage form has it, as in the Horodenka register [S160]. In a child's birth act, read the parents' workplace fields with the printed instructions. On the 1948 Kyiv oblast form, «на иждивении» in field 13A means that 13B gives the workplace of the person supporting that parent [S161]. Attribute the workplace to the supporter and leave the dependent parent's employer unresolved.
+
 **When only the name and year of death are known, request a repeat death certificate.** Under Federal
 Law 143-FZ the death certificate states the deceased's date and place of birth (Art. 68), and a
 relative of the deceased or another interested person may receive a repeat one (Art. 9, Part 2).
@@ -85,6 +87,8 @@ relative of the deceased or another interested person may receive a repeat one (
 dash, and the birthplace keeps the elements in the order the record gives them (Minjust order No. 167
 of 13.08.2018, App. 2, rules 10 and 15). [S49] So read the birthplace as written at registration, in
 the units of that time. One repeat certificate used a district name introduced decades after the birth [S50], [S51]. Check the unit’s dates before choosing a parish and include neighbouring churches.
+
+**Look for a parent's death year in the party member's autobiography.** Record the year as the writer's dated self-report, following the example from the available excerpt [S190], [S191]. After clearing the ZAGS request gate above, use the parent's name and reported year to ask ZAGS to search for the death entry if it still holds the book [S192]. Leave the day and month open until a record supplies them.
 
 **A record number does not replace the kinship chain.** For a dead person, Art. 9 of 143-FZ lets
 ZAGS issue documents to a relative or another interested person, who shows an identity document and
@@ -155,6 +159,12 @@ Search descendants’ party and student files for a parent’s birth, places, oc
 
   If the book is lost, the pension file can hold copies of its pages (step 3, Pensions) [S76], [S79].
 
+**Keep labour-book study periods separate from jobs.** Follow the schooling lead from the available excerpt [S156] and copy the date, number and title of the supporting document cited on the study line (1974 USSR instruction, § 2.17) [S75]. The 1972 Soviet pension rules counted vocational training toward total service. University and secondary specialised study counted toward an old-age pension only if qualifying employment or service preceded it (Resolution No. 590, § 109) [S157]. Record the interval as study in the life-course inventory even if the pension calculation counts it as service.
+
+**Check the Soviet military ID (военный билет) when party papers are missing.** Look under «Общие сведения» for «Партийность (с какого года)». Copy the status and year as written, where given, and use them as leads to the party records in step 3 [S143, from the available excerpt], [S144].
+
+**Check the military ID and the arrestee questionnaire for schooling.** Follow the two leads from the available excerpt [S156]. In the military ID, look under «Общие сведения» for «Образование» and copy any school or year it gives [S158]. In an available repression investigation file, check «Образование» in the arrestee questionnaire (анкета арестованного) for what the person was studying or had completed [S159]. If either form gives only an education level, leave the school unresolved.
+
 ## 3. Route each institution to its series and present custodian
 
 Write one row per locator and person, using the fields in the output register at the end of this recipe. The routes below are the ones the sources demonstrate, and each applies only to the archive and years named.
@@ -165,7 +175,7 @@ Write one row per locator and person, using the fields in the output register at
 
 **Workplace.**
 
-- **Privacy gate:** <!-- privacy-gate: request --> Workplace personnel files are kept for decades and their subjects may be living; answer the privacy gate in `SKILL.md` before writing to an enterprise or labour archive.
+- **Privacy gate:** <!-- privacy-gate: request --> Workplace personnel files are kept for decades and their subjects may be living. A personnel-file request gives the employee's name and workplace and any required proof naming relatives to the enterprise or the archive holding its records. Answer the privacy gate in `SKILL.md` first.
 - **Retention and transfer.** In Russia, Art. 22.1 of Federal Law 125-FZ gives 75 years for personnel records closed before 1 January 2003 and 50 years for those closed after that date, subject to the applicable retention schedule and special service rules [S117]. After liquidation, check the city or district labour archive (трудовой архив) for the enterprise’s records [S1].
 - **After a merger,** ask the successor enterprise and the labour archive which years and series each received [S1].
 - **Get the enterprise's exact name before you write.** Labour archives store files in boxes by enterprise and year [S1]. Find the name in one of these places:
@@ -178,7 +188,31 @@ Write one row per locator and person, using the fields in the output register at
 - **Search city archives too.** Check Moscow and St Petersburg personnel inventories under the employer, including ЦГА СПб, f. Р-1284 where relevant [S9], [S2].
 - **Read the personal card.** Extract the birth date and village, stated nationality, party entry, education, employment dates and marital status where the card gives them [S8].
 
+- **Check the workplace personal file (личное дело) for military service.** Follow the author’s suggestion from the available excerpt [S176], [S119]. In the personnel questionnaire (личный листок по учёту кадров), read the work-history table and its continuation for service dates and any named unit or posting. Log those entries as dated self-reports and keep military-registration status separate from service [S177].
+
+- **If the Russian enterprise still operates, start with its own archive.** Ask the enterprise's archive or the unit that holds its records to look for the employee's personal file (личное дело) [S141 @2026-12-11], [S142 @2026-12-11]. Use the full name recorded at work, following the advice from the available excerpt [S140 @2026-12-11], [S142 @2026-12-11]. If the series was transferred, follow it to the state or municipal archive that received the enterprise's files for those years [S142 @2026-12-11].
+
+- **Look for a parent's workplace in the worker's own employment papers.** For a relative who worked in the USSR in the first half of the 20th century, check the family papers for the relative's personnel questionnaire (анкета) or autobiography (автобиография), including drafts, following the suggestion from the available excerpt [S198], [S199]. If neither turns up, specify the questionnaire in the personnel-file request above. Read the autobiography for the parent's named workplace even if the questionnaire gives only a trade [S200]. Record the workplace as the writer's dated statement about the parent.
+
+- **Work back from a known employer when the labour book is missing.** Use the employer and years you know to locate the personal file, following the author’s suggestion from the available excerpt [S76]. Read the personnel questionnaire’s «Выполняемая работа с начала трудовой деятельности» table for earlier employer names, posts and dates. Enter them as dated self-reports and use them to search each earlier employer’s own records [S180].
+
+- **Ask the Sverdlovsk Railway archive whether the employee's personal file survives.** Follow the lead from the available excerpt [S166 @2026-12-11] and give the station or work unit and approximate years worked, if known. The State Archive of Sverdlovsk Oblast directs railway employment inquiries to this branch archive of Russian Railways (РЖД) [S141 @2026-12-11], [S167 @2026-12-11]. Use the postal approach from the available excerpt [S170 @2026-12-11] and address the letter to the branch as listed by ГАСО (620013, г. Екатеринбург, ул. Челюскинцев, 13) [S141 @2026-12-11].
+
+- **Build a station-by-station employment chronology.** Follow the example from the available excerpt [S170] and use station assignments from a family memoir as leads for the branch request. Date each assignment as closely as the memoir allows. When the branch search turns up no file, leave employment beyond the last documented assignment unresolved. Check personnel orders from the last known workplace for a transfer destination or a dismissal date and stated reason. Record retirement only when a record identifies it [S172].
+
+- **Also search ГАСО f. Р-65.** Match the year to the administration's name in the archive guide. It lists the Perm Railway from 1917, the L. M. Kaganovich Railway from 11 March 1936 and the Sverdlovsk Railway from 15 September 1943 [S167 @2026-12-11]. Browse the scanned inventories [S168 @2026-12-11]. Check op. 2 for personnel orders and staff lists (1917–1929) [S167 @2026-12-11]. For the wartime years, check op. 3, which spans 1917–1970 and includes management and personnel-department records [S167 @2026-12-11].
+
+- **Ask РГАЭ about the railway unit and years.** After a branch miss, follow the suggestion from the available excerpt [S170 @2026-12-11]. The Russian Ministry of Transport identifies the Russian State Archive of the Economy (РГАЭ) as the recipient of Soviet Ministry of Railways personnel records through 1991 [S171 @2026-12-11]. Ask whether that series covers the employee's unit and years before requesting an individual file.
+
+- **Read any surviving file for employment dates and wartime call-up deferment (бронь),** following the lead from the available excerpt [S166]. Require an explicit entry or a named deferment certificate (удостоверение об отсрочке от призыва по мобилизации) before recording a deferment [S169].
+
+- **Look for family composition in the workplace questionnaire (анкета).** Check the employee's questionnaire as well as the personnel card. Record the family members, ages and dependants the employee lists as of that form's date [S125, from the available excerpt], [S126].
+
 - **Before you write to a successor enterprise or a labour archive, look up where a liquidated organisation's personnel records went.** Some regional archive services publish interarchival or interagency guides (search for «справочник по личному составу» with the region's name) that map liquidated, renamed and reorganised organisations to the archive now holding their personnel records, with date ranges. The Republic of Khakassia's culture ministry describes its guide (Межархивный справочник документов по личному составу ликвидированных организаций) as covering the National Archive and the municipal archives, arranged by territory and fond number, current on 1 January 2026 and supplemented twice a year [S35 @2026-11-08]; the Pavlodar oblast archive in Kazakhstan describes a 2007 guide in two volumes (1922–2006 and 1992–2006), arranged by branch with an alphabetical index of organisations [S36 @2026-11-08]. An entry tells you where to ask, not whether a file survives, so confirm the holder on that archive's own site before you write.
+
+- **Privacy gate:** <!-- privacy-gate: request --> A wage-certificate request sends the employee's name, employer, pay period and any required proof naming relatives to the archive holding the payroll records. The employee or relatives may still be living. Answer the privacy gate in `SKILL.md` first.
+
+- **Check transferred workplace records for employment dates and pay.** For the Russian archive route suggested in the available excerpt [S76], check hiring, transfer and dismissal orders (приказы по личному составу) even if the personal-file search came back negative. If orders leave gaps, check which months the payroll records document. If pay is needed, request a wage certificate (архивная справка о заработной плате) for the relevant period from the receiving archive. Look for individual payroll accounts (лицевые счета) and wage sheets (расчётно-платёжные ведомости) as the basis [S119].
 
 **School, institute and university.**
 
@@ -195,20 +229,64 @@ Write one row per locator and person, using the fields in the output register at
 - **Raikom fonds.** Look for expulsion decisions and copy the grounds as stated in the protocol (for Perm in 1920–1922, check fond 13) [S3].
 - **RGASPI** holds party registration and accounting cards.
   - Check the member’s card for parents’ birthplaces, ages, occupations, moves and deaths [S9].
-  - **Privacy gate:** <!-- privacy-gate: request --> A party card names the member and relatives, some of whom may be living; answer the privacy gate in `SKILL.md` before requesting copies.
+  - **Privacy gate:** <!-- privacy-gate: request --> A party card names the member and relatives, some of whom may be living. Answer the privacy gate in `SKILL.md` before sending the member's name, card number, admission or death details, or required proof of kinship to the archive that holds the card.
   - Ask what identifier the archive needs, including date of death for a search of cancelled cards, and confirm the ordering and payment terms [S2], [S59].
   - For listeners at the Institute of Social Sciences (ИОН), check RGASPI f. 585 op. 2 for the 1963–1989 inventory and ask what can be ordered [S2].
 - **1922–1923 All-Russian census of party members** (Всероссийская перепись членов РКП(б)). Search the Sverdlovsk questionnaires in ЦДООСО f. 76 op. 1, including the UrFU «Анкеты» collection. Record each folio and search this series separately from repression lists [S7], [S8].
 
-- **RGASPI requests: ask for every set, and give a key the archive files by.**
-  - A registration form (регистрационный бланк) and an accounting card were filled in when a member joined and again at each exchange of party cards, in 1922, 1927, 1936, 1954 and 1973, and the earlier forms were kept [S56], [S57]. Ask for every set, including the original registration and subsequent exchanges [S58].
+**Privacy gate:** <!-- privacy-gate: request --> A named party-census request sends the member’s name, party cell and census year to the regional party archive. Any required kinship documents can name living relatives. Answer the privacy gate in `SKILL.md` first.
+
+**Look for the 1926 All-Union party census questionnaire** (Всесоюзная партийная перепись, бланк «А») for a ВКП(б) member or candidate. Search it separately from the 1922 party census and the 1926 population census [S152 @2026-12-11]. Check the region where the person was on the party rolls, following the author’s suggestion from the available excerpt [S149 @2026-12-11]. The Novgorod party archive guide lists 1925–1927 census materials under ГАНИНО f. 1 [S150 @2026-12-11]. In Mari El, check ГА РМЭ f. П-1, op. 1, d. 313 (1925–1926) [S151 @2026-12-11]. For the central series, check RGASPI f. 17, op. 9 (1926–1927) [S153 @2026-12-11]. If the regional inventory gives only a collective title, ask the regional party archive to check for the individual questionnaire by name, party cell and census year.
+
+**Trace local office after the census.** Use the village soviet named on the questionnaire to locate council minutes and later party lists, following the author’s suggestion from the available excerpt [S149 @2026-12-11]. Look for the council’s meeting minutes under its name and in the supervising executive committee’s fond [S154 @2026-12-11]. For Novgorod, the ГАНИНО guide also lists 1925 election-meeting minutes and 1925–1927 reports of local-soviet election results in f. 1 [S150 @2026-12-11]. To trace party membership after the census, look for dated lists under the party cell or committee. For example, Mari El f. П-1, op. 1, d. 316 lists communists by canton and cell in 1926–1927 [S151 @2026-12-11].
+
+**Keep candidate admission and full membership as separate events.** Read «кандидат в члены партии» as formal candidacy and look for the separate admission decision before recording full membership [S143, from the available excerpt], [S148]. If the candidate file is missing, use the surviving full-membership questionnaire for overlapping biographical leads [S127, from the available excerpt], [S130]. Check it for the earlier candidate-admission date and place [S128].
+
+**Read the reverse and continuation sheets of the full-membership questionnaire.** Record who recommended the applicant and the member's party-card number and model, where given [S127, from the available excerpt], [S128]. Label each number with its holder, since the form can also give card numbers for the recommenders [S128].
+
+**Find the admission minutes extract in the membership file.** Look for the primary or workshop party organisation's decision [S127, from the available excerpt], [S128]. Copy the deciding body, date and protocol number. Give any separate committee approval its own entry [S128].
+
+**Search committee inventories under the party name used in the period.** The 1936 exchange forms use ВКП(б) [S57], [S164]. The XIX Congress renamed the party КПСС in October 1952 [S162]. When the search spans the change, use both forms.
+
+**Route central party records by document type and card model.** Treat 1973, the dividing year from the available excerpt [S127 @2026-12-11], as a change of card model. Start in RGASPI for 1936- and 1954-model registration forms and report cards (отчётные карточки) [S132 @2026-12-11], [S134 @2026-12-11]. Start in RGANI for 1973-model report cards [S132 @2026-12-11]. For other 1973-model personal-accounting documents, also check RGASPI f. 17, op. 108 [S133 @2026-12-11].
+
+**For a portrait, ask for a copy of the report card (отчётная карточка), including any photograph.** Use the card number and archive route above, even if you already have the local admission file [S127, from the available excerpt], [S134]. Keep the card's locator with the image.
+
+- **Central party requests: ask for every set, and give the identifier the archive files by.**
+  - Look for the papers generated when the member joined and at each party-card exchange during membership (1922, 1927, 1936, 1954 and 1973) [S56], [S57]. Ask for every set, including the original registration and subsequent exchanges [S58].
   - Ask for the registration form, not only the card. Its occupation table gives each period of study and work from and to by month and year, with the place, the organisation and the post, and so names the personnel files to request next [S57], [S58]. Its pre-1917 entries are self-reports: the guide warns that a member of non-proletarian origin could have written himself down as a peasant [S57].
   - RGASPI files the cards by party-card number. Without the number it searches the books of card issue by the date and place of joining, or the books of cancelled cards by the date and place of leaving the party, death included; that search costs more and takes longer [S59]. A death identifies the card only if it fell while party registration still ran, before 1991 [S57]. If you know little, ask the regional party archive for the card number first [S59].
   - Check the requirements for each file [S56], [S57]. One reported request produced the 1936 papers but required the member’s birth record for the 1954 papers [S60].
 
+**Specify scans of the party-accounting papers needed for the search.** Name the registration form and report card for each relevant set, including any continuation of the form's chronology [S57], [S134], [S165]. If the cancellation search depends on a death known only to the year, give the member's full name, death year and place as partial identifiers and ask whether they suffice [S57], [S132]. Apply the party-card privacy gate above before sending the request.
+
 - **Komsomol (ВЛКСМ) membership** is filed in the Komsomol district-committee (райком) fonds of the regional archive of recent history, the former party archive [S59], [S61]. A 2026 Dzen guide describes the series there: yearly lists of members by school, technical school and enterprise (birth year, education, occupation, party membership, army service, address and card number); books of card issue; journals of members taken onto and struck off the register (address, where the member came from or left for); and the applications and questionnaires of new members, some with an autobiography [S61]. Work out the raikom from the residence, school or workplace before you search, because in a city with many districts the wrong raikom means reading many files [S61]. Estimate the joining year from the age rules of the period: 14 to 23 under the 1918 and 1924 rules, a minimum of 16 until it was lowered to 14 in November 1942, and 14 to 28 in the post-war decades [S61], [S62], [S63].
 
 - **Ask the archive of the place where the member joined the party, not only of the home region.** A party personal file can be requested from the regional archive by the date and place of joining [S80]. A Dzen genealogist sends this request to the regional archive of recent history and warns that a member may have joined away from home [S81].
+
+**Follow the registration form's admission entry to the local file.** Use the date and place in the admission entry to choose the committee inventory for the regional search above. Keep the committee named at admission separate from any later committee in the form's header [S57], [S164], [S129]. Look in the admission file for the questionnaire and autobiography [S132].
+
+**Read all admission-file inventories that cover the year.** Follow the inventory advice from the available excerpt [S183]. If the date ranges overlap, browse each relevant inventory before logging a miss. Read the case titles for the name and copy the file number [S185]. Check general administrative inventories too where the committee grouped several admission files under one title [S129].
+
+**Choose the Tula committee fond for the locality and year.** Follow the locality route from the available excerpt [S183 @2026-12-12]. At the State Archive of Tula Oblast (ГАТО), check f. П-3 for the Tula city committee and f. П-5 for Aleksin. Use the same Aleksin fond for the wartime district committee (райком) [S184 @2026-12-12].
+
+**Check the enterprise’s party committee when the Tula lead names a workplace.** Follow the enterprise route from the available excerpt [S183]. Look for the партком under the enterprise name as well as the committee for the locality. For the Tula Arms Plant, use the former party archive’s f. 906 as a finding-aid lead [S186]. The plant’s administrative records have a separate fond, Р-220 [S184].
+
+**Search party records from the year of a membership incident.** Follow the incident lead from the available excerpt [S183]. After a move without deregistration, start with the committee where the person was last on the rolls [S128]. For unpaid dues, check the primary organisation’s meeting minutes and the committee’s case files (персональные дела) [S187], [S129]. For a lost party card, look for the member’s written statement and the city or district committee’s decision [S187]. If an expulsion was appealed, read the appeal and the reviewing body’s ruling alongside the original decision [S188].
+
+**Check Tula’s provincial party committee for personnel files.** For a party official active in Tula province in the 1920s, check f. П-1, op. 14 at the State Archive of Tula Oblast (ГАТО) [S179 @2026-12-12]. Search this inventory alongside the district-committee admission files. Use the fields from the available excerpt [S178 @2026-12-12] to look for birth year, occupation, named schools and training courses, and party seniority (партийный стаж) in the file.
+
+**Rostov Oblast CPSU admission files.** Start at the Center for Documentation of Recent History of Rostov Oblast (ЦДНИРО) for local party admission files [S137 @2026-12-11], following the route from the available excerpt [S135 @2026-12-11]. Use the cross-fond name catalogue (именной межфондовый каталог) alongside the inventory of the committee for the place and year of admission [S136 @2026-12-11].
+
+**Use the workplace in the admission year to choose the party fonds,** following the search from the available excerpt [S143 @2026-12-11]. On the ЦДНИРО page in Don Archives, follow «Список фондов» into the Virtual Reading Room [S145 @2026-12-11], [S146 @2026-12-11]. Check the inventories covering that year for the workplace’s party organisation and the local committee where listed [S145 @2026-12-11]. Read the case titles and copy each candidate’s fond, opis and delo to the register in step 5 [S147 @2026-12-11].
+
+**For a prewar Komsomol lead in Rostov Oblast, check the «История комсомола Дона» catalogue and the relevant committee inventories at ЦДНИРО** [S136 @2026-12-11]. Look for the particular organisation's membership lists, as in the search from the available excerpt [S135 @2026-12-11]. Log a miss against the organisation and years covered by the lists you inspected.
+
+**Privacy gate:** <!-- privacy-gate: request --> A file order or copying agreement sends the requester's details, record locators and any required subject identifiers or kinship documents naming relatives to ЦДНИРО. Answer the privacy gate in `SKILL.md` first.
+
+**Order the located files for the ЦДНИРО reading room.** Don Archives lists free on-site research for biographical inquiries [S139 @2026-12-11]. Give the fond, opis and delo on the file order (требование). Rosarkhiv Order No. 143 (§§ 4.1.6–4.1.7, 4.2.7) allows orders in the reading room or remotely. For ordinary paper files within the applicable leaf limits, it provides free retrieval of up to 20 files within two working days of the order. The standard allows up to ten working days for restricted, partly declassified or foreign-language files [S138 @2026-12-11]. Confirm the centre's order channel and pickup date before travelling.
+
+**Arrange self-copying with ЦДНИРО before photographing a list.** Under Order No. 143 (§§ 4.1.14–4.1.15, 4.2.22–4.2.25), the standard daily volume for paid, supervised self-copying is up to 100 leaves, frames or images. Make the agreement with the archive and check whether it permits copying the file [S138 @2026-12-11]. Keep any images on the user's own device.
 
 **Military.**
 
@@ -314,6 +392,12 @@ Keep an outbound evacuation hypothesis open after a miss in the Volgograd Centre
 - **Russia: request a dead pensioner's pension file (пенсионное дело) from the Social Fund.** The Social Fund of Russia (СФР), formed by reorganising the Pension Fund (ПФР), began work on 1 January 2023 [S101]. Apply in your own name to the regional branch that holds the file, as a rule that of the place of death or the one that paid the pension; attach copies of the kinship documents, and ask for the personal documents (work, education, birth, marriage, children, wartime service), not the pension amounts [S104]. When a pensioner moves, the branch of the new residence requests the file from the branch of the former one [S102]. Check the branch at the previous residence if the current one has no file [S103].
 - **What to request.** Look for copies of the labour book or workplace certificates [S79], children’s birth and marriage certificates and survivor-pension papers [S86], kolkhoz work certificates or witness protocols [S68], and military-service certificates naming the issuing commissariat [S105]. Request the supporting papers whether the labour book is lost [S106] or survives [S107].
 
+- **Compare the kolkhoz certificate with the witness protocol.** Read both when they survive [S68]. Log the dates certified, the dates each witness recalls and the dates the pension commission accepted as separate observations [S173]. If the credited period begins after liberation, leave any work during the occupation unresolved and check the farm's own records for those years [S68], [S174].
+
+- **Check the pension file for a factory-training school (ФЗО) certificate.** Record the school, attendance dates and any named factory for practical training. Compare the training details with the school-leaving certificate (аттестат) in the family papers [S68], [S172]. Enter a practical placement under training and require separate evidence for a later job at the factory [S172].
+
+- **Follow the training certificate's source line.** Record the certificate's issue date separately from the year of the qualification examination protocols it cites [S68]. Copy the series title and any archival locator. Use the school name, series title and examination year to locate the underlying protocol in the school's inventory [S175].
+
 - **Request it soon after a death.** Since 15 June 2025 an old-age pension recipient's payment file is kept 15 years from the date payments stopped, down from 20 years [S108 @2026-11-16]; a survivor-pension file is kept 10 years, and a disability pensioner's file 5 years after death, or 3 years when the disability is recorded in the unified social-sector platform [S116 @2026-11-16]. For Russia, use these terms, not the forum estimates above.
 
 - **An older file may be gone.** After a cut in storage terms in April 2021, files were destroyed in bulk, though a few regions sent them to the regional archive [S79]. So the cut-off moves forward every year, and the files of the earlier generation are usually gone [S106]. Ask for an older file anyway: single documents can survive, especially for war veterans who died in the 1990s [S104].
@@ -358,6 +442,38 @@ Keep an outbound evacuation hypothesis open after a miss in the Volgograd Centre
   Log each stated nationality with its date, form and informant. Seek independent evidence and check the children’s questionnaires for the parents’ names [S2].
 - **Treat each listed place as an observation.** Transcribe any question mark and compare duplicate extracts before assigning the village [S4].
 - **Read a birth date against both calendars.** An Orthodox metrical date, like other Russian dates written before 14 February 1918, is normally Old Style; check the document's own calendar note [S33]. A questionnaire may restate the metrical birth date in New Style, so a difference of 12 or 13 days is not by itself a conflict. Record both dates with their calendar; for the offsets, use [evidence/proof judgment: follow record versions and test disputed dates](evidence-proof-judgment.md#follow-record-versions-and-test-disputed-dates).
+
+**Read the subject’s autobiography for parents’ names.** If the personnel questionnaire gives only social origin or occupations, check the subject’s own «Автобиография» for the parents’ names [S181, from the available excerpt], [S182]. Record each name as the writer gave it and attribute it to the autobiography.
+
+**Check the workplace questionnaire and autobiography for stated nationality.** Follow the author’s suggestion from the available excerpt [S193]. Even if the personal card has no nationality entry, read «Национальность» in the personnel questionnaire (личный листок по учёту кадров) where the form gives it. Log any explicit statement in the employee’s autobiography as a separate dated observation [S194].
+
+**Look for the Komsomol registration card when the membership booklet gives no nationality.** Follow the membership-record lead from the available excerpt [S193]. Read «Национальность» on the separate registration card (учётная карточка члена ВЛКСМ) where the form gives it [S195].
+
+**Check the trade-union booklet and the member’s registration card for stated nationality.** Follow the booklet lead from the available excerpt [S193]. If the booklet lacks the field, use its union name and membership number as leads to the member’s registration card (учётная карточка члена профсоюза) [S196]. A researcher reports a nationality field in the 1928 Samara garment-union registration cards [S197].
+
+**Read the party admission questionnaire through its completion date.** Extract places of study and work, details about parents and any military entries, including wartime participation where the form records it [S127, from the available excerpt], [S128]. Look to other records for education, employment or service after that date [S129].
+
+**Read the birth fields on the candidate-admission questionnaire.** Follow the field lead from the available excerpt [S183]. On the 1973 form, copy the birth month and year from question 3 and the birthplace from question 4. Read question 9 as the parents’ occupations at the time of application [S128].
+
+**Read the party applicant’s autobiography for named relatives.** Follow the family lead from the available excerpt [S183] and copy the names and birth years of the parents, spouse and children where stated. When an entry gives only an age, record it with the date of the autobiography [S189].
+
+**Read the 1936-model report card for identifiers.** Copy the ticket number, full name, birth year, time of admission, issuing organisation and member's signature as recorded [S57], [S163]. Test the match against corroborating documentary identifiers and keep any portrait with the card's locator.
+
+**Read the party-ticket registration form's biographical fields.** Compare the name and birth year with the report card. Copy the stated sex, nationality, native language and social status. Keep parents' occupations before and after 1917 in separate rows. Record candidate admission, full membership and Komsomol participation as separate observations. Read the schooling field for attendance and completion. Copy the profession, specialty and years of experience under the printed headings for training and work experience [S57], [S164], [S165].
+
+**Use the printed label to identify a birthplace.** The 1954 exchange form asks for «Место рождения» [S165]. The 1936 exchange form shown in the archive copy gives a birth year and lists the local party organisation separately [S164]. Record a party locality under its own heading and leave birthplace unresolved when the form supplies none [S57], [S164], [S165].
+
+**Compare the 1954 exchange form with the earlier registration.** Match occupation entries by date range and printed heading. Extract the institution and post separately even where the form puts them in one column [S164], [S165]. Keep the date and locator for each form when the entries agree, as in the example from the available excerpt [S190], [S58].
+
+**Read past the registration form's occupation table.** In «Род занятий с начала трудовой деятельности», carry the dates and any named military unit into the life-course inventory and use the Military route in step 3 [S57], [S58], [S165]. Check the later fields for languages, awards, party penalties and reported participation in opposition groups [S57], [S164], [S165].
+
+**Read party-census fields by form.** On the 1926 questionnaire, copy the schools and time attended, employers, posts and dates. Keep each pay figure with the period it covers and log military-liability status in its own field [S152]. Use the 1922 questionnaire’s dedicated questions for earlier military service, revolutionary activity, imprisonment and reading habits [S155].
+
+**Check the family fields on the party-census form.** Use relatives’ occupations as leads, as suggested by the account from the available excerpt [S149]. On the 1922 form, check the social-origin table for the occupations of the father, mother and paternal grandfather. Record the separate count of family members with the respondent as a count only [S155]. Check the printed questions on the 1926 form [S152]. When the sheet lacks family questions, mark household composition as unrecorded. For a list of household members by name, use the household records in step 3.
+
+**Read each party admission recommendation for concrete biographical leads.** Pull out any references to political schooling, work duties or honours, even when the endorsements repeat the same wording [S127, from the available excerpt], [S131]. Attribute each detail to the recommender who gave it.
+
+**Use a handwritten application or questionnaire as a comparison sample once you establish that the applicant wrote it** [S127, from the available excerpt], [S131]. Check who wrote the body of the document as well as who signed it.
 
 - **Read a fact confirmed by witnesses as later testimony.** When work records were lost, the RSFSR pension law of 1990 let work service be established on the testimony of two or more witnesses (Art. 97) [S115]. Check pension files for work-service testimony and applications establishing a date of birth. Record the protocol date and witnesses separately from the event date [S68].
 

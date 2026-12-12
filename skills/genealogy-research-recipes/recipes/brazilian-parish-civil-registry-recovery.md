@@ -103,6 +103,8 @@ Gather these before searching:
 - **After 24 May 1890, read "natural" in a civil entry as a possible church-only marriage.** A church marriage then had no civil effect [S12]. Search the church marriage before you call the parents unmarried. A later margin note (averbação) can record the parents' civil marriage and the child's changed status [S16].
 - **Compare church and civil entries for immigrants.** A priest who shared the family's language could write a name more accurately than the civil clerk [S16]. Take the name form from the baptism and the civil entry separately, and keep both in the name register.
 
+**Trace Afro-Brazilian families across emancipation.** Search the early local civil births of the children and civil marriages and deaths of the adults [S61], [S65]. Use the relatives and places named there to test links to earlier parish entries and probate inventories [S65]. Keep searching the parish books for events between abolition on 13 May 1888 [S64] and the start of the local civil run in step 2 [S8].
+
 ## 5. Use FamilySearch to find the entry, and order the inteiro teor when the copy matters
 
 **Privacy gate:** <!-- privacy-gate: request --> An order for a second original or a full-text certificate (inteiro teor) sends the registered person's identity and your relationship to them, and the full text can show filiation and other sensitive details about people who may be living. Answer the privacy gate in `SKILL.md` before you order one.
@@ -112,7 +114,13 @@ Gather these before searching:
 - **Look for the same register in a larger image set.** A 106-page São Paulo parish book omitted a marriage found in a 792-image set combining several volumes. For Patu, Rio Grande do Norte, the same demonstration found images under the locality when the catalog search had returned none [S24]. Check the title leaf and actual entries against the advertised dates. One volume held an 1889 birth before its listed range. Browse mixed books (*livros mistos*) for marriage investigations [S25].
 - **Match the certificate to its intended use.** A filmed entry predates any marginal note added later. Check the receiving authority’s requirements before you order a recent second original (segunda via). The São Paulo Italian consulate’s December 2023 document list specified Brazilian certificates in full-text form (*inteiro teor*), with apostille and apostilled sworn translation [S26].
 
+**After a Jardim do Seridó baptism miss, switch to civil registers.** For early twentieth-century parentage, browse the person's civil marriage and death entries for the parents' names [S3]. For a death in 1889–1920, use *Livro de Registro Civil de Óbitos* no. 1 as a FamilySearch lead [S66]. Verify the volume's title and years before recording a miss.
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a search sends MyHeritage the names of the subject and any relatives you enter, along with identifying event dates and places. Answer the privacy gate in `SKILL.md` before submitting data about anyone who may be living.
+
+**Search MyHeritage’s Brazilian vital records by collection.** When tracing a line back to Portugal, use the *Birth, Marriage & Death in Brazil* catalogue to choose a collection for the Brazilian event’s type, locality and year [S58 @2026-12-11], [S59 @2026-12-11]. For a civil birth, marriage or death in Rio de Janeiro state, search *Brazil, Rio de Janeiro, Civil Registration, 1829–2012* [S60 @2026-12-11]. Only part of this collection is indexed, so after a name-search miss return to the registry district from step 2 [S60 @2026-12-11].
+
+**Search MyHeritage for Catholic parish entries.** In the Brazil catalogue, try *Brazil, Baptisms, 1688–1935* for a baptism [S61 @2026-12-11], [S59 @2026-12-11]. For a church marriage or burial, use *Brazil, Marriages, 1730–1955* or *Brazil, Deaths, 1750–1890*, respectively. Each of those two collections indexes selected Catholic entries and has no images of the original records [S62 @2026-12-11], [S63 @2026-12-11]. Use a hit to locate the parish book. After a miss, continue with the parish holdings in step 6.
 
 **Search the MyHeritage collections for Pernambuco.** If the FamilySearch search comes up short, use *Brazil, Pernambuco Births and Baptisms, 1800–1920* for births and baptisms [S53 @2026-11-20] and *Brazil, Pernambuco Marriages, 1800–1960* for marriages [S54 @2026-11-20], [S52 @2026-11-20]. The title ranges cover most entries [S53 @2026-11-20], [S54 @2026-11-20]. Check nearby years outside the range when the event could fall there.
 
@@ -157,6 +165,8 @@ Look in each series for a dated document that ties a couple to one more relative
 - **Household lists.** Use the names, ages, colour and birthplace in São Paulo’s *maços de população* (1765–1836). FAPESP illustrates the 1765 volume from the Arquivo Público do Estado de São Paulo [S40]. In Minas Gerais, compare the 1795 parish confession roll with the 1831 and 1838 nominal lists. The confession roll omitted children under seven. Use baptisms and the nominal lists to test whether a missing child belonged to the household [S41].
 - **Notarial deed books (livros de notas).** A sale, dowry, donation or settlement often states how a property came by inheritance, which can name a spouse's parent [S6].
 - **Published local histories and family books.** Use them for leads and for the folios they cite, then confirm each link in a primary record.
+
+**Look for the Catholic marriage qualification file.** When the marriage book is missing, search parish and diocesan inventories for *processos de habilitação matrimonial* or *processos matrimoniais*, even when no impediment is known [S3], [S67], [S68]. Read any baptism certificates and witness testimony in the file for leads to the spouses' families [S68].
 
 ## 8. Read Brazilian names by Brazilian practice
 

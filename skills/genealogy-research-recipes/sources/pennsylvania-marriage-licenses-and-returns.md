@@ -28,6 +28,18 @@
 
 - **S14:** [Lancaster County Archives, Marriage License Index (1937–1972)](https://www.co.lancaster.pa.us/1157/Marriage-License-Index-1937-1972). Reviewed 2026-11-22, catalogue, access read. Read the county’s index guide on 2026-11-22. It lists separate bride and groom indexes for 1937–1972 and gives the book, volume and license number as reference details for the filing.
 
+- **S15:** [Talya, Historical Records Added in the Second Half of July 2023](https://blog.myheritage.com/2023/08/historical-records-added-in-the-second-half-of-july-2023/), published 2023-08-03. Reviewed 2026-12-11, web-page, access read. Read the MyHeritage Blog announcement’s Delaware County entry on 2026-12-11. It describes an index spanning 1885–1951 with the bride’s and groom’s names and the marriage date as typical indexed details.
+
+- **S16:** [MyHeritage, Birth, Marriage & Death in Pennsylvania](https://www.myheritage.com/research/records-catalog/pennsylvania/birth-marriage-death/catid-2000). Reviewed 2026-12-11, catalogue, access read. Read the public catalog listing on 2026-12-11. It lists Pennsylvania, Delaware County Marriages and provides a search link. The linked collection page returned only an iframe, so the search form was not reviewed.
+
+- **S17:** [Delaware County Archives](https://www.delcopa.gov/information-technology/delaware-county-archives). Reviewed 2026-12-11, catalogue, access read. Read the Marriage Records section of the county archives guide on 2026-12-11. It lists marriage licenses and applications for 1885–1950 and directs researchers to the Register of Wills for licenses issued after 1950.
+
+- **S18:** [Nicole Elder Dyer, Back to the Basics with Marriage Records Part 1: Marriage Bonds](https://familylocket.com/back-to-the-basics-with-marriage-records-part-1-marriage-bonds/), published 2022-12-11. Reviewed 2026-12-11, web-page, access read. Read the community post’s transcription of the 5 May 1785 Philadelphia bond on 2026-12-11 for the age and consent alternatives, the other conditions and the indemnities. The linked FamilySearch image did not open.
+
+- **S19:** [John T. Faris, The Romance of Old Philadelphia, chapter X, Courtship and Marriage](https://www.kellscraft.com/OldPhiladelphia/OldPhiladelphiaCh10.html), 1918. Reviewed 2026-12-11, web-page, access read. Read the reproduced 1777 blank form on 2026-12-11. It independently shows the age and consent alternatives, impediment and service conditions, and indemnities for the official and prospective officiant as form language.
+
+- **S20:** [Fern DuComb Kahlert, Vincent DuComb of Philadelphia](https://genpa.org/wp-content/uploads/publications/pennsylvania-genealogical-magazine/PGM-Volume-27-Number-4.pdf#page=4), The Pennsylvania Genealogical Magazine 27, no. 4 (1972), p. 216. Reviewed 2026-12-11, pdf, access read. Read the transcription of a separate Philadelphia bond dated 12 November 1785 on 2026-12-11. It corroborates the consent alternative, conditions of the obligation and protected roles. Its age and service wording differs from the transcription in S18.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)

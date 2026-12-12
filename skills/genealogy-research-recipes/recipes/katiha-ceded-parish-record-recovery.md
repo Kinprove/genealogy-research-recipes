@@ -30,13 +30,21 @@ Apply for restricted Katiha access only for the records needed to answer the fam
 
 ## Recover the page and its indexed entries
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the subject’s name and any parish, dates or relationship terms entered to the archive’s Katiha service. Apply the privacy gate for anyone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the subject’s name and any parish, dates or relationship terms entered to the archive’s Katiha service. A marriage residence search sends the residence terms and marriage-date range to the same service. Apply the privacy gate if the search uses details about anyone who may be living.
 
 Search Katiha by surname, parish and record type. Compare patronymics and titles across burial and communion-book hits. To see who else is indexed on a communion-book page, run Tarkennettu haku with the Sidos (volume) and Sivu (page) fields from the hit. Leave the personal name fields empty and check the matching parish and record type [S1 @2026-11-22] [S3 @2026-11-22].
+
+Rerun a Katiha surname search made before the June 2022 data addition, even if the earlier search returned a hit [S1] [S10].
+
+If a historical parish death notice names an adult whose burial is missing from the parish books, search by the notice’s name in Katiha’s *Kuolleiden ja haudattujen luettelot* (death and burial lists) [S13 @2026-12-12] [S6 @2026-12-12]. Use the reported age to estimate a birth range and screen same-name hits for age fit and survival into adulthood. A documented childhood death rules out even an age-compatible namesake. Leave the burial place unresolved after an index miss [S13 @2026-12-12].
+
+For a Russian residence in Katiha’s 1918–1921 marriage entries, select Vihittyjen ja kuulutettujen luettelot (marriages and banns) in Tarkennettu haku and enter 1918 and 1921 in Vihkiaika (marriage date) [S3 @2026-12-11] [S6 @2026-12-11]. Run `kuver*` as a separate Asuinpaikka (residence) search alongside `venäjä*`, keeping the marriage-date range and record type fixed [S9 @2026-12-11].
 
 If the hit omits the volume’s years, find the parish’s communion books in Digihakemisto or the National Archives catalogue. Match the volume identifier before using its year range. Keep the page reference, transcription and original-image access as separate observations [S1] [S7] [S2].
 
 A sparse result leaves another person’s presence and any explicit earlier-page reference unresolved. Check the archive’s omitted-materials list and follow the reference in the original series. The National Archives says it makes no regular corrections to the database. Keep an index miss open while the register page remains unexamined [S1 @2026-11-22] [S8 @2026-11-22] [S3 @2026-11-22] [S4 @2026-11-22].
+
+In a Finnish relationship title, read *tr* as *tytär* (daughter) [S11]. Read the burial title *metsätyönjoht.tr* as ‘daughter of a forestry supervisor’ [S1] [S12]. Use the trade as a clue to her father and leave the daughter’s occupation open [S1].
 
 If the burial and communion-book entries together supply a father’s given name and trade, search historical newspapers for the name and occupation together. Use an appointment or transfer notice to check whether a candidate worked in the parish at the relevant time [S1].
 

@@ -28,6 +28,18 @@
 
 - **S14:** [Olympedia, 1904 Summer Olympics Overview](https://www.olympedia.org/editions/3). Reviewed 2026-12-08, web-page, access read. Read 2026-12-08. The overview lists St. Louis as host and describes the earlier award to Chicago.
 
+- **S15:** [Rebekah, The Olympics](https://www.pricegen.com/the-olympics/), Price Genealogy, published 2024-08-06. Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. The community post describes Olympiad dating, stadion winners, chariot ownership and the Heraean Games. Its Olympic Families section discusses relatives in the same Games and across generations, and the bibliography cites Topend Sports.
+
+- **S16:** [Topend Sports, Olympic Families](https://www.topendsports.com/events/summer/families.htm). Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. The publisher describes the page as a selection of related Summer Olympians. Its examples include relatives who competed at the same Games and at different editions. Use the entries as leads and confirm participation and kinship separately.
+
+- **S17:** [Hellenic Ministry of Culture, Glossary](https://olympicgames.culture.gov.gr/en/glossary.html). Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. Entries 15–17 describe the four-year dating interval, naming Olympiads for stadion victors and ancient victor lists. City-states used their own systems of reckoning time.
+
+- **S18:** [Paul Christesen, Olympic Victor Lists and Ancient Greek History](https://assets.cambridge.org/97805218/66347/excerpt/9780521866347_excerpt.htm). Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. The publisher’s introduction excerpt describes numbered Olympiads and stadion victors used to identify years, and identifies the ancient lists that preserve those victors.
+
+- **S19:** [Gonville & Caius College, Roads to victory](https://www.cai.cam.ac.uk/discover/library/online-exhibitions/blood-sweat-and-ink/roads-victory). Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. The library exhibition explains the credit awarded to chariot owners and uses Kyniska’s victory to illustrate ownership and driving as separate roles. It describes the Heraean footraces as a separate event at Olympia.
+
+- **S20:** [Pausanias, Description of Greece, Book 5, Chapter 16](https://periegesis.abm.uu.se/en/reports.php?reportid=160). Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. Sections 5.16.2–3 in the English translation describe the Heraea and the footraces for unmarried girls at the stadium in Olympia.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)

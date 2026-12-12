@@ -51,9 +51,9 @@ followed by overseas transportation, use [the convict transportation chain](conv
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool, request --> A name search or register
 request can disclose an inmate's identity and alleged criminal history to Ancestry,
-MyHeritage, Scotland's People, the Montana History Portal or an archive. Answer the privacy gate
-in `SKILL.md` for anyone who may be living before entering identifying search terms or sending a
-record request.
+MyHeritage, Scotland's People, the Montana History Portal, Digitalarkivet, NARA's online
+catalogue or an archive. Answer the privacy gate in `SKILL.md` for anyone who may be living
+before entering identifying search terms or sending a record request.
 
 - Gather the triggers: a census line in a prison or asylum [S1], newspaper arrest, trial or incarceration reports [S1], [S3], and family accounts. Keep every family kernel, even ones that later prove wrong, and test each one [S3]. Some families avoid the subject, so a family's silence is not a negative [S1], [S3].
 
@@ -72,7 +72,19 @@ For a Nebraska lead from 1935 onward, search MyHeritage's *Nebraska, Incarcerati
 
 **Scotland.** Search MyHeritage's *Scotland, Prison Registers* for the institution and date of custody, then copy the reported residence and birth year and place. Its 1791–1965 span covers selected prisons [S69 @2026-11-22], [S70 @2026-11-22]. For original images or a miss, compare the prison and admission year with Scotland's People's coverage and the National Records of Scotland holdings. For Perth in 1867–1879, HH21/47/1–4 covers people sentenced to penal servitude in convict prisons in southern England. Check the corresponding prison series before drawing a conclusion from a miss in these journals [S71 @2026-11-22].
 
+**Ireland.** Search MyHeritage’s *Irish Prisoners, 1780–1867* for the trial place, trial date and sentence [S116 @2026-12-11], [S118 @2026-12-11]. Use the entry as a conviction lead. To establish custody, match the prison and period to a prison register in the National Archives of Ireland’s Department of Justice holdings [S119 @2026-12-11].
+
+**Oslo.** For custody in Oslo from 1880 to 1923, search MyHeritage’s *Norway, Oslo Prisoner Albums, 1880–1923* [S116 @2026-12-11], [S120 @2026-12-11]. Compare the recorded birth date, birthplace and residence with independent records before identifying the prisoner. Never use facial resemblance as identity evidence.
+
+For a Botsfengslet lead, search Digitalarkivet’s *Register til fangefotoalbum* (AV/RA-S-1539/U, source 100072) for 1857–1913. For a lead dated 1914–1923, check the later albums themselves [S121 @2026-12-11], [S122 @2026-12-11].
+
 **Montana.** Use the Montana History Portal when an older reference names the *Montana Memory Project* [S102 @2026-11-23], [S104 @2026-11-23]. Search the portal's *Montana State Prison Records* collection by name [S103 @2026-11-23]. Start with the digitized 1910–1955 description sheets. Open the sheet to check for a mug shot and, in post-1932 records, an accompanying FBI arrest sheet [S105 @2026-11-23]. For a miss or an earlier or later year, check the prisoner records in the Montana Historical Society's RS-197 finding aid [S106 @2026-11-23].
+
+**Leavenworth, Kansas.** Browse NARA's 1895–1931 surname index for the inmate number [S127 @2026-12-11]. Search the National Archives Catalog by inmate name or number within the U.S. Penitentiary's *Inmate Case Files* (RG 129, NAID 571125, 1895–1957) [S128 @2026-12-11], [S130 @2026-12-11]. To follow the photograph lead from the available excerpt [S126 @2026-12-11], check any scans attached to the individual file description for the identification photograph [S129 @2026-12-11]. Use written identifiers and corroborating records to establish identity. Keep the case file on the retrieval list if the Catalog yields no scan or only a photograph.
+
+**Alcatraz.** For the notebook lead from the available excerpt [S131 @2026-12-12], use NARA's alphabetical inmate list to get the Alcatraz register number if needed [S132 @2026-12-12]. In the National Archives Catalog, open *Warden's Notebook Pages, 1934–1963* (RG 129, NAID 296686) [S132 @2026-12-12], [S133 @2026-12-12]. Search within that series by inmate name or Alcatraz register number with the online-only filter off [S130 @2026-12-12]. Open the matching item description. Check attached scans for the inmate summary and frontal identification photograph, and look for any disciplinary reports or newspaper clippings filed with the page [S133 @2026-12-12]. Establish identity from written identifiers and corroborating records. Never use facial resemblance as identity evidence.
+
+If the Catalog returns an item description without a scan, log its item NAID as a locator and mark the notebook page uninspected [S130 @2026-12-12]. Keep the imprisonment question open when this is the only lead.
 
 ## Determine the trying court and its present custodian
 
@@ -84,6 +96,22 @@ For a Nebraska lead from 1935 onward, search MyHeritage's *Nebraska, Incarcerati
 - Trace arrest, charge or indictment, preliminary proceedings, trial or plea, sentence and place of confinement. Search for the court and prison files separately [S1].
 - Do not assume the prison was in the home state. A federal prisoner could be held in any federal prison with space [S1]. Alcatraz, for example, held federal inmates convicted across the country.
 - Write one routing row per lead: the court, its jurisdiction level, the evidence for that level, the current custodian of the court records, and the likely custodian of the prison records.
+
+**Search criminal court records for historical U.S. prosecutions involving alleged same-sex activity.** For an eighteenth- or nineteenth-century lead, use the charge wording for the jurisdiction and year to follow Leclerc’s suggestion from the available excerpt [S134†], [S135]. In Massachusetts, try “sodomy,” the term in the title of the 1784 act, or “crime against nature,” the term in the 1860 General Statutes (ch. 165, § 18), as the period warrants [S136]. Read the case papers for the conduct alleged and leave sexual orientation open.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An identifying newspaper search can send a defendant’s or another named person’s identity and the alleged offence, sentence or clemency lead to a newspaper archive or search provider. Answer the privacy gate in `SKILL.md` before entering identifying details for anyone who may be living.
+
+**Follow court reporting through sentencing and pardon.** Use the first report’s case details to search later issues for sentencing and pardon notices, following Leclerc’s suggestion from the available excerpt [S134†]. Carry the reported court, offence, sentencing date and term into the court and prison searches. Use the reported pardon date and granting authority to locate the clemency record [S137].
+
+**Track each reported charge.** As you read successive reports, record the initial reported charge and any later wording with the issue date and the stage each report describes [S150], [S151], [S152]. Require a matching charging paper or docket entry before recording a formal change of charge [S153].
+
+**Compare reported indictment and arrest counts.** Check which case and dates each count covers, then identify whom the report names at each stage. Start with the next week or two of coverage for people whose arrests that report does not account for, following Leclerc’s suggestion from the available excerpt [S134†]. Keep each person’s arrest unresolved until a report or record identifies that person as arrested [S139], [S140].
+
+**Resolve prison nicknames before routing.** Read the report for the formal institution and place, and keep the nickname with the clipping. In the August 1934 *Lewiston Morning Tribune* arrival report, record “American ‘Devil’s Island’” as the press wording and use U.S. Penitentiary Alcatraz in the routing row [S116], [S117].
+
+**Read “mittimus” as a jail commitment order in Revolutionary New York records.** Record the issuing authority separately from the jail. Leave actual admission open when the source gives only the order [S125]. Use the jail named in the commitment wording for the prison routing row. In the account reported in *Finding Your Roots*, Charlotte County justices ordered the arrest and the commitment statement names Albany jail [S123†], [S124].
+
+**Date the bail forfeiture from the entry.** Record the court and the date or term of the forfeiture [S148], [S149]. If the entry gives no offence, leave the charge unidentified until a charging record tied to the same case names it [S149].
 
 **Read “no bill” as the grand jury’s refusal to indict on that bill.** A grand jury could return a true bill on one count or defendant and ignore another [S28]. A history counts 1811 Monaghan no-bills as acquittals despite the absence of a trial verdict [S29]. Read the finding for each charge and defendant. The notation alone gives no reason for it, including whether witnesses were unwilling to testify [S27].
 
@@ -100,6 +128,12 @@ For a Nebraska lead from 1935 onward, search MyHeritage's *Nebraska, Incarcerati
 - Record in the request log: agency, form, date sent, date answered, file number quoted, documents supplied (death certificate, kinship proof), whether you gave consent or accepted redaction, and what you actually received (extract, redacted copy or full file).
 - Death status matters for access. Note whether the inmate is dead, how long ago, and whether the children are living [S2].
 
+**Privacy gate:** <!-- privacy-gate: request --> An arrest-record request can send the arrested person's name, arrest date and alleged offence to the police agency or archive. Answer the privacy gate in `SKILL.md` before sending identifying details about anyone who may be living.
+
+**Arrest with no later court record.** Follow Melanie G.’s advice to look for arrest paperwork when the court search yields no later proceeding [S165]. Use the arrest date and place to identify the arresting agency, then browse its surviving arrest books or police blotters for the relevant dates [S166], [S167]. If you cannot inspect the relevant volume, ask the holding police agency or archive to search it for the arrest entry. Record any release or disposition wording as written [S166], [S167]. Leave prosecution unresolved after a court-index miss.
+
+**Massachusetts pardon reported in the press.** If the notice names the governor and council, use the Massachusetts Archives’ *Council pardon files* (GC3/328). For a reported application with no decision, also check *Files of inactive pardons and pardons not granted* (GC3/771). Give the series, reported year and petitioner’s name when requesting the file [S138 @2026-12-12].
+
 **Federal pardons outside RG 204's case files:** RG 204's pardon case files begin in 1853. From 1789 to 1853 the Secretary of State and the Attorney General shared responsibility for exercising the President's pardon power, and the State Department issued pardon warrants until 1893. Search the State Department's pardon files, 1789–1893, in RG 59, and RG 204's abstracts of State Department pardon cases, 1793–1853. Applications for amnesty, Civil War and later, are in RG 94 [S18 @2026-11-13].
 
 ## Inventory surviving series and access rules
@@ -115,6 +149,8 @@ Use the series descriptions to record what survives for Sing Sing and how it can
 - Check gaps in an index against the original cards. In a reported NYPD Bertillon-card search the index jumped from 14885 to 14889; the researcher sought an on-site check of the missing numbers [S5]. Compare the card’s arrest date and charge with contemporaneous newspaper coverage before linking it to a relative.
 
 **Ohio county jails, 1852–1855.** Browse the county returns in the Ohio Secretary of State’s jail-report compilation (ISBN 9781556131035) [S62], [S63]. For Belmont County, use Appendix C, p. 18, of the report for 1855 (printed 1856) for the return covering November 1, 1853, to November 1, 1854 [S64]. Check the county and the dates printed on the return before interpreting a miss. If the county or period is missing from the printed returns, check county jail registers and court records [S64].
+
+**Colonial Boston Gaol.** For conditions in the stone gaol, read Daniel Fowle’s *A Total Eclipse of Liberty* (1755), especially Parts I–III on his October 1754 confinement [S159], [S160]. In Part II, distinguish the rooms he describes occupying from the building details he attributes to other prisoners [S160]. Keep conditions during an earlier confinement open until a source for that period supports them.
 
 **Kuopio provincial prison.** If other records omit the terms of imprisonment, check the prison parish's own *rippikirja* (communion book) in series I Aa for the custody period. Extract the recorded offence, sentencing date, authority and duration, then use those details to find the decision [S100], [S101].
 
@@ -141,6 +177,8 @@ alleged offence to that service or archive, and a 20th-century defendant, victim
 relative may still be living. Answer the privacy gate in `SKILL.md` before entering a name or
 sending the request.
 
+**Follow a 1939 Register prison entry to an earlier address.** Search contemporary newspapers by the inmate's name for reports of court proceedings, following the approach from the available excerpt of *Heir Hunters* [S161†], [S163]. Start with issues from before 29 September 1939 and record the prison as the registration-day location [S162]. Log any residence given in a court report as a lead, with the date it refers to when stated. Compare the reported age, occupation or other identifiers before linking the report to the inmate [S164].
+
 For a trial at the Old Bailey up to 1913, search the Old Bailey Proceedings Online by the names of victims and witnesses as well as defendants. It is a full-text edition of the published accounts of trials at London's central criminal court from 1674 to 1913, with names, occupations, places and dates tagged [S34 @2026-11-14]. Extract stated kinship, addresses and occupations for victims and witnesses as well as defendants [S30 @2026-11-14]. The accounts are not verbatim transcripts: before the 1720s they hold little testimony, until the early 19th century they leave some testimony out, and the 19th-century accounts, though fuller, omit sexual details, particularly in rape and sodomy trials [S34 @2026-11-14]. Cite a quoted statement as the published account's wording, not as a transcript of what the witness said.
 
 **Middlesex and Westminster Sessions of the Peace.** Look up the defendant in the MyHeritage index described for 1836–1889. Copy the actual court, trial date and age, along with occupation, previous convictions, charge, verdict and sentence where recorded [S65 @2026-11-22], [S92 @2026-11-22]. The Westminster court sat through 1844. Middlesex Sessions of the Peace handled misdemeanours and some felonies. Use the calendar of indictments to find the session and indictment number for the sessions roll. Check the calendar type before treating an entry as a trial lead, since examinations and recognizances have their own calendars. Use MJ/SR for the Middlesex rolls and check MJ/SR and WJ/SR for Westminster [S66 @2026-11-22].
@@ -161,13 +199,19 @@ Read such a record as a record of a charge. An indictment names the accused and 
 
 ## Swedish monthly prison rolls: follow the annotations beyond the index
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A prison-roll lookup can send a name, dates of confinement and the alleged offence to ArkivDigital. A hospital-list lookup can send a patient's name and hospital details to a newspaper service. Answer the privacy gate in `SKILL.md` first for anyone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool, request --> A prison-roll lookup can send a name, dates of confinement and the alleged offence to ArkivDigital. A copy request can send the prisoner's name and dates of confinement to Riksarkivet. A hospital-list lookup can send a patient's name and hospital details to a newspaper service. Answer the privacy gate in `SKILL.md` first for anyone who may be living.
 
 Use this branch when a Swedish prison-roll name index leaves the court, proceeding date or next destination unclear. Open the original monthly return sent to *Justitiekanslern* and read the procedural and movement columns omitted from the index [S7].
 
 For Sweden and places then under Swedish rule, including Finland, search ArkivDigital's *Fängelserullor* name index across prisons for monthly returns in 1750–1850. Use title or occupation, place and admission date to distinguish candidates before narrowing to one prison [S78 @2026-11-22], [S79 @2026-11-22].
 
 Open *Justitiekanslern –1974, Huvudarkivet*, series EIIIcc (NAD SE/RA/1340101), by volume and Bild number or by AID. Check the prison and volume even where two references give the same year [S79], [S82].
+
+**Karlskrona.** For a lead from 1851 onward in *Kriminalvårdsanstaltens i Karlskrona arkiv* (SE/LLA/10257), browse the D2AD name register volume covering the year before browsing the D2AC prisoner roll [S11], [S141]. Take the prisoner number into the roll for the same institution and period [S142].
+
+**Use the monthly return when the local roll is missing or inaccessible.** Check EIIIcc for the prison and reporting month. The *Justitiekanslern* series runs through 1906 [S143]. Record the return under its own locator and keep gaps in the local roll open [S145].
+
+ArkivDigital’s name index for those returns ends in 1850 [S78 @2026-12-12]. Go directly to EIIIcc for 1851–1906. If you cannot inspect the relevant return, request a copy from Riksarkivet with the series, prison and reporting month or date window [S11 @2026-12-12], [S144 @2026-12-12].
 
 1. Open the linked original roll image and retain the prison, return month/year,
    archive, volume, printed page and image locator. Read the whole entry across its
@@ -243,6 +287,10 @@ Read through the vote to the adopted decision. If the king personally reviewed i
 
 For a Stockholm city-prison lead, look for the monthly prison list in *Dagligt Allehanda*. Record the month covered apart from the issue date, then use the reported occupation, grounds for detention and court referral to target the prison roll and court file. In the reported December 1769 case, the list ran on 11 January 1770. Use that issue as a starting point for the dated EIIIcc entries and court referral [S90], [S94].
 
+In a historical Swedish wanted notice, record any earlier conviction, later suspected offence and reported breach of an order to stay in town as separate events. Use the notice's wording to identify which event prompted the search. Leave the reason open if the notice gives none [S157], [S158].
+
+When a Wikipedia synopsis of a printed life account supplies travel, escape or alias details, attribute each claim to the account as summarized, as in Kyläkoski’s Guntlack example from the available excerpt [S154†], [S155]. Use a dated *Dagligt Allehanda* prison entry as evidence for the custody event it records. Keep the earlier claims open and check each against the records for that event. For Guntlack, follow the criminal minutes and judicial-review protocols cited in Anderson’s biography [S156].
+
 If a passenger list in *Stockholms Weckoblad* also names the person, log the arrival date and lodging apart from the later arrest and prison admission. Establish which movement the custody record actually describes [S90], [S96].
 
 Check the title and issue against the digitised holdings list for *Svenska tidningar* before drawing conclusions from a search miss [S91 @2026-11-22].
@@ -253,12 +301,20 @@ If an account points to a separately printed Swedish judgment, search national l
 
 ## Swedish police gazette: follow back-references beyond the register hit list
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A police-gazette query can send the subject’s name or birth date and a police-record lead to ArkivDigital. Answer the privacy gate in `SKILL.md` before entering identifying details for anyone who may be living.
+
 Use this branch for a Swede in police contact between 1878 and 1950. Search ArkivDigital's *Polisunderrättelser* (police gazette) name register, indexed for 1878–1950, by name and its variants [S11], [S12]. Check each hit's birth date against the person.
+
+**Search even when no conviction is known.** The gazette includes wanted and release notices [S12 @2026-12-12]. In *Registersökning*, try a name or birth date. If there are too many hits, combine surname and birth year [S11 @2026-12-12], [S146 @2026-12-12].
 
 - Open each hit's page image. Record the year, issue number, section and the literal entry. The sections are A (wanted persons), B (detained persons and cancelled notices), C (miscellaneous notices), D (released prisoners) and E (stolen and lost property) [S13].
 - Follow every back-reference in the remarks column to an earlier volume and section by hand, even where ArkivDigital has linked it; it links them only as far as possible [S12]. For a reference such as 1907 issue 104, section D1 [S11], open that year, issue and section and record the earlier entry as a separate observation.
 - Do not treat the register's hit list as complete. Indexing errors and name variants can hide appearances that the back-references reveal. Log each one found only by following a reference.
 - A gazette entry is a lead to the trying court, not proof of conviction. Add the named court, conviction date or prison to the routing row.
+
+In a prisoner-release list, read across the row and copy the stated offence or reason for confinement under its printed heading [S11], [S147].
+
+If a referenced notice has no corresponding index hit and gives a different birth date, retry the gazette search with the date printed in that notice [S11 @2026-12-12], [S146 @2026-12-12]. Keep both readings and compare other identifiers before linking the entries [S13 @2026-12-12].
 
 ## Swedish court books: recover a separately surviving copy
 

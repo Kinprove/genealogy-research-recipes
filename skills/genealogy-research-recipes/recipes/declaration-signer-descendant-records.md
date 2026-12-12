@@ -4,25 +4,33 @@ title: "Trace descent from a Declaration of Independence signer"
 summary: "Find lineage leads for a named Declaration signer in the Leach manuscripts and the indexed society application files."
 kind: "records"
 scope: {"platforms": [], "tasks": ["Find the Frederick Wallace Pyne indexes", "Use the Frank Willing Leach manuscript"]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "DECLARATION-SIGNER-DESCENDANT-RECORDS-01", "text": "Treat a compiled descendant line as a lead to prove one parent–child link at a time."}]
 handoff: ["published-book-catalogue-and-full-text-discovery", "familysearch-practical-record-workflows", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["public historical catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["public historical catalogues and original images", "Findmypast collection search and images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2830}
 ---
 
 # Trace descent from a Declaration of Independence signer
 
-Open this recipe when the candidate signer is known and you need to identify a descent line or recover the evidence cited for it. Treat a compiled descendant line as a lead to prove one parent–child link at a time.
+Open this recipe when you have a named candidate and need to confirm signer status, identify a descent line or recover the evidence cited for it. Treat a compiled descendant line as a lead to prove one parent–child link at a time.
+
+## Confirm the candidate signed
+
+When a claim rests on Trumbull’s *Declaration of Independence*, compare the candidate’s name locally with the signer names in the National Archives transcription of the Stone engraving, whether the candidate is depicted or missing [S10]. From the available excerpt, the presenter identifies the scene as the five-member drafting committee presenting its draft to John Hancock, president of Congress [S8†] [S9]. The Capitol Rotunda version includes 42 of the 56 signers and five non-signers. Trumbull omitted people for whom he could find or make no reliable likeness [S9].
 
 ## 1. Find the Leach compilation
 
 Search for Frank Willing Leach’s *A genealogy of the signers of the Declaration of Independence*. Follow the society’s FamilySearch catalogue route or use Microfilm 4498 at the Library of Congress. Record the edition, reel or image group and page actually used [S2 @2026-11-22] [S3 @2026-11-22]. Check the film’s access in the user’s account.
 
 Use the signer’s name and state to select the relevant part and trace the candidate branch. Leave the relationship open when a descendant is missing from the compilation. The Library of Congress guide documents gaps [S2] [S3].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Findmypast receives the signer’s name or the name of a documented deceased descendant. Keep the candidate pedigree and details of anyone who may be living local. Answer the privacy gate in `SKILL.md` before submitting the query.
+
+Use Findmypast’s *Descendants of the Signers of the Declaration of Independence* as another route to the compilation. Its images come from the Frank Willing Leach Collection at the Historical Society of Pennsylvania [S6 @2026-12-11] [S7 @2026-12-11]. Search the collection by the known signer’s name or by the name of a documented deceased descendant. Follow each parent’s list of children to the next generation and record any handwritten corrections or citations with the image locator [S7 @2026-12-11]. If another site reproduces the same Leach entry, count the two copies as one lead.
 
 ## 2. Follow the society application index
 

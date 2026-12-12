@@ -113,6 +113,12 @@ For writing research conclusions to a GEDCOM file, see
 
 ## 2. Map the actual people before comparing facts
 
+Check the installed RootsMagic version before starting Ancestry TreeShare. The May 5, 2026
+Ancestry API cutover made 11.2.0 the minimum for RootsMagic 11. [H15 @2026-12-11] [H16 @2026-12-11]
+If your RootsMagic 11 build is older, follow the vendor’s update guidance and install the
+latest RootsMagic 11 build from its download page. [S9 @2026-12-11] [H17 @2026-12-11]
+If you use RootsMagic 10 or earlier, upgrade to a compatible release first. [H15 @2026-12-11]
+
 1. Map each RootsMagic record to the intended Ancestry profile and FamilySearch PID.
    Compare immediate family and identifying records, not only the displayed name.
 2. **Privacy gate:** <!-- privacy-gate: link --> Connecting the local file to an Ancestry
@@ -167,6 +173,15 @@ decision, operation, reason, attempted_at, result_state`.
 
 **Checkpoint:** every staged change has a destination and a reason. A color or difference
 marker identifies a comparison result; it does not decide which fact is supported.
+
+### Keep competing birth dates local
+
+Keep the competing dates in the local file, following Calzareth's recommendation
+from the available excerpt to use RootsMagic. [S10 @2026-12-12] In RootsMagic 11 or 12, open
+the person's **Edit Person** window and add a separate **Birth** fact for each date,
+with the citation that supports it. [H18 @2026-12-12] [H19 @2026-12-12] Use **Primary**
+only to choose the date displayed on a pedigree chart. [H18 @2026-12-12] [H19 @2026-12-12]
+Leave the online transfer deferred while the birth date is unresolved.
 
 ### Review place detail before a bulk normalization
 

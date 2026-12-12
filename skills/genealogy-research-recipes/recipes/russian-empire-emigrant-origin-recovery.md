@@ -131,6 +131,14 @@ attached arrival evidence when present. The stages can be in different courts. B
 local court holdings. Later records also require checking the actual court and repository. [H2]
 Do not expect every emigrant, wife or child to have a separate naturalization packet.
 
+When a husband reached the United States first and his wife and children were to follow from
+the Russian Empire, look for his notarized consent for their residence papers and foreign
+passport. For Philadelphia, browse the National Archives Catalog's microfilm copy M1486
+(Record Group 261). Start with the consulate's individual files on rolls 22–27 and legalizations
+on rolls 31–33 where the surname and dates fit. Compare the consent date and intended travelers
+with the later arrival manifest. Keep the consent date separate from the travel dates.
+[S30 @2026-12-12] [S31 @2026-12-12] [S32 @2026-12-12] [S33 @2026-12-12]
+
 When a declaration of intention bears the emigrant's signature in Yiddish or another non-Latin
 script, record it as a separate, self-written name observation. Have it read independently, log
 every proposed reading and any illegible portion, and add the readings to the name-variant searches
@@ -151,6 +159,17 @@ destination`; the last does not establish settlement.
 Use a collection for the plausible arrival port and period. Check its description and gaps before
 adding more name filters. U.S. passenger records are arranged by arrival port; New York is one
 route, not the default for every Russian Empire emigrant. [H1]
+
+For a Jewish emigrant who left the Russian Empire before World War I, keep a departure without
+a foreign passport possible after an empty passport search. File a Russian foreign passport as
+evidence of permission to leave. Search U.S. passenger manifests for the arrival, and do not
+require a translated passport to link a matching manifest. [S30, S31, S34, S35]
+
+When a family letter gives a U.S. arrival date but leaves the home town unnamed, start the
+manifest search with the date as reported. Compare each candidate voyage's arrival date and
+passenger entries with the letter's date and account of who traveled together. Keep relatives
+already in America or left behind separate from the expected passengers. Carry the matched
+passenger's stated birthplace, if recorded, into the competing-locality table. [S28, H28]
 
 Run a short, logged ladder:
 
@@ -226,6 +245,11 @@ locator and rationale for each decision. **Checkpoint:** a candidate is linked t
 household/chronology evidence, or the next unresolved search branch is named. A name-only hit
 stays unresolved.
 
+When Libau (Liepāja) is a possible departure port before World War I and its departure list
+cannot be found, use the arrival records. Test New York and Halifax when the ship and year
+fit those routes. Locate the list by ship and arrival date, then check the recorded sailing
+port before assigning that leg to Libau. [S30, S36, S37]
+
 ### 3. Extract the complete arrival record, including its outcome
 
 Save the full image, ship header and any continuation page required by the form. On a two-page
@@ -261,6 +285,12 @@ Record the relationship exactly as written. Search the destination contact's hou
 and citizenship records for origin clues. Search later-arriving relatives and fellow travelers for
 clearer locality wording, using the chronology to test whether they belong to the same family
 network. [S1, S3, S4]
+
+If records in the Russian Empire identify siblings, nephews or nieces of a known emigrant,
+search manifests for those relatives in their own migration window. Compare a candidate's
+origin contact and any stated relationship with the family documented in the origin records.
+Then use the separate person-being-joined entry to follow the destination branch. Keep the
+link provisional if the family details fail to distinguish the passenger. [S38, S41]
 
 When records turn up several people with the destination contact's name, give each namesake a
 separate row: birth, arrival and naturalization data, plus the dated addresses from censuses and
@@ -363,6 +393,11 @@ registration society separately from residence or birthplace; use
 [russian-empire-jewish-identity-attribution.md](../../genealogy-research-recipes/recipes/russian-empire-jewish-identity-attribution.md)
 when imperial Jewish registration or household placement is the unresolved issue.
 
+When a Jewish emigrant's U.S. given name has no documented match in the origin records, try
+supported same-initial substitutions as search candidates, such as Morris and Moshe. A shared
+initial does not link two entries. Use family and chronology evidence to test the match even
+when initials or reported ages differ. [S38, S39, S40]
+
 If Odessa city's Lutheran parish served the family in the 1840s, look for a birth in Ralph E.
 Wiseman and coworkers' Odessa Digital Library index, compiled from St. Petersburg Lutheran
 Evangelical records published by the LDS. Take the film and item from `Film/It`, the page from
@@ -377,6 +412,20 @@ patronymic. Such a notice can name the issuing court, the person's estate (*sosl
 registration, and the article charged. Enter that town as a registration-society row in the
 competing-locality table, not as a birthplace. Use the court and case details to look for the case
 file, and search the town’s metrical books for siblings. A 1906 Mogilev District Court notice read in *Finding Your Roots* called the person sought a Chausy townsperson and cited article 1654 [S19], [S25]. Use the patronymic and chronology to test the candidate. The notice establishes neither birthplace nor identity with the emigrant.
+
+When U.S. arrival searches miss the family and a sibling may have been sought by the authorities,
+include that sibling in the court-notice search. Keep the printed name and town designation with
+the sibling's record and use the town as a lead to the family's origin. [S19, S29, H29]
+
+Log the issue date of a wanted notice as publication. If the notice gives no dated evidence of
+the person's presence, keep both timelines open in the movement chronology. The person may still
+have been in the Empire when the notice appeared or may already have left. Use dated appearances
+or travel records to test both timelines. [S19, S29]
+
+Once the pre-emigration identity of a Jewish emigrant is established, look for a documented
+sibling's birth entry. Read the entry for any named grandparents, including names in the parents'
+identifications. Use the recorded relationships to follow the corresponding family branch.
+[S19, S29, H30]
 
 **Artifact — competing localities:**
 

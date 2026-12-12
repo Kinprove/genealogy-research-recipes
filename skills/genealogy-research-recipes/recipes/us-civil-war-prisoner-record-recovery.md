@@ -22,6 +22,8 @@ Use this recipe when a service card, roster or pension file says captured, confi
 
 Date parole, exchange and return to duty separately. According to the presenter in the available excerpt, build a camp-by-camp timeline [S1†]. Record the date assigned to each event, and carry the next named place or authority into the next search.
 
+When a Confederate prisoner-of-war roll or its service-card abstract gives both a command surrender and a parole, record the surrender date and place under the named commanders [S23]. Take the soldier’s parole date and place from the parole statement. Keep the roll’s own date and place in the citation even when they match the parole [S22] [S24]. Require separate evidence before placing the soldier at the surrender.
+
 For a case governed by the Dix–Hill Cartel of 22 July 1862, start with War Department General Orders No. 142 of 25 September 1862 and the cartel itself. Read parole as release under a pledge restricting military duty, including police and guard work. Look for a separate exchange and confirmed return to duty. Under the cartel, the prisoner's equivalent had to reach its own lines before the parole was discharged. Use ten days from capture as the prescribed exchange-or-parole interval where transfer was practicable. Use the prisoner’s dated records to establish what happened. [S2] [S14]
 
 Use the cartel's scale by the rank actually held in service. Compare an army commanding general or admiral with 60 privates or common seamen, and a colonel or naval captain with 15. Read the listed junior ranks individually before using four as the equivalent. Apply Article 6 to exchanges across services, with privateers placed on the naval scale in Article 1. If civilians held for alleged disloyalty or a civil offense were exchanged, look for a civilian counterpart. For sutlers, teamsters and other civilian employees, look for exchange with a person in a similar position. [S2]
@@ -42,7 +44,17 @@ For a death in Federal imprisonment or a Northern military hospital, search M918
 
 Search RG 249 for Federal prisoner registers, including escapes, deaths, exchange and names of Federal prisoners who enlisted in the Confederate Army. Start with M1303 for Andersonville. If a soldier reported after parole, search arrival and departure records for the relevant camp. Check Benton Barracks in the West and the separate Camp Parole and College Green Barracks series for Annapolis. For installation-level arrivals, departures and orders, check the camp by name in RG 393, especially section 393.13. [S6 @2026-11-22] [S7 @2026-11-22]
 
+When a Union soldier is reported missing, compare the report with his diary accounts of capture and confinement. If he describes reading the report while held in a named prison, use the diary to place him in custody there by the date described [S19]. Keep the missing report as a separate observation and check the capture date and place against a dated roster or capture record [S20].
+
+For an Andersonville letter home, record the date the prisoner reported being alive and how he described his health. Use nearby entries in his own diary to date his observations of stockade conditions separately from the reassurance he sent home. [S19] [S21]
+
+For a Federal prisoner who lived in Hancock County, Indiana, check the prison discussions and surname index in Sue Baker’s *Hancock County, Indiana, Civil War Soldiers Plus Related Facts* [S17] [S18]. According to the presenter in the available excerpt, Andersonville, Cahaba and Libby Prison are leads to check in the book [S16†]. Record a book match as a lead and check it against the soldier’s camp or service records.
+
 For a Sultana passenger, check the dead and survivor lists in RG 249 entry 98 and match unit and outcome across the lists. Use the M1878 pamphlet to find the selected lists on the film. [S6] [S13]
+
+For a Tennessee Union volunteer with a suspected death aboard the *Sultana*, find the compiled military service record by regiment and surname in M395 [S26]. Match the company and check the casualty sheet for a death aboard the steamer even if the passenger lists are silent [S13] [S25]. For the 3rd Tennessee Cavalry, roll 22 covers surnames A–B [S26].
+
+For online access to M395, use the Fold3 collection listed in the National Archives digitization table [S8 @2026-12-12].
 
 Use Series II of the *Official Records* for orders and correspondence about an exchange, prison, transport or political prisoner. Search the eight volumes by camp, authority or date as well as by the person's name. [S12]
 

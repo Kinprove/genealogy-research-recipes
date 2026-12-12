@@ -10,13 +10,23 @@ guardrails: [{"id": "ESTONIAN-SURNAME-AND-HOUSEHOLD-RECOVERY-01", "text": "Keep 
 handoff: ["archival-image-coverage-verification", "russian-revision-list-household-chaining", "surname-distribution-locality-leads", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["Rahvusarhiiv VAU, AIS, Saaga and Onomastika", "historical registers and tax lists"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["Rahvusarhiiv VAU, AIS, Saaga and Onomastika", "historical registers and tax lists", "FamilySearch historical collections"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
 router: {"section": "Central and Eastern Europe", "group": "Estonia and Latvia", "order": 880}
 ---
 
 # Trace an Estonian household across surname assignment
 
 Open this recipe when an Estonian peasant household disappears under its later surname, or when a farm byname looks like the origin of the assigned surname. Keep the name's origin and the household's descent as separate conclusions. Use [image coverage verification](archival-image-coverage-verification.md) to document missing images and [evidence and proof judgment](evidence-proof-judgment.md) to resolve competing households.
+
+## Contents
+
+- Find the manor and the assignment entry
+- Chain the household before the surname
+- Check parish books
+- Test an earlier byname as a lead
+- Follow a later change or residence clue
+- Return the record chain
+- Sources
 
 ## Find the manor and the assignment entry
 
@@ -32,27 +42,55 @@ For digital copies, watch for the archive's automated email after it receives pa
 
 For a Livonian parish, look in Saaga’s Hingeloendid under EAA.1865 for the 1826 interim revision. For a manor in the Governorate of Estonia, compare the 1834 revision with the 1835 surname registers under EAA.1864. Check the revision register for the particular manor. If the expected assignment entry is absent, look for a parish, rural municipality or city council copy and compare the surname in the parish books. Search both the estate and parish forms when they differ. [S2 @2026-11-22] [S5 @2026-11-22] [S6 @2026-11-22]
 
+When estate and parish records give different surnames for the same household, record the dates and follow each form forward in its own series. Overlapping dates can indicate parallel usage. Record a change when dated entries show a switch within one series or explicitly identify the old and new names. [S2] [S15]
+
 For a 1920s assignment in Petseri County or east of the Narva, use the separate surname-committee series EAA.5433. Start with the locality and check its 1921–1923 lists before applying the nineteenth-century manor route. [S6]
 
 ## Chain the household before the surname
 
 In Saaga, use Hingeloendid to find the 1782–1858 revisions by governorate and manor. Follow the household back from the assignment volume using the village, farm, household number, named family members and any transfer notes. Record the registration place and the stated place of residence separately. Use Kirikuraamatud for the parish entries that can test the household link. [S1 @2026-11-22] [S3 @2026-11-22] [S4 @2026-11-22] [S5 @2026-11-22]
 
+For a *Seelenliste* cited in a German guide, look for the corresponding tax revision under **Hingeloendid** in Saaga. [S18 @2026-12-12] [S20 @2026-12-12] Use the **Hingeloendite register** to find revision copies by parish or Estonian manor name. Use **Linnad** for indexed towns. Follow the result to the revision in Saaga. For a transfer sheet, check the relevant Saaga holdings directly because the register omits files that contain only transfer sheets. [S18 @2026-12-12] [S19 @2026-12-12]
+
 Transcribe the whole name in recorded order. Label a lisanimi provisionally as a farm label, personal or family byname, or an unresolved additional name. Compare local rows before deciding which element is the given name because scribes could reverse the order. Test whether an occupational word is the stated occupation, a byname, or both. Compare a form ending in -poeg or -son with its stem and the surrounding entries before assigning a father. With an unsuffixed name or a string of given-name-like elements, leave the relationship open until repeated entries or explicit kinship identify the roles. [S1] [S2] [S3]
 
 Compare successive entries for the farm and for the family. Check whether the name stays with the holding under a new occupant, travels with the family on a move, or recurs across generations. Keep parallel bynames and earlier farm labels in play. Compare the recipient with earlier occupants before using an assignment as evidence of prior family residence. Follow a documented move backwards to the birth farm as well as forwards to the farm occupied at assignment. A name from either place can reappear in the surname register after going unrecorded. [S1] [S2] [S3]
 
+When an assigned surname resembles a given name, compare it with the recorded given names of the recipient’s father and earlier ancestors. Also compare it with the farm name and check dated entries for former holders whose given names may have supplied that farm name. If both routes fit the records, leave the surname’s origin open. [S29] [S30]
+
+When an assigned surname matches a much older local byname or place name, date the household’s arrival against the assignment and check its name at the previous manor. Test whether a recent arrival took the local name or already bore a similar one before the move. The household assigned Immato in 1835 moved from Soompea manor to Imatu in 1833, centuries after the village name was recorded. [S2] [S16]
+
 In the Haljala sequence, the recipient took the name from his birth farm after moving away, while the subsequent holder of that farm took a name from a different birth farm. Compare the 1811 and 1834 revisions (EAA.1864.2.VI-53 and EAA.1864.2.VIII-127), parish books (EAA.1224.3.7 and EAA.1224.3.9) and the 1835 register (EAA.1864.2.VIII-128) when testing that kind of mismatch. [S2]
+
+## Check parish books
+
+If a Lutheran parish book is missing from Saaga’s public-archive listings, also open **Kirikuraamatud → Kirikuraamatud EELK kogudustes**. Check the parish’s volume list for the target year in this branch of digitized copies of locally held books. [S1 @2026-12-12] [S21 @2026-12-12]
+
+Use Lutheran *personaalraamatud* to identify the household in the parish and *armulaualiste nimekirjad* to check recorded communion attendance. Check the family book before concluding that a child missing from a communion list was absent from the household. Communion lists generally omit unconfirmed children. [S18] [S22]
+
+For a deceased person's Lutheran family-book entry, search the **Luteri koguduste personaalraamatute nimeregister** by surname and narrow by parish or book dates. Open the linked volume in Saaga and use the book's page number when no frame is linked. After an index miss, browse the parish's book directly because the index covers selected volumes. [S18 @2026-12-12] [S23 @2026-12-12]
+
+For nineteenth-century Lutheran baptism, marriage and burial registers, start by looking for German headings before 1892 and Russian and Cyrillic forms from 1892. Check the headings for the volume and year. Read the language of family books (*personaalraamatud*) from their own headings because those books were exempt from the 1892 Russian requirement. [S18] [S24] [S25]
+
+If the parish entry is hard to locate in Saaga, check FamilySearch’s **Estonia, Church Books and Synagogue Registers** for events and **Estonia, Lutheran Church Family Lists** for households. Search with deceased subjects’ names only. Browse the relevant images after a name-search miss in the Church Books and Synagogue Registers collection because its index is partial. [S18 @2026-12-12] [S26 @2026-12-12] [S27 @2026-12-12]
 
 ## Test an earlier byname as a lead
 
 For a farm or byname lead before the household revisions, browse Saaga’s Vakuraamatud by manor or the authority that made the tax list. Record the book's own coverage and who it names. Use the dated land-tax revision for the locality when following the name across holdings. [S1 @2026-11-22] [S2 @2026-11-22] [S4 @2026-11-22] [S8 @2026-11-22]
 
-Compare records of the same village before treating the first appearance of a byname as its start. If an early list gives only a given name or an apparent father-name, compare how later lists label the same occupants and village. Compare which farms and householders were actually listed and check a later revision after a postwar gap. If a farm label drops out, search under the incoming holders’ bynames. Record first and last written attestations and leave the intervening use open. [S2]
+For eighteenth-century land-tax revisions (*adramaarevisjonid*), check **Estica** as well as **Vakuraamatud** in Saaga. For Eestimaa’s 1732 revision, open **Otsing vakuraamatutest** in the separate **Adramaarevisjonid** database and use the archival reference to locate the book. [S1 @2026-12-12] [S20 @2026-12-12] [S28 @2026-12-12]
+
+Compare records of the same village before treating the first appearance of a byname as its start. If an early list gives only a given name or an apparent father-name, compare how later lists label the same occupants and village. Compare which farms and householders were actually listed. If a farm label drops out, search under the incoming holders’ bynames. Record first and last written attestations and leave the intervening use open. [S2]
+
+If a household is missing from an early southern Estonian list after the Livonian War, compare successive revisions for the same village. Keep delayed enumeration and a household’s return open as explanations for a later entry before concluding that the household disappeared. [S2] [S17]
 
 Compare earlier bynames and uncommon given names in the assignment village first, then in neighboring villages and detached manor parcels. Search the attested form and variants with or without initial h, alternative initial stops, a nominative or genitive ending, or an added suffix. Record the village, manor, year and each intermediate record for a proposed transfer. [S2]
 
 Keep distinct assignments of the same surname in separate rows, even for neighboring manors. Compare themes across nearby assignments and test whether a matching byname is a common formation or a village label shared by different households. Require household evidence before joining bearers. [S1] [S2]
+
+Compare a repeated element in one manor’s assignments with its German name before tracing the element to an older byname. In the Ahula assignments, test the recurrent *-well* ending against *Affel*, the manor’s German name. [S2] [S16]
+
+In Table 2 of Puss’s study, read the number before *ms* as a count of manor origins. Read *P* as Petseri County in 1921, *N* as east of the Narva in 1922, and *EES* as adoption through Estonianization in 1920–1944. Resolve the manor count with assignment records, *P* and *N* with surname-committee lists, and *EES* with name-change entries. Check every assignment locality and later adoption for the earlier form and each later spelling. Require a household chain before linking a bearer to the listed early byname. [S2] [S6]
 
 For a cross-revision test at Rasina, use Polnische Akten I, pp. 90, 137, 180 and 261 for 1582, 1584, 1585 and 1588, and II, pp. 333 and 429 for 1586 and 1592. Compare the recorded name forms and occupants across those six lists before dating the local adoption of bynames. [S2]
 

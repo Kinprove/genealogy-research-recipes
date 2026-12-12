@@ -60,6 +60,20 @@ The sources supply the procedures demonstrated and the presenters' or author's s
 
 - **S40:** Stadsarchief Rotterdam, [Informatie doop-, trouw- en begraafregisters](https://stadsarchief.rotterdam.nl/informatie-doop-trouw-en-begraafregisters). Register table read 2026-12-09. The table lists Mennonite birth registers for 1700–1811 in archive 1-02, inventory numbers 138–139.
 
+- **S41:** Esther Shuman / MyHeritage Blog, [MyHeritage Adds 146 Million Historical Records in April 2026](https://blog.myheritage.com/2026/05/myheritage-adds-146-million-historical-records-in-april-2026/), published 2026-05-04. Collection announcement read 2026-12-11 after the blog redirected to MyHeritage Magazine. Used for the two Zuid-Holland index leads and the fields described for each.
+
+- **S42:** MyHeritage, [Nederland, Zuid-Holland, Burgerlijke Geboorten, 1900-1942](https://www.myheritage.nl/research/collection-21022/nederland-zuid-holland-burgerlijke-geboorten-1900-1942), collection 21022. Dutch public collection description and search form read 2026-12-11. Used for the stated span, included offices, search fields and typical indexed birth and parent details. Review covered the public catalogue page.
+
+- **S43:** MyHeritage, [Netherlands, South Holland, Civil Marriages, 1900-1942](https://www.myheritage.com/research/collection-21015/netherlands-south-holland-civil-marriages-1900-1942), collection 21015. Public collection description and search form read 2026-12-11. Used for the stated span, included offices, spouse search field and typical indexed marriage, birth year and parent details. Review covered the public catalogue page.
+
+- **S44:** Nationaal Archief, [Burgerlijke Stand Zuid-Holland vanaf 1811](https://www.nationaalarchief.nl/onderzoeken/zoekhulpen/burgerlijke-stand-zuid-holland-vanaf-1811). Archive guide read 2026-12-11. Used for the municipal custody of original acts, the birth-act closure term and the ten- and eight-year tables whose coverage varies by municipality.
+
+- **S45:** Günter Junkers / Verein für Computergenealogie (CompGen), [Das niederländische WieWasWie besteht seit 10 Jahren](https://www.compgen.de/2022/09/das-niederlaendische-wiewaswie-nl-besteht-seit-10-jahren/), published 2022-09-19. Community post. Search-result text and supplied excerpts reviewed 2026-12-12. The article URL returned a challenge page on direct opening. Used for the church-register search lead via CBG. Use the municipality's own register dates for the civil transition.
+
+- **S46:** CBG, [DTB-register](https://cbg.nl/bronnen/dtb-register/). Public register guide read 2026-12-12. The guide links to WieWasWie for contributed baptism, marriage and burial entries and directs researchers to local or regional archives for registers that are still unindexed. Review covered the guide. The linked search homepage returned a challenge page.
+
+- **S47:** Sjoerd Wielenga / CBG, [De nieuwe WieWasWie: interview over het vernieuwde platform voor familiegeschiedenis](https://cbg.nl/nieuws/de-nieuwe-wiewaswie-interview-over-het-vernieuwde-platform-voor-familiegeschiedenis/), December 2026. Public interview read 2026-12-12. The WieWasWie curator describes the redesigned platform's name search and how results group sources by person.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter demonstrations and statements cited as S1 (BYU Family History Library / Laurie Castillo), S2 and S3 (BYU Family History Library / Ina Robertson), S4 (GeneaVlogger), and retrieval leads from Yvette Hoitink's Dutch Genealogy articles S5–S7; archive, CBG and reference facts cited as S8–S23; corrections drawn from the IISG, the Amsterdam City Archives DTB guide, ECAL information sheets, the Stadsarchief Delft, CODART and archimon.nl — FSL-1.1-MIT (kinprove-original)
@@ -70,3 +84,5 @@ The sources supply the procedures demonstrated and the presenters' or author's s
 - Aíne Lagan / MyHeritage Blog, Drents Archief and Collectie Overijssel (S30–S32) — Naming guidance and archival descriptions paraphrased with attribution (adapted)
 - WikiTree presentations and cases cited as S33, S34, S35, S36 and S38 — Supplied excerpts paraphrased with attribution, rights retained by their holders (adapted)
 - Tresoar and CBG guide, Yvette Hoitink’s burial guidance and Rotterdam’s register listing cited as S37, S39 and S40 — Paraphrased with attribution (adapted)
+- Esther Shuman / MyHeritage Blog, MyHeritage and Nationaal Archief (S41–S44) — Collection descriptions and archival guidance paraphrased with attribution (adapted)
+- Günter Junkers / CompGen and CBG (S45–S47) — Community lead and search guidance paraphrased with attribution (adapted)

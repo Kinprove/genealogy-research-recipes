@@ -62,6 +62,16 @@ The Queensland index supplies the court, sentence and ship reference. The trial 
 
 - **S34:** Public Record Office Victoria, [VPRS 14 Register of Assisted Immigrants from the United Kingdom](https://researchdata.edu.au/vprs-14-register-vprs-3502/157217), via Research Data Australia. Series description read 2026-11-22. It identifies the register and describes the ship, departure, arrival and individual passenger details it may record.
 
+- **S35:** Roberta Estes, [Thomas Speake of Zachia (c1700-1755): Life and Death in Zachia Swamp – 52 Ancestors #382](https://dna-explained.com/2022/11/13/thomas-speake-of-zachia-c1700-1755-life-and-death-in-zachia-swamp-52-ancestors-382/), DNAeXplained, published 2022-11-13. Community post read 2026-12-12. Estes reads the inventory's years due as service left to complete and suggests an arrival year and pregnancy sequence under an assumed seven-year sentence. The linked inventory image was unavailable during review. The case account leaves the term and arrival date unconfirmed.
+
+- **S36:** Larry Hunt, [Mulattoes in colonial Maryland: The effects of colonial law on patterns of freedom and enslavement](https://api.drum.lib.umd.edu/server/api/core/bitstreams/5afec42e-d407-4d78-9c5f-b09334a85a01/content#page=7), *Social Science Quarterly* 103 (2022), pp. 945–958. Inventory methods section read 2026-12-12. Hunt identifies years of service remaining as a notation in Maryland Prerogative Court inventories.
+
+- **S37:** *Maryland Gazette*, [sale notice for a convict servant woman](https://msa.maryland.gov/megafile/msa/speccol/sc4800/sc4872/001280/pdf/m1280-1438.pdf#page=1), issue no. 1044, published 1765-05-09, via the Maryland State Archives. Sale notice read 2026-12-12. The notice advertises the convict servant's remaining time to serve.
+
+- **S38:** Robert A. Oszakiewski, [Baltimore County Court (Convict Records) 1770–1774, 1783](https://msa.maryland.gov/msa/refserv/bulldog/bull89/html/bull89a.html), Maryland State Archives, *The Archivists' Bulldog*, vol. 3, no. 2, published 1989-01-09. Record-series article read 2026-12-12. The archivist distinguishes seven- and fourteen-year terms and identifies county court minutes and proceedings recording extensions of convict servitude.
+
+- **S39:** Edith M. Ziegler, [opening passage of “Servants and Masters”](https://www.jstor.org/stable/jj.30346724), in *Harlots, Hussies, and Poor Unfortunate Women: Crime, Transportation, and the Servitude of Female Convicts, 1718–1783*, University of Alabama Press, 2014. Displayed chapter excerpt read 2026-12-12. In the excerpt, Ziegler places the start of transported women's service at Maryland arrival.
+
 ## Credits
 
 - Ancestry collection titles and the NSW indent column heading as shown in S2 and S3, checked against Ancestry's catalogue and the Digital Panopticon — Factual titles/labels; not subject to copyright (quoted)
@@ -69,3 +79,4 @@ The Queensland index supplies the court, sentence and ship reference. The trial 
 - Kinprove original procedural synthesis; the teaching case and collection descriptions are attributed to S1-S4 (BYU Family History Library / James Tanner talks; Genealogy Gems Episode 167); record series and coverage checked against Libraries Tasmania, State Records Office of Western Australia, The National Archives, State Library of Queensland, Digital Panopticon and National Archives of Ireland pages (S5 to S12) — FSL-1.1-MIT (kinprove-original)
 - Ireland Reaching Out via the MyHeritage Blog (S20), for the New South Wales and Van Diemen’s Land search leads — Third-party blog post, brief attributed paraphrase (adapted)
 - MyHeritage Blog (S24, S28, S30), for the transportation check, the early fleet and indent leads, and the meaning of “exile” — Third-party blog posts, brief attributed paraphrase (adapted)
+- Roberta Estes, DNAeXplained (S35), for reading years due and working back from the remaining service — Third-party blog post, brief attributed paraphrase (adapted)

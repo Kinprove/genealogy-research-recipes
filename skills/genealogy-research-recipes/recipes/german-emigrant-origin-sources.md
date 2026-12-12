@@ -4,19 +4,19 @@ title: "Trace a German emigrant's home town through emigration files, indexes an
 summary: "Trace a German emigrant's home town through emigration files, indexes and the origin parish register."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "GERMAN-EMIGRANT-ORIGIN-SOURCES-01", "text": "The main mistake to avoid is treating a miss in official emigration-permission files or a regional index as proof that the person did not come from that state."}]
 handoff: ["german-register-image-recovery", "russian-empire-emigrant-origin-recovery", "usa-immigration-search-recovery"]
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Western Europe", "group": "Germany", "order": 1260}
 ---
 
 # Trace a German emigrant's home town through emigration files, indexes and the parish register
 
-Use this recipe when a U.S. record names only a German state, region, partial place, regiment or congregation, and you need the home town. The main mistake to avoid is treating a miss in official emigration-permission files or a regional index as proof that the person did not come from that state. Before you read a miss as absence, check four things: which office created the files, whether the item is an official record or a compiled resource, what the index says it covers, and whether there is a separate series for people who left without permission. Confirm every index hit in the original birth or baptism register of the place of origin.
+Use this recipe when a destination record names only a German state, region, partial place, regiment or congregation, and you need the home town. The main mistake to avoid is treating a miss in official emigration-permission files or a regional index as proof that the person did not come from that state. Before you read a miss as absence, check four things: which office created the files, whether the item is an official record or a compiled resource, what the index says it covers, and whether there is a separate series for people who left without permission. Confirm every index hit in the original birth or baptism register of the place of origin.
 
 This recipe does not cover these steps, so use the linked recipes for them:
 
@@ -41,6 +41,17 @@ This recipe does not cover these steps, so use the linked recipes for them:
 
 Translate the U.S. clue into the historical territory (the lectures call it the "nobility area"; in German, Territorium or Land). Then list that territory's upper, middle and lower government levels. The presenter uses a chart that names, for each territory, the office that kept emigration records. Search the catalogue under that office, not just under the state name. [S1], [S2]
 
+When a destination record gives only “German” or “Germany,” keep the literal label and
+leave the historical jurisdiction open. Test leads in Austria and German-speaking
+settlements in Eastern Europe as well as within present-day Germany [S68], [S69], [S71].
+Keep former German Empire localities now in France or Poland in scope, including
+Alsace and the parts of Pomerania that are now in Poland [S68], [S69], [S70].
+
+If the origin is recorded only as “Prussia,” look for a more specific place statement
+in the destination records before choosing a provincial index [S68]. Keep the province
+unresolved until the evidence narrows it. The kingdom-level label alone cannot select
+East Prussia, West Prussia or any other province [S72].
+
 Do not rule out a middle level just because the territory is not Prussia. The presenter says only the Kingdom of Prussia had a middle level, but that is wrong. Bavaria set up mid-level Kreise/Regierungsbezirke in 1808, and by 1871 most states of the Empire had adopted the idea. The same lecture also shows a Bavarian middle-level catalogue entry (§ 2). Check every level the territory actually had. [S2]
 
 In the Grand Duchy of Hesse, work down from the province (Oberhessen, Rheinhessen or Starkenburg) to the *Kreisamt*. The catalogue case dated 16 October 1854 concerns a family in a district emigration series [S1], [S2]. In the Darmstadt finding aid, start with G 15 for *Kreis- und Landratsämter*. Record the district and file reference before ordering the papers [S21].
@@ -55,16 +66,46 @@ Record only what the opened file actually shows.
 
 Access: search the FamilySearch catalogue under the town and under the district office for your years before you plan anything around these files. Finding an office does not mean its files survive, were filmed or are online. [S6]
 
+For an eighteenth- or nineteenth-century emigrant from what is now Baden-Württemberg,
+look for the application for permission in the responsible office’s emigration files.
+Check surviving passport registers or applications for the same place and period
+[S22], [S68], [S73]. For a Stuttgart-area lead within 1845–1920, use the passport
+index on films 1125018 (A–R) and 1125019 (S–Z) to locate the passport papers. The
+index also includes internal moves, so verify a foreign destination and the actual
+departure separately [S73].
+
+For an eighteenth-century emigrant from Baden-Durlach, look for a *Manumissionsschein*
+among the emigration papers [S81], [S82], [S83]. Read it as a release from *Leibeigenschaft*
+(serfdom). Record the release, any manumission fee, the grant of emigration permission
+and the actual departure as distinct facts [S83].
+
 For a German-born person present in the United States in 1870, inspect the census image's
 birthplace column before accepting a broad index label of Germany. Enumerators were instructed
 to give the state, such as Prussia, Baden or Bavaria. Keep the literal answer as a territory
 lead; the instruction does not guarantee compliance and a state is not the home town.
 [S17], [S18]
 
+When a Dutch record gives a German migrant's origin as a large town, check the town and
+the villages around it. For a regional label, use the historical boundaries to choose
+which parishes to check [S52], [S54]. For an unqualified Oldenburg, keep both the city
+and the wider Oldenburg territory open until a record narrows the origin [S52], [S53], [S54].
+
 For a nineteenth-century German emigrant whose route passed through a Bessarabian colony,
 identify the colony's parish and confession and read its early registers for a named place of
 origin. Keep the colony, any previous residence and the candidate birth parish as separate
 places. Check the candidate parish in § 7 [S27], [S41], [S42].
+
+### Look for a Prussian passport in family papers
+
+**Privacy gate:** <!-- privacy-gate: contact --> A passport inquiry discloses the sender’s name and the deceased emigrant’s name to the relative who may hold the papers. Apply the [privacy gate](../SKILL.md#privacy-gate) and its Living people rule before sending.
+
+For a nineteenth-century Prussian emigrant, check family papers for a *Reisepass*,
+including papers kept by other branches of the family [S55]. If needed, ask a relative
+through an existing contact route whether they hold the passport.
+
+Look for the *Signalement* and transcribe any written description it gives, including
+recorded height, hair or eye colour [S55], [S56]. Use any *Geburtsort* (birthplace) to
+choose a register to check in § 7 and record any *Wohnort* as residence [S56].
 
 ### Follow a Brandenburg emigration permission to the file
 
@@ -109,6 +150,13 @@ Hacker's *Eighteenth Century Register of Emigrants from Southwest Germany (to Am
 Other Countries)* (Closson Press, 1994). Copy the named locality and source reference.
 If an entry cites a manumission, follow it to the release record [S27], [S33].
 
+For a prospective colonist in the 1767–1769 recruitment for Andalusia, check the emigrant
+lists in Nicola Veith’s *Spanische Aufklärung und südwestdeutsche Migration. Auswandererkolonien
+des 18. Jahrhunderts in Andalusien* (Institut für pfälzische Geschichte und Volkskunde,
+*Beiträge zur pfälzischen Volkskunde* 13, 2020) [S85], [S86], [S87]. Start with the index to
+appendix tables on p. 14 [S87]. Check what event the underlying record documents. A petition
+to emigrate leaves actual departure and settlement open [S88].
+
 Use Annette K. Burgert's *Master Index to the Emigrants Documented in the Published Works
 of Annette Kunselman Burgert* to identify the volume that contains the emigrant. Carry the
 short citation to that volume and read the entry there for the origin clue [S27], [S34].
@@ -117,6 +165,20 @@ For a family in the 1710 migration to colonial New York, search the name and pla
 in Henry Z. Jones Jr.'s *The Palatine Families of New York — 1710*. Use the family's entry
 to identify the German records to check. A broad label of Palatine by itself gives no
 reason to expect an entry [S27], [S35].
+
+For a Danube Swabian colonist who settled in what was then Hungary in the eighteenth century,
+choose the volume for the colonist's surname in Stefan Stader’s nine-volume *Sammelwerk
+donauschwäbischer Kolonisten* (1997–2017) [S47], [S48]. Follow the entry's references to
+settlement records, Viennese sources or records from the area of origin [S47], [S49]. Keep
+the settlement locality separate from the candidate place of origin and check the birth or
+baptism register there (§ 7).
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the colonist’s name to the AKdFF. Keep details about anyone who may be living out of the query.
+
+With AKdFF member access, search the colonist’s name in the *Donauschwäbische
+Genealogie-Datenbank* (DGD) [S51 @2026-12-11]. Use the digitized Stader material and
+researchers’ submissions as origin leads [S47 @2026-12-11], [S50 @2026-12-11]. Trace each
+hit to its cited source and count a Stader entry found in both formats once.
 
 ## 3. Record each index's stated coverage before searching
 
@@ -138,6 +200,20 @@ For each state-archive database, record its geographical coverage and the source
 
 The Baden-Württemberg database comes from 1970s index cards centred on 1850–1900. Do not assume either database covers every year or every district. Write down the years and places that your village's entries actually span. A miss outside that span means nothing.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> If the search identifies someone who may be living, apply the [privacy gate](../SKILL.md#privacy-gate) before sending the emigrant's name, birth date, or emigration date or place to MyHeritage.
+
+**Southwestern Germany.** Search MyHeritage’s *Germany, Emigrants from Southwestern
+Germany, 1736–1963* by name. Narrow by birth date or emigration date or place if known
+[S43 @2026-12-11], [S44 @2026-12-11]. Most entries date from the mid-1750s to the early
+1900s. Use any former residence or district as a locality lead [S44 @2026-12-11]. For a
+locality in present-day Baden-Württemberg, use the state archive’s route above to find the
+office and look for the file [S22 @2026-12-11].
+
+Copy the indexed birth date, emigration date and county, and any named relative or
+destination to the worksheet [S44 @2026-12-12], [S68 @2026-12-12]. Use the relative
+and birth date to distinguish same-named entries. Keep the emigration county and
+former residence in their indexed roles until the origin register establishes birthplace.
+
 **Rhineland.** For a deceased emigrant who may have left the Rhineland in 1814–1939, search
 MyHeritage’s *Germany, Rhineland Emigrants, 1814-1939* index by name. Narrow the search with
 any known birth year, origin, departure year or destination [S24 @2026-09-19], [S25 @2026-09-19].
@@ -158,10 +234,80 @@ entry and follow any archival reference before naming a birth parish
 
 A miss counts only for the index's stated extent. Record it as "not in [index], which covers X and excludes Y". Do not record it as "not from [state]". Also search across levels and landscape areas, not just the one unit you first identified. [S1], [S2]
 
+### Follow a Württemberg index hit to the permission file
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The name lookup sends the deceased emigrant’s name to Ancestry. The film lookup sends the public film number associated with that emigrant’s file to FamilySearch. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting either query.
+
+For a deceased emigrant, search Ancestry’s *Württemberg, Germany Emigration Index* by
+name [S98 @2026-12-12]. Copy the *Oberamt*, application date and film number when given
+[S98 @2026-12-12]. Follow the index-to-file route from the available excerpt [S97 @2026-12-12].
+Enter the film number in the FamilySearch Catalog’s
+*Film/Fiche/Image Group Number (DGS)* field [S100 @2026-12-12]. Match the district, year
+and film in *Film/Digital Notes* [S101 @2026-12-12]. Browse the matching volume where
+images are accessible, even if a name search yields nothing [S100 @2026-12-12].
+
+### Follow a Hessian index hit to Arcinsys
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The name lookup sends the deceased emigrant’s name to LAGIS, and a manual signature search sends that emigrant’s published archival reference to Arcinsys Hessen. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting either query.
+
+For a deceased emigrant with a Hessian origin lead, search LAGIS’s *Hessische Auswanderer*
+under *Erweiterte Suche → Personenname* [S93 @2026-12-12]. Copy the holding archive, the
+current signature and any page number from the hit [S94 @2026-12-12]. Follow the signature
+link to the holding archive’s catalogue description in Arcinsys Hessen
+[S92 @2026-12-12], [S94 @2026-12-12], [S96 @2026-12-12]. If the signature has no link,
+enter the archive, fonds and item separately in *Identifier search* [S95 @2026-12-12].
+Use the cited page, when given, to find the person within the file. Record the file as
+uninspected until you see the underlying record [S94 @2026-12-12], [S96 @2026-12-12].
+
+### Search the Palatinate migration card index
+
+For a historical move into or out of the Palatinate, use the *Ein- und Auswanderer-Kartei*
+of the Institut für pfälzische Geschichte und Volkskunde (IPGV) [S76], [S77]. Treat it as
+a compilation and follow each hit to its cited source [S77].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A lookup sends the migrant’s surname or migration places to the IPGV’s online database. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+Search the IPGV’s public *Digitale Migrationskartei* beta by surname, with origin or
+destination as optional filters, or search by place alone [S78 @2026-12-12], [S79 @2026-12-12].
+
+The digitized cards cover surnames through S, with some later surnames included as linked
+spouses. Limit a miss to the digitized coverage [S78 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: contact --> An appointment email sends the researcher’s name and email address and any deceased migrant’s source reference to IPGV staff. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+For a QAF reference, email <migration@institut.bv-pfalz.de> to arrange an on-site visit
+to the *Quellensammlung zur Auswanderungs-Forschung* and sign the institute’s use declaration
+at the visit. The original migration cards are closed to consultation [S80 @2026-12-12].
+
+### Check the Oberalben emigrant card scans
+
+For a Kusel-area emigrant in the first wave to Brazil (1824–1832), check the
+*Auswandererkartei* from the Generallandesarchiv Karlsruhe that the Verein für
+Landeskunde im Saarland (VLS) digitized at Oberalben [S103], [S104], [S105]. Check the
+card file’s own coverage before interpreting a miss. If a web search misses the
+name, log the site searched and keep the card lookup open.
+
+**Privacy gate:** <!-- privacy-gate: contact --> A lookup inquiry shares the researcher’s contact details and, if included, the deceased emigrant’s name with staff at the Auswanderermuseum Oberalben, Landkreis Kusel or the VLS office. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+Confirm scan access with one of the institutions, then search the scans by the deceased
+emigrant’s name. Name searches were possible at the Auswanderermuseum Oberalben,
+through Landkreis Kusel and at the St. Wendel office of the VLS, according to the
+November 2024 CompGen post [S102†], [S103].
+
 ### Check the departure port's coverage
 
 Use ship and route evidence to choose which port records to search. Check the surviving
 years and record type for that port before drawing a conclusion from a miss [S27].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> If the query identifies someone who may be living, apply the [privacy gate](../SKILL.md#privacy-gate) before sending passenger names to MyHeritage.
+
+**Hamburg to Australasia, 1850–1879.** For a Hamburg departure to Australia or New Zealand
+in those years, search by passenger name in MyHeritage’s *Emigrants from Hamburg to
+Australasia, 1850–1879* [S43 @2026-12-11], [S45 @2026-12-11]. Use the former residence as
+a locality lead and the ship, destination and departure year to locate the original Hamburg
+list [S45 @2026-12-11], [S46 @2026-12-11]. Limit a miss to the available departure lists
+included in the index [S46 @2026-12-11]. The collection description excludes Western Australia
+[S45 @2026-12-11].
 
 **Antwerp, 1855.** Use Charles M. Hall's *The Antwerp Emigration Index* as a locator for
 the Antwerp shipping register (inventory K001, no. 1309). Check the ship and passenger in
@@ -176,6 +322,27 @@ especially for a third-class passenger [S31].
 **Stettin and Swinemünde.** Search the port indicated by the route in Ancestry's *Pomerania,
 Germany, Passenger Lists, 1869–1901*. Check the port's own years before searching. The
 dates in the collection title combine coverage from both ports [S32 @2026-11-22].
+
+### Find a Bremen passport-register entry
+
+When a Bremen passenger list is missing, use the passport registers for an origin lead
+[S58 @2026-12-11]. The MAUS index covers Bremen in 1862–1905 and 1910–1921, and
+Vegesack from December 1924 through September 1936 [S58 @2026-12-11]. The wider
+Staatsarchiv Bremen fonds StAB 4.14/3 spans 1862–1951 [S59 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A lookup sends the traveler’s surname or candidate place of origin or journey start to the MAUS database. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending details about anyone who may be living.
+
+In the public MAUS *Passregister*, browse *Namen* by surname or *Herkunft/Reiseantrittsorte*
+by place of origin or journey start. Open the person's entry and copy the registration
+number (*Nummer*) and date (*Datum*) [S57 @2026-12-11], [S60 @2026-12-11]. Follow the
+linked archival reference under *Quelle* to the register volume in Arcinsys
+[S58 @2026-12-11], [S60 @2026-12-11].
+
+Select the registration year in a volume that spans multiple years [S58]. Where the
+volume uses letter blocks, start with the surname’s initial and then match the registration
+number, name and date within that block [S57], [S61]. Copy any written physical
+description from the entry [S57]. Use a stated birthplace to choose a register to check
+in § 7. Confirm any sailing separately from the passport entry [S58].
 
 ## 4. Search the series for people who left without permission
 
@@ -198,6 +365,24 @@ Once you have a candidate home town or district, look for local records made bec
 
 Limits: the gazette notices were chance finds, not a complete run, and a notice shows intent, not departure or destination. The thread gives only inventory summaries and one archive reference, not the contents of the files. Treat a name in these records as a candidate. Then confirm it in the original birth or baptism register (§ 7).
 
+### Read emigration notes in Württemberg family registers
+
+On a Württemberg parish family sheet (*Familienregister*), look below the *Hausvater*’s
+name and occupation for a household emigration note [S62]. Also check the death column
+in the children’s rows for emigration remarks [S64]. Copy whom the note covers and any
+emigration date and destination as written.
+
+Check a Württemberg family-register emigration date against the permission file and
+manifest, following the method from the available excerpt [S97]. Identify
+whether the note dates an application, a grant of permission or another event [S98], [S99].
+Record any renunciation of citizenship separately, since it could follow departure [S99].
+Date the sailing and arrival from voyage records that state each event [S65].
+
+Test a candidate ship manifest against the note’s date and destination [S62]. Keep the
+parish emigration date separate from the U.S. arrival date. Check whether the voyage
+dates and ports fit the note, and whether the listed travelers’ names and ages fit the
+parish household [S65].
+
 ## 5. Check U.S. church-extract series against their congregation list first
 
 The German Immigrants in American Church Records series is ongoing. The presenter said there were 40 volumes in April 2024. The author's volume page, checked 2026-11-07, says Pennsylvania volumes 47–49 have been produced; consult that page and its congregation lists for the current scope. [S16] Volumes are grouped by U.S. state, but not strictly one per state: some cover a single city, several states, or "Revisited" parts. Each volume has an every-name index in the back. [S4]
@@ -215,6 +400,37 @@ The presenter says the series is print-only and recommends buying a volume only 
 When the target's village is unknown, search the U.S. records of neighbors, coworkers and
 extended family who may have migrated with them. Test those people's named hometowns
 against the target's own records [S27].
+
+When an eighteenth-century Philadelphia ship or oath list names a Pennsylvania German
+without a hometown, follow Childs’s suggestion to read the nearby names on that list
+[S81], [S82], [S84]. Trace the origins of those passengers and of people documented with
+the emigrant after settlement. Use each hometown as a lead for § 7. A shared sailing or
+Pennsylvania settlement alone leaves the emigrant’s home parish open [S81], [S82].
+
+If the emigrant arrived before the relevant series begins, look in that series for a
+relative or associate whose arrival falls within its coverage [S68]. For U.S. passenger
+lists, check the arrival port’s own surviving years before choosing which later arrivals
+to look up [S75]. Use a stated origin to choose a locality to test for the earlier emigrant.
+
+If a church or naturalization entry garbles the emigrant’s surname or hometown, compare
+corresponding entries for siblings, cousins or documented associates for a clearer
+rendering [S68]. If a common name makes the emigrant hard to trace, start with a documented
+associate whose name is distinctive. Keep the associate’s hometown as a lead until a
+record links the emigrant to the place [S68].
+
+If the court and date of admission to citizenship are known, read the court’s admissions
+for that date for possible associates [S68], [S74]. Use the admission date, separate from
+the petition date. Check how the register is arranged before relying on adjacent entries
+[S74]. Before following a candidate’s hometown, look for a tie such as a shared residence
+or a witness in common. A shared court date alone leaves the tie open.
+
+When you know the U.S. township but lack a German village, follow the suggestion
+from the available excerpt and look for a study of that township’s German settlers [S66].
+Use the places of origin it names to decide where to look first. Confirm the origin
+from records that link the emigrant to the place.
+
+For Ferdinand Township, Dubois County, Indiana, start with the section on settlers’ origins
+in Klaus Dehne’s *Deutsche Einwanderer im ländlichen Süd-Indiana (USA)* (§ 2.4, p. 25) [S67].
 
 For a Quincy, Illinois, cluster, look up the emigrant in Michael K. Brinkman's compilations.
 Use the suggestion from the available excerpt of the Quincy talk and test the home villages
@@ -260,6 +476,17 @@ index. Neither German birth nor a HETRINA miss selects one of those service hist
 Check the original birth or baptism register for the candidate’s place, confession and date. In a Württemberg baptism, Johann Michael’s entry recorded birth outside marriage and named his father. The later marriage and the father’s subsequent legitimation were distinct events [S1]. Search under the mother’s surname at birth and the father’s surname in later records. Date each name from the entry that uses it.
 
 Record illegitimacy, a named father, legitimation and any later surname change exactly as written. If several census or index candidates fit, compare them on birth year, spouse and residence first, then confirm in the register. [S1] Identity rulings belong in the evidence/proof recipe linked above.
+
+When a German baptism lists several given names, compare the U.S. record’s given name
+with each one. Keep the candidate open if the first baptismal name is absent from the
+U.S. record and a later one fits. The emigrant may have used that name as their call
+name (*Rufname*) [S62], [S63].
+
+When a Russian record gives a German emigrant’s given name only through a child’s
+patronymic, derive the Russian given name and test a corresponding German form in the
+candidate parish [S89], [S90]. For *Матвеевич*, derive *Матвей* and test *Matthäus*
+[S89], [S91]. Keep children with matching patronymics as a candidate sibling group
+until records link them to the same father.
 
 **Bound the departure window.** For each candidate, set two limits:
 

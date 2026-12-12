@@ -26,6 +26,12 @@ For Los Angeles County, search the Medical Examiner's case index. For a confirme
 
 ## Check the report and access route
 
+When newspaper coverage, an online death entry or a memorial omits details you need about the deceased’s spouse or children, read the full coroner’s investigation report for names and stated relationships even when the cause of death is known. [S6] [S7] If an archive catalogue lists the case, follow its locator to the underlying report. [S8]
+
+If a morgue or autopsy report mentions an inquest or court order, use any court, date and case number it gives to look for the inquest findings or the order itself. Record what was decided separately from the examiner’s opinion. In your case notes, record each person’s stated role and attribute witness accounts to the people who gave them. [S9] [S10] [S11]
+
+Check the external examination in a postmortem report for recorded eye and hair color. Note the examiner’s description and the date of the examination, if given. Use the description to supplement a black-and-white portrait whose sitter is already documented by independent evidence. [S9] [S12]
+
 **Privacy gate:** <!-- privacy-gate: request --> The request can disclose the applicant’s contact and relationship details, the decedent’s identifiers and sensitive information about people who may be living to the investigating office. Answer the privacy gate before sending the request.
 
 Request the specific report from the custodian after checking the case status, its access rules and the information required. In Humboldt County, use the Coroner's Reports page to reach the county request portal for autopsy or toxicology reports. Confirm the component exists, since an investigation can conclude without an autopsy. Check the listed release conditions and costs before requesting. [S1 @2026-11-22] [S2 @2026-11-22]

@@ -20,9 +20,13 @@ router: {"section": "Nordic countries", "group": "Finland: archives, parishes an
 
 Use Kohtalona Neuvostoliitto for confirmed-deceased research subjects. Try the advanced birthplace and registered-municipality fields separately, and retain the field used for each query. Open the matching person record and distinguish the birthplace, registration in Finland or abroad, border crossing, work, arrest, sentence and death. The project covers Finns in the Soviet Union in 1917–1964 and includes some people listed in Russia in 1917. Read its coverage notes before using a miss. [S1 @2026-11-22], [S2 @2026-11-22], [S3 @2026-11-22]
 
+For a card showing Russia as the country of registration, check whether that entry comes from the 1917 *henkikirja* (population roll). If it does, record the roll’s registration wording and date. Require separate evidence for a border crossing or later Soviet residence. [S2], [S6]
+
 ## Decode each source group
 
 Open Ohjeet and use Lähdetunnukset to find the source list. Copy each card’s own source labels as written, including an item such as Geni if the card cites it. Check unexplained initials against the source list and the original record. Keep an unlisted or ambiguous code unresolved until you can identify what it refers to. [S1 @2026-11-22], [S2 @2026-11-22]
+
+If the card reads “Aimo Ruususen tutkimustiedot TT”, preserve the wording in the transcription and separate TT from Ruusunen’s label in the analysis notes. Use Kyläkoski’s identification of TT with Tauno Tukkinen’s information as a lead when tracing the source group. [S2], [S6], [S7]
 
 Treat each card as a compilation. A grouped citation cannot assign a source to every field. If the card provides distinct groups for Lahti-Argutina and Gildi–Braudze on one hand and Ruusunen’s research on the other, compare their entries field by field and preserve disagreements. Trace each claim to the underlying document before promoting its attribution from group to specific record. [S1], [S2]
 

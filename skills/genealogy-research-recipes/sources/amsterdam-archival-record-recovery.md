@@ -53,6 +53,27 @@ transcript passage or register image is reproduced.
 
 - **S29:** Stadsarchief Amsterdam, [Handleiding genealogisch onderzoek in Amsterdam](https://assets.amsterdam.nl/publish/pages/743156/handleiding_genealogie2007.pdf). PDF guide read 2026-11-19. The guide identifies sixteen Portuguese birth registers from 1736 in the baptism indexes and explains the use of a will to exclude the orphan chamber.
 
+- **S30:** Sephardic Genealogy, [The Double Life of Abraham Idanha - Sephardic Genealogy](https://www.youtube.com/watch?v=b1mKPs1i0fI), 2026-11-01. Supplied transcript excerpts read 2026-12-12. The video page could not be opened and the case documents were not inspected. The excerpts describe finding young children in the Beth Haim registers, a burial recorded under a Christian name, a civil decision and a defense quoted in a settlement, and parents named by the Weeskamer. The speaker suggests using indexes to the church council minutes to look for conversions and searching the Confessieboeken for a suspected incident. The speaker reports no hit for that incident.
+
+- **S31:** Lydia Hagoort with W. Chr. Pieterse, [Livro de Bet-Haim do Kahal Kados de Talmud-Torah](https://assets.amsterdam.nl/publish/pages/753544/bet_haim.pdf#page=9), Stadsarchief Amsterdam. Introduction to the 1639–1648 register transcription read 2026-12-12. Shows an unnamed child identified through a parent, and distinguishes wording for burial from wording for death.
+
+- **S32:** Stadsarchief Amsterdam, [Open data](https://www.amsterdam.nl/stadsarchief/open-data). Index list read 2026-12-12. Lists exports for the pre-1811 burial registers and Confessieboeken indexes. The index searches and the coverage of particular volumes were not tested.
+
+- **S33:** Stadsarchief Amsterdam, [Bronnenboekje Rembrandt](https://assets.amsterdam.nl/publish/pages/952705/bronnenboekje_rembrandt.pdf#page=34), 2019. Burial section read 2026-12-12. Identifies and reproduces an entry from the Westerkerk burial register. This supports the register as a search target, independently of the burial discussed in S30.
+
+- **S34:** Arjan Poelwijk, [In dienste vant suyckerenbacken](https://pure.uva.nl/ws/files/3571177/26808_Thesis.pdf#page=187), 2003. Weeskamer discussion read 2026-12-12. Describes using the Orphan Chamber index and entries to recover names of children, deceased parents and guardians.
+
+- **S35:** Western Sephardic Diaspora Roadmap, [Notariële Archieven / Archief van de Notarissen ter Standplaats Amsterdam](https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/53329). Fonds description read 2026-12-12. Identifies archive 5075 and its wills and inheritance inventories, including records relevant to Amsterdam's Portuguese-Jewish community.
+
+- **S36:** Yosef Kaplan, [‘Karaites’ in Early Eighteenth-Century Amsterdam](https://www.academia.edu/39261133/Yosef_Kaplan_Karaites_in_Early_18th_Century_Amsterdam_in_David_S_Katz_and_Jonathan_Israel_eds_Sceptics_Millenarians_and_Jews_Leiden_Brill_1990_196_236), 1990. Conversion discussion and archival references read 2026-12-12. Cites the 1713 Dutch Reformed church council decision in archive 376, inventory 18, and dates the subsequent baptism separately. The availability and scope of indexes to the minutes were not independently established.
+
+- **S37:** Stadsarchief Amsterdam, [Kwijtscheldingen voor 1811](https://staff.fnwi.uva.nl/l.dorst/singel%2077/documentatie/kwijtscheldingen.pdf#page=3), copy at the University of Amsterdam. Guide section on petitions and decisions read 2026-12-12. Gives the reference for the Schepenen minute registers, archive 5061, inventories 739–1165, in its discussion of petitions for permission to sell a minor's property.
+
+- **S38:** Ton Jongenelen, [Zijdebalen, het buitenhuis van David van Mollem](https://www.dbnl.org/tekst/_med009201301_01/_med009201301_01_0013.php?q=zijdedraad), 2013. Estate dispute and archival references read 2026-12-12. Documents separate notarial agreements and Schepenen minutes in archives 5075 and 5061. The quoted defense in S30 is a lead to check, not a feature established for settlements generally.
+
+- **S39:** Stadsarchief Amsterdam, [Kind van de dienstmeid](https://www.amsterdam.nl/stadsarchief/kind-van-de-dienstmeid). Confessieboeken section read 2026-12-12. Explains that the books record questioning of suspects and witnesses and gives an example of a witness appearing in them.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter worked examples cited as S1 to S12 and S15 to S17, civil-registration start dates cited to the reference pages S13 and S14, marriage-series, majority and orphan-chamber facts cited to the reference and archive pages S18 to S20, and institutional facts checked against the Stadsarchief Amsterdam and Nationaal Archief guides and the archive 334 finding aid (S21–S29) — FSL-1.1-MIT (kinprove-original)
+- Kinprove original procedural synthesis of the burial, conversion and court-record leads from Sephardic Genealogy (S30), with supporting archival and research references (S31–S39) — FSL-1.1-MIT (kinprove-original)

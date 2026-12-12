@@ -18,8 +18,15 @@
 
 - **S9:** Find a Grave, [Report Duplicate Basics](https://support.findagrave.com/hc/en-us/articles/53933374820243-Report-Duplicate-Basics). Find a Grave’s descriptions of combining duplicate memorials and checking the resulting memorial were read 2026-12-09. The instructions describe the service’s process. No change was submitted and no individual identity was adjudicated.
 
+- **S10:** [#2024WikiGames Closing Ceremony](https://www.youtube.com/watch?v=d3ZTAldxecc), September 2, 2024. The supplied transcript excerpts were reviewed 2026-12-11 and recommend the Centenarian sticker in response to an age suggestion. The video page was inaccessible. The review was limited to the excerpts.
+
+- **S11:** WikiTree, [Centenarian sticker documentation](https://www.wikitree.com/wiki/Template:Centenarian). The description, age parameter and category examples were read 2026-12-11. The documentation establishes the sticker's age-based categorization.
+
+- **S12:** [WikiTree+ suggestions, orphan profiles, issue 104](https://plus.wikitree.com/Profiles/Suggestions/Challenge_426_Orphans/104_1800-1899_0.htm). The public report heading and update notice were read 2026-12-11. The heading identifies issue 104 as “Too old,” and the notice describes removal of dismissed and corrected issues after a database update. Whether categorization clears a given flag needs to be checked against a fresh report.
+
 ## Credits
 
-- WikiTree demonstrations (S1, S5–S6, S8) — community observations paraphrased with attribution (adapted)
+- WikiTree demonstrations (S1, S5–S6, S8, S10) — community observations and advice paraphrased with attribution (adapted)
 - WikiTree+ public reports and Find a Grave help (S2–S4, S7, S9) — factual material paraphrased with attribution (adapted)
+- WikiTree sticker documentation and WikiTree+ issue 104 report (S11–S12) — factual material paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)

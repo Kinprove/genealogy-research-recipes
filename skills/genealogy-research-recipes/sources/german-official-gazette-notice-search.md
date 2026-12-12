@@ -42,8 +42,22 @@ The examples are limited to Prussia, Alsace-Lorraine and the Bavarian Palatinate
 
 - **S8:** [Universitätsbibliothek Mannheim, 1938 Reichsanzeiger issue calendar](https://digi.bib.uni-mannheim.de/reichsanzeiger/ausgaben/1938). Institutional issue calendar read 2026-11-19. The year index lists issue 142 on 22 June. The issue image was unavailable on this check; index metadata alone cannot verify a named person or address.
 
+- **S9:** Günter Junkers, CompGen, [Große Fortschritte beim Zeitungsportal „zeit.punktNRW“](https://www.compgen.de/2024/10/grosse-fortschritte-beim-zeitungsportal-zeit-punktnrw/), published 2024-10-29. Community blog post read 2026-12-11. The author points readers to the Düsseldorf university library’s digitised gazettes from 1816 after describing a request raised at a zeit.punktNRW project meeting. The linked library title page returned an access error during review. The post supplies the alternate repository lead and describes the project discussion in 2024.
+
+- **S10:** KIT-Bibliothek, [*Amtsblatt für den Regierungsbezirk Düsseldorf*, ZDB 2751993-4](https://katalog.bibliothek.kit.edu/bib/1474977). Institutional catalogue record read 2026-12-11. The record identifies the Universitäts- und Landesbibliothek Düsseldorf digital edition and gives digitised spans of 1816–1945 and 1949–2004. The record describes the run at title level. Completeness at issue level and OCR coverage were not verified.
+
+- **S11:** Günter Junkers, CompGen, [Wie „braun“ waren Oma und Opa? – Video vom CompGen-Meeting](https://www.compgen.de/2026/06/wie-braun-waren-oma-und-opa-video-vom-compgen-meeting-ist-online/), published 2026-06-27. Search-result extract read 2026-12-12. The canonical page did not open. CompGen’s republication (S12) supplies the newspaper advice.
+
+- **S12:** Günter Junkers, [Wie „braun“ waren Oma und Opa? – Video vom CompGen-Meeting](https://discourse.genealogy.net/t/wie-braun-waren-oma-und-opa-video-vom-compgen-meeting/844617), 2026-06-27. CompGen Blog republication read 2026-12-12. The meeting summary points readers to the digitised *Reichsanzeiger* for Nazi-era family research and links to Mannheim. The summary describes the run as 1871–1945 and calls it AI-readable. S13 documents the OCR and the title changes. The recording was not used.
+
+- **S13:** Universitätsbibliothek Mannheim, [Deutscher Reichsanzeiger und Preußischer Staatsanzeiger](https://digi.bib.uni-mannheim.de/reichsanzeiger). Institutional digital edition guide read 2026-12-12. The guide links to the year-by-year issue calendar and documents searchable OCR and recognition errors in Fraktur. The digitised issues span 1819–1945 with predecessor titles. The *Deutscher Reichs-Anzeiger und Königlich Preußischer Staats-Anzeiger* title began in 1871 and changed to *Deutscher Reichsanzeiger und Preußischer Staatsanzeiger* in November 1918.
+
 ## Credits
 
+- Günter Junkers and CompGen (S11–S12) — Newspaper lead paraphrased with attribution. Rights in the blog post remain with its author (adapted)
+- Universitätsbibliothek Mannheim (S13) — Digital edition guide paraphrased with attribution (adapted)
+- Günter Junkers and CompGen (S9) — Repository lead paraphrased with attribution. Rights in the blog post remain with its author (adapted)
+- KIT-Bibliothek (S10) — Catalogue metadata paraphrased with attribution (adapted)
 - Bayerische Staatsbibliothek and Universitätsbibliothek Mannheim (S7–S8) — Issue calendar metadata paraphrased with attribution (adapted)
 - Ahnenforschung.net Forum, thread of chance finds relating to the Baltic region (started 2007-10-14), posts transcribing Trier Amtsblatt expulsion notices of 1894–1901 — Short quotation of 1894–1901 official gazette wording as transcribed in forum posts; the gazette text is in the public domain, and forum post rights remain with their authors (quoted)
 - Ahnenforschung.net Forum, thread for book and source lookup requests (started 2006-08-17), a reply giving per-year Königsberg Amtsblatt extracts — Factual summary of forum post content; rights in the post remain with its author (adapted)

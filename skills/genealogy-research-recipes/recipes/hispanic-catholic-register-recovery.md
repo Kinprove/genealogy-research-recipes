@@ -67,11 +67,17 @@ The start years in step 5 come from FamilySearch and the laws and archive pages 
 
 Record the parish name, its jurisdiction and the Catalog entry used. These locators are separate from the town name.
 
+**Start with parish books for early Peruvian events.** Search the books for the Peruvian locality even when the family has no documented link to Spain [S61 @2026-12-11]. Use FamilySearch's *Peru, Catholic Church Records* (1877097), labelled from 1556 [S62 @2026-12-11]. Check the years for the parish and event type before using a miss as evidence. For Lima's Sagrario, check the Archivo Arzobispal de Lima's holdings list for the separate baptism and marriage series for Indigenous and enslaved people, both listed from 1560 [S63 @2026-12-11].
+
+**Trace Bolivian parish events across independence.** For colonial and early republican events, use MyHeritage's separate baptism, marriage and death collections to locate parish entries [S64 @2026-12-11], [S65 @2026-12-11]. The marriage and death collections index selected Catholic entries and have no register images [S66 @2026-12-11], [S67 @2026-12-11]. Browse FamilySearch's *Bolivia, registros parroquiales* (1922463) by parish, event type and year to find the original entry, even after a MyHeritage miss [S68 @2026-12-11].
+
 **Browse the Slave Societies Digital Archive for Cuban baptisms.** Open its Cuba collection [S46 @2026-11-22]. Narrow by province, city and parish, then check the dates of the volumes for that parish [S47 @2026-11-22]. For Havana in 1590–1600, check the Catedral de La Habana's *Libro de Barajas: Bautismos* [S48 @2026-11-22]. Record the parish, volume and folio or image number.
 
 **Search the Early California Population Project for Alta California.** According to Family Tree Magazine’s California guide [S42† @2026-11-20], use the project for mission baptisms, marriages and burials. Search the 1769–1850 transcriptions [S43 @2026-11-20] one event type at a time [S45 @2026-11-20]. Record the mission code and register entry number for each hit [S44 @2026-11-20], [S45 @2026-11-20].
 
 Check coverage by place and event before treating a failed search as evidence of absence. The project also includes records from Los Angeles Plaza Church (1826–1848) and Santa Barbara Presidio (1782–1848) [S44 @2026-11-20]. If a Mission Soledad burial search comes up empty, log the lost burial register as a coverage gap [S44 @2026-11-20].
+
+**Separate same-name mission candidates.** Use the *Guide to Users* linked on the ECPP Tips page to read the link codes. An asterisk in a link-code field marks a tentative link [S45 @2026-12-11], [S73 @2026-12-11]. Use the mission code, event type and entry number to find each candidate's baptism, marriage and burial in the registers [S72 @2026-12-11], [S73 @2026-12-11]. For register microfilm, check the Huntington's *California Mission records collection* (MSS MFilm 00528) for the mission and years [S45 @2026-12-11]. Compare the named relatives and any baptism number cited in later entries before joining records to a single person [S73 @2026-12-11].
 
 ## 2. Read the entry field by field
 
@@ -117,6 +123,10 @@ Read the Spanish handwriting from the image; use an online translation only for 
 - **Try Spanish forms of each given name and both family surnames.** In an 1869 Vieques marriage, Gustave Jean Charles appears as Gustave Juan Charles [S19]. A search for Isaac Ludwig Solomon Bravo in Puerto Rico also needs Luis Bravo Pardo, the name he used there, taking Luis from Ludwig and Pardo from his mother [S20]. Log each form with its document and compare the family identifiers.
 - **When the index fails, browse the images.** Compound surnames make Latin American indexes unreliable: an indexer has to pick one surname, and people who did not follow the standard pattern get lost [S2]. Browse the chronological registers by place and date [S2], [S4]. A zero-result index query is not an absence finding.
 
+**Compare the ends of a long baptismal name.** When comparing a baptism with a civil entry from Spain, start with the first given name, keeping an opening compound intact, and the surnames at the end [S74], [S75]. Preserve the full baptismal transcription. If the civil entry omits intervening given names, compare parents and dates before ruling the candidate out.
+
+**Read the full devotional name.** María can occur in a boy's compound name, as in José María, and José in a girl's, as in María José [S74], [S76]. Check how the entry describes the child before using sex to rule out a candidate.
+
 ## 4. Keep each date in its own role
 
 - **Never copy a baptism date into the birth field.** Baptism could be late because of distance, the priest's fee or inertia [S2].
@@ -125,7 +135,7 @@ Read the Spanish handwriting from the image; use an online translation only for 
 - **If no infant baptism turns up, search the months before the marriage** [S7], [S1].
 - **Wording for an entry with only a baptism date:** "born on or before" the baptism, with any estimated interval labelled as calculated. One presenter suggests birth was probably a few weeks earlier [S10]. Because baptisms could be late, treat that only as a starting window. The born-before reasoning is in the evidence/proof judgment recipe.
 
-When a date is missing, search the register around the given-name saint's feast day first, then widen the search [S39], [S40]. The naming custom can concern birth or baptism [S40]; use it as a search window, not an individual event date to enter.
+When a given name points to a saint and the birth or baptism date is missing, look up the feast in a Catholic calendar in use in that place at the time [S74], [S77]. Search the relevant register around the feast day first, then widen the search [S39], [S40]. The name may reflect either the birth or the baptism [S40]. Use the feast day to prioritize pages and keep it out of the event date fields.
 
 ## 5. Pair the civil and church records
 
@@ -153,6 +163,10 @@ When a date is missing, search the register around the given-name saint's feast 
 - **One Mexican marriage can leave several entries with different dates.** Once civil registration was in force, a marriage is often found in both the civil and the church register, usually on different dates [S22]. The civil entry is often the earlier, but the church entry is occasionally earlier [S22]. Different dates mark different stages, not a conflict or a second couple. Do not reject a church entry because it predates the civil act.
 - **Search backward for the earlier acts of a Mexican civil marriage.** The 1859 law called for a declaration, a 15-day public notice and a marriage act [S22]. In Monclova in 1890, act 106 recorded the marriage of Gerónimo Garcia and Dolores Cantú, act 105 the appointment, and act 79 the declaration 24 days earlier. Act 79 gave ages, residences, marital status, parents and two witnesses for each party. The parish marriage followed in May [S22]. Give each act its own row, date and locator.
 
+**Search forward from a civil wedding.** If the couple married before a civil official and was bound to Catholic marriage form under the 1917 Code, look in later parish marriage entries for a ceremony or convalidation [S70], as in the case reported by Price Genealogy [S69†]. Apply the form and exceptions in force for the couple [S70]. If a child's baptism calls the child *legítimo*, use that as a lead to the parents' church marriage even when you already have the civil record. Search on both sides of the child's birth. The 1917 Code allowed a later marriage or convalidation to legitimate children under its stated conditions [S70].
+
+**Read the reason for a waiver of banns.** Under the 1917 Code, banns could be waived for various reasons [S70]. If the parish entry names an earlier civil marriage as the reason, as reported in the Price Genealogy case [S69†], use the stated details to look for the civil license and certificate.
+
 ## 6. Sweep the family from a confirmed anchor
 
 - **Confirm the anchor first.** Pick one entry you have actually identified as the right person, not just a matching common name such as José González [S4].
@@ -174,6 +188,8 @@ When a date is missing, search the register around the given-name saint's feast 
 **Compare godparents across siblings' baptisms.** If a sponsor recurs, check that person's baptism and marriage records for a link to the parents [S55]. Keep the person recorded as a godparent until you can distinguish a family relationship from a social tie [S58].
 
 **Compare marriages when siblings married siblings.** If two siblings married two siblings from another family, find both couples' marriage entries. Use the fuller entry to investigate missing parent names or places of origin on either side, and cite the entry that supplied each detail [S55].
+
+**Compare the parents named in a marriage entry.** When a childhood census household suggests a parent pair, look for the child's own later Catholic marriage and compare the parents named there with the census adults [S71], as in the case reported by Price Genealogy [S69†]. When spouses share a surname, compare the two sets of named parents to distinguish their immediate families [S71]. Leave more distant kinship open until you have traced both lines.
 
 ## 7. Check the diocesan copy before calling an entry missing
 

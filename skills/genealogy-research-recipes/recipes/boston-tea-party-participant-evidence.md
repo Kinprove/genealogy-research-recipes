@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "us-military-service-type-record-routing", 
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2760}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2762}
 ---
 
 # Verify a claim of Boston Tea Party participation

@@ -52,6 +52,12 @@
 
 - **S26:** [National Park Service, USS Arizona Memorial](https://www.nps.gov/places/uss-arizona-memorial.htm). Reviewed 2026-12-08, web-page, access read. Read 2026-12-08. Used the description of the shrine wall as a list of the names of those killed on USS Arizona to distinguish commemoration from a description of a person’s actions.
 
+- **S27:** [Tips for Using the New FamilySearch Simple Search Tool](https://familylocket.com/tips-for-using-the-new-familysearch-simple-search-tool/), published 2026-04-18. Reviewed 2026-12-12, web-page, access read. Read 2026-12-12. Diana Elder distinguished two sailors by middle name within a shared place filter. She describes a naval hospital patient change report that omitted the reason for the stay and reproduces the sailor’s account and a history based on his recollections. Review covered the post and the excerpts it reproduces. The linked patient report image did not open.
+
+- **S28:** [FamilySearch Help Center, How do I use Fulltext Search?](https://articles.familysearch.org/hc/en-us/articles/41171158944667-How-do-I-use-Fulltext-Search). Reviewed 2026-12-12, web-page, access read. Read 2026-12-12. Used the documented Simple Search close matching and the Place filter on the results page. Review covered the help page.
+
+- **S29:** [U.S. Navy, Bureau of Naval Personnel Manual, 1942](https://upload.wikimedia.org/wikipedia/commons/2/20/Bureau_of_naval_personnel_manual_%28IA_bureauofnavalper00unit%29.pdf#page=69). Reviewed 2026-12-12, pdf, access read. Read 2026-12-12. Used Part D, Chapter 4, articles D-4007 and D-4008 for transfers as hospital patients and the purpose of the muster roll report of changes.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)

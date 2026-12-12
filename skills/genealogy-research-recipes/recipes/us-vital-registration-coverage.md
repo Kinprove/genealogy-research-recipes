@@ -10,7 +10,7 @@ guardrails: [{"id": "US-VITAL-REGISTRATION-COVERAGE-01", "text": "The usual mist
 handoff: []
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "United States", "group": "People, vital and church records", "order": 2540}
 ---
 
@@ -47,9 +47,17 @@ For the event date and every candidate place, make one row for each body that ma
 
 For New York City before 1898, the Municipal Archives' list of holdings adds two points to the New York City item above. For a Bronx area annexed before 1898, search the Manhattan records only for events from the date of annexation through 1897. The Archives also holds separate marriage and death records for Kings County towns: Flatbush, 1847–1851 and 1880–1894; Flatlands, 1880–1895; Gravesend, 1880–1894; New Lots, 1881–1886; and New Utrecht, 1880–1894 [S11 @2026-11-13]. Give each town's series its own row.
 
+For a New York City birth before 1910, mark civil registration as partial. NYC311 estimates that about one in four births went unreported [S99], [S140]. Keep nonregistration open after a certificate search returns no record.
+
+For a Pennsylvania German birth or death before statewide certificates began in 1906, check whether the Pennsylvania State Archives’ 1852–1854 county returns or the 1893–1905 county registers cover the event year and place. Check any separate municipal series [S142 @2026-12-11], [S143 @2026-12-11]. If no local civil series covers the event, add the congregation’s baptism or burial register on its own row [S141 @2026-12-11], [S144 @2026-12-11].
+
+**Pennsylvania births.** Start the statewide birth-registration row in 1906 and mark coverage for 1906–1915 as partial [S182], [S183]. After a miss in the early statewide series, keep nonregistration open and give the state’s delayed registrations authorized in 1941 their own coverage row [S183].
+
 For a birth near the Arizona statehood transition, start the territorial registration row in 1909 and check county coverage for the event year. For an early New Mexico death, give FamilySearch’s *New Mexico, Deaths, 1889–1945* its own index row and identify the county, church or other source behind any entry from before statewide registration. In western New Mexico or eastern Arizona, check the New Mexico State Records Center & Archives’ guide to the Diocese of Gallup’s sacramental microfilm for the locality and year [S80 @2026-11-22], [S81 @2026-11-22], [S82 @2026-11-22], [S83 @2026-11-22].
 
 Mark each start date as either `verified` (and name the authority you checked) or `presenter-reported`. Re-check any presenter-reported date with the state archives or the vital-records office before you rely on it. Do not extend one state's arrangement to another state.
+
+For a birth before statewide registration, check the local civil rows first. If no local civil series covers the event, add the family Bible and the congregation’s baptism register as separate leads, following the advice reported in Harner’s interview excerpt [S199†]. In the baptism entry, look for a separately stated birth date [S200]. Use [family papers and Bible register dating](family-papers-and-bible-register-dating.md#read-the-register-entry-by-entry) to check when the Bible entry was written before weighing it as a near-contemporary account of the birth [S201].
 
 Consolidations change what a name refers to. The city and county of Philadelphia merged under the Act of 2 February 1854, and the city took over the county's boundaries [S7], [S6]. A "Philadelphia" record from before 1854 may therefore come from the old small city, a borough or a township. Set the authority to match the event date, not today's map.
 
@@ -58,6 +66,24 @@ For a pre-1800 U.S. birth or death, check surviving town records for the jurisdi
 **California.** For births and deaths before 1 July 1905, start with the county recorder for the place of the event. Check that county's dates in FamilySearch's *California, County Birth and Death Records, 1800–1994*. The collection omits San Francisco and its death name index covers only selected localities. Browse county images where available. Give the state filing series from July 1905 its own row [S39 @2026-11-20], [S40 @2026-11-20], [S41 @2026-11-20].
 
 **San Francisco.** Mark the April 1906 earthquake and fire as a loss of local coverage. For a death before the fire, check the California Genealogical Society's list of surviving death ledgers against the event month and year. For a birth or death from July 1905 to the fire, give the state series its own search. Add newspaper notices and, for deaths, surviving cemetery and mortuary records as separate leads [S39 @2026-11-20], [S44 @2026-11-20], [S40 @2026-11-20].
+
+**Oklahoma deaths.** Start the statewide death-certificate row in October 1908 and record the 1917 filing mandate separately. Mark coverage within that series before 1940 as partial [S138]. Record Oklahoma’s 1928 admission to the federal Death Registration Area as a separate coverage marker [S139]. If an early certificate is unavailable, continue the parentage search in census and probate records [S137].
+
+**Alabama deaths.** Start the statewide death-certificate row in 1908 [S154 @2026-12-11]. For an earlier death, check the Alabama Department of Archives and History’s *County Records on Microfilm* for a local death register covering the place and year [S155 @2026-12-11], [S156 @2026-12-11]. If no local register covers the event, add the will, estate case file and headstone inscription as separate leads [S153 @2026-12-11], [S156 @2026-12-11].
+
+**Georgia births.** For a Randolph County birth in 1875–1877, check the Court of Ordinary’s *Birth records 1875–1877* using FamilySearch Catalog entry 232152 [S157 @2026-12-12], [S158 @2026-12-12]. Use film 271276 as a second locator [S159 @2026-12-12]. Give the county series its own row alongside the statewide birth-certificate series beginning in 1919 [S160 @2026-12-12].
+
+**Kentucky births and deaths.** For an event before 1911, check the event type, county and year in the Kentucky Department for Libraries and Archives’ *County Records Inventory*. Give the surviving county returns their own rows alongside the statewide certificate series beginning in 1911 [S167 @2026-12-12], [S168 @2026-12-12]. Perry County’s birth and death columns both include 1852–1859 [S168 @2026-12-12]. For parentage, read the parents’ names as recorded in the county birth entry [S166 @2026-12-12], [S169 @2026-12-12].
+
+**South Carolina births.** Start the statewide birth-certificate row in 1915 [S170 @2026-12-12], [S176 @2026-12-12]. For an earlier birth, check municipal registers and delayed certificates on separate rows. For the city of Charleston, check the event date against the surviving municipal register volumes beginning in November 1877 [S177 @2026-12-12]. Give the delayed state filings that began in 1939 their own row [S176 @2026-12-12]. If no birth entry is available, check church records, censuses and the child’s marriage and death records for maternal evidence [S170 @2026-12-12]. Where a family has a lead to the Beaufort or Charleston branches of Freedman’s Bank, add the depositor registers as a separate lead [S170 @2026-12-12], [S176 @2026-12-12].
+
+**Tennessee deaths.** Give statewide death registration in 1908–1912 and the series beginning in 1914 separate rows. Mark 1913 as a gap in statewide registration [S148 @2026-12-11]. For deaths before 1908 or in 1913, check municipal series for the place and year of death [S148 @2026-12-11], [S149 @2026-12-11]. For an 1881 death, check Tennessee State Library & Archives Record Group 228 and give its 1881 county death register a separate row if it lists the event county. The register includes Union County [S149 @2026-12-11].
+
+When no civil series covers the Tennessee death, add the cemetery inscription as a separate lead. Use [burial evidence](burial-evidence-packet.md) to record the inscribed death date and any stated kinship. If the marker is damaged or missing, look for an earlier reading and attribute any details you recover to that reading [S147].
+
+**Texas births.** Start the statewide birth-registration row in 1903 and mark coverage through the 1920s as partial [S163]. Record Texas’s 1933 admission to the federal Birth Registration Area as a separate coverage marker [S165]. After a miss in the early statewide series, keep nonregistration open and give the delayed-certificate filings that began in 1939 their own row [S163]. The Legal Genealogist reports that no certificate was filed for a birth in 1926 [S164].
+
+For a Texas birth that predates statewide registration in 1903 [S163 @2026-12-12], use **Place** in the FamilySearch Catalog to look up the county of birth [S198 @2026-12-12]. Look for a separate delayed birth or probate birth series [S197 @2026-12-12] and browse the digitized film if available [S198 @2026-12-12]. Check whether the catalogue dates refer to births or filings before ruling out a volume. In the case reported on Research Like a Pro, the birth predates the filing by decades [S195 @2026-12-12], [S196 @2026-12-12].
 
 **Ohio.** Give the county probate court ledgers from 1867 through 19 December 1908 and the state-format certificates from 20 December 1908 separate rows. The 1867 law required county recording, and some births and deaths still went unreported. Record a ledger miss against that county and period [S47], [S48], [S49].
 
@@ -75,6 +101,10 @@ A miss in one series tells you nothing about the others. Under each authority, l
 
 For Nebraska births in 1904–1911, look for the ledger entry under the father's name. The state usually filed these births under his name alone and omitted the child's name. Give birth certificates their own row starting in 1912 [S30 @2026-11-18]. Use the Father fields in MyHeritage's Nebraska Births index for this period and check the ledger image if it accompanies the hit [S27 @2026-11-18], [S29 @2026-11-18].
 
+For a Hancock County, Indiana, birth, search Sue Baker’s *Hancock County, Indiana Court Records*, which includes court-recorded births according to the Just Genealogy episode [S116† @2026-12-11]. Use the 1867–1919 index listed by the Hancock County Public Library (HANCOCK 929.377258 B) and give it a separate row from the WPA birth index [S117 @2026-12-11]. Record any hit as an index entry.
+
+**Henry County, Indiana, births.** Start the county’s regular birth-registration row in 1882 [S192 @2026-12-12], [S193 @2026-12-12]. For an earlier birth, check the county guide’s Vital Records leads, following the approach reported in Virginia Pratt’s case-study excerpt [S189† @2026-12-12]. Give FamilySearch’s *Indiana, Births and Christenings, 1773–1933* its own partial-index row. Check the locality and years of the underlying sources before counting the index as covering the birth. Use 1773–1933 only for the index row [S194 @2026-12-12].
+
 ## Record custodians, access and copy fidelity for each series
 
 For each series, list every possible holder:
@@ -86,6 +116,8 @@ For each series, list every possible holder:
 - a county or local genealogical or historical society, which may have compiled the only index [S7]
 - FamilySearch, Ancestry, Findmypast and MyHeritage. The presenter says each has contracts with archives and often carries different collections, so check all four [S4], [S7].
 
+When a major genealogy site leaves a birth or death gap, search the web for a published local compilation [S202]. Use only the city or county and the record type as search terms. Try the same terms in a local or state library catalogue for book-length indexes, transcripts and abstracts [S203]. Give each publication that covers the place and year its own row and mark it as a compilation.
+
 If municipal registers precede statewide registration, search the city and the state catalogue levels and compare their series and coverage. In Raleigh, a call to the city pointed Lefler to a local library and the state archives; the FamilySearch state-level catalogue also identified city records [S4 @2026-11-19]. Wake County's catalogue lists microfilm at the Olivia Raney Local History Library for Raleigh births, 1890–1938 [S36 @2026-11-19], and deaths, 1887–1937 [S37 @2026-11-19]. Use the register for the event year and log each copy's holder.
 
 For each holder, record:
@@ -96,7 +128,41 @@ For each holder, record:
 
 If the ordering office is unclear, use the National Center for Health Statistics’ *Where to Write for Vital Records*. Select the jurisdiction where the event occurred, then check the office’s own guidance for the record type, year and copy you need [S84 @2026-11-22], [S85 @2026-11-22].
 
+For a U.S. death, use *Online Searchable Death Indexes and Records* to find collections by place [S124 @2026-12-11], [S125 @2026-12-11], [S127 @2026-12-11]. Select the event state and check the statewide links and any listing for the event county. Look for certificates, death registers and their indexes, then check for death notices, obituaries, wills and probate files, and burial records [S125 @2026-12-11], [S126 @2026-12-11]. Check the locality, years and record type at the collection host before adding a coverage row. If the directory has no link for a series, keep the series open and check the custodian’s catalogue.
+
 A search of a filmed copy is not a search of the original holding. Record which one you searched.
+
+### Early Colorado deaths
+
+**Privacy gate:** <!-- privacy-gate: request --> A Colorado death-copy request can send the decedent’s name and death details and the applicant’s name, contact details and ID to the Colorado Department of Public Health and Environment. Clear the [Record requests gate](../SKILL.md#record-requests) for anyone who may be living whose details would be sent. Keep any application as an unsent draft until the gate is cleared.
+
+For an Otero County death in 1900–1907, ask Colorado’s Vital Records Section how to check for a certificate and obtain a copy, according to the suggestion in Virginia Pratt’s case-study excerpt [S189† @2026-12-12]. Start the inquiry with the county and year alone. Give the state office’s holdings from 1900 their own coverage row and log the start of statewide registration around 1908 separately [S190 @2026-12-12], [S191 @2026-12-12].
+
+If the death may have prompted an inquest, check the Colorado State Archives’ death-records guide for Otero County coroner’s inquests, listed for 1889–1916. Use 1889 only for the inquest row [S190 @2026-12-12].
+
+### Pennsylvania state death certificates
+
+For a historical Pennsylvania death with an uncertain date, start the search with the latest date the person was reported alive, following the approach reported in the supplied excerpt [S184†]. If a relative’s obituary lists the person as a survivor, use the date that the notice describes as a provisional lower bound.
+
+Browse the Pennsylvania State Archives’ death indexes by year and surname within that window and copy the certificate number. Give the index, archive certificates and digitized images separate coverage rows. The Archives lists original state certificates for 1906–1975 and Ancestry images for 1906–1972. Death certificates become public 50 years after the year of death. Check the latest year in the Archives’ holdings separately [S143 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: request --> A Pennsylvania death-copy request sends the decedent’s name, death date and certificate number and the applicant’s name and contact details to the Pennsylvania State Archives. The mail form goes with payment [S188 @2026-12-12]. Clear the [Record requests gate](../SKILL.md#record-requests) for anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
+
+If the Archives holds the record and an image is unavailable, request an uncertified Pennsylvania death certificate using the decedent’s name, death date and certificate number [S185 @2026-12-12]. Record each parent’s name as reported on the certificate when given [S143 @2026-12-12].
+
+### Iowa birth records
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending Iowa birth query details about anyone who may be living to MyHeritage. This includes the child’s name, birth date or place, and any parents’ names. Use the catalogue and non-identifying filters while the gate is pending.
+
+For an Iowa birth, look for MyHeritage’s *Iowa, Births* and use it as a finding aid [S128 @2026-12-11], [S129 @2026-12-11]. Give that search its own row alongside the State Historical Society of Iowa’s county birth microfilm, state birth records and delayed birth records [S130 @2026-12-11].
+
+For a birth from 1 July 1904 through 30 June 1906, browse the State Historical Society of Iowa’s state birth index for the event county [S130 @2026-12-11]. Mark the county birth microfilm out of scope for that interval. Iowa recorded births only at the state level then [S131 @2026-12-11].
+
+### North Carolina birth index
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending the child’s name, birth date or place, or parents’ names to MyHeritage when those details concern anyone who may be living. Use the collection description and non-identifying filters while the gate is pending.
+
+For a North Carolina birth, look for MyHeritage’s *North Carolina Births* and search it as a finding aid [S122 @2026-12-11]. Copy the birth date and place and any parents’ names from the index entry, and use MyHeritage’s advertised 1815 start only for the index row [S121 @2026-12-11]. Start the statewide registration row in 1913. For earlier births, check coverage for municipal registers and delayed birth certificates on separate rows [S123 @2026-12-11].
 
 ### Arkansas and Orleans Parish indexes
 
@@ -120,9 +186,33 @@ For county deaths, give MyHeritage's *California, County Death Registers, 1873�
 
 Request a California informational birth or death copy by mail using the California Department of Public Health form when using the state route. If the county is known, compare the county recorder's copy and turnaround with the state route [S39 @2026-11-20], [S40 @2026-11-20], [S45 @2026-11-20], [S46 @2026-11-20].
 
+### Connecticut deaths
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a name or event details about anyone who may be living to Connecticut Open Data, clear the [privacy gate](../SKILL.md#privacy-gate). This applies to both the death index and the scan list. Use non-identifying filters while the gate is pending.
+
+Search the State Library's [Connecticut Vital Records — Index of Deaths, 1897–2001](https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu) [S213 @2026-12-12]. On the index coverage row, record the indexed first and last name, death date and town of death [S214 @2026-12-12]. The index has no parent fields. Whether the certificate names either parent remains unknown until you inspect the copy.
+
+Before logging a miss, filter by surname and try the first four or five letters of the given name. The dataset description says many indexed given names contain only those letters [S214 @2026-12-12].
+
+Give the separate [Connecticut Genealogy Index](connecticut-genealogy-index-recovery.md#search-the-series-that-covers-the-event) its own coverage row. Its published death index span runs from mid-1897 through 2017 [S218 @2026-12-12]. Matching hits can lead to the same certificate. Check the underlying records before counting them as independent evidence.
+
+Before calling a town's certificates offline, check [Recently Scanned Connecticut Records on FamilySearch](https://data.ct.gov/History/Recently-Scanned-Connecticut-Records-on-FamilySear/ahsh-8cmc) on Connecticut Open Data. Match the town name within Place and verify the municipality. Look under Vital records for town death registers. Check the year against both Date and Title/Volume, since a volume can have years in its title and a blank Date field [S216 @2026-12-12]. For a matching series, follow the Image Group Number link to FamilySearch and browse the images if accessible. Some uploads may still await name indexing [S215 @2026-12-12], [S216 @2026-12-12]. Log coroner and probate files as separate series. The list covers recent State Library uploads, so a miss leaves online coverage unresolved [S215 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: request --> In a death-copy request, the municipal vital records office can receive the decedent's name and event details, relatives' names, and the applicant's contact information, signature and relationship to the decedent. Some requests also include proof of identity and relationship [S217 @2026-12-12]. Clear the [Record requests gate](../SKILL.md#record-requests) for anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
+
+Request the death certificate from the town or city clerk for the municipality of death shown in the index. If the index search misses, use the town of death if you have established it from another source. Keep the certificate search and any resulting copy on a separate row from the index. Look for parents' names on the copy when researching parentage [S213 @2026-12-12].
+
 ### New York and Massachusetts access
 
+**Privacy gate:** <!-- privacy-gate: request --> A New York birth or death request can send the subject’s name and event details, names of parents and the applicant’s identity or kinship proof to the local registrar, a state or city health office, or the Municipal Archives. Clear the [Record requests gate](../SKILL.md#record-requests) for the chosen office and anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
+
+For a New York City birth, use the separate city route, according to the advice in the supplied excerpt [S178† @2026-12-12]. Request a New York City birth certificate from NYC Health for births from 1910 onward and from the Municipal Archives for earlier births. Check eligibility with the office that holds the record [S179 @2026-12-12], [S180 @2026-12-12].
+
+For a New York birth or death outside New York City, check the registrar for the place of occurrence before applying to the state, following the advice reported in the supplied excerpt [S178† @2026-12-12]. Check whether a village registrar or a consolidated county health district serves the event place. If the local registrar can supply the needed copy, use that route and give it its own coverage row [S181 @2026-12-12].
+
 For a New York State birth in the state office’s jurisdiction, check eligibility for an uncertified genealogy copy. The person named must be deceased and the record must have been on file for at least 75 years. A direct-line descendant who documents the relationship can qualify for a waiver of the filing-age requirement and still needs proof of death. Record eligibility and whether the series covers the event as separate findings [S94 @2026-11-22], [S95 @2026-11-22].
+
+For a death in the New York State office’s jurisdiction, check whether the record has been on file for at least 50 years before seeking an uncertified genealogy copy. A direct-line descendant can qualify for a waiver by documenting the relationship. Record eligibility separately from index coverage [S170 @2026-12-12], [S95 @2026-12-12].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering a New York death-index query at Reclaim The Records, clear the [privacy gate](../SKILL.md#privacy-gate) for names or event details about anyone who may be living that would go to the public search service. Use the coverage description while the gate is pending.
 
@@ -134,11 +224,37 @@ If a New York City death copy lacks cause of death, check which part of the reco
 
 For a Massachusetts birth or death from 1930 through 1935, check the Massachusetts Archives’ transferred vital records. Log the archive’s holdings separately from the years available as digital images. If the relevant volume is missing online, check the Archives’ individual scan route [S96 @2026-11-22], [S100 @2026-11-22].
 
+**Privacy gate:** <!-- privacy-gate: request --> A Massachusetts death-copy request may send the decedent’s name and death details and the applicant’s identifying details to the city or town clerk. Clear the [Record requests gate](../SKILL.md#record-requests) for anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
+
+After an online miss for a Massachusetts death certificate [S145 @2026-12-11], identify the city or town where the death occurred. Request the copy from that municipality’s clerk [S146 @2026-12-11]. Give the clerk’s copy its own coverage row.
+
+### Rhode Island births and deaths
+
+**Privacy gate:** <!-- privacy-gate: request --> A Rhode Island certificate request can send the subject’s name and event details, parents’ names and the applicant’s identifying details or proof of eligibility to the Department of Health or the Archives. Clear the [Record requests gate](../SKILL.md#record-requests) for the chosen office and anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
+
+For a Rhode Island birth, count 100 years from the date of birth for public access and check the State Archives’ annual transfer separately [S170 @2026-12-12], [S171 @2026-12-12], [S172 @2026-12-12]. For a birth still closed to the public, check eligibility before using the Rhode Island Department of Health’s birth certificate application [S171 @2026-12-12]. If access is restricted, record that on the birth row and use census and obituary evidence as separate parentage leads [S170 @2026-12-12].
+
+For a Rhode Island death in the transferred years, including 1955, start at the State Archives’ Vital Records page and check the Digital Archive for the event year. Log archive holdings and image availability separately. If the Archives holds the record and a scan is unavailable, use its certified-record request form [S170 @2026-12-12], [S173 @2026-12-12]. Read the mother’s name when the record supplies it.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a Rhode Island birth query to Ancestry, clear the [privacy gate](../SKILL.md#privacy-gate) for the child’s name, birth details and any parents’ names that identify anyone who may be living. Check the listing by non-identifying town and year while the gate is pending.
+
+Search Ancestry’s *Rhode Island, U.S., Birth Registrations 1846–1921* (collection 62824) on its own row [S170 @2026-12-12], [S175 @2026-12-12]. Check the town and year represented in the collection. Open the birth entry and record the mother’s name when given [S174 @2026-12-12].
+
+### New Mexico death certificates
+
+For a Doña Ana County death after the FamilySearch index’s 1945 endpoint [S133 @2026-12-11], check the Albuquerque/Bernalillo County Library Genealogy Center’s death certificates for the event county and year, following the library route reported in Price Genealogy [S132† @2026-12-11], [S134 @2026-12-11]. Give the library copy its own coverage row. Check the microfilm list for a matching roll and keep the Center’s on-site local area network open as a separate access route if the list has no roll for that year [S135 @2026-12-11], [S136 @2026-12-11].
+
 ### Ohio
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering identifying details in the Ohio FamilySearch indexes, clear the [privacy gate](../SKILL.md#privacy-gate) for names, dates or parents’ names of anyone who may be living. Use county and year alone while the gate is pending.
 
 For the Ohio county rows, search FamilySearch's *Ohio, County Births, 1841–2003* and *Ohio, County Death Records, 1840–2001* as applicable. After a name miss, browse the event county and year within the respective collection and check for gaps against the probate court's holdings [S47 @2026-11-20], [S48 @2026-11-20], [S49 @2026-11-20], [S50 @2026-11-20], [S51 @2026-11-20].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending identifying details to either Ohio death index below, clear the [privacy gate](../SKILL.md#privacy-gate) for any names, dates or places that could identify someone who may be living. Treat MyHeritage and the Ohio History Connection as separate destinations. Use the collection descriptions and non-identifying filters while the gate is pending.
+
+Search MyHeritage’s *Ohio Deaths* as an index. Give the 1904–1908 Columbus Board of Health certificates their own city series row. The MyHeritage collection description lists 1913–1944 and 1954–1963 for the main state series [S119 @2026-12-11]. For state deaths in 1964–1970, search the Ohio History Connection index [S120 @2026-12-11].
+
+Copy the certificate number, death date and place from the MyHeritage hit [S118 @2026-12-11]. Use that locator to find the Columbus or 1913–1944 state certificate on Ohio History Connection microfilm. For a 1954–1970 state certificate, match the entry in the archive index and use its record number at the on-site kiosk [S120 @2026-12-11]. Read the certificate for details the index omits and log the index and certificate searches separately.
 
 **Privacy gate:** <!-- privacy-gate: request --> Before sending an Ohio birth request with the registrant's birth details, any living parents' details, and the applicant's information to the Bureau of Vital Statistics or local health department, clear the Record requests gate for anyone who may be living. Keep the application as an unsent draft until the gate is cleared.
 
@@ -152,11 +268,29 @@ For Ohio state deaths from 20 December 1908 through 1953, search FamilySearch's 
 
 Log the Ohio History Connection's holdings separately from the transfer thresholds. Ohio may transfer a record after 125 years for births or 50 years for deaths. Check the archive's county birth holdings and state death holdings before routing a request there. Use the state office's death series from 1971 [S47 @2026-11-20], [S48 @2026-11-20], [S49 @2026-11-20], [S54 @2026-11-20], [S56 @2026-11-20].
 
+### Wood County, Ohio, deaths
+
+For a Wood County death in the 1867–1908 probate series, check the Wood County Probate Court’s Public Records Area [S205 @2026-12-12] and the microfilm at Bowling Green State University’s Center for Archival Collections, reels 158–159 [S206 @2026-12-12]. Log the coverage of each copy separately from the online search.
+
+Read the headings and a few entries in each span of the register. Follow the date, township or surname-letter grouping shown on the pages [S207]. Browse across any breaks in the sequence to catch entries out of order, as reported in the supplied Family Locket excerpt [S204†].
+
+Before logging a page-by-page miss, verify that the inspected pages include the target year, following the coverage check reported in the supplied Family Locket excerpt [S204†]. If the year is absent from the copy, log the gap and keep the target year open in the other copies. Even when the year is present and the search yields no entry, keep nonregistration possible [S49].
+
+**Privacy gate:** <!-- privacy-gate: contact --> Before calling about Wood County register coverage, clear the [privacy gate](../SKILL.md#privacy-gate) for the caller’s identifying details, including any callback number, that Probate Court staff would receive. Describe the search using only the record series, township and year.
+
+If the year is missing online or coverage is unclear, call the Wood County Probate Court to ask which on-site volumes cover the township and year, following the inquiry reported in the supplied Family Locket excerpt [S204† @2026-12-12], [S205 @2026-12-12].
+
 ### Maryland death records
 
 For a Baltimore City death from 1875 through 1972, use the Maryland State Archives’ city death index CE42. Browse the vowel index where applicable and switch to the surname Soundex sequence from 1950. Give Baltimore City and Maryland county registration their own rows, with systematic recording beginning in 1875 and 1898 respectively [S101 @2026-11-22], [S102 @2026-11-22], [S103 @2026-11-22].
 
 For a Maryland death entry, record web index and certificate-image availability separately. Check the Maryland State Archives’ series entry and Reclaim The Records’ *Maryland Motherlode* for an off-site image before marking an index hit as requiring a visit to Annapolis [S96 @2026-11-22], [S102 @2026-11-22], [S104 @2026-11-22].
+
+### Michigan death records
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending Michigan death search details to Ancestry if the query includes names, dates or places identifying anyone who may be living. Use the collection description and non-identifying filters while the gate is pending.
+
+For a Michigan death, search Ancestry’s *Michigan, U.S., Death Records* (collection 60872) [S150 @2026-12-11], [S151 @2026-12-11]. Give the 1867–1897 death registers and the certificate series beginning in 1897 separate rows. Check both for an 1897 death and log index coverage and image availability separately for the event year [S151 @2026-12-11], [S152 @2026-12-11].
 
 ### Rock Island County, Idaho and Harris County indexes
 
@@ -175,6 +309,10 @@ For a Texas marriage, use the Department of State Health Services marriage-index
 **Privacy gate:** <!-- privacy-gate: request --> A Texas marriage-copy request sends the spouses’ names and marriage locator to the issuing county clerk. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending identifying information about anyone who may be living.
 
 Copy the issuing county and any license number, volume or page supplied by the record. If you need a certified copy of the recorded Texas marriage license, request it from the issuing county clerk after clearing the checkpoint where applicable. Keep the county's certified copy separate from the state index result [S115 @2026-12-09].
+
+### Texas state death certificates
+
+For a Texas death cited to the Bureau of Vital Statistics in Austin, keep the state certificate number with the death date, as in the citation reported in The Legal Genealogist [S161† @2026-12-12]. For 1911–1976, use the death year to start browsing the state certificate volumes in FamilySearch’s *Texas, Deaths, 1890–1977*. Match the state certificate number and full death date on the image. Keep the year with the number because the sequence restarts annually [S162 @2026-12-12]. Log any search of the Texas State Library and Archives Commission’s death index separately from the certificate search [S163 @2026-12-12].
 
 ### Other state and town indexes
 
@@ -198,6 +336,10 @@ Read the index's matching rules before logging a failed name search. Oklahoma's 
 
 Oklahoma's OK2Explore death index works this way: it returns only exact matches, accepts an asterisk as a wildcard in any field, treats a blank field as a wildcard, and asks you to narrow any search that matches more than 15 records. Run the name-free search there with sex, death county and its ±1, 2 or 5-year date range [S21 @2026-11-12].
 
+**Privacy gate:** <!-- privacy-gate: request --> An Oklahoma death-record application sends the decedent’s name and death details, the applicant’s contact details and ID, and payment to the Oklahoma State Department of Health. Clear the [Record requests gate](../SKILL.md#record-requests) for anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
+
+After an OK2Explore miss for an early Oklahoma death, request a search of the state files if the certificate could answer the research question. Use the Oklahoma State Department of Health’s mail-in death certificate application and supply the decedent’s full name at death and the date and place of death [S138 @2026-12-11]. Log the public-index result separately from the office’s search and limit any no-record response to what the office searched [S137 @2026-12-11].
+
 For Philadelphia City Archives death records filed by cemetery, follow the Archives' own sequence: index, then register page, then cemetery name, then original return. A known cemetery and burial date can be a shortcut into the original records [S10].
 
 For a New York City birth, marriage or death listed in an index on FamilySearch, Ancestry or elsewhere, copy the certificate number, year and borough. Search the Municipal Archives image site by certificate number, limited to that borough and year, not by name: numbering restarts every year in each borough, and name spellings differ between indexes [S15], [S14]. The year on a certificate is the year it was filed, so if nothing comes up, check the number and borough, then try the following year [S15]. If there is still no image, record `searched – no hit` for the online lookup and order the certificate from the Municipal Archives; orders for records not yet digitized are typically filled within six weeks [S16]. Record `unavailable (not online)` only when the archive confirms the certificate is not digitized. Many indexed certificates are not yet digitized, including most corrected "S" birth certificates, and some images are mis-indexed [S17], [S18], [S15].
@@ -215,6 +357,8 @@ For a Missouri death beyond the last year of archive certificate scans, check Re
 - **A nearby city where the person worked but did not live.** People living just outside a city could register a birth or death with the city's board [S7], [S6].
 - **Where the mother's female relatives lived around the birth.** Look for her mother, sisters and other close female kin. Include neighbouring counties, and cross the state line where the family lived near one [S5].
 
+When a source reports that a mother went away to give birth at a maternity home or other institution [S210], add the municipality that contained the delivery site at the time to the list of candidate places for the civil birth search [S211]. Keep the reported birthplace provisional and record the mother’s usual residence separately [S212].
+
 When a death is missing from the reported home county, test the death place rather than merely changing the name query. Read the burial permit, removal or transfer record for the actual death place, including a hospital or institution in another county or state. A burial permit can supply a death location that conflicts with an obituary's claim that the death occurred at home [S25], [S26].
 
 For a death indexed as filed in Collier County, Florida, read the place-of-death field separately and use it to choose the vital-registration authority. The Collier County Clerk records certificates issued elsewhere, so a Collier filing alone leaves the death place undetermined [S27 @2026-11-18], [S28 @2026-11-18].
@@ -231,6 +375,12 @@ After a birth-record request under an expected given name comes back empty, ask 
 
 ## Treat a delayed certificate as a set of leads
 
+For a Clearfield County birth in 1893–1905, use the Pennsylvania State Archives’ county microfilm inventory to find the birth registers and the separately filmed delayed birth certificates. Give each series its own row. Check both for the birth year because the register volumes also contain delayed entries. For a possible sibling death, add the county death register, 1892–1905, on its own row [S186 @2026-12-12].
+
+For a pre-1906 Pennsylvania birth, use each parent’s reported birthplace to choose the next locality to search, following the approach reported in the supplied excerpt [S184†]. If the county register omits the birthplaces, check a delayed filing. The 1941 act for county filings, as amended in 1943, called for both parents’ birthplaces when known [S187].
+
+If a Pennsylvania county birth record gives the child’s birth order or a total child count, compare it with the documented children of that mother as of the date the field describes. On a delayed filing, read the total and living counts as separate answers [S187]. If the birth order or total exceeds the number accounted for, search county birth and death registers for additional children, following the suggestion reported in the supplied excerpt [S184†]. Treat the difference as a lead and establish any deaths separately.
+
 Search the delayed series for an adult who needed formal proof of birth, following the advice reported in the episode to check even when the birth date is already known [S111†]. For a Utah defense-industry worker during World War II, include delayed filings from 1941 onward [S112].
 
 Read the delayed certificate's evidence section and record each item, its date and its likely holder. It may cite a family Bible, a parent's affidavit or a child's birth certificate [S2], [S9]. One researcher reported a school record as supporting evidence [S2]. If a school is named, trace that school's records for the child's years. For a family Bible, identify the collateral branch that kept it [S9], [S5].
@@ -240,6 +390,8 @@ From the affidavits and signatures, record these points separately, and keep eac
 - an affiant was alive on the date the affidavit was executed
 - an affiant's stated age, counted from the date that age applies to, gives an approximate birth year for that affiant
 - the applicant's signature may show a married surname [S2], [S9]
+
+**Separate same-name candidates.** When two people of similar age have Tennessee delayed birth certificates, compare the stated birth counties and read both sides for affidavits [S208], [S209]. For each father’s attestation, record his name as written, his signature or mark, and any address he gave [S208]. Record that address with the affidavit date. Keep the candidates separate while you check discrepancies in birth county or the father’s identity.
 
 Then ask the custodian whether the application and its exhibits were kept. Researchers have told the presenter that some counties kept only the certificate copy [S2]. The certificate alone does not establish the event; route its weight to evidence/proof judgment.
 

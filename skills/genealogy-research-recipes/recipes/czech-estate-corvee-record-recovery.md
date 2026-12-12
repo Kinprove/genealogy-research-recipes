@@ -11,7 +11,7 @@ handoff: ["austrian-confessional-register-routing","historical-place-name-resolu
 checked: null
 checked_basis: null
 capabilities: {"browse":["record catalogues and original images"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
-router: {"section": "Central and Eastern Europe", "group": "Czech lands", "order": 760}
+router: {"section": "Central and Eastern Europe", "group": "Czech lands", "order": 762}
 ---
 
 # Recover a Czech holding’s corvée obligation
@@ -28,8 +28,14 @@ Search *robotní seznamy* for assessments or worker lists and *robotní rejstř�
 
 Choose the territorial patent by the location of the holding. The Bohemian patent is dated 13 August 1775 and the Moravian patent 7 September 1775. Check the estate’s dated material for when the schedule was applied. Look for earlier labor lists when the holding predates the patent [S1], [S3], [S5], [S6].
 
-Record a patent’s schedule, an estate’s assessment and the work actually performed as three separate observations. In an assessment, copy the category of holding or applicable tax bracket, the unit and period of the duty, and any requirement for draft animals. Check whether the holding kept the former terms or adopted the new schedule. The Moravian text distinguishes, for example, 13 days per year for a qualifying *podruh* from weekly obligations for assessed holdings and additional seasonal work in some cases [S1], [S5].
+Distinguish the date of issue from the changeover prescribed in Article II. The old duties continued until the first Monday of November 1775 in Bohemia and the first Monday of January 1776 in Moravia [S1], [S8].
 
-For the Moravian schedule as reproduced for Šebetov, read October through March as eight hours and April through September as twelve hours per day, with breaks included. Preserve the entry’s actual days or hours separately and keep any commutation or additional seasonal work in its own field [S1], [S5].
+Record a patent’s schedule, an estate’s assessment and the work actually performed as three separate observations. In an assessment, copy the category of holding or applicable tax bracket, the unit and period of the duty, and any requirement for draft animals. Check whether the holding kept the former terms or adopted the new schedule [S1], [S5].
+
+When the new schedule applies, identify the bracket from the prior type of labor and the contribution entered in the tax book for 1773 in Bohemia or 1775 in Moravia [S1], [S7], [S9]. In the eleven-class schedules, a qualifying *podruh* owed thirteen days of hand labor per year. The highest bracket combined three days of draft labor per week with four animals and three days of hand labor per week from St. John the Baptist’s Day to St. Wenceslas’s Day. Record the draft and hand labor separately [S7], [S8], [S9].
+
+Under the Bohemian schedule and the Moravian schedule reproduced for Šebetov, read a standard day as eight hours from October through March including one hour of break time, and twelve hours from April through September including two hours of break time. Preserve the entry’s actual days or hours separately and keep any commutation or additional seasonal work in its own field [S1], [S5], [S9].
+
+For entries dated after the 7 September 1848 law abolishing corvée, check whether the entry records compensation for an earlier duty. Record the date of the former duty separately from the date of the settlement [S1], [S10].
 
 Return the estate and holding identifiers, occupation or tenancy if stated, the document’s date and locator, the basis and unit of the obligation, and any evidence of labor performed, redemption or exemption.

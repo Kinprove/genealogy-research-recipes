@@ -4,13 +4,13 @@ title: "Audit a transcription of a Russian confession list or revision list agai
 summary: "Audit a transcription of a Russian confession list or revision tale against the images, keeping names, kin terms and counts as written."
 kind: "records"
 scope: {"platforms": [], "tasks": ["Audit a researcher's, volunteer's or model's transcription of a Russian Orthodox confession list (исповедная ведомость) or revision tale (ревизская сказка) against the images.", "Audit a spreadsheet of Russian household-list entries", "проверить расшифровку исповедной ведомости или ревизской сказки"]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "RUSSIAN-HOUSEHOLD-LIST-TRANSCRIPTION-AUDIT-01", "text": "**Record what the image says, even against other years.**"}]
 handoff: ["ai-for-documentary-records", "evidence-proof-judgment", "historical-place-name-resolution", "russian-orthodox-confession-list-reading", "russian-revision-list-household-chaining", "russian-village-family-reconstitution"]
 checked: "2026-11-10"
 checked_basis: "opened 2026-11-10"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["publish"], "contact": []}
 router: {"section": "Central and Eastern Europe", "group": "Muscovy, Russian Empire and Soviet Union", "order": 990}
 ---
 
@@ -94,6 +94,8 @@ Start from [reading confession lists, step 4](russian-orthodox-confession-list-r
 
 Look for the other year’s entry when a supposed second given name makes no sense. In the published 1795 revision the editor interpreted «Авдотья не Агафья» as a correction after comparing the 1782 entries [S11]. A later confession list may copy the earlier one and repeat its error [S13]. Keep the two readings and their relationship in the audit log.
 
+**Test a published widow reading.** When a publication reads «вдова» (widow) in a confession list, test «вдовъ» (widower) [S40] as the alternative reported in the community excerpt [S39†]. Compare the marital-status word, the given name and the ending of the last name element on the manuscript image before accepting the printed identification.
+
 ## 6. Read ages and dates as the scribe produced them
 
 Start from [reading confession lists, step 4](russian-orthodox-confession-list-reading.md#4-compare-the-household-across-several-lists) ("Test the ages" and "Treat agreement between years with care"). An audit adds these checks.
@@ -122,6 +124,10 @@ Start from [AI for documentary records](ai-for-documentary-records.md#verificati
 - **Record what the image says, even against other years.** Russian archival guidance does not correct wrong numbers or wrong proper names in the text. It gives the probable correct form in a note, or "Так в документе" when other sources cannot check it. [S28] The National Archives asks transcribers to type words exactly as written, "even misspelled words". [S1] An edition of a 19th-century journal leaves incorrect dates "to stand" and occasionally adds notes to clarify or correct them. [S29] So when a couple's ages fit neither the earlier nor the later list under any reading, record the image value and the inconsistency.
 - **Record the decision on a disputed reading.** Give the alternatives, same-hand comparisons and cross-year evidence to the researcher. Record which reading they adopted, why, and who made the decision. Keep any conflicting original reading visible [S1], [S28].
 - **Make crops a reviewer can check.** A very wide strip is hard to check in a small preview, and a vision model reads it no better. Anthropic's vision documentation says a large image is scaled down to fit a maximum long edge while its aspect ratio is kept, and that this can "make text less legible". [S32] So a strip twenty times wider than it is tall keeps only a twentieth of that limit as its height. Crop close to the item. Include two or three lines of context, the person-number margin and the age column, and look at the crop yourself before you send it to the reviewer.
+
+**Privacy gate:** <!-- privacy-gate: publish --> The cropped entry and question can disclose the subject's surname and details about other people in the entry to the handwriting-help group and anyone who can view its posts. Apply the [privacy gate](../SKILL.md#privacy-gate) before posting.
+
+**Ask for a second reading of a disputed surname.** If the same-scribe comparison leaves a revision-list surname unclear, ask a Russian handwriting-help group for a reading, as reported in the community excerpt [S41†]. Post only the cleared, redacted crop with the disputed word marked [S42]. Record who suggested each reading and test it against the scribe's strokes before adopting it.
 
 ## Output
 

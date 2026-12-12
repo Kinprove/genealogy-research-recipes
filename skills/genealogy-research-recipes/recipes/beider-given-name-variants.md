@@ -250,6 +250,13 @@ posts give them, so check the dictionary article before you rely on one:
    conflicts belong in `russian-empire-jewish-identity-attribution.md`; combining documents
    and DNA into a conclusion belongs in `evidence-proof-judgment.md`.
 
+**Test local rarity.** Compare the number of sources cited in Beider's full dictionary for
+a recurring given name and a locally common name, following Alex Calzareth's advice as
+reported in the transcript excerpt [N4†]. Use the dates and places in Beider's selective
+references to find comparable records from the target community and period [N5]. Give the
+recurrence more weight as a locality or kinship lead only if those records show the name
+was uncommon there.
+
 ## Fact-check status
 
 The examples and ambiguous entries above were checked directly against the two indexes on

@@ -20,6 +20,12 @@ router: {"section": "Nordic countries", "group": "Denmark, Norway, Sweden and Ic
 
 Identify the calendar used in the register before converting the feast date. Copy the heading and use the register’s year headings and nearby dated entries to establish the civil year. Around Advent, check whether a heading starts a liturgical year. Identify whether the entry dates a birth, baptism or burial. Decide whether the date names a fixed feast, a movable feast or a weekday counted from another feast [S1].
 
+## Choose the calendar for a Finnish parish
+
+Use a Swedish feast-day table for a Finnish Lutheran parish while it was under Swedish rule [S8] [S9]. For a Lutheran register from the Grand Duchy after the 1809 separation, use a Finnish almanac for the entry’s year. Finland continued to reckon Easter astronomically after the separation and formally adopted Gregorian Easter reckoning in 1869. Count movable feasts from the Easter date observed in Finland [S9].
+
+Check the parish’s denomination and jurisdiction at the date of the entry. For Old Finland (*Vanha Suomi*), check for Julian dating even in Lutheran records from the period of Russian rule before incorporation into the Grand Duchy in 1812 [S10] [S11]. For an Orthodox parish, check its feast calendar separately and verify whether the register uses Julian dates [S12].
+
 ## Check how Michaelmas was observed
 
 Read Festo S. Michael as the feast of St Michael, or Michaelmas. Use 29 September where the year and register follow the old fixed observance. Swedish almanacs recorded the fixed feast through the eighteenth-century reform of 1772, when its observance moved to a Sunday. For a later entry or one written at the transition, consult the almanac for the relevant year and distinguish the fixed calendar label from the observance [S2] [S3].

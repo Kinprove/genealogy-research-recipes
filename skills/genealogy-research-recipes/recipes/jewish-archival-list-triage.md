@@ -11,7 +11,7 @@ handoff: ["archival-image-coverage-verification", "corpus-seeded-name-search"]
 checked: "2026-11-07"
 checked_basis: "checked 2026-11-07"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Central and Eastern Europe", "group": "Ukraine", "order": 1090}
+router: {"section": "Central and Eastern Europe", "group": "Ukraine", "order": 1106}
 ---
 
 # Recipe: Finding Jewish genealogical lists behind archival catalogue titles
@@ -88,6 +88,14 @@ territory, period and record types. If independent locality evidence makes that
 territory relevant, retain its in-scope cases as geographical candidates for review.
 Do not label the entire fund Jewish, assume all years are relevant, or infer a
 person's ethnicity from the administrative boundary.
+
+Check two routes on Ukrainian Wikisource for candidate cases, following the presenter's
+suggestion from the available excerpt [B12 @2026-12-11]. Browse the Jewish Towns project
+(`Єврейське містечко`) by historical governorate and district [B13 @2026-12-11].
+Also browse the holding archive's Wikisource listing by fond and inventory. For Odesa,
+start at `Архів:ДАОО` [B14 @2026-12-11]. Check the relevant JewishGen index description
+for record type and years, as in the Odesa Birth Index [B15 @2026-12-11]. Keep relevant
+cases with scan links in the review queue even if the name search returns no match.
 
 Search town, uezd and guberniya inventories, including the treasury chamber. Check whether an uezd list includes its principal town before recording a negative. A forum source raises that question for the 1874 Vitebsk guberniya lists of Jewish men [B1]. In another discussion a researcher reports that a file catalogued simply as an undated Gomel uezd revision may contain lists of Jewish men [B2]. Record the title as written and inspect the pages. Also copy the exact registration society from the person’s record. A burgher designation alone establishes neither a separate Jewish society nor residence in the place of registration.
 

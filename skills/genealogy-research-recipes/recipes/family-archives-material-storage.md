@@ -4,13 +4,13 @@ title: "Store family papers, books, photographs and textiles by material"
 summary: "Choose protective enclosures for fragile family originals while preserving the evidence that links loose items to their original homes."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "FAMILY-ARCHIVES-MATERIAL-STORAGE-01", "text": "Record what was kept together before rehousing any item."}]
 handoff: ["family-collection-intake-and-capture", "family-papers-and-bible-register-dating"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4060}
 ---
 
@@ -70,6 +70,8 @@ Sleeve selected prints individually, according to Taylor’s advice. [S46†] Pr
 
 Label the empty enclosure before putting in the original. [S38], [S25] If a print itself needs an identifier, distinguish paper from resin-coated stock, according to the episode’s advice. [S40†] Use a No. 2 pencil or softer on the reverse edge of a paper print. For resin-coated stock, use a waterproof, fade-resistant, nonacidic photo-marking pen with the ACMI AP Seal on the reverse edge. [S25]
 
+Check the back of a cardboard photo mount for identifying writing and flag prints identified only on the mount, according to Neill’s advice. [S51†] Copy the inscription into the local item record and note where it appears. Leave attached mounts in place. If a known print and mount have already separated, put the same item reference on both enclosures. [S52], [S25]
+
 For stable film that can be stored in plastic, use photo-tested pockets that fit the strip or a sleeve sized to the sheet negative, according to the episode’s advice. [S43†], [S44] If prints and their negatives came together, preserve the roll grouping, according to the episode’s advice. [S43†] Put matching locators on the separate print and film enclosures. [S44], [S25]
 
 Store intact glass plate negatives upright, according to the negative-storage segment. [S43†] Give them individual photo-safe paper enclosures in a rigid box with support between plates. Keep the box unstacked on a low, sturdy shelf above the floor, according to Taylor’s advice to avoid high shelves for glass. [S46†], [S25], [S45]
@@ -81,6 +83,10 @@ Turn paper album pages with clean, dry hands. When handling loose prints or nega
 Leave a photograph stuck to glass in place. Avoid heat, prying and other DIY removal methods. [S10], [S14]
 
 Use existing scans for routine viewing and display on the user's own device. Keep the original album boxed to limit handling and light exposure. [S16], [S17]
+
+**Privacy gate:** <!-- privacy-gate: contact --> The conservator may receive the user's contact details and the original portrait, including likenesses and identifying inscriptions of people who may still be living. Answer the privacy gate in `SKILL.md` before contacting the conservator or handing over the original.
+
+For a deteriorating crayon enlargement, ask a paper or photograph conservator to assess it for treatment and safe digital capture. Keep damaged or convex portraits off the flatbed. [S57] Give a convex mount support that fits its shape inside the box. [S57], [S58] Keep the original boxed out of the light and display a print from the digital copy at home, following the method reported in the book-launch excerpt. [S56†], [S57]
 
 For a magnetic album, photograph each safely opened page in full before moving anything, according to the episode’s advice. [S40†] Keep the images on the user's device in page order and use them to preserve the original arrangement. [S42]
 
@@ -109,6 +115,14 @@ When displaying a page from a family book or magazine, make a copy on the user's
 According to the presenter, cushion a folded quilt or garment with suitable tissue when boxing it. [S1†]
 
 Box a folded family textile in a cool, dark storage area. Pad garment sleeves and unavoidable folds of a dress or quilt with unbuffered acid-free tissue. [S9]
+
+**Privacy gate:** <!-- privacy-gate: contact --> A textile conservator may receive the user's contact details and see the original wimpel or images of it, including inscriptions about people who may still be living. Answer the privacy gate in `SKILL.md` before contacting the conservator or sharing the textile or its images.
+
+For a wimpel (Torah binder) with surface dust, ask a textile conservator to assess it before cleaning. For sturdy fabric with sound decoration, have the conservator consider vacuuming through a protective screen with an adjustable HEPA-filter vacuum at its lowest setting, according to the panel excerpt. [S59†], [S60], [S61] Leave flaking paint or loose embroidery unvacuumed pending assessment. [S60], [S61]
+
+Choose flat storage for painted wimpels and for any piece with loose embroidery or decoration that could crack when bent. [S62], [S63] For a sound embroidered wimpel suitable for rolling, use an acid-free tube longer than the textile is wide. Roll with raised embroidery facing out and interleave with unbuffered acid-free tissue. [S62], [S63] Label the outer wrap with the inventory number and suspend the roll in a cabinet, according to the panel excerpt. [S59†] Support the tube at both ends so the decoration bears no weight. [S62], [S63]
+
+Give a christening gown or similar textile a durable identifier when mounting it in a shadow box, according to Neill’s advice. [S53†] Use a sewn or looped label on a sturdy area and keep adhesive labels off the textile. If the fabric is fragile, secure the label to the display mount. Use the same identifier for the garment’s history in the local inventory. [S54], [S55]
 
 Support the crown of an inherited cap or hat in its natural shape before boxing it, according to Levenick’s advice. [S28†] Pad a soft crown lightly with unbuffered acid-free tissue and support a shaped brim without forcing the hat to fit. [S31]
 
