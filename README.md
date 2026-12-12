@@ -1,5 +1,7 @@
 # Genealogy Research Recipes
 
+![Genealogy Research Recipes v4, with a dotted family tree and a DNA double helix for its trunk](assets/banner.png)
+
 This add-on gives Claude, Codex and other AI assistants step-by-step guides for tracing
 your family history. You can also read the guides yourself.
 
@@ -1984,5 +1986,3 @@ a passage: <hola@kinprove.io>.
 
 Release and publishing notes, including the locked `ci-tools` install:
 [MAINTAINERS.md](https://github.com/Kinprove/genealogy-research-recipes/blob/main/MAINTAINERS.md).
-
-![Genealogy Research Recipes v3, with a dotted family tree and a DNA double helix for its trunk](assets/banner.png)
