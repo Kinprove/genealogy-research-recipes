@@ -79,8 +79,9 @@ For a manual comparison with the installed Claude profile, `--profile-settings` 
 profile settings on both calls. Use the same option and models for both versions.
 This mode still supplies the skill text and restricts the available tools.
 Check `delivery_errors` for hook denials or shortened results. A numbered truncation
-notice contributes no lines. A failed read check with such an event is marked
-`ERROR` and still blocks acceptance. Inspect the trace before attributing it to a route.
+notice contributes no lines. If a read, route, tool or regex check fails in a sample
+with such an event, the runner marks it `ERROR`. It still blocks acceptance. Inspect
+the trace to see whether delivery affected the result.
 
 The default reader uses Claude Code’s native `Read`. It continues partial results by
 line number. The runner checks returned lines and records topic reads separately from

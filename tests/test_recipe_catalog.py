@@ -144,6 +144,15 @@ class RecipeCatalogTests(unittest.TestCase):
         with self.assertRaisesRegex(catalog.CatalogError, "missing cross-reference groups.*MyHeritage"):
             catalog.render_topics(items)
 
+    def test_an_adjacent_topic_with_the_same_first_group_still_has_a_heading(self):
+        items = copy.deepcopy(self.items[:2])
+        for (metadata, _), section in zip(items, ("DNA", "Research method")):
+            metadata["router"].update(section=section, group="Evidence")
+        pages = catalog.render_topics(items)
+        self.assertEqual(len(pages), 2)
+        for page in pages.values():
+            self.assertIn("\n## Evidence\n", page)
+
     def test_a_split_router_section_or_group_fails(self):
         m, body = copy.deepcopy(self.items[0])
         m["router"]["order"] = max(item[0]["router"]["order"] for item in self.items) + 1

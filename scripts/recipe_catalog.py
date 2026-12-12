@@ -290,6 +290,7 @@ def render_topics(catalog):
         section = route["section"]
         path = topic_path(section)
         if path not in pages:
+            group = None
             pages[path] = [f"# {section}", "", "Open the selected path from the skill folder."]
         lines = pages[path]
         if group != route["group"]:
