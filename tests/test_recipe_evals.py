@@ -214,6 +214,9 @@ class BehaviouralHarnessTests(unittest.TestCase):
         trace = self.trace(path) + self.trace(path, "PreToolUse:Read hook error: context-mode", True)
         read_evidence(trace, SKILL, delivery_errors=errors)
         self.assertEqual(errors[1:], ["Read hook denied: read1"])
+        self.assertIn("Denied/error read: read1", read_failures(self.trace(path, None, True)))
+        shortened = self.trace(path, "1\tCut, 7747 B. Call a tool")
+        self.assertFalse(successful_reads(shortened, SKILL))
 
     def test_each_cross_reference_gives_a_readable_skill_relative_path(self):
         import re

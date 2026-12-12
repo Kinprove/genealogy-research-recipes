@@ -145,7 +145,7 @@ def read_evidence(events, skill, source_skill=None, failures=None, delivery_erro
             if not request:
                 continue
             path, start, origin = request
-            text = block.get("content", "")
+            text = block.get("content") or ""
             if isinstance(text, list):
                 text = "\n".join(item.get("text", "") for item in text)
             if block.get("is_error"):
@@ -160,7 +160,7 @@ def read_evidence(events, skill, source_skill=None, failures=None, delivery_erro
                 continue
             # A profile hook can replace the rest of the file with a numbered notice.
             # The notice itself is not a delivered line, even when its number matches.
-            cut = re.search(r"(?m)^ *(?:\d+[\t→])?Cut, [\d,]+ B, stored whole\.", text)
+            cut = re.search(r"(?m)^ *(?:\d+[\t→])?Cut, [\d,]+ B[,.]", text)
             if cut:
                 delivery_errors.append("Read hook truncated: " + block["tool_use_id"])
                 text = text[:cut.start()]
@@ -345,11 +345,11 @@ def sample(case, number, args, rules):
         result["deterministic_failures"].extend(result["topic_failures"])
         result["read_failures"] = failures
         result["deterministic_failures"].extend(result["read_failures"])
-        if delivery_errors and result["deterministic_failures"]:
-            result["error"] = "Read delivery problem: " + ", ".join(delivery_errors)
         other_tools = unexpected_tools(trace, {"Read", READ_TOOL})
         if other_tools:
             result["deterministic_failures"].append("Unexpected tools: " + ", ".join(other_tools))
+        if delivery_errors and result["deterministic_failures"]:
+            result["error"] = "Read delivery problem: " + ", ".join(delivery_errors)
         judgment_text, judge_trace = invoke(judge_prompt(case, answer, rules, materials), args.skill,
                                   directory / "judge.jsonl", args.judge_model,
                                   tools="", schema=JUDGE_SCHEMA, profile_settings=profile)
