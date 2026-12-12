@@ -20,6 +20,44 @@ PLUGIN = "genealogy-research-recipes"
 QUALIFIED_SKILL = f"{PLUGIN}:{PLUGIN}"
 
 
+def check_topic_delivery(expected_skill, skill_view):
+    # A release rebuild uses today's checker against the tagged plugin. Older
+    # snapshots contain recipe rows directly and predate the inline budget.
+    text = expected_skill.read_text(encoding="utf-8")
+    catalog = text.partition("<!-- recipe-catalog:start -->")[2].partition("<!-- recipe-catalog:end -->")[0]
+    if (not (expected_skill.parent / "references").exists()
+            and "references/" not in catalog
+            and re.search(r"(?m)^- `recipes/[a-z0-9-]+\.md` — ", catalog)):
+        return
+
+    # CI pins the pre-consolidation runtime. Newer Hermes releases group both in tools.results.
+    if importlib.util.find_spec("tools.results") is None:
+        from tools.budget_config import budget_for_context_window
+        from tools.tool_result_storage import maybe_persist_tool_result
+    else:
+        from tools.results import budget_for_context_window, maybe_persist_tool_result
+
+    budget = budget_for_context_window(1_000_000)
+
+    def inline(relative=None):
+        raw = skill_view(QUALIFIED_SKILL, file_path=relative)
+        delivered = maybe_persist_tool_result(raw, "skill_view", "catalog-test", config=budget)
+        assert raw == delivered, f"Truncated or persisted result for {relative or 'SKILL.md'}"
+        response = json.loads(delivered)
+        assert response.get("success"), relative
+        return response
+
+    main_view = inline()
+    topics = re.findall(r"(?m)^- \[[^]]+\]\((references/[a-z0-9-]+\.md)\)", main_view["content"])
+    assert len(topics) == 10 and sorted(topics) == sorted(main_view["linked_files"]["references"])
+    for topic in topics:
+        page = inline(topic)["content"]
+        assert page == (expected_skill.parent / topic).read_text(encoding="utf-8"), topic
+        target = re.search(r"(?m)^- `(recipes/[a-z0-9-]+\.md)` — ", page)[1]
+        served = json.loads(skill_view(QUALIFIED_SKILL, file_path=target))
+        assert served["content"] == (expected_skill.parent / target).read_text(encoding="utf-8"), target
+
+
 def main():
     with tempfile.TemporaryDirectory(prefix="kinprove-hermes-test-", dir=os.environ.get("TMPDIR")) as directory:
         home = Path(directory).resolve()
@@ -61,32 +99,7 @@ def main():
         assert skill.get("success"), skill
         assert expected_skill.read_text(encoding="utf-8") in skill["content"], "Wrong skill contents"
 
-        # CI pins the pre-consolidation runtime. Newer Hermes releases group both in tools.results.
-        if importlib.util.find_spec("tools.results") is None:
-            from tools.budget_config import budget_for_context_window
-            from tools.tool_result_storage import maybe_persist_tool_result
-        else:
-            from tools.results import budget_for_context_window, maybe_persist_tool_result
-
-        budget = budget_for_context_window(1_000_000)
-
-        def inline(relative=None):
-            raw = skill_view(QUALIFIED_SKILL, file_path=relative)
-            delivered = maybe_persist_tool_result(raw, "skill_view", "catalog-test", config=budget)
-            assert raw == delivered, f"Truncated or persisted result for {relative or 'SKILL.md'}"
-            response = json.loads(delivered)
-            assert response.get("success"), relative
-            return response
-
-        main_view = inline()
-        topics = re.findall(r"(?m)^- \[[^]]+\]\((references/[a-z0-9-]+\.md)\)", main_view["content"])
-        assert len(topics) == 10 and sorted(topics) == sorted(main_view["linked_files"]["references"])
-        for topic in topics:
-            page = inline(topic)["content"]
-            assert page == (expected_skill.parent / topic).read_text(encoding="utf-8"), topic
-            target = re.search(r"(?m)^- `(recipes/[a-z0-9-]+\.md)` — ", page)[1]
-            served = json.loads(skill_view(QUALIFIED_SKILL, file_path=target))
-            assert served["content"] == (expected_skill.parent / target).read_text(encoding="utf-8"), target
+        check_topic_delivery(expected_skill, skill_view)
 
         for relative in (
             "recipes/ai-for-dna-research.md",
@@ -115,6 +128,25 @@ def main():
 
 
 class HermesRuntimeTests(unittest.TestCase):
+    def test_only_inline_release_catalogs_skip_the_topic_budget(self):
+        def read(*args, **kwargs):
+            raise AssertionError("budget checked")
+
+        with tempfile.TemporaryDirectory() as directory:
+            skill = Path(directory) / "SKILL.md"
+            row = "- `recipes/example.md` — Example"
+            for body in (row, "", "- [DNA](references/dna.md)", row + "\n- [DNA](references/dna.md)"):
+                skill.write_text(f"<!-- recipe-catalog:start -->\n{body}\n<!-- recipe-catalog:end -->\n")
+                if body == row:
+                    check_topic_delivery(skill, read)
+                else:
+                    with self.assertRaisesRegex(AssertionError, "budget checked"):
+                        check_topic_delivery(skill, read)
+            skill.write_text(f"<!-- recipe-catalog:start -->\n{row}\n<!-- recipe-catalog:end -->\n")
+            (skill.parent / "references").mkdir()
+            with self.assertRaisesRegex(AssertionError, "budget checked"):
+                check_topic_delivery(skill, read)
+
     def test_native_bundle_access_and_namespace_isolation(self):
         main()
 
