@@ -3,21 +3,22 @@ id: "agent-research-project"
 title: "Running a long genealogy project with an AI agent"
 summary: "Keep a months-long AI-agent genealogy project honest: evidence rules, Markdown notes, status words, corrections and safe tree writes."
 kind: "judgment"
-scope: {"platforms": [], "tasks": ["running a multi-session genealogy investigation with an AI agent", "keeping genealogy research notes in Markdown or Obsidian", "delegating genealogy reading to sub-agents", "carrying a correction through notes and a tree", "research vault", "Obsidian genealogy notes", "the agent says saved or done", "sub-agent genealogy research", "long genealogy project", "keep research across sessions", "correct a claim everywhere", "fill empty surname fields in a tree"]}
+scope: {"platforms": [], "tasks": ["running a multi-session genealogy investigation with an AI agent", "keeping genealogy research notes in Markdown or Obsidian", "delegating genealogy reading to sub-agents", "carrying a correction through notes and a tree", "research vault", "Obsidian genealogy notes", "the agent says saved or done", "sub-agent genealogy research", "long genealogy project", "keep research across sessions", "correct a claim everywhere", "fill empty surname fields in a tree", "Claude Project Knowledge"]}
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "AGENT-RESEARCH-PROJECT-01", "text": "Treat a model-written summary, tag or \"key insight\" as a pointer. Open the source before writing a claim."}]
 handoff: ["evidence-proof-judgment", "research-documentation", "source-citation", "ai-for-documentary-records", "archival-image-coverage-verification", "family-collection-intake-and-capture", "gedcom-research-export"]
 checked: null
 checked_basis: null
-capabilities: {"browse": [], "local_script": [], "extensions": [], "data_transfer": ["publish", "third-party-tool", "upload"], "contact": []}
+capabilities: {"browse": [], "local_script": [], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool", "upload"], "contact": []}
 router: {"section": "Research method", "group": "AI and long projects", "order": 50}
 ---
 
 # Running a long genealogy project with an AI agent
 
 Use this when an agent works on one family across many sessions and keeps notes in Markdown, for
-example in an Obsidian vault. It covers what an agent gets wrong about its own work.
+example in an Obsidian vault, or keeps an identity case in Claude Docs. It covers what an agent gets
+wrong about its own work.
 
 Other recipes own the neighbouring topics: proof arguments in
 [evidence-proof-judgment](evidence-proof-judgment.md), log columns in
@@ -35,6 +36,8 @@ Kinprove observations, according to Kinprove's own private project records [S1�
 - The mistake behind most failures
 - Where to start
 - Give each kind of information one home
+- Run a classic Claude project across research phases
+- Run an identity case in Claude Docs
 - Markdown and Obsidian
 - Words the agent must earn
 - Searches and absence
@@ -42,6 +45,7 @@ Kinprove observations, according to Kinprove's own private project records [S1�
 - Correcting a claim
 - Long sessions and interruptions
 - Delegating to sub-agents
+- Read and audit a Gramps Web tree
 - Writing to a tree
 - Deleting, moving and backing up
 - Review before a note counts
@@ -84,6 +88,14 @@ hypotheses about them in a local file, and save only the rest.
 At the start of a session, reload the instructions, read the note for the question and check the
 live state. At the end, update that note and the search log, save them to the project notes and write
 the next check.
+
+Put standing evidence rules in the root `CLAUDE.md` of a local Claude Code project
+[S27 @2026-12-12], [S28 @2026-12-12].
+
+Give each person under active research a stable project ID. Use it across the working notes and
+plan to connect people to saved transcriptions with their archive locators. Give each statement
+its source and status as a document reading, an attributed oral account or a working hypothesis
+or inference [S27].
 
 Before tracing a “female line” (женская линия), ask which relatives the researcher wants. A request about a grandmother could mean her mother’s direct paternal line or the sequence from her to her mother, maternal grandmother and earlier mothers [S11]. Write the links explicitly. In DNA terminology the second is the matrilineal line; a surname search alone will not trace it [S12].
 
@@ -130,6 +142,85 @@ reused, and a short chat answer needs the same caveat as the note.
 - **Copy names and references exactly** from the owning note or image, never from a brief or file
   name. Put normalised forms in separate fields. Record references as text, not screenshots.
 - **Read a note immediately before changing it.** The owner may have edited it during a long review.
+
+## Run a classic Claude project across research phases
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool, upload --> The project objective, timeline CSV, research log and completed report can disclose living people's names, event details and tentative relationships to Anthropic and anyone with access to the project or its chats [S32 @2026-12-12]. Answer the privacy gate in `SKILL.md` for the setup and for each set of files before sending them. Inspect who can access the project.
+
+After clearing the gate, create a private classic Claude project for one research objective
+[S31 @2026-12-12], [S32 @2026-12-12]. Use the name and description to identify the question for
+the researcher. Put the approved objective under **Set project instructions** so Claude uses it
+in the project's chats [S32 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: export --> Downloading the Airtable timeline copies the selected rows, including visible dates, event details and citations about the subjects and others who may be living, to the user's device [S33 @2026-12-12]. Answer the privacy gate in `SKILL.md` before downloading and keep the CSV outside sync.
+
+Check the filters and visible fields in the Airtable grid for the timeline. After clearing the
+export gate, choose **Download CSV** from that view's menu [S33 @2026-12-12].
+
+After clearing the upload gate above, add the approved timeline CSV to the project's **Files** so
+later project chats can use the same timeline [S31 @2026-12-12], [S19 @2026-12-12].
+
+In a project chat, ask for a short table of known facts from that CSV. Name the columns you want,
+including event details when the report needs them [S31]. Check the table against the CSV and
+keep the source locators with the facts it carries forward.
+
+When a research phase is ready for drafting, clear the upload gate and add the completed phase's
+research log to the project knowledge. Use the log in the drafting chat [S31].
+
+When the report is final, clear the upload gate for the dated report and add it to the same project
+for the next phase of the question [S31]. Keep the log and dated report in their usual homes.
+
+**Privacy gate:** <!-- privacy-gate: link, third-party-tool --> The Google Drive connection can grant Anthropic access to Drive files covered by its permissions. A linked guide or research plan and later revisions can expose living people's details or tentative relationships to Anthropic and the project audience [S34 @2026-12-12]. Edits to the Doc also go to Google and anyone with access to the Doc. Answer the privacy gate in `SKILL.md` before connecting or linking, and clear the scope of any new data before adding it to the Doc.
+
+After clearing the gate, connect Google Drive if needed. In the private project, open **Files**,
+select **+** and then **Drive**, and add the editable Google Doc for the locality guide or research
+plan by selecting it or entering its URL [S31 @2026-12-12], [S34 @2026-12-12]. The Drive option in
+project files is available only in private projects [S34 @2026-12-12].
+
+Make cleared revisions in the linked Google Doc for later project chats [S31 @2026-12-12]. Claude
+syncs linked Google Docs directly from Drive [S34 @2026-12-12].
+
+## Run an identity case in Claude Docs
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool, upload --> The identity question, notes and source images can disclose living people's details and tentative relationships to Anthropic's Claude service and anyone with access to the case Doc. A past-chat query can also disclose those details to Claude and to people with access to that Project conversation. Answer the privacy gate in `SKILL.md` first.
+
+After clearing the gate, ask Claude to create a Claude Doc in the case conversation for one
+identity question [S18 @2026-12-11].
+
+Use the case outline from the available excerpt [S17]. Give the Doc five sections for sources,
+timeline, people, the case for one person or two, and open questions.
+
+Attach one authorized clipping, screenshot or PDF at a time in the case conversation and give
+its title, date and page [S19 @2026-12-11].
+
+Follow the intake routine from the available excerpt [S17]. For each item, add its source entry,
+any timeline row, new people and next checks. Update the identity comparison during intake
+[S20]. Record what the item supports and what it contradicts, including evidence against the
+working match. Leave the identity ruling to the researcher.
+
+After clearing the gate, search from the Project that holds the findings when past-chat search is
+available and enabled. Claude's search of past chats within a Project is limited to that Project
+[S21 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: link, third-party-tool --> A case Doc link or copied findings can expose living people's names, source details and hypotheses to the receiving Claude Project or Doc and anyone with access there. Answer the privacy gate in `SKILL.md` first.
+
+After clearing the gate, test the existing case Doc link in the Project that holds the findings,
+following the handoff from the available excerpt [S17]. If the user confirms that Claude can edit
+the intended Doc there with its current access settings, ask it to append the findings with their
+source locators under a separate heading. Read back that section before marking it saved.
+
+If the link gives no edit access in that Project, open the case Doc from Artifacts where you
+have edit access [S18 @2026-12-11]. Add the sourced handoff under its own heading there, using the
+same privacy gate.
+
+**Privacy gate:** <!-- privacy-gate: publish --> Sharing a copy or screenshots can disclose living people's details and tentative relationships to recipients and anyone else who can open the shared material. Answer the privacy gate in `SKILL.md` first.
+
+Check who can open the Doc in its Share settings. If the account permits and enables
+“Anyone with the link,” signed-in Claude users with the link can view the Doc [S18 @2026-12-11].
+
+After clearing the gate, share a redacted copy or selected screenshots of the findings, following
+the suggestion from the available excerpt [S17]. Keep working notes and the to-do list in the
+private case Doc.
 
 ## Markdown and Obsidian
 
@@ -251,6 +342,40 @@ below, then check findings on the images before using them as evidence.
 Keep a short filing guide beside the project instructions. Record the filename pattern, folder
 labels and tags in use. Consult the guide before filing new material after a break [S15].
 
+Save each metrical-book transcription to a local project file as soon as it is made [S27].
+Include the exact scan locator and mark any unchecked reading as a draft.
+
+After working through a batch of scans, start a fresh Claude Code session from the project folder
+[S27 @2026-12-12], [S29 @2026-12-12]. Resuming or forking carries the earlier conversation history
+[S29 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Register transcriptions and scans can
+disclose living people's names, dates and family relationships to the configured model provider
+[S30 @2026-12-12] and to anyone with access to the session. Answer the privacy gate in `SKILL.md`
+before loading the text or image.
+
+After clearing the gate, have the new session read the saved transcriptions before reopening a
+scan [S27]. Use the saved text to pick up the work. Reopen the image to resolve a disputed reading
+or before relying on the transcription as evidence.
+
+Keep a local AI audit trail for professional research. For each run, record the tool, its exact
+version and when it was used. Save the prompt exactly as sent, and log which outputs the researcher
+kept or discarded and how they verified them [S16].
+
+**Package recurring civil-register tasks as Agent Skills.** Give site navigation and transcription
+of PDFs or images their own skills [S24], [S25]. In each `SKILL.md`, say when to use the procedure
+and point to the source references, blank templates and any scripts it needs [S26]. Apply the
+project's privacy and approval rules to unattended runs too.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A courthouse record or follow-up brief sent to an AI service can reveal living people's details and tentative relationships to the service and anyone with access to the run. Answer the privacy gate in `SKILL.md` before sending either.
+
+For an unattended follow-up from an online courthouse record, clear the gate before sending
+the record or follow-up brief to an AI service. Read the record with the researcher, suggest
+questions it raises and turn one into a written objective and search plan. Run that plan once
+the researcher confirms the objective [S22], [S23]. In the report, show which records you
+compared, where they disagree and what supports each proposed resolution. Keep findings
+provisional until the researcher reviews those comparisons [S22], [S23].
+
 - Keep a running plan and findings file. Save each query with its output and completeness as you go.
   Work reconstructed from a final chat cannot separate a real negative from an incomplete run.
 - After an interruption, reload the governing instructions and check the live state. Memory, task
@@ -324,6 +449,35 @@ Reconcile earlier readings and doubts using
 [archival-image coverage](archival-image-coverage-verification.md#report-coverage-as-pages--targets)
 before replacing an older extraction with this index.
 
+## Read and audit a Gramps Web tree
+
+**Privacy gate:** <!-- privacy-gate: link, third-party-tool --> A Gramps Web connection gives the agent access to the records its account can read. Names, places, dates, notes and relationships about living people can reach the configured model provider and anyone with access to the session, even with a self-hosted tree [S35 @2026-12-12], [S30 @2026-12-12]. Answer the privacy gate in `SKILL.md` before connecting or querying.
+
+For a shared-credential MCP setup, create a dedicated Gramps Web account with the Guest role
+[S35 @2026-12-12], [S37 @2026-12-12]. Guest can read non-private records. Use Member only if
+private records are needed and the gate covers everything the account can see [S37 @2026-12-12].
+Inspect the account's visible records in Gramps Web before connecting. Living people's records are
+visible to Guest until marked private. Check the visibility of their events, notes, media and family
+records separately [S38 @2026-12-12]. If the role exposes data outside the cleared scope, use a tree
+whose visible records are within scope.
+
+Set `GRAMPS_READONLY=true` in `gramps-web-mcp-rs` for agent research. The setting hides write
+tools. The Gramps Web account role still governs API access [S36 @2026-12-12]. After clearing
+the gate, connect the agent through the configured account and confirm the intended tree. Have
+the researcher make approved corrections in desktop Gramps [S35 @2026-12-12].
+
+Give the agent one standing set of rules for place names, personal names, citations and media
+filing. Use those rules for this audit and later work on the tree [S35].
+
+Within the cleared scope, ask the connected agent to audit the approved records for possible
+duplicate places, events without citations, conflicting dates and likely typos [S35]. Report the
+Gramps record IDs checked and any omissions. Call it a whole-tree audit only when the agent read
+the full tree. Keep flagged entries on a worklist for the researcher to review.
+
+Update the local research plan by person ID from that audit. Separate events with citations,
+events still missing citations and events the agent did not inspect. Record how far each person's
+research got and where it paused [S35].
+
 ## Writing to a tree
 
 **Privacy gate:** <!-- privacy-gate: publish --> Writing to an online tree can publish living people's data to other members; answer the privacy gate in `SKILL.md` before writing.
@@ -362,6 +516,18 @@ before replacing an older extraction with this index.
   everyone.
 - Treat a full re-import as destructive replacement. Keep a restorable copy, confirm the file's
   identity first, and never report zero people imported as success.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Profile details, search queries and record images can disclose names, dates, places and tentative relationships about living people to the AI service or the genealogy or archive site receiving them. Answer the privacy gate in `SKILL.md` before sending them. Keep the GEDCOM file local.
+
+**Search for one person's parents per run.** Choose a deceased person with unresolved parentage in
+the local GEDCOM. Clear the gate before sending profile details, queries or images. Use genealogy
+sites for leads and search the relevant online civil registers. Transcribe the relevant entries
+and save approved parent links in the local file with the supporting citations [S24], [S25].
+
+**Review the saved GEDCOM before following another generation.** Reopen the file after each run
+that can change it and check its structure [S25]. Compare the new people and parent–child links
+with the approved changes and follow each citation to the entry that supports the link [S24].
+When a run finds no usable entry, record the scope searched and leave the parentage open.
 
 Before writing any surname into a tree, a bulk fill of empty fields included, sort each value into
 one of four kinds and keep the kind in the batch plan: printed for this person in the source;

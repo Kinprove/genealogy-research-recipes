@@ -53,7 +53,8 @@ class FrenchRoutingTests(unittest.TestCase):
     def test_military_routing_drops_the_wrong_rules(self):
         step = between(self.text, "### Find a man in the registres matricules", "### Before classe 1867")
         self.assertIn("their registers can be in either département's archives", step)
-        self.assertIn("the coverage page lists them for each one [S61 @2026-11-13]", step)
+        self.assertRegex(step, r"lists indexed classes by bureau \[S61 @\d{4}-\d{2}-\d{2}\]")
+        self.assertIn("Open the bureau’s entry and confirm your classe.", step)
         self.assertIn("In the Bas-Rhin they start with the class of 1893 [S50 @2026-11-13].", step)
         self.assertNotIn("whose archives hold their registers", step)
         self.assertNotIn("about 70 départements", step)

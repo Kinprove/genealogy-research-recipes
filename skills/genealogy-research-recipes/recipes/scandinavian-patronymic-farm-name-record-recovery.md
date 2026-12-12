@@ -62,7 +62,21 @@ Create one row for each form you expect or observe. Record the literal form, the
 - **Soldier byname.** Search the regiment and local muster under both civil and soldier names [S8]. John Falk in America was known as Johan Magnus Anderson in Swedish records [S1]. A brother could also adopt a soldier’s byname abroad [S5]. Confirm which man served before using the name to link his family.
 - **Adopted American name.** A surname can name an earlier generation’s town. Walter Slangerup adopted the name of his great-grandfather’s Danish town after emigration. His own birth entry had to be sought under a patronymic [S2].
 
+In a historical Swedish or Norwegian parish entry, treat a farm name beside a given name as a possible residence even when the entry gives no preposition or patronymic [S80], [S81], [S82]. Keep the full wording in the name register and use dated household entries to test both the residence and inherited-surname readings.
+
+For a Norwegian emigrant, list the patronymic alone, the farm name alone and the two together as separate search forms for both departure and U.S. records [S75], [S76], [S77]. Build a separate list for each sibling from that person’s own records [S75], [S76].
+
+Carry the full Norwegian farm name and any documented local dialect forms into the departure and U.S. search lists [S75], [S78]. For U.S. records, add supported shortened forms, English translations and spellings an English-speaking recorder could have written by ear [S75], [S76].
+
+If a Norwegian record uses an occupational term as a surname, add its English translation to the U.S. search list. For *Smed*, add *Smith* as a candidate [S75], [S79].
+
+Split a Swedish *-sson* patronymic at *-son* and read the stem as a genitive [S70], [S71]. In *Eriksson*, *Eriks* points to Erik [S71].
+
 In Swedish household examination books, compare surname forms across generations before using a child's surname stem as a clue to the father's given name [S39], [S40]. A *-son* form that stays the same as the fathers' given names change points to a fixed surname [S40]. When the records support a patronymic, use the stem as a search lead and verify the father in the child's baptism entry.
+
+Treat Norwegian census forms in *-søn* and *-zen*, such as *Olssøn* and *Lauritzen*, as possible “son of” readings [S70], [S72]. In a Histform census export, the *Patronymikon* field is assigned by the ending of the first word in the surname field [S73]. Test the patronymic reading against the household and baptism even when the name appears in that field. Keep an inherited-surname reading open for older Danish and Norwegian *-zon* names as well [S74].
+
+In Norwegian city entries in the 1865 census, treat a *-sen* name as a possible inherited surname [S67], [S68]. Compare it across generations before using the stem to infer the father's given name. Keep a patronymic reading open, especially in rural records [S68].
 
 If the place evidence leads to Finland, choose the search key by region. In rural western Finland, treat a repeated farm name as a residence lead and verify the sequence of occupants before linking them [S52], [S53]. In sixteenth-century eastern Finnish tax lists, carry a possible hereditary surname across changes of farm site and test the link against the dated household entries [S52], [S54].
 
@@ -124,6 +138,10 @@ Tanner warns that a Norwegian line with no source at the house-census or farm le
 A candidate matches only when several of these discriminators agree. Leave any column you could not fill blank, and send the merge-or-separate decision to [evidence/proof judgment](evidence-proof-judgment.md).
 
 ## Read a Norwegian bygdebok by farm, then verify it
+
+When a Norwegian surname contains a place-name element such as *berg* (rocky height), *bekk* (brook), *knaus* (rocky knoll) or *gard* (farm), compare the full form with farm names in the candidate parish [S67], [S69]. Look for a dated census or parish entry that places the household at the farm [S68].
+
+If a Norwegian emigrant uses a farm surname in a U.S. marriage entry, look for the farm in the family’s Norwegian records [S75], [S77]. Verify the emigrant’s own residence in a dated parish or census entry before placing them at that farm [S66].
 
 - A bygdebok, often a *gard og slekt* (farm and family) volume, is a compiled secondary source. It is arranged by gårdsnummer and bruksnummer (farm and holding numbers), and husmannsplasser (cottars' places) are treated in the chapter of the farm they belong to. [S10], [S12] Find the volume for the parish and read it under the farm and its numbers, not by surname.
 - Rygh's *Norske Gaardnavne* covers the matrikkel (land-register) farm names. For a plass, search under its parent farm. The same farm name recurs in different parishes; Rygh lists 13 farms called Nyborg. [S11] Fix the parish before you use a farm name as a key.

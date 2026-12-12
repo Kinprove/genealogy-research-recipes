@@ -79,8 +79,45 @@ citations and certification rubrics are not reproduced. Checked 2026-10-07.
 
 - **S10:** Albion M. Urdank, [Implicit Narratives: Textuality in English Historical Demography](https://escholarship.org/content/qt4nv3j63d/qt4nv3j63d.pdf) (2003). Family reconstruction method and the Hillier–Warner case on page 10 and note 41 read 2026-11-21. Urdank correlates parish records in family reconstitution forms. He places the couple’s first child’s birth in 1795 and cites Avening form 0620 for their 1797 marriage. The underlying parish entries were not independently inspected.
 
+- **S11:** James Tanner, Genealogy’s Star, [Celebrating 40 years of Genealogy](https://genealogysstar.blogspot.com/2022/07/celebrating-40-years-of-genealogy.html) (2022-07-08). Indexed passage on inherited family group records read 2026-12-11. The post page did not open directly. Tanner reports encountering duplicate people, missing citations and inaccurate entries in his inherited research.
+
+- **S12:** FamilySearch, [FamilySearch: Helping You Build a Tree You Can Trust](https://www.familysearch.org/en/blog/tree-you-can-trust/) (2026-10-20). Sections on inaccuracies, duplicate profiles and detail-level sourcing read 2026-12-11. FamilySearch identifies duplicate people, unsourced details and discrepancies with attached sources as issues to review in a compiled tree. The recipe applies those checks to copied family group sheets.
+
+- **S13:** Diana Elder and Nicole Elder Dyer, Family Locket, [RLP 59: Writing As You Research](https://www.youtube.com/watch?v=GcRpkQh2fbk). Indexed title checked and supplied transcript excerpts read 2026-12-12. The video page and full transcript were unavailable. The excerpts describe the research report as an authored source and suggest reviewing whether its writer relied heavily on derivative records or secondhand information. S14 and S15 support the audit procedure independently.
+
+- **S14:** Elizabeth Shown Mills, [QuickLesson 10: Original Records, Image Copies, and Derivatives](https://www.evidenceexplained.com/content/quicklesson-10-original-records-image-copies-and-derivatives) (2012-07-28). Reliability guidance and note 1 on authored works read 2026-12-12. Mills recommends evaluating the quality of the evidence behind each assertion and discusses when derivatives can point to more reliable versions.
+
+- **S15:** Elizabeth Shown Mills, [QuickLesson 8: What Constitutes Proof?](https://www.evidenceexplained.com/content/quicklesson-8-what-constitutes-proof). Sections on source quality, informants and correlation read 2026-12-12. Mills recommends appraising the informant’s knowledge of each assertion and seeking independently created records.
+
+- **S16:** Nicole Elder Dyer and Diana Elder, [RLP 104: Research Reports – Certification Preparation](https://www.youtube.com/watch?v=IC2uE3zl_xw). Supplied transcript excerpt compared with the publisher’s episode transcript on 2026-12-12. The YouTube watch page was unavailable. The excerpt presents the loss of an original as an example of a reason to use an abstract.
+
+- **S17:** Nicole Elder Dyer and Diana Elder, Family Locket, [RLP 104: Research Reports – Certification Preparation (episode transcript)](https://familylocket.com/rlp-104-research-reports-certification-preparation/) (2020-07-06). Quality-of-evidence discussion at 35:10–35:50 read 2026-12-12. Dyer advises explaining why a surviving abstract was used when the original was destroyed and no other version survives.
+
+- **S18:** Laurel T. Baty, [Skillbuilding: Avoiding Common Portfolio Pitfalls](https://bcgcertification.org/skillbuilding-avoiding-common-portfolio-pitfalls), Board for Certification of Genealogists, *OnBoard* 24 (May 2018), 9–10, 15. Quality of Evidence section read 2026-12-12. Baty advises explaining the original’s loss or unavailability in the reference note and says the absence of online images is insufficient justification.
+
+- **S19:** Craig R. Scott, Just Genealogy, [The Genealogical Proof Standard: An Overview - JG0123](https://www.youtube.com/watch?v=TytTVU1dzk0). Indexed title and channel checked and supplied transcript excerpt read 2026-12-12. The watch page and full transcript were unavailable. Scott suggests tracing the original behind agreeing derivative accounts with divergent or missing citations and checking whether they repeat an error.
+
+- **S20:** Rhonda R. McClure, American Ancestors, [Piecing Together the Story: Analyzing Records and Drawing Conclusions, Class 1](https://www.americanancestors.org/sites/default/files/2025-09/Class%201%20Handout%20-%20Piecing%20Together%20the%20Story.pdf#page=6). Guidance on verifying derivative entries and tracing their citations read 2026-12-12. McClure advises following embedded citations through derivative works to the original and comparing the entry for accuracy.
+
+- **S21:** Elizabeth Shown Mills, [Two Rules to Break in Genealogical Research](https://genealogical.com/2021/08/23/two-rules-to-break-in-genealogical-research-by-elizabeth-shown-mills/) (2021-08-23), excerpt from *Evidence Explained*, third revised edition, §§1.20–1.21. The “Three Sources” discussion read 2026-12-12. Mills explains why multiple agreeing accounts can repeat an error from a single source.
+
+- **S22:** George Franklin McNeil, [What IS the McNeil Family History, by George Franklin McNeil – 52 Ancestors #439](https://dna-explained.com/2025/01/20/what-is-the-mcneil-family-history-by-george-franklin-mcneil-52-ancestors-439/), published by Roberta Estes at DNAeXplained (2025-01-20). Community post sections on the Hayes compilation and centennial handout read 2026-12-12. McNeil points to p. 1 for Hayes’s description of post-reunion submissions and describes the tradition on p. 92 as unattributed. Independent inspection of the book pages was unavailable.
+
+- **S23:** Elizabeth Shown Mills, [Skillbuilding: Analyzing and Reviewing Published Sources](https://bcgcertification.org/skillbuilding-analyzing-and-reviewing-published-sources), Board for Certification of Genealogists, *OnBoard* 3 (May 1997), 16. Compiled histories and genealogies guidance read 2026-12-12. Mills checks the preface for the compiler’s methods and checks individual statements for specific source citations. A general list of sources leaves the origins of particular statements unclear.
+
 ## Credits
 
+- George Franklin McNeil (S22) — Community example paraphrased with attribution (adapted)
+- Elizabeth Shown Mills (S23) — Published guidance paraphrased with attribution (adapted)
+- Craig R. Scott (S19) — Teaching advice paraphrased with attribution (adapted)
+- Rhonda R. McClure (S20) — Published method paraphrased with attribution (adapted)
+- Elizabeth Shown Mills (S21) — Published guidance paraphrased with attribution (adapted)
+- Nicole Elder Dyer and Diana Elder (S16 and S17) — Teaching advice paraphrased with attribution (adapted)
+- Laurel T. Baty (S18) — Published guidance paraphrased with attribution (adapted)
+- Diana Elder and Nicole Elder Dyer (S13) — Teaching guidance paraphrased with attribution (adapted)
+- Elizabeth Shown Mills (S14 and S15) — Published methods paraphrased with attribution (adapted)
+- James Tanner (S11) — Personal research account paraphrased with attribution (adapted)
+- FamilySearch (S12) — Published guidance paraphrased with attribution (adapted)
 - Craig R. Scott (S7) — Teaching guidance paraphrased with attribution (adapted)
 - Elizabeth Shown Mills (S8) — Published method paraphrased with attribution (adapted)
 - Donald Lines Jacobus, read by Craig R. Scott (S9) — Teaching example paraphrased with attribution (adapted)

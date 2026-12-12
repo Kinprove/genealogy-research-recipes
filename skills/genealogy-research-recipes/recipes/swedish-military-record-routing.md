@@ -58,13 +58,17 @@ Link out for the shared steps:
 
 Record three things, each with the entry that supports it. If one is uncertain, open a row for each possibility.
 
-- **Branch and recruitment.** The title fixes the branch, and the titles are not interchangeable: *soldat* is infantry, *ryttare* cavalry, and *dragon*, *husar* and *artillerist* name their own regiment types [S8]. *Båtsman* is navy. Between 1682 and 1901 a regiment was either allotted (*indelt*: the soldier was kept by a *rote* of farms, usually with a croft) or enlisted (*värvat*: paid recruits garrisoned in towns or fortresses) [S21]. Decide by residence: a soldier who served while living in a country parish was allotted, and enlisted units were garrisoned in towns and fortresses [S21]. For an allotted man, look up his parish in Riksarkivet's Indelningsverket (Grill) database to get his company, regiment and *rote* [S19], [S21]. Grill was published in the 1850s, so for a regiment divided before then, such as the Närke-Värmland regiment, map the parish to the older unit separately [S21].
+- **Branch and recruitment.** Use the dated title to identify the likely branch. *Dragon*, *husar* and *artillerist* point to their own regiment types [S8]. *Båtsman* is navy. Between 1682 and 1901 a regiment was either allotted (*indelt*: the soldier was kept by a *rote* of farms, usually with a croft) or enlisted (*värvat*: paid recruits garrisoned in towns or fortresses) [S21]. Decide by residence: a soldier who served while living in a country parish was allotted, and enlisted units were garrisoned in towns and fortresses [S21]. For an allotted man, look up his parish in Riksarkivet's Indelningsverket (Grill) database to get his company, regiment and *rote* [S19], [S21]. Grill was published in the 1850s, so for a regiment divided before then, such as the Närke-Värmland regiment, map the parish to the older unit separately [S21].
 - **Rank class.** Private or corporal; NCO (for example *rustmästare*, *furir*, *sergeant*, *fältväbel*); or officer. The series differ by rank class (steps 2 and 6).
 - **Period.**
   - Before 1683: the army rolls of 1620-1723 (step 4).
   - Main general-muster period, 1683-1883: check the regiment's dated rolls (steps 2 and 3).
   - 1884-1901: check for late general musters under the specific regiment and year, then use the regiment's own rolls, including *stamrullor* (steps 2 and 3).
   - Conscripts 1812-1901 (*beväring*) and 1902 onward: enrolment records and cards (step 7).
+
+**Read branch titles in their period.** In early records, use *soldat* as an infantry lead and *ryttare* as a cavalry lead [S86]. A *dragon* originally rode to the fight and fought on foot. Dragoon units took on cavalry duties over time. For a later *dragon* or *husar* title, use the regiment and date to choose the rolls and leave the man's duties open until a record specifies them [S1] [S87].
+
+**Record former service from a parish title.** Read *afskedad gardist*, as reported in Kyläkoski's burial example [S99†], as “discharged guardsman” [S100] [S101] [S102]. Record it as former military status and leave the discharge date, reason and specific guard unit open unless a record gives them.
 
 **Look for the regiment in the Finnish children's book.** If a pre-1809 baptism calls the father an enlisted soldier and leaves the unit unstated, find the family in the parish's *lastenkirja* where one survives. Copy the regiment and the volume and page before searching the musters. Give the stated recruitment type precedence over the household's location. [S52] [S53] [S54]
 
@@ -98,7 +102,21 @@ Record the index, the fields you searched and its coverage in the routing row. A
 
 **Browse surviving musters by regiment and year.** When a name search misses, use *Generalmönsterrullor*, Krigsarkivet finding list 23, to locate the regiment's volumes. Start at the known muster and work backward through the dated rolls. Use the rank to find the right part of the roll, and retain the volume and page for each hit. [S35] [S38] [S39]
 
+**Count soldiers after linking the muster hits.** For a deceased soldier whose regiment is unknown, search ArkivDigital's *Generalmönsterrullor* using only the surname as recorded in the parish entry [S52 @2026-12-12] [S56 @2026-12-12]. Compare the age at each muster with the parish dates. Use regiment, company, soldier number and dated service notes to link entries across musters [S105 @2026-12-12]. Count each linked group as one candidate, keep every roll citation and leave doubtful links open.
+
+**Browse the Meyerfeldt corps under its Swedish heading.** For a lead to Mayerfeldt's sharpshooters, use *Meyerfeldtske friskyttekåren* in *Generalmönsterrullor*, NAD SE/KrA/0023, vol. 1504 (1789–1791). ArkivDigital's 2023 index update lists 1789 and 1791 for the corps. Browse the volume to check years the index list omits. [S72 @2026-12-11] [S75 @2026-12-11] [S76 @2026-12-11] [S77 @2026-12-11]
+
+**Use the later regiment name to find the Haglösa rolls.** For an eighteenth-century Haglösa lead in *Södra skånska kavalleriregementet*, use *Skånska dragonregementet*, the heading used in ArkivDigital's 2023 general muster index update. Browse the relevant years for Haglösa and record the regiment name as written in each roll. [S43 @2026-12-11] [S70 @2026-12-11] [S71 @2026-12-11]
+
 **Date the event and the roll separately.** Read later rolls for an explicit appointment date in the rank you are tracing. In a reported name-card lookup, a skipped 1684 entry dated an officer's appointment to 1678. If an entry says only that he was married, use the muster date as an upper bound and leave the spouse's identity open until a record identifies her. [S38] [S39]
+
+**Check the next muster against the parish marriage.** Compare same-named soldiers' reported ages across companies with the parish birth year. If the next muster lists the closest age match as unmarried after a documented parish marriage, keep that identification open [S52]. Look for a former civil name in the recruitment roll or muster remarks to test a possible name change at recruitment [S105].
+
+**Record captivity within the stated campaign span.** When *undertiden* (“during that time”) links capture and release to the stated campaign span, log each date within that span. Keep the campaign duration separate from time in the field. [S84] Read *ranzionerat sig* as getting free from captivity. Use the surrounding words to establish the means, such as ransom or escape. [S85] A transcribed Pomeranian War remark places capture in 1759 and release in 1760 within five reported campaign years. [S83]
+
+**Carry a *pipare* assignment into the next muster.** Record *pipare* as a military musician's assignment (piper) and use that role when looking for the man in the regiment's later rolls. [S72] [S73]
+
+**Check a farmhand entry against the service dates.** In late eighteenth-century southwest Finland, an allotted soldier could earn extra pay for farm work. If a child's birth entry calls the father a farmhand, compare its date with his recruitment and discharge dates and any length of service stated in a later muster. If the dates overlap, keep both leads open and treat supplementary income as a possible explanation. [S72] [S74]
 
 **Compare the age column with the departure remark.** When the two give different ages for the same entry, log both with their fields and any stated dates. Carry both into the candidate comparison with the preceding or following muster and the parish evidence. In a reported 1782 search, the departure remark and age column in the same roll gave different ages. [S52]
 
@@ -139,11 +157,29 @@ Record the index, the fields you searched and its coverage in the routing row. A
   - Look up inspections (*husesyn*) of officers’ and NCOs’ official farms (*boställen*) by holder in the typed register, then read the inspection at the change of occupant to date the handover [S7], [S9].
 - **After 1885** the *stamrulla* replaced the general muster rolls for officers and NCOs. From 1945 the *tjänstekort* (service record card) replaced it [S20].
 
-**Follow officers and their children across Lewenhaupt entries.** Copy the rank, regiment and entry or departure date where given, and record any approximate birthplace, parentage and dated list of children as separate leads. Look up a child who also served under the child's own name and verify those leads in the relevant rolls and parish books. [S37] [S39] [S40]
+**Find the pension volumes by archive title.** In ArkivDigital's *Arkivsökning*, enter *Arméns pensionskassa*, including the *é* [S1 @2026-12-12] [S88 @2026-12-12] [S89 @2026-12-12]. Browse the fund's register volumes for the officer and follow their references into the *meritband* [S88 @2026-12-12].
+
+**Browse the separate *Meritförteckningar* collection.** Search that title in ArkivDigital's archive search and check for a volume covering the officer's regiment and service year [S1 @2026-12-12] [S90 @2026-12-12]. Krigsarkivet's guide lists the collection under finding list 321 [S91 @2026-12-12].
+
+**Follow officers and their children across Lewenhaupt entries.** Copy the officer's rank, regiment and entry or departure date where given, and record any approximate birthplace and parentage as separate leads. For a dated list of children, copy the stated date and any rank given beside each name. Look up a child who also served under the child's own name, using any stated rank to narrow the search. Verify the leads in the relevant rolls and parish books. [S37] [S39] [S40]
+
+**Search a woman's surname for possible officer relatives.** If the evidence points to an officer family, browse the roll name cards in step 4 under her family surname and its attested variants. In Lewenhaupt, look up a candidate officer or a child who also served. Use any named relatives, approximate birthplace and birth year, and date and regiment of entry to choose rolls and parish books. Keep the relationship open until evidence links the woman to that family. [S38] [S39] [S40] [S37]
 
 **Check a civil record's title against the last dated service evidence.** A reported 1731 court entry still styles one officer as an ensign of a commander's regiment, although a published account dates his discharge to 1722. Compare the unit and commander's tenure with the rolls. Keep conflicting discharge dates by source until the rolls resolve the discrepancy. [S48] [S49] [S50]
 
-**Trace Finnish postings through official residences.** Use the surname index to Kaarlo Wirilander's *Suomen armeijan upseeristo ja aliupseeristo 1718–1810: Virkatalonhaltijain luettelot*. Follow the entries through each rank, regiment, parish and named *boställe*. Copy the start and end dates and any stated transfer or resignation. Use the date and regiment to locate the rolls, and the named property to locate the parish books. Record the appointment to the property and the household's residence separately. If Wirilander has no match, search the regiment's rolls under variants of the given names and keep each hit provisional until the entries link. [S37] [S41] [S42] [S43]
+**Trace Finnish postings through official residences.** Open Doria's scan of Kaarlo Wirilander's *Suomen armeijan upseeristo ja aliupseeristo 1718–1810: Virkatalonhaltijain luettelot* and start with the *Henkilöhakemisto* (person index, printed p. 337). Read the heading of each cited posting for the parish, village and farm of the assigned *boställe*. [S37 @2026-12-11] [S68 @2026-12-11] [S69 @2026-12-11]
+
+**Test an abbreviated Finnish officer entry.** If the household list gives only a title and surname, take the fuller name from the communion book to Wirilander's person index. Compare the household entries' dates and titles with the candidate's dated ranks. Carry the register's surname forms and regiment into the muster search and keep the identification provisional until the records link. [S97] [S98]
+
+Follow the indexed entries from posting to posting. Copy the rank, regiment, start and end dates, and any stated transfer or resignation. Use the date and regiment to locate the rolls, and the named property to locate the parish books. Record the appointment to the property and the household's residence separately. If Wirilander has no match, search the regiment's rolls under variants of the given names and keep each hit provisional until the entries link. [S37] [S41] [S42] [S43]
+
+**Check the father's title across parish entries.** If a baptism omits his title, leave earlier service open and check his other children's baptisms and the communion book for a military designation. [S103] [S104] Compare the parish entries with the candidate's dated service entries. If a later parish title differs from the rank recorded at resignation in Wirilander, retain the recorded rank through that date and keep the later title with its parish entry. [S103] Check the regiment's rolls or merit records before recording a promotion. [S91]
+
+**Check Wirilander's footnotes for wartime captivity.** For a Great Northern War gap in a Finnish officer's or NCO's service, read the posting footnotes for capture or return from captivity (*vankeudesta*, “from captivity”) [S78] [S79]. Record the appointment date separately from any capture or return date. Use the regiment and wartime period to follow the lead into the prisoner records in step 4 [S80].
+
+**Distinguish a posting's end from the end of service.** Wirilander mainly covers officers and NCOs in Finnish allotted regiments whose pay included an assigned holding or revenue. Keep italicized personal rank (*karaktär*) separate from the paid post. When the register gives only a posting's end date, leave the end of service open and follow the regiment's rolls. [S37] [S69]
+
+**Read Wirilander's death footnotes.** Follow the superscript on the posting's end date to its note. If the note says *kuoli* (“died”), record the date as a reported death. Copy the regiment from the section heading and any rank given beside the person's name. Use the date and regiment to check the rolls and parish death records. [S81] [S82]
 
 **Follow a widow's grace-year grant back to the register.** In a Swedish-era Finnish case, use a dated citation from Yrjö Kotivuori's *Ylioppilasmatrikkeli 1640–1852* to identify the grant in the *valtakunnanregistratuura*. Retrieve the cited date and folio. Extract the widow's name and her late husband's name, rank and regiment where given, then use the unit to find his rolls. [S39] [S44]
 
@@ -157,6 +193,8 @@ Record the index, the fields you searched and its coverage in the routing row. A
   - The Winter War corps was the Svenska frivilligkåren, and the Finland Committee (*Finlandskommittén*) ran its enlistment [S27].
   - *Svenska brigaden* was the volunteer unit of the 1918 Finnish Civil War [S28]. Do not file a 1939-1940 volunteer under it.
   - Search the archive creators by their names. *Frivilliga i Finland, Finlandskommittén* covers the 1939–1940 recruitment and *Svenska brigaden i Finland* the 1918 brigade [S3].
+
+**For a deceased Spanish Civil War volunteer, start with the labour movement archive.** If the card or field rolls leave the volunteer's departure unresolved, browse the holdings of Arbetarrörelsens arkiv och bibliotek. Start with *Spanska inbördeskriget 1936–1939* and the correspondence of *Svenska Spanienfrivilligas kamratförening*. Look for dated evidence of plans to leave, travel or service and record each separately [S1 @2026-12-12] [S92 @2026-12-12] [S93 @2026-12-12].
 
 ## 8. Båtsmän: navy series by naval station
 
@@ -177,11 +215,15 @@ Record the index, the fields you searched and its coverage in the routing row. A
 - **Contracts.** Search the National Archival Database (NAD) under the regiment’s archive for enlistment and soldier contracts, including those of Skåne regiments [S1], [S15]. If the inventory lists none, record the regiment, years and series examined.
 - For a recruit thought to have enlisted between 1912 and 1920, seek the conscription or service card. If the regiment is unknown, follow the man through parish books. A residence entry on regimental grounds may identify the regiment and company [S3].
 
+**Check the company series for an allotted soldier's contract.** Treat a Centrala soldatregistret *soldatakt* as a compiled lead [S1 @2026-12-12] [S94 @2026-12-12]. For the *soldatkontrakt*, check the regimental commander's office and the soldier's company in the regiment's NAD inventory. Look under E (*Inkomna handlingar*) where that heading is used [S95 @2026-12-12] [S96 @2026-12-12]. If the contract is unavailable, follow the soldier through the company's general muster rolls (step 3) [S1 @2026-12-12] [S95 @2026-12-12].
+
 **Search Finnish enlisted units under their dated names.** Use the Finnish National Archives' Arkistojen Portti guide to match the name in the parish book to the unit's name at the muster date. For Adlercreutz's regiment before the 1804 name change, include *Uusi jääkärirykmentti* and *Suomalainen värvätty jalkaväkirykmentti*. Try *Adlercreutzka värvade regementet*, the Swedish heading in ArkivDigital's 2023 index announcement. Check the company and year in the roll before assigning the entry. [S52] [S55] [S56]
 
 **Check the garrison's communion books alongside civilian baptisms.** When a pre-1809 Finnish civilian baptism gives a military rank, use the likely posting to identify the military parish and check it for a household entry. At Viapori (Sveaborg), distinguish the fortress parish's 1796–1808 book from the Dowager Queen's Life Regiment's 1798–1808 book, *Viaporin seurakunnan arkisto*, I Aa:2. Record any dated communion entries separately from the civilian baptism. Leave the household's precise residence open when the books establish church affiliation or attendance alone. [S55] [S57] [S58]
 
 **Check newspaper notices for departures from a garrisoned company.** In *Svenska tidningar*, select the newspaper title and search the relevant dates by garrison and the regiment's name at the time. Record each man's stated birthplace, age, departure date and reason where given. The transcribed Lovisa (Loviisa) notice in the 3 April 1776 issue of *Dagligt Allehanda* gives separate dates for deaths, removals at a muster and desertions. Use the event wording to choose the next record. [S45 @2026-11-22] [S47 @2026-11-22]
+
+**Limit a missing name to the notice's coverage.** Kyläkoski's transcription of the Lovisa heading limits the list to departures from one company of the *Öfwerste-Lieutenants Bataillon* over one year. Record the miss for that notice alone and leave departures from other companies or years open. [S45]
 
 **Check commander names against the unit's aliases.** For *Kongl. Skyttiska Regementet* in the Lovisa notice, look up HisKi entry 690 under *Jägerhornska regementet*. Use the successive names and dates there to search the rolls. Compare the date and garrison before accepting a match. [S45 @2026-11-22] [S46 @2026-11-22]
 

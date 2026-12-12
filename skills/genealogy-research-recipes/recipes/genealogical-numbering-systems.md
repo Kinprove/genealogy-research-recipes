@@ -45,9 +45,17 @@ To find the compiled genealogy or periodical article, use [published book catalo
 
 Find the compiler's key or introduction and name the system before decoding a single number. Ahnentafel numbers ancestors upward from one subject; Henry, d'Aboville, Register and NGSQ number descendants downward from a progenitor. [S2] Register and NGSQ look alike on the page but differ in which children receive Arabic numbers (§4, §5). [S2] Record the system and the page of its key in the extraction, and decode by that key rather than by the system's name, because the schemes handle large families differently (§3).
 
+In a kinship-determination project using the Board for Certification of Genealogists’ 2025 descending narrative lineage format, read lowercase Roman numerals as birth-order positions in the child list [S29 p. 33]. When the lineage uses Arabic identification numbers, expect them only for people in the direct line, even in NGSQ style [S29 p. 33]. Follow an Arabic ID from the child list to the matching entry in the next generation [S30 pp. 21, 24]. Where the list adds a plus sign beside the ID, read it as a continuation cue, according to Nicole Dyer’s explanation of the notation [S27†], [S28] and the Board’s published example [S30 pp. 21, 24].
+
+When an ArkivDigital text pedigree (*Antavla*) prints a Hager number and a relationship label, copy them together and start the relationship path at the report's focal person [S17 @2026-12-12]. Read the letters from left to right, using f for *far* (father) and m for *mor* (mother) [S18 @2026-12-12]. According to the ArkivDigital Q&A speakers, FF MM is *farfars mormor*, the paternal grandfather's maternal grandmother [S16† @2026-12-12]. Check the notation before applying this reading to another program's report.
+
 When drafting a descendant genealogy for publication, follow the editor’s or commissioning client’s numbering instructions before assigning person numbers. When the choice is yours, consider Register (§4) or NGSQ (§5), according to the Just Genealogy presenter’s advice [S12†], [S13†].
 
 For a draft aimed at *NGS Quarterly*, use NGSQ numbering as directed in the journal’s writer guidelines [S14 @2026-11-22]. For a draft aimed at *The New England Historical and Genealogical Register*, use Register numbering and consult the Register-style template under the journal’s Writing Guidelines [S15 @2026-11-22].
+
+For adoption, step relationships or immigration, consult the National Genealogical Society’s *Numbering Your Genealogy* before assigning numbers, according to the Just Genealogy presenter's advice on complex and international cases [S1†], [S21]. Use a worked example that matches the relationship or migration pattern [S22], [S23].
+
+Keep editable working identifiers while you are still adding or moving descendants, according to the Just Genealogy presenter's advice [S1†]. Assign the final Register or NGSQ numbers and update the continuation references once the draft's list of descendants has settled, since late additions can disrupt the sequence [S11 p. xvii], [S20].
 
 ## 2. Ahnentafel: parents, child, generation and direct lines
 
@@ -70,6 +78,12 @@ Positions past nine differ by scheme. In Henry's own scheme the tenth child is X
 
 Check the author’s key when “Modified Henry” appears on working papers. The Just Genealogy presenter reports using letters past the ninth child under that name [S1†]. A parenthesized position and a letter can therefore require different readings [S2].
 
+If the key specifies the one-character Modern Henry variant, read 1 through 9 for the first nine children, then A through Z for the tenth through thirty-fifth. In that variant, `12A` is the tenth child of `12` [S19], [S20]. Leave symbols beyond Z unresolved unless the key defines them.
+
+For a working list that needs sorting, assign Henry identifiers with one character per generation, according to the Just Genealogy presenter's advice [S1†]. For descendancy, sort the identifiers as text in the key's character order so each branch stays together [S20]. For a generation view, group by the number of positions first and use the same text order within each group [S20].
+
+For working papers that use Dollarhide numbering, use the key to separate the common ancestor's Ahnentafel number from the Henry-based descendancy part [S24], [S25]. For the full scheme, consult Brian R. Smith's *Dollarhide Numbering for Genealogists*, according to the Just Genealogy presenter's advice [S1†], [S24].
+
 ## 4. Register: follow identification numbers to full entries
 
 In Register format each child in a family's list has a lowercase Roman numeral for birth order. A child who will be treated in full later, usually one with offspring, also has an Arabic identification number before the numeral, and that number heads the child's own entry in the next generation. [S4], [S2]
@@ -80,6 +94,8 @@ In Register format each child in a family's list has a lowercase Roman numeral f
 The Just Genealogy presenter reports the identification number as the pointer to the entry carried forward elsewhere in the publication, and numbering only the people carried forward as the key to the format [S1†].
 
 To count the progenitor and listed descendants, tally the progenitor and every child in the family lists, including children with only a Roman numeral. Use the matching Arabic identification number to count a child listed both under a parent and in a full entry only once. [S4]
+
+For a Register draft, keep each child's brief vital details in the parent's child list [S26]. Where the editor leaves continuation to you, consider giving a child with descendants or enough material for a separate sketch a later entry, according to the Just Genealogy presenter's advice [S1†]. Give an Arabic identification number to each child you continue [S4].
 
 ## 5. NGSQ: decide continuation by the plus sign
 
@@ -96,6 +112,8 @@ Check an extraction against the same numbering, but only for Register or NGSQ nu
 ## 6. Split given names from surname at the generation superscript
 
 In NEHGS-style genealogies the superscript generation number follows the given names and precedes the surname, so Christopher Challender⁶ Child has the surname Child. The parenthetical list traces his ancestors back to generation 1, with a superscript for each. [S5], [S3] Treat the words before the superscript as given names and those after it as the surname, even when the surname has more than one word. Published genealogies differ in where the superscript sits relative to the surname, so confirm the placement on an entry whose names you already know before splitting names across a whole publication. [S5]
+
+Read a parenthetical line of descent from the entry subject's parent back toward the progenitor [S5], [S22]. According to the Just Genealogy presenter, his paternal example starts with the entry subject's father and continues through successive fathers [S1†]. Check which parent each name represents before recording the link. A published chain can also pass through mothers [S5].
 
 Read a superscript against the publication's own generation 1, not against the person you are researching. In Child’s examples a first U.S. generation is numbered 1, and its non-emigrant father may be marked A [S5]. Record the author’s starting generation before comparing the same person across lineages.
 

@@ -55,9 +55,13 @@ The registration district is the key field for a civil search. The district name
 
 Keep searching the civil registers when the 1922 Public Record Office fire is the reason you expect a gap. The General Register Office’s civil records survived the fire. [S30] [S31] Check the survival of Church of Ireland parish registers separately in [section 4](#4-check-where-non-catholic-registers-survive-before-choosing-a-route).
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Answer the privacy gate in `SKILL.md` before sending the searcher’s name or the record subject’s name, date or place to the Irish Genealogy civil search.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Answer the privacy gate in `SKILL.md` before sending the searcher’s name or the record subject’s name, date or place to the Irish Genealogy civil search. For the cross-border searches, include both parents’ names or surnames and the event date or year range and locality sent to Irish Genealogy or the other register search service selected in section 3.
 
 **Filter the civil search.** On IrishGenealogy.ie, select Civil Records and the Event type (Birth, Marriage or Death). In Location, choose the supported civil registration district from the dropdown. If only the county is supported, use the county and leave the district unresolved. [S30 @2026-11-22] [S32 @2026-11-22]
+
+**Follow an Irish marriage place from a Scottish birth entry.** Use the parents’ names and reported marriage date and place to search for the Irish marriage [S48 @2026-12-11]. Start with the county if the entry gives no more specific place [S49 @2026-12-11]. Choose the marriage register by the ceremony’s date and place under [section 3](#3-carry-the-index-locator-to-the-certificate). Keep the marriage place separate from the parents’ residence.
+
+**Test a return to Ireland through later births.** If evidence points to a return after the Scottish birth, start the search for younger siblings in the Irish marriage locality, following the record sequence from the available excerpt [S47]. Use the parents’ surnames where the index supports them. Compare both parents’ names and the residence on each candidate birth entry before linking a sibling [S17]. Apply the coverage rules in [section 3](#3-carry-the-index-locator-to-the-certificate) to each birth’s own year and jurisdiction.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Answer the privacy gate in `SKILL.md` before sending the record subject’s name, event year or place to FamilySearch.
 
@@ -66,6 +70,8 @@ Keep searching the civil registers when the 1922 Public Record Office fire is th
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Answer the privacy gate in `SKILL.md` before sending the record subject’s name, event year or place to MyHeritage.
 
 **MyHeritage birth and death indexes.** Check the event year and jurisdiction first. MyHeritage’s *Ireland Births, 1864–1958* and *Ireland Deaths, 1864–1958* cover all 32 counties from 1864 through 1921 and only the Republic of Ireland from 1922 through 1958. [S27 @2026-11-21] [S28 @2026-11-21] [S29 @2026-11-21] Within those bounds, search the matching MyHeritage index by name, event year and place if IrishGenealogy.ie yields no hit or if a Republic birth falls beyond its public birth range.
+
+**Marriages overseas.** According to MyHeritage’s 2025 announcement and collection description, *Ireland Marriages, 1845–1958* includes some marriages of Irish citizens overseas. [S44† @2026-12-11] [S45 @2026-12-11] When the evidence points to a marriage abroad, search the index by name and marriage year with the place field blank on the first pass. Use the ceremony jurisdiction to identify the original civil register even if the MyHeritage search yields no entry. [S46 @2026-12-11]
 
 Carry the registration district from an index hit to the register search, along with name, year and event type. In Johnson’s 1871 example, Kilrush was the district that led from the Findmypast index to the IrishGenealogy register image [S1]. Transcribe the residence from the entry under its own field.
 
@@ -100,6 +106,8 @@ Where the actual search expands name variants only for the primary party and tre
 ### Read the index fields and reconcile date statements
 
 From the civil birth register image, transcribe the birth date, the exact birthplace and the recorded parents’ names, including the mother’s maiden surname where given. Keep the birthplace and the father’s dwelling place in separate fields. [S35] [S17]
+
+**Transcribe the historical register by event type.** Use the suggested fields from the available excerpt [S50], confirmed by the civil register guides [S17] [S51]. For a birth, also record the father’s occupation where given. For a marriage, record each spouse’s name, residence at marriage and marital status, and associate each father’s name and occupation with the corresponding spouse. For a death, record the age at death, cause of death and informant’s name in separate fields. Mark blank register fields as unrecorded.
 
 Record a nineteenth-century Irish marriage’s "full age" as the reported status of 21 or over, retaining the literal wording. The CSO describes full-age/minor entries in the 1864 registers [S14], and the historical full-age threshold was 21 [S15]. Use it as a reported lower bound, not an exact age or calculated birth year [S20].
 

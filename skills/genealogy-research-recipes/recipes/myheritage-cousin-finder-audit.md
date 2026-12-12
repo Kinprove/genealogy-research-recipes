@@ -10,7 +10,7 @@ guardrails: [{"id": "MYHERITAGE-COUSIN-FINDER-AUDIT-01", "text": "Treat each Cou
 handoff: ["myheritage-profile-hint-extraction", "cousin-relationship-paths", "myheritage-dna-match-investigation", "dna-match-outreach-staging", "gedcom-research-export"]
 checked: "2026-11-22"
 checked_basis: "Checked 2026-11-22"
-capabilities: {"browse": ["MyHeritage family site and documentation"], "local_script": [], "extensions": [], "data_transfer": ["link", "upload"], "contact": ["contact"]}
+capabilities: {"browse": ["MyHeritage family site and documentation"], "local_script": [], "extensions": [], "data_transfer": ["link", "upload", "export"], "contact": ["contact"]}
 router: {"section": "Genealogy websites and tree software", "group": "MyHeritage", "order": 440}
 ---
 
@@ -18,7 +18,13 @@ router: {"section": "Genealogy websites and tree software", "group": "MyHeritage
 
 ## Check the starting profile and matching scope
 
-Open Discoveries → Cousin Finder in the MyHeritage website and identify the tree and starting profile. For another individual, look for Cousin Finder under More actions on that profile. A result requires a Smart Match that connects the starting profile and another tree-linked member through a shared direct ancestor. An omitted relative leaves the relationship open; check whether a suitable tree, linked member, direct-ancestor match or matching setting is missing. [S1 @2026-11-22], [S2 @2026-11-22]
+Use Cousin Finder to look for potential relatives even when the user has no DNA results. [S2 @2026-12-11], [S5 @2026-12-11]
+
+On the MyHeritage website, open Discoveries → Cousin Finder in a desktop or mobile browser and identify the tree and starting profile. For another individual, look for Cousin Finder under More actions on that profile. Run the search even if the tree’s Smart Matches are still pending. Cousin Finder scans eligible matches automatically. A result requires a Smart Match that connects the starting profile and another tree-linked member through a shared direct ancestor. An omitted relative leaves the relationship open. Check whether a suitable tree, linked member, direct-ancestor match or matching setting is missing. [S1 @2026-12-12], [S2 @2026-12-12], [S12 @2026-12-12]
+
+If the user manages the site, start from the target ancestor’s profile for a focused search. When the question also covers neighboring lines, run a separate pass from the user’s linked profile and filter to the side those lines share. [S2 @2026-12-11], [S10 @2026-12-11]
+
+When Cousin Finder misses DNA matches on the target branch, open Shared DNA Matches for the highest-cM matches already documented on that branch. In the kit’s DNA Matches list, also make separate passes with Has Theory of Family Relativity and Has Smart Matches. Use [DNA match investigation](myheritage-dna-match-investigation.md) to check how each candidate connects to the target branch. [S6 @2026-12-11], [S8 @2026-12-11], [S9 @2026-12-11]
 
 **Privacy gate:** <!-- privacy-gate: link --> Tree profiles and relationships of the people included become eligible for MyHeritage matching with other family sites.
 
@@ -36,12 +42,22 @@ Add supported profiles or events to the chosen tree only after clearing the gate
 
 Treat each Cousin Finder relationship as a hypothesis based on the two trees. Under View relationship, identify which nodes the other tree supplied by their dashed borders and tree icons. Open those nodes and check each parent-child link across the proposed path, including a possible closer path. A Smart Match compares profiles. Use the separate DNA Match label to find an available genetic comparison and follow [DNA match investigation](myheritage-dna-match-investigation.md) for what it can support. [S1 @2026-11-22], [S2 @2026-11-22]
 
+When screening a lead for a lineage test, trace the candidate’s descent from the target ancestor in the relationship diagram. For Y-DNA, require an unbroken father-to-son path. For mtDNA, require a mother-to-child link at every step. Either a son or a daughter can be the mtDNA tester at the end of that path. [S2 @2026-12-11], [S10 @2026-12-11], [S11 @2026-12-11]
+
 Open More details on the card and follow the pending or confirmed match count to the relevant match list. Check the underlying evidence with [profile Hint extraction](myheritage-profile-hint-extraction.md). Reject matches only where the evidence supports rejection and the user authorized that change, then use Recalculate and compare the path before and after. [S1 @2026-11-22], [S2 @2026-11-22]
 
 ## Filter the existing leads
 
 Filter to the target family branch and read each card’s shared ancestors and both relationships. Include spouses of cousins when weighing relatives by marriage as possible leads. Clear Show members of your site when the worklist should exclude people already on it. [S1 @2026-11-22], [S2 @2026-11-22]
 
-**Privacy gate:** <!-- privacy-gate: contact --> The sender’s identity, the recipient’s own data and a minimal first question go to the selected recipient through the MyHeritage inbox.
+On the filtered Cousin Finder page, use the browser’s Find command to look for the ancestral surname and the surnames of the ancestor’s daughters’ spouses. Check which common ancestor each matching card names before assigning a surname hit to the target branch. [S2 @2026-12-11], [S6 @2026-12-11], [S7 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: export --> The selected candidates’ displayed names and proposed shared ancestors go from MyHeritage to a spreadsheet on the user’s device. Keep the spreadsheet there under the privacy gate’s retention rule.
+
+When screening a long results list, copy only the relevant candidates’ displayed names and proposed shared ancestors into the local spreadsheet after clearing the gate. Resume candidate review from that shortlist. [S10]
+
+**Privacy gate:** <!-- privacy-gate: contact --> The sender’s identity, the recipient’s own data and a minimal first question go to the selected recipient through the MyHeritage inbox. A photo inquiry includes the deceased ancestor’s name.
 
 Use Contact on a displayed result only for authorized outreach through the route already available in the user’s account. Follow the [Living people rule](../SKILL.md#living-people) and use [outreach staging](dna-match-outreach-staging.md) for the consent, disclosure and log. Keep unverified relationship details out of the first message. [S1 @2026-11-22], [S2 @2026-11-22]
+
+When looking for a photograph of a deceased ancestor, use the audited Cousin Finder paths to select a cousin on the target branch. Include leads without a DNA Match label. After clearing the contact gate, ask whether the cousin has a photograph of the named ancestor. [S2 @2026-12-12], [S13 @2026-12-12]

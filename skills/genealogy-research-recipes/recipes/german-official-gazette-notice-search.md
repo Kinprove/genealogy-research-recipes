@@ -10,7 +10,7 @@ guardrails: [{"id": "GERMAN-OFFICIAL-GAZETTE-NOTICE-SEARCH-01", "text": "Each no
 handoff: []
 checked: null
 checked_basis: null
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Western Europe", "group": "Germany", "order": 1290}
 ---
 
@@ -47,6 +47,12 @@ Choose the class before you search. Do not use the gazette as a general name ind
 - **Émigrés of the 1930s–40s.** Search the *Reichsanzeiger* expatriation lists for each family member from departure onward. A Berlin family’s reported entries appeared in June 1938, years after the reported departure [S3]. The Mannheim issue calendar identifies 22 June 1938 as issue 142 [S8]. Verify names and dates on the notice itself.
 
 ## 2. Search year by year and know what you are reading
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A full-text query sends the historical subject’s name to Mannheim University Library. Clear the gate in `SKILL.md` before submitting a name that may identify a living person.
+
+**Search the Reichsanzeiger full text for Nazi-era expatriation notices**, following the newspaper advice reported in CompGen’s meeting summary [S11† @2026-12-12] [S12 @2026-12-12]. Search by historical name in [Mannheim University Library’s digital edition](https://digi.bib.uni-mannheim.de/reichsanzeiger) [S13 @2026-12-12]. Because OCR can miss names in Fraktur, browse the relevant years in the issue calendar and read the expatriation lists on the page images after a miss [S13 @2026-12-12].
+
+**Düsseldorf government gazette.** If the issue is missing from zeit.punktNRW, browse *Amtsblatt für den Regierungsbezirk Düsseldorf* in the digital collections of the Universitäts- und Landesbibliothek Düsseldorf [S9 @2026-12-11] [S10 @2026-12-11]. Use the catalogued spans 1816–1945 and 1949–2004 to narrow the search, then check the target issue in the collection [S10 @2026-12-11].
 
 - **Work through the gazette one year at a time.** Where a volunteer or a publication offers per-year extracts, ask for every year of the person's working life.
 - **Log the names, spellings and years actually covered.** A Königsberg reply gives extracts for Wegner and Krutein from 1814 to 1868 [S2]. A gap in those extracts cannot establish a negative search of the whole run.

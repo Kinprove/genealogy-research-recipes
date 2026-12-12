@@ -105,7 +105,7 @@ original synthesis, applying the existing evidence/proof recipe to these source 
   the Arolsen Archives for further information", and the archive tree's count of 0 files for the
   unit.
 
-### Sources H22–H26
+### Sources H22–H40
 
 - **H22:** VK community «Клуб генеаголиков», [«Картотеки Центра розыска информации Красного Креста:
   история одной архивной трагедии»](https://vk.ru/@-211758731-kartoteki-centra-rozyska-informacii-krasnogo-kresta-istoriya),
@@ -136,6 +136,81 @@ original synthesis, applying the existing evidence/proof recipe to these source 
   read 2026-11-15 from a captured copy, without its images. Rights: cited reference, not reproduced.
   Used for: the regional Red Cross branch first and then ЦРИ РКК, and no online search of the card
   files.
+- **H27:** Dzen community post, [«Поиск еврейских корней»](https://dzen.ru/a/YPv1BFY98iGBK-sc),
+  published 2021-07-24. Supplied excerpt read 2026-12-11. The original page could not be opened.
+  The author suggests using details from family stories to look up relatives in Yad Vashem’s
+  names database. Rights: cited reference, not reproduced.
+- **H28:** Yad Vashem USA Foundation, [Research](https://yadvashemfoundation.org/research/),
+  read 2026-12-11. Its Central Database of Shoah Victims’ Names section links to the current
+  Yad Vashem Collections name search and describes entries for people who were murdered,
+  people whose fate remains undetermined, and some survivors. The post’s older address
+  redirects to that search page. The search form did not render in the page view.
+- **H29:** Rachel B. Gross, [Family History Today: Give Us Our Name - Jewish Genealogy and American Jewish Religion](https://www.youtube.com/watch?v=LgD6MjAJiSs),
+  Center for Jewish History community talk, published 2023-05-15.
+  Supplied transcript excerpt read 2026-12-11. The video page could not be opened. Gross describes
+  genealogists submitting names and biographical details for preservation and online commemoration.
+  Rights: cited reference, not reproduced.
+- **H30:** Yad Vashem, [Guide to Submitting Online Pages of Testimony](https://wwv.yadvashem.org/yv/en/downloads/pdf/guide_to_submitting.pdf#page=1),
+  read 2026-12-11. The guide covers eligibility, the prior search and duplicate check, signed
+  paper Pages and the Hall of Names, and the kinds of victim, submitter and relatives’ data the
+  forms can collect. Its historical screen labels, mailing instructions and field visibility
+  rules are not used as current instructions.
+- **H31:** Yad Vashem, [Remembrance](https://wwv.yadvashem.org/remembrance.html), read 2026-12-11.
+  The names recovery section links to the online Page of Testimony form and describes the
+  submission’s purpose. The form itself did not load, so its fields, controls and operation
+  were not inspected.
+- **H32:** Serafima Velkovich, [Family History Today: New Life After the Holocaust](https://www.youtube.com/watch?v=i5jXpWevcNM),
+  Center for Jewish History community talk, published 2023-12-12.
+  Supplied transcript excerpt read 2026-12-11. The video page could not be opened.
+  Velkovich describes wartime-focused survivor testimonies that omit a displaced-persons
+  camp stay or mention the stay, a birth and emigration only briefly. Rights held by the
+  respective rights holders.
+- **H33:** United States Holocaust Memorial Museum, [Oral History Interview Guidelines](https://www.ushmm.org/m/pdfs/20121003-oral-history-interview-guide.pdf#page=60),
+  revised 2007. Chapter VII, pp. 43–44, read 2026-12-11. The guidelines give wartime
+  experiences priority in Holocaust-era interviews and discuss coverage of camp stays and
+  emigration at the end of the interview or in a separate postwar interview.
+- **H34:** Arolsen Archives, [Two Kinds of Searches](https://arolsen-archives.org/content/uploads/200215_aa_fundstuecke_web_en_rz.pdf#page=9),
+  edited by Christian Höschler and Isabel Panek, 2019. Preface read 2026-12-11.
+  The preface identifies postwar registration documents, individual identification cards,
+  applications for assistance and emigration lists as sources on displaced persons.
+- **H35:** Ancestry, [Celebrities Discover Their Jaw-Dropping Military Family History | PBS' Finding Your Roots | Ancestry](https://www.youtube.com/watch?v=4C3C2rU6eaU),
+  community video, published 2026-11-11 per the supplied metadata. Supplied transcript excerpt read 2026-12-11.
+  Access was limited to the excerpt after the video page failed to load. The presenter reads a wartime
+  place in the Soviet armed forces and a death field rendered “soldier” together, then describes a
+  death in combat. The cited example supports reading the fields together.
+- **H36:** Yad Vashem, [Leonid Gershtein, name record 1057197](https://collections.yadvashem.org/en/names/1057197).
+  Record Details read 2026-12-11. The English index for a Page of Testimony lists the Soviet armed
+  forces as the wartime place and “Soldier” as the cause of death, with the source status “killed in
+  military service.” Review covers the displayed index fields.
+- **H37:** Serafima Velkovich, [Family History Today: Polish Jews in the USSR During WWII](https://www.youtube.com/watch?v=Z9qMQ5I1a-M),
+  Center for Jewish History community talk, published 2023-03-15 per the supplied metadata.
+  Supplied transcript excerpt read 2026-12-12. The video page could not be opened.
+  Velkovich describes conflicting birthplaces and wartime histories in a survivor’s tracing
+  statement and later interview. The supplied item attributes a repatriation explanation to
+  the presenter. Both underlying records and the explanation remain unverified.
+- **H38:** Arolsen Archives, [Tracing and Information](https://arolsen-archives.org/content/uploads/AA_Buch_EN_low72.pdf#page=48).
+  Section on compensation inquiries read 2026-12-12. It describes ITS correspondence used to
+  check compensation claims, including inquiries sent by representatives and authorities. It
+  supports checking the author and purpose of the particular statement in a T/D file.
+- **H39:** Yad Vashem, [Listing of the record groups in the Yad Vashem Archives](https://wwv.yadvashem.org/yv/pdf-drupal/en/archive/list-of-record-groups.pdf#page=12).
+  O.3 entry read 2026-12-12. The historical guide describes audio and video survivor interviews
+  and lists Yiddish among the collection languages. Review covers the collection description.
+- **H40:** POLIN Museum of the History of Polish Jews, [Maria Pisiuk’s certificate of evacuation to Poland](https://kolekcje.polin.pl/en/maria-pisiuks-certificate-evacuation-poland).
+  Object description read 2026-12-12. It describes a dated postwar certificate that records
+  birthplace and nationality. The certificate concerns a different person.
+- **H41:** Günter Junkers, [Yad Vashem nutzt KI, um die Erinnerung an den Holocaust wiederherzustellen](https://www.compgen.de/2023/08/yad-vashem-nutzt-ki-um-die-erinnerung-an-den-holocaust-wiederherzustellen/), CompGen community post, published 2023-08-25.
+  Article read 2026-12-12. The post relays a press report about a deposited photograph that
+  did not appear alongside a Page of Testimony. The reported staff search motivates checking the
+  Photo Archive separately. The article does not establish a public photo-matching or Hebrew
+  text-analysis feature, or the online coverage of the archive.
+- **H42:** Yad Vashem, [Recursos y colecciones](https://wwv.yadvashem.org/es/collections.html).
+  Collections directory read 2026-12-12. The directory describes and links the Photo Archive and
+  Documents Archive separately from the names database. Both linked search pages returned
+  unrendered shells when opened. Review covers the directory and its links.
+- **H43:** Alina Skibińska, with collaborators, [Guide to the Sources on the Holocaust in Occupied Poland](https://jri-poland.org/wp-content/uploads/2023/06/Sources-on-the-Holocaust-in-Occupied-Poland.pdf#page=147), 2014, pp. 145, 147.
+  Documents Archive and O.3 descriptions read 2026-12-12. The guide places O.3 in the Documents
+  Archive and describes survivor testimony recorded in writing, audio and video. Review covers
+  the record group and formats. It does not establish the online availability of individual items.
 
 ## Verification limits
 
@@ -151,3 +226,9 @@ documents support durable source distinctions, not a current platform manual.
 - Kinprove — original distillation and synthesis; the routing table and the several-Pages rule rest on H11–H17, paraphrased — FSL-1.1-MIT (kinprove-original)
 - VK community «Клуб генеаголиков» article and Dzen channel «Сыщик рода» post cited as H22 and H23 — Copyright of their authors; short paraphrase (adapted)
 - ICRC interview with the head of ЦРИ РКК and the Dzen channel «История одной семьи. Юлия Новожилова» post cited as H25 and H26 — Copyright of their authors; short paraphrase (adapted)
+- Dzen post «Поиск еврейских корней» cited as H27 — Copyright of its author; short paraphrase (adapted)
+- Rachel B. Gross’s Center for Jewish History talk cited as H29 — Copyright of its rights holders; short paraphrase (adapted)
+- Serafima Velkovich’s Center for Jewish History talk cited as H32 — Copyright of its rights holders, short paraphrase (adapted)
+- Ancestry’s *Finding Your Roots* video cited as H35 — Copyright of its rights holders, short paraphrase (adapted)
+- Serafima Velkovich’s Center for Jewish History talk on Polish Jews in the USSR cited as H37 — Copyright of its rights holders, short paraphrase (adapted)
+- Günter Junkers’s CompGen post cited as H41 — Copyright of its rights holders, short paraphrase (adapted)

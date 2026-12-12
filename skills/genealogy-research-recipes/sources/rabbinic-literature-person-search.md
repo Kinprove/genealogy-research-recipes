@@ -129,8 +129,38 @@ identifiers or account details are included.
 
 - **S29. R. Noson Sternhartz of Nemirov, Alim le-Terufah.** [Warsaw 1930 edition, letter 226, printed p. 194 (scan page 212)](https://hebrewbooks.org/pdfpager.aspx?req=43280&st=&pgnum=212). Warsaw 1930 YIVO scan, HebrewBooks 43280, printed page 194 (PDF page 212), letter 226: the printed address line was read 2026-11-19 and checked against the text layer. The heading identifies R. Ephraim of Kremenchug as the addressee.
 
+- **S30. Center for Jewish History, Family History Today: Ask a Genealogy Librarian – Unique Sources at the Center for Jewish History.** [Community webinar](https://www.youtube.com/watch?v=4B6h2j9DBD0), published 2024-03-28. The indexed title and description were checked and the supplied transcript excerpt was read on 2026-12-11 UTC. The video itself could not be opened. The excerpt describes an arrangement that starts with a common ancestor and moves forward through descendant branches.
+
+- **S31. Neil Rosenstein, The Unbroken Chain, volume 2.** [Publisher's table of contents](https://avotaynu.com/books/gifs/UnbrokenChainVolume2TableofContents.pdf), pp. ix–x. Both pages of the contents PDF were read on 2026-12-11 UTC. They list named ancestors, descendant branches and family sections, including chapter five's branch for Solomon Zalman and its family sections. Used for the layout only.
+
+- **S32. Roger Lustig, Family History Today: How German Jews Got their Surnames.** [Center for Jewish History community webinar](https://www.youtube.com/watch?v=cav7NEEhlzA), published 2025-01-09. The indexed title and description were checked and the supplied transcript excerpts were read on 2026-12-12 UTC. The video itself could not be opened. The excerpts discuss a pupil taking the surname of the rabbi whose daughter he marries and a patronymic form used to identify a rabbinic family. They also suggest that sons outside scholarship generally dropped the surname. The other sources support checking alternate names, with no established frequency or link to a son's occupation.
+
+- **S33. Edward Gelles, Some Jewish family names and their origins.** [Essay in the Balliol College Archives](https://archives.balliol.ox.ac.uk/Modern%20Papers/gelles/Some%20Jewish%20family%20names%20and%20their%20origins.pdf#page=3). Pages 3–5 of the PDF were read on 2026-12-12 UTC. Gelles discusses pupils marrying their teachers' daughters, surname transmission to sons-in-law, and examples of different names within a documented or reconstructed male line.
+
+- **S34. Heidi M. Szpek, From Sacred ‘Community’ to Sacred ‘Individual’: Epigraphic Traces of the Haskalah in Jewish Epitaphs from Białystok.** [Religions 17(9), 1060](https://www.mdpi.com/2077-1444/17/9/1060), published 2026-09-11. The discussion of rabbinic epitaphs in section 2 was read on 2026-12-12 UTC. Szpek gives examples in which the wording explicitly distinguishes the deceased's names from his father's, including a translation of a rabbinic epitaph preserved in *Pinkas Białystok*.
+
+- **S35. JewishGen Given Names Database, Legal/Hebrew Names.** [Project methodology](https://www.jewishgen.org/databases/GivenNames/hebnames.htm). The discussion of patronymic double names in section 5.1.2 was read on 2026-12-12 UTC. It describes an apparent double given name formed by a man's given name and his father's, and explains why some such forms and true double given names are indistinguishable without additional evidence.
+
+- **S36. Roger Lustig, Family History Today: Doing Research On and In Prussian Poland.** [Center for Jewish History community webinar](https://www.youtube.com/watch?v=hfyf_4r5euY), published 2026-03-28. The indexed title and description were checked and the supplied question-period excerpt was read on 2026-12-12 UTC. The video itself could not be opened. Lustig suggests looking up towns in a German dictionary of rabbis and describes a searchable PDF without giving its title or host.
+
+- **S37. Carsten Wilke, Biographisches Handbuch der Rabbiner, Part 1, Die Rabbiner der Emanzipationszeit in den deutschen, böhmischen und großpolnischen Ländern 1781–1871.** [Online book text at Academia.edu](https://www.academia.edu/783287/Biographisches_Handbuch_der_Rabbiner_I_Die_Rabbiner_der_Emanzipationszeit_in_den_deutschen_b%C3%B6hmischen_und_gro%C3%9Fpolnischen_L%C3%A4ndern_1781_1871). The contents, place-index legend, West Prussian town entries and selected corresponding biographies were read in the searchable web text on 2026-12-12 UTC. The index lists towns under modern Polish names with historical German forms and uses an asterisk to mark places of office. A search for *Brodnica* and *Strasburg* reached the same index entry and numbered biographies. The PDF download and Part 2 were outside this check.
+
+- **S38. Raquel Levy-Toledano, Family History Today: A Moroccan Jewish Genealogical Journey.** [Center for Jewish History community webinar](https://www.youtube.com/watch?v=iau9iu6UB6o). The indexed title and description were checked and the supplied transcript excerpt was read on 2026-12-12 UTC. The video itself could not be opened. The excerpt suggests checking a rabbi's books for family references or a family tree. It does not establish how often such details appear.
+
+- **S39. Shelomoh ibn Danan, Asher li-Shelomo.** [Hebrew text of the acknowledgments at Or Breslev](https://or-breslev.co.il/library/%D7%90%D7%A9%D7%A8-%D7%9C%D7%A9%D7%9C%D7%9E%D7%94/%D7%96%D7%9B%D7%A8%D7%95%D7%9F-%D7%98%D7%95%D7%91-%D7%91%D7%A8%D7%9B%D7%94-%D7%95%D7%AA%D7%95%D7%93%D7%94/). The author's signed acknowledgments were read in the Hebrew transcription on 2026-12-12 UTC. The signature gives a chain of named paternal ancestors and also claims descent on the maternal side. Used for where to look for a pedigree, with the claimed descent outside the scope of the check.
+
 ## Credits
 
+- Shelomoh ibn Danan, Hebrew text via Or Breslev (S39) — Bibliographic locator and pedigree format (adapted)
+- Raquel Levy-Toledano, Center for Jewish History (S38) — Book-search suggestion paraphrased from the supplied excerpt (adapted)
+- Carsten Wilke (S37) — Place-index instructions paraphrased (adapted)
+- Roger Lustig, Center for Jewish History (S36) — Town-search suggestion paraphrased from the supplied excerpt (adapted)
+- JewishGen Given Names Database (S35) — Naming distinction paraphrased (adapted)
+- Heidi M. Szpek (S34) — Epitaph reading method adapted from the published analysis (adapted)
+- Edward Gelles, Balliol College Archives (S33) — Naming patterns paraphrased (adapted)
+- Roger Lustig, Center for Jewish History (S32) — Naming observations paraphrased from the supplied excerpts (adapted)
+- Neil Rosenstein (S31) — Bibliographic locator and branch structure (adapted)
+- Center for Jewish History (S30) — Description of the descendant arrangement paraphrased (adapted)
 - Noson Sternhartz, YIVO copy via HebrewBooks (S29) — Bibliographic locator and place spelling (adapted)
 - Kinprove (S28) — Original field observations (kinprove-original)
 - Kinprove (S27) — Original field observations (kinprove-original)

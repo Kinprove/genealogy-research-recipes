@@ -23,6 +23,7 @@ Work from the original image. A yearly index or a ten-year table (*table décenn
 ## Contents
 
 - Find civil acts through MyHeritage indexes
+- Find Walloon birth acts through Geneanet
 - Find Belgian register images in AGATHA
 - Check a Paris reconstructed-record branch
 - Anchor every act on its own date
@@ -52,7 +53,17 @@ If the national index misses and the province is known, try the corresponding **
 
 For a Liège or Hainaut birth-index hit, read the image to determine whether the date and place refer to a birth or a baptism. Record each event separately as stated and leave the birth fields open if the entry gives only a baptism [S28 @2026-11-22], [S29 @2026-11-22], [S33 @2026-11-22], [S34 @2026-11-22].
 
+If the national marriage index misses or its date range excludes the year, search the provincial **Civil Registration of Marriages** collection for Antwerp, East Flanders, Hainaut, Liège, Limburg or Namur using the same gated MyHeritage search fields [S61 @2026-12-11], [S62 @2026-12-11], [S67 @2026-12-11]. The published index spans are Antwerp 1800–1910 [S63 @2026-12-11], East Flanders 1796–1961 [S61 @2026-12-11], Hainaut 1781–1998 [S68 @2026-12-11], Liège 1621–1914 in the French collection description [S64 @2026-12-11], Limburg 1798–1922 [S69 @2026-12-11], and Namur 1800–1912 [S65 @2026-12-11]. Check the commune’s registers before ruling out a year. On the image, confirm the marriage date and place, both spouses’ names and any parents named [S61 @2026-12-11], [S62 @2026-12-11].
+
+For a Namur index hit that gives Celles, use the act and its register to distinguish Celles near Dinant from Celles near Tournai before recording the marriage place [S61], [S66].
+
 For Aalst and its villages, also check **Belgium, Aalst Births** or **Belgium, Aalst Deaths** [S36 @2026-11-22], [S37 @2026-11-22], [S38 @2026-11-22], [S39 @2026-11-22]. When the lead names Baardegem, Erembodegem, Gijzegem, Herdersem, Hofstade, Meldert, Moorsel or Nieuwerkerken, retain that locality for the register lookup [S36 @2026-11-22], [S38 @2026-11-22].
+
+## Find Walloon birth acts through Geneanet
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The subject’s name and any birth date and commune entered in the search go to Geneanet.
+
+For a historical birth in Wallonia, clear the gate and search Geneanet collection 1036, GéniWal’s partial civil-registration index [S83 @2026-12-11], [S84 @2026-12-11]. Use the commune and date from a hit to locate the act. If the index misses, check the commune and year in the birth tables and registers [in AGATHA](#find-belgian-register-images-in-agatha).
 
 ## Find Belgian register images in AGATHA
 
@@ -74,11 +85,17 @@ description and coverage, then use an applicable reconstruction-file name/date l
 to locate the reconstructed act. Searching the ordinary register series does not
 search this separately created corpus.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The subject’s name and any event date and place entered for the Paris search go to the selected service, MyHeritage or Filae.
+
+For a Paris birth, marriage or death from 1700 through 1859, clear the gate and search the reconstructed-act index on MyHeritage (**France, Paris Reconstituted Civil Status Records, 1700–1859**) [S56 @2026-12-11], [S57 @2026-12-11] or Filae (**Paris : actes reconstitués de l’état civil (XVIe – 1859)**) [S58 @2026-12-11], [S59 @2026-12-11]. Use the indexed event date and place and any parents named in a birth or marriage hit to identify the matching act [S56 @2026-12-11], [S59 @2026-12-11].
+
 Read and cite that act as a reconstruction. Preserve any stated reconstruction
 date and basis separately from the event date; a named parish register, notarial act
 or family paper remains an uninspected source until retrieved. Record the
 reconstruction ranges actually checked. A miss there does not show that the event
 did not occur or that no other reconstruction survives.
+
+Open the image behind the index hit and page forward for supporting copies [S59], [S60]. From the available excerpt of MyHeritage’s announcement, examples of documents among the scans include baptismal certificates and religious marriage records [S55]. Read each heading and record the actual document type and image locator, distinguishing the reconstructed act from the copy used to reconstruct it. Keep the event recorded on a supporting copy separate from the event being reconstructed [S59], [S60].
 
 ## Anchor every act on its own date
 
@@ -87,11 +104,23 @@ did not occur or that no other reconstruction survives.
 3. In a marriage act, the opening date is the marriage date. The spouses' birth extracts were handed to the officer, who worked out each spouse's age from them. These ages contain errors. Treat the age as derived, and keep any mismatch with the birth act visible instead of correcting it. [S1]
 4. Transcribe a year written in words before normalising it. A clerk’s *quatre-vingt-onze* contributes 91 to the year, so look for the preceding thousands and hundreds in the same date [S2].
 
+When a French marriage act says the marriage was celebrated under the imperial decree of 25 March 1810, record that reference. Title IV set 22 April 1810 for marriages of retired servicemen who had served at least one campaign to women from their communes [S85], [S86]. Keep that scheduled date separate and take the couple’s marriage date from the act’s account of the civil celebration [S86].
+
+In a French birth act, resolve *avant-hier* as two calendar days before the act date [S70], [S72]. Record the opening hour as the registration time and the hour in the birth clause as the birth time. Leave either time open if the act only gives the other [S70], [S71], [S76].
+
+When a French parish marriage entry gives its date as *le mesme jour* (“the same day”), read the preceding entry [S81], [S82]. Follow any chain of same-day entries back to the entry that gives the date. Record the literal phrase, the resolved date and the locator of the entry that supplies it. Leave the date unresolved if that entry cannot be identified.
+
 ## Extract declarants and family details
 
 For an eighteenth-century French parish entry, read nearby entries by the same priest to learn his wording. From the available excerpt, the presenter describes variation by priest in parish entries and by year and place in French birth-act formats [S46]. In a nineteenth-century civil birth act, use recurring wording or preprinted fields when present. Mange describes the gradual adoption of preprinted civil registers in the nineteenth century [S47]. Read each value in the target act and leave blank or illegible fields unresolved.
 
 In a French birth act, copy the child’s name and birthplace and each parent’s name as written, including the mother’s birth surname and either parent’s stated age [S14], [S22]. Identify the declarant from the opening formula and keep that role separate from parentage. The 1803 text of Code civil article 56 allowed a birth attendant such as a midwife to declare in the father’s absence and provided for the person who hosted an out-of-home delivery to declare it [S20].
+
+In a historical French birth act, copy each parent’s stated domicile separately from the child’s birthplace [S78]. Keep the street even if the house number is missing. Carry the domicile and act date forward as a household lead for an address-organized census [S77], [S79]. Use the [French census workflow](french-departmental-record-routing.md#5-read-the-nominative-census-lists-household-by-household) to check the commune and year. Paris first drew up citywide nominative census lists in 1926 [S80].
+
+Record each French birth-act witness’s name and any relationship as stated, including whom it refers to when specified [S70], [S71]. Read the closing lines for the declarant’s and witnesses’ signatures and any stated reason a person did not sign [S70], [S73].
+
+For a French birth act governed by the surname-choice reform effective 1 January 2005, copy the child’s full surname as entered [S52], [S53]. Where article 311-21 permits a choice, including the condition that legal parentage for both parents was established by the birth declaration or for both at the same time later, the child may carry the father’s surname, the mother’s surname or one name from each in either order [S54]. Read the parentage clauses even when the child’s surname differs from the father’s.
 
 In a French death act, record the deceased’s name, stated birth date and place, and any named parents or spouse [S14]. Capture each declarant’s role and any explicit degree of kinship. The 1918 text of Code civil article 78 allowed neighbors and other nonrelatives to declare a death. Leave a declarant’s kinship open if the act gives none [S21].
 
@@ -101,7 +130,11 @@ When coworkers declare a widower’s death, record his stated marital status and
 
 When a French civil marriage register gives names in the margins, scan those headings for candidate acts. From the available excerpt, the presenter illustrates the scan in a Bordeaux register and reads one spouse’s age, occupation and birthplace from the body [S49]. The 1999 French civil-registration instruction describes marginal name headings as a finding aid [S50]. Read the body to confirm both names and record each spouse’s stated age, occupation and birthplace, fields specified by article 76 of the Code civil in the version in force on 24 March 1803 [S51]. If headings are missing or unreadable, read the entries in the target date range before recording a miss.
 
-On a French marriage-act image, record each spouse’s birth date and place. Read the witness clause and attach each stated relationship to the spouse it names. Classify any reported parental death under the parental death rules below [S42], [S45].
+Read the opening of a French civil marriage act for the ceremony venue. If the officer says they went to a spouse’s home to perform the marriage, record that home as the venue [S87], [S88]. If the act cites a medical certificate and says the spouse could not leave home, record that as the act’s stated reason for holding the ceremony there [S87]. Leave the venue open if the act gives only the commune.
+
+On a French marriage-act image, record each spouse’s birth date, birthplace and stated domicile [S70], [S74]. Copy each parent’s name and any stated occupation and domicile [S70], [S45], [S74]. For each witness, record the name and any stated age, occupation and domicile, and attach each stated relationship to the spouse it names [S70], [S42], [S45]. Classify any reported parental death under the parental death rules below [S42], [S45].
+
+Transcribe *sans profession* in the occupation field [S70], [S75]. If an English gloss is needed, use “recorded as having no profession.” Distinguish the entry from a blank field and leave employment status unresolved [S75], [S76].
 
 In a Belgian birth act, record the child’s name and keep the place of birth separate from the place of registration. Copy each parent’s name, residence and any stated birth date. For a death, capture the deceased’s birth and death places and dates, marital status and any named parents or spouse. For a marriage, capture the place and date of marriage, both spouses’ names and birth details, and their parents’ names. Leave fields open where the act is silent [S15], [S19].
 
@@ -160,6 +193,8 @@ For a French birth recorded outside marriage, check the birth margin for a refer
 
 ## Follow French death registers and later transcriptions
 
+If the birth predates local civil registration and the person died after it began, look for the civil death act [S70], [S71]. Use any stated birthplace and birth date to target the earlier baptism register. If the death act gives an age in place of a birth date, use it to estimate a search range [S71].
+
 For a death in Val-de-Marne, start with the death register of the commune where the person died. When only the death date is known, inspect entries from that date and the days immediately following [S14], [S22].
 
 When a child was stillborn or died before the birth was registered, search the death table and register in the commune of delivery around the delivery date [S14]. Where the French decree of 4 July 1806 applies, look for *présenté sans vie* and use the parents’ names to identify candidate entries. If the table gives no hit, scan the register itself. That wording alone leaves live birth unresolved [S23].
@@ -171,11 +206,13 @@ For a French First World War soldier who died away from home, follow the transcr
 For each act, return a table with these fields:
 
 - commune, register type and image locator
-- act date
-- event date (literal, converted or resolved, and the converter used)
+- act date and any stated registration time
+- event date (literal, converted or resolved, and the converter used) and any stated event time
+- French civil marriage ceremony venue and any stated reason for holding it there
 - names, places and family details stated for the act type
 - declarants, in order, with their roles, stated particulars and any stated kinship
-- witnesses and civil officer, where stated, with each witness’s stated relationship
+- witnesses and civil officer, where stated, with each witness’s stated particulars and relationship
+- who signed and any stated reasons for not signing
 - the status limit for each spouse and parent
 - *je dis* corrections (kept value / superseded value)
 - the basis of each parental death statement

@@ -181,6 +181,38 @@ Set place and publication-date limits separately. (S9, H7, H8, H9)
 | 11 | One article suggests a longer story. | Search subsequent months for court proceedings, settlement or verdict; revisit former residences for a death mention. Reuse newly recovered witnesses, addresses and institutions as search clues. (S2, S3) | Record each article's publication date and reported event date separately. Do not turn the first report or filing into the final outcome. |
 | 12 | Keywords still fail despite an available likely issue. | Switch retrieval mode: browse its pages directly. For an obituary, marriage or birth item, also search the matching index. Newspapers.com's 2023–24 posts put these indexes in the Categories drop-down under the Keyword box. For an obituary or marriage, the Newspapers.com index on Ancestry is a second route. Follow any candidate to the image. (S5, S6, H13, H14) | The index is another access path, not independent corroboration. A category search reaches only items placed in that index, so a miss there needs the same search without the category. Check the full notice and its boundaries; inspect missing or inaccessible pages separately. |
 
+Use machine-extracted names and relationships in Ancestry's Newspapers.com Marriage Index
+as leads [S121 @2026-12-12], [S10 @2026-12-12]. Read the linked notice on Newspapers.com and
+record the words that tie each person to the couple. Keep relationships found only in the
+index provisional.
+
+When a different name leads to a likely page, read the image for the missing name. OCR can
+recognize one name and miss another on the same scan [S1], [S118].
+
+Before closing an article's page, scan the other items for people covered by open research
+questions in that locality and period [S1], [S119].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The public event keyword, any deceased public figure's name it includes, and the publication place and dates go to Newspapers.com.\
+To find local Jewish voices in the historical U.S. South, search general-interest newspapers
+serving the locality by the name of an international story concerning Jews, following the
+approach from the available excerpt [S122]. For the Dreyfus affair, start with `Dreyfus` in
+September 1898 issues from Athens, Georgia [S123]. Read for interviews with local Jewish
+residents and record each named speaker as the paper identifies them. Set aside dispatches
+that only report events overseas.
+
+To reach an issue from its publication locality, open Browse and choose the country,
+state or province, and city where offered. Select a newspaper title, then choose the
+year, month and issue date [S104 @2026-12-11], [S114 @2026-12-11]. Use the viewer's
+zoom to inspect small print [S114 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The subject’s name and any identifying terms in the county search go to Newspapers.com.\
+Run a name search across the state with the newspaper filter open when you know the
+county but are unsure which papers served it [S6].
+
+Select the target county if it appears in the results' publication-location options
+[S114 @2026-12-11], [S115 @2026-12-11]. Use titles in the filtered hits as leads
+for the holding and issue check above.
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The research subject’s name and any identifying details in the repeated query go to Newspapers.com.\
 If a person drops out of the historical record and hometown-area papers yield nothing,
 rerun the same name search beyond the last known home state. When the destination is unknown,
@@ -242,6 +274,11 @@ When a family moved to a place where no relative, former neighbor or associate c
 
 When the local issue is lost, undigitized or silent, search the name across titles without a place filter. Editors exchanged items and wire services carried them to distant and overseas papers [S15], [S17], [S19], [S21], [S22]. A Louisiana notice asked Texas papers to copy it [S47]: use Texas as a place to search, then verify which title actually printed it. The request alone leaves residence and travel unresolved. For each copy, record title, date, length, differences and any credited original. Group derivative versions under the originating report, including any borrowed claim about where the person came from [S14], [S16], [S18], [S20], [S23].
 
+When a name search misses an obituary and the death date is known, read the obituary and
+death-notice columns in the likely paper from the date of death through the next two weeks
+[S1], [S120]. Use that as the first browse window and extend it when the event chain points
+to later coverage.
+
 For a death, set the issue window from the event chain rather than stopping at the first obituary.
 A short death notice can precede a full obituary printed months later, after a winter burial or
 once news of a death abroad or at sea arrived. Memorial or anniversary notices can appear a year or
@@ -284,6 +321,14 @@ above. Sources:
 [unnamed child](https://www.youtube.com/watch?v=v_tpU77sOn4),
 [licence lists](https://www.youtube.com/watch?v=NMjImd0Oy7U)
 ([also](https://www.youtube.com/watch?v=ezp_SFmMdYM)). A surname hit is not an identity match.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Both deceased spouses’ names, the divorce keyword and any place or date filters go to Newspapers.com.\
+If a historical divorce case search comes up empty and both spouses are deceased, search
+Newspapers.com for both names with `divorce`, using the query from the available excerpt [S116].
+Read even a short court report for a stated filing date and any place it ties to either
+spouse [S117]. Use the date to narrow the case search and a reported former locality
+as a lead to that spouse’s earlier records. Keep the outcome open until you find the
+court’s disposition.
 
 Read a wedding report to its end. Some local papers printed the guests or the presents with each giver's name [S77], [S78]. Known relatives among the givers corroborate that the bride or groom is the person you are researching, and a giver you cannot place is a lead to kin or associates: relatives can appear there with no relationship stated [S77], [S78]. A list printed as partial leaves givers out, so a missing name shows nothing [S78].
 

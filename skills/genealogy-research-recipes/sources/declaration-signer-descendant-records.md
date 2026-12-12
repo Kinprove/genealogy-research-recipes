@@ -10,8 +10,20 @@
 
 - **S5:** [St. Louis County Library, PastPorts, October 2026, p. 8](https://www.slcl.org/sites/default/files/pdf-archives-pastports/pastports-102026.pdf#page=8). Read 2026-12-08. The library describes the Ancestry index as based on the Pyne series, with coverage of up to five generations from the signers. Access to the individual collection search or results was not verified.
 
+- **S6:** [James Tanner, Descendants of the Signers of the Declaration of Independence on Findmypast.com](https://www.thefhguide.com/blog/descendants-of-the-signers-of-the-declaration-of-independence-on-findmypast-com/). Published 2022-07-04. Community blog post read 2026-12-11. Tanner points readers to Findmypast and quotes its description of the descendant lineages and Leach image source. The approximate record count in the post dates to the launch.
+
+- **S7:** [Findmypast, Descendants of the Signers of the Declaration of Independence](https://search.findmypast.com/search-world-records/descendants-of-the-signers-of-the-declaration-of-independence). Public collection page read 2026-12-11. The provider identifies the image source, shows a name search form and describes the layout by generation and the handwritten revisions. Search results and signed-in image access were not tested.
+
+- **S8:** [Damien Cregeau, Portraits of Patriots: John Trumbull and Fellow Patriots From Connecticut In The American Revolution](https://www.americanancestors.org/events/portraits-patriots-colonel-john-trumbull-and-five-fellow-patriots-connecticut-american). Community webinar, 2026-10-30. Available transcript excerpts about the scene and figures read 2026-12-12. The American Ancestors event page identifies the lecture and presenter. The watch page for YouTube video `4r62w2y3a40` could not be opened.
+
+- **S9:** [Architect of the Capitol, Declaration of Independence](https://www.aoc.gov/explore-capitol-campus/art/declaration-independence). Catalogue entry for the Capitol Rotunda painting read 2026-12-12. Describes the draft presentation, the signer and non-signer counts, and Trumbull’s exclusions when he lacked a reliable likeness.
+
+- **S10:** [National Archives, Declaration of Independence: A Transcription](https://www.archives.gov/founding-docs/declaration-transcript). Transcription of the Stone engraving read 2026-12-12. Lists the signers by state.
+
 ## Credits
 
 - Kinprove original procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and institutional sources cited above — Third-party material paraphrased with attribution (adapted)
 - St. Louis County Library, S5 — Catalogue description paraphrased with attribution (adapted)
+- James Tanner and Findmypast, S6 and S7 — Collection guidance and description paraphrased with attribution (adapted)
+- Damien Cregeau, Architect of the Capitol and National Archives, S8–S10 — Webinar and catalogue descriptions paraphrased with attribution and transcription cited (adapted)

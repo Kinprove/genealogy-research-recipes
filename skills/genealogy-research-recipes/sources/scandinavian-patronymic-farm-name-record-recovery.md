@@ -118,6 +118,38 @@ No individual identity or kinship conclusion from the examples is adopted.
 
 - **S66:** National Library of Norway, National Archives of Norway and DIS-Norge, [Looking for your Norwegian ancestors?](https://www.arkivverket.no/en/find-your-ancestors/tracing-your-ancestry/_/attachment/download/3d860b2a-8c36-4678-aee0-467b91fbae08%3Aecadbc4a8749cb0b60d62fa8431944cea49fb50a/A%20handbook%20of%20Norwegian-American%20ancestry.pdf#page=1). Read the sections on Norwegian names, parish registers and censuses on 2026-12-08 UTC. The handbook describes farm names as residence clues, the homestead details parish registers can give, and census addresses and household members. Used for interpreting historical fields.
 
+- **S67:** Melanie, MyHeritage Blog, [Being Norwegian: Traditions and Genealogy](https://blog.myheritage.com/2025/08/being-norwegian-traditions-and-genealogy/), published 2025-08-04. Read the surname section on 2026-12-11 UTC. Community source describing hereditary surname use in the 1860s and geographical name elements. The procedure scopes the timing to urban evidence in the 1865 census (S68) and uses the elements as place-name leads (S69).
+
+- **S68:** Norwegian Ministry of Justice, [NOU 2001: 1, Lov om personnavn](https://www.regjeringen.no/no/dokumenter/nou-2001-1/id376445/?ch=3). Read sections 4.1.1.1.2–4.1.1.1.5 on 2026-12-11 UTC. The report describes hereditary *-sen* names in studies of the 1865 census for several cities, different naming patterns in rural areas, and farm names as addresses in formal records as well as a source of inherited surnames.
+
+- **S69:** Norsk stadnamnleksikon, [Grunnord](https://www.norskstadnamnleksikon.no/grunnord.aspx). Read the entries for *berg*, *bekk*, *knaus* and *gard* on 2026-12-11 UTC. The table draws on the place-name lexicon and the introduction to Rygh’s *Norske Gaardnavne*. Used for the meanings and farm-name use of these elements. Rygh describes *knaus* as rare in farm names.
+
+- **S70:** Jim Brewster, FamilyTreeDNA Blog, [The Evolution of Names: From Patronymics to Surnames](https://blog.familytreedna.com/evolution-patronymics-to-surnames/), published 2024-05-02. Read the section on Scandinavian patronyms on 2026-12-11 UTC. Community source for the suffixes to check. S71 gives the Swedish word division, S72–S73 document the Norwegian census forms and field assignment, and S74 treats *-zon* as a surname form of patronymic origin. The article’s *-fen*, *-ler*, *-zoon* and *dӧtter* were not independently verified as Scandinavian patronymic endings in the records covered here.
+
+- **S71:** Statens offentliga utredningar, [SOU 1979:25, Nya namnregler](https://lagen.nu/sou/1979:25) (lagen.nu text). Read section 2.1.1 on historical Swedish name formation on 2026-12-11 UTC. The report describes adding *-son* or *-dotter* to the genitive and gives *Eriksson* as an example formed from Erik.
+
+- **S72:** Histform, UiT HistLab, [Felles registreringsinstrukser for folketellingene 1865–1910](https://histlab.uit.no/histform/felles.html). Read rule 15 on personal names on 2026-12-11 UTC. The Norwegian census transcription standard preserves *-søn* and *-zen* names in full and gives *Olssøn* and *Lauritzen* as examples.
+
+- **S73:** Histform, UiT HistLab, [Utvekslingsformat for folketellingene 1865–1910](https://histlab.uit.no/histform/utveksling.html). Read the *Patronymikon* field definition and conversion rule on 2026-12-11 UTC. The export assigns the field mechanically from the ending of the first word in the surname field. The standard distinguishes that assignment from historical name use.
+
+- **S74:** G. Hallager, [Om Personnavne efter norsk og fremmed Ret](https://www.kb.dk/e-mat/dod/130021278166-bw.pdf#page=55), 1895, digitized by the Royal Danish Library. Read page 46 on 2026-12-11 UTC. Hallager includes *-zon* among older Norwegian and Danish family names derived from patronymics, describing the spelling as foreign-influenced. Used for the inherited-surname possibility.
+
+- **S75:** Torhild Shirley, Family Locket, [Take Me Home – Locating Your Ancestor’s Birthplace](https://familylocket.com/take-me-home-locating-your-ancestors-birthplace/), published 2025-06-06. Read the name changes section on 2026-12-11 UTC. Community source describing combined and replacement farm surnames, shorter and translated forms, and *Smed* as a possible source for *Smith*. The reported Norwegian sibling cases motivate checking names separately, allowing for dialect and clerk spellings, and distinguishing a farm surname in a marriage entry from the bride’s own residence. The family records, the cause of the census spelling, and the frequency of occupational translations were not independently verified.
+
+- **S76:** Nancy L. Coleman and Olav Veka, Norsk namnelag, [Norwegian Surnames in America](https://www.norsknamnelag.no/norwegian_surnames_america.php). Read the name choices and pronunciation, shortening and translation passages on 2026-12-11 UTC. The authors describe Norwegian patronymics with farm labels, different name choices within emigrant families, and American forms based on shortening, pronunciation and translation.
+
+- **S77:** Ruth Ellen Maness, Shauna C. Anderson Young and Susan Easton Black, BYU Religious Studies Center, [Parameters in Preparing This Work](https://rsc.byu.edu/legacy-sacrifice-missionaries-scandinavia-1872-94/parameters-preparing-work). Read the Norway passage under Nonpatronymics on 2026-12-11 UTC. The authors describe place-name adoption before or after a crossing and distinguish places associated with an emigrant from farms they actually lived on. Used for timing and the residence check.
+
+- **S78:** University of Oslo Documentation Project, [Oluf Rygh: Norwegian Farm Names](https://www.dokpro.uio.no/rygh_ng/rygh_info.html). Read the catalogue introduction on 2026-12-11 UTC. The project describes the pronunciation and historical spelling variants recorded for farms in Rygh’s work.
+
+- **S79:** Ivar Utne, [Etternavn danna av navn på gårdsbruk – sett i et navnebeskyttelsesperspektiv](https://www.norsknamnelag.no/namnognemne/NN%2020_21.pdf#page=98), *Namn og nemne* 20/21. Read section 2.1 on 2026-12-11 UTC. Utne gives the occupational meaning of *Smith* as *smed*. This supports the translation as a candidate, without establishing how often emigrants adopted it.
+
+- **S80:** Torhild Shirley, Family Locket, [Researching Your Scandinavian Ancestors Part 1: Introduction and Patronymics](https://familylocket.com/researching-your-scandinavian-ancestors-part-1-introduction-and-patronymics/), published 2023-11-04. Read the introductory passage on farm names on 2026-12-12 UTC. Community source suggesting that the farm appended to a given name can mark residence even without a preposition. Independent comparisons here cover parish records. The land and probate examples and the claimed prevalence in the seventeenth and eighteenth centuries were not independently verified.
+
+- **S81:** Inger Larsson, [Dåpp Inger, Tupp Lars och Jacobs Olof: om gårdsnamn i Nås socken i Dalarna](https://www.diva-portal.org/smash/get/diva2%3A1289965/FULLTEXT01.pdf#page=71), Uppsala University, 1995. Read the English summary on 2026-12-12 UTC. The study of marriage records in Nås describes farm-related names used before a given name, including forms without a patronymic. It distinguishes farm residence or origin from inheritance of the byname.
+
+- **S82:** Norgesprosjektet DNA, [Norwegian Names](https://www.norwaydna.no/gedcoms-and-genealogy/norwegian-names-en/). Read the parish-register and census examples on 2026-12-12 UTC. The guide illustrates farm labels with and without a patronymic, including the given name and farm form used for witnesses in the 1846 Fron marriage register.
+
 ## Credits
 
 - Maureen Brady, Swedish Family History Research, BYU Family History Library — Third-party source, all rights reserved; brief adapted paraphrase with attribution (adapted)
@@ -141,3 +173,11 @@ No individual identity or kinship conclusion from the examples is adopted.
 - Digitalarkivet, 1910 census introduction and field key, FamilySearch, 1900 Norway Census form headings, and Statistics Norway, 1910 house-list caption — Third-party sources with brief adapted paraphrase and attribution (adapted)
 - Nasjonalarkivet, Fødsel og dåp and Finn en sjømann, and Norway Heritage, Norwegian Emigration Records — Third-party sources with brief adapted paraphrase and attribution (adapted)
 - Community video excerpt and the Norwegian ancestry handbook, S65–S66 — Research guidance paraphrased with attribution (adapted)
+- Melanie, Being Norwegian: Traditions and Genealogy, MyHeritage Blog — Third-party source with brief adapted paraphrase and attribution (adapted)
+- Norwegian Ministry of Justice, Lov om personnavn, and Norsk stadnamnleksikon, Grunnord — Historical research and name-element definitions paraphrased with attribution (adapted)
+- Jim Brewster, FamilyTreeDNA Blog, SOU 1979:25, Histform and G. Hallager — Naming examples and source guidance paraphrased with attribution (adapted)
+- Torhild Shirley, Family Locket, Take Me Home – Locating Your Ancestor’s Birthplace — Third-party source with brief adapted paraphrase and attribution (adapted)
+- Nancy L. Coleman and Olav Veka, Norsk namnelag, and Maness, Young and Black, BYU Religious Studies Center — Emigrant naming patterns paraphrased with attribution (adapted)
+- University of Oslo Documentation Project and Ivar Utne — Place-name and occupational-name references paraphrased with attribution (adapted)
+- Torhild Shirley, Researching Your Scandinavian Ancestors Part 1, Family Locket — Community guidance paraphrased with attribution (adapted)
+- Inger Larsson, Dåpp Inger, Tupp Lars och Jacobs Olof, and Norgesprosjektet DNA, Norwegian Names — Historical naming research and register guidance paraphrased with attribution (adapted)

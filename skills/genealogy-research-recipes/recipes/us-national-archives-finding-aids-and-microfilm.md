@@ -24,6 +24,10 @@ According to the presenter, carry the record group, inventory title or edition, 
 
 According to Lisa Louise Cooke, start the National Archives Catalog search with the record type or collection [S8† @2026-11-22]. Start in **All Records** so you can see descriptions without images. Once you have the series, search within it. Use **Available to access online** when you specifically need digitized material. [S9 @2026-11-22]
 
+### Follow a series transferred from New York City
+
+If an older finding aid names the National Archives at New York City, recheck where the series is held. [S38 @2026-12-12] The old New York page redirects to Philadelphia [S39 @2026-12-12]. Check both the Philadelphia and Kansas City sections of NARA’s [records-move tables](https://www.archives.gov/research/news/new-york-move-2024). Match the National Archives Identifier (NAID) or use the series title and record group to find candidate rows. [S40 @2026-12-12] Open the Catalog description by NAID to confirm the series and use **Archived Copies** to check the holding unit. Check for digital images of the item you need before planning a visit. [S41 @2026-12-12]
+
 ### Search electronic records by field
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A subject’s name, place or date entered as identifying search data goes to NARA through its Access to Archival Databases service.

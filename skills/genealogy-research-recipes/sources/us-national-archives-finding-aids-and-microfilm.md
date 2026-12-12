@@ -74,6 +74,14 @@
 
 - **S37:** National Archives, [Online Research Tools and Aids](https://www.archives.gov/research/start/online-tools). Research guide. Direct AAD link, scope and browse route read 2026-11-23. The linked AAD homepage returned HTTP 403 during this review, so the live controls were not inspected.
 
+- **S38:** Judy G. Russell, [NARA NYC closing](https://www.legalgenealogist.com/2024/08/14/nara-nyc-closing/), The Legal Genealogist. Community blog. Published 2024-08-14. Closure post and its quoted series-destination guidance read 2026-12-12. Used for the lead to check where former New York holdings went.
+
+- **S39:** National Archives, [The National Archives at Philadelphia](https://www.archives.gov/nyc). Facility page reached from the former New York City URL. Redirect observed and records-move link read 2026-12-12.
+
+- **S40:** National Archives, [Records Move of the National Archives at New York City](https://www.archives.gov/research/news/new-york-move-2024). Agency transfer notice. Philadelphia and Kansas City tables with series titles, identifiers and record groups read 2026-12-12. The notice gives estimated dates for research access.
+
+- **S41:** National Archives, [National Archives Catalog Guide for Genealogists and Family Historians](https://www.archives.gov/research/genealogy/catalog-guide). Catalog guide. Archived Copies locator and digital-image guidance read 2026-12-12. Two sample descriptions for transferred series did not load. The guide’s regional naturalization directory predates the transfer.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)

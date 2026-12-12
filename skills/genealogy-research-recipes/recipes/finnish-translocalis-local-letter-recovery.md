@@ -24,9 +24,19 @@ Start with [Translocalis](https://digi.kansalliskirjasto.fi/collections?id=742) 
 
 In Kyläkoski's 2023 Rautalampi search, typing the place directly after the keyword prefix missed entries tagged `translocalis_101:1860: Rautalampi` or `translocalis_102:1885: Rautalampi`. Test the complete tag, including the intervening year and space, in your own session and check both locality tags when the clipping lists them. [S3]
 
+After a Translocalis miss, scan the locality's article-directory descriptions for relevant topics and follow their dated references into the newspaper issues. [S3 @2026-12-12] [S7 @2026-12-12]
+
 ## Expand the clipping to the issue
 
 A Translocalis miss leaves the newspaper run to be searched. Open the full page and scan the neighboring items. If one part of a letter is clipped, trace the other installments by title, date and issue number in the directly browsed run. Search other titles if a printed notice points to a reprint. Check the full text for genre and keep the collection label and published heading separate. The heading *Lähetetty* alone is insufficient to classify a local letter. [S1] [S4]
+
+Check the project's date range and selection criteria before treating a writer's Translocalis results as a publication list. [S18 @2026-12-12] For the Digi collection, the project reviewed digitized Finnish-language issues from 1775 through 1885 and selected readers' letters that express local experience. [S1 @2026-12-12] Browse the newspaper runs for other kinds of contributions and for work published outside those years.
+
+Compare a writer's Translocalis results with signed letters you found independently in the issues. Match each printing by newspaper, issue date and page. [S11] Keep a verified printing in the publication list and log any miss against the search you ran. According to the indexed excerpt, Kyläkoski began her Translocalis test with texts she already knew. [S19†]
+
+Check each recovered installment and reprint on its issue page for a matching Translocalis clipping. Check neighboring reprints individually even when they credit the same newspaper. [S4] [S11]
+
+For a borderline rural dispatch, compare the text with the *maaseutukirje* in Pajunen's *Tanssiva Tampere* (p. 6, note 23). Look for writing between reporting and opinion on subjects such as weather, farming, local government, popular education and association life. Use the comparison to assess genre and the item's clipping to establish collection coverage. [S4] [S10]
 
 ## Check the signature and named writer
 
@@ -37,6 +47,14 @@ For a pen-named contribution, look up the signature or writer in Kallio's *Fenni
 Read the work's full credit to distinguish a translator or adapter from the original author. Seek a named attribution in contributor memoirs or coverage of a court case when those leads are available. Keep the credit attached to the specific work or issue it identifies. [S5] [S9]
 
 Verify a byline advertised for a forthcoming volume by opening its published issues. If a dated objection identifies competing use of a byline, record the objection as a claim and require issue-specific support before assigning later contributions. [S9]
+
+## Interpret the published letter
+
+According to Kyläkoski, read a published local letter as a contribution addressed to fellow newspaper readers. [S12†] Compare its wording and topics with other local letters in the same newspaper. Weigh how the paper's editorial practices and the genre's conventions could have shaped the text. Record the views expressed in print and leave the writer's private beliefs open. [S13]
+
+When a retelling gives a locality for an incident described in a local letter, open the original printing and compare where each account places the incident. Read the place heading with the letter's wording to resolve references such as *täällä* (here). Treat a locality supplied only by the retelling as a lead. [S13] According to Kyläkoski's excerpt, Tuominen said a reader had shifted his account to the reader's own locality. [S17†]
+
+Read the body of the letter for named people. Use the signature and the clipping's author metadata to attribute the letter itself. [S1] Browse the parish's local letters for municipal election results, as reported in Kyläkoski's Elimäki example. [S14†] Record who was reported elected and the office as printed. [S15] In accounts of local finds, record what the letter credits each named worker with finding. [S16] Copy each worker's patronymic and village when given, as reported in Kyläkoski's letter excerpt. [S14†]
 
 ## Return the issue trail
 

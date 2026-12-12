@@ -96,6 +96,8 @@ Registration began in Trinidad in 1813 and reached most Caribbean colonies by 18
 - **Include town households and returns made by free people of colour.** A Kingston householder registered a single enslaved woman in 1817 [S4]. Search individual residents as well as estate owners and their representatives [S6].
 - **Search every name.** List each owner, joint owner, attorney, executor, guardian, trustee, receiver and lessee linked to the estate across 1817–1834, and search each one in the owner field.
 
+**Follow a lawsuit named in the return.** Copy the case name, court and parties where given [S1]. Use the parties to identify the case file in that court's records, then check the file for the holding described in the return [S35].
+
 ## 4. Bridge an estate name to its owner
 
 - **Do not search Jamaica by estate name.** Most Jamaican register entries do not name the estate [S13]. Find the owner of the estate first, then search under the owner and the representatives [S1].
@@ -105,6 +107,8 @@ Registration began in Trinidad in 1813 and reached most Caribbean colonies by 18
 - **Check the match.** The same estate name occurs in several colonies and parishes, spellings vary, and some links are marked as tentative [S13], [S14]. Filter by colony and parish, and carry a tentative link as a candidate.
 - **Use Jamaica's almanac lists.** The Jamaica Almanac printed lists of proprietors and properties by parish, taken from the "givings-in", and these are transcribed online. An almanac reflects the givings-in of the previous March quarter, so date its observation to the year before the edition [S25]. In Montserrat, annual Poll Tax Acts list owners and numbers of enslaved people [S13].
 - **Trace the estate named in a baptism.** Copy its name and parish, identify its owner for the register year, then search the owner and representatives. In St Elizabeth, an 1820 baptism named Berlin Plantation, and an estate map led researchers to the name under which they searched its 1832 return [S3]. Use the entries to test the family link.
+
+**For Jamaica before 1817, move from the register to estate papers.** Use the estate or holder from the earliest return to find earlier inventories and sale deeds with named schedules [S1], [S29], [S30], [S40]. Compare names, ages and stated family groups across the papers and the first return [S30].
 
 ## 5. Use compensation records for claimants, counts and details missing from the registers
 
@@ -129,21 +133,30 @@ Registration began in Trinidad in 1813 and reached most Caribbean colonies by 18
 - **In Barbados, follow references to earlier deed volumes.** The surviving volumes described by the Lancaster project are late nineteenth-century transcriptions, generally chronological with batches out of sequence [S20]. Browse the period when the index misses an entry. A researcher reported working without photographs or digital copies in a March 2026 lecture [S5]. Confirm access to the particular volume before a visit.
 - **Search both Trinidad series.** Trinidad has two volumes for each year, "Plantation Slaves" and "Personal Slaves" [S13]. A person missing from one may be in the other.
 
+**Read both the male and female sections of a Jamaican change return.** For each mother, check the increases and decreases for her children [S1], [S31]. Include a child whose birth and death are both recorded within the same filing interval, even if the child appears on neither full list [S1], [S32].
+
 ## 7. Read alias entries and baptism names as two names of one person
 
-- **Copy each alias exactly as paired.** A Jamaican entry gave *Rose alias Jane Duncan*, while another register used *Good Luck alias Richard* [S1], [S4]. Search each form in later returns and baptism registers, including a surname when one is recorded. Check the baptism before assigning either name to it [S15].
+- **Copy each alias exactly as paired.** A Jamaican entry gave *Rose alias Jane Duncan*, while another register used *Good Luck alias Richard* [S1], [S4]. Search each form in later returns and baptism registers, including a surname when one is recorded. Check the baptism before assigning either name to it [S15]. Use the earlier name to look for the mother's other children in the birth increases of preceding returns [S1], [S39].
 - **Allow for a different baptismal given name as well as a new surname.** Compare age, mother, estate, parish and date when a search under the register name misses [S1], [S15].
-- **Test each person in a group baptism.** At Mount Carmel the rector gave ages for 101 people baptised in 1819, yet researchers could securely link only eight to the estate schedule (D-PIT/T/855) and proposed 22 more [S15]. Record tentative matches separately, using the estate, ages, mothers and dates where available.
+- **Test each person in a group baptism.** Read the surrounding same-day entries for children and other candidates from the same holding [S1], [S34]. At Mount Carmel the rector gave ages for 101 people baptised in 1819, yet researchers could securely link only eight to the estate schedule (D-PIT/T/855) and proposed 22 more [S15]. Record tentative matches separately, using the estate, ages, mothers and dates where available.
 - **Browse the Jamaican parish volume and its handwritten index.** Use the collection title *Jamaica, Church of England Parish Register Transcripts, 1664–1880* to locate the parish. Inspect the baptism for an estate or owner even when neither is in the name index [S16], [S28], [S3], [S15].
 - **Use surnames to choose records to search.** Check both parts of a two-part name separately in children’s records [S1]. A Jamaican planter shared a family’s later surname, but the two-year-old child found in his 1826 return was recorded with a different surname [S7]. Trace the child forward through later records before deciding how the surname arose.
 
 ## 8. Link by mother, age and origin, not by surname or a presumed father
 
-- **Follow each named mother to her own entry.** At Mount Carmel, 51 of the 101 identifiable entries in the 1817 return named a mother [S15]. Copy the relationship where recorded. Check earlier returns and follow transfers to another holding when the woman leaves the list [S1].
+- **Follow each named mother to her own entry.** At Mount Carmel, 51 of the 101 identifiable entries in the 1817 return named a mother [S15]. Copy the relationship where recorded. In a Jamaican return, follow the mother's own entry to the child's grandmother when the return states the next link. A blank mother field leaves the relationship open because the remarks called for the mother's name when she appeared in the same list [S1], [S31]. Check earlier returns and follow transfers to another holding when the woman leaves the list [S1].
 - **Look for a record that names the father.** A return for one Jamaican estate listed two males aged 42 and 14 with the same surname. A presenter proposed father and son, but the return supplies no relationship [S3]. Record the shared holding and the proposed link separately [S1].
 - **Keep the return’s own terminology for each person.** The registers can describe a child as *Creole* and the mother as *African* [S4]. Check how the return defines origin, then compare its recorded name, age, origin and colour across years [S15], [S3].
+- **Treat a place word in a person's name as an origin lead.** It may be part of an assigned name. Copy it as written and record the origin column separately. Leave the specific birthplace open until another record supports it [S1], [S33].
 
 ## 9. Use the newer online copy and search the owner fields
+
+Choose *Global, Former British Colonies, Enslavement Registers, 1813–1840*, which Ancestry lists with added records [S36 @2026-12-12].
+
+**Recheck an unreadable image or a miss in the older index.** Reopen the same folio for an unreadable microfilm image or repeat the earlier index search in the global edition [S1].
+
+**Resolve which Virgin Islands jurisdiction the lead belongs to.** Use the British returns under *Virgin Islands* for the British Virgin Islands [S1], [S37]. For a Danish-period lead on St Croix, St John or St Thomas, use the Danish West Indies records [S38].
 
 - **Use the 2026 Ancestry collection.** The older collection, "Slave Registers of former British Colonial Dependencies, 1813-1834", can be searched by enslaved person's name, year of birth, owner, colony and sometimes parish [S11]. It comes from black-and-white microfilm and stops at 1834 [S1]. Some T 71 volumes are not on it [S11]: it lacks Bermuda, the Cape of Good Hope, Montserrat and parts of Guyana [S1], [S2]. The newer collection, "Former British Colonies Enslavement Registers", covers 20 colonies from 1813 to 1840, with nearly 4 million records on about 300,000 pages [S17]. It has colour images and more indexed fields, and needs only a free Ancestry account [S1].
 - **Search as Ancestry's presenter does.**

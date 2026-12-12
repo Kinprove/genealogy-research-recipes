@@ -9,6 +9,8 @@ SKILL_DIR = ROOT / "skills/genealogy-research-recipes"
 HTTP = re.compile(r"http://")
 # The original address inside an archive capture URL keeps its own scheme.
 ARCHIVED = re.compile(r"web\.archive\.org/web/\d+(?:[a-z]{2}_)?/$")
+# The GOV identifier in a GEDCOM TYPE code span is a literal format value.
+GOV_TYPE = re.compile(r"`TYPE (?P<uri>http://gov\.genealogy\.net/)`")
 MARKER = "http only"
 
 
@@ -17,8 +19,9 @@ def plain_http_links(text):
     for number, line in enumerate(text.splitlines(), 1):
         if MARKER in line:
             continue
+        literal_starts = {literal.start("uri") for literal in GOV_TYPE.finditer(line)}
         for match in HTTP.finditer(line):
-            if not ARCHIVED.search(line[: match.start()]):
+            if match.start() not in literal_starts and not ARCHIVED.search(line[: match.start()]):
                 problems.append((number, line[match.start(): match.start() + 80]))
     return problems
 
@@ -41,8 +44,10 @@ class HttpsLinkTests(unittest.TestCase):
             "[c](http://example.org/) (http only: no https response)",
             "[d](http://example.org/)",
             "[e](http://web.archive.org/web/2025/https://example.org/)",
+            "`TYPE http://gov.genealogy.net/`",
+            "[GOV](http://gov.genealogy.net/)",
         ))
-        self.assertEqual([number for number, _ in plain_http_links(text)], [4, 5])
+        self.assertEqual([number for number, _ in plain_http_links(text)], [4, 5, 7])
 
 
 if __name__ == "__main__":

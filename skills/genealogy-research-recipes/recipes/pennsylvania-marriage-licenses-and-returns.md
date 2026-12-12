@@ -16,7 +16,7 @@ router: {"section": "United States", "group": "People, vital and church records"
 
 # Recover Pennsylvania marriage licenses, returns and state copies
 
-Use this recipe when an early Pennsylvania marriage index gives only a couple and date, when a county marriage could identify parents before civil birth and death registration reached statewide coverage, or when you need an index to locate a Lancaster County filing. Search the county that issued the license for each part of the filing.
+Use this recipe when an early Pennsylvania marriage index gives only a couple and date, when a county marriage could identify parents before civil birth and death registration reached statewide coverage, or when you need an index to locate a Lancaster or Delaware County filing. Search the county that issued the license for each part of the filing.
 
 ## Use the county marriage filing before statewide vital records
 
@@ -30,13 +30,17 @@ According to the marriage-record presenter, look for a bond, license and return 
 
 Check separately for the application, issued license and officiant’s return or duplicate. Record what the applicants reported and what the officiant certified. Franklin County, for example, describes applications and returns as separate archival series. [S3 @2026-11-18], [S5 @2026-11-18]
 
-## Search the Lancaster County marriage index
+## Search the Lancaster and Delaware County marriage indexes
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Apply the gate before sending either spouse’s name or the marriage year to MyHeritage if either spouse may be living.
 
 For a marriage recorded in Lancaster County in 1944 or later, search MyHeritage’s *Pennsylvania, Lancaster County Marriage Licenses* by either spouse’s name and the marriage year if known. [S12 @2026-11-22], [S13 @2026-11-22] Use a hit to locate the county filing. Continue in the county docket even if MyHeritage returns no match.
 
 For Lancaster County licenses from 1937 through 1972, browse the county archives’ separate bride and groom indexes and record the book, volume and license number to locate the filing. [S14 @2026-11-22]
+
+For Delaware County marriages dated 1885–1951, search for the couple in *Pennsylvania, Delaware County Marriages* from the MyHeritage collection catalog. [S15 @2026-12-11], [S16 @2026-12-11] Compare the bride’s and groom’s indexed names and the marriage date, then use a matching entry to locate the county filing. Keep the county search open if the index yields no match.
+
+Use the license year to choose a custodian. The Delaware County Archives lists licenses and applications for 1885–1950 and directs researchers to the Register of Wills for licenses issued after 1950. [S17 @2026-12-11]
 
 ## Check the incomplete state copy series
 
@@ -53,3 +57,7 @@ For a Catholic ceremony in the same period, look for the parish marriage registe
 ## Treat a bond as evidence of intended marriage
 
 For a period with surviving bonds, find the bond and copy its date, principals and named signers by role. Look separately for a marriage entry or an officiant’s return to establish that the ceremony took place. The State Archives lists surviving Philadelphia County bonds among its earlier materials. [S3 @2026-11-18]
+
+Read the age clause for alternatives. The May 1785 Philadelphia bond form allows full parental or guardian consent as an alternative to being at least twenty-one and free of parental authority. Look for case-specific evidence before assigning either party an age or recording that consent was given. [S18], [S19], [S20]
+
+In that form, read the absence of impediments such as a prior marriage contract or a tie by blood or marriage, the absence of a pending suit over a prior contract, and freedom from indentured service as conditions of the obligation. Identify the named official and the prospective officiant as the people protected by the indemnity clauses. Record an actual impediment only when the evidence for the couple identifies it. [S18], [S19], [S20]

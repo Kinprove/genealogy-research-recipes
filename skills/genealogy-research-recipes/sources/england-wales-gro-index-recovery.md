@@ -102,10 +102,43 @@ ordering prices" above.
 
 - **S61:** William Golden Lumley, [Master and Matron of the Workhouse](https://upload.wikimedia.org/wikipedia/commons/8/8a/Master_and_Matron_of_the_Workhouse_%28IA_masterandmatron00lumlgoog%29.pdf), second ed., 1869, p. 140. The prescribed workhouse birth-register form read 2026-11-22 UTC gives fields for the birth date, parent or mother and baptismal name when recorded.
 
-- **S62:** General Register Office, [Guide to Birth certificates](https://www.gro.gov.uk/gro/content/certificates/images/Birth%20Cert%20PDF.pdf), September 2025. The index-reference, birth certificate and missing-birth guidance read 2026-11-22 UTC covers quarter and district, date and place of birth, the mother's names and the advice to search later quarters.
+- **S62:** General Register Office, [Guide to Birth certificates](https://www.gro.gov.uk/gro/content/certificates/images/Birth%20Cert%20PDF.pdf), September 2025. The index-reference, birth certificate and missing-birth guidance read 2026-11-22 UTC covers quarter and district, date and place of birth, the mother's names and the advice to search later quarters. The certificate guide on page 2 read 2026-12-11 UTC identifies the parent fields and treats a blank father's field as a possible indication that the parents were unmarried at the birth.
+
+- **S63:** Ancestry, [Unsolved Family Mysteries & Million Pound Fortunes | Heir Hunters | MARATHON | Ancestry](https://www.youtube.com/watch?v=_ntfDZ26ThA), 2026-11-05. Supplied transcript excerpts read 2026-12-11 UTC. The presenter suggests treating a match on an uncommon surname as a lead to a birth outside marriage. The video page could not be opened and the case records were not inspected. S64 gives other possible explanations for the match, and S62 explains the parent fields of the certificate.
+
+- **S64:** FreeBMD, [Search results help](https://www.freebmd.org.uk/search-results-help.html), updated 2022-01-27. The matching-surnames answer read 2026-12-11 UTC offers a marriage between people sharing a surname, registration under the mother's surname, and an unmarried mother as possible explanations for a match in the printed birth index. FreeBMD presents these as suggestions and gives no evidence about their frequency. The missing-entry and duplicate-transcription answers read 2026-12-12 UTC describe omitted lines and differences in how volunteers read the same entry.
+
+- **S65:** Michelle Leonard, Your DNA Guide, [Fast People Search | UK: Find Living People](https://www.yourdnaguide.com/ydgblog/fast-people-search), 2022-11-14. The civil registration and certificate passages read 2026-12-12 UTC describe using the mother's maiden surname to look for the parents' marriage and suggest switching indexes for better coverage or after a miss. The post also advises gathering identifying details before ordering a recent birth certificate. S66–S68 supply provider coverage in place of the post's 1989 cutoff and subscription advice. S69 and S70 specify the GRO application requirements. S71 describes how to narrow marriage candidates using two surnames.
+
+- **S66:** FreeBMD, [Coverage Charts - Births](https://www.freebmd.org.uk/progressB.shtml), undated. The birth coverage guide read 2026-12-12 UTC directs searchers to estimated completion by quarter, including a chart for 1984–2000. It describes an ongoing transcription project and does not guarantee completeness at a fixed year.
+
+- **S67:** Findmypast, [Can I order original documents from Findmypast?](https://www.findmypast.co.uk/help/articles/360002801118), undated. The England and Wales collection table read 2026-12-12 UTC lists the birth index as 1837–2006.
+
+- **S68:** Ancestry, [England genealogy and family history resources](https://www.ancestry.com/search/places/united_kingdom/england), undated. The birth, marriage and death catalogue listings read 2026-12-12 UTC show two civil registration birth indexes, 1837–1915 and 1916–2007. The end year is the one in the specific birth collection title. Account access and quarter-level completeness were not tested.
+
+- **S69:** General Register Office, [GRO application form guidance notes](https://www.gov.uk/government/publications/general-register-office-gro-certificate-application-forms/general-register-office-gro-application-from-guidance-notes-accessible-version), updated 2025-04-11. The birth-certificate requirements in section 2 read 2026-12-12 UTC call for the child's full name at birth and require the date and place of birth and parents' names for births registered in the last 50 years. That requirement applies even when the applicant has an index reference. Open Government Licence v3.0 unless otherwise stated.
+
+- **S70:** General Register Office, [Birth certificate application form](https://assets.publishing.service.gov.uk/media/6787d9a2868b2b1923b64690/Birth_12_2024__2_.pdf#page=1), form B-ICR, December 2024. The birth-details and parent fields in section 2 read 2026-12-12 UTC specify a day, month and year of birth and include a field for the mother's maiden surname.
+
+- **S71:** FreeBMD, [Finding the spouse](https://www.freebmd.org.uk/marriage-help.html), undated. The two-surname search guidance read 2026-12-12 UTC explains that the search returns candidate matches on the same register page. The shared page alone cannot identify the correct pairing.
+
+- **S72:** Ancestry, [MI5 Spies, Secret Societies & Lost Millions | Heir Hunters | MARATHON | Ancestry](https://www.youtube.com/watch?v=hfbqfRFBntc), 2026-10-29. Supplied transcript excerpt read 2026-12-12 UTC for the initial birth-index search by family surname around the wedding locality and after the wedding year. This is a different passage of the programme cited at S33. The video page could not be opened and the case records were not inspected.
+
+- **S73:** FreeBMD, [Help using the FreeBMD search facility](https://www.freebmd.org.uk/search-help.shtml), undated. The surname, date-range and district guidance read 2026-12-12 UTC describes surname searches, registration-quarter ranges and selecting multiple districts. It suggests narrowing a common-name search geographically.
+
+- **S74:** General Register Office, [Guide to Marriage certificates](https://www.gro.gov.uk/gro/content/certificates/images/Marriage%20Cert%20PDF.pdf), September 2025. The residence, father's details and marriage-search guidance read 2026-12-12 UTC explains that couples sometimes gave temporary addresses and that a first child could predate the wedding. It describes using a father's name and occupation to check a candidate marriage certificate.
+
+- **S75:** Nicole Elder Dyer, Family Locket, [Back to the Basics with Marriage Records Part 4: Civil Marriage Records](https://familylocket.com/back-to-the-basics-with-marriage-records-part-4-civil-marriage-records/), 2023-07-08. The community post's England civil marriage section read 2026-12-12 UTC suggests using the recorded fathers' names to check the spouses' identities and trace the previous generation. S74 supports the use of names and occupations for that comparison.
 
 ## Credits
 
+- Nicole Elder Dyer, Family Locket (S75) — Rights remain with the author. The marriage-certificate advice is paraphrased with attribution (adapted)
+- Ancestry's Heir Hunters programme excerpt (S72) — Rights remain with the respective rights holders. The search method is paraphrased with attribution (adapted)
+- Kinprove wording of the first birth-index pass and its limits, with FreeBMD and General Register Office guidance cited (S73, S74) — FSL-1.1-MIT (kinprove-original)
+- Michelle Leonard, Your DNA Guide (S65) — Rights remain with the respective rights holders. The birth-index and certificate advice is paraphrased with attribution (adapted)
+- Kinprove wording of the provider coverage, marriage-index and certificate-order rules, with provider and General Register Office guidance cited (S64, S66–S71) — FSL-1.1-MIT (kinprove-original)
+- Ancestry's Heir Hunters programme excerpt (S63) — Rights remain with the respective rights holders. The presenter's advice is paraphrased with attribution (adapted)
+- Kinprove original wording of the matching-surname and certificate guidance, with FreeBMD and General Register Office sources cited (S62, S64) — FSL-1.1-MIT (kinprove-original)
 - MyHeritage Blog (S56, S57, S60) — Rights remain with the respective rights holders. Community advice and the historical example are paraphrased with attribution (adapted)
 - Kinprove original wording of the routing and search steps, with the General Register Office, National Library of Wales and Poor Law Board sources cited (S58, S59, S61, S62) — FSL-1.1-MIT (kinprove-original)
 - LostCousins (S55) — Contemporaneous search observations paraphrased with attribution (adapted)

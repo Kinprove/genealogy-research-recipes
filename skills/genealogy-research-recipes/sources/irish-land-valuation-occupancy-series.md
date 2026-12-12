@@ -44,6 +44,24 @@ The candidate-row register, the separation of literal distinguishers from patron
 
 - **S27:** PRONI, [Your Family Tree 8 – Landed Estate Records](https://www.proni.gov.uk/files/proni/2025-12/Your%20Family%20Tree%208%20-%20Landed%20Estate%20Records.pdf). Archive leaflet read 2026-11-22. The guide points from the valuation lessor column to the estate finding aid and describes rentals arranged by townland, including holdings of estate papers for properties in the Republic. It gives the Kenmare estate in County Kerry as one example of a PRONI collection covering an estate wholly in the Republic.
 
+- **S28:** Rick T. Wilson, Family Locket, [Identifying John Wilson’s Irish Origins, Part 3: Documentary Evidence and Conclusions](https://familylocket.com/identifying-john-wilsons-irish-origins-part-3-documentary-evidence-and-conclusions/), 2022-01-21. Community article read 2026-12-11. Wilson uses the 1766 census to narrow his search area, maps the same surnames in local tithe records and looks there for documented ancestors of a DNA cluster. He uses the children’s baptisms and the local valuation date to compare two same-name occupiers and draws a locality inference. The case supplies the comparison method. Its local date ranges and individual identifications are outside the evidence used here.
+
+- **S29:** National Archives of Ireland, [Religious Census 1766](https://nationalarchives.ie/help-with-research/research-guides/religious-census-1766/). Archive guide read 2026-12-11. The guide distinguishes surviving returns, copies and abstracts and explains that some parishes gave denominational totals alone. Used for interpreting gaps in named coverage.
+
+- **S30:** Galway County Council, [Places and placenames](https://www.galway.ie/en/libraries-archives/places-and-placenames). Library and archive guide read 2026-12-11. The guide distinguishes church and civil parishes and explains why a church parish may not correspond to the parish used by Griffith’s Valuation. Used for testing candidate townlands across the two parish systems.
+
+- **S31:** Rick T. Wilson, Family Locket, [Identifying John Wilson’s Irish Origins, Part 2: Autosomal DNA Analysis](https://familylocket.com/identifying-john-wilsons-irish-origins-part-2-autosomal-dna-analysis/), 2022-01-16. Community article read 2026-12-12. Wilson compares a townland named in pre-emigration tithe entries for an autosomal subcluster’s proposed ancestors with nearby places from his Big Y analysis. Used for the comparison method. The identification of the occupiers and the estimated distances are Wilson’s case findings.
+
+- **S32:** Rick T. Wilson, Family Locket, [Identifying John Wilson’s Irish Origins, Part 1: Y-DNA Analysis](https://familylocket.com/identifying-john-wilsons-irish-origins-part-1-y-dna-analysis/), 2022-01-08. Community article read 2026-12-12. Wilson explains that the plotted places are those of the branches’ earliest known direct paternal ancestors. His sources include testers’ trees and accounts.
+
+- **S33:** FamilyTreeDNA, [Understanding Match Profile Cards](https://help.familytreedna.com/hc/en-us/articles/11994891184911-Understanding-Match-Profile-Cards). Help guide read 2026-12-12. The guide describes paternal ancestor details, including origin, as self-reported. Used for labeling places reported by testers.
+
+- **S34:** [Why Irish Genealogy Is So Difficult (And the Free Websites That Can Help)](https://www.youtube.com/watch?v=yzMo5cQYeRU), dated 2026-03-13 in the supplied metadata. Supplied transcript excerpt read 2026-12-12. The video page could not be opened. The presenter recommends searching Griffith’s Valuation at Ask About Ireland. Used for the historical search route. S35 and S36 establish the current destination.
+
+- **S35:** Libraries Ireland, [Search Griffith’s Valuation by name](https://griffiths.librariesireland.ie/search/name). Search form read 2026-12-12. The form accepts a surname and offers a county filter. Used for the current search entry point.
+
+- **S36:** Libraries Ireland, [Griffith’s Valuation](https://griffiths.librariesireland.ie/). Collection landing page read 2026-12-12. Libraries Ireland confirms the collection moved from Ask About Ireland. The former landing page redirected here.
+
 ## Credits
 
 - Genealogy Gems, Irish Genealogy Expert Research Strategies (YouTube, 2020-07-30) — YouTube Standard License; brief attributed quotation (quoted)
@@ -55,3 +73,9 @@ The candidate-row register, the separation of literal distinguishers from patron
 - Donna Moughty’s account (S19) and the statutes of 1849 and 1858 (S20, S21) — Published research and enacted provisions paraphrased with attribution (adapted)
 - Family Tree Magazine and MyHeritage Blog (S22, S24) — Third-party research advice paraphrased with attribution (adapted)
 - PRONI, National Archives of Ireland and National Library of Ireland guides (S23, S25–S27) — Third-party archive guidance paraphrased with attribution (adapted)
+- Rick T. Wilson’s Family Locket article (S28) — Third-party case study paraphrased with attribution (adapted)
+- National Archives of Ireland and Galway County Council guides (S29, S30) — Third-party guidance paraphrased with attribution (adapted)
+- Rick T. Wilson’s Family Locket articles (S31, S32) — Third-party case study paraphrased with attribution (adapted)
+- FamilyTreeDNA Help Center (S33) — Third-party documentation paraphrased with attribution (adapted)
+- Why Irish Genealogy Is So Difficult (And the Free Websites That Can Help) (S34) — Third-party transcript excerpt paraphrased with attribution (adapted)
+- Libraries Ireland (S35, S36) — Third-party collection guidance paraphrased with attribution (adapted)

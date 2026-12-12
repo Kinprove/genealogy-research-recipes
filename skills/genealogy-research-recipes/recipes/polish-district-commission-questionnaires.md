@@ -26,13 +26,19 @@ Start in the [IPN archival inventory for Białystok](https://inwentarz.ipn.gov.p
 
 Open the file description and read every locality and event heading. Search the village and county across commissions if the local creator's files have no match. IPN Wr 12/7, for instance, was compiled by the Wrocław commission and covers places outside its home province. Record the present branch, fond, reference and recorded date span. A description supplies a file lead and leaves the person's inclusion to be checked in the form [S3 @2026-11-22].
 
+For a gap in district files from the 1950s or early 1960s, check the local branch's operating dates. Kraków closed in 1953, and Lublin and Bydgoszcz resumed in 1964, before the wider 1965 reactivation [S5]. Include questionnaires compiled after the local branch began or resumed work. The central commission continued documentation work during the district hiatus [S1] [S5].
+
+For documentation from the gap, search the [IPN central archive inventory in Warsaw](https://inwentarz.ipn.gov.pl/archiwa-ipn/warszawa-centrala?language_content_entity=pl) under `Główna Komisja Badania Zbrodni Hitlerowskich w Polsce` [S6 @2026-12-12].
+
 Look for separate crime and forced-labour forms for the same village. For a Klepacze search, use Białystok as the creator lead, 10 June 1968 as the reported compilation date and search separately for the arrests and for forced labour in the Third Reich [S1].
 
 ## Extract claims from each form
 
 On the crime form, copy the target person's name, father's given name, stated place and dated allegation where recorded. On a forced-labour list, preserve the maiden and married surnames as labelled and the father's given name. Keep the witness or informant, compiler and subject distinct. If the forced-labour form lacks witnesses, leave attribution open even when a companion crime form names them [S1].
 
-Transcribe the main text and each annotation separately. Record the note's location and retain all plausible referents when a marginal entry sits beside several names. Date an address worded in the present tense to the account that supplies it. Record arrest, escape and subsequent residence as separately dated observations [S1].
+Transcribe the main text and each annotation separately. Record the note's location and retain all plausible referents when a marginal entry sits beside several names. Record any underlining against the individual name it marks. Date an address worded in the present tense to the account that supplies it. Record arrest, escape and subsequent residence as separately dated observations [S1].
+
+When an arrest annotation gives a different given name, test the main text and the annotation separately against the companion forced-labour list. Compare the surname, given name and father's given name together. Record which reading the list supports, if any. Treat a match as an identity lead [S1].
 
 Preserve inconsistent statements side by side. In the published transcription of the Klepacze crime form, one passage reports a shooting and also says the men's fate after arrest was unknown [S1]. Carry both statements into [evidence and proof judgment](evidence-proof-judgment.md).
 

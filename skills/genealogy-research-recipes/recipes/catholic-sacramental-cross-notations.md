@@ -4,13 +4,13 @@ title: "Follow Catholic baptism–marriage cross-notations between parishes"
 summary: "Follow a Catholic baptism–marriage cross-notation to the other sacrament's entry in another parish."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "CATHOLIC-SACRAMENTAL-CROSS-NOTATIONS-01", "text": "The marriage entry's statement of where each party was baptized, and the marriage note later added to the baptism entry, appear only on the original page. Read both directions."}]
 handoff: []
 checked: "2026-11-07"
 checked_basis: "opened 2026-11-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
 router: {"section": "Records by type", "group": "Church records and civil registers", "order": 3640}
 ---
 
@@ -39,6 +39,12 @@ Indexes can leave out the baptism-parish statements and the marriage notes, so n
 
 If a Latin American Catholic marriage entry gives no baptism parish, include the marriage parish in the baptism search, especially for the bride if the entry places her family there [S14], [S15]. Also search the parish serving any specific place of origin the entry names. Treat the ceremony location as a search lead and verify birthplace separately.
 
+**Trace an earlier sacrament from the marriage entry.** Copy the earlier event's date, place and wording. Record the rite as unspecified when the entry leaves it open. Keep any age-based inference provisional, such as the confirmation hypothesis from the available excerpt [S21].
+
+**Privacy gate:** <!-- privacy-gate: request --> A register enquiry can disclose the names of people who may be living, the sacrament date and locality, and any stated rite to the diocesan archive. Apply the privacy gate in `SKILL.md` before sending it.
+
+If the parish is unidentified, ask the diocese serving the place named in the note which register to check. Give the sacrament date and locality, keeping the rite unspecified when the marriage entry leaves it open. The Archdiocese of Denver's archive asks for the approximate sacrament date and the church or approximate location in its genealogy instructions [S24 @2026-12-11].
+
 ## Baptism → marriage (when the marriage is missing)
 
 When the archive lists the parish baptism entries under births, choose the birth volume by the person's birth year and check the original entry for the later marriage note [S16], [S17].
@@ -49,6 +55,8 @@ When the archive lists the parish baptism entries under births, choose the birth
 4. If the collection description identifies only a diocese, check the volume title and nearby pages for the officiating parish. If it remains unidentified, keep the image reference and ask the diocesan archive which parish supplied that volume [S3].
 
    The archdiocese's Catholic Historical Research Center (CHRC) takes research requests by form for records 75 or more years old. Newer records, and all certified copies, come from the parish. Philadelphia archdiocesan baptisms and marriages before 1920 are on Findmypast [S12 @2026-11-08].
+
+**Follow a reference to the parents' records.** Read the heading and wording in a child's baptism entry to identify what the place refers to [S22]. If it names where a parent's church records were kept, use the place to find those records, as in the case from the available excerpt [S21]. Leave the parent's birthplace unresolved from that clue. Check the parent's own civil marriage license for a stated birthplace [S23].
 
 ## Treat the note as later and derivative
 

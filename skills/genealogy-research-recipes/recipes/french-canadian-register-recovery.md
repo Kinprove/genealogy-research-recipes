@@ -53,10 +53,30 @@ name or given name matches.
 
 - **Translated surname.** For a family crossing from a French-speaking to an English-speaking area, search a documented English equivalent as well. Greater Sudbury Archives lists Leblanc/White [S11]; compare connecting relatives or residences before joining the hits. Only a transcript excerpt was inspected for the video’s search suggestion [S12].
 
+**MesAieux surname pages.** For a missing historical Québec marriage, open the surname in
+MesAieux’s *Liste de familles*. The surname page can show a marriage total and a selection
+ordered by year. Use the spouses, year and municipality, where given, to choose which parish
+registers to search. A miss in the selection leaves the marriage search open.
+[S72 @2026-12-12] [S73 @2026-12-12] [S74 @2026-12-12] [S75 @2026-12-12]
+
+From a marriage example, follow the linked name of a deceased spouse for more Québec baptism,
+marriage or burial leads. The linked page groups results by name. Compare dates, places and
+relatives before assigning a row to the spouse. [S72 @2026-12-12] [S74 @2026-12-12] [S76 @2026-12-12]
+
+Below the marriage examples, check *Pionniers de la famille* if the surname page has that
+section. When a sketch gives a locality in France, compare the spouse and any named parents
+with the Québec marriage before searching French registers for the person. Keep the birthplace
+open until the records support it. [S72 @2026-12-12] [S74 @2026-12-12] [S75 @2026-12-12]
+
 Search the PRDH-IGD *Répertoire des actes* for extracts from Québec Catholic baptism, marriage
 and burial registers for 1621–1861. For 1862–1871, use its additional marriage records and go to
 the parish registers for baptisms and burials. Use the parish and date from an extract to find
 the register entry. [S13 @2026-11-20] [S14 @2026-11-20]
+
+**PRDH-IGD family reconstructions.** A child who was born and died outside Québec may be missing
+if the records used for the reconstruction never name that child. For a family that resettled
+in Québec, search its earlier localities before treating the child list as complete.
+[S64 @2026-12-11] [S65 @2026-12-11]
 
 Run the name variants through PRDH-IGD’s free results list before opening candidate entries.
 Opening a record, individual, family or union file uses a paid hit. [S15 @2026-11-20]
@@ -64,6 +84,26 @@ Opening a record, individual, family or union file uses a paid hit. [S15 @2026-1
 If you have access to both PRDH-IGD and Genealogy Quebec, follow the link on a PRDH-IGD act
 extract to the register image on Genealogy Quebec. Use the register image for the wording and
 locator. [S21 @2026-11-22] [S24 @2026-11-22]
+
+For Mi’kmaq marriages in the Port-Royal St. Jean-Baptiste register, browse Fran Wilcox’s
+extraction at the Acadian Ancestral Home. Scan for French given names and compare the named
+parents and other relatives. Take the date, volume and page to the Nova Scotia Archives
+register image. [S49 @2026-12-11] [S50 @2026-12-11] [S51 @2026-12-11]
+
+Use a French given name in the November 1708 census of Acadia as a lead when looking for
+a Mi’kmaq person’s baptism or marriage. Keep any separately attested Mi’kmaq name in the
+variant log. Leave the baptism unresolved until a record attests it. [S49] [S52] [S53]
+
+When a Port-Royal entry uses a *de* place-name form where you expect a surname, compare the
+priest’s wording with the person’s own signature. Carry both forms into the search if the
+signature supplies a family name. Treat the place as a residence lead and look for a dated
+record that places the person there. [S49] [S54]
+
+**Pobomkou as title or name.** In a Cape Sable lay-baptism entry, copy the full designation.
+When it gives *Sieur de Pobomkou*, check who held the seigneury at the date of the lay rite.
+The January 1705 Port-Royal marriage names Jacques Mius as seigneur. Compare any signature
+with a signed record naming the candidate. Keep *Philippe de Pobomkou* as a separate
+candidate when the place name is the only link. [S67] [S58] [S69]
 
 ## Join variants through documented ties, starting with the sacramental entries
 
@@ -80,6 +120,50 @@ candidate link, record:
 Keep unreconciled links in a separate list. A census or index entry under a shortened name can be
 attached only after the link is reconciled. If the person's own B/M/S chain is incomplete and the
 link rests on other records, send that correlation to evidence/proof judgment for the ruling.
+
+**Signed surname forms.** Compare the handwriting across a Québec notarial list. If the names
+are all in one hand, log the spellings as the writer’s forms. Compare those spellings and the
+surname in an unsigned marriage entry with the person’s own signatures on dated baptism and
+marriage entries. Record the signed spellings separately from the spellings in the text.
+[S77] [S78] [S79]
+
+**Parentage without a baptism.** For a person in a historical Québec family whose baptism you
+cannot locate, look for their own first marriage and burial in the parishes the family used.
+Check both entries for named parents. If the burial gives a spouse, compare that name with the
+marriage to test the link and leave parentage open where the entries give only a spouse. [S64] [S44]
+
+**Compiled given names.** When PRDH-IGD or a compiled Québec genealogy supplies an additional or
+different given name for a parent, compare it with the name written in the children’s baptism,
+marriage and burial entries that name the parent. If those entries give only the established
+given name or its spelling variants, keep the compiled form provisional. [S62] [S63] [S46]
+
+**Same-named father and son.** When one household starts using another parish, search both
+registers for the same years. Check the full names of both parents in each baptism against the
+documented couples before assigning the entry. [S45] [S46]
+
+When a same-named father and son sign one Québec **M** entry, use a register copy that preserves
+both original signatures. Compare the full signatures, including the shape of the given-name
+initial. Check each against a signed entry that identifies the signer before assigning the hands.
+[S77] [S78]
+
+When a bride’s mother and sister share a given name, compare the surname in the Québec **M**
+witness’s own signature with both birth surnames and any other forms either woman used. Keep
+the attribution provisional until a known signature or a stated relationship identifies the
+witness. [S83] [S85]
+
+**Same-named daughters.** Compare the parental pair in a child’s baptism with the bride,
+new spouse and any late husband named in a remarriage entry. Keep the entries with separate
+candidates until the records connect the unions. [S49] [S55] [S56]
+
+**Parish and residence.** When branches of a family used neighbouring parishes, log the church
+for each baptism or burial and copy any residence the entry gives. If the entries name only the
+churches, leave the residence open. Look for a dated census or notarial act that places the
+household before assigning a home to either parish or to a place between them. [S47] [S44]
+
+**Family ties before a remarriage.** When a widowed parent remarries in another Québec parish,
+look there for grandchildren’s baptism entries that predate the wedding. Use those dates to
+establish when those branches used the parish. Leave the parent’s arrival and residence open
+until a record places the parent there. [S64] [S44]
 
 For a missing Québec marriage, search the Blue Drouin directories in Genealogy Quebec’s *Grandes
 collections de l’Institut Drouin*. Pick the *Joseph-Drouin* series for 1760–1880 or the
@@ -100,9 +184,79 @@ Check the volume heading, then scan the margins of the chronological register fo
 Record the volume, year and entry letter/number for each entry, and keep the literal French
 wording beside your translation.
 
+**Parents named in France.** When a Port-Royal **M** entry names a spouse’s parents and a
+French parish but gives no wording about whether a parent was alive, record that parent’s
+status as unstated. Use the French parish as a burial lead and include the years between
+emigration and the wedding in the search. [S70] [S71]
+
+**Occupational titles.** In a Lower Canada **M** entry, transcribe *huissier* and gloss it as
+“court officer.” Compare the title wording with other marriage entries by the same priest.
+Record an omitted title as unstated for that entry. Require separate militia evidence before
+assigning a rank. [S77] [S80] [S81]
+
 For a birth in a Québec Catholic family before 1994 with no separate civil birth entry, look for
 the baptism in the parish register. Record any birth date stated in the entry separately from the
 baptism date. [S21] [S22]
+
+**Adult baptism before marriage.** If the birth-year baptism search misses for a spouse in a
+late-eighteenth-century Québec Catholic **M** entry, browse backward from the wedding in the
+same parish’s **B** entries. Include adult baptisms marked *sous condition*. Leave any earlier
+baptism open until a record attests it. [S83] [S84]
+
+**Sponsors in a shared baptism entry.** Take each baptized person’s *parrain* and *marraine* from
+their own clause. Include sponsors named in the text even when they did not sign. Attach any
+declaration of inability to sign to the people it describes. Leave signing ability unstated when
+the entry gives no declaration and no signature. [S83] [S85]
+
+**Port-Royal baptism clusters.** Copy the date, place and officiant of each rite as stated,
+including an earlier lay baptism and a later priest’s rite when the entry gives both. In the
+22–23 October 1705 entries, check for rites dated before the registration and log the
+registration date separately. Keep the family’s stated residence, each rite’s site and the
+register’s parish distinct. If a site is unstated, leave open whether the family travelled to
+the priest or the priest travelled to them. [S49] [S57] [S58] [S59]
+
+For an early Cape Sable birth with no baptism entry in the birth-year search, browse the
+22–23 October 1705 **B** entries in St. Jean-Baptiste de Port-Royal. Compare the named
+parents and stated residence, and record any birth date separately from the dates of the
+lay baptism and the priest’s rite. [S67] [S68] [S58]
+
+In a Port-Royal entry, read *Mi’kmaq of Cape Sable* as a regional association. Keep other
+localities in the search for records from different seasons. Require dated evidence of
+residence before assigning a home. [S49] [S60] [S61]
+
+**Burial ages.** Keep a marginal age separate from the age in the signed entry. Compare the
+handwriting before attributing the note to the priest. In the Port-Royal burial transcribed
+by Estes, the margin gives 100 and the signed entry says nearly 100. [S40] [S41]
+
+**Death and burial dates.** In an **S** entry, record the death and burial dates separately
+[S44]. If the entry says the person died the day before burial, count back from the stated burial
+date and keep the relative wording beside the calculated death date. [S40] [S42]
+For *avant-hier* (or *avant hier* when it means the day before yesterday), count back two
+calendar days. [S77] [S82]
+
+**Approximate burial age.** When an **S** entry gives an approximate age, preserve the qualifier.
+If the birth and death dates are established for the same person, calculate the age at death
+from those dates and record it alongside the reported age. [S62] [S48]
+
+**Disputed birth year.** Check what the tree cites for the birth date. When you have only a
+dated baptism, leave the tree’s birth date unverified and use the baptism date as the latest
+possible birth date. Compare the competing years with the birth window implied by the linked burial
+entry’s reported age at death, using the death date if stated or the burial date as an
+approximation. Record any birth year explicitly stated in the entry separately from the estimate.
+Use the burial evidence to weigh the competing years and keep the exact date unresolved
+if the entries support only a range. Do not assume a short interval before baptism. [S47] [S44] [S48]
+
+**Burial under a widow’s designation.** Read past the margin for a child named in the entry.
+Use the child’s baptism or marriage to look for the mother’s own name. Reconcile her names
+through the stated relationships before assigning a birth surname. [S40] [S42]
+
+**Burial under a former husband’s surname.** Search for a woman’s Québec Catholic burial under
+her birth surname first. If a candidate entry uses a former husband’s surname, keep it in play
+and compare the spouse named in the burial entry with her documented marriages. [S64] [S66] [S44]
+
+**Officiant’s capacity.** Read *fonctions curiales* as parish duties. Use the parish named
+in the clause as a register lead and retain any missionary title from the signature. Leave
+a permanent appointment unresolved unless there is separate evidence. [S40] [S43]
 
 ## Use the second copy when the parish copy fails
 
@@ -144,6 +298,12 @@ Québec Vital and Church Records for Québec, Acadian Vital and Church Records f
 in Nova Scotia and New Brunswick, or Ontario Catholic Church Records for Ontario. Check whether
 the collection covers the parish and year before interpreting a miss.
 [S13 @2026-11-20] [S19 @2026-11-20] [S20 @2026-11-20]
+
+If the Ancestry Drouin image of a Québec burial is hard to read or the indexed age conflicts
+with the family evidence, browse to the same entry by parish and year in FamilySearch’s Québec
+Catholic parish registers. Read the age and spouse on the clearest image before deciding whether
+the hit fits. Note whether the two images show the same register copy.
+[S64 @2026-12-11] [S44 @2026-12-11] [S46 @2026-12-11]
 
 ## Search the post's own register first, then Notre-Dame de Montréal
 
@@ -198,6 +358,12 @@ notarial records:
   and date, not by the names of the people involved. FamilySearch's "Canada, Quebec, Notarial
   Records, 1800-1920" is browse-only images with no name index. To browse it, find the notary
   working in the family's town, or one named in a compiled genealogy. [S1]
+
+**Remarriage contract and ceremony.** Record the contract date from the notarial act and the
+date of the nuptial blessing from the parish **M** entry. If the names of the parties conflict,
+compare the late spouses named for each party in the contract and in the body of the **M** entry.
+Record any struck-out and replacement names in the margin and check both against the relationships
+stated in the body. [S64] [S26] [S44]
 
 Use Parchemin at the American Ancestors Research Center. With a Research or Contributing
 membership, open Parchemin from *Partner Databases From Home*. Take the notary and act date

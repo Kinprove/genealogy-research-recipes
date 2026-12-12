@@ -17,10 +17,10 @@ as the presenters reported them. No AI transcription method is adopted here.
 
 ### Period-law sources
 
-- **S10:** [Biographical Directory of Article III Federal Judges, 1789-present (Federal Judicial Center)](https://www.fjc.gov/history/judges), read 2026-11-08. Used for: searching the directory by a judge's name.
-- **S11:** [Biographical Directory of Article III Federal Judges: About the Directory (Federal Judicial Center)](https://www.fjc.gov/history/judges/biographical-directory-article-iii-federal-judges-about-directory), read 2026-11-08; read again 2026-11-13. Used for: what a directory entry records, including Senate confirmation; and the directory's scope: judges appointed to the courts it names, with service on a territorial court listed only for a judge it includes.
-- **S12:** [Judicial Records (National Archives)](https://www.archives.gov/research/court-records/archives), read 2026-11-08. Used for: court record groups in the Guide to Federal Records.
-- **S13:** Judy G. Russell, The Legal Genealogist, [Judging the records (The Legal Genealogist)](https://www.legalgenealogist.com/2022/05/03/judging-the-records/), published 2022-05-03, read 2026-11-08. Used for: the judge-to-court method.
+- **S10:** [Biographical Directory of Article III Federal Judges, 1789-present (Federal Judicial Center)](https://www.fjc.gov/history/judges), read 2026-11-08. Directory search page read 2026-12-12. Its instructions support searches by full or partial name.
+- **S11:** [Biographical Directory of Article III Federal Judges: About the Directory (Federal Judicial Center)](https://www.fjc.gov/history/judges/biographical-directory-article-iii-federal-judges-about-directory), read 2026-11-08 and 2026-11-13. Directory documentation read 2026-12-12. It defines directory coverage, includes recess appointees who did not receive Senate confirmation, and describes court, commission and termination fields and supplemental judicial service such as territorial and magistrate appointments.
+- **S12:** [Judicial Records (National Archives)](https://www.archives.gov/research/court-records/archives), read 2026-11-08. Judicial records guide read 2026-12-12. Its Guide to Federal Records links map courts to record groups.
+- **S13:** Judy G. Russell, The Legal Genealogist, [Judging the records (The Legal Genealogist)](https://www.legalgenealogist.com/2022/05/03/judging-the-records/), published 2022-05-03, read 2026-11-08. Community post read 2026-12-12. Russell illustrates the judge-to-court method and suggests web and digitized-book searches for magistrates and commissioners. S11 establishes the directory's actual coverage, including recess appointments and supplementary service. S50 documents a contemporary reference to commissioner listings in the Official Register, and S51 dates its changing coverage and final issue. The post's underlying case file was not examined.
 
 ### Regional facility sources
 
@@ -77,6 +77,44 @@ as the presenters reported them. No AI transcription method is adopted here.
 
 - **S42:** National Archives, [Federal Court Records: Part 04](https://www.archives.gov/publications/microfilm-catalogs/fed-courts/part-04.html). Microfilm catalog read 2026-11-22. The M1010 entry gives the Maryland roll ranges and specifies arrangement by court term, then defendant surname.
 
+- **S43:** Roberta Estes, DNAeXplained, [Barbara Drechsel Kirsch, Proprietor of a Tavern, Restaurant, Railroad Depot Office & Cigar Store – 52 Ancestors #358](https://dna-explained.com/2022/05/16/barbara-drechsel-kirsch-proprietor-of-a-tavern-restaurant-railroad-depot-office-cigar-store-52-ancestors-358/), published 2022-05-16. Community post read 2026-12-11. Estes describes a federal damages suit after a death for which she reports no criminal charges. Her account distinguishes the newspaper date from the complaint filing date, and the damages claimed from a refused offer and the outcome of a trial before a judge. The case papers and newspaper issue were not independently examined.
+
+- **S44:** U.S. District Court for the Middle District of Florida, [Civil or Criminal: Do You Understand the Difference](https://www.flmd.uscourts.gov/civil-or-criminal-do-you-understand-difference). Court teaching page read 2026-12-11. Case 6 treats a wrongful-death claim by an estate and potential criminal charges as separate proceedings arising from the same death.
+
+- **S45:** Federal Judicial Center, [Guide to Research in Federal Judicial History](https://www.fjc.gov/sites/default/files/pdf/guidereshist.pdf), 2010, chapter 1, pp. 9–10, 12–14 and 26–28. Cited pages of the federal records guide read 2026-12-11. Describes historical law series, complaints and declarations, chronological docket entries for filed papers, and order and judgment books that record monetary judgments.
+
+- **S46:** Administrative Office of the U.S. Courts, [Civil Cases](https://www.uscourts.gov/about-federal-courts/types-cases/civil-cases). Court process page read 2026-12-11. Describes the filing of the opening complaint, the relief a plaintiff asks for, settlement by agreement, and decisions by a judge in a trial without a jury.
+
+- **S47:** Federal Judicial Center, [Court Officers and Staff: Commissioners](https://www.fjc.gov/history/administration/court-officers-and-staff-commissioners). Institutional history read 2026-12-12. It describes commissioners' appointment by circuit courts, the transfer of appointment authority to district courts in 1896 and the Federal Magistrates Act of 1968.
+
+- **S48:** U.S. District Court for the District of Maine, [U.S. Magistrate Judges in the District of Maine](https://www.med.uscourts.gov/sites/med/files/US_Commissioners_and_US_Magistrates.pdf), pp. 1, 4–5. Cited court history and roster pages read 2026-12-12. Page 1 gives the 1990 title change. The roster gives examples of magistrates' service dates and duty stations.
+
+- **S49:** National Archives, [Federal Court Records: Part 05](https://www.archives.gov/publications/microfilm-catalogs/fed-courts/part-05.html), General Records of Courts section. Microfilm catalog section read 2026-12-12. It identifies U.S. commissioner appointment orders as one type of entry in court minutes.
+
+- **S50:** U.S. House of Representatives, [Congressional Record, vol. 28, p. 2403](https://www.govinfo.gov/content/pkg/GPO-CRECB-1896-pt3-v28/pdf/GPO-CRECB-1896-pt3-v28-11.pdf#page=41), 1896. Cited debate page read 2026-12-12. Representative Underwood cited commissioner listings in the Official Register. The speech does not specify the edition.
+
+- **S51:** John P. Deeben, National Archives, [The Official Register of the United States, 1816–1959](https://www.archives.gov/publications/prologue/2004/winter/genealogy-official-register.html), *Prologue*, Winter 2004. National Archives scope article read 2026-12-12. It describes changes to coverage by edition and dates the final issue to 1959.
+
+- **S52:** National Archives, [US District and Circuit Court Records (Indianapolis)](https://www.archives.gov/chicago/finding-aids/courts/us-courts-indianapolis.html). Finding aid read 2026-12-12. Its clerk's records entries list circuit and district court volumes recording U.S. commissioner appointments.
+
+- **S53:** Judy G. Russell, The Legal Genealogist, [Learning the law](https://www.legalgenealogist.com/2022/01/26/learning-the-law/), published 2022-01-26. Supplied community post excerpt read 2026-12-12. Russell suggests opening recorded sessions from Past Presentations and lists the 14 January 2021 case-law session. The live post showed a verification screen. S54 and S55 confirm the listing and the session’s scope.
+
+- **S54:** Law Library of Congress, [Past Presentations](https://www.loc.gov/research-centers/law-library-of-congress/researcher-resources/legal-research-institute/past-presentations?sp=1&st=slideshow). Presentation listing read 2026-12-12. The list links to the catalogue entry for *U.S. Case Law Research*.
+
+- **S55:** Library of Congress, [U.S. Case Law Research](https://www.loc.gov/item/2024697372/). Video catalogue entry read 2026-12-12. It dates the recording to 2021-01-14 and describes its sections on federal court opinions, records and briefs. The recording and transcript were not reviewed.
+
+- **S56:** Law Library of Congress, [Federal Court Decisions](https://guides.loc.gov/case-law/federal-courts). Research guide page read 2026-12-12. It identifies *United States Reports*, the *Federal Reporter* and the *Federal Supplement*, with their reporter abbreviations.
+
+- **S57:** Law Library of Congress, [Dockets and Court Filings](https://guides.loc.gov/case-law/dockets-court-filings). Research guide page read 2026-12-12. It distinguishes opinions from underlying filings and links separately to the Supreme Court and federal appellate records-and-briefs guides.
+
+- **S58:** Law Library of Congress, [U.S. Federal Appellate Courts: Records and Briefs](https://guides.loc.gov/federal-appellate-court-records-briefs). Research guide introduction read 2026-12-12. It describes print and microform collections with holdings that vary in completeness by circuit.
+
+- **S59:** Diana Elder, Family Locket, [Outcast: William “Shoot’em Up Dick” Shults (1864-1949)](https://familylocket.com/outcast-william-shootem-up-dick-shults-1864-1949/), published 2023-02-26. Community post read 2026-12-12. It transcribes a *Williams News* arrest report dated 24 May 1917 that gives the defendant, reported charge and relative arrest date and names Tucson as the place of the federal court session. The method is inferred from the notice. The original issue and any corresponding court entry were unexamined.
+
+- **S60:** Federal Judicial Center, [Federal Court Authorized Meeting Places](https://www.fjc.gov/history/exhibits/graphs-and-maps/federal-court-authorized-meeting-places). Meeting-places overview read 2026-12-12. It describes court meeting places by period and explains that authorization does not establish that a court actually sat there in a given year.
+
+- **S61:** National Archives at Boston, [Digitized U.S. District Court Name Indexes and Dockets](https://www.archives.gov/boston/finding-aids/digitized-indexes). Finding-aid introduction read 2026-12-12. It describes the use of dockets to trace parties, filings and proceedings and to confirm case details found in indexes.
+
 ## Credits
 
 - National Archives, Federal Judicial Center, U.S. Statutes at Large and Genealogy Gems (S20–S27) — Retrieval guidance, period law, show notes and reproduced court papers paraphrased with attribution (adapted)
@@ -93,3 +131,10 @@ as the presenters reported them. No AI transcription method is adopted here.
 - FamilySearch and Ancestry collection descriptions, cited as S33, S34, S39 and S41 — Third-party collection descriptions paraphrased with attribution (adapted)
 - U.S. National Archives guides, cited as S35, S36, S38 and S42 — U.S. federal government publications paraphrased with attribution (adapted)
 - Craig R. Scott, Just Genealogy, cited as S40 — Third-party video content paraphrased with attribution (adapted)
+- Judy G. Russell, The Legal Genealogist, cited as S53 — Third-party blog excerpt paraphrased with attribution (adapted)
+- Library of Congress, cited as S54–S58 — U.S. federal government catalogue and research guidance paraphrased with attribution (adapted)
+- Roberta Estes, DNAeXplained, cited as S43 — Third-party article paraphrased with attribution (adapted)
+- U.S. District Court for the Middle District of Florida, Federal Judicial Center and Administrative Office of the U.S. Courts, cited as S44–S46 — U.S. federal government publications paraphrased with attribution (adapted)
+- Federal Judicial Center, U.S. District Court for the District of Maine, National Archives and U.S. House of Representatives, cited as S47–S52 — U.S. federal government publications paraphrased with attribution (adapted)
+- Diana Elder, Family Locket, cited as S59 — Third-party blog, paraphrased with attribution (adapted)
+- Federal Judicial Center and National Archives, cited as S60 and S61 — U.S. federal government publications paraphrased with attribution (adapted)

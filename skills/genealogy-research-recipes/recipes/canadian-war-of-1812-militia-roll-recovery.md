@@ -20,6 +20,12 @@ router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Ocea
 
 Identify the unit and province before reading a miss as a limit on service evidence. Library and Archives Canada’s War of 1812 guide lists separate militia series for 1812–1815. For Upper Canada use RG9 I-B-7, volumes 1–39, reels T-10379 to T-10392. For Lower Canada use RG9 I-A-7, volumes 1–21, reels T-10369 to T-10378. For British forces follow the guide’s separate War Office route [S2 @2026-12-09].
 
+## Use the officer roster to identify the unit
+
+For a reported militia officer, search the Upper or Lower Canadian militia section of L. Homfray Irving’s *Officers of the British Forces in Canada During the War of 1812–15*. Record the rank, battalion and page as printed. Use the battalion to select the unit rolls and check any discrepancy between the reported and printed ranks against dated service records [S3] [S4].
+
+If the entry could refer to a father or his same-named son, calculate each man’s age at the service date, or his age range during the war if the entry is undated. Use the comparison to prioritize follow-up and leave the entry unassigned until a record distinguishes the two [S3].
+
 ## Browse the unit rolls and record coverage
 
 Miles Meyer points to digital copies of filmed War of 1812 material [S1 @2026-12-09]. Open the archival description for the militia series you need, choose **View lower-level descriptions**, then select a reel and browse by regiment or unit. Library and Archives Canada says these muster rolls and pay lists cannot be searched by name [S2 @2026-12-09]. Record the unit, return period, volume, reel and image or page you inspected. Keep any unread section open.

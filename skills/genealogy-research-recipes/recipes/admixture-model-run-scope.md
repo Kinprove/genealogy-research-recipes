@@ -92,6 +92,8 @@ Repeat a run with the identical target, panel, mode and settings. In repeated R5
 
 **Choose the report by population count.** Use Closest Populations, formerly the "Single origin" view in Genetic Similarities, to rank individual ancient populations [S28 @2026-11-20] [S29 @2026-11-20] [S31 @2026-11-20]. Use Genetic Similarities' dual-origin and triple-origin views for models combining two or three populations, respectively [S29 @2026-11-20] [S31 @2026-11-20]. Read both reports against the provider's full reference panel and keep the origin-tailored Breakdown in its own row [S29 @2026-11-20].
 
+**Record the display cutoff.** Closest Populations lists the 50 highest-ranked individual populations [S29 @2026-12-12]. Each Genetic Similarities view lists the 50 best-fitting combinations [S29 @2026-12-12] [S32 @2026-12-12]. Record a missing population or combination as unlisted in the selected view. Leave panel membership and ancestry unresolved from that omission alone.
+
 **Record the map region.** Use the region dropdown in Genetic Distance Maps. MyHeritage suggests "Europe" for finer detail when examining European origins. Choose "Global" to see the tester's position relative to all samples and populations in the reference panel [S28 @2026-11-20] [S29 @2026-11-20]. Record the region alongside the plot.
 
 ## 4. Test a minor component with reruns that change one input

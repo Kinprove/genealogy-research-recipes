@@ -106,6 +106,48 @@ screenshots, index entries and real family examples are not reproduced.
   Used for Johannes as John and Jacobus as a possible form of James. The guide also
   gives Jacob for Jacobus, so the Latin form alone cannot choose an English name or identify a child.
 
+- **S19:** Diana Elder, [Back to the Basics with Immigration Records: Part 1 – Getting Started](https://familylocket.com/back-to-the-basics-with-immigration-records-part-1-getting-started/),
+  community article published 2023-09-29. Search-result excerpt read 2026-12-11.
+  The excerpt gives the exact Latin month heading, a separate day number and a fold obscuring
+  witness and residence text. The article page and register image could not be opened.
+- **S20:** Nicole Elder Dyer and Diana Elder, [RLP 297: Immigration Records Part 1](https://familylocket.com/rlp-297-immigration-records-part-1/),
+  community podcast page published 2024-03-18. Marriage segment of the transcript read 2026-12-11.
+  At 19:55–21:29, Dyer describes the March heading, the separate day number and the folded edge.
+  The transcript garbles the Latin, so the literal heading comes from S19. Audio and the original
+  register were outside this source check.
+- **S21:** BYU Family History Library, [The Ultimate Latin Guide](https://familyhistory.lib.byu.edu/0000018f-c0fb-d70f-a3df-caffc8610000/belgium-church-records-latin-handout-liz-hutchison-19-aug-2022-pdf#page=1),
+  church-register handout. Date table read 2026-12-11. It gives *mensis* for month and
+  *Martius* for March.
+- **S22:** Charlton T. Lewis and Charles Short, [incĭpĭo](https://atlas.perseus.tufts.edu/dictionaries/entry/urn:cite2:scaife-viewer:dictionary-entries.atlas_v1:lat.ls.perseus-eng2-n22350/),
+  *A Latin Dictionary*, via Scaife ATLAS. Dictionary entry read 2026-12-11. The definition
+  supports reading *incipit* as “begins.”
+- **S23:** FreeREG, [Entering data from registers](https://www.freereg.org.uk/information-for-transcribers/entering-data-from-registers),
+  transcriber guidance. Dates guidance read 2026-12-11. It distinguishes missing and unreadable
+  days from known months and years. Used for preserving the precision of the reading.
+- **S24:** Wake Forest University, Z. Smith Reynolds Library, [Transcription Conventions](https://zsr.wfu.edu/special/research/guides/transcription-conventions/),
+  archival transcription guidance. Gaps in text guidance read 2026-12-11. It marks the affected
+  portion as a gap when folds and other damage prevent a full reading. Used for marking
+  obscured text in the research notes.
+- **S25:** Nicole Elder Dyer, [Finding Thomas Delaney: Using Irish Naming Conventions and the Research Like a Pro Process](https://familylocket.com/finding-thomas-delaney-using-irish-naming-conventions-and-the-research-like-a-pro-process/),
+  community article published 2025-01-19. Public post read 2026-12-11. Dyer summarizes Susan
+  McKee's webinar from her notes with AI assistance. The post describes using adjoining
+  townlands to narrow a baptism search and offers a possible marriage in the bride's home parish.
+  It attributes the cross-reference, NLI map and page-by-page browse suggestions to McKee.
+  The webinar and the underlying family records were outside this source check. The live NLI
+  map could not be opened during this review.
+- **S26:** Shane Wilson, [Catholic Parishes and Civil Parish Links - c1837](https://www.swilson.info/rcparishlink.php),
+  provider catalogue. Public form and search description read 2026-12-11. Its Civil Parish
+  option takes a county and civil parish and describes links to one or more Catholic parishes.
+  The provider identifies the historical sources for the cross-reference. The form was read
+  without submitting a query.
+- **S27:** Melanie McComb, American Ancestors, [Finding Irish Ancestors: A Guide to Civil and Church Records](https://www.americanancestors.org/sites/default/files/2026-03/Class%203_Leveraging%20Church%20Parish%20Records_handout.pdf#page=3),
+  course handout. Roman Catholic marriage section read 2026-12-11. The handout identifies the
+  bride's parish church as the traditional wedding venue. Used to justify checking that parish
+  as a candidate. The custom does not establish where any individual wedding took place.
+- **S28:** Placenames Database of Ireland, [How to browse](https://www.logainm.ie/en/about/browsing),
+  provider help. Hierarchy links section read 2026-12-11. It documents the civil parish and
+  county links on a townland entry. Used for identifying the geographical inputs to S26.
+
 ## Credits
 
 - Community sources S3, S4 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -114,3 +156,5 @@ screenshots, index entries and real family examples are not reproduced.
 - Family Tree Magazine interview with Brendan Scott (S14) — Third-party content, rights retained by its owners. Paraphrased coverage-change lead (adapted)
 - Kinprove — original procedural synthesis of NLI Irish Catholic parish-register image recovery; coverage and access facts checked against NLI, Findmypast, RootsIreland and FamilySearch pages (O3–O5) — FSL-1.1-MIT (kinprove-original)
 - Claire Bradley and Ulster Historical Foundation, S17–S18 — Research guidance paraphrased with attribution (adapted)
+- Diana Elder and Nicole Elder Dyer, S19–S20 — Third-party content, rights retained by its owners. Paraphrased observations about register layout and legibility (adapted)
+- Nicole Elder Dyer and Susan McKee (S25) — Third-party content, rights retained by its owners. Paraphrased parish-selection and register-browsing guidance (adapted)

@@ -64,6 +64,8 @@ Gather these before searching:
 
   One presenter and the FamilySearch Wiki give 1562 for Trent [S2], [S11]. Use the decree dates above. Take each parish's first year from its own list of books.
 
+**Search forward from a First Republic gap.** If the family drops out of the records during the First Republic (1910–1926) [S35], look for the family's later baptisms, marriages and burials in the Catholic parish registers [S34]. Check the date span of each parish series and include books from after 1926 where they survive [S36]. Use the later entries as leads back to the gap.
+
 ## 2. Find who holds the book before you search
 
 **Privacy gate:** <!-- privacy-gate: request --> A certificate (certidão) ordered for an entry still inside its threshold (the last step in this list) names people who may be living; answer the privacy gate in `SKILL.md` before you order it.
@@ -107,7 +109,9 @@ Gather these before searching:
 - **Portalegre baptisms (1859–1911).** Search *Portugal, Portalegre, Catholic Church Baptisms*. Record the child's birth year separately from the baptism date and place, and compare the parents' names [S25 @2026-11-22], [S29 @2026-11-22].
 - **Porto and Viana do Castelo deaths.** Search *Portugal, Porto, Catholic Church Deaths* for either district. Use the birth year and death date and place to distinguish candidates, and compare any parents or spouse listed [S25 @2026-11-22], [S30 @2026-11-22].
 
-**Return to the parish book.** Use the event place and date to find the book in the holding archive's catalogue. For hits in either Porto index, start with the Arquivo Distrital do Porto, including for entries from Viana do Castelo [S26 @2026-11-22], [S30 @2026-11-22]. Browse by parish and year in FamilySearch's district image collections for Porto and Viana do Castelo [S31 @2026-11-22], Setúbal [S32 @2026-11-22], or Portalegre [S33 @2026-11-22]. If a name search misses, check the parish books for the event year.
+**Search the Catholic marriage indexes.** Use *Portugal, Porto, Catholic Church Marriages* for Porto. Include it for Viana do Castelo, where it covers some parishes [S37 @2026-12-11], [S38 @2026-12-11]. Use *Portugal, Setúbal, Catholic Church Marriages* for Setúbal [S37 @2026-12-11], [S39 @2026-12-11]. Compare both spouses' names and any parents listed [S38 @2026-12-11], [S39 @2026-12-11].
+
+**Return to the parish book.** Use the event place and date to find the book in the holding archive's catalogue. For hits in the Porto indexes, start with the Arquivo Distrital do Porto, including for entries from Viana do Castelo [S26 @2026-12-11], [S30 @2026-12-11], [S38 @2026-12-11]. Browse by parish and year in FamilySearch's district image collections for Porto and Viana do Castelo [S31 @2026-12-11], Setúbal [S32 @2026-12-11], or Portalegre [S33 @2026-12-11]. If a name search misses, check the parish books for the event year.
 
 ## 4. Search the marriage-process file and other series separately
 

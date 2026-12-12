@@ -4,13 +4,13 @@ title: "Find a digitized newspaper by title, place and issue date"
 summary: "Use Newspaper Finder to discover alternate hosts for a historical newspaper and verify whether a host carries the target issue."
 kind: "platform"
 scope: {"platforms": ["Newspaper Finder"], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "NEWSPAPER-FINDER-TITLE-COVERAGE-01", "text": "A listed year range is a lead to the host. Confirm the target issue in the host's own holdings."}]
 handoff: ["newspapers-com-search-recovery", "historical-newspaper-section-search", "local-repository-uncatalogued-holdings"]
 checked: "2026-11-20"
 checked_basis: "Read 2026-11-20"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "Records by type", "group": "Newspapers", "order": 3830}
 ---
 
@@ -26,9 +26,19 @@ Use Catalog for a title-first lookup. Enter the newspaper's title or a distincti
 
 Start a locality search with all databases and narrow by state or province where applicable. If the target town has no listing, zoom out across county lines and inspect pins near the historical locality even where the modern map has no town label. If the event date is uncertain, compare map results for successive plausible date windows [S2 @2026-11-22] [S5 @2026-11-22].
 
+If a locality search turns up no online paper for the target years, record the gap as of the search date [S52 @2026-12-12]. Repeat the same locality and year search in Newspaper Finder when you reopen the case, since its catalogue adds providers and refreshes existing listings [S12 @2026-12-12].
+
 ## Compare hosts and confirm the issue
 
 Compare rows for the same title and choose the hosts whose listed runs cross the event date. Check any free host among them. Follow the title to the host and inspect its issue list for the exact date. Determine whether that issue can be searched or must be browsed. Use the host's own holdings and issue access when deciding whether a subscription would help [S1 @2026-11-20] [S3 @2026-11-20].
+
+If one article is the reason to subscribe, verify that it appeared in the edition the host carries before recommending payment [S54]. Inspect any visible result that identifies the article or read it in an accessible copy of the same edition and match its page to the host's holdings. If you have only an issue listing or a page-level keyword hit, report that access to the article is unconfirmed [S55].
+
+Before buying an individual subscription, check public and academic library database lists for **Newspapers.com Library Edition** or **NewspaperArchive**, following the suggestion from the available excerpt [S36 @2026-12-11] [S37 @2026-12-11] [S38 @2026-12-11] [S39 @2026-12-11]. Check the library's coverage for the publication place and whether access is remote or on site [S37 @2026-12-11] [S38 @2026-12-11] [S39 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The member link carries the signed-in user's National Genealogical Society access authorization to NewspaperArchive [S32 @2026-12-11].
+
+If the user has a paid individual National Genealogical Society (NGS) membership, use **Access NewspaperArchive** from the signed-in NGS account before considering a separate subscription [S31 @2026-12-11] [S32 @2026-12-11]. In NewspaperArchive's **Publications** list, filter by **Location**, **Newspaper Name** or **Date Range**, then verify the exact issue date [S33 @2026-12-11].
 
 When a Google News Archive listing omits the publication place, open the front-page scan of an issue from the target period and transcribe the place printed in the masthead. If the masthead gives no place, check the publisher's statement. Record the place as printed with the issue date and page URL, then compare it with the place and dates in the title record before treating similar listings as the same newspaper [S5 @2026-11-23] [S27 @2026-11-23] [S28 @2026-11-23].
 
@@ -36,7 +46,15 @@ When a Google News Archive listing omits the publication place, open the front-p
 
 For a U.S. title, search the Library of Congress **Directory of U.S. Newspapers in American Libraries** by title or publication place. Use its publication dates, place and links to preceding and succeeding titles to identify which paper and masthead to look for on the target date. Follow any digitized-issue or holding-library links and compare their issue or holdings lists against the title's publication span. If two papers shared a masthead, keep their runs separate by publication place and title record [S5 @2026-11-22] [S6 @2026-11-22] [S7 @2026-11-22] [S8 @2026-11-22] [S9 @2026-11-22].
 
+To find German-language newspapers published in Pennsylvania, open **Advanced Search** in the directory. Set **State/Province (Geographic Coverage)** to **Pennsylvania** and **Language** to **German** [S46 @2026-12-12] [S47 @2026-12-12] [S48 @2026-12-12]. Open a matching title's **Libraries that Have It** tab to check for holdings that cover the target date, even if Chronicling America has no digitized match [S47 @2026-12-12].
+
+Use the coverage map from the available excerpt to find titles in the Library of Congress's free **Chronicling America** collection [S36 @2026-12-11] [S40 @2026-12-11]. In **Exploring Chronicling America Newspapers**, narrow the timeline to the target years and inspect the dots near the publication place [S41 @2026-12-11]. In **All Digitized Titles**, open the matching title's digitized issues and check for the exact date [S42 @2026-12-11].
+
 To look for a smaller U.S. archive, follow the state links in The Ancestor Hunt's **Newspaper Links**. For Advantage Archives, also search **Community History Archives** by publication place or partner institution and open the local archive's title list. Check the institution's own holdings page if no online run turns up [S5 @2026-11-22] [S6 @2026-11-22] [S10 @2026-11-22] [S11 @2026-11-22] [S12 @2026-11-22].
+
+To find another host, browse Cyndi's List under **Newspapers → General Resources** [S52 @2026-12-12] [S53 @2026-12-12]. Follow leads for the publication place and confirm the target issue in the host's own holdings.
+
+Check **Fulton History (Old Fulton NY Post Cards)** for titles from New York, other U.S. states and Canada [S31 @2026-12-11] [S34 @2026-12-11]. Use the title as indexed in a Boolean **Filename contains** search, then confirm the issue date on the scan [S35 @2026-12-11].
 
 If Newspaper Finder does not surface a host, open **Projects** on Veridian's website and choose **Newspaper Collections**. Scan the project descriptions for the publication place, period and type of newspaper. Follow a matching project's link to the institution's collection, open the title and verify the exact issue date [S24 @2026-11-23] [S25 @2026-11-23].
 
@@ -44,7 +62,13 @@ For Japanese diaspora newspapers, use the title or publication-place browse link
 
 When the country or title has sparse results in Newspaper Finder, check the country's own newspaper collections. For Dutch titles, look in **Delpher** and check the Dutch national library's newspaper catalogue for print holdings if the target issue is missing online [S5 @2026-11-22] [S13 @2026-11-22].
 
+For a Swedish daily, open **Om innehållet i Svenska tidningar** and check the linked newspaper list for the title's digitized date ranges and any listed gaps [S15 @2026-12-12] [S50 @2026-12-12]. Use **Alla titlar** to select the paper, leave the keyword field empty and filter by year to look for the target issue [S44 @2026-12-12].
+
+A remote keyword match can locate a protected page while its scan and surrounding text remain hidden [S15 @2026-12-12] [S44 @2026-12-12]. For a protected scan, follow the suggestion from the available excerpt [S49 @2026-12-12] and use **Bibliotek med full tillgång** to choose a reading location in Sweden [S51 @2026-12-12]. Confirm the exact issue on site.
+
 For a Swedish title missing from **Svenska tidningar**, check the National Library of Sweden's holdings in **Libris**. Read the coverage through 1906 as the library's collection of Swedish daily newspapers, with selected periodicals. For example, if *Stockholm Gazette* is missing from your search, check Libris record 2811179 for the library's holdings [S14 @2026-11-22] [S15 @2026-11-22] [S16 @2026-11-22].
+
+For historical Finnish-language material in the Swedish press, check *Haaparannanlehti*, *Pohjola* and *Pohjolan sanomia* under **Alla titlar** in **Svenska tidningar** [S14 @2026-12-12] [S43 @2026-12-12] [S45 @2026-12-12]. Narrow the title's issue list by year and open the scan for the target date [S44 @2026-12-12]. The archive offers free remote reading for digitized issues older than 100 years [S15 @2026-12-12].
 
 For a historical German title, use the **Deutsches Zeitungsportal** to search the digitized text or browse by publication place, title or calendar date. Use the **Zeitschriftendatenbank (ZDB)** to check publication dates, predecessor and successor titles, related editions and libraries reporting holdings. Follow an available full-text link. Check that the opened issue bears the target date. A miss in the digitized collection leaves the wider holdings search open [S29 @2026-12-09] [S30 @2026-12-09].
 

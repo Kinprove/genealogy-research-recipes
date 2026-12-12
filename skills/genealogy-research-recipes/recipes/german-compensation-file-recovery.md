@@ -10,7 +10,7 @@ guardrails: [{"id": "GERMAN-COMPENSATION-FILE-RECOVERY-01", "text": "The hit tel
 handoff: []
 checked: "2026-11-07"
 checked_basis: "checked 2026-11-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "Western Europe", "group": "Germany", "order": 1250}
 ---
 
@@ -18,7 +18,7 @@ router: {"section": "Western Europe", "group": "Germany", "order": 1250}
 
 Use this recipe when a German postwar compensation index returns a name. That means a Lastenausgleich file at the Bundesarchiv's Lastenausgleichsarchiv (LAA, Bayreuth), or a Wiedergutmachungsamt (WGA) case at the Landesarchiv Berlin. Use it before you order the file, before you call the hit "the ancestor's claim", and before you read a no-hit for a relative as meaning no file mentions them. The hit tells you a file exists for one indexed applicant or injured party. It does not tell you who filed the claim, which relatives the file names, or whether the indexed person is yours.
 
-Scope: this recipe covers the Lastenausgleich series reached through invenio and the Berlin WGA case titles. Section 1 also says where BEG compensation files are held, but a BEG hit, like a hit in any other compensation index, needs its own route: do not apply the search syntax or access rules below to it.
+The index procedures cover Lastenausgleich in invenio and Berlin WGA case titles. Use section 1 to choose a holding when the lead names a compensation office or programme, or concerns a property loss. For other compensation series, use the holder’s own search and access rules.
 
 For the general rule that an index entry or no-hit is not the file's contents, use [archival image coverage verification](archival-image-coverage-verification.md). For the same locator-and-claimant pattern in another country, see [US military pension file recovery](us-military-pension-file-recovery.md). For scoping a zero-hit query to what the field covers, use [corpus-seeded name searches across scripts and OCR](corpus-seeded-name-search.md) and [FamilySearch workflows § 13](familysearch-practical-record-workflows.md). Same-name and identity rulings belong in [evidence/proof judgment](evidence-proof-judgment.md). Keep the request log in the format of the [research log](research-documentation.md).
 
@@ -46,6 +46,22 @@ For the general rule that an index entry or no-hit is not the file's contents, u
 
 Use *Wiedergutmachungsakten* as an umbrella search term for records of redress for Nazi persecution. When a lead concerns individual compensation, search for *Entschädigungsakten*. For restitution of property sold under coercion or unlawfully seized, search for *Rückerstattungsakten* [S17].
 
+**Baden-Württemberg BEG files.** Use the historical compensation office to choose the case-file series [S22 @2026-12-11]. For Stuttgart use Staatsarchiv Ludwigsburg EL 350 I, for Karlsruhe use Generallandesarchiv Karlsruhe 480, for Freiburg use Staatsarchiv Freiburg F 196/1 and F 196/2, and for Tübingen use Staatsarchiv Sigmaringen Wü 33 T 1 [S17 @2026-12-11]. The pilot digitised selected case files [S23 @2026-12-11]. If a catalogue entry has no scan, record the file’s signature and check access under section 6.
+
+**International Organization for Migration (IOM) compensation files.** Use Bundesarchiv B 439 for IOM claims for forced labour or property loss [S22 @2026-12-11] [S23 @2026-12-11] [S24 @2026-12-11]. The holding also covers cross-applications filed under both the German forced-labour programme and the Holocaust Victim Assets Programme (Swiss Banks) [S23 @2026-12-11]. Online release is subject to legal limits [S23 @2026-12-11]. Keep the search open after a portal miss.
+
+**Lastenausgleich files for property losses under Nazi persecution.** Look for the *Verfolgtenakten* in **ZLA 1**. The project uses that term for proceedings under the *11. Leistungsdurchführungsverordnung* for property of people persecuted by the Nazi regime [S22 @2026-12-11] [S23 @2026-12-11]. For a rejected claim about Jewish property, check **ZLA 3** [S23 @2026-12-11]. Record catalogue visibility and access to a scan separately.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Searching for either party sends their name and any identifying search terms to the Bundesarchiv’s invenio. Answer the privacy gate in `SKILL.md` before submitting details about anyone who may be living.
+
+**Transfers of Jewish property through Aryanization.** Search the known names of the transferor and the acquirer separately in the Lastenausgleich person search. Bayreuth holds files of survivors, heirs and acquirers [S15 @2026-12-11]. The Wiedergutmachung project describes the identification of related ZLA 1 files as a cataloguing task [S22 @2026-12-11] [S23 @2026-12-11]. Keep the search for either party’s file open after a name miss.
+
+**Compensation leads in tracing files.** According to the presenter, check the International Tracing Service (ITS) tracing and documentation (T/D) file for the German office that handled a survivor’s compensation claim [S18†]. Read the compensation correspondence and record the office name as written, the document date and any German case number [S19]. Keep the German case number separate from the ITS T/D reference. Use the office as a lead to the German claim file in section 6.
+
+**Privacy gate:** <!-- privacy-gate: contact --> A routing inquiry sends the researcher’s contact details and any necessary identifying details about the survivor to Yad Vashem reference staff. Answer the privacy gate in `SKILL.md` before sending it.
+
+According to the presenter, ask Yad Vashem’s reference staff which German office to try if the correspondence leaves the office unclear [S18† @2026-12-11]. Use this option if Yad Vashem helped locate the tracing file [S20 @2026-12-11].
+
 ## 2. Record every hit as a row with separate locator fields
 
 For each hit, copy these fields exactly and keep each one separate:
@@ -70,6 +86,10 @@ The ZLA 1 title limits that series to positive decisions [S16]. A researcher rec
 - **Search inside the file for relatives, co-owners and witnesses.** A person mentioned only in testimony or a Gemeindeseelenliste can be absent from the person index. Record which pages or lists you inspected. For a protected or unavailable file, use the privacy checkpoint in section 6 before submitting a named-person lookup. Log the archive’s reply. Until then distinguish a zero-hit index query from an in-file search [S1].
 - **Record kin declarations in their claim context.** An applicant reported only his current wife although the researcher knew of two grandchildren [S1]. Copy the form’s question and the answer, then check the relatives independently.
 
+**Citizenship stated on the application.** According to the presenter, check the compensation application for a citizenship declaration when investigating German citizenship restitution [S26†]. In a BEG case file, copy any *Staatsangehörigkeit* declaration from the first application with the page, the filing date and whose citizenship it describes. Distinguish the declaration from a catalogue value inferred from the file [S27]. Treat the declaration as a lead to status at filing. Check earlier status against any dated passport application or historical residence registration already in hand [S28] [S29].
+
+**Rules named in a decision.** Use the Wiedergutmachung portal’s *Gesetze* collection to find the version that matches the jurisdiction and date cited in the file. Follow its references to the original publication or the archival copy, including the Bundesarchiv scans listed there [S22 @2026-12-11] [S25 @2026-12-11].
+
 ## 5. Estimate family content from the applicant's role before ordering
 
 Participants reported that content varies from file to file. Many files are mostly about property and assets and say little about people. [S1] Use the applicant's role to set expectations:
@@ -87,7 +107,7 @@ Participants reported that content varies from file to file. Many files are most
 
 ## 6. Order by exact signature and log each access state with dates
 
-- **Privacy gate:** <!-- privacy-gate: request --> A file request asks the archive for postwar files that name applicants, heirs, relatives and witnesses who may still be living. Answer the privacy gate in `SKILL.md` before each request, including requests for B Rep. 032 trustee files.
+- **Privacy gate:** <!-- privacy-gate: request --> A file request asks the archive for postwar files that name applicants, heirs, relatives and witnesses who may still be living. A request based on a tracing file sends the German case locator and any required identifying or kinship details to the German office or archive holding the claim file. Answer the privacy gate in `SKILL.md` before each request, including requests for B Rep. 032 trustee files.
 - **Request by exact signature.** Specify whether you need a copy of a known file or a search within unindexed material. A request for an Ortsplan can likewise use its own signature [S1 @2026-11-19]. For WGA copies, check the Landesarchiv’s fee or exemption for the requested files (see below) [S2 @2026-11-19], [S13 @2026-11-19].
 - **LAA forms.** Record the Benutzungsantrag, any declaration accepting costs and the date of the access review (Zugänglichkeitsprüfung) as separate steps [S1 @2026-11-19]. The Bundesarchiv describes its pilot as a way to reduce time spent on rights checks [S15 @2026-11-19].
 - **Pilot procedure.** The Bayreuth page, checked 2026-11-19, describes a pilot procedure for LAA use. Under it, requesters receive three documents: [S15 @2026-11-19]
@@ -110,6 +130,8 @@ Participants reported that content varies from file to file. Many files are most
   Distinguish archive processing time from time awaiting the requester’s reply. One log records access-review forms in 2021, their return in 2023 and delivery in 2024 [S1 @2026-11-19]. Use the archive’s own estimate and invoice for the current request.
 - **Digitised copy in invenio.** A digitised file appeared while the request was still pending, and the request for online access produced no commitment to complete it [S1 @2026-11-19]. Log the visible copy, the request and the access decision separately. Check what your authorised account can actually open [S15 @2026-11-19].
 - **Reading room.** The Bayreuth site requires an approved research project and an appointment for reading-room use. [S15 @2026-11-19] Protection periods (Schutzfristen) apply, and there are forms for shortening them. A participant said that once these forms are done, you view the files or digitised copies in the reading room under your access profile. [S1 @2026-11-19]
+
+**Request the German application identified in a tracing file.** Check which office or archive now holds the named authority’s files [S21 @2026-12-11] [S13 @2026-12-11]. After clearing the request privacy gate above, use that holder’s published request channel to ask for a copy of the compensation application. Give the historical office name and the German case number, or cite the dated correspondence if it gives no case number. Include only the identity and kinship details the holder requires.
 
 **Free copies for relatives in Berlin.** The Landesarchiv Berlin says that relatives of people persecuted by the Nazis, or people they authorise, can have up to ten files a calendar year digitised free of charge for research into the persecution. Besides compensation files, the quota covers files from its other holdings, such as Wiedergutmachung or prison files, when they concern the persecution. Other scans and digital copies can cost fees under the archive's fee schedule. In that case the archive sends a quote in advance. [S13 @2026-11-12]
 

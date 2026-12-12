@@ -36,7 +36,11 @@ Extract the names, historical addresses and stated relationships of relatives an
 
 ## Test the intended journey
 
+Treat registration with the IKG emigration department as evidence that the applicant intended to leave Austria, even when no destination is recorded. [S4] [S5]
+
 Record application date, proposed destination and stated travel date in separate fields. Use the proposal to target a departure record, passenger list or arrival record where available. Treat the proposed destination as an intention until a separate record documents travel. [S1] [S4]
+
+For a Reich-stamped passport linked to a Vienna application, read the validity wording. Record an endorsement such as *für Ausland, zur Auswanderung* as limiting the passport to emigration [S7]. Date departure from a stamp that records a crossing or from a separate travel record [S8]. Use another holder’s passport only to identify the document type, following the example from the available excerpt [S6].
 
 ## Handoffs
 

@@ -132,6 +132,34 @@ For the first Catalog inventory, use **Place** and leave **Availability** set to
 Switch to **Online** only for a digital-access pass, and check each result's access separately.
 The **Online** filter can include items whose images are restricted at home [S141 @2026-11-20].
 
+For a U.S. county, try the county name and state and select the suggestion marked **County**
+for the period you need. If the query with the word “County” gives no match, retry with the
+name and state alone [S225 @2026-12-11], [S226 @2026-12-11].
+
+If the Catalog’s **Place** search offers the same county under both historical and modern
+jurisdictions, run each suggestion separately. Open the relevant record categories and compare
+the entry links. Count an entry once if both searches reach it [S235 @2026-12-11], [S236 @2026-12-11].
+
+If a Catalog search under a former district misses the series, check the successor jurisdictions. For
+Pendleton District deeds, try Anderson County according to the lead in the supplied transcript
+excerpt [S312† @2026-12-12]. Use the Anderson County Library System’s link to the conveyance books
+in Catalog entry 296924 [S313 @2026-12-12]. For archival holdings, check the Pendleton District
+conveyance books under series L 53001 in the South Carolina Department of Archives and History
+guide [S314 @2026-12-12].
+
+To find titles without an online listing, run the same Catalog place query with **Any** and
+**Online**. Expand subjects whose **Any** count is higher, compare the titles in the two runs,
+and open the additional entries. Use the counts to choose where to look. Decide whether the
+specific volumes need an onsite visit from their copy and film rows [S225 @2026-12-11],
+[S226 @2026-12-11], [S204 @2026-12-11].
+
+According to the supplied *Genealogy Tip of the Day* excerpt, the Catalog has separate fields
+for text clues and identifiers [S203† @2026-12-11]. When a citation gives a call number or a film, fiche or DGS
+number, start with **Call Number** or **Film/Fiche/Image Group Number (DGS)** as appropriate.
+Enter film, fiche and DGS numbers without leading zeros. For a known work, use **Titles** or
+**Author**. For a family history, try **Surnames**. For a topic, compare **Subjects** and
+**Keywords** [S204 @2026-12-11]. Check the result for the intended work, film or image group.
+
 According to a 2022 transcript excerpt, the county inventory demonstration uses **Any** before
 working out where each item can be viewed [S140†].
 
@@ -148,6 +176,36 @@ still needs its original entry. Sources: [Jewish genealogy](https://www.youtube.
 [Danish places](https://www.youtube.com/watch?v=iA8SSSgUzyc),
 [Sweden](https://www.youtube.com/watch?v=T_fRRUa4lYY); their 2017–2022 search fields may differ now.
 
+For a U.S. congregation, open **Church Records** in the county or town’s Catalog **Place**
+results when it appears [S223 @2026-12-11]. Read the entry’s title and description for a
+transcriber or translator. When a digitized item is a transcription, log the copy you
+examined and keep the original register outstanding until you inspect it [S220 @2026-12-11],
+[S224 @2026-12-11].
+
+If a vestry book is missing from **Church Records**, check **Land and Property** in the same
+Catalog **Place** results [S235 @2026-12-11], [S237 @2026-12-11]. Open the matching item and
+check its copy location or film row before planning a lookup [S204 @2026-12-11].
+
+For English parish chest records, enter the parish and county in the Catalog’s **Place** search
+[S204 @2026-12-11], [S246 @2026-12-11]. In **Church Records**, look for titles such as *Poor law
+records*. Also check any separate poor-law subject in the place results [S246 @2026-12-11],
+[S247 @2026-12-11]. Record the film number for the relevant series and use workflow 6 to test
+viewing access for that row.
+
+For Tula Governorate metrical books, search the Catalog under both the period parish and its
+district (uyezd) seat, according to the community author's advice [S285† @2026-12-12],
+[S204 @2026-12-12]. If the parish listing misses the year, check the district title, such as
+«Венев (уезд)», for multi-parish files. Match film and item across the two listings before
+counting coverage [S286 @2026-12-12].
+
+For a Ukrainian locality, check FamilySearch for civil registration (ZAGS) separately from
+metrical books and revision lists, according to the community author’s advice
+[S290† @2026-12-12], [S291 @2026-12-12]. Keep civil registers in the coverage audit for 1930s
+events. The State Archive of Poltava Oblast identifies Soviet-era civil registers among its
+FamilySearch copies [S292 @2026-12-12]. For the 1935 Kriukiv district register (fond Р-9126,
+inventory 6, file 45), try DGS 109330169 in **Images** [S293 @2026-12-12]. Confirm the
+registering office, event type and year on the volume before marking it covered.
+
 When a citation supplies a FamilySearch Catalog entry number, try the English Catalog address ending in that number. Match the title and volume range before opening a film or image group. In a December 2022 demonstration, number 660634 retrieved Stephen B. Weeks’s index to volumes I–XXV of the *Colonial and State Records of North Carolina* [S105]. The Catalog entry inspected on 18 November 2026 identified the same index [S106]. Use the index to find the volume and page of the underlying record. If direct access fails, keep the entry number and search for the full title.
 
 Treat the coverage ledger as an inventory of FamilySearch's holdings, not of the records that survive
@@ -161,6 +219,21 @@ it in the custodian's own catalogue; never log it as nonexistent or as searched.
 search, according to a community reader's extracted quotations; only its title and channel were
 rechecked, and its claim that the outline lists everything known to exist is narrowed here to
 FamilySearch's holdings [S102† @2026-11-16].
+
+After a reported U.S. county courthouse fire, check a county or state archives loss description
+for the affected volumes and years [S254 @2026-12-11]. According to the supplied transcript
+excerpt, the presenter recommends checking the county’s Catalog entries for surviving deed
+books [S253† @2026-12-11]. Match the affected series and volume numbers to the Catalog entry’s
+film rows and date ranges [S255 @2026-12-11]. In the coverage ledger, record whether each
+original volume survived intact, was partly damaged, was destroyed or remains unaccounted for.
+Record the listed copy and its access separately. For a damaged volume, check whether the
+available copy includes readable pages for the target dates. Leave survival unresolved when the
+only evidence is a missing Catalog row.
+
+When a post-fire Catalog listing gives a count for loose records such as marriage bonds, log
+the count alongside the date span. If the span covers the target year but lists only a few
+items, flag the series for a check against the courthouse or state archives inventory before
+deciding what survived [S347], [S254].
 
 When an inspected entry offers Locality Subject or Subject links, save the exact label and entry
 URL and follow a relevant link to related items. Check each candidate's creator, place, dates,
@@ -176,6 +249,21 @@ In a Catalog entry’s **Notes**, follow any link to the digitized book or searc
 collection. Check which volumes and years that link actually reaches before marking the filmed
 series searchable [S158 @2026-11-22], [S160 @2026-11-22].
 
+For published cemetery lists, expand **Cemeteries** in the locality’s Catalog **Place** results
+when offered [S347 @2026-12-12], [S348 @2026-12-12], [S204 @2026-12-12]. Open promising titles
+in the **Any** results and verify digital viewing access or the listed location of a physical
+copy for the edition you need [S204 @2026-12-12], [S349 @2026-12-12].
+
+If the county results list deed books or court minutes without a separate index title, open
+the series entry. Look for an index volume among its **Film/Digital Notes** rows
+[S315 @2026-12-12], [S316 @2026-12-12], [S317 @2026-12-12]. Match the index to the recording
+office or court and the years you need before using its book and page references.
+
+In **Search > Books**, start with one distinctive word, such as a surname. A hit can come from
+the book description or its text. If the keyword returns too many unrelated titles, turn on
+**Advanced Search** and use **Title** or **Author** for a known book or creator
+[S225 @2026-12-11], [S227 @2026-12-11], [S234 @2026-12-11].
+
 For a digital-book lead, use Books search when available and record the title/edition of the volume
 you actually open. Search within that volume; distinguish next-book/result navigation from page
 navigation. Confirm the volume and printed page before saving a passage and attaching its citation
@@ -187,6 +275,11 @@ If the book is restricted, record that as an access state and look for the same 
 holder before citing it; cite the copy you read. Sources:
 [digital books 2016](https://www.youtube.com/watch?v=akqZPDs0E8w),
 [500,000 books](https://www.youtube.com/watch?v=lqYLQJICzDY).
+
+For a book marked **Protected (search only)**, try a distinctive term in Books search and
+inspect any matching snippets as leads to the full volume. Confirm the passage in the copy
+at the owning institution before citing it [S225 @2026-12-11], [S228 @2026-12-11],
+[S229 @2026-12-11].
 
 **Artifact:** A coverage ledger: jurisdiction, series, volume dates, Catalog URL, film/DGS/item, access route, index status and examined/unexamined.
 
@@ -238,6 +331,18 @@ browsing log before opening the relevant group [S143 @2026-11-21], [S104 @2026-1
 Scan thumbnails at the beginning and end of each volume for a title page, contents or index.
 Enlarge the opening pages and read the headings to tell entries from an index [S104 @2026-11-20].
 
+Use the amount of writing to choose which film thumbnails to open first. According to Calzareth’s
+advice in the supplied transcript excerpt, check frames with little text for a title or index and
+sample denser runs for register entries [S361† @2026-12-12], [S362 @2026-12-12]. Enlarge the
+selected frames to confirm the page type [S287 @2026-12-12]. Count only images read at a legible
+size as inspected.
+
+When a Tula district film contains several archive files (dela), use the thumbnail grid to find
+the target file’s title sheet [S287 @2026-12-12], [S289 @2026-12-12]. According to the community
+author’s advice, look near that boundary for an internal parish inventory (опись), even when
+the file begins well into the film [S285† @2026-12-12], [S288 @2026-12-12]. If the inventory
+gives a leaf number for the parish, go there and verify the church and year on the leaves.
+
 If the register includes both event and recording dates, sample entries to establish which date
 governs the sequence [S104]. Continue beyond the target event date when entries run by recording
 date, following the 2023 advice reported in a transcript excerpt [S136†].
@@ -280,6 +385,10 @@ item break [S104 @2026-11-18].
 4. Search Full Text with the DGS and a name/keyword; the dated sources also describe comma-separated group numbers.
 5. Record both item-view and complete-group image positions when they differ.
 
+In **Film/Digital Notes**, use the document icon with sparkles in the **Format** column of the
+target row when offered [S335 @2026-12-12], [S336 @2026-12-12]. Check that the resulting Full Text
+search shows that row’s DGS. Check each relevant row when a volume spans several image groups.
+
 Match the external index’s archive, series, accession and file number against the Catalog description. In the Groß Lichterfelde probate search for Klara Ritter, the index specified Landesarchiv Berlin, Rep. 45, Acc. 1232, file 2567, court reference 6 IV 65. The first R volume ran from 14090 to 14135. The researcher reported finding file 2567 after switching to Catalog 286393 [S54]. Check the file’s own identifiers and record any locked images as an access limit (workflow 6).
 
 **Artifact:** A crosswalk: Catalog URL, series/years, physical film/item, DGS, image URL, viewing scope and exact Full Text query.
@@ -300,6 +409,13 @@ For a NARA microfilm publication found through FamilySearch, do not plan a NARA 
 4. Reopen that same item through the permitted route and record the actual outcome.
 5. If viewing works but downloading is disabled, inspect and transcribe the displayed record and preserve its citation.
 
+**Privacy gate:** <!-- privacy-gate: export --> A local record download copies the selected image from FamilySearch to the user’s device. The image can name living people. Answer the privacy gate in `SKILL.md` before downloading and keep the copy on that device.
+
+According to the presenter’s advice in the supplied excerpt, try reading a local copy when blue
+outlines obscure a register entry [S324† @2026-12-12]. Use the image viewer’s **Download** control
+when permitted [S327 @2026-12-12]. Match the downloaded page to its image locator and check whether
+the obstruction is gone [S328 @2026-12-12].
+
 FamilySearch's Help Center lists these image messages and their access classes [S86]:
 
 - **"Images Available", at a FamilySearch center or an affiliate library:** sign in at either.
@@ -313,13 +429,50 @@ The Catalog's restricted icon (a camera with an alert sign; older pages describe
 text only flag a restriction [S87]; plan a visit from the image message, not from the icon. Before a
 trip to an affiliate library, check that the image message names affiliate libraries: by contract, FamilySearch cannot share every image with them [S88].
 
+In **Film/Digital Notes**, sign in and open the plain camera on the target row to test home
+viewing. A reel points to a physical film or fiche at the location listed on that row. Check
+the DGS for digital access and confirm the physical holder before planning a visit
+[S225 @2026-12-11], [S204 @2026-12-11], [S232 @2026-12-11].
+
 Once the image message identifies the permitted facility type, use FamilySearch’s center and
 affiliate locator to identify a matching site. Check the listing’s facility type before planning a
 visit [S161 @2026-11-22], [S162 @2026-11-22], [S167 @2026-11-22].
 
+If Fort Wayne, Indiana, is practical and the image message permits affiliate viewing
+[S334 @2026-12-12], try reopening that image at the Allen County Public Library Genealogy Center,
+as Diana Elder suggests [S332 @2026-12-12]. FamilySearch lists the Genealogy Center as an affiliate
+library [S333 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: contact --> A call or email can disclose the user’s contact details to center staff. Answer the privacy gate in `SKILL.md` before the inquiry. Keep family names, images and record links out of it.
+
+Open the center’s **More Information** listing for its hours and public contact details
+[S200 @2026-12-11]. If the listing leaves hours or access help unclear, use the center’s
+published phone or email to confirm opening hours and whether a volunteer can help open
+center-restricted images during the visit [S199 @2026-12-11], [S200 @2026-12-11]. If you cannot
+confirm a usable visit, try another center permitted by the image message. Keep the item
+unexamined until the image opens.
+
+If Provo is practical and you need help opening a center-restricted image, consider the BYU
+Library Family History Center [S199 @2026-12-11], [S201 @2026-12-11], [S202 @2026-12-11].
+Check volunteer hours for your visit as well as library hours, especially around holidays and
+semester breaks [S201 @2026-12-11].
+
 For physical film, confirm the copy by film number with the specific holder’s inventory. Plan
 to view it where the copy is held. The FamilySearch microfilm circulation service has ended
 [S163 @2026-11-22], [S164 @2026-11-22], [S165 @2026-11-22].
+
+For a Salt Lake City lookup list, put copies that require the FamilySearch Library first.
+Queue material you can open from home or at a verified local facility for separate sessions.
+For each onsite book, record the title, author, exact volume or edition, Catalog entry link
+or title number, and the copy's call number and shelf location [S225 @2026-12-11],
+[S230 @2026-12-11], [S231 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: contact --> A storage inquiry gives FamilySearch Library staff the title, volume or call number and can reveal the user’s research interests and contact details. Answer the privacy gate in `SKILL.md` before the inquiry. Give staff only the bibliographic details they need.
+
+For a book listed as **Storage**, ask the FamilySearch Library before a trip planned around
+that volume whether it can be made available during the visit. Request it at **Guest Services**
+on the main floor and keep the lookup pending until staff confirm availability
+[S225 @2026-12-11], [S230 @2026-12-11].
 
 If the Catalog entry offers a WorldCat link for other copy locations, follow it and retain
 the matching title, creator, edition/volume and listed institutions as retrieval leads.
@@ -352,6 +505,40 @@ Label each saved ARK by type. A record ARK (`…/ark:/61903/1:1:…`) points to 
 [S62], [S63]. An image ARK (`…/ark:/61903/3:1:…`) opens the image viewer, whose index panel can
 report that no indexes are available for that image [S61]. An image ARK does not show that an
 index entry exists. Never construct a record ID for a line that has no index entry.
+
+In **Images**, open the viewing-scope drop-down and choose **View image group** when offered.
+Match the image ARK and DGS across the item and group views before recording their positions
+[S09 @2026-12-11], [S256 @2026-12-11].
+
+When a saved image ARK includes `view=explore`, try the alternate viewer by opening a copy of
+the link with the question mark and query string removed. Check that the same page opens and
+read the alternate viewer’s image counter before using that locator. Keep the complete URL
+for the view cited [S09 @2026-12-11], [S257 @2026-12-11], [S258 @2026-12-11].
+
+In your citation for a FamilySearch image, name the specific volume and label a cited cover
+as **front cover**. Give the image URL, access date, DGS and the image number and total from
+the same viewer counter. Include the item number for an item-only view. If the suggested citation
+mixes the two scopes, use the pair from the view you inspected. Name the identified holder of
+the original separately from FamilySearch as the image provider [S09], [S259].
+
+In the new viewer, open **Information** in the upper right (the circled **i** on a small
+screen). Under **Details**, read the **Image Group Number** and pair it with the image number
+and total from that view [S273 @2026-12-11], [S258 @2026-12-11].
+
+If a deed hit lists several possible books, save its image number and viewing scope before
+opening the thumbnail grid. Use the grid to find the start of the book containing the deed
+and read its filmed title page. Jump back to the saved number in the same scope and read the
+page number from the deed image [S273 @2026-12-11], [S104 @2026-12-11].
+
+When FamilySearch displays a later county name for a deed, cite the recording office with the
+verified county name at the time of recording. Keep the displayed county name with the
+FamilySearch locator [S273], [S274].
+
+When a county marriage-book hit opens on the entry, browse backward to the start of that volume
+and read its number and date range from the filmed identification pages [S264 @2026-12-11],
+[S265 @2026-12-11], [S104 @2026-12-11]. Return to the entry and zoom into its part of the frame
+if the scan shows several pages. Cite the printed page with its verified volume and keep the
+viewer image number separate [S265 @2026-12-11], [S266 @2026-12-11].
 
 **Artifact:** A citation with an identifier crosswalk and any permitted local image/transcription.
 
@@ -398,6 +585,36 @@ For a plausible hit, use the paper icon to open the indexed details and citation
 icon when available to inspect the linked image for fields the index omits. Record which view
 supplied each fact [S143 @2026-11-21], [S144 @2026-11-21].
 
+When a FamilySearch baptism index for a deceased person names a Surrey parish but has no image,
+try Findmypast’s **Surrey Parish Registers Browse** [S338 @2026-12-12], [S339 @2026-12-12]. Use the
+indexed parish and year to choose the baptism register, then turn to the indexed baptism date.
+Compare the entry and the index before citing the register.
+
+When a FamilySearch index hit for a historical Stockholm marriage lacks a register image,
+try the parish marriage books in ArkivDigital [S345 @2026-12-12], [S346 @2026-12-12]. Use the
+indexed locality, year and any register reference to choose the volume. Compare both spouses’
+names and read the year on the register image before assigning the entry.
+
+When a baptism index presents two given names as one person’s name, inspect the register for a
+conjunction or a symbol such as an ampersand between the names and a plural relationship word.
+Read those details together to decide whether the entry names two children [S338].
+
+When a FamilySearch indexed marriage date differs from the parish register, record the indexed
+date and the date written in the entry with their locators [S248], [S249]. If a year appears in
+pencil or in a different hand, record its wording and position as a possible annotation. Compare
+the handwriting with nearby entries and keep the year open if it rests on the annotation alone
+[S248], [S250].
+
+When a Records result for a deceased person shows the **Family Tree hints** icon, open it to
+see the suggested Tree profile in Source Linker [S209 @2026-12-11], [S210 @2026-12-11]. Treat the
+profile as an identity lead. Compare its dates, places and relatives with the record before
+accepting the match.
+
+When a MyHeritage or Findmypast hint credits FamilySearch for a historical-record index, use the
+collection title and the deceased subject’s indexed details to find the corresponding entry in
+FamilySearch Records [S192 @2026-12-11], [S193 @2026-12-11]. Match the event and any film or page
+reference, then check for the image. Count the shared index entry once across both sites.
+
 If you still need to search a specific record set, use **Search > Records > Find a Collection**
 with its title or keywords. If the title is uncertain, use **Browse all collections** and filter
 by collection type, place and date. Open the collection page and use its own search fields, if
@@ -409,11 +626,34 @@ guide. Check which series, places and years are included. Use any search tips an
 provided to choose fields or browsing waypoints. Record the collection URL and its relevant
 coverage before interpreting a miss [S142 @2026-11-21], [S143 @2026-11-21], [S145 @2026-11-21].
 
+If an index finds one child’s baptism but misses a sibling expected at the same congregation,
+keep the missing baptism open [S220 @2026-12-11], [S221 @2026-12-11]. Use the hit’s linked image
+or film and item reference to identify the register. Browse the congregation’s register volume
+that covers the missing child’s likely baptism years [S222 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Full Text sends the historical subject’s name, search terms and selected filters to FamilySearch. Answer the privacy gate in `SKILL.md` before submitting details about anyone who may be living.
+
 1. Open Full Text from the main Search menu, or from the full-text icon in a Catalog entry. It has been a standard search tool since 30 August 2025; it started in FamilySearch Labs in 2024, so older tutorials may show it there [S87], [S89].
 2. Start with a surname or distinctive documented name.
 3. Compare keyword search with the Name field; recognized-name search can miss words present in the transcript.
 4. Try documented initials, abbreviations, spelling variants and name order.
 5. Temporarily remove a group restriction, then add place and time filters incrementally.
+
+After saving a broad Full Text query, narrow its results using **Collection**, **Year**,
+**Place** or **Record Type** in the sidebar [S90 @2026-12-12]. Select the county in the **Place**
+results filter when the goal is to limit collection geography [S337 @2026-12-12],
+[S176 @2026-12-12]. The filter uses collection metadata. The **Place** search field can also
+match locality mentions in the transcript [S176 @2026-12-12].
+
+For a deceased person with a distinctive full name, run the same Full Text name query for each
+county where the person lived or transacted business [S354 @2026-12-12]. Set the **Place** results
+filter to each county in turn [S90 @2026-12-12]. Look for judgments in available court collections
+alongside the deeds and other transactions [S354 @2026-12-12], [S323 @2026-12-12].
+
+After a full-name pass in a known historical court order book, run a separate given-name-only
+query within the same image group [S335 @2026-12-12]. Put the single name in **Keywords** to
+search the transcript [S176 @2026-12-12]. Compare the additional results with the full-name
+hits using the court session and the roles shown on the page.
 
 Switch from Full Text back to indexed Records for the parish and parent searches that follow. For a common surname in English parish registers, search the whole parish through the first census naming everyone. Try the observed spellings and a one-character wildcard, leaving the given name and relatives blank [S50]. Include burials when reconstructing children. A burial explicitly recorded that a child had never been baptized, explaining why a baptism-only reconstruction had missed him [S128]. Group entries provisionally by household and inspect the images before treating identical rows as twins or duplicate filming.
 
@@ -435,6 +675,10 @@ For a couple’s children, search indexed Records with the principal name blank.
 4. Test exclusions and wildcard variants separately, such as `-Ohio` or `Jens?n`; keep wildcards outside quotation marks.
 5. After each change, inspect representative hits and record what the syntax actually required.
 
+When a quoted full name narrows the search [S337 @2026-12-12], read the matched words before
+recording an exact name match. The quoted **Name** search can return the surname first. A quoted
+**Keywords** search can include an intervening word between the name parts [S176 @2026-12-12].
+
 When a word may end several ways, put an unquoted `*` after its stable beginning and compare
 the hits with the plain query. Read the matching passages to see whether the broader endings
 added relevant records [S175 @2026-11-22], [S176 @2026-11-22].
@@ -455,10 +699,20 @@ added relevant records [S175 @2026-11-22], [S176 @2026-11-22].
 4. Compare material names, dates and legal roles in the AI transcript with the image; preserve uncertain readings.
 5. Build any summary from the corrected reading of that document.
 
+When a declaration search in Full Text lands on the volume’s photographed front index, find
+the name under its surname heading and use the written page reference to open the declaration
+in the same volume [S242 @2026-12-11], [S245 @2026-12-11]. If the images skip that page, log the
+jump in written page numbers and keep the declaration outstanding [S242 @2026-12-11]. For Utah
+County’s *Declarations of Intention*, vol. 1 (1859–1865), use DGS 100536681 [S244 @2026-12-11].
+
 Open the result and scroll the transcript pane to the highlighted passage. Use the viewer’s
 translation or summary, when offered, to locate a passage for closer reading. Check names,
 dates and legal roles against the original image, including the adjoining page where the
 passage continues [S172 @2026-11-22], [S175 @2026-11-22], [S176 @2026-11-22].
+
+If the matching line is hard to locate on the page, turn on **Show Keywords** when offered.
+Use the highlight on the image to find the line and read the words in the original
+[S251 @2026-12-11], [S176 @2026-12-11].
 
 **Privacy gate:** <!-- privacy-gate: export --> Saving a transcript copies names, dates and relationships that may concern living people from FamilySearch to the user’s device. Answer the privacy gate in `SKILL.md` before taking a local copy.
 
@@ -487,6 +741,10 @@ Check whether the two sides of a spread were filmed in separate runs. In a bapti
 4. Expand into historically relevant adjoining jurisdictions or migration destinations.
 5. Keep each person's exact role and pursue separate documents for a proposed relationship.
 
+When a historical deed found in Full Text names the subject as an heir, enter the former
+landholder and everyone the deed names as that landholder’s heir in the role table, including
+people whose surnames differ from the subject’s [S294], [S295].
+
 When Latin American parish records leave a gap, search **protocolos** by the person’s name and
 the relevant locality. Check that Full Text covers the notarial series before querying. For
 example, the *Mexico, Protocolos Notariales, 1600–1909* collection includes wills, guardianship
@@ -497,9 +755,41 @@ For a document copied into a notarial volume, search the person or place without
 original event’s year on the host volume. Cite the host volume and record the date stated on
 the enclosed document separately [S172].
 
+When tracing someone before their first documented appearance and their origin is unknown,
+run the name in **Full Text** for the known county first. For the pre-arrival search, keep
+the same name query and clear both the **Place** search field and any **Place** results
+filter. Compare earlier hits with the known person's records before assigning them
+[S233 @2026-12-11], [S90 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The residence query sends the spouse’s name and estimated marriage years to FamilySearch. A surname follow-up there sends the other spouse’s maiden surname and the county. Answer the privacy gate in `SKILL.md` before submitting details about anyone who may be living.
+
+When a historical marriage record is missing and one spouse’s parentage is unknown,
+search Full Text for the other spouse’s name around the estimated marriage date. Leave
+the county open [S176 @2026-12-12]. If a dated record places that spouse in a new county,
+look there for families with the first spouse’s known maiden surname [S360 @2026-12-12].
+Log those families as parentage candidates and leave the marriage location open.
+
+To find a historical locality mentioned in records kept elsewhere, enter its name in
+**Keywords** under **Full Text > Advanced Search**. Leave the **Place** search field blank
+and clear any **Place** results filter [S235 @2026-12-11], [S90 @2026-12-11], [S238 @2026-12-11].
+Try abbreviated and spelled-out place names in separate queries. Compare quoted phrases with
+unquoted searches [S235 @2026-12-11], [S238 @2026-12-11]. Read each matching passage to see
+what the named place refers to.
+
 When an emigrant’s surname yields no usable hit, search the documented home locality as a keyword
 in the destination’s available naturalization or court records. Use the destination as the search
 scope and inspect the pages to see whose origin the place names [S178], [S174].
+
+When a deceased emigrant has a documented German home town, run a separate **Keywords** search
+for the town in the relevant U.S. probate collections [S251 @2026-12-11], [S238 @2026-12-11].
+Read the estate distribution papers to see whom the town name refers to and record each stated
+relationship. Keep an heir’s residence separate from the decedent’s birthplace
+[S251 @2026-12-11], [S252 @2026-12-11].
+
+For a historical naturalization search, use workflow 5 to run a name query in the court’s general
+minute books even when dedicated naturalization volumes exist. Read each hit in context. Record
+jury-list appearances and other court business with their dates and the roles shown. Require an
+entry documenting the naturalization stage before recording that event [S242], [S243].
 
 **Artifact:** A role/FAN table: person, documentary wording, role, date, jurisdiction, image link and next research question.
 
@@ -511,11 +801,21 @@ scope and inspect the pages to see whose origin the place names [S178], [S174].
 
 **Trigger:** A natural-language search is excessive, sparse or irrelevant.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The query sends the subject’s name and any dates, places or relatives’ details to FamilySearch. Answer the privacy gate in `SKILL.md` before submitting details about anyone who may be living.
+
 1. Describe person, full geographic location, event and approximate date/range in one concise query.
 2. Add relatives or distinguishing facts only when they would plausibly appear in that record.
 3. For excessive results, add one relevant detail or apply a record-type filter.
 4. For sparse results, remove detail; for irrelevant results, revise the query to match the document.
 5. Try historical vocabulary explicitly when semantic matching fails, such as cordwainer alongside shoemaker.
+
+For a distinctive full name, run a separate Simple Search using the name alone. Leave dates
+and places out of the query [S04 @2026-12-12]. Then narrow the results from the sidebar with
+**Collection**, **Year**, **Place** or **Record Type**. Use **Place** to isolate hits labeled
+for the locality you want to review [S04 @2026-12-12], [S90 @2026-12-12].
+
+When namesakes appear, keep screening later results within the chosen filters. Elder’s Simple
+Search returned both namesakes and additional records for her subject on later pages [S04].
 
 If a Simple Search still misses the expected record, switch to **Advanced Search** and enter
 the known name, place and year range in their own fields. Compare the two runs before adding
@@ -540,10 +840,27 @@ a collection or record-type filter [S172 @2026-11-22], [S174 @2026-11-22].
 Full Text covers only part of FamilySearch's image collections, and more are added over time. For step 1,
 use the tool's Find a Collection field or Browse all collections option [S89], [S90].
 
+For cemetery records, start with a keyword and locality, according to the presenter’s advice in the
+supplied excerpt [S322† @2026-12-12]. In **Search > Full Text > Advanced Search**, enter `cemetery`
+in **Keywords** and the target locality in **Place**. Leave **Name** blank for this pass
+[S323 @2026-12-12], [S90 @2026-12-12]. Inspect the page to distinguish a cemetery record from a
+mention of a cemetery in another series. Keep the holdings search open after a miss.
+
+If Full Text misses within a county will or court book, browse the same volume’s images even when
+its group is searchable [S211 @2026-12-11], [S130 @2026-12-11]. For a will, find the testator in the
+photographed volume index and turn to the book page it cites (workflow 3). If a court book has no
+usable index and the question warrants it, read the relevant range line by line. If you stop after
+Full Text, log the unbrowsed range as outstanding [S211 @2026-12-11].
+
 On a revisit, check **Search > Records > Browse all collections** and sort **Last Updated**
 newest first. On a narrow screen, open the combined **Records & Last Updated** control first.
 Filter for the target area and series. Inspect actual coverage before rerunning the saved
 query, because the list’s update date applies to a collection [S166 @2026-11-22], [S167 @2026-11-22], [S168 @2026-11-22].
+
+When revisiting a missing historical county marriage after an index update, also check
+**Research Help** on each established spouse’s profile for new record hints
+[S300 @2026-12-12], [S301 @2026-12-12]. Open the underlying marriage entry for any plausible hint
+and keep the county search open if no hint appears [S296 @2026-12-12], [S297 @2026-12-12].
 
 Where Full Text offers an option to include limited-access content, record its displayed
 label and state with the query. The [July 2026 demonstration](https://www.youtube.com/watch?v=gX-d5Szg9XY)
@@ -554,6 +871,12 @@ not which material the backend searched. Save any restricted hit's displayed det
 and locator as an unviewed lead, then use workflow 6 to check its actual access route.
 The hit does not establish the person's identity or the document's contents. Confirm
 the control actually offered; the demonstration is not a current interface guarantee. [S57]
+
+When the image message permits viewing on site (workflow 6), sign in at the permitted FamilySearch
+center or affiliate library and rerun the same Full Text query for the deceased subject against
+the same image group [S264 @2026-12-11], [S265 @2026-12-11], [S267 @2026-12-11]. Record whether the
+group returned hits and whether the target image opened as two separate outcomes. If Full Text
+still misses but the images open, browse the group before closing the search.
 
 **Artifact:** A coverage/retry log: attempted surfaces and queries, available groups, access state, inspected range, outstanding work and revisit date.
 
@@ -731,6 +1054,11 @@ facts known then. Sources: [merging](https://www.youtube.com/watch?v=1T0bnDx_Ya0
 [evaluating hints](https://www.youtube.com/watch?v=F_sCTFN-c0o). Labels date from 2017–2026; do not
 assume a disposition trains future suggestions.
 
+When a hint could fit same-named people from the same place and time, compare each candidate’s
+documented siblings, aunts and uncles, neighbors and other associates [S296], [S297], [S210].
+First cousins can share a name, approximate age, locality and grandparents. Keep the hint
+unassigned while both households fit, and verify any parent–child link the hint would add.
+
 Before keeping or counting a profile's alternate names, trace each one to a record. A stack of
 alternate birth names with no separate birth sources may only reflect repeated submissions. Do not
 cite them as several attested spellings, and do not choose among them before finding the birth or
@@ -750,6 +1078,8 @@ category a form belongs to.
 
 **Trigger:** Dates, spouses, children or places suggest that distinct people were merged.
 
+**Privacy gate:** <!-- privacy-gate: link, publish --> Profile changes can send details, kinship links, source associations and notes about living relatives to FamilySearch and the shared Tree’s audience. Answer the privacy gate in `SKILL.md` before saving, and keep unapproved details in the working packet.
+
 1. Load the full change history to its earliest entries and record surviving/deleted IDs for each merge.
 2. Open each deleted person's history; reconstruct its earlier relatives and facts in a comparison table.
    If a nested history is incomplete or unavailable, reconstruct dated spouse/child groups from inspected
@@ -759,6 +1089,18 @@ category a form belongs to.
 3. Research the proposed distinct identities before choosing which IDs to restore; true duplicates stay merged.
 4. Using the available restore/unmerge route, restore only the established distinct identities, then allocate facts, sources and relationships to the correct profiles.
 5. Add the reasoning/report and an alert note explaining the confusion; record final PIDs in the local comparison document.
+
+On the website, open **Details > Latest Changes > Show All** for the surviving PID. Start with
+the unfiltered history and keep scrolling until no older entries appear. Read the earliest
+available entries before filtering for merges [S119 @2026-12-12], [S17 @2026-12-12],
+[S302 @2026-12-12]. Work forward from the oldest merge and open the linked deleted person's
+profile in a separate tab to compare its PID and name with the survivor [S17 @2026-12-12],
+[S303 @2026-12-12].
+
+In **Merge Analysis**, read the deleted profile’s pre-merge relationships and sources alongside
+those of the survivor [S304 @2026-12-12]. If that comparison is unavailable or incomplete, use
+the deleted PID’s own change log to look for earlier source entries as well as parent, spouse
+and child links missing from the profile summary [S17 @2026-12-12], [S311 @2026-12-12].
 
 Before merging, untangling or relying on a shared profile, read its change log back to the earliest
 entries. Record the intended identity: creator, name, vitals, parents and the record it came from (a
@@ -782,6 +1124,24 @@ presenters' own practice, and the original identity can itself be wrong. Sources
 [competing parents](https://www.youtube.com/watch?v=9EmwqUrVPwA),
 [change frequency](https://www.youtube.com/watch?v=FJD1nd2QOWY).
 
+In the identity matrix, sort the attached records by the person each record supports. When the
+earliest entries and the records establish the intended identity, keep the existing PID for that
+person even if more attachments describe the other person [S260], [S261].
+
+When a recovered profile links a father and son with the same distinctive middle name, check
+both name forms and the relationship against records. Use the documented pair to distinguish
+its branch from other namesakes in the identity matrix. Keep the shared name as a lead while
+either name form or the relationship remains unsupported [S330], [S303].
+
+If the split-out person is documented as deceased and has no restorable profile, search the Tree
+manually for an existing match. An empty duplicate suggestion list still calls for a search.
+Create a separate profile for the split-out person only after ruling out plausible existing profiles
+[S260 @2026-12-11], [S261 @2026-12-11], [S262 @2026-12-11].
+
+When a census gives a deceased person a distinctive given-name variant, search the Tree for the
+recorded form. Open the family links on plausible matches and check the spouse and children for
+their own duplicate PIDs against the census household and other records [S260], [S261].
+
 Diagnose a contradiction before editing it. Any of these suggest a possible bad merge: children after
 death, a christening before birth, several values for one event, or two same-year censuses linked to
 one profile. One person can, however, be enumerated twice. Do not delete or re-estimate a value just
@@ -802,6 +1162,16 @@ warnings or a high quality score do not verify relationships. Sources:
 [change log 2020](https://www.youtube.com/watch?v=xvDgxulfroc); a newer log was said to fix the
 display, so test it.
 
+For two same-year census attachments, compare each entry’s recorded marital status and named
+spouse and children with the documented household chronology before assigning either entry in
+the identity matrix [S318], [S303].
+
+When one candidate profile has no attached sources, look for records that test its places,
+spouses and children. Investigate differences in place or family even when the approximate
+birth years agree. If the records establish a single identity and the birth date is the only
+conflict, treat the profiles as duplicates and keep any unresolved birth date in the working
+packet [S282], [S283], [S261], [S284].
+
 Correct known errors on both profiles first, then decide on the evidence. Merge an established
 identity. Mark Not a Match only when distinct identities are proved. Otherwise cancel and leave an
 alert note saying what was compared and what remains open. For complementary events, such as a birth
@@ -819,6 +1189,18 @@ offer this as practice, not FamilySearch policy. Sources:
 [reason statements](https://www.youtube.com/watch?v=2NECPoDi-00),
 [standards](https://www.youtube.com/watch?v=SjTkwLdqhXI).
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The merge comparison sends the candidate PIDs to FamilySearch. Answer the privacy gate in `SKILL.md` for the PIDs and any living people they identify before submitting the comparison.
+
+If you already know both candidate PIDs, save them in the comparison table. On the FamilySearch
+website, open **Details > Tools > Merge by ID** on one profile, enter the other PID and select
+**Continue**. Compare the profiles and the proposed survivor in the new tab before deciding
+whether to merge [S318 @2026-12-12], [S319 @2026-12-12].
+
+When a sparse profile draws a **Merge Not Recommended** warning, investigate the specific
+conflicts. Proceed only if **Continue** is available and the records and documented family links
+establish the same identity and account for the flagged discrepancies [S318 @2026-12-12],
+[S261 @2026-12-12], [S319 @2026-12-12].
+
 The cited presenters describe undo or unmerge as offered only while nothing has changed since the
 merge (check the repair route actually offered); otherwise restore the deleted person. Presenters
 describe restoration as returning the deleted profile to its pre-merge state while the survivor
@@ -835,6 +1217,47 @@ whose PIDs differ. Record each affected PID. Sources:
 [sticky problems](https://www.youtube.com/watch?v=sxEZVAooC58). These are 2020–2026 presenter
 observations; confirm the current controls and do not assume one repair cleans both profiles.
 
+For a verified bad merge with **Undo Merge** unavailable, open the deleted person’s name from
+the merge entry or **Merge Analysis**, then choose **Person**. If the name link is unavailable,
+look up the deleted PID with **Find by ID**. In the **Person Deleted** box, choose **Restore
+Person** and state the evidence for the separate identity [S17 @2026-12-12],
+[S303 @2026-12-12], [S305 @2026-12-12].
+
+Reassign supported spouse and parent links individually during the split. When a child has one
+wrong parent, use **Remove or Replace** under that parent in the child’s relationship editor.
+Replace the incorrect parent by verified PID, then check that the other parent still appears
+on the child’s profile. Repeat the check for each child [S260 @2026-12-11], [S180 @2026-12-11].
+
+For a disputed child link, check which children the proposed parent’s will names and compare
+the child’s dated residence with the reconstructed family. Treat omission from the will and
+residence elsewhere as clues to investigate [S330], [S331], [S303]. If the evidence rules out
+the link, explain how the relevant will and residence findings support removal in the reason
+statement [S330], [S180].
+
+If the evidence excludes one parent and the correct parent is unknown, choose **Remove** under
+**Remove or Replace** for that parent. Use **Delete Relationship** below the child only when
+the link to the entire parent set is wrong [S180 @2026-12-12]. In the reason statement, name the
+records that rule out the link. Verify the child’s remaining parent links [S17 @2026-12-12],
+[S180 @2026-12-12].
+
+Complete the split, including moving the other person’s facts, sources and relationships, before
+merging the retained PID with a verified same-person duplicate. Merge one verified pair at a time
+and check the surviving profile after each merge [S260], [S261].
+
+When the evidence supports only a birth-year range, enter the range in the birth field as
+**From … to …** [S306 @2026-12-12]. Keep an existing single year only if it has separate
+support. In the birth reason statement, summarize which records and assumptions set each bound
+[S17 @2026-12-12], [S307 @2026-12-12].
+
+Once the corrected profiles and their final PIDs are verified, add or update an alert note on the
+corrected profile. Briefly explain the earlier conflation, name an evidence-backed distinction and
+give the other deceased person’s final PID so later editors can find the right profile
+[S260 @2026-12-11], [S263 @2026-12-11].
+
+On the website, open **Collaborate > Notes**, choose **+ Add Note** and select **Alert note**
+for a new warning. If the profile already has an alert, update that note. The profile allows
+one alert note [S17 @2026-12-12], [S263 @2026-12-12].
+
 **Artifact:** A before/after identity matrix, merge chronology, evidence links, restored PID list and correction log.
 
 **Check:** After restoring a profile, verify names, dates, relationships and sources on both surviving and restored profiles. In the 2023 John West reconstruction the author left the Fauquier County man’s disputed birthplace blank and documented his birth-year range separately [S17]. Record the evidence for each correction. An alert note can explain the distinction to collaborators.
@@ -845,13 +1268,47 @@ observations; confirm the current controls and do not assume one repair cleans b
 
 **Trigger:** A deed or report belongs on several established profiles and you want a traceable attachment workflow.
 
-1. Create a source with the original record link, citation and the relevant passage.
-2. Verify that the created source is available in Source Box rather than assuming it was saved.
-3. On each additional established person, use the Source Box attachment route described in the case.
-4. **Privacy gate:** <!-- privacy-gate: publish --> Before adding a research report, choose who needs to read it and answer the privacy gate in `SKILL.md`, because the report and its summary may name living people. Keep the sensitive master private; prepare a shareable, redacted version when collaborators need the PDF.
-5. Upload the chosen PDF to Memories, explicitly select its visibility, and verify the saved setting before selecting it through Add New Memory Source. Current upload guidance defaults Memories to private; uploading or attaching a source does not establish public visibility.
-6. If the PDF stays private, put a self-contained, shareable evidence summary and underlying citations in visible source/reason fields so collaborators can assess the correction without opening the PDF.
-7. Reopen each profile's source and confirm the right person and documentary role. Check access from the intended audience's perspective, with authorized access, and record whether that audience can read the PDF or the evidence summary.
+**Privacy gate:** <!-- privacy-gate: link --> A manual source or Source Box attachment sends the record locator, excerpts, reason and profile association to FamilySearch and the profile’s audience. The record or notes can identify living people. Answer the privacy gate in `SKILL.md` before attaching or reusing the source.
+
+For an examined record, including an unindexed deed or court image cited in a report, open
+**Sources > Add Source > Add New Source** on the verified profile. Put the full citation to the
+underlying record in **Citation** and its exact image link in **Web Page URL** when available.
+Use the record’s date and a title identifying the specific record. Put the relevant passage or
+details taken from that record in the notes [S17 @2026-12-12], [S206 @2026-12-12],
+[S308 @2026-12-12].
+
+For a verified record found through **Computer-Generated Trees**, locate the matching profile
+in the shared **Family Tree** separately [S357 @2026-12-12]. After clearing the link gate above,
+attach the underlying record manually to that profile and tag each event the document supports.
+Use the record’s own citation and URL in the attachment [S206 @2026-12-12].
+
+If a baptism index combined two children’s names, attach the register image link as a separate
+source [S206 @2026-12-12]. Transcribe the full entry in the source notes, preserving the words
+or marks that distinguish the children. In the attachment reason, point to that wording and
+identify which child the profile represents [S338 @2026-12-12].
+
+To reuse the citation, leave **Add Source to My Source Box** selected when saving and verify
+the entry there [S309 @2026-12-12]. On the website, open the additional person’s **Sources > Add
+Source > Attach from Source Box**. Select the saved entry and state why the record applies to
+this person [S17 @2026-12-12], [S310 @2026-12-12]. Reopen the profile’s **Sources** to verify
+the attachment and the person’s role.
+
+1. **Privacy gate:** <!-- privacy-gate: publish --> Before adding a research report, choose who needs to read it and answer the privacy gate in `SKILL.md`, because the report and its summary may name living people. Keep the sensitive master private; prepare a shareable, redacted version when collaborators need the PDF.
+2. Upload the chosen PDF to Memories, explicitly select its visibility, and verify the saved setting before selecting it through Add New Memory Source. Current upload guidance defaults Memories to private; uploading or attaching a source does not establish public visibility.
+3. If the PDF stays private, put a self-contained, shareable evidence summary and underlying citations in visible source/reason fields so collaborators can assess the correction without opening the PDF.
+4. Reopen each profile's source and confirm the right person and documentary role. Check access from the intended audience's perspective, with authorized access, and record whether that audience can read the PDF or the evidence summary.
+
+**Privacy gate:** <!-- privacy-gate: link --> An incidental attachment sends the record reference, any source notes and the deceased subject’s profile association to FamilySearch and the shared Tree’s audience. The record may identify living people. Answer the privacy gate in `SKILL.md` before attaching it.
+
+With the user’s approval to share an incidental find, attach the record to the verified deceased
+person’s existing shared Tree profile even if they are outside the user’s family. Use the person’s
+PID and reopen **Sources** to verify the attachment
+[S268 @2026-12-11], [S269 @2026-12-11], [S270 @2026-12-11].
+
+Check the shared Family Tree person page for a **Read-Only** banner before adding a Memory.
+FamilySearch restricts additions to those profiles [S208 @2026-12-11], including the blocked Memory
+addition reported by James Tanner [S207† @2026-12-11]. If the banner is present, keep the item and
+the intended PID in the working packet.
 
 **Privacy gate:** <!-- privacy-gate: upload, publish --> An image, document, title, tag or comment can disclose the identities or relationships of living people to FamilySearch or to everyone who can see the Memory. Answer the privacy gate in `SKILL.md` before adding the material or associating it with a profile.
 
@@ -875,7 +1332,7 @@ With the authorized Goldie May extension already installed, confirm the destinat
 person ID. Right-click the outside record page and use Goldie May's offered FamilySearch attachment
 command [S129 @2026-11-20], [S131 @2026-11-20]. Check the generated citation and description against
 the original, and reopen the intended PID's **Sources** to verify the saved link. If the command is
-unavailable, use the source-creation route in step 1.
+unavailable, use **Add New Source** as described above.
 
 **Artifact:** A source-reuse map: source/image URL, cited passage, named roles, attached PIDs, report version, intended audience, saved visibility, redaction/summary version and reader-access check.
 
@@ -917,6 +1374,17 @@ Relationship** and choose **Household**. Compare the head and occupant roles wit
 and use **Switch** if the roles are reversed. According to a January 2024 transcript excerpt, the demonstration switched them when starting
 from the occupant’s profile [S179† @2026-11-22]. Select a category that fits
 the evidence. Keep an association that has no fitting type in the working packet [S180 @2026-11-22].
+
+When a record names a grandchild, establish which person it identifies before making a Tree
+link [S70 @2026-12-12]. If the grandparent–grandchild relationship is documented and the
+intervening parent is unknown, choose **Other Relationships > Relative** [S355 @2026-12-12].
+State the exact relationship and its citation in the reason, and leave the intervening parent
+unresolved [S180 @2026-12-12].
+
+For documented enslavement between two identified people, choose **Other Relationships >
+Enslavement** [S356 @2026-12-12]. Check that the slaveholder and enslaved person are assigned to
+their respective roles [S70 @2026-12-12]. Use **Switch** if the roles are reversed, then check
+the saved association on both profiles [S180 @2026-12-12].
 
 Open the saved link’s pencil editor to add its documented event, citation and any explanatory
 note to the relationship itself. According to the January 2024 transcript excerpt, the demonstration uses those fields for a
@@ -969,6 +1437,26 @@ visible only inside a photo or later in a story can escape Text search. Also ope
 the relevant deceased person’s Tree profile to check linked items [S143 @2026-11-21],
 [S152 @2026-11-21].
 
+When tracing an heirloom, look through **Memories** on the deceased owner’s profile for
+contributed photographs of the object [S275 @2026-12-11], [S276 @2026-12-11],
+[S272 @2026-12-11], [S277 @2026-12-11].
+
+Before counting similar Memories images as separate evidence, check whether they are versions
+of one photograph or different views of one headstone. Keep each Memory’s locator and count
+the underlying photograph or the headstone’s inscription once [S275], [S276], [S278].
+
+According to the episode excerpt, the presenter advises checking relatives’ profiles for authored
+material about the research subject [S271† @2026-12-11]. When looking for letters that mention a
+deceased subject, open **Memories** on deceased relatives’ profiles [S272 @2026-12-11] and read
+descendant-written stories for embedded letter transcriptions. Cite the narrative when it is the
+version you inspected.
+
+To look for stories across an ancestral branch, open **Family Tree > Tree**, switch the pedigree
+view to **Fan Chart**, and select **Stories** in **Settings** [S216 @2026-12-11]. According to
+the webinar excerpt, the presenter uses the color legend to find profiles with attached stories
+[S212† @2026-12-11]. Open a highlighted person’s page and read the stories under **Memories**
+[S217 @2026-12-11].
+
 For a Bible register, compare the template `+surname +bible` with the plain terms `surname bible`
 in the user’s account before relying on the plus signs to require both words [S143].
 
@@ -976,6 +1464,13 @@ Use **Search Topic Tags** for a category such as **Bible record** or **funeral p
 results before enabling **Search Only My Close Relatives**. If the aim is to search beyond the
 user’s own Tree lines, keep that filter off. Record the search mode, terms, filter state and
 Memory URL or linked PID for each lead [S143 @2026-11-21], [S152 @2026-11-21].
+
+According to the episode excerpt, a photo in a Memories album can link to a person’s Family Tree
+profile [S343† @2026-12-12]. Open the photo and select the linked name under **Tagged People** to
+open the deceased person’s profile [S344 @2026-12-12]. If the user already has a connected Tree
+profile, use **View Relationship** when offered and verify the displayed path [S120 @2026-12-12].
+Treat the tag as an identification lead. Record anyone’s recognition of the person as their
+attributed claim. Never use facial resemblance as identity evidence.
 
 ## Organize and write Memories
 
@@ -1022,6 +1517,13 @@ collateral relative or a documented associate such as a witness, godparent, pall
 Enter the name and the documented place and approximate birth or death year. Use the returned
 profiles to queue sources and connections to verify [S107 @2026-11-18], [S108 @2026-11-18].
 
+According to the video excerpt, the presenter starts with a historical account’s likely residence
+and approximate dates [S218† @2026-12-11]. When residence is the clue, open **More Options** in
+**Find by Name** and add **Residence**. Search the person’s name with the place and date range in
+the residence fields. Leave unknown birth and death details blank [S108 @2026-12-11],
+[S147 @2026-12-11]. On the candidate’s details page, click the person ID and choose **Copy ID**
+if a menu opens [S219 @2026-12-11]. Keep the PID in the working packet pending identification.
+
 Use **Find by ID** when you already have the Family Tree person ID (PID), and save that PID and the
 profile URL with your findings. A name search of the public Tree covers profiles listed as deceased.
 Log a miss as no public profile found by that search. A living or confidential profile can be outside
@@ -1032,11 +1534,108 @@ for notes and discussions, **Memories** for documents and photos, and **Details 
 for linked parents, siblings, spouses and children. Check those links and the attached records
 before accepting the identity shown on the profile [S107 @2026-11-18], [S109 @2026-11-18].
 
+Open the attached **Sources** entry and look for the document or a citation that locates it
+[S206 @2026-12-11]. If the entry gives only a label such as “Personal Information,” keep the
+associated fact unverified [S205 @2026-12-11].
+
+To audit a displayed death date, open the pencil beside **Death** in **Details** and inspect the
+sources tagged to that event [S325 @2026-12-12], [S353 @2026-12-12]. Open the underlying
+records and compare the person and death date with the profile. If the list is empty or a tag
+leads to a different death, check the other attached sources. Keep the displayed date provisional
+until the evidence supports it for that person [S352 @2026-12-12].
+
+Open the deceased daughter’s profile from her documented parents. If it has few sources
+and no recorded marriage, run a separate **Find by Name** search with her given name and
+the suspected married surname [S350 @2026-12-12], [S108 @2026-12-12]. Open the **Sources**
+of plausible matches and check the evidence for each candidate’s parents and spouse
+[S342 @2026-12-12]. Keep the candidate PIDs separate while either link is unresolved.
+
+If an attached school record names a parent or guardian, use that detail with the pupil’s
+age and locality to test which candidate the record describes [S351]. Verify the spouse
+with independent marriage evidence before carrying the school record into the married woman’s
+timeline. In Elder’s case, the school records supported one woman’s childhood identity,
+and a marriage notice named a different bride for the spouse shown on the profile [S350].
+
+When a Family Tree profile joins a birth in one country to later events in another, open the
+destination records under **Sources** [S342 @2026-12-12]. Check whether they link the person to the
+claimed birthplace or otherwise connect the two sets of events. If the attachments support only
+the later events, keep the move and the cross-place identification open [S341 @2026-12-12].
+
+For a birth entered as “before” a specific day, check its attached sources for a christening
+index dated that day. If the index has no image, take its parish and date to the original register
+search in workflow 8 [S338]. If the register supplies only the christening date for that person,
+use it as an upper bound and leave the exact birth date open [S340].
+
+When a parentage claim appears as a custom fact, open its pencil icon in **Details > Other
+Information** and read the reason and any tagged sources [S325 @2026-12-12], [S326 @2026-12-12].
+According to the presenter’s advice in the supplied excerpt, look in the reason for book citations
+and candidate PIDs [S324† @2026-12-12]. Use them to locate records that can test the claimed parentage.
+
+When the current **Sources** tab lacks support for a proposed parent, open **Details > Latest
+Changes > Show All** to inspect earlier source entries [S311 @2026-12-12]. According to the
+presenter’s advice in the supplied excerpt, look for a removed source that could address the proposed
+parentage [S324† @2026-12-12]. Record any title, citation or URL the change entry still shows, and
+check the underlying record before making a profile change.
+
+Before extending a branch through a couple or parent–child link, use its pencil icon in
+**Details > Family Members** to inspect **Relationship Sources** [S298 @2026-12-12]. Check
+**Brief Life History** and any research report in **Memories** for citations that support that
+specific link [S299 @2026-12-12], [S296 @2026-12-12], [S297 @2026-12-12].
+If the link remains unverified, record the two PIDs and the proposed relationship in the research
+worklist and stop the extension there.
+
+Read the contributor-written **Brief Life History** on **Details**. The **About** tab can display
+an automatic summary drawn from the profile fields [S329 @2026-12-12]. According to the presenter’s
+advice in the supplied excerpt, expand a collapsed account to check for book references
+[S324† @2026-12-12]. Follow each lead to the cited passage before using it.
+
+Open a **Possible Duplicate** suggestion under **Details > Research Help** as a lead to a second
+profile [S261 @2026-12-12]. According to the presenter’s advice in the supplied
+excerpt, inspect the suggested namesake’s attached records [S324† @2026-12-12]. Keep both PIDs in
+the worklist when the records leave identity unresolved.
+
+When the filtered 1900 U.S. census dataset leads to a Family Tree profile, compare its earliest
+changes and attached sources to see whether the project created the profile from the census or
+linked an existing profile [S281], [S261]. Count the census entry and any details copied from it
+once. Before proposing an edit or merge, compare the census household with other records and
+search the Tree for duplicate PIDs [S279], [S280], [S261].
+
+When a deceased person’s profile shows a **Quality Score**, open **Research Help > Show Quality
+Details** and expand the relevant category [S196 @2026-12-11], [S197 @2026-12-11]. Add specific
+flags to the research worklist, such as a birth with no source tagged or a name that differs from
+an attached source [S198 @2026-12-11]. Use the flags to choose which records to inspect even when
+the overall score is high.
+
+According to the podcast excerpt, the presenter suggests the mobile task list for record hints
+[S320† @2026-12-12]. To open **Ancestors with Tasks** in the Family Tree app, tap **Tasks** at the
+bottom on iOS, or open the top-left menu and choose **Ancestors with Tasks** on Android
+[S321 @2026-12-12]. Add plausible hints to the worklist for verification. Continue collection
+searches for relatives omitted from the list.
+
 **Privacy gate:** <!-- privacy-gate: publish --> Following exposes the user's FamilySearch account to other followers who open the selected profile’s follower list [S111 @2026-11-18]. Answer the privacy gate in `SKILL.md` before subscribing.
 
 Click **Follow** in the identified deceased person’s page banner when you need alerts about later
 changes. Verify the profile on the **Following** list and review changes before updating the working
 conclusion [S107 @2026-11-18], [S109 @2026-11-18], [S110 @2026-11-18].
+
+### Search Computer-Generated Trees for record leads
+
+When you know where a deceased ancestor lived, open the [Computer-Generated Trees submission
+list](https://www.familysearch.org/en/search/cgt) in **Genealogies** and select a tree whose stated
+area covers that residence [S358 @2026-12-12]. Search within that tree, open the candidate entry,
+and follow its links to the historical documents [S359 @2026-12-12], [S357 @2026-12-12].
+
+### Inspect historical descendant branches
+
+In **Family Tree > Tree**, click the deceased ancestor’s name and choose **Tree** on the card
+to center the pedigree on that ancestor. Select **Portrait** from the view menu and use the
+branch arrows to expand the child lines downward [S239 @2026-12-11], [S240 @2026-12-11],
+[S241 @2026-12-11]. Verify the displayed links against records before relying on the descent.
+
+Click the two-person icon at the upper left of a **Portrait** tile to see the alternate spouses
+or parents it lists. When it lists spouses, select each in turn and check the child branches under
+that couple. The first displayed couple can leave another union’s children out of view
+[S239 @2026-12-11], [S240 @2026-12-11], [S241 @2026-12-11].
 
 ### Add a documented person or extend a branch
 
@@ -1099,6 +1698,19 @@ Enable **Relationship Viewing** in FamilySearch settings only when the user auth
 For a contributor whose FamilySearch connection the user already has, open the displayed relationship
 to inspect the path if both users opted in and the viewer returns one. Verify each link before using it
 as evidence [S107 @2026-11-18], [S121 @2026-11-18], [S122 @2026-11-18].
+
+If a suggestion in existing **Relatives at RootsTech** results changes or disappears, compare any
+earlier path with the current Tree. Check the affected branch for a merge or a changed parent–child
+link [S194 @2026-12-11], [S195 @2026-12-11]. Base any revised kinship conclusion on records for
+the affected links.
+
+### Read the Heritage country percentages
+
+For a quick overview of places to investigate, sign in and open **Activities > Where Am I From?**
+and select **Heritage** [S213 @2026-12-11], [S214 @2026-12-11]. Read the percentages as a breakdown
+of recorded birth countries for the Family Tree ancestors included in the display [S215 @2026-12-11].
+According to the webinar excerpt, the presenter cautions against interpreting the display as a DNA
+ethnicity estimate [S212† @2026-12-11].
 
 ## Common working table
 

@@ -4,13 +4,13 @@ title: "Search, retrieve and read the Irish 1901, 1911 and 1926 census returns"
 summary: "Search, retrieve and read the Irish 1901, 1911 and 1926 census returns."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "IRISH-1901-1911-CENSUS-RETURNS-01", "text": "Only a townland that has returns, searched by all the routes in steps 1–2 and browsed house by house, supports \"not found in [townland], [year]\"."}]
 handoff: ["evidence-proof-judgment", "irish-civil-registration-jurisdiction-recovery", "irish-emigrant-origin-locality", "irish-land-valuation-occupancy-series", "uk-census-and-1939-register-interpretation"]
 checked: "2026-11-06"
 checked_basis: "opened 2026-11-06"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1710}
 ---
 
@@ -64,6 +64,8 @@ Use section 9 for 1926: that return set covers the Irish Free State [S36 @2026-1
 - **Test surname variants separately.** Compare the results with and without “Exact matches only,” then try the prefix with and without a space or apostrophe. In a March 2025 test for Mary O'Brien of Acres, Castlehyde, County Cork, O'Brien, Brien and Obrien found her. O Brien, O'Brian, O Briain and Bryan missed her [S27 @2026-11-19]. Record the individual spellings and wildcard patterns tried [S18 @2026-11-19].
 - **Search NAI for Ulster too.** The NAI site holds the returns for all 32 counties, and PRONI's own guide sends researchers there [S24 @2026-11-19].
 
+**Combine clues without a name.** For a 1901 or 1911 search by occupation and recorded disability, leave the name blank and combine **County**, **Occupation** and **Specified Illnesses**. To find people born abroad in a known county of residence, combine **County**, **County / Country of Origin** and **Age** (±5 years) [S1 @2026-12-12], [S17 @2026-12-12], [S18 @2026-12-12].
+
 **Open household members from a MyHeritage hit.** In a [1901 Ireland Census](https://www.myheritage.com/research/collection-10199/1901-ireland-census) record [S52 @2026-11-20], check whether the names under **Household** are linked in your view. Open the member’s individual entry from that list when available [S51 @2026-11-20]. If the list does not open the member’s entry, find the household on NAI and select the person in its household view [S18 @2026-11-20].
 
 ## 2. Recover names the index holds in another form
@@ -74,12 +76,18 @@ Use section 9 for 1926: that return set covers the Irish Free State [S36 @2026-1
 - **Search Irish-language forms.** Some households wrote names in Irish, some in Gaelic script. NAI lists these in modern script without translating them. The head's name was usually also written in English on the back of the form and is indexed with the household [S22 @2026-11-19]. In Irish-speaking districts, expect Seán for John and Irish surname forms [S8 @2026-11-19]. NAI's own example: `Mich*` can return Michael and Micheál [S18 @2026-11-19]. Many Irish-language returns were only partly transcribed, especially in 1911 [S21 @2026-11-19]. Where the household's language column says Irish, browse the townland and read the images (step 3).
 - **Check the image for an apparently different person.** In one household a daughter's indexed name, Isaac, read Grace on the return [S8 @2026-11-19]. NAI describes codes such as `[illegible]`, `[page torn]` and `[text struck through]` replacing older question marks [S21 @2026-11-19]. Record the code and transcribe only what the image supports.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The research subject’s name and any age filter go to John Grenham’s census search. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+**Expand or narrow a 1901 name search on Grenham’s site.** In [Grenham’s 1901 search](https://www.johngrenham.com/1901/), choose **Variants** under **Forename options**, **Surname options**, or both, according to which name could vary. Under **Advanced options**, use an exact age to isolate one recorded age and use **Age range** when several ages fit [S1 @2026-12-12], [S70 @2026-12-12].
+
 ## 3. Prove the townland has an online return before you call a miss
 
 - **Browse the place in both years.** Go from county to DED to townland or street, then open the residents [S17 @2026-11-19]. If the townland lists households in one year and none in the other, check that year's spellings of the townland and DED, and the published population figures, before you call it a gap in the online return [S2 @2026-11-19]. An empty townland can be genuine: in 1911 an uninhabited townland was returned on a Form N marked nil [S50 @2026-11-19].
 - **Known gaps exist.** Missing microfilm left whole townlands and DEDs out of the online returns. Blank townland or DED fields made other returns unsearchable by place. Since 2023, NAI has added more than 6,000 such rows back to place searches and corrected 6,331 entries in 1901 and 23,067 in 1911 [S21 @2026-11-19]. PRONI notes that most absent townlands were never microfilmed [S24 @2026-11-19]. Grenham compared NAI's 1901 data with the published DED totals. He found 16 complete or part DEDs, covering 201 townlands, missing from the 1901 database, with no untranscribed images that he could find online [S2 @2026-11-19]. He keeps a separate list of 1911 gaps: returns filmed but not transcribed, returns never filmed, and returns lost (johngrenham.com/browse/missing_1911.php) [S2 @2026-11-19]. One Cork area, Kilmartin, was missing from the online 1911 [S3 @2026-11-19].
 - **Use the place spelling from each source.** The County Carlow DED of Coonogue appears as Coonague in the 1911 data [S2 @2026-11-19]. In County Armagh, the McBride household's 1901 townland Rathcarbery appears as Racabry in valuation revision book VAL/12/B/10/26C, p. 112 [S15 @2026-11-19]. Search a shared fragment, then compare the DED or nearby holdings before treating two spellings as one place.
 - **Report the result accurately.** A townland classified as a gap gives "no online return for [year]". A nil Form N gives "uninhabited in [year]". Only a townland that has returns, searched by all the routes in steps 1–2 and browsed house by house, supports "not found in [townland], [year]".
+
+**Locate a 1901 hit on the townland map.** Use Grenham’s search-results map to locate the hit’s townland of enumeration [S1 @2026-12-12], [S70 @2026-12-12]. Carry its county and DED into the place browse.
 
 **Before 1901, check which returns survive.** For 1821, 1831, 1841 or 1851, check the NAI survival list by county and year, then establish whether the fragment covers the locality before you interpret a household miss. Most returns from those years were lost in the 1922 Public Record Office fire [S41]. No individual household returns survive for 1861, 1871, 1881 or 1891 [S41]. To follow a family across that gap, use [civil registration](irish-civil-registration-jurisdiction-recovery.md) where it covers the event and check the years that survive in the parish registers [S42].
 
@@ -91,6 +99,8 @@ Use section 9 for 1926: that return set covers the Irish Free State [S36 @2026-1
 - **Institutions have their own forms:** B3 shipping, C sick at home, D lunatics and idiots not in institutions, E workhouse, F hospital, G college and boarding school, H barracks (military, Royal Irish Constabulary and Metropolitan Police), I lunatics in institutions, and K prisons, bridewells and police stations [S5], [S19], [S24].
 - **Search institutional returns by initials.** Start with initials, age and sex, then compare birthplace and previous occupation against the household or other records [S22], [S24]. A woman missing from her household appeared in the 1911 returns for John's Hill asylum, Waterford [S8]. Search the institution's own form by locality. Grenham's October 2026 account describes a 1901 institution list arranged by county, DED and townland [S1].
 - **Search England and Wales on the same night.** England and Wales took their censuses on the same nights, 31 March 1901 and 2 April 1911 [S31]. An absence from an Irish household is a lead to search there.
+
+**Open a 1901 institution’s return from the county list.** In [Grenham’s 1901 browse index](https://johngrenham.com/1901/browse_index.php), open the county’s **Institutions** list. Use the DED and townland or street to choose the linked return for the barracks, workhouse, asylum or other institution [S1 @2026-12-12], [S71 @2026-12-12].
 
 ## 5. Collect the whole form set and the neighbours
 
@@ -144,6 +154,8 @@ Use section 9 for 1926: that return set covers the Irish Free State [S36 @2026-1
 - **Video source.** Only a transcript excerpt was inspected for the video’s 1926 search suggestions in this section [S37 @2026-11-16].
 
 **Check the archive after a commercial miss.** For a known deceased person, use MyHeritage’s [1926 Ireland Census](https://www.myheritage.com/research/collection-21041/1926-ireland-census) as an alternate search. Use the indexed residence, birth details and household members to identify a candidate, then check the associated return image when available [S61 @2026-11-22], [S62 @2026-11-22]. If the commercial search misses or its image is unavailable, use the NAI search and place browse above [S55 @2026-11-22], [S47 @2026-11-22]. Search by place alone if the person may be living.
+
+**Distinguish privacy redaction from an index omission.** An opt-out can account for a missing household entry [S67 @2026-12-11]. The National Archives can redact a person's line at their request and leave the rest of the household searchable [S68 @2026-12-11]. It has also documented missing index entries [S69 @2026-12-11]. Compare the published Form A with its household transcription. Record an index omission if the person appears only on Form A. Record a redaction only when the archive identifies it. Leave unexplained gaps unresolved.
 
 **Check relatives’ returns for a missing household member.** Look for the person as a visitor, or follow evidence that work or travel took them elsewhere. Form A counted those who spent census night in the household and those received the next morning who had yet to be counted [S45].
 

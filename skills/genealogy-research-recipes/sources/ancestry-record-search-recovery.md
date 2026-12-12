@@ -125,7 +125,7 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 
 - **S13:** [GeneaVlogger, Building FDR’s Family Tree](https://www.youtube.com/watch?v=3FJKJFw0Bjo). The speaker compares global and U.S. Find a Grave index entries. Captured presentation transcript read 2026-11-19.
 
-- **S14:** [Ancestry Support, Using the Card Catalog](https://redir.ancestry.help/hc/en-us/articles/53933305954579-Using-the-Card-Catalog). Documents title and keyword fields, associated terms, filters and searching a selected collection. Ancestry Support article read 2026-11-19. Ancestry Support article rechecked 2026-11-21 for title-fragment searches. Ancestry Support article rechecked 2026-11-22. The recheck confirms that multiple catalog filters can be combined and that sorting by date added and date updated serves different purposes.
+- **S14:** [Ancestry Support, Using the Card Catalog](https://redir.ancestry.help/hc/en-us/articles/53933305954579-Using-the-Card-Catalog). Documents title and keyword fields, associated terms, filters and searching a selected collection. Ancestry Support article read 2026-11-19. Ancestry Support article rechecked 2026-11-21 for title-fragment searches. Ancestry Support article rechecked 2026-11-22. The recheck confirms that multiple catalog filters can be combined and that sorting by date added and date updated serves different purposes. Ancestry Support article rechecked 2026-12-11 for the separate catalog text fields and geographic filters. Ancestry Support article rechecked 2026-12-12 for the path to the catalog and its example of combining the military and geographic filters.
 
 - **S15:** Gena Philibert-Ortega, Family Tree Magazine, [Finding Female Ancestors: Common Brick Walls and How to Solve Them](https://familytreemagazine.com/female-ancestors/brick-walls-women-genealogy/). Community article read 2026-11-20. The author suggests filtering existing Ancestry results by place. The recipe adopts this advice for the historical-record results view documented in S16.
 
@@ -207,7 +207,129 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 
 - **S54:** David Fryxell, Family Tree Magazine, [Online Search Strategies for Genealogists – An Interview with David Fryxell | Episode 205](https://www.youtube.com/watch?v=ksjLI2xk16g). Supplied transcript excerpt read 2026-11-22. Fryxell suggests switching from general search to the immigration or passenger-list search to use dedicated event fields. The video page did not open. S55 confirms the Arrival field and the Passenger Lists subcategory.
 
-- **S55:** [Ancestry, Immigration & Travel](https://www.ancestry.com/search/categories/40?language=en_US). Ancestry Immigration & Travel page read 2026-11-22. The U.S. category page exposes an Arrival date and location search and links to Passenger Lists. No search was run.
+- **S55:** [Ancestry, Immigration & Travel](https://www.ancestry.com/search/categories/40?language=en_US). Ancestry Immigration & Travel page read 2026-11-22. The U.S. category page exposes an Arrival date and location search and links to Passenger Lists. No search was run. U.S. category menu rechecked 2026-12-11. Under **Narrow by Category**, Passenger Lists and Crew Lists have separate links. The signed-in profile search and its results filters were outside this check.
+
+- **S56:** Michelle Mickelson, Family Locket, [Southwestern United States Research: Key Records and Repositories Part 2 – Church and Cemetery Records Unique to the Southwest](https://familylocket.com/southwestern-united-states-research-key-records-and-repositories-part-2-church-and-cemetery-records-unique-to-the-southwest/), 2024-01-12. Community article read 2026-12-11. Mickelson suggests choosing the burial or baptism category under Ancestry’s vital records and then selecting USA.
+
+- **S57:** [Ancestry, Birth, Baptism & Christening](https://www.ancestry.com/search/categories/bmd_birth?language=en_US). Ancestry category page read 2026-12-11. The page shows its parent category and the USA location link under Browse catalog. No person search was run.
+
+- **S58:** [Ancestry Support, Finding Obituary Records](https://redir.ancestry.help/hc/en-us/articles/53933302395795-Finding-Obituary-Records). Ancestry Support article read 2026-12-11. The article documents the Search menu and Narrow by Category route to Death, Burial, Cemetery & Obituaries.
+
+- **S59:** [Ancestry Support, Finding Cemetery Records](https://support.ancestry.com/s/article/Finding-Cemetery-Records?language=en_US). Ancestry Support article read 2026-12-11. The article directs cemetery research to the Death, Burial, Cemetery & Obituaries category. The linked category page did not load, so its USA control was not inspected directly.
+
+- **S60:** Melanie Mohler, Your DNA Guide, [AncestryDNA without a Subscription | Should You Subscribe?](https://www.yourdnaguide.com/ydgblog/ancestrydna-without-a-subscription), 2023-06-07, updated 2024-06-24. Community article read 2026-12-11. Mohler suggests matching the membership to the records needed and distinguishes Ancestry’s records from the partner memberships. S61 and S62 support the U.S. plan scope used here. The post’s country-by-country list and DNA feature descriptions are outside that scope.
+
+- **S61:** [Ancestry Support, World Explorer Membership](https://redir.ancestry.help/hc/en-us/articles/53933287722003-World-Explorer-Membership). Ancestry Support article read 2026-12-11. The U.S. help page lists U.S. and international records hosted on Ancestry and distinguishes partner sites.
+
+- **S62:** [Ancestry Support, All Access Membership](https://redir.ancestry.help/hc/en-us/articles/53933280003987-All-Access-Membership). Ancestry Support article read 2026-12-11. The U.S. help page lists Fold3 and Newspapers.com Publisher Extra as included memberships. No account entitlements were tested.
+
+- **S63:** Andrew Koch, Family Tree Magazine, [Breaking Brick Walls in Genealogy – An Overview with Andrew Koch | Episode 211](https://www.youtube.com/watch?v=lpQQniC_xtQ). Supplied transcript excerpt read 2026-12-11. Koch suggests broadening exact matches on Ancestry. The YouTube page did not open. S64 documents the name-field control used for the retry.
+
+- **S64:** [Ancestry Support, Ancestry Search Tips](https://redir.ancestry.help/hc/en-us/articles/53933347309331-Ancestry-Search-Tips). Ancestry Support article read 2026-12-11. The Exact searching section explains that clearing Exact for a name admits close name matches while other exact fields still constrain results. It also documents restricting the location match to a county after selecting a place from the suggestions.
+
+- **S65:** Roberta Estes, DNAeXplained, [Genealogy Proof Series: Gathering Location Resources](https://dna-explained.com/2024/05/23/genealogy-proof-series-gathering-location-resources/), 2024-05-23. Community article read 2026-12-11. In the Ancestry Card Catalog section, Estes suggests retrying place spellings, using state abbreviations and omitting the word `County`. She suggests opening a local history to search by surname or keyword. The suggested county queries were not run for this check.
+
+- **S66:** [Ancestry, Oral Histories & Interviews](https://www.ancestry.com/search/categories/flh_oral). Ancestry category search tips read 2026-12-11. The tips describe searching a selected local history by surname for a person or by keyword for a topic. No account search was run.
+
+- **S67:** Nicole Elder Dyer, Family Locket, [When City Directory Indexing Goes Wrong: A Genealogist’s Tale](https://familylocket.com/when-city-directory-indexing-goes-wrong-a-genealogists-tale/), 2024-10-27 as displayed on the post. Community article read 2026-12-11. Dyer describes overlooking the collection while expecting a tree hint. She suggests restricting directory searches to the county and trying the given name or surname alone. The surname-only pass still missed in her example. The example's edition holdings were outside this check.
+
+- **S68:** [Ancestry Support, Ancestry Hints](https://redir.ancestry.help/hc/en-us/articles/53933288454291-Ancestry-Hints). Ancestry Support article read 2026-12-11. The article describes hints as possible matches and states that automatic comparisons use popular records alongside photos and other trees.
+
+- **S69:** [Ancestry, City & Area Directories](https://www.ancestry.com/search/categories/dir_city). Ancestry category page read 2026-12-11. The page links to U.S. City Directories, shows separate given-name and surname fields and a residence location field that accepts a county, and suggests a surname-only search. The individual collection's signed-in search form and results were outside this check.
+
+- **S70:** Moriah Amit, Center for Jewish History, [Family History Today: Ask a Genealogy Librarian – Unique Sources at the Center for Jewish History](https://www.youtube.com/watch?v=4B6h2j9DBD0), 2024-03-28. Supplied transcript excerpt read 2026-12-11. Amit suggests using the Center’s guide to identify American Jewish Historical Society collections searchable by name on Ancestry. The video page did not open. S71 and S72 document the route and the scope of the Ancestry listings.
+
+- **S71:** Center for Jewish History, [Genealogy Guide: Resources at the Center for Jewish History: American Jewish Historical Society](https://libguides.cjh.org/genealogyguides/cjh_resources/ajhs). Center for Jewish History guide read 2026-12-11. The guide covers the Society’s New York holdings. It describes selected indexes on Ancestry and directs readers to search the Card Catalog by collection title.
+
+- **S72:** Center for Jewish History, [Genealogy Guide: Resources at the Center for Jewish History: Immigration Assistance Records](https://libguides.cjh.org/genealogyguides/cjh_resources/ajhs/immigration). Immigration assistance collection guide read 2026-12-11. The guide marks Ancestry coverage with **A**, lists date spans where applicable, and identifies the Industrial Removal Office listing as viewable but not searchable.
+
+- **S73:** Roberta Estes, DNAeXplained, [Where Was Peter Johnston (c1720-c1794) in 1775? – 52 Ancestors #355](https://dna-explained.com/2022/04/17/where-was-peter-johnston-c1720-c1794-in-1775-52-ancestors-355/), 2022-04-17. Community article’s marriage-record discussion read 2026-12-11. Estes reports that the Shenandoah County index on Ancestry missed two entries recorded in the transcribed pages. She does not name the edition in that passage. The individual entries and the current index were outside this check.
+
+- **S74:** [Ancestry, Shenandoah County Marriage Bonds, 1772-1850](https://www.ancestry.com/search/collections/49359/). Public collection description and source citation read 2026-12-11. Ancestry names Bernice M. Ashby’s compilation and cites a 1996 edition. The public page shows a search form. Book images and signed-in browse options were outside this check.
+
+- **S75:** [Glenview Public Library catalog, Shenandoah County, Virginia, Marriage Bonds, 1772-1850](https://glenviewpl.bibliocommons.com/v2/record/S202C23908). Library catalogue entry read 2026-12-11. The record identifies the Ashby compilation as a 1993 reprint of the 1967 edition. The catalogue establishes the print edition. The pages themselves were outside this check.
+
+- **S76:** Family History Fanatics, [Explore Passenger Lists on Ancestry: Who Will You Find?🚢](https://www.youtube.com/watch?v=UFJQYcw-X18), 2022-10-03. Supplied transcript excerpts read 2026-12-11. The presenter describes launching Search from a profile and suggests trying `transport` in the Card Catalog when filters miss military lists. The publisher’s description confirms the filtering and military-list chapters. The video page did not open. S55 supplies the public category labels, and S14 documents the catalog keyword field. The `transport` result list was outside this check.
+
+- **S77:** [Ancestry, U.S., Army Transport Service Arriving and Departing Passenger Lists, 1910-1939](https://www.ancestry.ca/search/collections/61174). Public collection description and search form read 2026-12-11. Ancestry classifies the collection under Military and describes the Army transport passenger lists. The form has standalone name fields alongside voyage and military details. Signed-in results and manifest images were outside this check.
+
+- **S78:** Monika Smakowska, [Z Kolna do Stanów Zjednoczonych. Przedstawiciele emigrantów z Kolna i okolic na przełomie XIX i początkach XX wieku](https://name.lomza.pl/wp-content/uploads/2025/01/Z-Kolna-i-okolic-do-Ameryki_.pdf#page=20), p. 532. Ship photograph captions read 2026-12-11. The captions identify Ancestry collection 61464 as the source of the vessel photographs and cite the passenger list separately. Signed-in access and controls for collection 61464 were outside this check.
+
+- **S79:** Amy Johnson Crow, [Dead People in the Census?! Using Mortality Schedules in Your Genealogy Research](https://www.youtube.com/watch?v=sZ1kgZLY1V0), 2022-03-25. Supplied transcript excerpt read 2026-12-12. Crow advises checking the target year and state in the browse controls before searching by name. The publisher’s description was available in search results. The video page did not open. S80 and S81 independently document the browse route.
+
+- **S80:** Alice Childs, [U.S. Census Non-Population Schedules: Adding Details to Our Ancestors’ Lives](https://alicechilds.com/u-s-census-non-population-schedules-adding-details-to-our-ancestors-lives/), 2021-05-07. Coverage and availability section read 2026-12-12. Childs links to Ancestry collection 8756 and advises using Browse this collection to check whether the state and county are included for the target year before searching. The linked collection page did not open.
+
+- **S81:** Cynthia Theusch, Allen County Public Library Genealogy Center, [Mortality (Non-Population) Schedules](https://static.libnet.info/images/pdfs/acpl/Genealogy/Mortality-Handout.pdf#page=2), p. 2. Ancestry browse instructions read 2026-12-12. The handout lists the browse choices for the named Ancestry collection in year, state and county order. Signed-in controls and individual holdings were outside this check.
+
+- **S82:** Günter Junkers, CompGen, [Volksbund-Mitglieder können „Ancestry“ zum halben Preis nutzen](https://www.compgen.de/2023/12/volksbund-mitglieder-koennen-ancestry-zum-halben-preis-nutzen/), 2023-12-30. Community post’s index coverage discussion read 2026-12-12. Junkers reports gaps among civilians, medical personnel and children in Ancestry collection 62723 as of publication and points readers to the Volksbund for grave locations. The Ancestry collection page did not open, so the present extent of those group-specific gaps could not be established. S83 documents the Volksbund’s own search.
+
+- **S83:** Volksbund Deutsche Kriegsgräberfürsorge, [Gräbersuche-Online](https://www.volksbund.de/erinnern-gedenken/graebersuche-online). Public search form and coverage notice read 2026-12-12. The Volksbund describes continuing additions and warns that birthplace coverage is incomplete. The form accepts the historical subject’s name, birth details and date of death or disappearance. No person-specific search was submitted.
+
+- **S84:** Volksbund Deutsche Kriegsgräberfürsorge, [Gräbersuche-Online requester details form](https://www.volksbund.de/erinnern-gedenken/graebersuche-online?cHash=8ed454fbedb50392c0f2aeb785806fc9&tx_iggravesearch_list%5Baction%5D=list&tx_iggravesearch_list%5Bcontroller%5D=Search). Public requester fields and submission notice read 2026-12-12. The form collects requester details for the Volksbund. No requester details were submitted.
+
+- **S85:** Roberta Estes, DNAeXplained, [Ancestry Rearranged the Furniture](https://dna-explained.com/2022/01/27/ancestry-rearranged-the-furniture/), 2022-01-27. Community article’s search section read 2026-12-12. Estes describes opening a specific census year through the U.S. census link and describes grouped saved hits during a person search. S86 and S87 document the census category route, and S88 describes the current filter behavior. The 2022 dashboard route and grouping behavior were outside the live check.
+
+- **S86:** [Ancestry, Census & Voter Lists](https://www.ancestry.ca/search/categories/35). Public Ancestry Canada category page read 2026-12-12. The Search menu lists Census & Voter Lists, and Narrow by Category links to the U.S. Federal Census Collection. The signed-in dashboard was outside this check.
+
+- **S87:** [Ancestry, U.S. Federal Census Collection](https://www.ancestry.ca/search/categories/usfedcen). Public Ancestry Canada collection list read 2026-12-12. Included data collections links to individual federal census years, with separate listings for some schedule types. No person-specific search was submitted.
+
+- **S88:** [Ancestry Support, Smart Filtering](https://redir.ancestry.help/hc/en-us/articles/53933314487699-Smart-Filtering). Ancestry Support article read 2026-12-12. It describes automatic activation in a person search when the person has an attached result, suppression of saved hits and other results from some collections, and the Active and Inactive toggles. The signed-in result controls were outside this check.
+
+- **S89:** Alice Childs, Family Locket, [Part 8: Pennsylvania Germans: Additional Record Types](https://familylocket.com/part-8-pennsylvania-germans-additional-record-types/), 2022-03-22. Community article’s tax-record section read 2026-12-12. Childs advises checking the collection description for the county, checking the year on the image and looking beyond this database after a miss.
+
+- **S90:** Ancestry, [Tax Records](https://www.ancestry.com/c/family-history-learning-hub/tax-records/). Publisher’s historical tax collection list read 2026-12-12. The list identifies collection 2497 and notes that its U.S. tax holdings vary by place, period and tax type. The linked collection description did not open, and signed-in browse options and images were outside this check.
+
+- **S91:** Pennsylvania State Archives, [RG 4, Records of the Office of the Comptroller General, Container Listings](https://www.phmc.state.pa.us/bah/dam/rg/ys/r4ys2.htm#4.61). Series 4.61 container list read 2026-12-12. The finding aid lists tax and exoneration returns by county with individual years and tax types. It describes archival holdings. The individual rolls were outside this check.
+
+- **S92:** Pennsylvania State Archives, [RG 47, Records of County Governments, Microfilm Series Titles](https://www.phmc.state.pa.us/bah/dam/rg/rg47m.htm). County tax series listings read 2026-12-12. The guide identifies county-level tax lists and assessments with date ranges. Coverage of individual townships or tax years within those ranges requires checking the rolls.
+
+- **S93:** Roger Lustig, Center for Jewish History, [Family History Today: Doing Research On and In Prussian Poland](https://www.youtube.com/watch?v=hfyf_4r5euY), posted 2026-03-28. Supplied transcript excerpt read 2026-12-12. Lustig describes variation in town coverage and interrupted runs, including gaps within a year for Breslau. The video page did not open. The excerpt supplies the coverage check. It does not establish current completeness for particular towns or the extent of interwar East Prussian holdings.
+
+- **S94:** Ancestry, [Understanding Civil Records in Germany](https://www.ancestry.com/c/ancestry-blog/family-history/understanding-german-civil-registry-records?geo-lang=sv-XX). Publisher’s German civil-record collection list read 2026-12-12. The article names the Eastern Prussian Provinces collection and links to collection 60749. The linked collection page did not open, so the current signed-in controls and image inventory were outside this check.
+
+- **S95:** Arkadiusz Wełniak, [Genealogiczne bazy danych](https://www.archiwapomorskie.pl/wp-content/uploads/2018/10/Genealogiczne-bazy-danych.pdf#page=4), 2018 workshop, slide 4. Collection browse screenshot inspected 2026-12-12. The screenshot shows the Civil Registration Office, Year Range and Register Type selectors. It documents the 2018 interface.
+
+- **S96:** Landesarchiv Berlin, [Überlieferungsliste der Standesämter der ehemaligen deutschen Ostgebiete](https://content.landesarchiv-berlin.de/formulare/StandesaemterOstgebiete.pdf), S Rep. 100 list dated 2021-11-15. Coverage notice and Breslau office rows read 2026-12-12. The archive distinguishes birth, marriage and death holdings and warns that individual registers or entire years may be missing within the stated ranges. The PDF inventories archival holdings, with digitization and image access outside its scope.
+
+- **S97:** State Archive in Wrocław, Szukaj w Archiwach, [Księgi urodzeń, series 82/1425/0/1](https://www.szukajwarchiwach.gov.pl/en/seria?_Seria_id_serii=738431&_Seria_nameofjsp=jednostki&p_p_id=Seria&p_p_lifecycle=0&p_p_mode=view&p_p_state=normal). Series description and opening volume list read 2026-12-12. The archive lists main and duplicate birth registers for Breslau I in separate volumes, with discontinuous volume numbering in the 1875 listings. The scans themselves were outside this check.
+
+- **S98:** Roberta Estes, DNAeXplained, [Genealogy Proof Series: Surname Searching](https://dna-explained.com/2024/06/29/genealogy-proof-series-surname-searching/), 2024-06-29. Community article’s newspaper discussion read 2026-12-12. Estes points readers to separate indexes for births, marriages, and auctions of enslaved people and bounties on freedom seekers. S99 and S100 identify the U.S. collections used in the recipe.
+
+- **S99:** Ancestry, [New Products & Features](https://www.ancestry.com/c/product/releases?geo-lang=nl). Ancestry product release notes read 2026-12-12. The entry on U.S. newspaper births names the Newspapers.com Birth Index and links to collection 62945. The linked search form did not open, so the check covered the index name and link.
+
+- **S100:** Ancestry, [Records of Enslaved People](https://www.ancestry.ca/search/categories/records_of_enslaved). Ancestry collection list read 2026-12-12. The list identifies the U.S. Newspapers.com index of auctions of enslaved people and bounties on freedom seekers and links to collection 50090. The linked search form did not open, so the check covered the index listing and link.
+
+- **S101:** Crista Cowan and Simon Pearce, Ancestry, [Find Grandpa’s WWI and WWII Records (US & UK) | Ancestry](https://www.youtube.com/watch?v=yNPsMH64zRc), 2026-11-09. Supplied transcript excerpts read 2026-12-12. The video page did not open. In the excerpts the presenters suggest narrowing the military catalog list by record type and location, checking descriptions for companion records and opening a sample from a surname query. They suggest Fold3 and Forces War Records as starting points. The excerpts do not establish exclusive geographic coverage or uniform controls across country sites.
+
+- **S102:** Ancestry Family History Learning Hub, [U.S. Military Records](https://www.ancestry.com/c/family-history-learning-hub/us-military-records/). Publisher’s military collection guide read 2026-12-12. It groups records by type, including casualties and pensions, and points to Fold3 for further U.S. military research. Signed-in catalog controls were outside this check.
+
+- **S103:** Ancestry, [Forces War Records Joins the Ancestry Family](https://www.ancestry.com/c/ancestry-blog/ancestry-news/forces-war-records-joins-ancestry-family), 2021-05-24. Acquisition announcement read 2026-12-12. Ancestry describes the partner’s UK and Commonwealth holdings. This is a starting point for collection discovery. The announcement does not verify particular titles, current access or exclusive coverage.
+
+- **S104:** The Western Front Association, [The WFA Pension Records on Fold3](https://www.westernfrontassociation.com/archive-and-maps/the-wfa-pension-records-on-fold3/). Custodian’s collection guide read 2026-12-12. It identifies Fold3 as a host for the Association’s First World War Pension Record Cards and Ledgers and describes the published subsets. It does not establish access for a given Fold3 account.
+
+- **S105:** [Ancestry Support, Source and Collection Information](https://redir.ancestry.help/hc/en-us/articles/53933269983507-Source-and-Collection-Information). Ancestry Support article read 2026-12-12. It locates the description below the search fields and explains that collection pages can describe available facts and provide sample images or search tips. It does not promise companion-record links or images for every collection.
+
+- **S106:** Diana Elder, Family Locket, [Back to the Basics with Immigration Records: Part 2 – Colonial Era](https://familylocket.com/back-to-the-basics-with-immigration-records-part-2-colonial-era/), 2023-10-08. Community article’s published-sources section read 2026-12-12. Elder suggests narrowing Ancestry’s immigration catalog list to the United States and then to a state, and uses Connecticut to illustrate why the resulting titles need a date-coverage check. The example describes the 2023 catalog results. The current state-filtered results were outside this check.
+
+- **S107:** [Ancestry Support, Finding Immigration Records](https://redir.ancestry.help/hc/en-us/articles/53933322637331-Finding-Immigration-Records). Ancestry Support article read 2026-12-12. The article documents the route from the Search menu through the Card Catalog to the immigration category and calls the catalog filter Immigration & Emigration. Signed-in filter labels and results were outside this check.
+
+- **S108:** Ancestry Family History Learning Hub, [Immigration in the 1600s and 1700s](https://www.ancestry.com/c/family-history-learning-hub/1600s-1700s-immigration?geo-lang=nl). Publisher’s early-immigration collections section read 2026-12-12. The guide links to Immigration & Emigration Books and lists regional and nationality-focused compilations. The linked Books page opened to site navigation, so the check covered the publisher’s recommendation and links.
+
+- **S109:** Roberta Estes, DNAeXplained, [William Crumley’s Original 1792 Will Surfaces – 52 Ancestors #360](https://dna-explained.com/2022/05/30/william-crumleys-original-1792-will-surfaces-52-ancestors-360/), 2022-05-30. Community article’s probate-hint discussion read 2026-12-12. Estes reports finding the father’s probate records through hints on his same-name son’s profile while the father’s profile lacked those hints. The live hint lists and Ancestry record images were outside this check.
+
+- **S110:** [Ancestry Support, Ancestry Hints for the Wrong Person](https://redir.ancestry.help/hc/en-us/articles/53933332610067-Ancestry-Hints-for-the-Wrong-Person). Ancestry Support article read 2026-12-12. It documents opening a hint shown for the wrong person and using the record detail page. The check covered the documentation.
+
+- **S111:** Shari Rabin, Center for Jewish History, [Family History Today: Jews in the American South](https://www.youtube.com/watch?v=znzaXj-2uGI). Supplied transcript excerpt read 2026-12-12. Rabin reports using Ancestry to find an early will and discusses women as testators, including a widow. The video page did not open. The excerpt supplies historical examples and does not establish current browse coverage.
+
+- **S112:** Catherine L. McDevitt and James R. Irwin, [The Narrowing of the Gender Wealth Gap across the Nineteenth-Century United States](https://www.cambridge.org/core/services/aop-cambridge-core/content/view/531DD79AF39B315CA70305C5BCC72C9B/S0145553217000050a.pdf/narrowing_of_the_gender_wealth_gap_across_the_nineteenthcentury_united_states.pdf#page=14), *Social Science History*, 2017-04-07. Research article’s Charleston analysis and Table 7 read 2026-12-12. The authors document women testators in their sample of eighteenth-century Charleston will entries.
+
+- **S113:** Ancestry, [South Carolina Genealogy & South Carolina Family History Resources](https://www.ancestry.com/search/places/usa/south_carolina). Ancestry’s South Carolina collection listing read 2026-12-12. The probate category lists and links to collection 9080. The collection’s signed-in browse options and individual images were outside this check.
+
+- **S114:** Charleston County Public Library, [Charleston County Wills](https://www.ccpl.org/charleston-county-wills). Library holdings guide read 2026-12-12. The guide lists the 1671–1868 index and the Charleston County will transcripts in the South Carolina Room.
+
+- **S115:** Stacy Ashmore Cole, They Had Names, [Colonial Will – John Lupton (1767)](https://theyhadnames.net/2021/05/16/colonial-will-john-lupton/), 2021-05-16. Transcription and source citation read 2026-12-12. Cole cites Ancestry collection 8635, **All Counties**, and *Wills, Vol A, 1754–1772* for a colonial Georgia will she accessed in 2021. The live collection menu and image did not open during this check.
+
+- **S116:** Georgia Archives, [Colonial will books, 1754–1779](https://dlg.usg.edu/record/gaarchives_cwb), Digital Library of Georgia. Archival collection description read 2026-12-12. It identifies RG 049-01-005 as the official recorded will copies from the Royal Colony of Georgia. The catalogue description was checked without reviewing individual images.
 
 ## Credits
 
@@ -219,4 +341,24 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 - Craig R. Scott, Just Genealogy, episodes JG0027, JG0073 and JG0097, cited as S17, S19 and S23 — Rights retained by their owners, with the demonstrations paraphrased (adapted)
 - Family Tree Magazine contributors, cited as S26, S28, S30, S31, S32, S39, S43, S46, S53 and S54 — Rights retained by their owners, with the advice and observations paraphrased (adapted)
 - Craig R. Scott, Just Genealogy, cited as S45, S49 and S51 — Rights retained by their owners, with the instructions paraphrased (adapted)
+- Michelle Mickelson, Family Locket, and Melanie Mohler, Your DNA Guide, cited as S56 and S60 — Rights retained by their owners, with the advice paraphrased (adapted)
+- Andrew Koch, Family Tree Magazine, cited as S63 — Rights retained by their owners, with the advice paraphrased (adapted)
+- Roberta Estes, DNAeXplained, Genealogy Proof Series: Gathering Location Resources, 2024-05-23, cited as S65 — Rights retained by the author, with the advice paraphrased (adapted)
+- Nicole Elder Dyer, Family Locket, cited as S67 — Rights retained by the author, with the advice and observation paraphrased (adapted)
+- Moriah Amit, Center for Jewish History, cited as S70 — Rights retained by their owners, with the advice paraphrased (adapted)
+- Roberta Estes, DNAeXplained, cited as S73 — Rights retained by the author, with the observation paraphrased (adapted)
+- Family History Fanatics, cited as S76 — Rights retained by their owners, with the procedure and advice paraphrased (adapted)
+- Amy Johnson Crow, Alice Childs and Cynthia Theusch, cited as S79–S81 — Rights retained by their owners, with the advice and browse instructions paraphrased (adapted)
+- Günter Junkers, CompGen, cited as S82 — Rights retained by their owners, with the coverage observation paraphrased (adapted)
+- Roberta Estes, DNAeXplained, cited as S85 — Rights retained by the author, with the search observations paraphrased (adapted)
+- Alice Childs, Family Locket, cited as S89 — Rights retained by the author, with the tax-record advice paraphrased (adapted)
+- Roger Lustig, Center for Jewish History, and Arkadiusz Wełniak, cited as S93 and S95 — Rights retained by their owners, with the coverage observation and browse controls paraphrased (adapted)
+- Roberta Estes, DNAeXplained, cited as S98 — Rights retained by the author, with the index guidance paraphrased (adapted)
+- Crista Cowan and Simon Pearce, Ancestry, cited as S101 — Rights retained by their owners, with the advice paraphrased from the supplied excerpts (adapted)
+- Diana Elder, Family Locket, cited as S106 — Rights retained by the author, with the catalog advice paraphrased (adapted)
+- Roberta Estes, DNAeXplained, cited as S109 — Rights retained by the author, with the probate-hint observation paraphrased (adapted)
+- Ancestry Support, cited as S110 — Rights retained by Ancestry, with the procedure paraphrased (adapted)
+- Shari Rabin and the Center for Jewish History, cited as S111 — Rights retained by their owners, with the observation paraphrased from the supplied excerpt (adapted)
+- McDevitt and Irwin, cited as S112 — Rights retained by their owners, with a finding paraphrased (adapted)
+- Stacy Ashmore Cole, cited as S115 — Rights retained by the author, with the source citation paraphrased (adapted)
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)

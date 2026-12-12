@@ -24,11 +24,17 @@ Keep wartime residence, an oath or affirmation, public aid and military service 
 
 Use MSA S1420 and county returns to distinguish people who took the oath from listed nonjurors. Search the surviving affirmations as well when researching Quakers, Mennonites or Tunkers under the 1777 act. Read the named recipient or authority on any oath before assigning allegiance. An oath to King George supports a different allegiance from an oath of fidelity to Maryland. Leave oath status unresolved when the person is missing from both the oath and nonjuror material, and use any same-surname cluster only to prioritize candidate counties. [S2], [S3], [S8]
 
+For a signer in the 1778 Montgomery County oath returns [S3], use the oath to bound the signer’s birth date [S14]. Under Maryland’s 1777 act, free males over 18 had to take the oath or affirm by 1 March 1778 [S15]. Assuming the signer met the age requirement, subtract 18 years from the oath date and record birth before the resulting date as an inference. If the record establishes only that the oath was taken by the deadline, use birth before 1 March 1760. Keep the date of the magistrate’s return separate from the oath date [S15].
+
 ## Use compilations as indexes into the record
 
 Once the period county is established, use Henry C. Peden Jr.’s *Revolutionary Patriots* series at REF A-1-4 to find references to militia, Continental service, oaths and aid. Use the combined Baltimore Town and Baltimore County volume for either jurisdiction. Carry each entry to the series it cites, keeping service references apart from civil records. [S2]
 
 If the expected county volume omits the person, search Peden’s *A Supplement* and *Second Supplement* before closing the compilation search. For a pension, federal bounty-land or pension-derived marriage lead, use Harry Wright Newman’s *Maryland Revolutionary Records*. Retrieve the cited file before treating a marriage or a term of service as established. [S2], [S6], [S7]
+
+For a person or place tied to Revolutionary-era Baltimore Town, search the numbered appendix of Robert Purviance Jr.’s 1849 *Narrative of Events Which Occurred in Baltimore Town during the Revolutionary War* for letters and other documents dated 1768–1781, following the lead from the available excerpt [S11†] [S12].
+
+If the appendix gives a signature, use the Maryland Center for History and Culture’s *Purviance papers* finding aid (MS 1394) to look for the underlying letter by date and correspondents. Confirm the signature on the letter before treating the person as its signer, since Purviance sometimes supplied signatures himself [S13 @2026-12-11].
 
 **WikiTree Space pages.** From the available excerpt, the presenter demonstrates a category route through WikiTree’s 1776 project: American Revolution → United States → Maryland, and names a Maryland revolutionary associators muster roll as an example [S9† @2026-12-08]. For militia leads, look up the period county in *Maryland Militia in the Revolutionary War* in the WikiTree Plus index and note the battalion name and any listed number [S10 @2026-12-08]. Use those designations with the [Maryland State Archives militia records guide](https://guide.msa.maryland.gov/pages/viewer.aspx?page=militia) to look for a roll or other contemporary record. Record association signatures, oaths and military service separately. Confirm participation only when a record identifies the person and supports the specific claim.
 

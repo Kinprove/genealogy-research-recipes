@@ -79,6 +79,10 @@ Add the Virtual Record Treasury of Ireland to a lost-record search. Its current 
 
 **Add NAI's own pre-1858 copies to the search.** NAI lists prerogative and diocesan copies of some wills, and indexes to others, for 1595–1858 among the collections that can be viewed in its Reading Room while its genealogy microsites are offline [S21 @2026-11-13]. Log them as searched before the stop rule calls a pre-1858 will lost.
 
+**Attribute the wife's names to their sources.** If the will transcript identifies her by forename alone, record her forename and the stated relationship from the transcript. Attribute any birth surname supplied by descendants to their account and record it as a lead [S34].
+
+**Record each executor's role and any stated kinship.** If the will names two executors and calls one a son, record the role for both and the stated relationship for that son. Leave the other executor's kinship open if the will gives only the role, even if that executor shares the testator's surname [S34], [S35].
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> This query sends the deceased's name to MyHeritage. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting it and leave relatives' details out.
 
 **Treat the northern wills and administrations index as a lead.** MyHeritage's launch and expansion announcements describe entries for Armagh, Clogher, Connor, Derry, Down, Dromore and Kilmore [S27 @2026-11-22], [S25 @2026-11-22]. The expansion announcement puts most entries in 1621–1965 [S25 @2026-11-22]. The collection interface and individual images were unavailable for direct inspection. If the collection opens, search MyHeritage by the deceased's name. For any hit, distinguish the place and date of signing, probate or administration by letter or bond. Record residence and date of death separately if supplied [S27 @2026-11-22], [S25 @2026-11-22]. Follow any source reference to the archive and check the image when available.

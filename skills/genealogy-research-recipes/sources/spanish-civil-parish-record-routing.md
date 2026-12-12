@@ -73,7 +73,7 @@ The decision order, the period and diocese routing, the survival-before-loss che
 
 - **S56:** MyHeritage, [Spain Historical Records](https://www.myheritage.com/wiki/Spain_historical_records). Public guide read 2026-11-22. Used for the current Córdoba birth collection title and catalogue link.
 
-- **S57:** FamilySearch, [Spain, Córdoba, Municipal Records, 1509-1947](https://www.familysearch.org/en/search/collection/2015354). Public catalogue read 2026-11-22. Used for the broader civil and other municipal record scope behind the Córdoba lookup and as a second route to the images. The date span describes the municipal collection, with coverage varying by place and series.
+- **S57:** FamilySearch, [Spain, Córdoba, Municipal Records, 1509-1947](https://www.familysearch.org/en/search/collection/2015354). Public catalogue read 2026-11-22. Used for the broader civil and other municipal record scope behind the Córdoba lookup and as a second route to the images. The date span describes the municipal collection, with coverage varying by place and series. Catalogue description and browse landing page rechecked 2026-12-11 for the marriage holdings. The next image-navigation page returned an error.
 
 - **S58:** MyHeritage, [Spain, Córdoba, Municipal Death Records](https://www.myheritage.com/research/collection-20094/spain-cordoba-municipal-death-records). Public collection description read 2026-11-22. Used for the death index title, date span and reported fields.
 
@@ -140,6 +140,46 @@ The decision order, the period and diocese routing, the survival-before-loss che
 - **S89:** Archivos Eclesiásticos de Mérida-Badajoz, [Inventario del fondo de la Orden de Alcántara](https://archivoeclesiastico.meridabadajoz.net/inventario-fondo-orden-de-alcantara/). Official online inventory reviewed 2026-11-23. Used for the prioratos of Magacela and Zalamea and the published series ranges. The *Expedientes de provisiones* row, for example, gives 1675–1946. The review covered the online inventory and did not include the linked volume or individual files.
 
 - **S90:** Archivos Eclesiásticos de Mérida-Badajoz, [Cuadro de clasificación del Fondo Capitular de la Catedral de Badajoz](https://archivoeclesiastico.meridabadajoz.net/archivo-de-la-s-i-catedral-de-badajoz/cuadro-de-clasificacion/). Official chapter classification read 2026-11-23. Section 1.2.3 gives the episcopal visitation, decree and correspondence categories. The classification has no dates for individual items.
+
+- **S91:** Spanish Genealogy, [How will the new FAMILYSEARCH-SPANISH GOVERNMENT agreement work?](https://www.youtube.com/watch?v=hr9bKAkPX00) (February 2026). Only the supplied transcript excerpt was read 2026-12-11. The video page did not open. Used for the advice to keep looking for national civil entries through the Registro Civil. S92 and S93 establish the scope of the agreement and the registry's authority.
+
+- **S92:** Boletín Oficial del Estado, [BOE-A-2026-3279, agreement with FamilySearch](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3279) (2026-02-12). Published agreement read 2026-12-11. Recital VII and clause one specify state-owned genealogical holdings in state-owned archives, including those managed by autonomous communities, such as the Archivos Históricos Provinciales.
+
+- **S93:** Boletín Oficial del Estado, [Ley 20/2011, de 21 de julio, del Registro Civil](https://www.boe.es/eli/es/l/2011/07/21/20/con). Consolidated text read 2026-12-11. Articles 2, 4 and 20 establish the Ministry of Justice's authority and list births, marriages and deaths as registrable events.
+
+- **S94:** Esther Shuman, MyHeritage Blog, [MyHeritage Adds 308 Million Historical Records in June and July 2024](https://blog.myheritage.com/2024/08/myheritage-adds-308-million-historical-records-in-june-and-july-2024/) (2024-08-11). Community announcement read 2026-12-11. Used for the index's coverage of published appointments and its typical name, appointment year and official gazette title fields.
+
+- **S95:** MyHeritage, [Historical Record Catalog: Military](https://www.myheritage.com/research/records-catalog/military/catid-3000?p=2). Public catalogue read 2026-12-11. Used for the 1936–1939 appointments collection listing and its search link. The individual collection page returned no readable text.
+
+- **S96:** Centro Documental de la Memoria Histórica, [Carta de servicios 2023–2026](https://www.cultura.gob.es/dam/jcr%3A2dbfd5e1-12ed-4d59-9419-147e12cd10f4/matriz-carta-de-servicios-cdmh-2023.pdf#page=8). Service charter read 2026-12-11. Used for the official description of the Civil War appointment notices as published in official gazettes.
+
+- **S97:** Agencia Estatal Boletín Oficial del Estado, [Gazeta, colección histórica: ayuda y contenido](https://www.boe.es/buscar/ayudas/gazeta_ayuda.php). Official search guide read 2026-12-11. Used for the example of finding *Gaceta de la República* issues by publication title and date.
+
+- **S98:** Talya, MyHeritage Blog, [MyHeritage Accelerates Publication of Content, Adds 74 Collections with 130 Million Historical Records](https://blog.myheritage.com/2022/09/myheritage-accelerates-publication-of-content-adds-74-collections-with-130-million-historical-records/) (2022-09-06). Community announcement read 2026-12-11. Used for the recommendation to search the two provincial marriage collections. The subscription terms describe the 2022 launch.
+
+- **S99:** MyHeritage, [Spain, Córdoba, Municipal Marriage Records](https://www.myheritage.com/research/collection-20180/spain-cordoba-municipal-marriage-records). Public collection description and search form read 2026-12-11. Used for the collection's municipal archive scope, 1840–1873 catalogue span and search fields.
+
+- **S100:** MyHeritage, [Spain, Málaga, Municipal Marriage Records](https://www.myheritage.com/research/collection-20162/spain-malaga-municipal-marriage-records). Public collection description and search form read 2026-12-11. Used for the collection's provincial scope, 1666–1951 catalogue span and search fields.
+
+- **S101:** FamilySearch, [Spain, Málaga, Municipal Records, 1760-1956](https://www.familysearch.org/en/search/collection/2015362). Public catalogue and locality inventory read 2026-12-11. Used for the municipality and year coverage of marriage holdings. The title's date span covers several record types. The browse landing page opened and the next image-navigation page returned an error.
+
+- **S102:** Daniella Levy, MyHeritage Knowledge Base, [The Basque People: Who Are the Basques?](https://education.myheritage.com/article/basque-heritage-who-are-the-basques/) (2024-10-01). Community guide read 2026-12-11. The article opened at the same address without the trailing slash. Used for the recommendation to try the seven collections and the distinction between the historical region and the modern autonomous community. The catalogue pages establish collection scope.
+
+- **S103:** Basque Government, [Euskal Herria (the Basque Country), the Land of the Basque People](https://www.euskadi.eus/web01-ejeduki/en/contenidos/noticia/presentacion_pais_08/en_p_pais/p_pais.html). Official regional description read 2026-12-11. Used for the historic territories and the division between Spain and France.
+
+- **S104:** MyHeritage, [Spain, Vitoria Diocese, Index of Marriages, 1559–1899](https://www.myheritage.com/research/collection-10869/spain-vitoria-diocese-index-of-marriages-1559-1899). Public collection description and search form read 2026-12-11. The page opened in German. Its title gives the catalogue span and its description identifies the earliest entry as 1502. The description gives a different upper year from the title, so only the earlier exception is used.
+
+- **S105:** MyHeritage, [Spain, Vitoria Diocese, Index of Baptisms, 1535–1903](https://www.myheritage.com/research/collection-10870/spain-vitoria-diocese-index-of-baptisms-1535-1903). Public collection description and search form read 2026-12-11. The page opened in German. Used for the diocesan scope, title span and earlier entries.
+
+- **S106:** MyHeritage, [Spain, Vitoria Diocese, Index of Deaths, 1573–1904](https://www.myheritage.com/research/collection-10871/spain-vitoria-diocese-index-of-deaths-1573-1904). Public collection description and search form read 2026-12-11. The page opened in Spanish. Used for the diocesan scope, title span and earlier entries.
+
+- **S107:** MyHeritage, [Spain, Bilbao Diocese, Catholic Parish Records, 1501–1900](https://www.myheritage.com/research/collection-10729/spain-bilbao-diocese-catholic-parish-records-1501-1900). Public collection description and search form read 2026-12-11. Used for the title span, the three event types and the coverage in Bizkaia and Cantabria.
+
+- **S108:** MyHeritage, [Spain, Navarre, Index of Marriages, 1577–1940](https://www.myheritage.com/research/collection-10879/spain-navarre-index-of-marriages-1577-1940). Public collection description and search form read 2026-12-11. The page opened in French. Used for the title span and the additional coverage in Gipuzkoa and Bizkaia.
+
+- **S109:** MyHeritage, [Spain, Navarre, Index of Baptisms, 1559–1910](https://www.myheritage.com/research/collection-10878/spain-navarre-index-of-baptisms-1559-1910). Public collection description and search form read 2026-12-11. Used for the title span and the additional coverage in Gipuzkoa and Bizkaia.
+
+- **S110:** MyHeritage, [Spain, Navarre, Index of Deaths, 1592–1986](https://www.myheritage.com/research/collection-10880/spain-navarre-index-of-deaths-1592-1986). Public collection description and search form read 2026-12-11. The page opened in Dutch. Used for the title span and the description of Navarre as the main coverage area.
 
 ## Credits
 

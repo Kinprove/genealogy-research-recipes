@@ -24,6 +24,10 @@ From the available excerpt of the Dutch ancestry demonstration, an exact phrase 
 
 From the available excerpt, the presenter narrowed the results by period and then by decade, and used a geographic filter to compare national and regional papers [S1 @2026-12-09]. Use Periode for the date window and Verspreidingsgebied for circulation area. Use Plaats van uitgave for the place where the paper was published [S2 @2026-12-09]. Compare a narrow regional search with broader coverage. Delpher documents different filtering for external newspaper collections; inspect the contributing archive’s own coverage when the Delpher filters leave gaps [S3 @2026-12-09].
 
+## Verify the printed title and issue date
+
+For a Delpher Kranten text-search hit, read the newspaper title and issue date as printed on the issue scan and compare both with the hit metadata [S6] [S7] [S8]. If either differs, use the printed details in your notes and citation [S6].
+
 ## Check the title’s issues before reading a miss
 
 From the available excerpt, the presenter’s search for a possible 2008 death showed only nineteenth- and twentieth-century results [S1 @2026-12-09]. Check the particular title and issue. The KB reopened additional digitized issues for home access in 2025, including some post-1995 runs. The released years vary by title [S4 @2026-12-09]. If the issue is missing online, check the KB newspaper catalogue for its title and paper or other holdings [S5 @2026-12-09].

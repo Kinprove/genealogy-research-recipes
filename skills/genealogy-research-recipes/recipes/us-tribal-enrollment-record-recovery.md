@@ -61,6 +61,8 @@ Link out for the shared steps:
 - **Test each household member separately.** Include spouses, children and stepchildren, and record whose status the application actually describes. In Elder and Dyer’s account, Jacob Meek’s enrollment packet calls Eliza Isenhour a non-citizen, while her husband Jacob, their son Calvin and her stepson James obtained Choctaw enrollment by blood [S9]. The family’s identifying Eliza as Cherokee remains a separate claim.
 - **Split the claim into one roll question per tribe and period.** "Cherokee in Georgia before removal", "Cherokee in Indian Territory in 1900" and "Cherokee in North Carolina in 1924" point to different rolls (step 2).
 
+**Record residence and citizenship separately.** For an Indian Territory household, use dated residence evidence to identify the nation where the household lived. Take each applicant’s nation of citizenship from the citizenship decision. A household living in the Chickasaw Nation could include Choctaw citizens [S45], [S46].
+
 ## 2. Choose the roll by tribe, place and period
 
 Each roll was made for its own purpose, with its own eligibility test. A person who fits one may be absent from another.
@@ -114,6 +116,12 @@ For Alaska series that cross 1931, search the creator history under both the Ala
 - **Get the application as well as the card.** The card records the applicants and the actions taken. The application holds the supporting documents [S14]. Packets can include repeated interviews and witness statements [S9].
 - **Search for more than one number.** A Cherokee applicant may have a doubtful number, a rejected number and an approved number, and each file can hold different material [S2]. Search every number the person had. Doubtful ("D") cards were later moved to approved or rejected ("R") cards [S15].
 - **Read Freedmen and by-blood cards differently.** Freedmen were defined as people formerly enslaved by the Five Tribes and their descendants [S14]. For slaveholder research from a Freedman card, use [freedpeople record recovery](us-freedpeople-record-recovery.md).
+
+**Test a marriage suggested by a surname.** When a woman appears under a man’s surname on a Dawes census card, treat the surname as a lead to a possible marriage [S49]. Read the card’s relationship field and any marital-status notes, then check the corresponding enrollment application for testimony or affidavits about the marriage [S14]. Keep the marriage unconfirmed until a separate record supports it.
+
+**Find former enslavers on the Freedmen census card.** According to the Family History Fanatics transcript excerpt, use Dawes records to look for former enslavers when tracing a family enslaved by members of one of the Five Tribes in Indian Territory [S47†]. Use the census card number from a Final Rolls entry to locate the card [S14]. Read both sides [S48]. Record any names in the “slave of,” “father’s owner” and “mother’s owner” fields with the person each field refers to [S14].
+
+**Check the residence evidence in the enrollment packet.** Match the packet by census card number within the tribe and enrollment category [S14]. Take the place and dates from the testimony or affidavits and test them against the residence rule for that nation and enrollment category [S45], [S46]. If a land selection was contested, check the separate allotment jacket under the approved applicant’s enrollment number for the notice and related correspondence [S14].
 
 ## 5. Read a rejection or an absence for what it proves
 
