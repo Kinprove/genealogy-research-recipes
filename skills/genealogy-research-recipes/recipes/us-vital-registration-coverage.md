@@ -186,6 +186,22 @@ For county deaths, give MyHeritage's *California, County Death Registers, 1873�
 
 Request a California informational birth or death copy by mail using the California Department of Public Health form when using the state route. If the county is known, compare the county recorder's copy and turnaround with the state route [S39 @2026-11-20], [S40 @2026-11-20], [S45 @2026-11-20], [S46 @2026-11-20].
 
+### Connecticut deaths
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a name or event details about anyone who may be living to Connecticut Open Data, clear the [privacy gate](../SKILL.md#privacy-gate). This applies to both the death index and the scan list. Use non-identifying filters while the gate is pending.
+
+Search the State Library's [Connecticut Vital Records — Index of Deaths, 1897–2001](https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu) [S213 @2026-12-12]. On the index coverage row, record the indexed first and last name, death date and town of death [S214 @2026-12-12]. The index has no parent fields. Whether the certificate names either parent remains unknown until you inspect the copy.
+
+Before logging a miss, filter by surname and try the first four or five letters of the given name. The dataset description says many indexed given names contain only those letters [S214 @2026-12-12].
+
+Give the separate [Connecticut Genealogy Index](connecticut-genealogy-index-recovery.md#search-the-series-that-covers-the-event) its own coverage row. Its published death index span runs from mid-1897 through 2017 [S218 @2026-12-12]. Matching hits can lead to the same certificate. Check the underlying records before counting them as independent evidence.
+
+Before calling a town's certificates offline, check [Recently Scanned Connecticut Records on FamilySearch](https://data.ct.gov/History/Recently-Scanned-Connecticut-Records-on-FamilySear/ahsh-8cmc) on Connecticut Open Data. Match the town name within Place and verify the municipality. Look under Vital records for town death registers. Check the year against both Date and Title/Volume, since a volume can have years in its title and a blank Date field [S216 @2026-12-12]. For a matching series, follow the Image Group Number link to FamilySearch and browse the images if accessible. Some uploads may still await name indexing [S215 @2026-12-12], [S216 @2026-12-12]. Log coroner and probate files as separate series. The list covers recent State Library uploads, so a miss leaves online coverage unresolved [S215 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: request --> In a death-copy request, the municipal vital records office can receive the decedent's name and event details, relatives' names, and the applicant's contact information, signature and relationship to the decedent. Some requests also include proof of identity and relationship [S217 @2026-12-12]. Clear the [Record requests gate](../SKILL.md#record-requests) for anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
+
+Request the death certificate from the town or city clerk for the municipality of death shown in the index. If the index search misses, use the town of death if you have established it from another source. Keep the certificate search and any resulting copy on a separate row from the index. Look for parents' names on the copy when researching parentage [S213 @2026-12-12].
+
 ### New York and Massachusetts access
 
 **Privacy gate:** <!-- privacy-gate: request --> A New York birth or death request can send the subject’s name and event details, names of parents and the applicant’s identity or kinship proof to the local registrar, a state or city health office, or the Municipal Archives. Clear the [Record requests gate](../SKILL.md#record-requests) for the chosen office and anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
