@@ -414,6 +414,18 @@ Not verified:
 
 - **S212:** Mary Lou Dundon, George A. Gay and Jean L. George, National Center for Health Statistics, [The 1978 Revision of the U.S. Standard Certificates](https://www.cdc.gov/nchs/data/series/sr_04/sr04_023.pdf#page=26), February 1983. Exhibit 1a’s birthplace and residence fields were read 2026-12-12. The comparison of federal standard forms lists the child’s birth locality and mother’s residence separately.
 
+- **S213:** Connecticut State Library, [Death Records Index, 1897–2001](https://libguides.ctstatelibrary.org/hgindexes/DeathRecordsIndex). The coverage and town clerk instructions were read 2026-12-12. The guide links to the index on Connecticut Open Data and directs certificate requests to the municipality named in the index result.
+
+- **S214:** State Vital Records Office and Connecticut State Library, [Connecticut Vital Records — Index of Deaths, 1897–2001](https://data.ct.gov/History/Connecticut-Vital-Records-Index-of-Deaths-1897-200/psf6-3vsu). The Open Data description and column metadata were read 2026-12-12. The fields are FIRSTNAME, LASTNAME, DATE and CITY. The description suggests partial spelling searches because many indexed given names have only their first four or five letters. An individual certificate was not inspected.
+
+- **S215:** Connecticut State Library, [Recently Scanned Connecticut Records on FamilySearch](https://libguides.ctstatelibrary.org/c.php?g=1408528&p=11777204). The scope and FamilySearch indexing explanation were read 2026-12-12. The guide describes a list of recent State Library uploads that can include images before FamilySearch indexes them. It does not describe a complete FamilySearch catalogue.
+
+- **S216:** Connecticut State Library and FamilySearch, [Recently Scanned Connecticut Records on FamilySearch](https://data.ct.gov/History/Recently-Scanned-Connecticut-Records-on-FamilySear/ahsh-8cmc). The Open Data column metadata and New Haven death register listing were read 2026-12-12. Place, Record Type, Date and Title/Volume describe the listings and Image Group Number links to FamilySearch. The New Haven listing uses Vital records for Record Type, gives 1793–1859 in Title/Volume and leaves Date blank. Image access was not checked.
+
+- **S217:** Connecticut Department of Public Health, [Death Certificate Request Form for the town](https://portal.ct.gov/dph/-/media/departments-and-agencies/dph/hisr/vr/vs-39dst-death-certificate-request-form_town-10_2026_fillable---web.pdf?hash=E6BB269BC7C1C4BA2BC570B14AF30AE4&rev=6d1f05bf31854739828008d038ab3006). The town application fields were read 2026-12-12. It asks for death details, related people’s names, applicant contact information, the applicant’s signature and relationship to the decedent. The form calls for proof of identity and relationship for some requests.
+
+- **S218:** Reclaim The Records, [The Connecticut Genealogy Index](https://www.connecticutgenealogy.org/). The published death index coverage was read 2026-12-12. The site gives the death index span as mid-1897 through 31 December 2017.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -474,3 +486,4 @@ Not verified:
 - Kinprove procedural synthesis using the Tennessee certificate cited as S209 — FSL-1.1-MIT (kinprove-original)
 - Frédéric Thébault’s Geneanet account cited as S210 — Third-party article paraphrased with attribution (adapted)
 - Kinprove procedural synthesis using the National Center for Health Statistics guidance and standard-form comparison cited as S211 and S212 — FSL-1.1-MIT (kinprove-original)
+- Kinprove procedural synthesis using the Connecticut State Library and Department of Public Health guidance, the Open Data datasets and the Reclaim The Records coverage notes cited as S213 to S218 — FSL-1.1-MIT (kinprove-original)

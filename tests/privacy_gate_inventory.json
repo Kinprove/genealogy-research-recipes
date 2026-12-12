@@ -18109,6 +18109,18 @@
  },
  {
   "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "Search the State Library's [Connecticut Vital Records",
+  "checkpoint": "Before sending a name or event details about anyone who may be living to Connecticut Open Data"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "request",
+  "action": "Request the death certificate from the town or city clerk for the municipality of death",
+  "checkpoint": "In a death-copy request, the municipal vital records office can receive"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
   "kind": "request",
   "action": "Request a New York City birth certificate from NYC Health",
   "checkpoint": "A New York birth or death request can send"
