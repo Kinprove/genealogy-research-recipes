@@ -241,3 +241,25 @@ test("every tracked Markdown file's relative links and anchors resolve", () => {
   const errors = brokenLinks(ROOT, paths);
   assert.deepEqual(errors, [], errors.join("\n"));
 });
+
+test("the quick start survives platform filtering with working local jumps", () => {
+  const filter = [
+    "from pathlib import Path",
+    "from scripts.build_dist import keep_platform",
+    "print(keep_platform(Path('README.md').read_text(encoding='utf-8'), 'hermes'))",
+  ].join("\n");
+  const original = readFileSync(join(ROOT, "README.md"), "utf8");
+  const hermes = execFileSync("python3", ["-B", "-c", filter], { cwd: ROOT, encoding: "utf8" });
+  function deadJumps(source) {
+    const { links, anchors } = markdownDocument(source);
+    return links.filter(({ href }) => href.startsWith("#") && !anchors.has(href.slice(1))).map(({ href }) => href);
+  }
+  for (const source of [original, hermes]) {
+    const { links } = markdownDocument(source.split("<!-- recipe-list:start -->")[0]);
+    for (const target of ["#install", "#try-a-question", "#privacy", "#recipes"]) {
+      assert.ok(links.some(({ href }) => href === target), target);
+    }
+    assert.deepEqual(deadJumps(source), []);
+  }
+  assert.deepEqual(deadJumps(hermes + "\n[Codex](#codex)\n"), ["#codex"]);
+});
