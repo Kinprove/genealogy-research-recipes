@@ -10,9 +10,7 @@ Ask in your own words. You don’t need to know which guide to use.
 > My great-grandmother appears under her married name in the 1910 US census.
 > How could I find her birth surname?
 
-**What a helpful answer might look like**
-
-Start with her marriage record and the birth records of her children. Compare names,
+**A possible answer.** Start with her marriage record and the birth records of her children. Compare names,
 dates and places to make sure you have the right family. If she was married before,
 the surname on her marriage record could be a previous husband’s.
 [Read the guide to finding a birth surname](skills/genealogy-research-recipes/recipes/maiden-name-recovery.md).
@@ -23,13 +21,14 @@ require their own accounts or subscriptions. [How licensing works](#license)
 ## Install
 
 <!-- platform:claude:start -->
-**Claude.ai and the Claude desktop app**
+
+### Claude.ai and the Claude desktop app
 
 **Customize → Plugins → Add → Add marketplace**, enter
 `Kinprove/genealogy-research-recipes`, then add `genealogy-research-recipes`. Update with
 **Check for updates** on the `kinprove` marketplace, or turn on **Sync automatically**.
 
-**Claude Code**
+### Claude Code
 
 ```text
 /plugin marketplace add Kinprove/genealogy-research-recipes
@@ -56,7 +55,8 @@ not an entry in an Anthropic-curated directory.
 <!-- platform:claude:end -->
 
 <!-- platform:codex:start -->
-**Codex**
+
+### Codex
 
 ```sh
 codex plugin marketplace add Kinprove/genealogy-research-recipes
@@ -73,7 +73,8 @@ again.
 <!-- platform:codex:end -->
 
 <!-- platform:hermes:start -->
-**Hermes Agent**
+
+### Hermes Agent
 
 ```sh
 hermes plugins install genealogy-research-recipes --no-enable
@@ -110,7 +111,8 @@ Remove the plugin with `hermes plugins remove genealogy-research-recipes`.
 <!-- platform:hermes:end -->
 
 <!-- platform:openclaw:start -->
-**OpenClaw**
+
+### OpenClaw
 
 ```sh
 openclaw plugins install git:github.com/Kinprove/genealogy-research-recipes
@@ -131,7 +133,8 @@ ClawHub before installing from it.
 <!-- platform:openclaw:end -->
 
 <!-- platform:skills-cli:start -->
-**Other agents**
+
+### Other agents
 
 The [Skills CLI](https://skills.sh) installs the skill into
 Cursor, GitHub Copilot, Gemini CLI, OpenCode and many other agents. It needs Node.js 22.20 or
