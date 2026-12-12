@@ -1876,8 +1876,10 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 
 ## Kinprove MCP (optional)
 
-With a Kinprove account, add `https://api.kinprove.io/mcp/v1` as an MCP connector so the agent can
-read your own Kinprove matches and projects.
+With a Kinprove account, connect `https://api.kinprove.io/mcp/v1` to let your assistant read,
+change or delete project data within the access you grant. Your AI provider receives the data
+your assistant retrieves, as described in
+[section 16 of Kinprove’s privacy policy](https://kinprove.io/privacy).
 
 ## Who publishes this
 

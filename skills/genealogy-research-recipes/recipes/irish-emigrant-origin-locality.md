@@ -199,9 +199,9 @@ Run it for the surname and county first.
 
   Each list covers one class of people, so absence from it does not prove absence from the place.
 
-- **Use MyHeritage's 1766 index through the researcher.** Have the researcher search *1766
+- **Offer a manual search of MyHeritage's 1766 index.** The researcher can search *1766
   Ireland Religious Census* by the name of someone who could have been listed in 1766, using
-  the residence field to narrow the results [S56 @2026-11-23]. Have them note the
+  the residence field to narrow the results [S56 @2026-11-23]. They can note the
   indexed name, residence and religion in their own notes when those fields appear
   [S55 @2026-11-23], [S56 @2026-11-23]. MyHeritage bars AI tools from accessing or interacting
   with its site [S57 @2026-11-23]. Check the candidate parish in the Virtual Record Treasury

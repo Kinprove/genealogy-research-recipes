@@ -78,6 +78,23 @@ class CreditsParserTests(unittest.TestCase):
 
 
 class SourcesCreditsTests(unittest.TestCase):
+    def test_citations_and_paraphrases_have_separate_credits(self):
+        for recipe, source, expected in (
+            ("geni-practical-research-workflows", "Terms of Use, H25", ["quoted", "adapted"]),
+            ("geni-practical-research-workflows", "Geni help pages and community tutorials", ["adapted"]),
+            ("gedmatch-practical-dna-workflows", "H22", ["quoted", "adapted"]),
+            ("gedmatch-practical-dna-workflows", "H29", ["adapted"]),
+            ("corpus-seeded-name-search", "S46", ["adapted"]),
+            ("russian-estate-registration-status", "S7", ["quoted", "adapted"]),
+        ):
+            with self.subTest(recipe=recipe, source=source):
+                bullets = credit_bullets((SOURCES / f"{recipe}.md").read_text(encoding="utf-8"))
+                entries = [b for b in bullets if re.search(rf"\b{re.escape(source)}\b", b.partition(" — ")[0])]
+                self.assertEqual(unclassed(entries), [])
+                self.assertCountEqual([CREDIT_LINE.fullmatch(b)[1] for b in entries], expected)
+                if source == "S46":
+                    self.assertNotIn("quoted example", entries[0])
+
     def test_every_credits_line_names_its_rights_class(self):
         paths = sorted(SOURCES.glob("*.md"))
         self.assertTrue(paths, f"no sources files found in {SOURCES}")
