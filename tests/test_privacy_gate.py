@@ -179,6 +179,65 @@ class PrivacyGateSectionTests(unittest.TestCase):
     def test_how_to_use_points_to_the_gate(self):
         self.assertIn("](#privacy-gate)", section(SKILL.read_text(encoding="utf-8"), "## How to use"))
 
+    def test_site_notice_is_scoped_and_does_not_replace_the_gate(self):
+        how_to = section(SKILL.read_text(encoding="utf-8"), "## How to use")
+        notice = " ".join(how_to.partition("\n6. ")[2].split("\n\n")[0].split())
+        for phrase in (
+            "briefly mention the relevant restriction once",
+            "leave the choice to the user",
+            "recipes/geni-practical-research-workflows.md#inputs-and-routing",
+            "recipes/gedmatch-practical-dna-workflows.md#before-starting",
+            "do not ask again for the same action and scope",
+            "Skip the notice for general guidance and independent sources",
+            "For manual instructions, give it only when the restriction also covers the requested manual activity",
+            "Keep all existing privacy checks",
+            "[its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions)",
+            "prohibit external AI access to the site or account and use of site content in AI tools",
+        ):
+            with self.subTest(phrase=phrase):
+                self.assertIn(phrase, notice)
+
+    def test_site_recipes_leave_the_decision_to_the_user(self):
+        for recipe, heading, phrases in (
+            (
+                "geni-practical-research-workflows", "## Inputs and routing",
+                (
+                    "briefly mention that Geni's terms prohibit that use",
+                    "Offer a manual option and leave the choice to the user",
+                ),
+            ),
+            (
+                "gedmatch-practical-dna-workflows", "## Before starting",
+                (
+                    "briefly mention that GEDmatch prohibits scraping, including by hand",
+                    "Agree on the scope and number of runs with the user and let them decide how to proceed",
+                    "stop and tell the user. Do not retry on your own",
+                ),
+            ),
+        ):
+            with self.subTest(recipe=recipe):
+                text = (RECIPES / f"{recipe}.md").read_text(encoding="utf-8")
+                rule = " ".join(section(text, heading).split())
+                for phrase in phrases:
+                    self.assertIn(phrase, rule)
+                self.assertNotIn("only if the user still asks", rule)
+                self.assertNotIn("and that the account can be terminated", rule)
+                self.assertNotIn("and that a violation can cost them access", rule)
+        irish = (RECIPES / "irish-emigrant-origin-locality.md").read_text(encoding="utf-8")
+        self.assertIn("Offer a manual search of MyHeritage's 1766 index", irish)
+
+    def test_gate_reuses_the_users_labels_and_known_locations(self):
+        gate = " ".join(section(SKILL.read_text(encoding="utf-8"), GATE_HEADING).split())
+        self.assertIn(
+            "**People.** Identify each person using the user's own names or labels when appropriate. "
+            "Ask only if it is unclear who is meant.", gate,
+        )
+        self.assertIn(
+            "**Jurisdiction.** Use the jurisdictions already known for the user, the tester and "
+            "each person involved. Ask only for missing location details needed to identify which "
+            "rules apply.", gate,
+        )
+
     def test_project_conventions_do_not_waive_the_gate_for_other_people(self):
         how_to = " ".join(section(SKILL.read_text(encoding="utf-8"), "## How to use").split())
         limit = (

@@ -194,7 +194,7 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - Vera Miller, Lost Russian & Ukrainian Family, AI transcribes almost 24 million Russian archive record pages for free searching, 2026-08-29, and More free cemetery databases are helping to find graves in Eastern European, 2025-03-29, cited as S37 and S41 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Dzen posts of the channel «Поиск предков: Тульская губерния» cited as S42, S44 and S45 — Copyright of their author; short quotation of record forms and paraphrase (adapted)
 - Азбука веры orthography handbook cited as S43 — Copyright of its publisher; one quoted word form (quoted)
-- Wikipedia article cited as S46 — CC BY-SA 4.0; paraphrase with one quoted example (adapted)
+- Russian Wikipedia contributors, article cited as S46 — [CC BY-SA 4.0](https://creativecommons.org/licenses/by-sa/4.0/). Dialect features paraphrased with attribution (adapted)
 - U.S. National Archives Soundex page cited as S55 — rights not recorded; paraphrase with the page's VanDeusen example codes (adapted)
 - JewishGen Soundex coding page cited as S56 — © JewishGen, Inc.; paraphrase with two quoted example codes (quoted)
 - Community source S57 (MyHeritage Blog, 2025-01-20) — Third-party content, rights retained by its owners; short attributed paraphrase of accessed source text (adapted)

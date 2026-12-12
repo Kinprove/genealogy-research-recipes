@@ -111,6 +111,18 @@ below calls for one question first, ask only that question.
    the [privacy gate](#privacy-gate). Recipes mark such steps with a **Privacy gate**
    checkpoint; the gate applies to unmarked steps of the same kinds too. For a living person,
    also follow [Living people](#living-people).
+6. For Geni, MyHeritage and GEDmatch, briefly mention the relevant restriction once before a
+   covered action and leave the choice to the user. For the actions covered, see
+   [Geni, GENI-02](recipes/geni-practical-research-workflows.md#inputs-and-routing) and
+   [GEDmatch, GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting).
+   A notice already given to the user under a recipe counts. If the user has already chosen
+   after that notice, do not ask again for the same action and scope. Skip the notice for
+   general guidance and independent sources. For manual instructions, give it only when the
+   restriction also covers the requested manual activity. Keep all existing privacy checks.
+   For MyHeritage, mention that
+   [its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions) (checked 2026-12-12)
+   prohibit external AI access to the site or account and use of site content in AI tools.
+   Let the user decide how to proceed.
 
 Where the user's own project instructions or research conventions differ from a recipe, follow
 the user's, even where item 3 makes the recipe rule a hard constraint. The first time a
@@ -142,8 +154,9 @@ unknown, do not move the data: keep it local and tell the user what is missing. 
 repeats an earlier one whose gate was cleared, cite that written record instead of answering
 the items again; see [Reusing a gate record](#reusing-a-gate-record).
 
-- **People.** Name everyone whose data is involved. Treat anyone who may be living as
-  living. A minor's data needs a parent's or guardian's permission.
+- **People.** Identify each person using the user's own names or labels when appropriate. Ask
+  only if it is unclear who is meant. Treat anyone who may be living as living. A minor's data
+  needs a parent's or guardian's permission.
 - **Data.** Name the exact fields, files, segments, photos or records. Say explicitly when
   they show health status, a tentative relationship, unexpected parentage or another
   sensitive finding.
@@ -165,8 +178,10 @@ the items again; see [Reusing a gate record](#reusing-a-gate-record).
 - **Retention.** Keep exported match lists, segment files and record copies on the user's
   own device, not in shared folders or other services. Delete them when the research
   question is answered, unless the tester (for records, the user) asks to keep them.
-- **Jurisdiction.** Ask where the user, the tester and each named person live, and which
-  rules apply there. Data-protection law can apply: genetic data is "sensitive" data under
+- **Jurisdiction.** Use the jurisdictions already known for the user, the tester and each person
+  involved. Ask only for missing location details needed to identify which rules apply. Clarify
+  the applicable rules with the user if needed. Data-protection law can apply: genetic data is
+  "sensitive" data under
   the EU GDPR ([European Commission](https://commission.europa.eu/law/law-topic/data-protection/information-individuals_en))
   and [UK GDPR Article 9](https://www.legislation.gov.uk/eur/2016/679/article/9); both laws
   exclude purely personal or household activity, which sharing or publishing can leave (see

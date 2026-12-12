@@ -6,7 +6,7 @@ kind: "platform"
 scope: {"platforms": ["gedmatch"], "tasks": ["GEDmatch One-to-Many, One-to-One, match-both, Segment Search, tag groups, Multiple Kit Analysis, Triangulation, parental phasing or Lazarus reconstruction.", "GEDmatch Superkit, overlap cutoffs, endogamy thresholds and GEDCOM or MRCA tree comparison.", "GEDmatch AutoKinship run settings, ranked tree alternatives and component reports."]}
 privacy: "genetic-third-party"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "GEDMATCH-PRACTICAL-DNA-WORKFLOWS-01", "text": "A match-list row, a pairwise segment, a shared-match list, a triangulation result and a generated kit answer different questions. Keep their tool, inputs and settings attached to every result."}, {"id": "GM-01", "text": "Authorization to analyze a kit is not permission to upload it."}, {"id": "GM-02", "text": "require that person's explicit permission for GEDmatch and the chosen option."}, {"id": "GM-03", "text": "For an upload request, make the gate explicit in the first reply: ask whether the file is the user's own test or someone else's, distinguish permission to access or analyze it from permission to transfer it, and ask about permission for GEDmatch and the chosen visibility and law-enforcement matching options."}, {"id": "GM-04", "text": "Before paging through a match list, starting a series of One-to-One or other comparisons, or scripting reads, warn the user what the terms forbid and that a violation can cost them access to GEDmatch and their kits. Agree the scope and the number of runs with the user; continue only if the user still asks for it, at their own risk. If the site refuses or throttles a request, for example with HTTP 429 or 403, stop and tell the user; do not retry on your own."}]
+guardrails: [{"id": "GEDMATCH-PRACTICAL-DNA-WORKFLOWS-01", "text": "A match-list row, a pairwise segment, a shared-match list, a triangulation result and a generated kit answer different questions. Keep their tool, inputs and settings attached to every result."}, {"id": "GM-01", "text": "Authorization to analyze a kit is not permission to upload it."}, {"id": "GM-02", "text": "require that person's explicit permission for GEDmatch and the chosen option."}, {"id": "GM-03", "text": "For an upload request, make the gate explicit in the first reply: ask whether the file is the user's own test or someone else's, distinguish permission to access or analyze it from permission to transfer it, and ask about permission for GEDmatch and the chosen visibility and law-enforcement matching options."}, {"id": "GM-04", "text": "Before collecting a match list page by page, running a series of comparisons or scripting reads, briefly mention that GEDmatch prohibits scraping, including by hand. Agree on the scope and number of runs with the user and let them decide how to proceed. If the site refuses or throttles a request, for example with HTTP 429 or 403, stop and tell the user. Do not retry on your own."}]
 handoff: ["ai-for-dna-research", "dna-comparison-controls", "evidence-proof-judgment", "unknown-parentage-wato", "xdna-phasing-judgment"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
@@ -75,12 +75,11 @@ access the site [H22 @2026-12-10]. The terms also let GEDmatch's administrators 
 data, for any reason, with or without notice [H22 @2026-12-10]. They publish no request rate or
 limit, so do not describe any request rate, number of runs or manual routine as safe. In a
 signed-in session, open pages one at a time, as the user asks. If the current account offers its
-own download or export of a list, prefer it to copying the list page by page. Before paging
-through a match list, starting a series of One-to-One or other comparisons, or scripting reads,
-warn the user what the terms forbid and that a violation can cost them access to GEDmatch and
-their kits. Agree the scope and the number of runs with the user; continue only if the user still
-asks for it, at their own risk. If the site refuses or throttles a request, for example with HTTP
-429 or 403, stop and tell the user; do not retry on your own.
+own download or export of a list, prefer it to copying the list page by page. Before collecting
+a match list page by page, running a series of comparisons or scripting reads, briefly mention
+that GEDmatch prohibits scraping, including by hand. Agree on the scope and number of runs with
+the user and let them decide how to proceed. If the site refuses or throttles a request, for
+example with HTTP 429 or 403, stop and tell the user. Do not retry on your own.
 
 **Privacy gate before any upload:** Authorization to analyze a kit is not permission to
 upload it. An upload places that person's genome in GEDmatch, where the kit's settings decide who

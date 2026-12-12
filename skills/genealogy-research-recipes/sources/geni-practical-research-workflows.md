@@ -102,7 +102,10 @@ re-read. All pages were readable.
 
 ## Credits
 
-- Kinprove original procedural synthesis; Geni platform facts and community workflows attributed to the pages and tutorials listed in Sources — FSL-1.1-MIT (kinprove-original)
+- Kinprove, original workflow and synthesis — FSL-1.1-MIT (kinprove-original)
+- Geni help pages and community tutorials listed in Sources, excluding H25 and works credited separately below — Rights retained by their authors. Platform descriptions and workflows paraphrased with attribution (adapted)
+- Geni, Terms of Use, H25 — Rights retained by the rights holder. Conditions on AI use paraphrased with attribution (adapted)
+- Geni, Terms of Use, H25 — Rights retained by the rights holder. Short excerpts from the terms reproduced with attribution (quoted)
 - Kaisa Kyläkoski, research observations identified in Sources — Original rights retained by the author (adapted)
 - Michael Rose and Marina Schwab, CompGen overview of the Kaplanis longevity study — Original rights retained by the rights holders (adapted)
 - Joanna Kaplanis and coauthors, methods of the population-scale longevity analysis — Original rights retained by the rights holders (adapted)
