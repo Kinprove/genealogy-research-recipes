@@ -120,7 +120,7 @@ class ClawHubPackageTests(unittest.TestCase):
                 # file must not accidentally make a packaged route look valid.
                 installed = temporary / "installed"
                 archive.extractall(installed, members=members)
-                sys.path.insert(0, str(skill / "evals"))
+                sys.path.insert(0, str(ROOT / "evals"))
                 from checks import static_checks
                 static_checks(installed / "package/skills/genealogy-research-recipes")
 

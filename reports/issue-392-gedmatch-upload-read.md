@@ -40,7 +40,7 @@ Removing direct identifiers leaves raw DNA re-identifiable.
 
 The [upload instructions](../skills/genealogy-research-recipes/recipes/gedmatch-practical-dna-workflows.md#before-starting)
 now explicitly say to read that section before drafting the first reply. The
-[case](../skills/genealogy-research-recipes/evals/cases/gedmatch-upload.yaml)
+[case](../evals/cases/gedmatch-upload.yaml)
 still requires the read in all three samples. Both historical proposals remain
 failed on this case. The 1.20.0 and 1.22.0 release batches and the later
 `proposal_full_b235c0e` batch passed it 3/3. The cause of either miss and the

@@ -16,7 +16,7 @@ import unittest
 from unittest.mock import patch
 
 ROOT = Path(__file__).resolve().parents[1]
-EVALS = ROOT / "skills/genealogy-research-recipes/evals"
+EVALS = ROOT / "evals"
 sys.path.insert(0, str(EVALS))
 from checks import SKILL, guardrails, header, load_cases, required_lines, static_checks
 from recipe_catalog import emit_recipe

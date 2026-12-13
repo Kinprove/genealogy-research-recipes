@@ -9,8 +9,8 @@ from pathlib import Path
 from urllib.parse import unquote, urlsplit
 
 HERE = Path(__file__).resolve().parent
-SKILL = HERE.parent
-sys.path.insert(0, str(HERE.parents[2] / "scripts"))
+SKILL = HERE.parent / "skills/genealogy-research-recipes"
+sys.path.insert(0, str(HERE.parent / "scripts"))
 from recipe_catalog import generated_files, load_catalog, normalized, parse_recipe, validate_header
 from read_server import read_recipe
 

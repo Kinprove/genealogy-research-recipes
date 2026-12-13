@@ -1,4 +1,4 @@
-"""Run both unit-test suites: the repository's tests/ and the skill's own tests/.
+"""Run both unit-test suites: the repository's tests/ and the skill script tests in tests/skill/.
 
     python3 tests/run_all.py
 
@@ -10,7 +10,7 @@ import unittest
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parents[1]
-SUITES = (ROOT / "tests", ROOT / "skills/genealogy-research-recipes/tests")
+SUITES = (ROOT / "tests", ROOT / "tests/skill")
 
 
 def main() -> int:
