@@ -709,6 +709,7 @@ class BeiderLookupTests(unittest.TestCase):
                         cwd=directory,
                         capture_output=True,
                         text=True,
+                        encoding="utf-8",
                         check=False,
                         timeout=10,
                     )
@@ -749,6 +750,7 @@ class BeiderLookupTests(unittest.TestCase):
                         cwd=directory,
                         capture_output=True,
                         text=True,
+                        encoding="utf-8",
                         check=False,
                         timeout=10,
                     )
