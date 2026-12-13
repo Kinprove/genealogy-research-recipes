@@ -89,6 +89,8 @@ Type limits what the deed can show:
 
 **Date the copy you read.** When a historical deed-book entry leaves the volume’s date unclear, check the opening pages, according to the presenters’ advice in the available excerpt [S234†]. Look for a date on the title page [S235]. Compare any documented copying date with the deed’s execution and recording dates and log each separately [S236]. If the volume gives only the dates of the deeds it contains, leave the copying date open.
 
+**Takeover and lease dates in a Danish farm register.** In the University of Copenhagen’s Jylland estate lease register [S297], enter the reported takeover year, earlier lease date and new lease-letter date (marked *nfb* in the abstracts) in separate fields [S296]. Use the takeover clause to date the change of tenant. Leave that date open if the entry gives only the lease dates.
+
 ## 2. Test the consideration against the local going rate
 
 Transcribe the stated consideration. If the deed gives an actual price, compare like acreage and land in the same county and period, citing the values used. A below-market price or a promise of lifetime care can prompt a search for the grantee’s relationship to the grantor [S1]. Check the care agreement, estate and other conveyances before attributing the transfer to family ties.
@@ -278,6 +280,8 @@ A nominal $1 or $10 recital, including “other good and valuable consideration�
 
 - **Danish mortgages and rights of way.** In a historical family conveyance, follow the parcel’s references to related *panteobligationer* and *deklarationer*. Copy creditor and right-of-way beneficiary as roles and record each stated relationship with the instrument that supplies it [S96], [S97]. A right of way identifies a beneficiary, whose relationship to the grantor needs its own evidence.
 
+- **A predecessor’s departure from a Danish farm.** In a University of Copenhagen farm lease entry, read the predecessor clause for death (*fradøde*), surrender (*afstod*) or a move away (*fraflyttet*). Preserve the stated reason, any relative timing and any expressly named relationship [S296]. If the clause says a neighbor moved away because of arrears, record the departure and leave death and kinship open [S296]. Establish the reference date of any relative death interval before using it to look for a burial record.
+
 - **Notarial purchases prompted by a gravestone.** For a historical inscription naming a donor or parent from the Białystok, Bielsk or Sokółka district, use the locality, name and approximate date to check the purchase approvals in *Starszy Notariusz Sądu Okręgowego w Grodnie*, fonds 4/280/0 [S112]. Compare any stated occupation, locality and name forms across stone and record, preserving the original spellings. Copy any named father from the purchase, and verify the link in the approval or its enclosures before extending the lineage [S111], [S112].
 
 ## 5. Decide parcel identity before linking deeds
@@ -326,6 +330,8 @@ Record the fractional interest actually conveyed and trace the owners of the rem
 For each parcel, tabulate acreage acquired, disposed of and still held [S68]. Reconcile differences against the legal descriptions and allow for survey variation. Check probate [S71] and transactions outside the years searched [S69]. When full-text search returns unequal acreages, compare the tracts before assuming a missing deed, then search the grantor and grantee indexes by hand [S70]. Inspect the images for transcription errors [S72].
 
 **Part of a named grant conveyed.** Match the deed’s description to the issued grant. If the acreages are comparable, subtract the acreage of each documented, nonoverlapping part conveyed from the original grant acreage [S272]. Enter the balance as estimated acreage still to account for. Trace its disposition separately before closing the original tract’s title chain [S273].
+
+**A colonial Chilean grant and its act of possession.** Compare the area granted in the *merced* with the allotments listed in the matching *toma de posesión* [S298], [S299]. Record each piece’s quantity in the original units and its landmarks. Plot each locatable piece separately [S298], [S299]. Record a stated upper limit as such and leave the location and extent of unclear pieces open. Require boundary evidence before joining the pieces into one tract [S299].
 
 **Acreage missing from an inheritance division.** Follow the share into a later sale, as reported in Carter’s interview [S263†], [S264]. Use the sale’s acreage to estimate the earlier share only after matching the tract and checking for intervening splits or additions [S264], [S265]. If the division assigns one heir the residue, total the nonoverlapping acreage held at the division and subtract all the other documented allotments [S264]. Add the heir’s separate purchases when reconstructing their later holdings and account for any intervening disposals. Label reconstructed acreages as estimates. Leave the residue unresolved if the original holdings or other allotments are incomplete.
 

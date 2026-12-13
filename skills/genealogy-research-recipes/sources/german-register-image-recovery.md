@@ -1206,8 +1206,15 @@ S77 is a community magazine article. S78–S81 are the wiki operator's blog post
 
 - **S620:** Alex Calzareth, [Published family research, Weingarten archival citations](https://www.calzareth.com/tree/p76.htm). Weingarten source notes read 2026-12-12. Cites the *Verzeichniß der dahier befindlichen Juden-Familien* at Gemeindearchiv Weingarten, A 483, as circa 1809, and separately cites GLAK 390 Nr. 2193 as a duplicate. The municipal list and its exact date and relationship to the register example in the talk were outside the check.
 
+- **S621:** Lithuanian Genealogy, [Free Resources](https://lithuaniangenealogy.com/free-resources/). Community resource page read 2026-12-12, “Lutheran records” section. Points to German collections for Lithuanian Lutheran parishes formerly in East Prussia. Ancestry and FamilySearch are the author's leads. Verification was limited to the Archion catalogue route in S622 and S623.
+
+- **S622:** Archion, [Kreis Memel (Provinz Ostpreußen)](https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-memel-provinz-ostpreussen). Open district catalogue read 2026-12-12. Lists the historical district under Evangelisches Zentralarchiv in Berlin, with separate St. Johannis parish-office listings and a Reformed congregation.
+
+- **S623:** Archion, [Memel, St. Johannis - 1. Pfarrstelle](https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-memel-provinz-ostpreussen/memel-st-johannis-1-pfarrstelle). Open parish volume catalogue read 2026-12-12. Lists the baptism book and its name index separately for 1830–1841. The check covered the catalogue listings.
+
 ## Credits
 
+- Lithuanian Genealogy and Archion (S621–S623) — Community guidance and catalogue descriptions paraphrased with attribution (adapted)
 - CompGen News-Redaktion, FamilySearch and Diözesanarchiv Rottenburg / Matricula Online (S600–S602) — Community reporting and collection descriptions paraphrased with attribution (adapted)
 - Judy G. Russell / The Legal Genealogist and Archion / Landeskirchenarchiv der Evangelischen Kirche in Mitteldeutschland (S603–S604, S615) — Community excerpts and catalogue descriptions paraphrased with attribution (adapted)
 - Alex Calzareth / Center for Jewish History, Jacob Jacobson / De Gruyter, Staatsarchiv Hamburg, Institut für Stadtgeschichte Frankfurt am Main, Landesarchiv Berlin, Landesarchiv Baden-Württemberg, Matricula Online, the Federal Ministry of Justice and Federal Office of Justice, and Hermann Franz (S605–S614, S618) — Transcript excerpts, archival descriptions, editorial material and statutory guidance paraphrased with attribution (adapted)
