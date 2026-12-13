@@ -38,4 +38,4 @@ Use Ukrainian Wikisource’s «Вікіджерела:Метричні книг�
 
 Return the period parish and record holder, the exact record part and years, the inventory and image locator, and the narrowest unresolved gap.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/ukrainian-metrical-book-portal-routing.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/ukrainian-metrical-book-portal-routing.md).

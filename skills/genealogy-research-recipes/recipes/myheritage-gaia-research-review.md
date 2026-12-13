@@ -64,4 +64,4 @@ Reopen edited profiles and verify the person, record link and fields actually sa
 
 Use [MyHeritage historical record search](myheritage-historical-record-search.md) for manual collection and coverage checks and [AI for documentary records](ai-for-documentary-records.md) for reviewing transcriptions and extracted claims.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/myheritage-gaia-research-review.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/myheritage-gaia-research-review.md).

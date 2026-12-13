@@ -38,4 +38,4 @@ Return the person’s stated role, ship and chamber, service dates, archive and 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/dutch-voc-personnel-and-pay-books.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/dutch-voc-personnel-and-pay-books.md).

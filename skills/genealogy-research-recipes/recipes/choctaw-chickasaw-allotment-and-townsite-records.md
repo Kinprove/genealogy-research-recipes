@@ -46,4 +46,4 @@ Separate ownership of the lot from occupation and improvements. Under section 48
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/choctaw-chickasaw-allotment-and-townsite-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/choctaw-chickasaw-allotment-and-townsite-records.md).

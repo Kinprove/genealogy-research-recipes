@@ -36,4 +36,4 @@ If the reply is ambiguous about the underlying record, check whether it identifi
 
 Compare the stated cause with the specific injury in an oral account. Even where they agree, keep the identity of anyone alleged to be involved and the circumstances leading to the death open until separately supported [S5] [S6].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/russian-zags-death-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/russian-zags-death-record-recovery.md).

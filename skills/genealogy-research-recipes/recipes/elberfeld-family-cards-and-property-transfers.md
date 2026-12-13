@@ -36,4 +36,4 @@ The card compilation through 1650 and the court register through 1704 have diffe
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/elberfeld-family-cards-and-property-transfers.md)
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/elberfeld-family-cards-and-property-transfers.md)

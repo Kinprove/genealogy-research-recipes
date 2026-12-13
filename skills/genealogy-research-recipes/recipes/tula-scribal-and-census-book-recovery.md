@@ -26,4 +26,4 @@ Start with the 1884 *Тула. Материалы для истории горо
 
 According to the community author, collect the target name’s appearances across the books before proposing a shared ancestor. [S1†] For the 1625 *писцовая книга*, record each named household member, stated relationship, section or neighborhood and trade or rank where given. Preserve lacunae and test each proposed link against its household and locality. [S2] [S4]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/tula-scribal-and-census-book-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/tula-scribal-and-census-book-recovery.md).

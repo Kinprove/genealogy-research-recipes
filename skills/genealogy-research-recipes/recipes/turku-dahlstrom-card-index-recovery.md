@@ -113,4 +113,4 @@ recovery](land-index-book-series-recovery.md) or the [probate
 inventory](probate-case-document-inventory.md). Return the card locator, the underlying record locator
 and any unverified index-only leads.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/turku-dahlstrom-card-index-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/turku-dahlstrom-card-index-recovery.md).

@@ -157,4 +157,4 @@ Return the property wording, owner or holder as stated, historic locality and pl
 - [Check title and issue coverage](newspaper-finder-title-coverage.md)
 - [Find a section of a historical newspaper](historical-newspaper-section-search.md)
 - [Trace parcel ownership through land books](land-index-book-series-recovery.md)
-- [Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/finnish-fire-insurance-record-recovery.md)
+- [Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/finnish-fire-insurance-record-recovery.md)

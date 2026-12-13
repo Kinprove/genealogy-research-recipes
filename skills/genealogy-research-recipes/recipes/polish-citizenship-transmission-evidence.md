@@ -28,4 +28,4 @@ From the available excerpt, check foreign military service and naturalization se
 
 From the available excerpt, inventory the foreign-language records needing a translation [S1†]. For the Polish confirmation route in the United States, check the consular instructions for a translation by a sworn translator or a Polish consul and the stated exception for qualifying multilingual forms. Record the requirement in the local packet before arranging any transfer [S2].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/polish-citizenship-transmission-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/polish-citizenship-transmission-evidence.md).

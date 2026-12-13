@@ -34,4 +34,4 @@ Arrange reading-room consultation for a remote copy with relevant third-party in
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/dutch-relinquishment-and-adoption-file-access.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/dutch-relinquishment-and-adoption-file-access.md).

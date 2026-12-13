@@ -30,4 +30,4 @@ From the available excerpt, the author compares the allocation order with a late
 
 Keep the record chain on historical occupancy. If the person may be living, use the materials the user supplied and apply the Living people rule.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/soviet-housing-allocation-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/soviet-housing-allocation-evidence.md).

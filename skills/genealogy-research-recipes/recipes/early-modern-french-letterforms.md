@@ -30,4 +30,4 @@ Keep a second comparison for s away from word endings. In Beaucourt’s example,
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/early-modern-french-letterforms.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/early-modern-french-letterforms.md).

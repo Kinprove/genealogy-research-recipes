@@ -34,4 +34,4 @@ If the worker moved, check the military registration records for the new wartime
 
 Check whether a later order affected the person’s class of deferment. For the 15 September 1941 call-up of specified categories, locate GKO resolution No. 675 in fond 644, inventory 1, file 9, folios 127–129. Use the resolution to test category and dates, then confirm the individual outcome separately. [S4]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/soviet-wartime-mobilization-deferment-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/soviet-wartime-mobilization-deferment-records.md).

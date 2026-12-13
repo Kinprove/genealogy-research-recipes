@@ -28,4 +28,4 @@ For a name in French-period Mörsch, browse D 004 for tax-receipt lists and coll
 
 For Roxheim or Mörsch, check the transferred birth extracts and marriage announcements from 1801–1808. For Studernheim, check marriage announcements from 1803–1809. Treat an announcement as a lead to the civil marriage entry and an extract as a pointer to the underlying register. For Mörsch and Studernheim, also check the city archive’s civil-register series. [S2 @2026-12-11] [S3 @2026-12-11]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/frankenthal-french-period-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/frankenthal-french-period-record-recovery.md).

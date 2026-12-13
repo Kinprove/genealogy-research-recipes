@@ -24,4 +24,4 @@ From the available excerpt, check the issue date and the actual stamp or notatio
 
 From the available excerpt, read the negative reply for its actual year range and whether it covers both original and restored entries [S1† @2026-12-12]. Keep a separate lead for later restoration if the reply covers only the birth period. Under Article 74, for restoration of a lost entry, use the competent civil-registration authority’s notice that neither an original nor a restored entry exists as the basis for the court route. Check that the court determination concerns the fact of prior civil registration. The registrar restores the entry on the basis of the court decision in force [S2 @2026-12-12].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/russian-zags-restored-birth-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/russian-zags-restored-birth-records.md).

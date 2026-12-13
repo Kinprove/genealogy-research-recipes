@@ -30,4 +30,4 @@ A distinctive byname can occur in more than one parish. Lednická reports *Cotob
 
 Treat a phrase-based byname as evidence of the form used in the record. Leave the story of its origin open unless an independent record establishes how the name arose. [S1]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1d6b4d52fb9cbb05b188db46eef813aa82c1b80e/skills/genealogy-research-recipes/sources/czech-parish-byname-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/czech-parish-byname-recovery.md).
