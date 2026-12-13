@@ -1,0 +1,43 @@
+name: Beider on Windows
+
+on:
+  push:
+    branches: ['**']
+    paths: &beider-paths
+      - .github/workflows/beider-windows-check.yml
+      - NOTICE
+      - skills/genealogy-research-recipes/NOTICE
+      - skills/genealogy-research-recipes/**/*beider*
+      - skills/genealogy-research-recipes/tests/**
+  pull_request:
+    branches: [main]
+    paths: *beider-paths
+
+permissions:
+  contents: read
+
+jobs:
+  beider-windows:
+    runs-on: windows-2025
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
+        with:
+          persist-credentials: false
+      - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
+        with:
+          python-version: "3.12"
+      - name: Run offline lookup tests with Windows defaults
+        run: python -B -m unittest discover -s skills/genealogy-research-recipes/tests
+      - name: Run offline lookup tests with a cp1251 fallback decoder
+        shell: python
+        env:
+          PYTHONUTF8: "0"
+          PYTHONDONTWRITEBYTECODE: "1"
+        run: |
+          import unittest
+          from unittest.mock import patch
+
+          # Change only the parent locale; the actual CLI still emits UTF-8.
+          with patch("locale.getencoding", return_value="cp1251"):
+              unittest.main(module=None, argv=["unittest", "discover", "-s", "skills/genealogy-research-recipes/tests"])
