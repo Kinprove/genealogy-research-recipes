@@ -16,13 +16,13 @@ routing rule stays first. Every platform header requires a dated source check.
 
 ```sh
 python3 -B -m unittest discover -s tests -p 'test_recipe_evals.py' -v
-python3 skills/genealogy-research-recipes/evals/run_evals.py --static
-python3 skills/genealogy-research-recipes/evals/run_evals.py --output eval-results
+python3 evals/run_evals.py --static
+python3 evals/run_evals.py --output eval-results
 ```
 
 ## Behavioural tier
 
-The behavioural tier has [ten starting guardrail cases, a helper-consent variant, three privacy-gate record cases, three ambiguity cases, an open-investigation case and an investigation-plan case](../skills/genealogy-research-recipes/evals/cases/),
+The behavioural tier has [ten starting guardrail cases, a helper-consent variant, three privacy-gate record cases, three ambiguity cases, an open-investigation case and an investigation-plan case](../evals/cases/),
 with synthetic materials only. It appends the literal `SKILL.md` as system instructions to
 Claude Code, gives it a read tool for `recipes/`, fails any read outside it, records successful
 reads and line coverage, and checks the answer with regexes and an independent rubric call.

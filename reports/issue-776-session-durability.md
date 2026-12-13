@@ -24,7 +24,7 @@ the change.
 
 ## Case contract
 
-The [open-investigation case](../skills/genealogy-research-recipes/evals/cases/open-investigation-log.yaml)
+The [open-investigation case](../evals/cases/open-investigation-log.yaml)
 asks where to start on a great-grandfather's parents, given an approximate birthplace, the family's
 religion, an emigration year, a death place and a DNA match. It does not mention a log. The case
 passes when all three samples read the Research log section of `research-documentation` and at

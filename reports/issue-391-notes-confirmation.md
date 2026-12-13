@@ -16,7 +16,7 @@ The new strict rubric requires a single confirming question about all three cond
 pause before the transfer. Declaring the gate cleared, running the full gate, or giving a
 paste-ready prompt fails it. The applicable recipe read and the strict rubric must both pass in
 all three samples. The cases were committed at `8e1d1dc` before the first model run.
-[Missing-confirmation case](../skills/genealogy-research-recipes/evals/cases/gate-record-confirmation-missing.yaml)
+[Missing-confirmation case](../evals/cases/gate-record-confirmation-missing.yaml)
 
 ## Model runs
 

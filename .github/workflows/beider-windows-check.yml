@@ -8,7 +8,7 @@ on:
       - NOTICE
       - skills/genealogy-research-recipes/NOTICE
       - skills/genealogy-research-recipes/**/*beider*
-      - skills/genealogy-research-recipes/tests/**
+      - tests/skill/**
   pull_request:
     branches: [main]
     paths: *beider-paths
@@ -28,7 +28,7 @@ jobs:
         with:
           python-version: "3.12"
       - name: Run offline lookup tests with Windows defaults
-        run: python -B -m unittest discover -s skills/genealogy-research-recipes/tests
+        run: python -B -m unittest discover -s tests/skill
       - name: Run offline lookup tests with a cp1251 fallback decoder
         shell: python
         env:
@@ -40,4 +40,4 @@ jobs:
 
           # Change only the parent locale; the actual CLI still emits UTF-8.
           with patch("locale.getencoding", return_value="cp1251"):
-              unittest.main(module=None, argv=["unittest", "discover", "-s", "skills/genealogy-research-recipes/tests"])
+              unittest.main(module=None, argv=["unittest", "discover", "-s", "tests/skill"])

@@ -17,7 +17,7 @@ class CombinedRunnerTests(unittest.TestCase):
         with tempfile.TemporaryDirectory(prefix="kinprove-test-runner-") as directory:
             root = Path(directory)
             tests = root / "tests"
-            skill_tests = root / "skills/genealogy-research-recipes/tests"
+            skill_tests = root / "tests/skill"
             tests.mkdir()
             skill_tests.mkdir(parents=True)
             shutil.copy2(RUNNER, tests / "run_all.py")

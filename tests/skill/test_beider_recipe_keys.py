@@ -6,7 +6,7 @@ import re
 import unittest
 from pathlib import Path
 
-SKILL = Path(__file__).resolve().parents[1]
+SKILL = Path(__file__).resolve().parents[2] / "skills/genealogy-research-recipes"
 RECIPE = SKILL / "recipes/beider-given-name-variants.md"
 HELPER = SKILL / "scripts/lookup_beider_name.py"
 SPEC = importlib.util.spec_from_file_location("lookup_beider_name", HELPER)

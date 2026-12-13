@@ -15,7 +15,7 @@ from contextlib import redirect_stdout
 from pathlib import Path
 from unittest.mock import patch
 
-HELPER = Path(__file__).resolve().parents[1] / "scripts/lookup_beider_name.py"
+HELPER = Path(__file__).resolve().parents[2] / "skills/genealogy-research-recipes/scripts/lookup_beider_name.py"
 SPEC = importlib.util.spec_from_file_location("lookup_beider_name", HELPER)
 lookup = importlib.util.module_from_spec(SPEC)
 SPEC.loader.exec_module(lookup)

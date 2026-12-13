@@ -47,6 +47,12 @@ def main():
         from hermes_cli.plugins import get_plugin_manager
         from tools.skills_tool import skill_view, skills_list
 
+        # Skill hubs such as skills.sh serve the skill folder itself; Hermes scans it as a community skill.
+        from tools.skills_guard import scan_skill, should_allow_install
+
+        allowed, reason = should_allow_install(scan_skill(ROOT / "skills" / PLUGIN, source="skills-sh"))
+        assert allowed is True, f"Hermes would refuse the skill folder as a hub skill: {reason}"
+
         manager = get_plugin_manager()
         manager.discover_and_load()
         registered = manager.find_plugin_skill(QUALIFIED_SKILL)
@@ -82,7 +88,7 @@ def main():
             timeout=30,
         )
         assert json.loads(lookup.stdout)["status"] == "found", "Bundled resource lookup failed"
-        print("PASS: native discovery, listing, skill/recipe/source/script reads, bare-name isolation and offline Beider lookup")
+        print("PASS: hub skill scan, native discovery, listing, skill/recipe/source/script reads, bare-name isolation and offline Beider lookup")
 
 
 class HermesRuntimeTests(unittest.TestCase):
