@@ -1,59 +1,43 @@
-name: Beider Windows comparison
+name: Beider on Windows
 
 on:
   push:
-    branches: [fix/beider-cli-test-utf8]
+    branches: ['**']
+    paths: &beider-paths
+      - .github/workflows/beider-windows-check.yml
+      - NOTICE
+      - skills/genealogy-research-recipes/NOTICE
+      - skills/genealogy-research-recipes/**/*beider*
+      - skills/genealogy-research-recipes/tests/**
+  pull_request:
+    branches: [main]
+    paths: *beider-paths
 
 permissions:
   contents: read
 
 jobs:
-  compare:
-    if: github.event.created
+  beider-windows:
     runs-on: windows-2025
     timeout-minutes: 10
     steps:
       - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
         with:
-          ref: a63b743b1df8dadb4d29ca5162940202d0400459
-          path: before
-          persist-credentials: false
-      - uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
-        with:
-          path: after
           persist-credentials: false
       - uses: actions/setup-python@6d4fd22b20465ccc0f7354476588e8df7c9ca0e0 # v7.1.0
         with:
           python-version: "3.12"
-      - name: Compare native Windows and forced cp1251 subprocess decoding
+      - name: Run offline lookup tests with Windows defaults
+        run: python -B -m unittest discover -s skills/genealogy-research-recipes/tests
+      - name: Run offline lookup tests with a cp1251 fallback decoder
         shell: python
         env:
-          PYTHONIOENCODING: utf-8
+          PYTHONUTF8: "0"
+          PYTHONDONTWRITEBYTECODE: "1"
         run: |
-          import platform, subprocess, sys
-
-          print(platform.platform(), sys.version, flush=True)
-          probe = '''
-          import subprocess, sys, unittest
+          import unittest
           from unittest.mock import patch
 
-          if sys.argv[1] == "cp1251":
-              patch.object(subprocess, "_text_encoding", return_value="cp1251").start()
-          print("Default subprocess decoder:", subprocess._text_encoding(), flush=True)
-          suite = unittest.defaultTestLoader.discover("skills/genealogy-research-recipes/tests")
-          result = unittest.TextTestRunner().run(suite)
-          if result.testsRun != 62 or result.skipped:
-              raise SystemExit("Incomplete test run")
-          sys.exit(0 if result.wasSuccessful() else 10)
-          '''
-          failed = False
-          for revision in ("before", "after"):
-              for mode in ("native", "cp1251"):
-                  print(f"::group::{revision} / {mode}", flush=True)
-                  run = subprocess.run([sys.executable, "-B", "-c", probe, mode], cwd=revision)
-                  print("::endgroup::", flush=True)
-                  print(f"{revision} / {mode}: exit {run.returncode}", flush=True)
-                  # Only a complete baseline run may have failing tests.
-                  if run.returncode != 0 and not (revision == "before" and run.returncode == 10):
-                      failed = True
-          sys.exit(int(failed))
+          # Change only the parent locale; the actual CLI still emits UTF-8.
+          with patch("locale.getencoding", return_value="cp1251"):
+              unittest.main(module=None, argv=["unittest", "discover", "-s", "skills/genealogy-research-recipes/tests"])

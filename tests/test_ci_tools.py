@@ -38,7 +38,7 @@ class CiToolTests(unittest.TestCase):
             self.assertNotRegex(text, r"\bnpx\b|\bnpm (?:install|i) -g\b")
         # Only workflows that exercise Node tools need the locked npm install.
         for name, text in workflows.items():
-            if name not in ("dist.yml", "hermes.yml"):
+            if name not in ("dist.yml", "hermes.yml", "beider-windows-check.yml"):
                 self.assertIn("npm ci --prefix ci-tools --ignore-scripts", text)
         self.assertIn("npm ci --prefix ci-tools --ignore-scripts", maintainers)
         # Check every install, so a later step cannot silently reenable scripts.
