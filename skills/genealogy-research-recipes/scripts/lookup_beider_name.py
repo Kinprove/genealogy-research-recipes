@@ -4,9 +4,11 @@
 from __future__ import annotations
 
 import argparse
+import errno
 import json
 import os
 import re
+import stat
 import sys
 import unicodedata
 from datetime import date
@@ -368,7 +370,24 @@ def run_query(
     return result, 0
 
 
+def _stdout_is_pipe() -> bool:
+    try:
+        return stat.S_ISFIFO(os.fstat(sys.stdout.fileno()).st_mode)
+    except (AttributeError, OSError, ValueError):
+        return False
+
+
 def emit_json(result: dict) -> None:
+    try:
+        _write_json(result)
+    except OSError as error:
+        # Windows can report EINVAL when the reader of a stdout pipe exits.
+        if sys.platform == "win32" and error.errno == errno.EINVAL and _stdout_is_pipe():
+            raise BrokenPipeError(errno.EPIPE, os.strerror(errno.EPIPE)) from error
+        raise
+
+
+def _write_json(result: dict) -> None:
     data = json.dumps(result, ensure_ascii=False, separators=(",", ":")) + "\n"
     try:
         sys.stdout.write(data)

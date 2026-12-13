@@ -1,10 +1,12 @@
 """Bounded offline article candidates, variant lookup and bundled-data failures."""
 
 import copy
+import errno
 import importlib.util
 import io
 import json
 import os
+import stat
 import subprocess
 import sys
 import tempfile
@@ -832,6 +834,26 @@ class BeiderLookupTests(unittest.TestCase):
             data = json.loads(output.getvalue())
             self.assertEqual(data["status"], "internal_error")
             self.assertEqual(data["error"], "RuntimeError")
+
+    def test_only_windows_pipe_einval_is_translated_to_epipe(self):
+        cases = (
+            ("win32", stat.S_IFIFO, errno.EINVAL, errno.EPIPE),
+            ("win32", stat.S_IFREG, errno.EINVAL, errno.EINVAL),
+            ("win32", stat.S_IFIFO, errno.EIO, errno.EIO),
+            ("linux", stat.S_IFIFO, errno.EINVAL, errno.EINVAL),
+        )
+        for platform, mode, number, expected in cases:
+            with (
+                self.subTest(platform=platform, mode=mode, number=number),
+                patch.object(sys, "platform", platform),
+                patch.object(sys, "stdout") as output,
+                patch.object(os, "fstat") as fstat,
+            ):
+                output.flush.side_effect = OSError(number, os.strerror(number))
+                fstat.return_value.st_mode = mode
+                with self.assertRaises(OSError) as raised:
+                    lookup.emit_json({})
+                self.assertEqual(raised.exception.errno, expected)
 
     def test_cli_exits_quietly_when_stdout_closes_early(self):
         proc = subprocess.Popen(
