@@ -46,4 +46,4 @@ Within the benefice files, trace selection through *concurso* and *oposición*, 
 
 For a baptismal copy in the packet, recover the original through [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md). Use [Spanish record routing](spanish-civil-parish-record-routing.md) for the diocese at the event date and for other civil or parish records.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/merida-badajoz-clergy-ordination-records.md).

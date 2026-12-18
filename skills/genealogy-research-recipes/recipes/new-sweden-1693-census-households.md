@@ -36,4 +36,4 @@ For a Feren Hook household, use Craig’s 1671 census study to test whether the 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/new-sweden-1693-census-households.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/new-sweden-1693-census-households.md).

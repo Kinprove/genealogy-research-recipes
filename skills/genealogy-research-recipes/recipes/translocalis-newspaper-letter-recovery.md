@@ -87,4 +87,4 @@ for the project [S7], [S8]. Leave the individual contributor unidentified unless
 who entered that clipping’s metadata. In your local citation, follow Kaisa Kyläkoski’s suggestion to
 credit Kokko and the working group together [S6].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/translocalis-newspaper-letter-recovery.md).

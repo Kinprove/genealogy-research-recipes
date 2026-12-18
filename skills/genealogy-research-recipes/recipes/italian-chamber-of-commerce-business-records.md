@@ -36,4 +36,4 @@ According to the community guide, when formal records leave an operating date op
 
 Record each date with its event type, firm name, seat, named people and roles, and the chamber series, file or other documentary locator. Leave continuity between differently named firms open until evidence links them.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/italian-chamber-of-commerce-business-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/italian-chamber-of-commerce-business-records.md).

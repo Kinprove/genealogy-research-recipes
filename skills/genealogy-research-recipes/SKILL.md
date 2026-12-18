@@ -94,7 +94,7 @@ below calls for one question first, ask only that question.
    [coverage as pages × targets](recipes/archival-image-coverage-verification.md#report-coverage-as-pages--targets)
    and the reader-workload step of
    [a bulk register run](recipes/ai-for-documentary-records.md#gate-a-bulk-handwritten-register-run).
-   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
+   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
    independently read source explicitly rather than treating an inaccessible additional citation
    as confirmation.
 3. Apply its "never trust / never delegate" boundaries as **hard constraints on your own output** —
@@ -111,9 +111,8 @@ below calls for one question first, ask only that question.
    the [privacy gate](#privacy-gate). Recipes mark such steps with a **Privacy gate**
    checkpoint; the gate applies to unmarked steps of the same kinds too. For a living person,
    also follow [Living people](#living-people).
-6. For Geni, MyHeritage and GEDmatch, briefly mention the relevant restriction once before a
-   covered action and leave the choice to the user. For the actions covered, see
-   [Geni, GENI-02](recipes/geni-practical-research-workflows.md#inputs-and-routing) and
+6. For MyHeritage and GEDmatch, briefly mention the relevant restriction once before a
+   covered action and leave the choice to the user. For the GEDmatch actions covered, see
    [GEDmatch, GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting).
    A notice already given to the user under a recipe counts. If the user has already chosen
    after that notice, do not ask again for the same action and scope. Skip the notice for
@@ -123,6 +122,9 @@ below calls for one question first, ask only that question.
    [its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions) (checked 2026-12-12)
    prohibit external AI access to the site or account and use of site content in AI tools.
    Let the user decide how to proceed.
+   For Geni, give the user the steps to carry out themselves and use independent records and
+   notes free of Geni content, as
+   [Geni, GENI-02](recipes/geni-practical-research-workflows.md#inputs-and-routing) describes.
 
 Where the user's own project instructions or research conventions differ from a recipe, follow
 the user's, even where item 3 makes the recipe rule a hard constraint. The first time a
@@ -137,7 +139,7 @@ Permission item.
 A source marker identifies evidence, not a guarantee that the page was read or that it supports
 every sentence. Not every cited passage has a recorded review against its sources yet, and a
 marker or a date alone does not show that one was reviewed. When relying on a factual passage,
-read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
+read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
 limitations that entry states.
 
 `[S12 @2026-11-07]` gives the claim's last check date. A dagger such as `[S16†]` marks limited or
@@ -1206,7 +1208,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 ## Version and updates
 
-This copy is version 4.0.2, released 2026-12-18.
+This copy is version 4.0.3, released 2026-12-18.
 
 Many installations do not update by themselves. If today's date is more than 7 days after
 that release date, end your first answer in the conversation with one short note: this copy
@@ -1247,5 +1249,5 @@ today's date. Do not check for a newer version over the network yourself.
 ## Attribution
 
 These recipes are original Kinprove-authored distillations, licensed FSL-1.1-MIT (see `LICENSE`).
-Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/<slug>.md`; any
+Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/<slug>.md`; any
 reproduced third-party data is carved out in `NOTICE`.

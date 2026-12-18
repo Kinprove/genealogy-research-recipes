@@ -30,4 +30,4 @@ For an uncommon given name with an uncertain surname, the author suggests puttin
 
 Copy the indexed name and its components, the dates, places and occupation used to identify the candidate, and the entry’s source reference. Preserve distinct matches when the same name points to different notices [S1]. Open the underlying item and record which details and family links it actually supplies.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/russian-diaspora-obituary-index.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/russian-diaspora-obituary-index.md).

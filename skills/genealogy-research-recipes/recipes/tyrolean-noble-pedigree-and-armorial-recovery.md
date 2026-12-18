@@ -32,4 +32,4 @@ Consult Olaf Stanger’s printed edition of Joseph Sebastian Kögl’s *Genealog
 
 Return the surname as printed, branch, locality, volume and page or image, and any record references. Verify descent in the underlying records. Keep an arms comparison as its own observation.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/tyrolean-noble-pedigree-and-armorial-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/tyrolean-noble-pedigree-and-armorial-recovery.md).

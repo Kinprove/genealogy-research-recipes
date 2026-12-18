@@ -28,4 +28,4 @@ If the index misses, check the relevant district’s inventory for the locality 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/westphalia-lippe-jewish-dissenter-registers.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/westphalia-lippe-jewish-dissenter-registers.md).
