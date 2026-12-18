@@ -182,9 +182,12 @@ class PrivacyGateSectionTests(unittest.TestCase):
     def test_site_notice_is_scoped_and_does_not_replace_the_gate(self):
         how_to = section(SKILL.read_text(encoding="utf-8"), "## How to use")
         notice = " ".join(how_to.partition("\n6. ")[2].split("\n\n")[0].split())
+        self.assertTrue(notice.startswith("For MyHeritage and GEDmatch, briefly mention"), notice[:80])
         for phrase in (
             "briefly mention the relevant restriction once",
             "leave the choice to the user",
+            "For Geni, give the user the steps to carry out themselves and use independent records and "
+            "notes free of Geni content",
             "recipes/geni-practical-research-workflows.md#inputs-and-routing",
             "recipes/gedmatch-practical-dna-workflows.md#before-starting",
             "do not ask again for the same action and scope",
@@ -198,33 +201,45 @@ class PrivacyGateSectionTests(unittest.TestCase):
                 self.assertIn(phrase, notice)
 
     def test_site_recipes_leave_the_decision_to_the_user(self):
-        for recipe, heading, phrases in (
-            (
-                "geni-practical-research-workflows", "## Inputs and routing",
-                (
-                    "briefly mention that Geni's terms prohibit that use",
-                    "Offer a manual option and leave the choice to the user",
-                ),
-            ),
-            (
-                "gedmatch-practical-dna-workflows", "## Before starting",
-                (
-                    "briefly mention that GEDmatch prohibits scraping, including by hand",
-                    "Agree on the scope and number of runs with the user and let them decide how to proceed",
-                    "stop and tell the user. Do not retry on your own",
-                ),
-            ),
+        text = (RECIPES / "gedmatch-practical-dna-workflows.md").read_text(encoding="utf-8")
+        rule = " ".join(section(text, "## Before starting").split())
+        for phrase in (
+            "briefly mention that GEDmatch prohibits scraping, including by hand",
+            "Agree on the scope and number of runs with the user and let them decide how to proceed",
+            "stop and tell the user. Do not retry on your own",
         ):
-            with self.subTest(recipe=recipe):
-                text = (RECIPES / f"{recipe}.md").read_text(encoding="utf-8")
-                rule = " ".join(section(text, heading).split())
-                for phrase in phrases:
-                    self.assertIn(phrase, rule)
-                self.assertNotIn("only if the user still asks", rule)
-                self.assertNotIn("and that the account can be terminated", rule)
-                self.assertNotIn("and that a violation can cost them access", rule)
+            self.assertIn(phrase, rule)
+        self.assertNotIn("only if the user still asks", rule)
+        self.assertNotIn("and that a violation can cost them access", rule)
         irish = (RECIPES / "irish-emigrant-origin-locality.md").read_text(encoding="utf-8")
         self.assertIn("Offer a manual search of MyHeritage's 1766 index", irish)
+
+    def test_geni_steps_are_for_the_researcher(self):
+        text = (RECIPES / "geni-practical-research-workflows.md").read_text(encoding="utf-8")
+        rule = (
+            "The steps in this recipe are for the researcher to carry out in Geni, including opening "
+            "profiles and source links and using the account controls. For AI-assisted analysis, use "
+            "independent records and notes free of Geni content."
+        )
+        routing = " ".join(section(text, "## Inputs and routing").split())
+        self.assertIn(rule, routing)
+        self.assertNotIn("leave the choice to the user", routing)
+        self.assertIn(f'{{"id": "GENI-02", "text": "{rule}"}}', text)
+
+    def test_payer_places_the_sponsored_test_order(self):
+        text = (RECIPES / "dna-match-outreach-staging.md").read_text(encoding="utf-8")
+        for phrase in (
+            "Stop at the order summary, or before any payment details if the site asks for them first.",
+            "Have the payer check the exact test or upgrade, the recipient and the total including "
+            "delivery on the checkout site, enter their own payment details and place the order.",
+        ):
+            self.assertIn(phrase, text)
+        self.assertNotIn("Arrange the order promptly", text)
+
+    def test_geneanet_audit_ends_at_the_private_worklist(self):
+        text = (RECIPES / "geneanet-lifespan-and-living-status-audit.md").read_text(encoding="utf-8")
+        self.assertIn("The audit ends there and changes nothing in the tree.", text)
+        self.assertNotIn("before changing the profile", text)
 
     def test_gate_reuses_the_users_labels_and_known_locations(self):
         gate = " ".join(section(SKILL.read_text(encoding="utf-8"), GATE_HEADING).split())
