@@ -3009,7 +3009,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `gedmatch-practical-dna-workflows#C-overlap-flag-cutoff` | platform-ui | 2026-11-19 | 2027-05-18 | H3, H16, H18, S29, S26 |
 | `gedmatch-practical-dna-workflows#C-gedcom-tree-comparison` | platform-ui | 2026-11-19 | 2027-05-18 | H12, S26, H14, S27, H13 |
 | `gedmatch-practical-dna-workflows#C-ancestrydna-cross-company-matching` | platform-ui | 2026-09-27 | 2027-03-26 | H20, S31, H3 |
-| `gedmatch-practical-dna-workflows#C-ancestrydna-upload-and-basic-matching-fee` | fee | 2026-09-27 | 2026-12-26 | H21, H3 |
+| `gedmatch-practical-dna-workflows#C-ancestrydna-upload-and-basic-matching-fee` | fee | 2026-12-18 | 2027-03-18 | H21, H3 |
 | `gedmatch-practical-dna-workflows#C-terms-scripted-session-use` | platform-ui | 2026-12-10 | 2027-06-08 | H22 |
 | `gedmatch-practical-dna-workflows#C-roh-report-thresholds` | platform-ui | 2026-12-11 | 2027-06-09 | H23, S32 |
 | `gedmatch-practical-dna-workflows#C-geographic-ancestor-project-scope` | platform-ui | 2026-12-11 | 2027-06-09 | S34, S35, S36 |
@@ -3142,7 +3142,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `german-compensation-file-recovery#C-b29ee9ec982c` | portal-availability | 2026-12-11 | 2027-03-11 | S22, S25 |
 | `german-emigrant-origin-sources#C-f40bdbb57f66` | portal-availability | 2026-11-19 | 2027-02-17 | S22, S21 |
 | `german-emigrant-origin-sources#C-9f1f0a4a5877` | platform-ui | 2026-09-19 | 2027-03-18 | S24, S25 |
-| `german-emigrant-origin-sources#C-fedca616c37c` | portal-availability | 2026-09-19 | 2026-12-18 | S26 |
+| `german-emigrant-origin-sources#C-fedca616c37c` | portal-availability | 2026-12-18 | 2027-03-18 | S26 |
 | `german-emigrant-origin-sources#C-941c171194a8` | portal-availability | 2026-11-22 | 2027-02-20 | S27, S28 |
 | `german-emigrant-origin-sources#C-fcc3d963dd42` | portal-availability | 2026-11-22 | 2027-02-20 | S36, S37 |
 | `german-emigrant-origin-sources#C-ed44ba39d635` | portal-availability | 2026-11-22 | 2027-02-20 | S32 |
