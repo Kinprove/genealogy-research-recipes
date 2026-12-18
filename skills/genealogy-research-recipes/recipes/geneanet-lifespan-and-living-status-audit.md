@@ -22,7 +22,7 @@ Use this when a Geneanet tree contains unexpectedly long lifespans or old profil
 
 From the tree title, open **Menu → Données de l’arbre → Statistiques généalogiques**. Choose **Les 100 ayant vécu le plus longtemps** to review extreme recorded lifespans. Compare both endpoint dates to their cited events and check that the dates refer to the same person [S1 @2026-12-12] [S2 @2026-12-12].
 
-Use **Les 100 les plus âgés peut-être encore vivants** to find unusually old profiles flagged as possibly living. For each profile, inspect the material already available for a death date, an incomplete year or a conflated identity. Keep unresolved living status private. Record any supported correction and its source in the private worklist before changing the profile [S1 @2026-12-12] [S2 @2026-12-12].
+Use **Les 100 les plus âgés peut-être encore vivants** to find unusually old profiles flagged as possibly living. For each profile, inspect the material already available for a death date, an incomplete year or a conflated identity. Keep unresolved living status private. Record any supported correction and its source in the private worklist [S1 @2026-12-12] [S2 @2026-12-12]. The audit ends there and changes nothing in the tree.
 
 ## Sources
 

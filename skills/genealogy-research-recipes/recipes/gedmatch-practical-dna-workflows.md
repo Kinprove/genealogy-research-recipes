@@ -170,8 +170,8 @@ supplied, unverified transcript excerpt [S31† @2026-09-27]. Once the kit is re
 Limited and record the search scope as kits uploaded to GEDmatch, including kits from other
 testing services [H3 @2026-09-27], [H20 @2026-09-27].
 
-GEDmatch offers free upload of an existing AncestryDNA file [H21 @2026-09-27] and free basic
-matching in One-to-Many Limited [H3 @2026-09-27].
+GEDmatch offers free upload of an existing AncestryDNA file [H21 @2026-12-18] and free basic
+matching in One-to-Many Limited [H3 @2026-12-18].
 
 Never combine raw files from different people into one uploaded kit. A merged file can carry
 more than two alleles at a position, so the matcher may report sharing that no single genome
