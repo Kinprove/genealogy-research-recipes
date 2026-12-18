@@ -1819,9 +1819,9 @@ shows which sources have been reviewed and which are still pending.
 
 This [Agent Skill](https://code.claude.com/docs/en/skills) includes an optional offline
 name lookup script in some packages. Git installations also include development files
-such as tests and CI tooling. The Skills CLI copies the skill folder, including its
-`tests/` and `evals/`. The plugin never runs these. The ClawHub package and release
-distributions leave them out.
+such as tests, evaluations and CI tooling. They sit outside the skill folder, so the Skills
+CLI and skill hubs copy only the skill itself. The plugin never runs them. The ClawHub
+package and release distributions leave them out.
 
 The skill states its release date. When an installed copy is more than a week old, the agent
 mentions once per conversation that a newer version may exist and how to update.
