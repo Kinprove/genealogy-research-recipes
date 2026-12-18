@@ -26,4 +26,4 @@ Start with the applicant’s province, prior nationality and approximate year. L
 
 From the available excerpt, the author describes a petition giving reported origins, education and names of family members [S1]. Extract the name, claimed birthplace and date, education, and any spouse or child named. Attribute each detail to the applicant, governor or other reporting party. Check the named children against parish or civil registers and keep the family’s completeness open. For an undecided petition, continue to the ruling or oath record before stating that subjecthood changed [S2] [S5].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/russian-empire-subjecthood-petitions.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/russian-empire-subjecthood-petitions.md).

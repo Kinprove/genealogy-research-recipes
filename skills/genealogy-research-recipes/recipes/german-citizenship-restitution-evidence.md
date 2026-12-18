@@ -30,4 +30,4 @@ Check section 15 for applicable persecution-related loss, exclusion from acquisi
 
 From the available excerpt, retain female ancestors and nonmarital links in the descent chain [S1†]. For Article 116(2), use the Federal Office’s instructions reflecting the 2020 Federal Constitutional Court decision when an old determination excluded a descendant based on sex or marital status. Use birth and marriage records to document each relevant relationship, and keep the packet local while eligibility and missing proof are assessed [S2] [S3].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/german-citizenship-restitution-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/german-citizenship-restitution-evidence.md).

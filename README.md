@@ -192,7 +192,7 @@ information would leave, what would be sent, where it would go and who can autho
 
 Recipes are grouped by research method, DNA, genealogy website, region and record type. For a
 place that changed hands, such as one in Central or Eastern Europe or in Finland under Swedish
-rule, look under both its present-day country and the state that held it at the time. Each recipe's sources are in [`https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/`](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/).
+rule, look under both its present-day country and the state that held it at the time. Each recipe's sources are in [`https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/`](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/).
 
 <!-- recipe-list:start -->
 - **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (6) · [AI and long projects](#ai-and-long-projects) (3) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (6)
@@ -1920,9 +1920,9 @@ shows which sources have been reviewed and which are still pending.
 
 This [Agent Skill](https://code.claude.com/docs/en/skills) includes an optional offline
 name lookup script in some packages. Git installations also include development files
-such as tests and CI tooling. The Skills CLI copies the skill folder, including its
-`tests/` and `evals/`. The plugin never runs these. The ClawHub package and release
-distributions leave them out.
+such as tests, evaluations and CI tooling. They sit outside the skill folder, so the Skills
+CLI and skill hubs copy only the skill itself. The plugin never runs them. The ClawHub
+package and release distributions leave them out.
 
 The skill states its release date. When an installed copy is more than a week old, the agent
 mentions once per conversation that a newer version may exist and how to update.

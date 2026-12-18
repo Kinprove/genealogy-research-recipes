@@ -38,4 +38,4 @@ Submit the verified public article URL to Save Page Now only with authorization 
 
 For a disappeared genealogy site, use [RootsWeb broken-link recovery](rootsweb-broken-link-recovery.md). For the locator and evidence citation, use [source citation](source-citation.md).
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/finnish-online-news-version-recovery.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/finnish-online-news-version-recovery.md).

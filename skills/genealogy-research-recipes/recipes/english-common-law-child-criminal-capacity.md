@@ -36,4 +36,4 @@ In a capital case involving a child aged seven but under fourteen, start with th
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/english-common-law-child-criminal-capacity.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/english-common-law-child-criminal-capacity.md).

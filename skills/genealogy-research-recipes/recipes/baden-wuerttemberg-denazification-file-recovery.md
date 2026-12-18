@@ -39,4 +39,4 @@ When you have the file, read past the chamber’s decision. Check questionnaires
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/baden-wuerttemberg-denazification-file-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/baden-wuerttemberg-denazification-file-recovery.md).

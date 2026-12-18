@@ -48,4 +48,4 @@ and dated admission, discharge and transfer observations. Record an unsearched s
 span as a coverage limit. Use [federal finding aids](us-national-archives-finding-aids-and-microfilm.md)
 when you have a series reference but no image.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/us-historical-navy-medical-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/us-historical-navy-medical-record-recovery.md).

@@ -34,4 +34,4 @@ From the available excerpt, search Amsterdam marriage banns for parties linked t
 
 From the available excerpt, search the Amsterdam Dotar lists for Bordeaux and Bayonne brides when a possible family connection involves a dowry [S1†]. Record any stated relationship separately from the candidacy. Check the disposition separately before recording an award [S2].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/ancien-regime-french-sephardic-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/ancien-regime-french-sephardic-records.md).

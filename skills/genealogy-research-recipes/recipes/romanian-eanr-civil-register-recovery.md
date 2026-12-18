@@ -353,4 +353,4 @@ If unresolved, name the last layer reached. Record a missing locality or year in
 
 Date each eANR image-availability check for the target locality, event type and year. When you resume a search, repeat that portal check before carrying forward a missing-scan status [S19] [S26].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/c23edab207e28befa3ae44581f2f38dfafdea6a5/skills/genealogy-research-recipes/sources/romanian-eanr-civil-register-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/dc843e346bc8a9984c07bdd9d2fe2e631c4ecdf1/skills/genealogy-research-recipes/sources/romanian-eanr-civil-register-recovery.md).
