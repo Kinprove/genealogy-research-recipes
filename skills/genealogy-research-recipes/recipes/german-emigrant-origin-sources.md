@@ -223,7 +223,7 @@ For an archival file reference, search Landesarchiv NRW’s *Auswanderer aus dem
 Findbuch 200.01.01, by surname. Check the listed offices and the finding aid’s own span
 (1816–1934) before interpreting a miss. Copy the fonds, file number and folio. If the cited
 folio records only the formal release, look on the preceding folios for the application
-[S26 @2026-09-19].
+[S26 @2026-12-18].
 
 **Hesse.** For a deceased emigrant tied to Hesse, search MyHeritage's *Germany, Hesse
 Emigrants* by name. Its stated dates start in 1539. Copy the birth date, departure date
