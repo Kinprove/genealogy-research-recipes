@@ -7,7 +7,7 @@ scope: {"platforms": [], "tasks": []}
 privacy: "none"
 gates: []
 guardrails: [{"id": "JEWISH-LANDSMANSHAFT-RECORD-RECOVERY-01", "text": "Keep birthplace, formal membership and participation as separate findings."}]
-handoff: ["burial-evidence-packet", "immigrant-congregation-origin-records", "evidence-proof-judgment"]
+handoff: ["burial-evidence-packet", "immigrant-congregation-origin-records", "evidence-proof-judgment", "published-book-catalogue-and-full-text-discovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical society catalogues and records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
@@ -18,7 +18,7 @@ router: {"section": "Central and Eastern Europe", "group": "Jewish records", "or
 
 Use this for a Jewish immigrant hometown association in New York when a society name, a place of origin or a society plot is the starting clue. Keep birthplace, formal membership and participation as separate findings.
 
-If you have only a Yizkor book title and page, start with [Yizkor book production records](#trace-a-yizkor-book-through-its-production-records). The *Luboml* example traces a published photograph to possible prints using its page and caption.
+To read a cited Yizkor page, use the [NYPL and Yiddish Book Center lookup](published-book-catalogue-and-full-text-discovery.md#5-carry-the-confirmed-title-across-holders) to find the matching edition. To look for an original print behind a published photograph or to find related manuscript or committee materials, use the [production records route](#trace-a-yizkor-book-through-its-production-records). In the *Luboml* example, use the published page and caption to identify possible prints.
 
 ## Identify the society and its records
 
