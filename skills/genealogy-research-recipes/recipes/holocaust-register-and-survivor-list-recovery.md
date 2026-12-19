@@ -103,6 +103,8 @@ According to Caitlin Hollander-Waas, relevant Arolsen documents can supplement a
 
 ## Resolve a wartime residence or imprisonment entry
 
+For an identity card marked *Juif* or *Juive* in the German-occupied zone in October 1940, use the place and date of marking to look for the local census ordered on 27 September 1940. For Alençon, start with the Orne prefecture’s census draft of 18 October, reference 86 W 5. The departmental archives show an extract and use the same reference for the German command’s marking instruction of 19 October. Keep each document’s date and creator with its reference. Confirm registration from a matching census row and limit a miss to the pages examined. [S203 @2026-12-19] [S204 @2026-12-19]
+
 For a wartime residence lead in Ukraine, browse the Babyn Yar Holocaust Memorial Center’s *Names* online archive by holding archive [S170 @2026-12-12] [S171 @2026-12-12]. Use the locality and dates to select district-administration files or reference card indexes [S171 @2026-12-12]. Ukraine’s State Archival Service lists copies from the Zhytomyr, Kyiv, Mykolaiv, Cherkasy, Chernihiv and Kharkiv oblast archives [S171 @2026-12-12]. If an archive listing is empty or the relevant scan fails to open, log the coverage gap, check the holding archive’s inventory and keep the person’s residence and fate open.
 
 When a Nazi-era record leaves the camp unclear, use the camp map project linked in the CompGen recap [S167 @2026-12-12] [S168 @2026-12-12]. In FactGrid, compare candidate sites by location and camp function. Record each plausible site’s identifier and follow its cited sources to choose which registers or lists to check [S169 @2026-12-12]. Keep detention and fate open until person-specific evidence establishes them.
