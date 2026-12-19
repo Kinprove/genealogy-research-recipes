@@ -1,0 +1,10 @@
+# Sources for the Danish Crown district title route
+
+- **S1:** [Skanderborg rytterdistrikts adkomster](https://www.brejl.dk/Bjarne/skanadk.html), published extract of the 1767 title submissions. Introduction, closing attestation and cited holding entries read 2026-12-19. The introduction describes commission papers, title copies and payment receipt copies. The individual submissions, original deeds, land books, probate files and receipts were outside this check.
+- **S2:** Kirstin Nørgaard-Pedersen, [Dronningborg rytterdistrikts adkomster 1553–1691](https://www.brejl.dk/Bjarne/dronadk.html), transcription of title copies, 1996. Introduction, number and endorsement legend, and entries 7, 9, 22 and 36 read 2026-12-19. Locations and wording refer to the transcription. The filed copies and original instruments were outside this check.
+- **S3:** Rigsarkivet, [Vejledende Arkivregistraturer XII, Rentekammeret I](https://www.rigsarkivet.dk/wp-content/uploads/2022/06/Vejledende-Arkivregistraturer-XII-Rentekammeret-I.pdf#page=67), PDF page 67. The searchable published guide records the two commission packages 2247.24–25 in the *Jyske stifters renteskriverkontor* section. Guide text checked 2026-12-19. Individual packets were outside this check.
+
+## Credits
+
+- Bjarne Nørgaard-Pedersen and Kirstin Nørgaard-Pedersen, historical title extracts and transcriptions hosted by Erik Brejl (S1–S2) — research locators and descriptions paraphrased with source attribution.
+- Rigsarkivet (S3) — archival guide and commission-package identification.
