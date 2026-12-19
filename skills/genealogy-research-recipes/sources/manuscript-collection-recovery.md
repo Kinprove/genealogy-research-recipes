@@ -585,6 +585,10 @@ The two Tanner talks give conflicting extents and family relationships for the s
 
 - **S318:** Michael Hoberman, Laura Leibman and Hilit Surowitz-Israel, eds., [Jews in the Americas, 1776–1826](https://api.pageplace.de/preview/DT0400.9781315472560_A30865414/preview-9781315472560_A30865414.pdf#page=6), Routledge. Preview contents and the introduction’s Savannah passage read 2026-12-12. The contents list *Excerpts from the Sheftall Family Diary* from p. 19, with the heading dated 1776–1811. The preview does not include those entries.
 
+- **S319:** Erik Brejl, [Private personarkiver i Landsarkivet for Nørrejylland, Uddrag N](https://www.brejl.dk/privatN.html). Entries 1569 and 1585 read 2026-12-19. Entry 1569 points to Pr 2557. Entry 1585 consists of the number and *Ses ikke*, without a contents description. The corresponding original archive records were outside this check.
+
+- **S320:** Erik Brejl, [Private personarkiver i Landsarkivet for Nørrejylland, Uddrag lbnr. 2485–2659](https://www.brejl.dk/privat2485.html). Entries 2485–2486 and 2557 read 2026-12-19. Entry 2485 describes one packet containing an 1873–1877 diary and marks it *Ikke set*. Entry 2486 gives only *Ses ikke*. Entry 2557 lists Rasmus Nielsen’s 15 April 1753 baptism certificate and 4 January 1775 apprenticeship contract as items 1 and 2. The original manuscripts and present item-level references were outside this check.
+
 ## Credits
 
 - Shari Rabin, the Center for Jewish History, the University of Georgia Libraries, the Southern Jewish Historical Society and the Routledge editors (S314–S318) — Rights unreviewed, with attributed paraphrases of the transcript excerpt and source descriptions (adapted)
@@ -676,3 +680,4 @@ The two Tanner talks give conflicting extents and family relationships for the s
 - Just Genealogy, Rocktown History, Diana Elder and the Dolph Briscoe Center for American History (S133–S138) — Rights retained by their holders, with attributed paraphrases of the reviewed descriptions, articles and excerpts (adapted)
 - Beccy Martin (S139) — Rights retained by the author, with a paraphrase of the advice (adapted)
 - U.S. National Archives at Riverside (S140) — Rights not reviewed, with a paraphrase of the guide (adapted)
+- Erik Brejl, S319–S320 — Published archive descriptions and cross-references paraphrased with attribution (adapted)
