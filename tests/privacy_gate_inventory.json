@@ -1711,6 +1711,12 @@
  },
  {
   "recipe": "portuguese-parish-civil-register-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search a Guimarães baptism by a relative",
+  "checkpoint": "Before entering a relative’s name in a Guimarães catalogue query"
+ },
+ {
+  "recipe": "portuguese-parish-civil-register-recovery.md",
   "kind": "request",
   "action": "Ask the diocese or the parish for a church entry after 1911",
   "checkpoint": "A request to a diocese or a parish for"

@@ -106,6 +106,12 @@ For Rebordelo in Vinhais, follow the Bragança directory’s Rebordelo note to t
 
 For Nossa Senhora da Anunciada in Setúbal, read the earthquake list at folios 1–3v of PT/ADSTB/PRQ/PSTB01/003/00002. The book listing starts on 8 November, but the archive identifies people who died on 1 November on those opening folios. When a register starts soon after a disaster, check the opening leaves for an earlier event date before excluding the book. [S42] [S43]
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering a relative’s name in a Guimarães catalogue query, clear the [privacy gate](../SKILL.md#privacy-gate) if the name or accompanying dates and places could identify anyone who may be living. The query goes to the Arquivo Municipal Alfredo Pimenta. Use the parish and approximate year alone while the gate is pending.
+
+**Search a Guimarães baptism by a relative.** If the child’s name misses, try a parent’s or grandparent’s name in the Arquivo Municipal Alfredo Pimenta’s Archeevo catalogue, following the method Genealogia FB reported in 2014 [S49]. Use the parish and date to narrow the search if those options are available. The name lead depends on the register naming that relative. Verify the hit in the parish book and record its reference and folio. If the query yields no hit, browse the parish’s baptism books for the year.
+
+For São Miguel de Creixomil, start with the municipal parish fonds PT/AMAP/PRQ/PGMR13. Its description covers 18 August 1581 through 30 March 1911. Check the date range of the baptism book within the fonds for the target year [S50 @2026-12-19].
+
 ### Search the district indexes by name
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the subject's name and any dates, places or relatives' names you enter to MyHeritage. Apply the privacy gate in `SKILL.md` before entering personal data.

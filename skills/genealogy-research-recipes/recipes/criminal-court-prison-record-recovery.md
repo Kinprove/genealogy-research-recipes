@@ -19,7 +19,7 @@ router: {"section": "United States", "group": "Land, courts, law and government"
 Use this recipe when an ancestor disappears from records and you suspect arrest, trial or imprisonment. It also applies when a census institution entry, newspaper report or family story names a prison. Before choosing where to search for court files, establish which court tried the case and who holds the records now. For U.S. cases distinguish federal, territorial and state jurisdiction; use the separate England and Wales branch for a no-fixed-abode lead in those jurisdictions. If the prison is already known, start with its admission record and copy the county and court term into the court-file search [S4]. Then work out which prison series survive and what access rules apply to them. Use [newspaper search recovery](newspapers-com-search-recovery.md) to find the arrest or trial report, and [census workflows](us-census-practical-workflows.md) to recover the institution enumeration. Identity and conflict rulings belong in [evidence/proof judgment](evidence-proof-judgment.md).
 
 The detailed jurisdiction, inmate-file and request routes below are **U.S. routes**. The
-England/Wales, Swedish and Finnish sections cover the specific retrieval problems they name.
+England/Wales, Swedish, Finnish and Danish sections cover the specific retrieval problems they name.
 This recipe finds which court tried the case and recovers
 the prison, inmate, clemency and pardon records. For a state or local court's case file itself (its
 pointer records, loose papers and stage-by-stage inventory), use
@@ -42,6 +42,7 @@ followed by overseas transportation, use [the convict transportation chain](conv
 - Swedish court books: recover a separately surviving copy
 - Finland: follow wanted notices to court minutes
 - Finland: trace penalties under the 1848 stocks decree
+- Denmark: follow court, custody and clemency leads
 - Weigh an inmate-list miss against other evidence
 - Extract admission fields as self-reported leads
 - New South Wales: search gaol photograph books and read the full card
@@ -367,6 +368,20 @@ If a case once punishable by stocks falls under the decree, trace the applicable
 **Petty theft at a fishing place.** For a fine imposed under the Harbour Regulations of 24 January 1771, check whether distraint found insufficient means to pay. If it did, trace the conversion to imprisonment under the general law's rules for petty-theft fines. Look for the prison entry to establish actual custody [S114], [S115].
 
 **Church proclamation of a secular judgment.** Identify the underlying court and judgment before interpreting a church announcement. For either secular case above, or where stocks formerly accompanied another penalty or stood in for church punishment for an adherent of another faith, the decree prescribed proclamation in the relevant parish church after the judgment became final and the punishment was carried out. Use the proclamation date to bound both events and look to the court and enforcement records for their exact dates [S114], [S115].
+
+## Denmark: follow court, custody and clemency leads
+
+For the court volume and separately cited documents, start with [Danish court-book recovery](danish-court-book-recovery.md). Record the edition and its sitting locator when a published abstract is all you have.
+
+**Match testimony documents one by one.** The 17 July 1665 Randers abstract records Jens Nielsen’s admission to stealing a piece of leather. Witnesses in the same passage speak of a reputation they had heard about. In the 31 July entry, look for the prior jail custody and the later sentence, and make separate retrieval targets for the 3 July council testimony (*rådstuevidne*), the two 17 July town-court testimonies (*tingsvidner*) and the 24 July testimony. When two documents share a date and court, use their parties and wording to identify each [S168].
+
+**Follow an order to apprehend into later custody records.** For Søren Sørensen, use the Skanderborg Castle custody lead and the 9 March 1691 sitting heading in the Hjelmslev abstract. It cites a 26 January proceeding and reports an order to apprehend him after a reported escape. Verify the sitting in the original. Look for later dated records of recapture or return to custody, and record any outcome of the sentence separately [S169].
+
+**Separate a pending pardon from an offer of custody.** The 10 July 1657 Voer abstract reports that Karen Pedersdatter was held at Skanderborg Castle and that her father was awaiting a reply to his petition to the king. Her father and brother offered to answer for her sentence if she disappeared after a permitted transfer to her father’s custody. Record the proposed custodian, sureties and condition, then look separately for authorization, transfer and a reply to the petition [S170].
+
+**Compare the conditions and duration of each sentence.** In Erik Brejl’s private-paper abstract no. 1560, the 14 October 1886 royal decision keeps the five-day term and changes bread-and-water confinement to ordinary imprisonment. Use the cited Fjends-Nørlyng extra court and 10 August 1886 date to locate the original judgment. Use the custody record to check which terms were carried out [S171].
+
+**Look for prison administration in the inspector’s papers.** For Viborg, use Gravers Nielsen Baadsgaard and Mette Marie Hensemann as catalogue leads from Brejl’s private-paper listing no. 297. The listing describes a prison inventory, accounts and an authorization in an uninspected packet. Track those leads individually and record each document’s date separately from the 1800–1832 packet range [S172].
 
 ## Weigh an inmate-list miss against other evidence
 

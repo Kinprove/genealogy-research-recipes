@@ -26,6 +26,14 @@ From the available excerpt, the author describes using family photographs for th
 
 ## Separate successive moves and restorations
 
+**Track successive buildings on one parcel.** Use testimony that explicitly refers
+to the same property to order reported events. The Århus court-book edition under
+15 May 1673 reports a fire described as `før kejserens tid`, followed by Hans
+Jostsen’s acquisition, demolition and rebuilding. It names Jørgen Juel as both
+owner and occupant at the time of the testimony. Keep those roles at that date and
+leave earlier occupants open. Carry the sitting and alley dispute to the original
+entry before identifying which structure was demolished or assigning an exact fire date [S5].
+
 Keep a separate evidence entry for every move and building phase. Use numbered timbers with the account that explains their marks to identify a dismantling and reassembly. Compare that entry with dated photographs of the next move. One move may leave numbered logs while a later news photograph shows the same cabin moving intact on a trailer [S3] [S4].
 
 Date a restored museum interior against the building’s documented uses before using it in a family history. Compare the depicted use with earlier accounts, photographs and move dates. Describe what the exhibit represents and verify which features, if any, survive from that period [S2] [S3] [S4].

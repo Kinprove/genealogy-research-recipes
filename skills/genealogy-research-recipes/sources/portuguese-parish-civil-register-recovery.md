@@ -152,6 +152,10 @@ No archive holding, catalogue structure or online service behaviour is asserted 
 
 - **S48:** Manuel Abranches de Soveral, [Um caso setecentista de fraude e falsificação genealógica](https://www.soveral.info/mas/casosetecentista.pdf#page=58). Printed p. 57, note 210, read 2026-12-19. Soveral reproduces the 24 March 1625 Rio de Moinhos baptism copy from the inquiry, citing folio 52. He describes another version in papers attributed to Félix José Machado with folio 55 and a different description of the residence. Review covered the published note. The parish book and the two underlying versions were outside the check.
 
+- **S49:** Genealogia FB, [Arquivos Municipais](https://genealogiafb.blogspot.com/2014/07/arquivos-municipais.html), July 2014. Read the Guimarães subsection on 2026-12-19. The post reports searching city-parish baptisms by named parents or grandparents, dates and parish. That report describes the 2014 catalogue; the current relative-name and combined filters were outside the check.
+
+- **S50:** Arquivo Municipal Alfredo Pimenta, [Paróquia de Creixomil (São Miguel)](https://archeevo.amap.pt/descriptions/5913), fonds PT/AMAP/PRQ/PGMR13. Read the public rendered catalogue description on 2026-12-19. Identificação gives the fonds reference, custody and inclusive dates. Coverage of a particular baptism book and image was outside the check.
+
 ## Credits
 
 - Kinprove original procedural synthesis; record behaviours and examples paraphrased from a Legacy Tree Genealogists blog post and recorded BYU Family History Library, FamilySearch and Ancestry talks cited as S1 to S4, with facts checked against tombo.pt pages, FamilySearch Research Wiki pages, a FamilySearch class handout, the Civil Online service, a Leiria municipal document, the Portalegre district archive's pages and a FamilySearch collection page cited as S5 to S23 — FSL-1.1-MIT (kinprove-original)
@@ -160,3 +164,5 @@ No archive holding, catalogue structure or online service behaviour is asserted 
 - Kinprove original marriage-index search procedure based on the MyHeritage announcement and collection catalogues cited as S37 to S39, with parish-book leads from the FamilySearch catalogues S31 and S32 — FSL-1.1-MIT (kinprove-original)
 - Genealogia FB and the Rebordelo parish inventory, cited as S44–S46 — Index and book-finding procedures paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)
 - Manuel Abranches de Soveral (S47–S48) — Published archival locator and comparison of parish copies paraphrased with attribution. Rights remain with their holders (adapted)
+- Genealogia FB (S49) — Reported municipal baptism-search method paraphrased with source attribution. Rights remain with their holders (adapted)
+- Kinprove workflow using the Arquivo Municipal Alfredo Pimenta catalogue description (S50) — FSL-1.1-MIT (kinprove-original)
