@@ -18532,5 +18532,11 @@
   "kind": "third-party-tool",
   "action": "If the image is blocked and the hit supplies a complete locator",
   "checkpoint": "clear the gate for the fields sent to NYC Historical Vital Records or to the outside index you use"
+ },
+ {
+  "recipe": "famgen-cross-portal-person-search.md",
+  "kind": "third-party-tool",
+  "action": "Enter the deceased person's name once in",
+  "checkpoint": "The selected portal receives supported search fields in its URL"
  }
 ]
