@@ -34,4 +34,6 @@ If a separate historical source supports the alternate spelling for the same per
 
 ## Check the saved item
 
-Use the **Article identifier** in the viewer's **Cite** panel to reopen the article. For a text correction, compare the saved line with the page image. Keep the article identifier with the checked line in your local notes [S2 @2026-12-19] [S5 @2026-12-19]. For a note, reopen it in **Notes** and verify that the saved visibility matches your intent.
+Use the **Article identifier** in the viewer's **Cite** panel to reopen the article. For a text correction, compare the saved line with the page image. Keep the article identifier with the checked line in your local notes [S2 @2026-12-19] [S5 @2026-12-19].
+
+Record the audience you selected for a note. Saved visibility still needs separate confirmation. The cited help describes the choice when saving [S4 @2026-12-19].
