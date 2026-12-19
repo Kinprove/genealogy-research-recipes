@@ -559,6 +559,10 @@ Estes, both matches overlapped the tester on the same interval and showed no mat
 other there. Confirm the interval with the three permitted pairwise comparisons below.
 [S68, S69]
 
+On the individual match profile, check the chromosome graphic under **Your genetic relationship**. In Roberta Estes's December 2026 example, the **X** track follows **22**. Check it for sharing between the two profiles and keep any reported X sharing separate from the autosomal amount. Distinguish **Not enough information** from **Not identical**. If the graphic or X track is unavailable, leave X sharing unresolved from that view [S35 @2026-12-19].
+
+For a saved 2019 individual match graphic, look for **X** after **22** even if there is no separate X-Match flag. Cofré describes this layout [S74]. Dyer's walkthrough identifies the graphic as a comparison with that one match [S75], and the Family Locket lesson illustrates marked sharing on its rightmost X track [S76].
+
 If **Advanced DNA Comparison** is missing, check whether the selected profile has a Premium
 membership that includes it. [S67 @2026-12-12] [O34 @2026-12-12] When the match
 profile shows only a chromosome graphic, use the permitted **Advanced DNA Comparison** for
