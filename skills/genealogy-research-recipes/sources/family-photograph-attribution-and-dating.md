@@ -355,6 +355,10 @@
 - **S330:** College of Charleston Libraries, Special Collections, [I. Dave Rubin and family postcard](https://findingaids.library.cofc.edu/repositories/2/resources/810), Mss 1034-026. Collection description and biographical note read directly 2026-12-12 (UTC). The finding aid dates the Rosh Hashanah postcard to approximately 1905, describes the sitters and setting, and records Rubin's immigration separately. The date describes the postcard's creation.
 - **S331:** Bruno Belli Sinder, [Rituals of Belonging: Negotiating Identity Through Photography](https://thewollesen.wordpress.com/wp-content/uploads/2019/03/sinder-3-march-2019.pdf#page=2), *The Wollesen*, Spring 2019, pp. 22–32. Study text and captioned examples read directly 2026-12-12 (UTC). Sinder analyzes how Portuguese immigrants to Canada present themselves in posed photographs, interpreting the settings and groups alongside captions and documented migration context. This is independent support for the comparison method.
 
+- **S332:** [National Museum of Denmark, Danmarks Kirker, Herlufmagle, printed p. 630](https://nmdanmarkskirkerprod.blob.core.windows.net/files/Praestoe_0618-0632.pdf#page=13). Read printed p. 630 on 2026-12-19. The entry describes the painting’s subjects and the frame inscription dating the addition of two Pontoppidan children to 1681.
+- **S333:** [National Museum of Denmark, Danmarks Kirker, Herlufmagle, printed p. 631](https://nmdanmarkskirkerprod.blob.core.windows.net/files/Praestoe_0618-0632.pdf#page=14). Read the caption and photograph credit on 2026-12-19. Figure 9 reproduces the memorial. The photograph is credited to Hude in 1904.
+- **S334:** [Erik Brejl, Maribo amt gejstlige skifteuddrag](https://www.brejl.dk/maribogejst.html). Read the Musse herred abstract on 2026-12-19. Entry 162 for Dorthe Emerentze Mikkelsen of Sakskøbing, fols. 15 and 53B, describes the portrait, intended recipient and named intermediaries.
+
 ## Credits
 
 - Kaisa Kyläkoski / Sukututkijan loppuvuosi and Dzen community post excerpt, cited as S294 and S298 — Rights retained by the rights holders, with short attributed adaptations (adapted)
@@ -463,3 +467,4 @@
 - Kinprove original procedure for shortlisting sitters through an earlier album keeper, drawing on S327–S328 — FSL-1.1-MIT (kinprove-original)
 - Shari Rabin / Center for Jewish History, community lecture excerpt cited as S329 — Rights retained by the rights holders, with short attributed adaptation (adapted)
 - Kinprove original procedure for interpreting family holiday portraits alongside immigration history, drawing on S329–S331 — FSL-1.1-MIT (kinprove-original)
+- National Museum of Denmark and Erik Brejl, S332–S334 — The Herlufmagle portrait and probate examples paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)

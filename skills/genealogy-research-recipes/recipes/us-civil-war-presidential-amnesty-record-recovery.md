@@ -26,6 +26,8 @@ According to the speaker, include women when looking for individual appeals to A
 
 A petition, an oath and a signed pardon establish different events. Record the date, writer, claimant’s stated grounds and any official determination separately. Use the National Archives guide to choose the series for an oath or evidence of a grant. For a late case compare the date with the later proclamations, including the unconditional amnesty of December 25, 1868 [S3 @2026-12-12], [S4 @2026-12-12].
 
+For a possible Andrew Johnson pardon in Alabama, Virginia, West Virginia or Georgia, browse the corresponding state table for the name in *Pardons by the President*, U.S. House Executive Document No. 16, 40th Congress, second session (December 4, 1867) [S6]. Record the name as printed, the printed page, the exemption given under the May 29, 1865 proclamation, any named recommender and the listed pardon date. Limit a search miss to the pages checked in that state table. Johnson transmitted the return as a supplement to three earlier reports [S6]. According to the supplied transcript excerpt, the presenter identifies the document and names those four states [S5†].
+
 ## Sources
 
 [Source bibliography and credits](../sources/us-civil-war-presidential-amnesty-record-recovery.md).
