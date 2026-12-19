@@ -149,6 +149,8 @@ Search the named collection for the province, event and year. Log its range sepa
   - **Survived the war:** the file is closed. Request it through an ATIP (access to information or privacy) request. LAC requires proof of death, or the consent of the person if still alive [S7].
 - **Record the category and the request route** in the packet. "Not online" for a survivor's file is the access rule, not a loss.
 
+For a Second World War casualty, use [Canadian Second World War casualty recovery](canadian-second-world-war-casualty-recovery.md) to find the memorial page, match the service file and read dated rank or unit changes.
+
 - **Open the LAC entry even when you already hold an attestation paper.** The service file of a man who served holds one copy of his attestation paper, and most entries have two digitised items: the service file as a PDF and the attestation paper as a JPEG [S6 @2026-11-16]. An attestation paper from another site is one document of the file, not the file.
 
 - **For an American volunteer, search under other names and birthplaces.** Search for the Canadian Expeditionary Force attestation paper under the names the family used [S13]. Library and Archives Canada warns that some American volunteers supplied both a different name and a different birthplace [S6]. If a search restricted to a U.S. birthplace fails, remove that filter and try the aliases separately. Compare next of kin, date of birth and residence on the candidate's attestation with independent records before attaching the file.
