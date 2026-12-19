@@ -592,7 +592,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-jewish-surname-adoption-records.md` — Link a Jewish household’s earlier name to an adopted or retained surname through the declaration, census or list for its historical jurisdiction.
 - `recipes/israel-aliyah-soviet-document-chain.md` — Use the applicable Nativ checklist and former Soviet records to document parentage, name changes and the claimed ancestry for an Aliyah packet.
 - `recipes/jewish-displaced-persons-camp-record-recovery.md` — Use a parent’s Arolsen registration to identify a Jewish displaced persons camp and locate civil records, camp committee files or relief records.
-- `recipes/jewish-landsmanshaft-record-recovery.md` — Use landsmanshaft constitutions, membership records, minutes and souvenir journals to document a person’s role in a Jewish immigrant hometown society.
+- `recipes/jewish-landsmanshaft-record-recovery.md` — Document roles in Jewish hometown societies and trace Yizkor book production records, including Luboml photographs and committee circulars.
 - `recipes/jewish-wimpel-inscription-and-provenance.md` — Extract names and dates from a Jewish Torah binder and trace a missing binder through synagogue and museum collections.
 - `recipes/obergrombach-jewish-burial-society-records.md` — Find Obergrombach burial society payments and grave records, and test a link to a household in the cemetery’s district.
 - `recipes/synagogue-yahrzeit-plaque-evidence.md` — Find a synagogue memorial plaque and distinguish the inscribed death date from the annual observance and the board’s lighting schedule.
@@ -675,6 +675,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/france-pre-1914-military-hospital-records.md` — Choose the French civilian, military or maritime hospital inventory and distinguish admission and death registers for a historical service member.
 - `recipes/dreyfus-affair-press-and-literary-accounts.md` — Find American press coverage of Dreyfus’s first conviction and public degradation, and trace Yiddish literary portrayals of reactions to the affair.
 - `recipes/french-succession-and-absence-tables.md` — Use a French registration-office index to distinguish a recorded death from declared absence and retrieve the referenced succession declaration.
+- `recipes/geneabank-french-association-transcription-search.md` — Find which associations submitted GénéaBank transcriptions for a French commune, search the relevant contributions and carry a lead into the civil register.
 - `recipes/swiss-place-of-origin-record-recovery.md` — Distinguish Swiss communal citizenship from birthplace and residence, then choose the municipal, cantonal or parish record for the question.
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
 - `recipes/amsterdam-sephardic-notarial-deed-recovery.md` — Find notarial marriage gifts, circumcision declarations and estate follow-ups for a historical Portuguese Jewish family in Amsterdam.
@@ -773,6 +774,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-land-valuation-occupancy-series.md` — Read Griffith's Valuation, tithe books, valuation revisions and estate rentals as dated occupancy series.
 - `recipes/irish-petty-sessions-and-dog-licences.md` — Find an Irish household locality in Petty Sessions Order Books and the separate registers of dog licences.
 - `recipes/irish-probate-and-deed-recovery.md` — Recover an Irish will, administration or deed after the 1922 losses through surviving calendars, will books and the Registry of Deeds.
+- `recipes/irish-huguenot-register-recovery.md` — Find the published register for a French Protestant congregation in Ireland and match its coverage to the event you need.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
@@ -807,6 +809,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/danish-census-household-recovery.md` — Find Danish census households by name or historical address and read household position and occupation against the schedule for each census year.
 - `recipes/danish-church-book-probate-recovery.md` — Find a Danish ancestor's church-book entries, civil marriage and probate by choosing the register copy, South Jutland civil register and probate authority that apply to the date.
 - `recipes/danish-viborg-landsting-record-recovery.md` — Find a North Jutland case in the Viborg Landsting books and follow a dated reference back to the lower court.
+- `recipes/danish-court-book-recovery.md` — Find a Danish town, district or birk court entry by historical jurisdiction, court-book volume and sitting date, then follow cited decisions or adjournments.
+- `recipes/danish-lutheran-clergy-office-recovery.md` — Find the signed submission behind a Ribe clergy list and date each stage of the minister’s service from its own evidence.
+- `recipes/danish-fief-accounts-and-court-fines.md` — Trace fines, entry fees and related payments to the accounting authority, district and entry that recorded them.
 - `recipes/norwegian-refugees-in-wartime-sweden.md` — Use the Norwegian reception card and refugee number to trace a border crossing, interview and possible camp placement in wartime Sweden.
 - `recipes/posttidningar-issue-recovery.md` — Trace a missing early Posttidningar issue through title variants, archived annual directories and surviving microfilm.
 - `recipes/sound-toll-captain-voyage-recovery.md` — Use Sound Toll passages and port notices to trace a merchant captain without treating a register miss as a missing Baltic voyage.
@@ -941,6 +946,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-freedpeople-record-recovery.md` — Trace an African American family back across the 1870 boundary.
 - `recipes/us-historical-passport-application-recovery.md` — Find U.S. passport applications through March 1925 and separate recorded identity, companions and planned travel from the journey itself.
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
+- `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
 - `recipes/us-tribal-enrollment-record-recovery.md` — Find a claimed Native American ancestor on the right tribal roll and read what enrollment, rejection or absence proves.
 - `recipes/allen-county-genealogy-center-onsite-access.md` — Use the Genealogy Center’s locality shelves, microtext catalogue and onsite database access to find material for an Allen County Public Library visit.
@@ -989,6 +995,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/virginia-ordinary-license-and-site-recovery.md` — Use court orders, road records and fire insurance declarations to distinguish the licensee, owner and site of a historical Virginia tavern or ordinary.
 - `recipes/virginia-parish-processioning-records.md` — Pair colonial Virginia vestry orders with processioners’ returns to identify adjoining tracts and test a change in landholding.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
+- `recipes/black-revolutionary-war-service-evidence.md` — Test a Black ancestor’s Revolutionary War service on either side and verify individual evidence behind a Black Regiment lead.
 - `recipes/wyoming-valley-susquehanna-company-claims.md` — Distinguish Wyoming Valley company share ownership, settlement and Pennsylvania title by following the relevant lists and tract papers.
 - `recipes/colonial-and-revolutionary-lineage-service-eligibility.md` — Compare documented colonial office or Revolutionary military service with the two societies’ distinct ancestor rules.
 - `recipes/colonial-maryland-manor-lease-recovery.md` — Identify a colonial Maryland manor lot, track the lives that measured its lease and compare the lease with later rent rolls and surveys.
@@ -1060,6 +1067,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-historical-weather-record-recovery.md` — Find a daily station observation or an archival weather series and distinguish its coverage from a report of a local storm.
 - `recipes/us-midwestern-canal-record-recovery.md` — Find a worker or parcel in Illinois and Michigan Canal records, and check whether a Midwestern canal segment was open on the travel date.
 - `recipes/us-new-york-erie-canal-record-recovery.md` — Bound a New York Erie Canal passenger-list miss and choose contractor accounts or workers’ collections for a separate employment lead.
+- `recipes/minnesota-1918-alien-registration.md` — Find a 1918 Minnesota alien registration and use its naturalization answers and declarations of real and personal property as leads.
 
 ## Recipes: Canada, Latin America, the Caribbean, Asia, Africa and Oceania
 
@@ -1082,6 +1090,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/port-royal-acadian-house-evidence.md` — Interpret a pre-Expulsion Port Royal dwelling from its period description and distinguish successive houses on one archaeological site.
 - `recipes/quebec-adoption-history-access.md` — Determine whether a Québec adoptee or a deceased adoptee’s child can request the summary of family and medical background.
 - `recipes/chatham-freedom-seeker-narrative-recovery.md` — Use Benjamin Drew’s Chatham account to find community and testimony leads and distinguish the town’s population estimate from the combined estimate for the town and its surroundings.
+- `recipes/canadian-post-office-appointment-recovery.md` — Follow a Canadian gazetteer or post office lead to appointment and vacancy evidence, then trace related Post Office Department correspondence.
+- `recipes/lunenburg-anglican-lutheran-register-recovery.md` — Route a Lunenburg baptism, marriage or burial by congregation, event year and register copy, including Blue Rocks and LaHave leads.
 
 ### Latin America and the Caribbean
 
