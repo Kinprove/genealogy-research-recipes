@@ -390,6 +390,12 @@
   "checkpoint": "An entry inside its access period can name people who may be living"
  },
  {
+  "recipe": "austrian-confessional-register-routing.md",
+  "kind": "request",
+  "action": "Ask the archives whether your purpose qualifies and whether they can supply a copy of the specific card",
+  "checkpoint": "A household-card request sends identifying household details to Prague City Archives."
+ },
+ {
   "recipe": "bessarabia-moldova-record-routing.md",
   "kind": "request",
   "action": "for a register still inside the 100-year term, ask ASP",
