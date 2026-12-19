@@ -30,4 +30,6 @@ Compare the queries that the individual portals actually executed. FamGEN passes
 
 ## Restore a search from Favorites
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Restore only publicly available historical details in an authorized browser profile. Check the fields and recipient for each renewed portal query before adding event details or selecting a different portal. Keep the query local while the destination or fields remain unclear.
+
 For a recurring deceased-person search, use **Zu Favoriten** only if you know who can open that browser profile. On a shared desktop, consider who can switch profiles in Chrome [S4 @2026-12-19]. Keep the recurring query in your local research log if access is unclear. **Übernehmen** restores the surname, given name and general place saved in the selected favorite. Re-enter any event place or year still needed before the next portal search [S1 @2026-12-19] [S2 @2026-12-19].
