@@ -84,4 +84,4 @@ Return one row per document with the creating port, date, vessel, locator and th
 a planned posting separate from a documented voyage. Use [evidence
 judgment](evidence-proof-judgment.md) for conflicting identities.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/us-merchant-seamen-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/us-merchant-seamen-record-recovery.md).

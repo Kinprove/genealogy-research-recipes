@@ -40,4 +40,4 @@ For each parent–child link, log the edition, volume, page or image, people nam
 
 Stop the verified pedigree at the first unsupported link. The case reported in the available television transcript gives a founder-to-descendant estimate while acknowledging that the individual links were incompletely verified [S8†]. Where evidence stops, record the clan or branch the book associates with the person and attribute any longer descent or generation count to its source.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/korean-jokbo-clan-and-descent-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/korean-jokbo-clan-and-descent-evidence.md).

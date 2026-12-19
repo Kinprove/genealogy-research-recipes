@@ -38,4 +38,4 @@ If a marriage entry omits parentage or a burial leaves a child’s household unc
 
 Return the database and subset, the index coverage you checked, each documentary lead and the archival record that supports any relationship you report.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/finistere-genealogy-centre-record-routing.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/finistere-genealogy-centre-record-routing.md).

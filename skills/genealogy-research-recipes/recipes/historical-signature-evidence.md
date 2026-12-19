@@ -30,4 +30,4 @@ From the available excerpt, gather dated known autographs from records where the
 
 From the available excerpt, compare the emigrant’s own signature with the clerk’s rendering in the same act when both survive [S1†]. Use the signature to record how the emigrant wrote the name on that occasion and to propose a spelling for origin records.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/historical-signature-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/historical-signature-evidence.md).

@@ -28,4 +28,4 @@ Use the archive’s own Digitalisierte Archivalien → Familienforschung list to
 
 Log the reference, date and document type for each item. Use a letter to date the stated grant, a copied act to identify the underlying register and an entail deed to identify the property and its stated succession. Leave the pedigree’s unsupported links open.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/prussian-heroldsamt-family-file-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/prussian-heroldsamt-family-file-recovery.md).

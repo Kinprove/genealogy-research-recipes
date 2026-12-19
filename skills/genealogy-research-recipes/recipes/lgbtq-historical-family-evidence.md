@@ -60,4 +60,4 @@ Publish the agreed account only within the permission given. From the available 
 
 Return the exact historical wording, who supplied it, what the sources establish and the next record to check. Keep information about living people local until the relevant gate is cleared.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/lgbtq-historical-family-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/lgbtq-historical-family-evidence.md).

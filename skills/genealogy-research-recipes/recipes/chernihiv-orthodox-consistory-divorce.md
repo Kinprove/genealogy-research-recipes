@@ -32,4 +32,4 @@ When reading a decree, record permission and any condition for each spouse indiv
 
 Return the original marriage locator, the archival case reference or the docket lead, dated events and the outcome for each spouse.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/chernihiv-orthodox-consistory-divorce.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/chernihiv-orthodox-consistory-divorce.md).

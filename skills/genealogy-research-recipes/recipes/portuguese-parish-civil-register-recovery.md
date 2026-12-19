@@ -98,6 +98,10 @@ Gather these before searching:
 - **Do not stop at FamilySearch.** Images appear first on the district archive's site and reach FamilySearch later, and tombo.pt links to books that FamilySearch does not have [S11 @2026-11-08]. The FamilySearch indexes (Portugal Baptisms 1570–1910, Marriages 1670–1910 [S23 @2026-11-08], Deaths 1640–1910) cover only some localities [S11 @2026-11-08]. Treat a miss in them as a possible coverage gap, not as proof that no record exists.
 - **If a book is on no online list,** check the national archive's 1993 two-volume *Inventário Colectivo dos Registos Paroquiais*. It names the holding archive for each parish's books (FamilySearch Library book 946.9 A3i) [S11 @2026-11-08].
 
+**Deaths on 1 November 1755.** Choose the parish before you search. For Nossa Senhora do Monte da Caparica in Almada, start with the death book PT/ADSTB/PRQ/PALM02/003/00010. Isabella Baltar’s index places the first earthquake-day entry at folio 99, image 108. Use the folio to find the entry and check its date and wording in the book. [S40] [S41]
+
+For Nossa Senhora da Anunciada in Setúbal, read the earthquake list at folios 1–3v of PT/ADSTB/PRQ/PSTB01/003/00002. The book listing starts on 8 November, but the archive identifies people who died on 1 November on those opening folios. When a register starts soon after a disaster, check the opening leaves for an earlier event date before excluding the book. [S42] [S43]
+
 ### Search the district indexes by name
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the subject's name and any dates, places or relatives' names you enter to MyHeritage. Apply the privacy gate in `SKILL.md` before entering personal data.

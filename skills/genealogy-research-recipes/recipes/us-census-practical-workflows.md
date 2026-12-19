@@ -307,6 +307,8 @@ If an earlier census shows the person owning a home or land and the next finds t
 
 Search MyHeritage's Minnesota, Alien Registrations, 1918 to locate a missing person who may have been living in Minnesota as a noncitizen in February 1918. Use the indexed residence, age and birth year as leads [S263 @2026-11-23] [S264 @2026-11-23]. If the filing place is unclear, check the Minnesota Historical Society's name index, SAM 169-I. Use the county and filing locality to select the form reel for SAM 169 in the finding aid. Compare the index hit with the registration form when available. Cite the form and reel and carry the registrant's dated address into the census search. Keep the filing locality separate from the reported residence. [S265 @2026-11-23]
 
+Read the declaration's real and personal property answers separately. Record the location and any reported sale or transfer, including holdings outside Minnesota. Use reported real property to choose a deed jurisdiction and use reported naturalization progress to look for the corresponding citizenship record. Treat both as the registrant's account. [S265]
+
 Start with the official 1950 Census website for population schedules. The National Archives charges no fee for searching or downloading them. [S170 @2026-11-18] [S171 @2026-11-18] [S118 @2026-11-18]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The query sends the target household head's recorded name and historical location filters to the National Archives search portal. [S171 @2026-11-18]

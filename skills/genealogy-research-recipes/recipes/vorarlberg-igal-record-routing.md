@@ -32,4 +32,4 @@ Browse IGAL’s public journal contents for the family or locality, including ne
 
 Return the collection or issue, the place and event scope you checked, and the locator for the underlying record if found.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/vorarlberg-igal-record-routing.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/vorarlberg-igal-record-routing.md).

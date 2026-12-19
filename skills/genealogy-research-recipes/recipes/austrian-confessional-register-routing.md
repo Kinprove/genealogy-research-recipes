@@ -11,7 +11,7 @@ handoff: ["archival-image-coverage-verification", "burial-evidence-packet", "cat
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
 capabilities: {"browse": ["record catalogues and original images", "GenTeam register indexes", "MyHeritage Opava and Vienna indexes", "historical parish maps"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
-router: {"section": "Central and Eastern Europe", "group": "Central and Eastern Europe by period state", "order": 690}
+router: {"section": "Central and Eastern Europe", "group": "Central and Eastern Europe by period state", "order": 689}
 ---
 
 # Route an Austrian or Czech-lands vital event to the confessional register that recorded it

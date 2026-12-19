@@ -38,4 +38,4 @@ Retain crossed-out names and households and read the accompanying note for a dea
 
 ## Sources
 
-[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/bialystok-1910-railway-police-households.md).
+[Bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/bialystok-1910-railway-police-households.md).
