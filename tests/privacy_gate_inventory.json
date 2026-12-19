@@ -1713,7 +1713,7 @@
   "recipe": "portuguese-parish-civil-register-recovery.md",
   "kind": "third-party-tool",
   "action": "Search a Guimarães baptism by a relative",
-  "checkpoint": "Before entering a relative’s name in a Guimarães catalogue query"
+  "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
  },
  {
   "recipe": "portuguese-parish-civil-register-recovery.md",

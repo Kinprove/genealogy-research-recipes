@@ -22,7 +22,7 @@ Treat a recruitment entry as evidence of registration. Find a service record to 
 
 Look for *recenseamento militar* under the municipality and cohort year. For a Moura lead, use the Arquivo Municipal de Moura descriptions by year in the Portal Português de Arquivos. Where the book gives both birthplace and residence, transcribe each as labeled. Keep the parents’ residence and any temporary residence separate. Record the classification, exemption or unit assignment as it stands. If *habilitações literárias* is present, preserve the actual education or literacy entry [S1 @2026-12-11] [S2 @2026-12-11] [S6 @2026-12-11].
 
-**Geraz do Lima recruitment book.** For a Geraz do Lima lead, look for the *Livro dos recrutas do concelho de Geraz do Lima* at the Arquivo Municipal de Ponte de Lima, following Paula Peixoto’s catalogue lead in Genealogia FB [S7]. The Portal Português de Arquivos search result gives the reference PT/MPTL/CMPTL18/H/001 and dates that book from 17 June 1764 to 23 March 1791 [S8†]. Compare the cohort with the dates of the volume. Check image availability and read the entry before citing the recruit.
+**Geraz do Lima recruitment book.** At the Arquivo Municipal de Ponte de Lima, look for the *Livro dos recrutas do concelho de Geraz do Lima*. Paula Peixoto’s 2014 list gives 1764–1971 [S7]. A Portal Português de Arquivos search result gives reference PT/MPTL/CMPTL18/H/001 and dates 17 June 1764 to 23 March 1791 [S8†]. Confirm the volume’s coverage in the holding catalogue or the book before excluding a cohort year. Check which images are available and read the entry before citing the recruit.
 
 ## Choose the military series by branch and period
 

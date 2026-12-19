@@ -1,7 +1,7 @@
 ---
 id: "criminal-court-prison-record-recovery"
 title: "Trace a U.S. arrest or imprisonment to its trying court, prison and clemency records, with England/Wales and Swedish routes"
-summary: "Trace a U.S., English, Welsh or Swedish arrest or imprisonment to its court, prison and pardon records; a state or local court's case file belongs to court case-file recovery."
+summary: "Trace U.S. arrests and imprisonment to court, prison and clemency records, with specific English, Welsh, Swedish, Finnish and Danish routes."
 kind: "records"
 scope: {"platforms": [], "tasks": ["Sing Sing name indexes"]}
 privacy: "living-person"
@@ -42,7 +42,7 @@ followed by overseas transportation, use [the convict transportation chain](conv
 - Swedish court books: recover a separately surviving copy
 - Finland: follow wanted notices to court minutes
 - Finland: trace penalties under the 1848 stocks decree
-- Denmark: follow court, custody and clemency leads
+- Denmark: follow court, prison and clemency leads
 - Weigh an inmate-list miss against other evidence
 - Extract admission fields as self-reported leads
 - New South Wales: search gaol photograph books and read the full card
@@ -369,7 +369,7 @@ If a case once punishable by stocks falls under the decree, trace the applicable
 
 **Church proclamation of a secular judgment.** Identify the underlying court and judgment before interpreting a church announcement. For either secular case above, or where stocks formerly accompanied another penalty or stood in for church punishment for an adherent of another faith, the decree prescribed proclamation in the relevant parish church after the judgment became final and the punishment was carried out. Use the proclamation date to bound both events and look to the court and enforcement records for their exact dates [S114], [S115].
 
-## Denmark: follow court, custody and clemency leads
+## Denmark: follow court, prison and clemency leads
 
 For the court volume and separately cited documents, start with [Danish court-book recovery](danish-court-book-recovery.md). Record the edition and its sitting locator when a published abstract is all you have.
 
