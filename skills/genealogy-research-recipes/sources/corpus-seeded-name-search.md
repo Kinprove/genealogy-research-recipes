@@ -188,6 +188,11 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 
 - **S165:** [Cristian Cofré F., Lenguas y genealogía](https://www.cristiancofre.cl/post/lenguas-y-genealogia). Read the surname section on 2026-12-19. In the subsection ¿Y los apellidos?, the author discusses s and z sharing a pronunciation in Chile and how this can produce alternative written surnames.
 
+- **S166:** Erik Brejl, [Næstved Byfoged, Skifteprotokol](https://www.brejl.dk/nestved.html). The compiler’s introduction and entry 1471 in the 1785–1809 section were read 2026-12-19. The entry lists Numsen (Nommesen), brackets Øllegaard and gives folio 845. The protocol image was outside the review.
+- **S167:** Erik Brejl, [Københavns Byting and Skiftekommission, Konceptskifter, 1681–1712](https://www.brejl.dk/kbhkoncept.html). The introduction and entries 745 (14 October 1706, case 130, image 32) and 840 (9 August 1712, case 427, image 424) were read 2026-12-19. See child 5 and sister 4, respectively. Entry 840 adds a bracketed link to 745. The protocol images were outside the review.
+- **S168:** Bent Nørgaard Larsen, edited by Flemming Aagaard Winther, [Niels Poulsen Kras og Anne Bertelsdatter Hørby med efterkommere til ca. 1900](https://www.brejl.dk/flkras.pdf#page=188), 25 April 2021 version. The title page and printed p. 188, entry 759 and note 6, were read 2026-12-19. The compilation dates the Garnisons Kirke marriage to 18 March 1901 and the change from Jensen to 25 February 1901. The underlying parish and name-change files were outside the review.
+- **S169:** Rigsarkivet, [Navneforandringer – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/navneforandringer-kom-godt-i-gang/). The 1848–1903 section was read 2026-12-19. The guide names the ministry office and the sequence from the alphabetical register through the folio and journal number to the case.
+
 ## Credits
 
 - Community sources S51, S52, S53, S54 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -239,3 +244,6 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - Archives & Culture (S158), Locus Solus (S159), Kevredigezh An Drouizig (S160), and Patrick Bideault (S161) — Rights not recorded. Barred-K search forms and bibliography guidance paraphrased with attribution (adapted)
 - Dzen community post (S162), State Archive of Contemporary History of Saratov Oblast (S163) and Память народа (S164) — Rights not recorded. Historical surname forms and search guidance paraphrased with attribution (adapted)
 - Cristian Cofré F., S165 — The Chilean spelling observation paraphrased with source attribution and rights retained by the author where applicable (adapted)
+- Erik Brejl (S166–S167) — Rights retained by Erik Brejl. Historical name forms and probate locators used with attribution (adapted)
+- Bent Nørgaard Larsen and Flemming Aagaard Winther (S168) — Reuse licence not verified. Historical dates and names used with attribution (adapted)
+- Rigsarkivet (S169) — Reuse licence not verified. Archive lookup path paraphrased with attribution (adapted)

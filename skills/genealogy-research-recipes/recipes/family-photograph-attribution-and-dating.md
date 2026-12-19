@@ -10,7 +10,7 @@ guardrails: [{"id": "FAMILY-PHOTOGRAPH-ATTRIBUTION-AND-DATING-01", "text": "reco
 handoff: []
 checked: "2026-11-02"
 checked_basis: "checked on 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["link", "publish", "third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": ["read local EXIF GPS fields and ZIP members", "check and render local camera-location maps"], "extensions": [], "data_transfer": ["link", "publish", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4090}
 ---
 
@@ -31,6 +31,7 @@ This recipe covers attribution and dating of an image already in hand. Capturing
 - Record the context and look for other copies
 - Bound the date from the photographer's imprint
 - Turn every other date clue into a bound
+- Recover the camera location from a file
 - Test an attribution by documented-lifetime consistency
 - Return
 
@@ -418,6 +419,30 @@ If the occasion is independently identified and an attributed account or record 
 **Dating a military portrait.** If the sitting location is established, check a war diary or unit history for when the candidate unit was there. Compare those dates with the insignia dates, the studio's working span and documented family dates. Use the overlap to propose a sitting window. Use a posting as a bound only when separate evidence ties the exposure to it [S207] [S214].
 
 **Red Army shoulder boards, 1943.** Shoulder boards (погоны) were introduced in the Red Army by the Presidium decree of 6 January 1943 and NKO (People's Commissariat of Defence) Order No. 25 of 15 January 1943 [S28], [S29], [S30]. Summaries disagree on when wear began: one museum page gives 15 January, the date of the order itself [S30]. Take the wear date from the text of Order No. 25 [S28] before using it as the earliest bound. Use that bound only for a confirmed Red Army serviceman in his own period's uniform, never for imperial or foreign uniforms, costume or re-enactment. Collar-tab rank insignia (кубари and шпалы, squares and bars) belong to the uniform before this reform, but by the abolition rule above they set no hard latest bound, because the changeover took time [S28].
+
+## Recover the camera location from a file
+
+Use an image or archive already in hand and work on the user’s own device. Use this route for historical research within the [Living people rule](../SKILL.md#living-people).
+
+Inspect the GPS fields in the specific file you intend to use. Check an edited or resized copy directly. Little reports inspecting a reduced Photoshop copy of a 2012 headstone photograph whose GPS tag survived. If the fields are missing from a screenshot or forwarded copy, check an earlier file. Putting a copy in a ZIP preserves the member’s bytes and cannot recreate missing tags. [S335] [S336]
+
+For a photo already in a ZIP, list the members and identify the intended image before reading it. In Python, `ZipFile.infolist()` lists member records and `ZipFile.open()` reads the selected member as a binary file. If members share a filename, use the exact member record (`ZipInfo`) to select the image. In Pillow, open that byte stream and read `getexif().get_ifd(ExifTags.IFD.GPSInfo)`. Keep the original archive and record which member you read. [S335] [S336] [S337]
+
+Record EXIF latitude and longitude and both hemisphere references. Convert each degree, minute and second triplet to decimal degrees by adding degrees, minutes divided by 60, and seconds divided by 3,600. Apply a negative sign for south or west. Record `GPSMapDatum` if present and check it before transforming the point. If the datum is absent, mark it unknown and label any provisional plot with its assumed datum. Leave the file-derived point unresolved if the values or hemisphere references are missing, malformed or out of range. Keep a separately supplied point attributed to its own source. [S335] [S338]
+
+An app’s displayed location is a lead to check against the file. In iPhone Photos, swipe up or tap **Info** to view the place. Photos lets the user edit that place. Google Photos can show a camera location, an added location or an estimate. Use a photo already available to the user in the app and check the local file’s GPS fields before using the displayed place as camera evidence. [S339 @2026-12-19] [S340 @2026-12-19]
+
+If you need a JPEG copy of an HEIF image on a Mac, keep the HEIF and use Preview’s **File** > **Export**, then choose **JPEG**. Check the derivative’s GPS fields and compare them with the HEIF in a compatible reader before using the JPEG as location evidence. If you cannot verify a matching point, use the data from the original once it is readable. [S335 @2026-12-19] [S337 @2026-12-19] [S341 @2026-12-19]
+
+Use the embedded point as a lead to the camera’s position for that capture. If the device photographed an old print, the point belongs to the later capture. Check what is in the frame and verify the subject’s location independently. For a grave marker, use the [cemetery boundary check](burial-evidence-packet.md#4-carry-the-hit-to-the-plot-and-cemetery-records). For a landmark, use [historical streetscape identification](historical-streetscape-photo-identification.md). [S82] [S335]
+
+For regional and local maps, load public boundary and basemap data locally without sending the photo or its coordinates. Check the boundary date and the camera and layer coordinate reference systems before testing which polygon covers the point. If using pyproj with `always_xy=True`, pass geographic values in longitude, latitude order. Keep all matches on a shared edge when using Shapely’s `covers()`. Leave the assignment provisional if the point’s precision, datum or boundary is uncertain. Check the rendered region names against the boundary data. [S335] [S342] [S343]
+
+For the local map, use a suitable projected coordinate system for the point and the roads or other visible features. If you show a scale bar, inverse-project a segment of its indicated length near the map center and check the distance between its endpoints on the appropriate ellipsoid. If you label an arrow as true north, check the projection’s meridian convergence at the same point. Use the [QGIS map workflow](genealogical-map-layering-in-qgis.md#import-the-places-and-align-the-map) for layer alignment. [S335] [S342] [S344] [S345]
+
+When making a photo and map figure, apply the EXIF orientation before laying out the image, and keep the whole frame and aspect ratio. Put the same point in both views and label it “Camera location.” Record the checked region, coordinates and map-data credit in the local figure. Use the map provider’s attribution instructions for a static image. [S335] [S346] [S347]
+
+Keep the geotagged file, archive, coordinates and figure local while preparing any copy for the [privacy gate](../SKILL.md#privacy-gate). Inspect the file inside any ZIP as well as the visible marker, caption and recognizable landmarks. Locations hidden in a photo app can still be present in a downloaded file. Check the actual copy the recipient would receive and omit details outside the cleared scope. [S335 @2026-12-19] [S336 @2026-12-19] [S340 @2026-12-19]
 
 ## Test an attribution by documented-lifetime consistency
 

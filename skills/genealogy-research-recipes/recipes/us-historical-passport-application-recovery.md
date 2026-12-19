@@ -44,6 +44,10 @@ When a profile cites a passport application for the birth year, compare the prof
 
 Transcribe the applicant’s written physical description, including any recorded height, eye color and hair color [S12] [S13]. If the only available photographs of the independently identified applicant are black and white, supplement the portrait notes with the written hair and eye colors [S19]. Attribute those colors to the dated application and leave any unrecorded color unresolved [S2].
 
+For a portrait whose sitter is independently documented as the applicant, record the photo’s locator and date if known. Compare visible details, such as a mustache, with the corresponding field in the written description. Mark each feature as agreeing, differing or unassessable. Use the record’s separate identification evidence for the sitter [S2] [S21] [S22].
+
+The published image of Nikola Tesla’s application, no. 31959, marked issued 31 July 1891, records a mustache in the *Description of Applicant* [S21]. The mustache is visible in the portrait identified as Tesla in the 1894 second edition of Martin’s book [S22]. Mark height, hair color and eye color as unassessable from the black-and-white head-and-shoulders portrait. Use 1894 as the publication year and leave the sitting date open. To locate the application on film, start with National Archives M1372, roll 378, for 14–31 July 1891 [S23].
+
 The National Archives dates the photo requirement for regular U.S. passport applications to December 21, 1914 [S2]. If the first image has no photograph, inspect the next image before recording the photograph as missing, following the advice reported in the supplied WikiTree excerpt [S7†]. Verify that the next image belongs to the same application before using it.
 
 Inspect the whole application photograph for other people and check their roles against the document text. Use the original attached image for visual details and label any colorized or enhanced derivative separately. [S1] [S2]

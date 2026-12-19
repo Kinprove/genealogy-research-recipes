@@ -18736,5 +18736,17 @@
   "kind": "contact",
   "action": "stage a private Y-DNA test invitation to her paternal grandfather",
   "checkpoint": "Asking a tester, his family or a male-line relative to supply a sample or take a test"
+ },
+ {
+  "recipe": "corpus-seeded-name-search.md",
+  "kind": "third-party-tool",
+  "action": "find **Justitsministeriet 1.",
+  "checkpoint": "This catalogue lookup sends the creator, series and any period filter to Rigsarkivet."
+ },
+ {
+  "recipe": "surname-distribution-locality-leads.md",
+  "kind": "third-party-tool",
+  "action": "enter only the surname spelling",
+  "checkpoint": "Keep the lookup local if you cannot verify the recipients and fields in advance."
  }
 ]

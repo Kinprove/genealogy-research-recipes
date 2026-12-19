@@ -359,6 +359,20 @@
 - **S333:** [National Museum of Denmark, Danmarks Kirker, Herlufmagle, printed p. 631](https://nmdanmarkskirkerprod.blob.core.windows.net/files/Praestoe_0618-0632.pdf#page=14). Read the caption and photograph credit on 2026-12-19. Figure 9 reproduces the memorial. The photograph is credited to Hude in 1904.
 - **S334:** [Erik Brejl, Maribo amt gejstlige skifteuddrag](https://www.brejl.dk/maribogejst.html). Read the Musse herred abstract on 2026-12-19. Entry 162 for Dorthe Emerentze Mikkelsen of Sakskøbing, fols. 15 and 53B, describes the portrait, intended recipient and named intermediaries.
 
+- **S335:** Steve Little, [Fun Prompt Friday: Map Use Cases Solved](https://vibegenealogy.ai/p/fun-prompt-friday-map-use-cases-solved-create-accurate-maps-with-generative-models-using-tradtional-methods). Read 2026-12-19. Read the reported Photoshop derivative and the two-map procedure, including archive selection, old-print copies, signed coordinates, projection and map label checks. The author’s hosted tool results were not reproduced.
+- **S336:** Python 3.13 documentation, [`zipfile.ZipFile.open`](https://docs.python.org/3.13/library/zipfile.html#zipfile.ZipFile.open). Read 2026-12-19. Read `infolist()`, the binary member interface in `open()`, and the `ZipInfo` example for duplicate names.
+- **S337:** Pillow, [`Image.Exif`](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Exif). Read 2026-12-19. Read the GPS IFD `get_ifd()` example and the `Image.open()` binary input requirements.
+- **S338:** CIPA and JEITA, [CIPA DC-008-Translation-2019, Exif Version 2.32](https://www.carlseibert.com/wp-content/uploads/2021/02/Exif_standard_2019_DC-008-Translation-2019-E.pdf#page=78), copy of the published standard hosted by Carl Seibert. Read 2026-12-19. Read §4.6.6, printed pp. 72–73 and 76, for the two hemisphere references, rational triplets, and `GPSMapDatum`. The datum tag has no default in this edition.
+- **S339:** Apple, [See photo and video information on iPhone](https://support.apple.com/en-gb/guide/iphone/iph0edb9c18f/ios). Read 2026-12-19. Read the information view and the separate location adjustment instructions. No signed-in app was tested.
+- **S340:** Google Photos, [Understand, find & edit your photos’ locations](https://support.google.com/photos/answer/6153599?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-19. Read the Android help sections on camera, added and estimated locations, and on downloaded files shared outside Google Photos. No account or media was used.
+- **S341:** Apple, [Using HEIF or HEVC media on Apple devices](https://support.apple.com/en-au/116944). Read 2026-12-19. Read the conversion section for exporting a JPEG from Preview on Mac. The instructions give no guarantee of GPS retention.
+- **S342:** pyproj, [`Transformer.from_crs`](https://pyproj4.github.io/pyproj/stable/api/transformer.html#pyproj.transformer.Transformer.from_crs). Read 2026-12-19. Read the source and destination CRS parameters and the traditional GIS order with `always_xy=True`.
+- **S343:** Shapely, [`covers`](https://shapely.readthedocs.io/en/stable/reference/shapely.covers.html). Read 2026-12-19. Read the predicate definition and its example with a point on a polygon corner.
+- **S344:** pyproj, [`Geod.inv`](https://pyproj4.github.io/pyproj/stable/api/geod.html#pyproj.Geod.inv). Read 2026-12-19. Read the inverse geodesic interface for the endpoint longitudes and latitudes and returned distance in meters.
+- **S345:** pyproj, [`Proj.get_factors`](https://pyproj4.github.io/pyproj/stable/api/proj.html#pyproj.Proj.get_factors). Read 2026-12-19. Read the projection factor interface and its `meridian_convergence` result.
+- **S346:** Pillow, [`ImageOps.exif_transpose`](https://pillow.readthedocs.io/en/stable/reference/ImageOps.html#PIL.ImageOps.exif_transpose). Read 2026-12-19. Read the method that transposes according to the EXIF orientation and removes the orientation tag from the resulting image.
+- **S347:** OpenStreetMap Foundation, [Licence and attribution guidelines](https://osmfoundation.org/wiki/Attribution_Guidelines#Static_images). Read 2026-12-19. Read the guidance for static images and the cross-reference for maps that cannot carry hyperlinks.
+
 ## Credits
 
 - Kaisa Kyläkoski / Sukututkijan loppuvuosi and Dzen community post excerpt, cited as S294 and S298 — Rights retained by the rights holders, with short attributed adaptations (adapted)
@@ -468,3 +482,5 @@
 - Shari Rabin / Center for Jewish History, community lecture excerpt cited as S329 — Rights retained by the rights holders, with short attributed adaptation (adapted)
 - Kinprove original procedure for interpreting family holiday portraits alongside immigration history, drawing on S329–S331 — FSL-1.1-MIT (kinprove-original)
 - National Museum of Denmark and Erik Brejl, S332–S334 — The Herlufmagle portrait and probate examples paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)
+- Steve Little, S335 — Reuse licence not verified. File and mapping procedures paraphrased with source attribution (adapted)
+- Python, Pillow, CIPA and JEITA, Apple, Google, pyproj, Shapely and OpenStreetMap Foundation, S336–S347 — Technical guidance paraphrased with source attribution (adapted)
