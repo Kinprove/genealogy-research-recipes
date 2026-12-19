@@ -1054,6 +1054,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-historical-weather-record-recovery.md` — Find a daily station observation or an archival weather series and distinguish its coverage from a report of a local storm.
 - `recipes/us-midwestern-canal-record-recovery.md` — Find a worker or parcel in Illinois and Michigan Canal records, and check whether a Midwestern canal segment was open on the travel date.
 - `recipes/us-new-york-erie-canal-record-recovery.md` — Bound a New York Erie Canal passenger-list miss and choose contractor accounts or workers’ collections for a separate employment lead.
+- `recipes/minnesota-1918-alien-registration.md` — Find a 1918 Minnesota alien registration and use its naturalization answers and declarations of real and personal property as leads.
 
 ## Recipes: Canada, Latin America, the Caribbean, Asia, Africa and Oceania
 
