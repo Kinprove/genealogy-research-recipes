@@ -453,6 +453,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/slovenian-genealogical-index-recovery.md` — Use the Slovenian Genealogical Index to identify a contributing tree and follow its archive clues to a Matricula register.
 - `recipes/tyrolean-noble-pedigree-and-armorial-recovery.md` — Find a Tyrolean noble branch in Mayrhofen’s pedigrees and distinguish Staffler’s copy, the original and separate armorials.
 - `recipes/vorarlberg-igal-record-routing.md` — Choose IGAL’s member collections or public journals for a Vorarlberg family clue, then verify the event in the corresponding historical register.
+- `recipes/salzburg-historical-archive-routing.md` — Choose the Salzburg archive series for an emigrant, historic resident, landholder or conscript and prepare a focused lookup request.
 
 ### Poland
 
