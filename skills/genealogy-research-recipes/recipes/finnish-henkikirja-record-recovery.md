@@ -10,7 +10,7 @@ guardrails: [{"id": "FINNISH-HENKIKIRJA-RECORD-RECOVERY-01", "text": "Treat the 
 handoff: ["tax-roll-observation-workflow", "scandinavian-parish-record-recovery"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["Finnish National Archives catalogues and historical register images", "historical probate inventories", "historical passport and naturalization records"], "local_script": [], "extensions": [], "data_transfer": ["publish", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["Finnish National Archives catalogues and historical register images", "historical probate inventories", "historical passport and naturalization records", "MyHeritage’s 1920 Finnish population tax index"], "local_script": [], "extensions": [], "data_transfer": ["publish", "third-party-tool"], "contact": []}
 router: {"section": "Nordic countries", "group": "Finland: archives, parishes and population", "order": 2080}
 ---
 
@@ -39,6 +39,18 @@ In Astia, match the signum with its provincial accounts series, volume title and
 When a scan sequence gives no usable index entry, use the folio numbers visible on the openings to bracket the district’s starting folio. Check how many numbered pages an image shows before estimating how far to jump. Narrow the image range until you see the target folio [S1]. Verify the folio on the scan even if the image list gives a page number [S38].
 
 For 1634, start with the bailiffs’ accounts (*voudintilit*). For 1635–1808, follow the provincial accounts (*läänintilit*) and check its voucher books (*tositekirjat*) or separately bound rolls as appropriate to the year. For later rolls, browse the province’s henkikirja series in Astia [S2 @2026-11-22].
+
+### Search the 1920 name index
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical subject’s name and any birth year or residence entered as filters go to MyHeritage [S61 @2026-12-19]. Clear the gate before submitting the query. Keep living relatives’ details and private notes local.
+
+For a household in the 1920 *henkikirja*, have the user search by name in MyHeritage’s *Finland, Population Tax Lists, 1920* (collection 20962) [S60 @2026-12-19], [S61 @2026-12-19]. On a hit, record any indexed birth year, listed household relatives and 1920 residence as leads [S60 @2026-12-19], [S61 @2026-12-19]. Use the residence to locate the roll and keep the indexed relationships provisional.
+
+On a hit, have the user open the associated scan when available and check the household’s tax entries. MyHeritage describes the scans as National Archives of Finland images that may carry household tax details [S60 @2026-12-19], [S61 @2026-12-19]. Leave the tax details open until the roll supplies them.
+
+If the name search misses or the scan is unavailable, use the historical province’s *henkikirja* series in Astia to browse the 1920 roll for the municipality [S2 @2026-12-19]. Leave the household’s presence in the roll open after a name-index miss.
+
+For Tuusula in 1920, the contributed Digihakemisto contents list places the municipal heading at image 145 of *Uudenmaan läänin henkikirjat*, volume U:387 [S62 @2026-12-19]. Use 145 as the image number and confirm the heading on the scan.
 
 ## Check contributed finding aids against the roll
 

@@ -18490,5 +18490,47 @@
   "kind": "third-party-tool",
   "action": "look up the historical name in",
   "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
+ },
+ {
+  "recipe": "canadian-census-interpretation.md",
+  "kind": "third-party-tool",
+  "action": "After a 1911 name-search miss in LAC Census Search, search for the deceased person by name",
+  "checkpoint": "A pre-1931 collection query sends the deceased person's name to MyHeritage."
+ },
+ {
+  "recipe": "finnish-henkikirja-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "have the user search by name in MyHeritage’s",
+  "checkpoint": "The historical subject’s name and any birth year or residence entered as filters go to MyHeritage"
+ },
+ {
+  "recipe": "connecticut-genealogy-index-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Repeat a marriage or death search in the Connecticut Genealogy Index",
+  "checkpoint": "The Connecticut Genealogy Index receives each searched person’s name and any dates or places entered."
+ },
+ {
+  "recipe": "connecticut-genealogy-index-recovery.md",
+  "kind": "third-party-tool",
+  "action": "If the year fits, offer the researcher a manual search",
+  "checkpoint": "The manual lookup sends the spouses’ names and any marriage dates or places entered to MyHeritage."
+ },
+ {
+  "recipe": "georgia-vital-record-access-and-copies.md",
+  "kind": "third-party-tool",
+  "action": "For a Georgia death in 1917–1928, have the user search MyHeritage’s",
+  "checkpoint": "The deceased’s name and death details entered in the query go to MyHeritage."
+ },
+ {
+  "recipe": "georgia-vital-record-access-and-copies.md",
+  "kind": "third-party-tool",
+  "action": "Search FamilySearch for the certificate before ordering a registrar copy",
+  "checkpoint": "The deceased’s name, death details or certificate locator entered for this lookup go to FamilySearch."
+ },
+ {
+  "recipe": "new-york-city-vital-certificate-extraction.md",
+  "kind": "third-party-tool",
+  "action": "If the image is blocked and the hit supplies a complete locator",
+  "checkpoint": "clear the gate for the fields sent to NYC Historical Vital Records or to the outside index you use"
  }
 ]
