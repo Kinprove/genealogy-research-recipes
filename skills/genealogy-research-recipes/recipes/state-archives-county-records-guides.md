@@ -10,7 +10,7 @@ guardrails: [{"id": "STATE-ARCHIVES-COUNTY-RECORDS-GUIDES-01", "text": "A guide 
 handoff: []
 checked: "2026-11-16"
 checked_basis: "read 2026-11-16"
-capabilities: {"browse": ["state archives county guides, catalogues and finding aids", "FamilySearch catalogue", "digitized county record books"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["state archives county guides, catalogues and finding aids", "FamilySearch catalogue", "digitized county record books", "historical society holdings lists"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
 router: {"section": "United States", "group": "Land, courts, law and government", "order": 3170}
 ---
 
@@ -88,6 +88,12 @@ For Virginia coroners' inquests, check the Library of Virginia's **Digital Avail
 
 When no guide lists a series or the years you need, record "not listed in [guide, date]", not "not held" or "lost": a guide can cover only part of the holdings, as Pennsylvania's lists only digitized records. Record the archives as not holding the series only after its general catalogue or its staff confirm it. Then add the county's own offices to the plan: many Virginia county records remain in the locality [S2 @2026-11-16], and for a record the Pennsylvania State Archives lacks, it sends researchers to the county courthouse, county archives or municipal office [S13 @2026-11-16]. Add the parent county for years before the formation date (§2).
 
+When a county series is still unlocated, check the holdings lists of local historical societies for the record type and years. The Texas State Library and Archives Commission points to local historical societies as an additional route alongside its county microfilm listings [S38 @2026-12-19].
+
+For Contra Costa County, California, the Historical Society’s **County Records** listing gives yearly tax assessor books for 1850–1910. Match the target year to the individual volume. For historical court records, note the physical indexes at the History Center and confirm the court, record type and years each index covers. The society describes physical holdings from the 1850s through 1911, with many records extending into the 1950s. Check case-file availability separately [S39 @2026-12-19].
+
+For Contra Costa County voter records, consult the society’s April 2022 *Bulletin*, p. 3. Lisa Gorrell inventories Great Register copies for 1890, 1898, 1900, 1902, 1904, 1906, 1910, 1914, 1916, 1918, 1932 and 1938. Use the issue for the target year as an index to the county clerk’s registration records [S40].
+
 For a gap in Virginia county records, follow Diana Elder's advice to check for record loss before drawing a conclusion from a missing entry [S32 @2026-12-12]. Compare the Library of Virginia's **Localities with Record Loss** entry with the series and years you need. If the entry gives only a loss classification, leave survival of the series open. The 1820 fire destroyed Gloucester County's records. The 3 April 1865 fire in Richmond destroyed most county records made in the intervening years. Those records had been moved there for wartime safekeeping [S33 @2026-12-12].
 
 ## Return packet
@@ -95,5 +101,5 @@ For a gap in Virginia county records, follow Diana Elder's advice to check for r
 - The county, its formation date and parent counties, with the guide entry cited.
 - Each guide read: title and edition, or web page and date read.
 - The series table, with format, dates, reel or box and holding archives for each series.
-- A route for each series: digital copy found (with its locator), microfilm to view or borrow, original to see on site, or not held.
+- A route for each series (digital copy found with its locator, microfilm to view or borrow, on-site index with its location, original to see on site, or not held).
 - Explicit gaps: series or years missing from every guide, and originals not yet checked for later digitization.

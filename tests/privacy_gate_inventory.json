@@ -18532,5 +18532,17 @@
   "kind": "third-party-tool",
   "action": "If the image is blocked and the hit supplies a complete locator",
   "checkpoint": "clear the gate for the fields sent to NYC Historical Vital Records or to the outside index you use"
+ },
+ {
+  "recipe": "trove-historical-newspaper-text-correction.md",
+  "kind": "publish",
+  "action": "Publish the correction with **Save & Exit**",
+  "checkpoint": "The corrected line and the names it contains go to Trove's public searchable transcript"
+ },
+ {
+  "recipe": "trove-historical-newspaper-text-correction.md",
+  "kind": "publish",
+  "action": "Publish the note with **Save**",
+  "checkpoint": "The printed and alternate names and any cited evidence go to Trove"
  }
 ]

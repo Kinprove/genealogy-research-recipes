@@ -10,7 +10,7 @@ guardrails: [{"id": "NORTH-CAROLINA-MARRIAGE-BOND-RECOVERY-01", "text": "Keep th
 handoff: ["missing-marriage-jurisdiction-search", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["North Carolina Digital Collections", "Ancestry", "FamilySearch"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["North Carolina Digital Collections", "Ancestry", "FamilySearch", "Orange County Indexed"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
 router: {"section": "United States", "group": "People, vital and church records", "order": 2752}
 ---
 
@@ -46,6 +46,8 @@ the statewide index misses a spelling. Use the groom listing or the bride cross-
 says the printed date can come from the application or filing, so check the bond or certificate
 before assigning the couple a marriage date. [S6]
 
+If the Orange County entry gives an unfamiliar given name, check the listing for the other spouse before changing a proposed identification. Orange County Indexed compares Mark Chilton’s transcriptions with Ingmire and other published transcriptions and displays alternative readings. Save the Orange Marriage Book and page cited in the entry [S7 @2026-12-19].
+
 ## Find the image and identify the document
 
 Take both spouses’ names, the county and the bond date to the FamilySearch North Carolina marriage-record
@@ -53,6 +55,12 @@ collection. Use the collection’s county coverage and image browse route if the
 image for the obligation and signatures of a bond, the authority of a license or the officiant’s
 certification of a ceremony. Record the document type you inspected even when the index or catalogue uses a
 different label. [S1 @2026-12-11] [S4 @2026-12-11]
+
+For an Orange County bond, take the reel listed in the index entry to the Wall Local History Collection at Orange County Public Library. Its copies of the State Archives bond microfilm are arranged by groom’s surname across reels 60002–60011 [S7 @2026-12-19].
+
+Transcribe names as written on the bond, alongside the indexed readings. If the body and a signature differ, give each reading its own location on the bond and mark any uncertain letters [S8].
+
+Before attaching the bond to a person, compare both spouses’ names and any recorded residence with independently created records for the proposed couple. Keep the identification provisional while the name alone matches or a competing identification still fits [S9].
 
 ## Test the bondsman’s connection to each spouse
 

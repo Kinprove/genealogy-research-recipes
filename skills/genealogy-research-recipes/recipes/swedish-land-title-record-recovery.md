@@ -28,6 +28,10 @@ If the *jordebok* names an owner, use the name to find the court record. Allow f
 
 In ArkivDigital's *Arkivsökning*, look for *Jordeböcker* under *Arkivbildare*, following the route from the available excerpt [S7 @2026-12-12], [S10 @2026-12-12]. Check the county and volume year before relying on the result [S11 @2026-12-12]. For a gap, compare Riksarkivet's *Jordeböcker* collection with the county *landskontor* and district *häradsskrivare* holdings [S9 @2026-12-12].
 
+For a Danish-period holding in Skåne, Halland or Blekinge dated 1524–1559, start with Rigsarkivet’s *Jordebøger fra Skåne, Halland og Blekinge* in Arkivalieronline, collection 20118569. Check the year, district, village and tenure in the volume before citing the tax listing for a particular farm. [S16 @2026-12-19]
+
+For a Skåne holding in the 1670s without a usable farm number, look for the *jordrevning* tax survey by the dated district, parish and village. Bengt Olsson’s account of Tullstorp points to Borrby parish and the 1670–1671 survey. Check the person’s recorded role and any farm number against the underlying entry, and verify any link to a later parcel separately. [S17] [S18]
+
 For a historical *fäbod*, establish whether the transfer covered the land or only the building, following the distinction from the available excerpt [S7]. Require separate evidence of ownership for a building held apart from the land [S14].
 
 For a title-book search starting from the site alone, navigate to it on Lantmäteriet's *Min karta*. Turn on *Fastighetsgränser* and right-click the parcel for the current *fastighetsbeteckning* [S15 @2026-12-12]. Match it to the period designation through the Swedish property-book route below before selecting a volume.
