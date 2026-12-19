@@ -22,7 +22,7 @@ Use this recipe when a family account or contemporary source alludes to the Drey
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Chronicling America receives the public search term `Dreyfus` or `Alfred Dreyfus` and the event date filters. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep names and details from the family account in local notes.
 
-Search American newspapers in Chronicling America [S2] in two windows. Start on December 22, 1894 for the court-martial conviction and on January 5, 1895 for the public degradation, when Dreyfus was stripped of his rank. File December coverage announcing degradation as part of the sentence with the conviction reports [S1].
+Search American newspapers in Chronicling America [S2] in two windows. Start on December 22, 1894 for the court-martial conviction and on January 5, 1895 for the public degradation, when Dreyfus was stripped of his rank. Use the Library of Congress guide for newspaper discovery. For the event dates, use the museum chronology: the guide’s timeline instead gives October 15 for the conviction. File December coverage announcing degradation as part of the sentence with the conviction reports [S1].
 
 For the conviction, start with image 7 of *The Sun* (New York), December 23, 1894 [S5]. A search-result excerpt for the Library of Congress’s selected-articles guide gives “Captain Dreyfus Guilty,” page 7, column 4 as the locator [S3†]. Check the headline and column on image 7 before citing the article.
 
