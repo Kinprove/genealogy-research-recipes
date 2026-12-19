@@ -791,6 +791,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/british-unclaimed-estate-notice-research.md` — Use the appropriate unclaimed estate list to identify a deceased person, then test the will and family evidence before evaluating a possible claim.
 - `recipes/royal-navy-rating-service-and-ship-logs.md` — Read Royal Navy ratings’ registers for appointments, engagements and discharge, then follow a verified vessel into its dated log.
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
+- `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
 
 ## Recipes: Nordic countries
 
