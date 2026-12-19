@@ -18537,6 +18537,6 @@
   "recipe": "famgen-cross-portal-person-search.md",
   "kind": "third-party-tool",
   "action": "Enter the deceased person's name once in",
-  "checkpoint": "The selected portal receives supported search fields in its URL"
+  "checkpoint": "Keep the query in your local research log if either is unclear"
  }
 ]

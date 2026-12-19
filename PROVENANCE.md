@@ -1867,11 +1867,11 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `evidence-proof-judgment#C-35c236f8c525` | portal-availability | 2026-11-14 | 2027-02-12 | N194, N195, N196 |
 | `facebook-memorial-profile-evidence#C-facebook-memorial-profile-evidence-01` | platform-ui | 2026-12-11 | 2027-06-09 | S1, S2 |
 | `facebook-memorial-profile-evidence#C-facebook-memorial-profile-evidence-02` | platform-ui | 2026-12-11 | 2027-06-09 | S1, S2, S3 |
-| `famgen-cross-portal-person-search#C-01` | platform-ui | 2026-12-19 | 2027-06-17 | S3 |
-| `famgen-cross-portal-person-search#C-02` | platform-ui | 2026-12-19 | 2027-06-17 | S2, S3 |
-| `famgen-cross-portal-person-search#C-03` | platform-ui | 2026-12-19 | 2027-06-17 | S2, S3 |
-| `famgen-cross-portal-person-search#C-05` | platform-ui | 2026-12-19 | 2027-06-17 | S3, S6 |
-| `famgen-cross-portal-person-search#C-06` | platform-ui | 2026-12-19 | 2027-06-17 | S7, S2, S3 |
+| `famgen-cross-portal-person-search#C-01` | platform-ui | 2026-12-19 | 2027-06-17 | S2, S3 |
+| `famgen-cross-portal-person-search#C-02` | platform-ui | 2026-12-19 | 2027-06-17 | S1, S2 |
+| `famgen-cross-portal-person-search#C-03` | platform-ui | 2026-12-19 | 2027-06-17 | S1, S2 |
+| `famgen-cross-portal-person-search#C-05` | platform-ui | 2026-12-19 | 2027-06-17 | S2, S3 |
+| `famgen-cross-portal-person-search#C-06` | platform-ui | 2026-12-19 | 2027-06-17 | S4, S1, S2 |
 | `familio-locality-research#C-match-settlement` | platform-ui | 2026-12-12 | 2027-06-10 | S2, S3 |
 | `familio-locality-research#C-read-locality-finds` | platform-ui | 2026-12-12 | 2027-06-10 | S3, S4 |
 | `familio-locality-research#C-read-locality-sources` | platform-ui | 2026-12-12 | 2027-06-10 | S3, S5 |
