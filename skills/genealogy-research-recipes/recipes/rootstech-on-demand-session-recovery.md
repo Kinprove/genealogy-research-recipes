@@ -4,19 +4,26 @@ title: "Recover a RootsTech session or its handout"
 summary: "Find a relevant RootsTech session across location, language and speaker filters and check for a recording or downloadable handout."
 kind: "platform"
 scope: {"platforms": ["RootsTech"], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "ROOTSTECH-ON-DEMAND-SESSION-RECOVERY-01", "text": "Check for a playable recording and for a handout separately."}]
 handoff: ["research-documentation", "source-citation"]
 checked: "2026-11-21"
 checked_basis: "read 2026-11-21"
-capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["source guides, catalogues and the relevant record or session"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
 router: {"section": "Genealogy websites and tree software", "group": "FamilySearch", "order": 400}
 ---
 
 # Recover a RootsTech session or its handout
 
 Find a relevant RootsTech session across location, language and speaker filters and check for a recording or downloadable handout.
+
+## Contents
+
+- Search by how the session is described
+- Open the session and look for its separate materials
+- Handoffs
+- Sources
 
 ## Search by how the session is described
 
@@ -27,6 +34,12 @@ If the topic is too broad for a useful keyword query, browse **Trending Topics**
 Follow Courtney Eberhard’s suggestion to browse selected sessions when you remember a highlight but lack its title [S34 @2026-12-12]. Check **Most Popular Classes** in FamilySearch’s [2026 Highlights](https://www.familysearch.org/en/newsroom/rootstech-2026-highlights) for that year’s classes [S40 @2026-12-12]. For a keynote, browse the [Keynotes collection](https://www.familysearch.org/en/rootstech/topics/keynotes) and check the year on the session card [S39 @2026-12-12].
 
 For a locality question, browse the relevant page in [RootsTech Regional Pages](https://www.familysearch.org/en/rootstech/regions/), as FamilyTreeDNA’s 2023 guide suggests [S25 @2026-12-11] [S26 @2026-12-11]. If the area has no page, search the full library for the country or region [S26 @2026-12-11].
+
+If the library search misses a RootsTech 2024 talk, use Bob Taylor’s [list of Family History Guide pages](https://www.thefhguide.com/blog/new-links-to-rootstech-2024-videos/) to choose a country, region or Research Skills page [S50 @2026-12-19]. Look for an **RT** prefix and the year **2024**. In [England, Goal 1](https://www.thefhguide.com/project-9-england.html), find *Little Known Free Sites for English Research* under **A → Basics** [S51 @2026-12-19]. In [Form a Strategy](https://www.thefhguide.com/project-4-discover03.html), find *5 Steps for Fact-Checking Online Trees* under **C → Take advantage of previous research** [S52 @2026-12-19].
+
+For regional videos, check **Immigration/Emigration** on the [Caribbean page](https://thefhguide.com/project-9-caribbean.html) for *The Jews of The Caribbean* [S53 @2026-12-19], **Goal 5 → A** on the [Pacific Islands page](https://thefhguide.com/project-9-pacific05.html) for *Researching Oceania* [S54 @2026-12-19], or **Goal 6 → A** on the [Middle East page](https://thefhguide.com/project-9-asia-middle-east.html) for *Overcoming Challenges of Connecting With Your Middle Eastern Roots* [S55 @2026-12-19].
+
+If Taylor’s announcement lists the topic without a page link or the project page misses the title, use the [Vault](https://www.thefhguide.com/vault.html) [S50 @2026-12-19] [S56 @2026-12-19]. Use your browser’s find-on-page for **2024** and keep entries with the **RT** prefix [S56 @2026-12-19]. On [Germany, Goal 1](https://thefhguide.com/project-9-germany.html), follow **Vault** beside the goal heading [S57 @2026-12-19]. In **Germany → 102 Beginning Research**, the entry for *7 Essential Tips for Starting German Genealogy* is labeled **RT**, while the 2024 entry for *Germans in America: A Guide to Finding Your Ancestor’s Hometown* is labeled **BYU** [S56 @2026-12-19].
 
 According to the presenter, refine an ambiguous place-name search with the location filter [S1† @2026-11-21]. Use the library’s location, topic or speaker filters to distinguish the place under study from text that merely mentions it. Inspect the active language filter before treating a sparse result as the full result set and try the language relevant to the question. [S2 @2026-11-21]
 
@@ -58,6 +71,8 @@ RootsTech’s March 2023 program included both live-streamed and on-demand class
 
 Check for a playable recording and for a handout separately. Open the session page and check below the player or description for syllabi or slides. Some in-person sessions lack a recording. Use the speaker page to look for another session by the same presenter and the event’s syllabi page when there is no playable session. Record the title, speaker and available materials with the research question. [S2 @2026-11-21] [S3 @2026-11-21]
 
+For the German archives class in Miles Meyer’s RootsTech 2022 preview [S48 @2026-12-19], open the [Discovering Online German Archives handout](https://cms-b-assets.familysearch.org/c6/28/b46e6ba7e27857841b34ff788372/handout-discovering-online-german-archives-meyer-500563.pdf) directly if the session page or player is unavailable [S49 @2026-12-19]. Use **German Archive Links** on pages 2–6 to find an archive by state and **Archives Outside Germany** on page 7 for archives across present-day borders [S49 @2026-12-19]. Use the links as leads to the archives’ own catalogs.
+
 If an unrecorded in-person class has no separate slides download, open any syllabus the speaker supplied [S3 @2026-12-12] and check whether it contains the slide deck [S47 @2026-12-12].
 
 If the requested edition has no playable recording, look for an earlier edition of the same class and attribute tool guidance to the edition you use. For Nicole Dyer’s AI-powered transcription class, open the [2025 session page](https://www.familysearch.org/en/rootstech/session/ai-powered-transcription-of-handwritten-documents-tools-and-techniques) for the Transkribus coverage she describes [S29 @2026-12-11] [S30 @2026-12-11] and read the [2026 syllabus](https://cms-z-assets.familysearch.org/3e/69/1106b1c7ad61708fa9c63d714652/syllabus-for-ai-powered-transcription-of-handwritten-documents.pdf) for that edition’s updates [S31 @2026-12-11].
@@ -81,6 +96,12 @@ If the RootsTech player offers no transcript, follow Estes’s suggestion to ope
 Scan the transcript for the passage you need and select its line to jump to that point in the video [S46 @2026-12-12]. Inspect the slides on screen at that point, as Estes suggests [S43 @2026-12-12].
 
 If a question remains, look under **Join the discussion** on the session page for earlier attendee questions and replies [S11 @2026-12-11] [S13 @2026-12-11]. Treat any answer there as a lead to verify.
+
+For a RootsTech 2022 follow-up when session chat is unavailable, Meyer suggests using a route supplied with the presentation or handout [S16]. His German archives handout includes speaker contact details on page 1 [S49]. Apply the [Living people rule](../SKILL.md#living-people) to any follow-up.
+
+**Privacy gate:** <!-- privacy-gate: contact --> The user’s sender details, session title and class question would go to the speaker through the private route the user already has.
+
+Send a brief class question only through a private route the speaker already supplied to the user for class questions, after the privacy gate is cleared and the user authorizes the message. Keep the question about the class and omit names, records and research details about other people.
 
 If returning to multiple sessions, sign in and save them in a topic playlist. Keep an independent session citation with the research notes. [S2 @2026-11-21] [S3 @2026-11-21]
 

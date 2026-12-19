@@ -18634,5 +18634,11 @@
   "kind": "third-party-tool",
   "action": "search for the court as *arkivskaber* (creator)",
   "checkpoint": "A catalogue query sends the creator, series terms and any period filter to Rigsarkivet"
+ },
+ {
+  "recipe": "rootstech-on-demand-session-recovery.md",
+  "kind": "contact",
+  "action": "Send a brief class question only through a private route",
+  "checkpoint": "The user’s sender details, session title and class question would go to the speaker"
  }
 ]
