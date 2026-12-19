@@ -18,7 +18,7 @@ router: {"section": "United States", "group": "Land, courts, law and government"
 
 ## When to use
 
-Search this series for a possible noncitizen living in Minnesota in February 1918, especially when first papers or evidence of property have been hard to locate [S2], [S3]. If the person owed allegiance to Imperial Germany and had already registered under U.S. Department of Justice direction, check that federal registration route too. Minnesota’s February 5 order exempted those registrants from the state requirement [S8].
+Search this series for a possible noncitizen living in Minnesota in February 1918, especially when first papers or evidence of property have been hard to locate [S2], [S3]. If the person may have owed allegiance to Imperial Germany, search the [federal and state registration routes in parallel](usa-immigration-search-recovery.md), including when prior registration is unknown. Minnesota’s February 5 order exempted people who had already registered under U.S. Department of Justice direction. Establish that earlier registration before applying the exemption [S8].
 
 ## Find the index entry
 
