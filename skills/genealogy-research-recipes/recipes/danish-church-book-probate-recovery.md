@@ -164,6 +164,10 @@ Follow forward references too. The Boller and Møgelkær abstract no. 1829 gives
 
 Read *Afkald* in Brejl's Barritskov extracts as an inheritance release. Use *fra* for who gives the release, *for arv efter* for whose estate the inheritance came from, and *til* for who receives the release when named. Record the release date and the cited probate date separately. Use the probate date and any cited entry number to find that estate's probate. See G 365-5 nos. 12–13. [S25]
 
+When using Brejl’s Vejle clerical probate abstracts, check whether he flags missing leaves before reporting a negative search. He describes the Holmans herred protocol C 37F-3 as a fragment missing fols. 1–71, with an abstract on fol. 72. Check the surviving pages in the original series and record their coverage before ruling out a case. [S27]
+
+Read the role and the relationship separately. Brejl’s Vejle introduction says he sometimes leaves a lavværge or formynder out of the role list when he has already identified the person as family. Check the original probate’s wording before concluding that a listed relative held no such role. [S27]
+
 ### Use a Gazette notice to locate a probate
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A search of the National Gazette index sends the deceased's name to MyHeritage. Apply the third-party tool gate before sending the query and leave relatives' details out.
