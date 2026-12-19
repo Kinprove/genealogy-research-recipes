@@ -18622,5 +18622,17 @@
   "kind": "third-party-tool",
   "action": "For a cross-book topic search, use a Google URL-prefix query",
   "checkpoint": "Google receives the topic and URL prefix"
+ },
+ {
+  "recipe": "danish-court-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "look up the historical locality in DigDag",
+  "checkpoint": "A place search sends the historical locality and any date filter entered to DigDag"
+ },
+ {
+  "recipe": "danish-court-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search for the court as *arkivskaber* (creator)",
+  "checkpoint": "A catalogue query sends the creator, series terms and any period filter to Rigsarkivet"
  }
 ]
