@@ -672,6 +672,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/french-maritime-registration-and-crew.md` — Use an inscription maritime entry and a French crew roll to test where a sailor went or stayed ashore in the nineteenth or early twentieth century.
 - `recipes/france-pre-1914-military-hospital-records.md` — Choose the French civilian, military or maritime hospital inventory and distinguish admission and death registers for a historical service member.
 - `recipes/french-succession-and-absence-tables.md` — Use a French registration-office index to distinguish a recorded death from declared absence and retrieve the referenced succession declaration.
+- `recipes/geneabank-french-association-transcription-search.md` — Find which associations submitted GénéaBank transcriptions for a French commune, search the relevant contributions and carry a lead into the civil register.
 - `recipes/swiss-place-of-origin-record-recovery.md` — Distinguish Swiss communal citizenship from birthplace and residence, then choose the municipal, cantonal or parish record for the question.
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
 - `recipes/amsterdam-sephardic-notarial-deed-recovery.md` — Find notarial marriage gifts, circumcision declarations and estate follow-ups for a historical Portuguese Jewish family in Amsterdam.
@@ -770,6 +771,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-land-valuation-occupancy-series.md` — Read Griffith's Valuation, tithe books, valuation revisions and estate rentals as dated occupancy series.
 - `recipes/irish-petty-sessions-and-dog-licences.md` — Find an Irish household locality in Petty Sessions Order Books and the separate registers of dog licences.
 - `recipes/irish-probate-and-deed-recovery.md` — Recover an Irish will, administration or deed after the 1922 losses through surviving calendars, will books and the Registry of Deeds.
+- `recipes/irish-huguenot-register-recovery.md` — Find the published register for a French Protestant congregation in Ireland and match its coverage to the event you need.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
@@ -1076,6 +1078,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/carignan-salieres-military-arrival-recovery.md` — Test a Carignan–Salières service or arrival claim by matching the soldier, company and voyage before linking the man to a later Acadian household.
 - `recipes/port-royal-acadian-house-evidence.md` — Interpret a pre-Expulsion Port Royal dwelling from its period description and distinguish successive houses on one archaeological site.
 - `recipes/quebec-adoption-history-access.md` — Determine whether a Québec adoptee or a deceased adoptee’s child can request the summary of family and medical background.
+- `recipes/canadian-post-office-appointment-recovery.md` — Follow a Canadian gazetteer or post office lead to appointment and vacancy evidence, then trace related Post Office Department correspondence.
+- `recipes/lunenburg-anglican-lutheran-register-recovery.md` — Route a Lunenburg baptism, marriage or burial by congregation, event year and register copy, including Blue Rocks and LaHave leads.
 
 ### Latin America and the Caribbean
 

@@ -18490,5 +18490,29 @@
   "kind": "third-party-tool",
   "action": "look up the historical name in",
   "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
+ },
+ {
+  "recipe": "canadian-post-office-appointment-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Enter a postmaster’s name",
+  "checkpoint": "sends the postmaster’s name to Library and Archives Canada"
+ },
+ {
+  "recipe": "canadian-post-office-appointment-recovery.md",
+  "kind": "request",
+  "action": "request the identified RG3 material for consultation or reproduction",
+  "checkpoint": "sends the archival locator and any required identifying details of the postmaster to Library and Archives Canada"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
+  "action": "Submit the query in the contributor's form",
+  "checkpoint": "The entered names and event details go to the service that runs the contributor's search form"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "request",
+  "action": "Use the account's points to open a selected transcription",
+  "checkpoint": "The selected transcription request goes to the service that displays the contributor's results"
  }
 ]
