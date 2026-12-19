@@ -28,7 +28,7 @@ If a contributor offers year-by-year detail, check it for the target year before
 
 ## Search with a participating association account
 
-Use the researcher's authorized, points-bearing account from a participating association. The account gives access to other participating associations' contributions [S1 @2026-12-19], [S5 @2026-12-19].
+A points-bearing account from a participating association gives its holder access to other participating associations' contributions [S1 @2026-12-19], [S5 @2026-12-19].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The entered names and event details go to the service that runs the contributor's search form. Identify that recipient and clear the [privacy gate](../SKILL.md#privacy-gate) before any identifying query. Obtain permission for identifying details about someone who may be living.
 
@@ -37,6 +37,10 @@ Submit the query in the contributor's form using the act type, commune, year ran
 **Privacy gate:** <!-- privacy-gate: request --> The selected transcription request goes to the service that displays the contributor's results. Confirm the recipient of the request and of any account or points authorization before proceeding. Clear the [privacy gate](../SKILL.md#privacy-gate) before requesting identifying details. Use points only when the researcher has authorised the charge.
 
 Opening a selected transcription can debit the account's points [S5 @2026-12-19]. Use the account's points to open a selected transcription only after confirming the charge. Credit the association whose database supplied the hit and keep the association that issued the account separate in the search log.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The account holder's username and password go to the service handling the GénéaBank sign-in. Before sign-in, identify the service receiving the credentials and clear the [privacy gate](../SKILL.md#privacy-gate). Keep credentials and session access with the account holder.
+
+If credentials are required, have the researcher sign in directly in the verified service's form. The GénéaBank guide describes a login prompt when opening the selected results after the point cost is displayed [S5 @2026-12-19]. Continue with only the transcription details the researcher chooses to share.
 
 ## Follow a hit into the register
 

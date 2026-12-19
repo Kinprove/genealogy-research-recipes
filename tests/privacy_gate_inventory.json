@@ -18584,6 +18584,12 @@
  {
   "recipe": "geneabank-french-association-transcription-search.md",
   "kind": "third-party-tool",
+  "action": "have the researcher sign in directly in the verified service's form",
+  "checkpoint": "The account holder's username and password go to the service handling the GénéaBank sign-in"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
   "action": "Browse the archive's civil or parish register inventory by place of registration, act type and year",
   "checkpoint": "The place of registration, act type and year go to the departmental archive that runs the register inventory"
  },
