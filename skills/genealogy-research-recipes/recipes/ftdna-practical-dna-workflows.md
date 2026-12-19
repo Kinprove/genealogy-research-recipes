@@ -52,6 +52,17 @@ an interval where both overlap the focal kit.
 
 ## Before starting
 
+For a 2013 FamilyTreeDNA order labeled **Comprehensive Genome**, record Family Finder, Y-67
+and mtDNA Full Sequence as separate tests in the bundle [S293], [S294]. Require a separate
+laboratory report or assay record that explicitly identifies whole-genome sequencing before
+recording that method for the tester.
+
+Match the order to the same kit's supplied Family Finder, Y-67 and mtDNA Full Sequence results.
+If you have authorized kit access, check **Order History** for a **Completed** status on the
+row for each product [S173 @2026-12-19]. Use the test name and dates to distinguish later tests
+from the original order. Leave completion unresolved for any component without a corresponding
+result or completion record. Keep the tester's kit identifiers and reports in private notes.
+
 When choosing a new test to find relatives in FamilyTreeDNA's match database, select a dedicated
 Y-DNA test for the direct paternal line or mtFull Sequence for the direct maternal line
 [S50 @2026-11-20]. Shannon Combs-Bennett also recommended FamilyTreeDNA for Y-DNA or mtDNA
