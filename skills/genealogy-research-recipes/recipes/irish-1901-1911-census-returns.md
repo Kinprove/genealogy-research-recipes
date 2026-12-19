@@ -150,7 +150,7 @@ Use section 9 for 1926: that return set covers the Irish Free State [S36 @2026-1
 
 - **Coverage and place.** The 1926 NAI returns cover the Irish Free State [S36 @2026-11-16]. For a known townland or street, use the map’s county, DED and townland/street route to browse its households [S34 @2026-11-16]. Northern Ireland is outside this return set.
 - **Age.** Record years and months as asked on Form A, retaining both when comparing a birth record [S33 @2026-11-16].
-- **Occupation and employer.** Read these fields on the image [S33 @2026-11-16], [S35 @2026-11-16]. After a keyword or filter miss, check the image before marking either field blank.
+- **Occupation and employer.** Read these fields on the image [S33 @2026-11-16], [S35 @2026-11-16]. Use the standardised occupation filters described below. Free-text search for the original occupation or employer wording is unverified. Read both fields on the image before recording them as blank.
 - **Video source.** Only a transcript excerpt was inspected for the video’s 1926 search suggestions in this section [S37 @2026-11-16].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The research subject’s name, census locality and any age or occupation filters go to the National Archives of Ireland’s 1926 census search [S46 @2026-12-19], [S47 @2026-12-19], [S69 @2026-12-19]. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
