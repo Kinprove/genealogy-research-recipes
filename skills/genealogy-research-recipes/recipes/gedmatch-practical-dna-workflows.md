@@ -6,7 +6,7 @@ kind: "platform"
 scope: {"platforms": ["gedmatch"], "tasks": ["GEDmatch One-to-Many, One-to-One, match-both, Segment Search, tag groups, Multiple Kit Analysis, Triangulation, parental phasing or Lazarus reconstruction.", "GEDmatch Superkit, overlap cutoffs, endogamy thresholds and GEDCOM or MRCA tree comparison.", "GEDmatch AutoKinship run settings, ranked tree alternatives and component reports."]}
 privacy: "genetic-third-party"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "GEDMATCH-PRACTICAL-DNA-WORKFLOWS-01", "text": "A match-list row, a pairwise segment, a shared-match list, a triangulation result and a generated kit answer different questions. Keep their tool, inputs and settings attached to every result."}, {"id": "GM-01", "text": "Authorization to analyze a kit is not permission to upload it."}, {"id": "GM-02", "text": "require that person's explicit permission for GEDmatch and the chosen option."}, {"id": "GM-03", "text": "For an upload request, make the gate explicit in the first reply: ask whether the file is the user's own test or someone else's, distinguish permission to access or analyze it from permission to transfer it, and ask about permission for GEDmatch and the chosen visibility and law-enforcement matching options."}, {"id": "GM-04", "text": "Before collecting a match list page by page, running a series of comparisons or scripting reads, briefly mention that GEDmatch prohibits scraping, including by hand. Agree on the scope and number of runs with the user and let them decide how to proceed. If the site refuses or throttles a request, for example with HTTP 429 or 403, stop and tell the user. Do not retry on your own."}]
+guardrails: [{"id": "GEDMATCH-PRACTICAL-DNA-WORKFLOWS-01", "text": "A match-list row, a pairwise segment, a shared-match list, a triangulation result and a generated kit answer different questions. Keep their tool, inputs and settings attached to every result."}, {"id": "GM-01", "text": "Authorization to analyze a kit is not permission to upload it."}, {"id": "GM-02", "text": "require that person's explicit permission for GEDmatch and the chosen option."}, {"id": "GM-03", "text": "For an upload request, make the gate explicit in the first reply: ask whether the file is the user's own test or someone else's, distinguish permission to access or analyze it from permission to transfer it, and ask about permission for GEDmatch and the chosen visibility and law-enforcement matching options."}, {"id": "GM-04", "text": "Do not collect match lists page by page, script reads or automate a series of comparisons. The account holder runs permitted comparisons manually with GEDmatch's built-in tools. For assisted analysis, use permitted independent records or files already held that the source terms and privacy permissions allow the user to share for that use. If the site refuses or throttles a request, for example with HTTP 429 or 403, stop and tell the user. Do not retry on your own."}]
 handoff: ["ai-for-dna-research", "dna-comparison-controls", "evidence-proof-judgment", "unknown-parentage-wato", "xdna-phasing-judgment"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
@@ -67,19 +67,18 @@ Analysis among its paid tools [H1 @2026-11-12], and GEDmatch's triangulation tut
 Triangulation from the Tier 1 tools, not the free ones [H4 @2026-11-12]. Check the home-page
 marking for those three before planning workflows 4–8.
 
-**Scripted or bulk use of a signed-in session:** GEDmatch's Terms of Service forbid crawling,
-scraping or spidering any page or data of the site "through use of manual or automated means",
-copying or storing any significant portion of its Content, and processes that place an
-unreasonable load on the site. A violation is grounds for termination of the right to use or
-access the site [H22 @2026-12-10]. The terms also let GEDmatch's administrators remove any raw
-data, for any reason, with or without notice [H22 @2026-12-10]. They publish no request rate or
-limit, so do not describe any request rate, number of runs or manual routine as safe. In a
-signed-in session, open pages one at a time, as the user asks. If the current account offers its
-own download or export of a list, prefer it to copying the list page by page. Before collecting
-a match list page by page, running a series of comparisons or scripting reads, briefly mention
-that GEDmatch prohibits scraping, including by hand. Agree on the scope and number of runs with
-the user and let them decide how to proceed. If the site refuses or throttles a request, for
-example with HTTP 429 or 403, stop and tell the user. Do not retry on your own.
+**Site restrictions and permitted comparisons:** GEDmatch's Terms of Service prohibit manual or
+automated scraping, copying or storing a significant portion of its Content, and placing an
+unreasonable load on the site. A violation can lead to loss of access [H22 @2026-12-19]. The terms
+also let the administrators remove raw data with or without notice [H22 @2026-12-19]. Do not
+collect match lists page by page, script reads or automate a series of comparisons. The account
+holder runs permitted comparisons manually with GEDmatch's built-in tools. For assisted analysis,
+use permitted independent records or files already held that the source terms and privacy
+permissions allow the user to share for that use. If the site refuses or throttles a request,
+for example with HTTP 429 or 403, stop and tell the user. Do not retry on your own.
+Before a built-in download or export, check that the source terms and the
+[privacy gate](../SKILL.md#privacy-gate) allow it [H22 @2026-12-19]. Leave request-rate limits
+unresolved unless GEDmatch supplies one for the workflow.
 
 **Privacy gate before any upload:** Authorization to analyze a kit is not permission to
 upload it. An upload places that person's genome in GEDmatch, where the kit's settings decide who
