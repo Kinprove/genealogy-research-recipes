@@ -1213,7 +1213,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/arolsen-confiscated-effects-recovery.md` — Identify a Nazi persecution victim in the Arolsen personal effects collection and follow the archive’s return procedure.
 - `recipes/first-world-war-a-street-near-you.md` — Find First World War casualty leads by place and distinguish a family address from a burial or commemoration pin.
 - `recipes/vatican-wartime-civilian-inquiries.md` — Use Vatican Information Office index cards and correspondence to trace inquiries about civilians separated during the Second World War.
-- `recipes/european-witchcraft-trial-record-recovery.md` — Trace a witchcraft allegation through the responsible court, surviving examinations and final disposition in France, Lorraine, Geneva or an Imperial jurisdiction.
+- `recipes/european-witchcraft-trial-record-recovery.md` — Trace a witchcraft allegation from the responsible court through testimony and disposition in Denmark, France, Lorraine, Geneva or an Imperial jurisdiction.
 - `recipes/nazi-biomedical-victim-record-recovery.md` — Recover a victim profile or institution lead from the Leopoldina’s biomedical research database and use the relative-specific request if public details are insufficient.
 
 ### Clubs, lodges and sport
