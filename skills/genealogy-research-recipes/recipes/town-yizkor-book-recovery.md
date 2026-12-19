@@ -28,7 +28,7 @@ Start with the town in JewishGen’s Yizkor Book Project translation browser [S1
 
 Read the table of contents for institutions and activities connected with the family. For the 1980/81 Chełm volume, start with Jewish Education for school leads and Parties, Organizations and Institutions for charities and the drama circle. Carry the specific heading and page into the scan when the contents lists a chapter without English text [S3].
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Master Name Index query sends the entered name and any place terms to JewishGen. If those terms identify anyone who may be living, clear the gate before submitting them. Read the town’s chapters directly if clearance is missing.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Master Name Index query sends the entered name and any place terms to JewishGen. Clear the gate before any identifying query. Obtain permission for identifying details about someone who may be living. Read the town’s chapters directly while clearance is pending.
 
 Search the JewishGen Yizkor Book Master Name Index for the historical subject and follow a hit to the cited book. Check the index’s coverage list for the edition and material indexed. Read the relevant translated chapters directly even after an index miss, then check the corresponding original-language pages for gaps in translation [S6 @2026-12-19], [S3 @2026-12-19].
 
@@ -44,7 +44,7 @@ When a holiday account names a *bet midrash*, identify it as a house of study an
 
 ## Distinguish a memorial entry from a report of fate
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A necrology query sends the entered name and any town terms to JewishGen. If they identify someone who may be living, clear the gate before submitting them. Keep relatives’ details out of the query and read the published list directly if clearance is missing.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A necrology query sends the entered name and any town terms to JewishGen. Clear the gate before any identifying query. Obtain permission for identifying details about someone who may be living. Keep relatives’ details out of the query and read the published list directly while clearance is pending.
 
 Search the JewishGen Yizkor Book Necrology Database for a possible Holocaust victim. Use the name and town fields as needed, then follow a hit to the cited volume and memorial-list heading [S11 @2026-12-19]. Check the book and its introductory notes for whom the list was intended to cover. Leave its scope unresolved if those pages give no coverage statement. Limit an omission to the list checked [S2 @2026-12-19], [S5 @2026-12-19], [S12 @2026-12-19].
 
