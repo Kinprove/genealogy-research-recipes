@@ -26,7 +26,7 @@ According to Lisa Louise Cooke, start the National Archives Catalog search with 
 
 ### Route a Fort Monroe clue
 
-For an Artillery School or Coast Artillery School staff or student lead at Fort Monroe, start with RG 177, section 177.2.2. Match the month to the school’s staff and student returns, 1906–1912. [S42]
+For an Artillery School or Coast Artillery School staff or student lead at Fort Monroe, start with RG 177, section 177.2.2. Match the month to the school’s staff and student returns, 1906–1912, or check the special orders for a course lead in 1918–1919. [S42]
 
 For Coast Artillery Board business, check RG 177, section 177.2.3. Match the event date to the proceedings (1900–1905 and 1908–1916), subject file (1905–1919) or Board correspondence (1919–1942). [S42]
 

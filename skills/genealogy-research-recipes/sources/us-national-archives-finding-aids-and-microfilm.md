@@ -82,7 +82,7 @@
 
 - **S41:** National Archives, [National Archives Catalog Guide for Genealogists and Family Historians](https://www.archives.gov/research/genealogy/catalog-guide). Catalog guide. Archived Copies locator and digital-image guidance read 2026-12-12. Two sample descriptions for transferred series did not load. The guide’s regional naturalization directory predates the transfer.
 
-- **S42:** National Archives, [Records of the Chiefs of Arms](https://www.archives.gov/research/guide-fed-records/groups/177.html). Guide to Federal Records, RG 177 sections 177.2.2 and 177.2.3, read 2026-12-19. Lists the school’s monthly staff and student returns and the Board’s separate proceedings, subject file and correspondence with their coverage dates. Individual records were outside the check.
+- **S42:** National Archives, [Records of the Chiefs of Arms](https://www.archives.gov/research/guide-fed-records/groups/177.html). Guide to Federal Records, RG 177 sections 177.2.2 and 177.2.3, read 2026-12-19. Lists the school’s monthly staff and student returns and its 1918–1919 special orders and the Board’s separate proceedings, subject file and correspondence with their coverage dates. Individual records were outside the check.
 
 - **S43:** National Archives, [U.S. Military Post Returns, 1800–1916](https://www.archives.gov/files/research/military/post-returns.pdf). Reference report RR #937, p. 1, “Information in the Returns,” read 2026-12-19. The guide identifies units, strengths and officer names among the usual contents. Individual returns were outside the check.
 
