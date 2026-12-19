@@ -11,6 +11,6 @@
 
 ## Credits
 
-- Kinprove — Original workflow and synthesis under FSL-1.1-MIT (kinprove-original).
-- Rigsarkivet, S1–S3, S5 and S7 — Public archival guidance and catalogue descriptions paraphrased with attribution. Rights remain with the rights holder (adapted).
-- Bjarne Nørgaard-Pedersen, hosted by Erik Brejl, S4, S6 and S8 — Published abstracts paraphrased with attribution. Rights remain with the rights holder (adapted).
+- Kinprove — Original workflow and synthesis under FSL-1.1-MIT (kinprove-original)
+- Rigsarkivet, S1–S3, S5 and S7 — Public archival guidance and catalogue descriptions paraphrased with attribution. Rights remain with the rights holder (adapted)
+- Bjarne Nørgaard-Pedersen, hosted by Erik Brejl, S4, S6 and S8 — Published abstracts paraphrased with attribution. Rights remain with the rights holder (adapted)
