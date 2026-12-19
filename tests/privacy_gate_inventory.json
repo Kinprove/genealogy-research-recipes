@@ -18736,5 +18736,29 @@
   "kind": "contact",
   "action": "stage a private Y-DNA test invitation to her paternal grandfather",
   "checkpoint": "Asking a tester, his family or a male-line relative to supply a sample or take a test"
+ },
+ {
+  "recipe": "portuguese-emigration-to-brazil-record-chain.md",
+  "kind": "third-party-tool",
+  "action": "Search the traveler’s name and, when known, the vessel",
+  "checkpoint": "The traveler’s name and any vessel terms go to the Biblioteca Nacional’s Hemeroteca search."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search DocJud for Rio births registered in 1929–1940.",
+  "checkpoint": "DocJud and SIAN receive the registration date and district entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search SIAN for the other Rio registration stubs.",
+  "checkpoint": "DocJud and SIAN receive the registration date and district entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "request",
+  "action": "Use the identified Rio stub reference for a copy request.",
+  "checkpoint": "A Rio stub request sends the archive your contact information and the archival reference"
  }
 ]

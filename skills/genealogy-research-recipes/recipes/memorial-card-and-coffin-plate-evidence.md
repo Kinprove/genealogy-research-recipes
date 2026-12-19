@@ -6,7 +6,7 @@ kind: "records"
 scope: {"platforms": [], "tasks": ["prayer card", "casket plate", "birth date derived from an engraved age at death", "plate engraved only with an endearment"]}
 privacy: "living-person"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-01", "text": "The object points to those records; it does not replace them."}, {"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-02", "text": "Its birth details were supplied then, by someone other than the person born, and are not a birth record."}, {"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-03", "text": "A coffin plate kept by the family is not burial evidence."}, {"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-04", "text": "Treat them as living and keep their names in the private research log."}]
+guardrails: [{"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-01", "text": "The object points to those records; it does not replace them."}, {"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-02", "text": "Preserve the wording and check a record made for the birth or baptism."}, {"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-03", "text": "A coffin plate kept by the family is not burial evidence."}, {"id": "MEMORIAL-CARD-AND-COFFIN-PLATE-EVIDENCE-04", "text": "Treat them as living and keep their names in the private research log."}]
 handoff: ["burial-evidence-packet", "family-papers-and-bible-register-dating", "family-collection-intake-and-capture", "evidence-proof-judgment"]
 checked: "2026-11-16"
 checked_basis: "read 2026-11-16"
@@ -29,7 +29,7 @@ Neighbouring steps belong to sibling recipes. Capture both faces and the item's 
 
 ## What goes wrong
 
-- Entering a birth date or birthplace from a card or plate, or a birth date computed from its age, as if it came from a birth record. A card or plate was made at a death. Its birth details were supplied then, by someone other than the person born, and are not a birth record.
+- Entering a birth date or birthplace from a card or plate, or a birth date computed from its stated age, as if it came from a birth record. Preserve the wording and check a record made for the birth or baptism.
 - Reading a coffin plate as evidence of where, or whether, the person was buried. A coffin plate kept by the family is not burial evidence.
 - Reading a missing spouse or child on a card as evidence that none existed. Gorr finds family names on cards only occasionally. [S1]
 - Assigning a plate that names nobody to a particular child or parent from family tradition alone.
@@ -51,7 +51,11 @@ Transcribe both faces in the language on the card. Give each statement its own f
 
 **Burial place and church.** A cemetery or church named on the card leads to its burial or interment register [S1]. The card is not that entry: find the entry before treating the burial as established.
 
-**Weight of each statement.** Log the death date and place as information supplied at or soon after the death. Log any birth date, birthplace or age as information supplied at the death about an earlier event, and look for a birth or baptism record before relying on it. A relative named with a relationship ("wife of …") is a lead to that relationship, to be tested in records made for it.
+**Weight of each statement.** Record who supplied the information and when, if the item establishes either. Check birth details against a birth or baptism record and test a reported relationship in records made for it.
+
+**Separate a memorial’s date from its subject’s dates.** In Brejl’s private-archive inventory, Laurs Lassen, entry 1214 item 1, the description gives Las Lauridsen’s death as 17 March 1861 and says Schiermer signed at Houlbjerg on 19 December 1863. Give the reported death and signature separate fields. Record Schiermer’s role as signatory and check the item for explicit authorship, composition date or publication details [S50].
+
+**Distinguish a funeral from a later commemoration.** In the same inventory, Lautrup entry 1249 item 3 describes a funeral address for Anne Marie Lehmeyer in Gentofte church on 8 February 1836. Item 4 describes a sermon in her memory in Hvilsager church on the first Sunday in Lent 1836. Preserve each occasion and venue with its own item number. Start with the Gentofte burial register and check what the burial entry says about the interment [S50].
 
 **Funeral program music.** Copy song and hymn titles as listed for the service [S35]. Record who chose the music if the program says. Family or friends can choose the music, and the service can shape the selections [S36]. Keep any inference about the deceased’s beliefs or musical tastes provisional until a firsthand recollection or other independent evidence supports it.
 
@@ -119,10 +123,23 @@ Look up the deceased in the *Bidprentjes* collection listed in the [CBG collecti
 
 **Copied coffin inscriptions.** When a parish note reproduces a coffin inscription, as reported in the supplied Předcůvky excerpt [S37†], cite the note as the copy you read. Attribute the stated death date and kinship to the inscription, and take the discovery date and place from the surrounding account. Keep conflicting readings with their locators and compare them with the engraving or a facsimile. For the coffins uncovered at Turnov in 1825 [S38] [S39], Šimák’s transcription of one plate gives 30 August 1612 for the death and points to a facsimile in figure 285 [S38].
 
+**Map the reported findspot for each object.** Knud Lang’s Hunderup return describes a vault exposed below a chancel monument when the floor gave way in 1749. He records two gilt brass plates with wording matching the monument and places the Lange and Skeel burial in the vault. He also records a separate grave slab dating a Mulvad couple’s burial to 1630 and attributes matching lead numerals to their decayed coffin. Record the monument, plates, slab and numerals separately. Check the original return and any surviving objects before accepting those associations [S51].
+
+**Log initials, expansions and relationship inferences in separate fields.** In the Husby return, one small coffin bears `S. C. P. S.`. The return expands the initials as Christen Pedersen and proposes that he was Peder Møborg’s son. Keep the two uninscribed small coffins in the inventory. Check the original return or fitting for the initials and look for a record that independently states the proposed relationship [S52].
+
+**Distinguish counts and event labels in a copied inscription.** The Velling return copies Anne Kirstine Fridsch’s inscription as eleven children in all and seven then surviving, three sons and four daughters. It gives 6 February 1756 for her laying to rest and 23 April 1756 for her birth. Keep both readings as copied. Check the burial register for the laying-to-rest lead and the original return or inscription for the conflicting birth date [S53].
+
+**Follow an enclosure mentioned in a probate abstract.** Brejl’s Copenhagen entry 944 for Frederikke Sofie Heinrich Trampe points to the 1st-class estate of 9 April 1807, case 43, p. 89, with `R167`, `B105` and `D29`. Keep 4 April as the edition’s inscription reading, 8 April as its separate death statement, and 15 April as its lead to the Helliggejst burial entry. The edition’s linked coffin drawing supplies no legible wording. Use the abstract for the transcription and verify the dates against the filed enclosure and the burial record [S54] [S55].
+
+Identify the probate authority first. For ordinary Copenhagen estates from 1798 to 1850, use the period, protocol and page in **Forseglingsprotokol** to confirm the case number. Use the period, protocol and case number in **Skiftedokumenter: Offentlige boer** to find any enclosure. Retain Brejl’s `D29` as a document-image locator for the Trampe case [S54 @2026-12-19] [S56 @2026-12-19].
+
+**Treat bracketed plate dates as editorial leads.** Brejl’s Hofret estate letter 115 gives Anne Cecilie Lugge’s reported death on 26 March 1771 and a separate bracketed København Nikolaj plate reference dated 2 April 1771. The 1765 concept entry 300 similarly brackets her late husband Sejer Mahling’s reported death on 26 June 1754 and a plate reference dated 3 July 1754. Retain the person, church and object type for each lookup. Read the underlying plate, copy or inventory entry to establish what its date denotes [S57] [S58].
+
 ## Return packet
 
 - One transcription per object: both faces and any inner panels, each statement in its own field as printed, and the object's reference and place in the collection.
 - Advertised funeral and burial arrangements marked as planned.
 - A lead list: undertaker (name, address and date as printed), church and cemetery, each with the object as its locator, routed to burial evidence packet.
 - Derived values marked as derived, with the arithmetic.
+- For linked historical objects, record the findspot, source for the association and any separate record that corroborates it.
 - Open items: cards or plates that name nobody, plates of unknown provenance, and birth details without a birth or baptism record.
