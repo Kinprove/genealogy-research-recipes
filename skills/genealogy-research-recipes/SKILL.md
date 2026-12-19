@@ -581,6 +581,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/beider-given-name-variants.md` — Expand searches with recorded Ashkenazi given-name forms from Beider's male and female indexes.
 - `recipes/hebrewbooks-search-recovery.md` — Recover HebrewBooks names or passages missed by OCR, catalogue spelling or a query that never reached search.
 - `recipes/holocaust-register-and-survivor-list-recovery.md` — Separate ghetto residence, imprisonment, death and postwar survivor registration while retrieving the underlying Holocaust-era record.
+- `recipes/town-yizkor-book-recovery.md` — Find an Eastern or Central European Jewish town’s memorial book, check translation coverage, and distinguish chapter mentions, necrology entries and attributed reports of wartime fates.
 - `recipes/holocaust-testimony-source-interpretation.md` — Interpret a Yad Vashem result through its testimony, wartime list or survivor source and statement dates.
 - `recipes/israel-immigration-list-research.md` — Search MyHeritage's Israel immigration lists and decide whether an arrival entry for Mandatory Palestine or Israel records an immigrant, a returning resident or a tourist.
 - `recipes/lithuanian-jewish-household-registers.md` — Use LitvakSIG and MyHeritage household registers to trace dated residence and distinguish missing records from unindexed coverage.
@@ -672,6 +673,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/french-belgian-civil-act-extraction.md` — Extract French or Belgian civil acts field by field, follow marginal notes and copies, and use Paris reconstructions for lost originals.
 - `recipes/french-maritime-registration-and-crew.md` — Use an inscription maritime entry and a French crew roll to test where a sailor went or stayed ashore in the nineteenth or early twentieth century.
 - `recipes/france-pre-1914-military-hospital-records.md` — Choose the French civilian, military or maritime hospital inventory and distinguish admission and death registers for a historical service member.
+- `recipes/dreyfus-affair-press-and-literary-accounts.md` — Find American press coverage of Dreyfus’s first conviction and public degradation, and trace Yiddish literary portrayals of reactions to the affair.
 - `recipes/french-succession-and-absence-tables.md` — Use a French registration-office index to distinguish a recorded death from declared absence and retrieve the referenced succession declaration.
 - `recipes/swiss-place-of-origin-record-recovery.md` — Distinguish Swiss communal citizenship from birthplace and residence, then choose the municipal, cantonal or parish record for the question.
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
@@ -818,6 +820,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/swedish-military-record-routing.md` — Route a Swedish soldier, sailor, officer or conscript to the military series that survive for his type and period.
 - `recipes/swedish-noble-pedigree-record-recovery.md` — Trace a Swedish noble branch from the Minerva pedigree to letters of arms, family submissions and cited evidence.
 - `recipes/swedish-building-protection-records.md` — Trace a Swedish building’s heritage label to the designation, protection area or detailed plan provision that actually applies.
+- `recipes/swedish-house-loan-insurance-and-valuation-records.md` — Recover Swedish house plans, costs and descriptions from smallholding loan files, assessment rolls and fire insurance records.
 - `recipes/swedish-realm-pulpit-notice-recovery.md` — Trace a Swedish or Finnish pulpit notice from the printed mandate or chapter circular to evidence of reading in a named parish.
 - `recipes/aland-sea-post-route-evidence.md` — Use the Swedish–Finnish postal service periods and route guides to test whether an eighteenth-century traveler could take a reported crossing.
 - `recipes/baltic-passenger-and-passport-recovery.md` — Use G-gruppen’s Baltic traveller database and source table to distinguish an actual passage from the issuance of a passport.
