@@ -115,10 +115,11 @@ below calls for one question first, ask only that question.
    the requested action. Skip the notice for general guidance and work from permitted independent
    sources. Keep all existing privacy checks. For MyHeritage,
    [its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions) (checked 2026-12-19)
-   prohibit external AI access to or interaction with the site or account and use of site content
-   in AI tools. Give the user the permitted steps to carry out manually in MyHeritage. For
-   AI-assisted work, use permitted independent records and notes free of MyHeritage content,
-   including when the user offers account access or a copy of the site's results.
+   prohibit external AI tools from accessing or interacting with the site or account or using
+   site content. Give the researcher permitted steps to carry out manually in MyHeritage,
+   including built-in features such as **View insights** in Scribe AI and **AI Biography**. For
+   external AI processing, use permitted independent records and notes free of MyHeritage
+   content, including when the user offers account access or a copy of the site's results.
    For GEDmatch, use [GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting) to keep
    permitted comparisons manual and stop prohibited collection.
    For Geni, give the user the steps to carry out themselves and use independent records and

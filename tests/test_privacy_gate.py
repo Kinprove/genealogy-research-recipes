@@ -192,9 +192,10 @@ class PrivacyGateSectionTests(unittest.TestCase):
             "Skip the notice for general guidance and work from permitted independent sources",
             "Keep all existing privacy checks",
             "[its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions)",
-            "prohibit external AI access to or interaction with the site or account and use of site content in AI tools",
-            "Give the user the permitted steps to carry out manually in MyHeritage.",
-            "use permitted independent records and notes free of MyHeritage content, "
+            "prohibit external AI tools from accessing or interacting with the site or account or using site content.",
+            "Give the researcher permitted steps to carry out manually in MyHeritage, "
+            "including built-in features such as **View insights** in Scribe AI and **AI Biography**.",
+            "For external AI processing, use permitted independent records and notes free of MyHeritage content, "
             "including when the user offers account access or a copy of the site's results.",
             "keep permitted comparisons manual and stop prohibited collection",
         ):
