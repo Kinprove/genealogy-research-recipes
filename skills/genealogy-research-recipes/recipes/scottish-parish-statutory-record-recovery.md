@@ -77,6 +77,16 @@ For a person born before 1855 whose parents are unknown, search for a Scottish d
 
 **View recent register images in person.** If the online result has no image because the entry is too recent, view the full entry at the Scotland’s People Centre in Edinburgh or a local family history centre in Glasgow, Inverness, Hawick, Alloa or Kilmarnock [S53 @2026-12-12], [S55 @2026-12-12], [S57 @2026-12-12]. Edinburgh requires advance online booking and charges £15 for a day seat [S58 @2026-12-12]. For a remote copy, use the certificate route above. Postage options appear at checkout [S31 @2026-12-12].
 
+**Narrow the birth search with the age at marriage.** Subtract the stated age from the marriage
+year and include the preceding year because the birthday may still have been ahead. Expand the
+range when the reported age is uncertain. Try any middle name shown on the marriage entry, then
+repeat without it if needed [S61], [S62].
+
+When two census households fit the parents’ names, use the birth entry’s address and any recorded
+occupation for the father to test both. Compare the house number where available and allow for a
+move or an occupation change between the birth and census. Keep the candidate open if only the
+parents’ names agree [S44].
+
 ## Classify each OPR entry from the image
 
 - **Leave an OPR index entry unclassified until you read the original.** The index does not show whether an entry is a proclamation of banns or a marriage. [S8]

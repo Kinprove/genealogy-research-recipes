@@ -100,8 +100,11 @@ The Covenanter and Cromwellian-era gaps and "clandestine" marriage entries are n
 
 - **S61:** National Records of Scotland, [Statutory Registers of Births, Deaths and Marriages: Statutory Register of Marriages](https://www.nrscotland.gov.uk/learning-and-events/research-guides/statutory-registers-of-births-deaths-and-marriages/?section=statutory-register-of-marriages). Official register guide. Marriage register fields and research examples read 2026-12-12. The guide recommends comparing both parents’ names, including the mother’s maiden surname, to identify the corresponding birth entry.
 
+- **S62:** [Scotland’s People, Forenames](https://www.scotlandspeople.gov.uk/help-and-support/guides/forenames). Reviewed 2026-12-19, help-page, access read. Read the middle-name guidance and its advice to repeat name searches without the middle name on 2026-12-19.
+
 ## Credits
 
+- Scotland’s People forename guidance (S62) — Rights reserved by the holder, paraphrased with attribution (adapted)
 - Ancestry (S23) — Third-party content, with an attributed paraphrase of the supplied transcript excerpts (adapted)
 - Kaisa Kyläkoski (S59) — Third-party content, with an attributed paraphrase of the conference recap excerpt (adapted)
 - Özgür Akgün and colleagues (S60) — Third-party research article, with an attributed paraphrase (adapted)
