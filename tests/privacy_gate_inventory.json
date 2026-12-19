@@ -18540,6 +18540,18 @@
   "checkpoint": "clear the gate for the fields sent to NYC Historical Vital Records or to the outside index you use"
  },
  {
+  "recipe": "famgen-cross-portal-person-search.md",
+  "kind": "third-party-tool",
+  "action": "Enter the deceased person's name once in",
+  "checkpoint": "Keep the query in your local research log if either is unclear"
+ },
+ {
+  "recipe": "famgen-cross-portal-person-search.md",
+  "kind": "third-party-tool",
+  "action": "Re-enter any event place or year still needed",
+  "checkpoint": "Check the fields and recipient for each renewed portal query"
+ },
+ {
   "recipe": "trove-historical-newspaper-text-correction.md",
   "kind": "publish",
   "action": "Publish the correction with **Save & Exit**",

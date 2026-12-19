@@ -411,6 +411,10 @@ If the historical title chain points to inheritance, look for a registered will 
 
 If a register or protocol marks an entry *udslettet*, record the cancellation against the specific registration and copy its date. Follow any separate volume and page to the cancellation entry [S142].
 
+**Follow a Danish town-court reference to a separate mortgage book.** When an entry names a *pantebog*, use the historical *byfoged* to find the appropriate *skøde- og panteprotokol*. Take the sitting date, parties and a distinctive property description or debt amount into the search [S143]. Keep an instruction to enter the instrument separate from a report that it was entered. The Århus abstract of 15 November 1683 directs entry of Kruse’s purchase letter for a house between his own property and Eske Hjortshøj’s. The Randers abstract of 26 May 1697 reports entry of the 120-rigsdaler Piper obligation. Record a separate protocol locator if you find the entry [S272] [S273].
+
+When a power of attorney is produced during a Danish *lovbud*, use the power’s date and place, principal, agent and share to find the resulting conveyance. In the Oldrup abstracts, match the Atentorp power dated 29 September 1660 across the 4 March 1661 offer at marker (2) and the 11 March conveyance at marker (9). The latter names Søren Rasmussen’s brother Hans as recipient and Søren’s late father Rasmus Sørensen as the former occupier [S274 @2026-12-19]. For those sittings, use Hads Herredsfoged’s *Tingbog*, 1657–1668, in Arkivalieronline [S275 @2026-12-19].
+
 ### Turku plot cards: follow the historical source reference
 
 For a known nineteenth-century Turku plot, look up its historical plot number in the topographic section of Dahlström's card index in the National Archives of Finland's Astia service [S151 @2026-11-22]. Follow the plot-number approach from the available excerpt [S150 @2026-11-22]. Keep the stated share, transaction and source citation for each card so a sale of part of a share does not become a sale of the whole plot.
