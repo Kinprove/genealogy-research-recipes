@@ -14,6 +14,16 @@
 - **S11:** [Barbara Revuelta-Eugercios et al., Link-Lives Release 2 Guide](https://digidata.rigsarkivet.dk/aflevering/14001/link_lives%20release%202%20guide%20%282025%29.pdf#page=29), published December 2025. Read section 3.1.6 on 2026-12-12. The project guide identifies the years with a shared column, explains that entries often supply only one type of information, and uses *gaardmand* in the first row to illustrate an implied household position.
 - **S12:** [Nanna Floor Clausen and Hans Chr. Johansen, Persondatabaser som kildemateriale for historiske undersøgelser](https://tidsskrift.dk/historisktidsskrift/article/download/56555/76760/124863#page=9), *Historisk Tidsskrift* 112(1). Read pp. 254–256 on 2026-12-12. The authors confirm the shared column for 1834–1860 and describe the need to infer unstated household positions from household composition.
 
+- **S13:** [Bent Nørgaard Larsen, edited by Flemming Aagaard Winther, Niels Poulsen Kras og Anne Bertelsdatter Hørby med efterkommere til ca. 1900](https://www.brejl.dk/flkras.pdf), version 25 April 2021. Read the cited notes on 2026-12-19. Community genealogy. The edition gives these leads and reports these searches. The underlying census and church-book images were outside this reading.
+  - Pp. 46–47 and 57. Nos. 116 and 118 give the surname variant and the child in another household. The Castonier note compares two 1801 entries and leaves one role uncertain.
+  - Pp. 81, 91 and 99. The edition gives a marriage-order hypothesis, a roster without children alongside further child leads, and a tentative parentage association.
+  - Pp. 105–106. No. 252aa gives age-derived search years and two Ramme candidates. No. 253a gives locators for Mariendahl in 1840 and Borupgaard in 1845, an unspecified 1850 miss and a separate Gundersted death search.
+  - Pp. 155–157 and 160. See no. 422a for the compiler’s *uden Børn* note, p. 156 for different birthplace readings and a foster-child lead, p. 157 for Hørby 1911 opslag 100 and review endpoint 102, and p. 160 nos. 422o.3 and 422o.5 for the Flensborggade tenancy and named streets in the Helsingør search.
+- **S14:** [T. Rugholm, edited by Nils-Erik Winther and Flemming Aagaard Winther, Aarhus-Winther-Slægten](https://www.brejl.dk/flaarhuswin.pdf), second edition, version 17 December 2019. Read pp. 45 and 54 on 2026-12-19. Community genealogy. No. 154 reports separate Karlby misses in 1860, 1870 and 1880 and a Voldum church-book miss in 1869. No. 213 cites Gjerlev 1911, opslag 33, followed by a 1916 miss with coverage unspecified. These are the compilers’ citations and search notes.
+- **S15:** [Rigsarkivet, Kirkebøger – Kom godt i gang](https://www.rigsarkivet.dk/vejledning/kirkeboger-borgerlige-vielser-m-m/kirkeboeger-kom-godt-i-gang/). Read 2026-12-19. Archive guide. Used for choosing parish registers by parish, date and event type and for the distinction among birth, confirmation, marriage and death entries.
+- **S16:** [Danmarks Statistik, Folketællingen i Kongeriget Danmark den 1. Februar 1901, Første Del](https://www.dst.dk/Site/Dst/Udgivelser/GetPubFile.aspx?id=19605&sid=folket11901#page=10), 1903. Reproduced market-town main list, PDF pp. 10–11, read 2026-12-19. The form separates floor and family number from the person’s household role. The individual Copenhagen entry is a lead from S13.
+- **S17:** [Danmarks Statistik, Folketællingen i Kongeriget Danmark den 1. Februar 1911, Første Del](https://snyf.dst.dk/Site/Dst/Udgivelser/GetPubFile.aspx?id=19603&sid=folkt1#page=10), 1913. The town form headings on PDF p. 10, read 2026-12-19, distinguish birthplace from the prior residence and arrival year fields. S13 supplies the Hørby schedule lead.
+
 ## Credits
 
 - Recipe text and research workflow — original wording by Kinprove (kinprove-original)
@@ -22,3 +32,7 @@
 - Kaisa Kyläkoski, S10 — Conference observation paraphrased with attribution (adapted)
 - Barbara Revuelta-Eugercios et al., S11 — Schedule layout and row interpretation paraphrased with attribution (adapted)
 - Nanna Floor Clausen and Hans Chr. Johansen, S12 — Household-position interpretation paraphrased with attribution (adapted)
+- Bent Nørgaard Larsen and Flemming Aagaard Winther, S13 — Research notes paraphrased with attribution (adapted)
+- T. Rugholm, Nils-Erik Winther and Flemming Aagaard Winther, S14 — Search notes paraphrased with attribution (adapted)
+- Rigsarkivet, S15 — Parish register guidance paraphrased with attribution (adapted)
+- Danmarks Statistik, S16 and S17 — Census form headings paraphrased with attribution (adapted)
