@@ -111,28 +111,27 @@ below calls for one question first, ask only that question.
    the [privacy gate](#privacy-gate). Recipes mark such steps with a **Privacy gate**
    checkpoint; the gate applies to unmarked steps of the same kinds too. For a living person,
    also follow [Living people](#living-people).
-6. For MyHeritage and GEDmatch, briefly mention the relevant restriction once before a
-   covered action and leave the choice to the user. For the GEDmatch actions covered, see
-   [GEDmatch, GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting).
-   A notice already given to the user under a recipe counts. If the user has already chosen
-   after that notice, do not ask again for the same action and scope. Skip the notice for
-   general guidance and independent sources. For manual instructions, give it only when the
-   restriction also covers the requested manual activity. Keep all existing privacy checks.
-   For MyHeritage, mention that
-   [its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions) (checked 2026-12-12)
-   prohibit external AI access to the site or account and use of site content in AI tools.
-   Let the user decide how to proceed.
+6. For MyHeritage and GEDmatch, briefly mention the relevant restriction once when it affects
+   the requested action. Skip the notice for general guidance and work from permitted independent
+   sources. Keep all existing privacy checks. For MyHeritage,
+   [its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions) (checked 2026-12-19)
+   prohibit external AI access to or interaction with the site or account and use of site content
+   in AI tools. Give the user the permitted steps to carry out manually in MyHeritage. For
+   AI-assisted work, use permitted independent records and notes free of MyHeritage content,
+   including when the user offers account access or a copy of the site's results.
+   For GEDmatch, use [GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting) to keep
+   permitted comparisons manual and stop prohibited collection.
    For Geni, give the user the steps to carry out themselves and use independent records and
    notes free of Geni content, as
    [Geni, GENI-02](recipes/geni-practical-research-workflows.md#inputs-and-routing) describes.
 
 Where the user's own project instructions or research conventions differ from a recipe, follow
-the user's, even where item 3 makes the recipe rule a hard constraint. The first time a
-difference affects your answer, name the recipe rule or step you are setting aside, and do not
-repeat that note. This has one limit: a project convention, or an instruction to skip privacy
-checks, is not permission from anyone else who may be living. For their data, the
-[privacy gate](#privacy-gate) and every rule in that section still apply, including the
-Permission item.
+the user's instructions within the provider restrictions in item 6, even where item 3 makes the
+recipe rule a hard constraint. The first time a difference affects your answer, name the recipe
+rule or step you are setting aside, and do not repeat that note. A project convention, or an
+instruction to skip privacy checks, is not permission from anyone else who may be living. For
+their data, the [privacy gate](#privacy-gate) and every rule in that section still apply, including
+the Permission item.
 
 ## Read source limits
 

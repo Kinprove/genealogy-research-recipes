@@ -185,32 +185,46 @@ class PrivacyGateSectionTests(unittest.TestCase):
         self.assertTrue(notice.startswith("For MyHeritage and GEDmatch, briefly mention"), notice[:80])
         for phrase in (
             "briefly mention the relevant restriction once",
-            "leave the choice to the user",
             "For Geni, give the user the steps to carry out themselves and use independent records and "
             "notes free of Geni content",
             "recipes/geni-practical-research-workflows.md#inputs-and-routing",
             "recipes/gedmatch-practical-dna-workflows.md#before-starting",
-            "do not ask again for the same action and scope",
-            "Skip the notice for general guidance and independent sources",
-            "For manual instructions, give it only when the restriction also covers the requested manual activity",
+            "Skip the notice for general guidance and work from permitted independent sources",
             "Keep all existing privacy checks",
             "[its terms, §§2.6.1–2.6.2](https://www.myheritage.com/terms-and-conditions)",
-            "prohibit external AI access to the site or account and use of site content in AI tools",
+            "prohibit external AI access to or interaction with the site or account and use of site content in AI tools",
+            "Give the user the permitted steps to carry out manually in MyHeritage.",
+            "use permitted independent records and notes free of MyHeritage content, "
+            "including when the user offers account access or a copy of the site's results.",
+            "keep permitted comparisons manual and stop prohibited collection",
         ):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, notice)
+        self.assertNotIn("leave the choice to the user", notice)
+        self.assertNotIn("let the user decide", notice.lower())
+        self.assertIn(
+            "follow the user's instructions within the provider restrictions in item 6",
+            " ".join(how_to.split()),
+        )
 
-    def test_site_recipes_leave_the_decision_to_the_user(self):
+    def test_gedmatch_keeps_prohibited_collection_out_of_manual_workflows(self):
         text = (RECIPES / "gedmatch-practical-dna-workflows.md").read_text(encoding="utf-8")
         rule = " ".join(section(text, "## Before starting").split())
         for phrase in (
-            "briefly mention that GEDmatch prohibits scraping, including by hand",
-            "Agree on the scope and number of runs with the user and let them decide how to proceed",
+            "GEDmatch's Terms of Service prohibit manual or automated scraping",
+            "Do not collect match lists page by page, script reads or automate a series of comparisons.",
+            "The account holder runs permitted comparisons manually with GEDmatch's built-in tools.",
+            "use permitted independent records or files already held that the source terms and privacy "
+            "permissions allow the user to share for that use",
             "stop and tell the user. Do not retry on your own",
+            "Before a built-in download or export, check that the source terms and the "
+            "[privacy gate](../SKILL.md#privacy-gate) allow it",
         ):
             self.assertIn(phrase, rule)
-        self.assertNotIn("only if the user still asks", rule)
-        self.assertNotIn("and that a violation can cost them access", rule)
+        self.assertNotIn("open pages one at a time, as the user asks", rule)
+        self.assertNotIn("let them decide how to proceed", rule)
+
+    def test_myheritage_route_retains_manual_search(self):
         irish = (RECIPES / "irish-emigrant-origin-locality.md").read_text(encoding="utf-8")
         self.assertIn("Offer a manual search of MyHeritage's 1766 index", irish)
 
@@ -256,7 +270,7 @@ class PrivacyGateSectionTests(unittest.TestCase):
     def test_project_conventions_do_not_waive_the_gate_for_other_people(self):
         how_to = " ".join(section(SKILL.read_text(encoding="utf-8"), "## How to use").split())
         limit = (
-            "This has one limit: a project convention, or an instruction to skip privacy checks, is not "
+            "A project convention, or an instruction to skip privacy checks, is not "
             "permission from anyone else who may be living. For their data, the [privacy gate](#privacy-gate) "
             "and every rule in that section still apply, including the Permission item."
         )
