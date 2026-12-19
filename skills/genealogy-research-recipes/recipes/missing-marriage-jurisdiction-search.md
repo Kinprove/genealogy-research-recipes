@@ -126,6 +126,8 @@ After a Michigan miss for a 1936 marriage with a lead to Howe, Indiana, add LaGr
 
 For a Howe lead in 1936, compare the bride’s stated residence with the issuing county on any licence you find. Indiana’s statute directed couples who needed a licence to the circuit court clerk in the bride’s county of residence [S115]. Leave the reason for the crossing open until a source gives it.
 
+For an early Arizona statehood marriage, use Geoffrey May’s 1929 digest to locate 1913 Civil Code paragraphs 3833–3834 for licensing, paragraph 3836 for the officiant’s return, and 1922 Session Laws chapter 34 for the amendment to paragraph 3834. Check the original provisions and effective dates against the record date [S126].
+
 ## Add counties from the family timeline
 
 After a miss in the later home county, use dated personal property tax lists to trace each partner’s earlier residence. Keep same-name entries provisional until you can link them to the partner. When a tax-list lead like the one from the available excerpt places either partner in an earlier county during the marriage window, add that county to the ranked list [S44]. Search that county’s marriage register, bonds and returns for the overlapping years.
@@ -161,6 +163,12 @@ For a pre-1889 marriage lead in Izard County, allow for courthouse record loss, 
 If a marriage is missing from the alphabetical section of a register, check the last pages for a separate block of ministers’ returns before logging a no-hit, following the suggestion from the available excerpt [S53]. Search any separate return section for the full date window and distinguish it from the alphabetical section in the search log [S56].
 
 When a licence or bond survives without a return, identify whether it is a register copy or a loose paper [S61]. For a register copy, determine whether the jurisdiction recorded ceremony details in that volume or in a separate return series at the time. For a loose paper, check for a return attached to the document, elsewhere in the packet or filed with the officiant’s returns. Allow for a separated or lost return when weighing the absence [S61], [S62].
+
+**Read the heading on an Arizona marriage hit.** James Tanner reported that an Apache County hit around 1920 opened to an affidavit for a marriage licence [S122]. Keep the sworn application, licence issue and ceremony as separate events. Record the age and residence on the affidavit with the date of the oath when shown [S123] [S124]. Look for an endorsement on the licence or a separate image of the return. Use the officiant’s attestation for the ceremony date and place, and record the clerk’s filing or recording date separately when shown [S123] [S125].
+
+For an Arizona marriage certificate, identify the Superior Court clerk in the county where the certificate was filed [S123 @2026-12-19]. If the licence was issued in a different county from the ceremony, use the issuing clerk as a lead to the filed return [S124 @2026-12-19] [S125 @2026-12-19]. Keep any certificate request as a local draft until the recipient and fields are confirmed and the [record request gate](../SKILL.md#record-requests) is clear.
+
+For historical Apache County marriage records in the Arizona State Archives, use record group 100, Superior Court subgroup 08, Civil series 02. The guide lists approximate endpoints of 1879 and 1964. Check coverage for the year and document type because holdings can have gaps within that range [S123 @2026-12-19].
 
 For a missing Fairfax County, Virginia, marriage, use Marty Hiatt and Craig Roberts Scott’s *Implied Marriages of Fairfax County, Virginia* (1994) as a finding aid, following the lead from the available excerpt [S49], [S69], [S70]. Follow the entry’s reference to the underlying deed, will or other record and cite that record for what it says about the relationship.
 
