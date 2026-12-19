@@ -1206,8 +1206,34 @@ S77 is a community magazine article. S78–S81 are the wiki operator's blog post
 
 - **S620:** Alex Calzareth, [Published family research, Weingarten archival citations](https://www.calzareth.com/tree/p76.htm). Weingarten source notes read 2026-12-12. Cites the *Verzeichniß der dahier befindlichen Juden-Familien* at Gemeindearchiv Weingarten, A 483, as circa 1809, and separately cites GLAK 390 Nr. 2193 as a duplicate. The municipal list and its exact date and relationship to the register example in the talk were outside the check.
 
+- **S621:** Lithuanian Genealogy, [Free Resources](https://lithuaniangenealogy.com/free-resources/). Lutheran records section read 2026-12-18. Points to German collections for Lithuanian Lutheran parishes formerly in East Prussia. The Ancestry and FamilySearch leads were outside the check.
+
+- **S622:** Archion, [Kreis Memel (Provinz Ostpreußen)](https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-memel-provinz-ostpreussen). District catalogue read 2026-12-18. Lists the historical district under Evangelisches Zentralarchiv in Berlin, with separate St. Johannis parish-office listings and a Reformed congregation.
+
+- **S623:** Archion, [Memel, St. Johannis - 1. Pfarrstelle](https://www.archion.de/en/alle-archive/berlin-/-brandenburg/evangelisches-zentralarchiv-in-berlin/kreis-memel-provinz-ostpreussen/memel-st-johannis-1-pfarrstelle). Parish catalogue read 2026-12-18. Lists the name index and baptism book for 1830–1841 separately. The check covered the catalogue listings. Individual entries and images were outside the check.
+
+- **S624:** Lutz Rittmeier, [FAMGEN - FAMILIENFORSCHUNG MIT DIGITALEN WERKZEUGEN](https://www.youtube.com/watch?v=3OJTHmSz8ag). Supplied transcript passage on the map reviewed 2026-12-18. The presenter follows a Rendsburg Christkirche map marker to Archion. The session, map pins and claimed need for an already open Archion account were outside the check.
+
+- **S625:** FamGEN, [Historische Schriften](https://famgen.eu/data_ge.html). Public interface read 2026-12-18. Shows the *Ortsname* field, the *Ortsregister anlegen* control and *Archion-Karte* under *Ortschaften in der Nähe*. Interactive controls were outside the check.
+
+- **S626:** Archion, [Kirchenkreis Rendsburg-Eckernförde](https://www.archion.de/de/alle-archive/schleswig-holstein/landeskirchliches-archiv-der-evangelisch-lutherischen-kirche-in-norddeutschland/kirchenkreis-rendsburg-eckernfoerde). District catalogue read 2026-12-18. Lists the Christkirche parish separately from the infantry and garrison books. Register images were outside the check.
+
+- **S627:** Rigsarkivet, [Sønderjyske kirkebøger og personregistrering](https://www.rigsarkivet.dk/vejledning/kirkeboger-borgerlige-vielser-m-m/soenderjyske-kirkeboeger-og-personregistrering-kom-godt-i-gang/). Regional guide read 2026-12-18. Explains parish and year lookups for the North Schleswig church books and distinguishes continued church registration during Prussian rule from the separate civil registers.
+
+- **S628:** Rigsarkivet, [Sydslesvigske kirkebøger](https://www.rigsarkivet.dk/wp-content/uploads/2022/02/Sydslesvigske-kirkeboeger.pdf). South Schleswig access guide read 2026-12-18. Gives the church district archive and Archion routes, lists areas with Danish microfiche and explains the entry date cutoff and reading-room eligibility.
+
+- **S629:** Landeskirchliches Archiv der Evangelisch-Lutherischen Kirche in Norddeutschland, [Kirchenbuchübersicht Band 1: Kirchenkreis Schleswig-Flensburg](https://archiv-nordkirche.de/files/landeskirchliches_archiv/Kirchenbuchuebersichten/Kirchenbuch%C3%BCbersichten/Kirchenbuchuebersicht_1_Schleswig-Flensburg.pdf#page=145). Nordhackstedt inventory read 2026-12-18. Identifies a Danish entry from 1860 and a Danish and German title page in marriage book 5.2. The check covered the inventory.
+
+- **S630:** Katherine Schober / RootsTech, [7 Essential Tips for Starting German Genealogy](https://www.youtube.com/watch?v=ttOyvU9e6bY). Supplied transcript passage on associates reviewed 2026-12-18. The presenter suggests looking for the ancestor in entries about the family’s witnesses and godparents. The session video was outside the check.
+
+- **S631:** Thomas Hutzelman, comment dated 31 January 2021 on Heike Leiacker’s [Sources for genealogy: Church books](https://www.beyond-history.com/english-beyond-history-blog/article/2021/01/24/sources-for-genealogy-church-books/). Comment on parents missing from marriages read 2026-12-18. It suggests looking for the person as a sponsor in an earlier baptism where a parent may be named. The underlying records were outside the check.
+
 ## Credits
 
+- Lithuanian Genealogy and Archion (S621–S623, S626) — Regional leads and public catalogue descriptions paraphrased with attribution (adapted)
+- Lutz Rittmeier and FamGEN (S624–S625) — Transcript passage and public interface paraphrased with attribution (adapted)
+- Rigsarkivet and Landeskirchliches Archiv der Evangelisch-Lutherischen Kirche in Norddeutschland (S627–S629) — Guides and inventory paraphrased with attribution (adapted)
+- Katherine Schober / RootsTech and Thomas Hutzelman (S630–S631) — Transcript passage and research comment paraphrased with attribution (adapted)
 - CompGen News-Redaktion, FamilySearch and Diözesanarchiv Rottenburg / Matricula Online (S600–S602) — Community reporting and collection descriptions paraphrased with attribution (adapted)
 - Judy G. Russell / The Legal Genealogist and Archion / Landeskirchenarchiv der Evangelischen Kirche in Mitteldeutschland (S603–S604, S615) — Community excerpts and catalogue descriptions paraphrased with attribution (adapted)
 - Alex Calzareth / Center for Jewish History, Jacob Jacobson / De Gruyter, Staatsarchiv Hamburg, Institut für Stadtgeschichte Frankfurt am Main, Landesarchiv Berlin, Landesarchiv Baden-Württemberg, Matricula Online, the Federal Ministry of Justice and Federal Office of Justice, and Hermann Franz (S605–S614, S618) — Transcript excerpts, archival descriptions, editorial material and statutory guidance paraphrased with attribution (adapted)
