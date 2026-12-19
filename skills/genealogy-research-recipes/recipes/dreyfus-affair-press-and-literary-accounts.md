@@ -1,0 +1,35 @@
+---
+id: "dreyfus-affair-press-and-literary-accounts"
+title: "Find early press and Yiddish literary accounts of the Dreyfus Affair"
+summary: "Find American press coverage of Dreyfus’s first conviction and public degradation, and trace Yiddish literary portrayals of reactions to the affair."
+kind: "records"
+scope: {"platforms": [], "tasks": ["Alfred Dreyfus", "Dreyfus in Kasrilevke"]}
+privacy: "none"
+gates: []
+guardrails: [{"id": "DREYFUS-AFFAIR-PRESS-AND-LITERARY-ACCOUNTS-01", "text": "Date the report separately from the event it describes."}]
+handoff: []
+checked: null
+checked_basis: null
+capabilities: {"browse": ["historical finding aids, newspapers and literary texts"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1382}
+---
+
+# Find early press and Yiddish literary accounts of the Dreyfus Affair
+
+Use this recipe when a family account or contemporary source alludes to the Dreyfus Affair and you need to identify the event or find evidence of how people responded.
+
+## Search coverage around the event date
+
+Search American newspapers in Chronicling America [S2] in two windows. Start on December 22, 1894 for the court-martial conviction and on January 5, 1895 for the public degradation, when Dreyfus was stripped of his rank. File December coverage announcing degradation as part of the sentence with the conviction reports [S1].
+
+For the conviction, start with image 7 of *The Sun* (New York), December 23, 1894 [S5]. According to the Library of Congress’s selected-articles guide, the article is “Captain Dreyfus Guilty,” page 7, column 4 [S3†].
+
+Date the report separately from the event it describes. Log the event date alongside the issue date and any dispatch dateline. For the December *Sun* entry, record December 22 as the conviction date and December 23 as the issue date [S1], [S5].
+
+## Use a short story for the portrayal of reception
+
+The Yiddish Book Center dates Sholem Aleichem’s short story *Dreyfus in Kasrilevke* to 1902. Retrieve it at printed page 56 of the 1917 Yiddish edition of *Ale ṿerḳ*, volume 6 [S4], [S6].
+
+Record the reactions as Sholem Aleichem’s portrayal of the fictional town of Kasrilevke [S8]. Use the scene in which Zaydl reads the news and his neighbors interpret it to describe how the story depicts the reception of the affair [S7].
+
+For a reaction attributed to an actual town or family, require a dated period article or personal account that identifies the place or person and describes the response. Record the date and page or archival locator. For example, use the Musée du Barreau de Paris’s transcription of Lucie Dreyfus’s mid-December 1894 letter to Captain Meyer to document her appeal for a character witness. Limit the attribution to Lucie’s appeal [S1].
