@@ -589,6 +589,14 @@ The two Tanner talks give conflicting extents and family relationships for the s
 
 - **S320:** Erik Brejl, [Private personarkiver i Landsarkivet for Nørrejylland, Uddrag lbnr. 2485–2659](https://www.brejl.dk/privat2485.html). Entries 2485–2486 and 2557 read 2026-12-19. Entry 2485 describes one packet containing an 1873–1877 diary and marks it *Ikke set*. Entry 2486 gives only *Ses ikke*. Entry 2557 lists Rasmus Nielsen’s 15 April 1753 baptism certificate and 4 January 1775 apprenticeship contract as items 1 and 2. The original manuscripts and present item-level references were outside this check.
 
+- **S321:** [Erik Brejl, Private personarkiver A](https://www.brejl.dk/privatA.html). Read 2026-12-19. Entry 38 distinguishes the wrapper description, text of the 16 November 1546 testament and back endorsement. The suggested parish of the priest is bracketed. Original wording and the independent parish identification were outside this check.
+
+- **S322:** [Erik Brejl, Private personarkiver K](https://brejl.dk/privatK.html). Read 2026-12-19. Nos. 1065 and 1091 give the photocopy, transcript and original letter dates and the reported 1987 transfer of the photocopy. No. 1177 gives the Kaalund death year, two almanac ranges and a sample cover. The Royal Danish Library accession, earlier documents, complete almanac runs and hands were outside this check.
+
+- **S323:** [Erik Brejl, Private personarkiver M](https://www.brejl.dk/privatM.html). Read 2026-12-19. Entry 1416 item 1 lists bills for 1880 and marks the displayed image as a sample. The other bills and current archived container were outside this check.
+
+- **S324:** [Erik Brejl, Private personarkiver S](https://www.brejl.dk/privatS.html). Read 2026-12-19. Entry 2123 item 1 names Niels Christian Støttrup and reports that the abstractor used S 2121 for contents. The latter lists the 1816 probate and Josef Vater Støttrup’s separate 13 February 1832 release to Mads Sørensen. The individual papers were outside this check.
+
 ## Credits
 
 - Shari Rabin, the Center for Jewish History, the University of Georgia Libraries, the Southern Jewish Historical Society and the Routledge editors (S314–S318) — Rights unreviewed, with attributed paraphrases of the transcript excerpt and source descriptions (adapted)
@@ -681,3 +689,4 @@ The two Tanner talks give conflicting extents and family relationships for the s
 - Beccy Martin (S139) — Rights retained by the author, with a paraphrase of the advice (adapted)
 - U.S. National Archives at Riverside (S140) — Rights not reviewed, with a paraphrase of the guide (adapted)
 - Erik Brejl, S319–S320 — Published archive descriptions and cross-references paraphrased with attribution (adapted)
+- Erik Brejl, S321–S324 — Private-archive descriptions, dated references and editorial notes paraphrased with attribution (adapted)
