@@ -76,4 +76,4 @@ Use Inventory 1, file 3874, folios 2 verso–4, for the planned 1860 budget. Fol
 
 Return the case title, fund, inventory, file and folio, with the literal dates and roles. Mark each item as a catalogue lead, document seen, or inference from a reported decision. For case-image boundaries, use [archival image coverage verification](archival-image-coverage-verification.md). For guide recovery, use [Ukrainian archival reference books](elib-ukrainian-archive-reference-books.md).
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/nizhyn-greek-magistrate-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/nizhyn-greek-magistrate-records.md).

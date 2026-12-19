@@ -28,4 +28,4 @@ Use the deceased’s stated congregational office as the affiliation clue. Recor
 
 For a teacher’s appointment mentioned in a notice, distinguish *provis.* or *prozatímně* (provisional) from *defin.* (permanent). Record each transfer, each appointment and any reported refusal separately before using the notice to construct a service chronology [S1].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/czech-protestant-funeral-notices.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/czech-protestant-funeral-notices.md).

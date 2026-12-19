@@ -94,7 +94,7 @@ below calls for one question first, ask only that question.
    [coverage as pages × targets](recipes/archival-image-coverage-verification.md#report-coverage-as-pages--targets)
    and the reader-workload step of
    [a bulk register run](recipes/ai-for-documentary-records.md#gate-a-bulk-handwritten-register-run).
-   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
+   Consult the paired `https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/` file when the claim's support is unclear; attribute an
    independently read source explicitly rather than treating an inaccessible additional citation
    as confirmation.
 3. Apply its "never trust / never delegate" boundaries as **hard constraints on your own output** —
@@ -139,7 +139,7 @@ Permission item.
 A source marker identifies evidence, not a guarantee that the page was read or that it supports
 every sentence. Not every cited passage has a recorded review against its sources yet, and a
 marker or a date alone does not show that one was reviewed. When relying on a factual passage,
-read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
+read the entry for each cited source ID in its `https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/<recipe-id>.md` sidecar and carry the
 limitations that entry states.
 
 `[S12 @2026-11-07]` gives the claim's last check date. A dagger such as `[S16†]` marks limited or
@@ -453,6 +453,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/slovenian-genealogical-index-recovery.md` — Use the Slovenian Genealogical Index to identify a contributing tree and follow its archive clues to a Matricula register.
 - `recipes/tyrolean-noble-pedigree-and-armorial-recovery.md` — Find a Tyrolean noble branch in Mayrhofen’s pedigrees and distinguish Staffler’s copy, the original and separate armorials.
 - `recipes/vorarlberg-igal-record-routing.md` — Choose IGAL’s member collections or public journals for a Vorarlberg family clue, then verify the event in the corresponding historical register.
+- `recipes/salzburg-historical-archive-routing.md` — Choose the Salzburg archive series for an emigrant, historic resident, landholder or conscript and prepare a focused lookup request.
 
 ### Poland
 
@@ -792,6 +793,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/royal-navy-rating-service-and-ship-logs.md` — Read Royal Navy ratings’ registers for appointments, engagements and discharge, then follow a verified vessel into its dated log.
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
 - `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
+- `recipes/british-jewry-book-of-honour-recovery.md` — Find a British or Commonwealth service member in the British Jewry Book of Honour and read the named entry, plates and roll context.
 
 ## Recipes: Nordic countries
 
@@ -996,6 +998,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/trumbull-history-painting-figure-evidence.md` — Use the specific version and its figure key to identify whom a Trumbull painting depicts and determine where the likeness came from.
 - `recipes/us-continental-congress-delegate-records.md` — Identify a delegate’s constituency and trace official proceedings, printed documents and the delegate’s own account of congressional work.
 - `recipes/virginia-douglas-register-recovery.md` — Find a Douglas Register entry in the 1928 edition and use its recording history to interpret early dates and missing entries.
+- `recipes/penns-colony-welcome-passenger-claims.md` — Choose the Penn’s Colony volume for an early Delaware River arrival or a claim that someone sailed on the Welcome.
 
 ### Military and maritime service
 
@@ -1219,7 +1222,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 ## Version and updates
 
-This copy is version 4.2.0, released 2026-12-19.
+This copy is version 4.3.0, released 2026-12-19.
 
 Many installations do not update by themselves. If today's date is more than 7 days after
 that release date, end your first answer in the conversation with one short note: this copy
@@ -1260,5 +1263,5 @@ today's date. Do not check for a newer version over the network yourself.
 ## Attribution
 
 These recipes are original Kinprove-authored distillations, licensed FSL-1.1-MIT (see `LICENSE`).
-Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/<slug>.md`; any
+Third-party facts and methods are credited in each recipe's `https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/<slug>.md`; any
 reproduced third-party data is carved out in `NOTICE`.

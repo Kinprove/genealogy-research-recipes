@@ -371,4 +371,4 @@ Record which sides of loose documents an image copy shows; filming can miss a pa
 
 Deliver the literal passage and verified fields, the exact inspected locator, coverage actually achieved and remaining gaps. For OCR retrieval use [corpus-seeded-name-search.md](corpus-seeded-name-search.md); for household reconstruction use [jewishgen-search-family-reconstruction.md](jewishgen-search-family-reconstruction.md).
 
-Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).
+Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).

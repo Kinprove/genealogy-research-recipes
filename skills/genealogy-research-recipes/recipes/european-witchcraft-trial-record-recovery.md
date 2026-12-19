@@ -40,4 +40,4 @@ For a French case invoking the July 1682 edict, copy the actual charge and ident
 
 Return the role of each named person, the dates of the statements and decisions, and the last documented outcome with the court and record locator.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/european-witchcraft-trial-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/european-witchcraft-trial-record-recovery.md).

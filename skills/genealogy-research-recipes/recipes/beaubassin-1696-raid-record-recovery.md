@@ -34,4 +34,4 @@ Keep the earlier paper and the fresh oath as two document leads. For the earlier
 
 Record the account, passage, person or household, name as written, role, reported event and candidate document. Use dated records before and after the raid for household composition. A household change alone leaves its cause open.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/a6ee6f96a27f0efad2868a6213f0ce95ba814bc2/skills/genealogy-research-recipes/sources/beaubassin-1696-raid-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/beaubassin-1696-raid-record-recovery.md).

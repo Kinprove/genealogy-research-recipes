@@ -11,7 +11,7 @@ handoff: ["polish-index-original-record-recovery", "galicia-bukovina-habsburg-re
 checked: null
 checked_basis: null
 capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
-router: {"section": "Central and Eastern Europe", "group": "Poland", "order": 702}
+router: {"section": "Central and Eastern Europe", "group": "Poland", "order": 703}
 ---
 
 # Route a Polish birth, marriage or death to the right register
