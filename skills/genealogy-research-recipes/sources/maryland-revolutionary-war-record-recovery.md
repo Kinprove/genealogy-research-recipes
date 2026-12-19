@@ -16,6 +16,8 @@
 - **S14:** [Roberta Estes, Charles Speake, (c 1731 – 1794), But Which Charles? – 52 Ancestors #380](https://dna-explained.com/2022/10/30/charles-speake-c-1731-1794-but-which-charles-52-ancestors-380/), published 2022-10-30. Community source. Reviewed web-page, access read. Checked 2026-12-11. Read the Maryland Records passage where Estes uses the oath to bound the signers’ birth years. Her assumed age of 21 and resulting cutoff differ from the rule in the 1777 act.
 - **S15:** [Acts of Maryland, 1777, chapter XX, An Act for the Better Security of the Government, p. 187](https://www.msa.maryland.gov/megafile/msa/speccol/sc2900/sc2908/000001/000203/html/am203--187.html). Reviewed statute, access read. Checked 2026-12-11. Read the Archives of Maryland transcription of sections II and V for the age requirement, deadline and later transmission of the magistrates’ copies.
 
+- **S16:** Robert Purviance Jr., [Narrative of Events Which Occurred in Baltimore Town during the Revolutionary War](https://upload.wikimedia.org/wikipedia/commons/3/36/Narrative_of_events_which_occured_in_Baltimore_town_during_the_Revolutionary_War_%28IA_narrativeofevent00purvia%29.pdf#page=148), 1849, Library of Congress copy digitized by the Internet Archive. Printed pp. 138, 163 and 178–179 read 2026-12-19. The Charleston addressee, Charles Town dateline in no. 37 and unnumbered 12 April 1775 London letter appear at PDF images 148, 173 and 188–189. The original letters were outside this check.
+
 ## Credits
 
 - Recipe workflow and wording — original contribution (kinprove-original)
@@ -34,3 +36,4 @@
 - Maryland Center for History and Culture, Purviance papers (MS 1394) [S13] — paraphrased, rights remain with the respective holders (adapted)
 - Roberta Estes, Charles Speake, (c 1731 – 1794), But Which Charles? – 52 Ancestors #380 [S14] — method paraphrased, rights remain with the author (adapted)
 - Acts of Maryland, 1777, chapter XX, An Act for the Better Security of the Government [S15] — paraphrased from the public-domain statute (adapted)
+- Robert Purviance Jr. and Library of Congress, S16 — Public-domain publication and printed locators paraphrased with attribution (adapted)
