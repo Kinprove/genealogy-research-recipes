@@ -28,7 +28,7 @@ For Hind herred, check the parish return and the *Series pastorum* supplement in
 
 Keep the reported call, ordination and start of service on separate timeline rows. Use the office and place stated for each event. Record who made the call and which minister was serving when the wording identifies them. Give an installation or period as chaplain its own row where reported. Use the report’s author and date to identify the witness for retrospective statements. [S3] [S4]
 
-In the Åstrup list, C 4-772, entry 5, Iver Gregersen Krabbe was reportedly called as adjunct on 19 June 1692 and became parish priest in 1694. In the Vedersø list, C 4-773, entry 7, Birgitte Kaas called Jørgen Rafn as adjunct to Mads Rafn on 13 November 1746. Enter the adjunct role on that date and leave a later accession open until you find evidence for it. [S3] [S4]
+In the Åstrup list, C 4-772, entry 5, Iver Gregersen Krabbe was reportedly called as adjunct on 19 June 1692 and became parish priest in 1694. The Vedersø list, C 4-773, entry 7, reports that Birgitte Kaas called Jørgen Rafn to serve as adjunct to Mads Rafn on 13 November 1746. Record that date as the call. Leave the start of service and any later accession undated until each is independently supported. [S3] [S4]
 
 The Hjortlund–Kalvslund list, C 4-772, entry 8, gives Niels Teilman’s ordination as 16 March 1712 and gives 1708 or 1709 as alternatives for his call. Keep both alternatives. Use the person, parish, reported role and approximate date to identify any surviving call or ordination record in the episcopal or appointing authority’s records. Cite those instruments separately if found. [S2] [S3]
 
