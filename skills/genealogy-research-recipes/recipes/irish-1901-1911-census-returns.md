@@ -150,8 +150,12 @@ Use section 9 for 1926: that return set covers the Irish Free State [S36 @2026-1
 
 - **Coverage and place.** The 1926 NAI returns cover the Irish Free State [S36 @2026-11-16]. For a known townland or street, use the map’s county, DED and townland/street route to browse its households [S34 @2026-11-16]. Northern Ireland is outside this return set.
 - **Age.** Record years and months as asked on Form A, retaining both when comparing a birth record [S33 @2026-11-16].
-- **Occupation and employer.** Read these fields on the image [S33 @2026-11-16]. Their searchable transcription is a later release phase [S35 @2026-11-16]; a keyword miss does not show the image fields were blank.
+- **Occupation and employer.** Read these fields on the image [S33 @2026-11-16], [S35 @2026-11-16]. After a keyword or filter miss, check the image before marking either field blank.
 - **Video source.** Only a transcript excerpt was inspected for the video’s 1926 search suggestions in this section [S37 @2026-11-16].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The research subject’s name, census locality and any age or occupation filters go to the National Archives of Ireland’s 1926 census search [S46 @2026-12-19], [S47 @2026-12-19], [S69 @2026-12-19]. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+**Narrow the 1926 results by age or occupation.** For a known deceased person, search by name and known census locality [S67 @2026-12-19], [S46 @2026-12-19], [S47 @2026-12-19]. Use age under **Narrow your results** to reduce a long list [S46 @2026-12-19], [S73 @2026-12-19]. Choose **Types of Employment** for a broad group or **Personal Occupation** for a standardised trade [S69 @2026-12-19], [S72 @2026-12-19]. Both filters draw on the occupation field, where some recorded entries are still unmatched to the standard list [S72 @2026-12-19]. If the filtered search misses the household, clear the age and occupation filters and browse by county, DED and townland or street [S34 @2026-12-19].
 
 **Check the archive after a commercial miss.** For a known deceased person, use MyHeritage’s [1926 Ireland Census](https://www.myheritage.com/research/collection-21041/1926-ireland-census) as an alternate search. Use the indexed residence, birth details and household members to identify a candidate, then check the associated return image when available [S61 @2026-11-22], [S62 @2026-11-22]. If the commercial search misses or its image is unavailable, use the NAI search and place browse above [S55 @2026-11-22], [S47 @2026-11-22]. Search by place alone if the person may be living.
 

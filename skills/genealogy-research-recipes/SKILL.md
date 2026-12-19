@@ -937,6 +937,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-freedpeople-record-recovery.md` — Trace an African American family back across the 1870 boundary.
 - `recipes/us-historical-passport-application-recovery.md` — Find U.S. passport applications through March 1925 and separate recorded identity, companions and planned travel from the journey itself.
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
+- `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
 - `recipes/us-tribal-enrollment-record-recovery.md` — Find a claimed Native American ancestor on the right tribal roll and read what enrollment, rejection or absence proves.
 - `recipes/allen-county-genealogy-center-onsite-access.md` — Use the Genealogy Center’s locality shelves, microtext catalogue and onsite database access to find material for an Allen County Public Library visit.
@@ -984,6 +985,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/virginia-1624-1625-muster-household-reconstruction.md` — Read the 1624–1625 Virginia muster by household and ship to distinguish contemporaneous residence, arrival and affiliation from descent.
 - `recipes/virginia-ordinary-license-and-site-recovery.md` — Use court orders, road records and fire insurance declarations to distinguish the licensee, owner and site of a historical Virginia tavern or ordinary.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
+- `recipes/black-revolutionary-war-service-evidence.md` — Test a Black ancestor’s Revolutionary War service on either side and verify individual evidence behind a Black Regiment lead.
 - `recipes/wyoming-valley-susquehanna-company-claims.md` — Distinguish Wyoming Valley company share ownership, settlement and Pennsylvania title by following the relevant lists and tract papers.
 - `recipes/colonial-and-revolutionary-lineage-service-eligibility.md` — Compare documented colonial office or Revolutionary military service with the two societies’ distinct ancestor rules.
 - `recipes/colonial-maryland-manor-lease-recovery.md` — Identify a colonial Maryland manor lot, track the lives that measured its lease and compare the lease with later rent rolls and surveys.
@@ -1055,6 +1057,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-historical-weather-record-recovery.md` — Find a daily station observation or an archival weather series and distinguish its coverage from a report of a local storm.
 - `recipes/us-midwestern-canal-record-recovery.md` — Find a worker or parcel in Illinois and Michigan Canal records, and check whether a Midwestern canal segment was open on the travel date.
 - `recipes/us-new-york-erie-canal-record-recovery.md` — Bound a New York Erie Canal passenger-list miss and choose contractor accounts or workers’ collections for a separate employment lead.
+- `recipes/minnesota-1918-alien-registration.md` — Find a 1918 Minnesota alien registration and use its naturalization answers and declarations of real and personal property as leads.
 
 ## Recipes: Canada, Latin America, the Caribbean, Asia, Africa and Oceania
 

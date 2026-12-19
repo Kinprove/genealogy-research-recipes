@@ -18490,5 +18490,47 @@
   "kind": "third-party-tool",
   "action": "look up the historical name in",
   "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
+ },
+ {
+  "recipe": "minnesota-1918-alien-registration.md",
+  "kind": "third-party-tool",
+  "action": "Search the [Iron Range Research Center index]",
+  "checkpoint": "The deceased registrant’s name and any 1918 county filter"
+ },
+ {
+  "recipe": "minnesota-1918-alien-registration.md",
+  "kind": "request",
+  "action": "Request the microfilm through a local library",
+  "checkpoint": "The series and reel go to your local library for interlibrary loan"
+ },
+ {
+  "recipe": "minnesota-1918-alien-registration.md",
+  "kind": "request",
+  "action": "have the user order a research copy",
+  "checkpoint": "The deceased registrant’s full name and required historical locator"
+ },
+ {
+  "recipe": "irish-1901-1911-census-returns.md",
+  "kind": "third-party-tool",
+  "action": "Narrow the 1926 results by age or occupation",
+  "checkpoint": "The research subject’s name, census locality and any age or occupation filters go to the National Archives of Ireland’s 1926 census search"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "search by the deceased person's public name or by the historical place",
+  "checkpoint": "The newspaper query sends the confirmed deceased subject's public name"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "search DPLA by historical town or county",
+  "checkpoint": "The place query sends the historical town or county"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Have the eligible applicant submit their own eCard form",
+  "checkpoint": "The eCard form sends the applicant's name"
  }
 ]
