@@ -36,11 +36,15 @@ For a historical Salzburg city address or a move into or out of the city, use th
 
 Select the district court that covered the parcel and check the Landesarchiv’s bound *Grundbücher*, roughly 1870/1875 to 1985. For Hallein and former Golling, or Tamsweg and former St. Michael im Lungau, ask which custodian holds the bound register. Check the Landesarchiv’s district court entry for the *Urkundensammlung* separately. [S6 @2026-12-19]
 
+For the Salzburg district court, start with Findbuch 31-01 for the bound *Grundbuch* (1870/1875–1982). The court’s separately listed *Urkundensammlung* covers 1853–1964. Check the date against the series you need. [S6 @2026-12-19]
+
 For a Salzburg conscript in the 1868–1918 army, route by birth year. Through the 1864 birth cohort, follow the Salzburg inventory link under Kriegsarchiv. For the 1865–1900 birth cohorts, start with the Salzburger Landesarchiv’s *Grundbuchblätter* and the corresponding FamilySearch catalogue. Match the birthplace or home municipality and check the relevant film before asking the archive for a file. Record service details at the precision given. [S7 @2026-12-19] [S8 @2026-12-19]
 
 ## Request a historical lookup
 
 Check the custodian’s access rules before drafting. For the provincial archive, § 4 of the Salzburg Archive Act generally sets a 20-year period from the last substantive work on the record or from the newest document in a file. For records with special categories of personal data, check the additional protection until death, the exception for express consent to inspection and the 100-year birth-date fallback if establishing the death date would be difficult or impossible. For municipal records, consult that archive’s current guidance and keep the request local until its access conditions are clear. [S9 @2026-12-19] [S10 @2026-12-19] [S12 @2026-12-19]
+
+When drafting a request for a bound *Grundbuch*, identify the cadastral municipality (*Katastralgemeinde*) and register entry number (*Einlagezahl*, EZ). For a contract in the *Urkundensammlung*, identify the year and document number (*Tageszahl*, TZ). [S16 @2026-12-19]
 
 **Privacy gate:** <!-- privacy-gate: request --> The archive named in the draft receives the subject’s names, available birth date, historical municipality and the details needed to identify the requested records. This can disclose information about a living or possibly living person to the archive and its staff. Clear the [privacy gate](../SKILL.md#privacy-gate) before sending.
 

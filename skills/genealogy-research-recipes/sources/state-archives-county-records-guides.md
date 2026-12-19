@@ -42,6 +42,10 @@ This recipe's own contribution is the series table, the format-to-route rule, th
 - **S36:** Library of Virginia, [Essex County Microfilm](https://www.lva.virginia.gov/collections/ccmf/VA/VA079), County Court and Wills sections read 2026-12-12. Used for the description of *Orders Etc., No. 1* with orders followed by deeds and wills.
 - **S37:** Library of Virginia, [King George County Microfilm](https://www.lva.virginia.gov/collections/ccmf/VA/VA143), Fiduciary Records and Land Records sections read 2026-12-12. Used for the description of *Deed Book No. 6* with inventories from 1745–1765 on pages 1–283 before the deeds.
 
+- **S38:** Texas State Library and Archives Commission, [County Records on Microfilm](https://www.tsl.texas.gov/arc/local/index). Additional Sources of Local Records section read 2026-12-19. The guide points to public libraries and historical societies serving the county as possible sources beyond the county microfilm holdings.
+- **S39:** Contra Costa County Historical Society, [Collections](https://www.cocohistory.org/collections). County Records and Court Records sections read 2026-12-19. The History Center lists yearly tax assessor books for 1850–1910, physical court records as early as the 1850s through 1911 with many records into the 1950s, and physical indexes. The read did not establish the coverage of an individual court index or case file.
+- **S40:** Lisa Gorrell, [Voter Registration Books (Great Registers)](https://archive.cocohistory.org/2022-02bulletin.pdf#page=3), Contra Costa County Historical Society *Bulletin*, April 2022, p. 3. Great Register inventory on p. 3 read 2026-12-19. Lists the copies held at the time and explains that the printed lists index registrations created by the county clerk. Present access and individual volumes were outside this check.
+
 ## Credits
 
 - Just Genealogy, First Steps in Genealogical Research in a County - JG0197, video published 2022-09-22, cited as S1 — Standard YouTube license, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -58,3 +62,4 @@ This recipe's own contribution is the series table, the format-to-route rule, th
 - Library of Virginia, Localities with Record Loss, cited as S33 — Facts paraphrased with attribution (adapted)
 - Kimball Carter, interview on Research Like a Pro episode 60, cited as S34 and S35 — Rights reserved by the rights holders, with the advice paraphrased and attributed (adapted)
 - Library of Virginia, Essex and King George county microfilm inventories, cited as S36 and S37 — Facts paraphrased with attribution (adapted)
+- Texas State Library and Archives Commission, Contra Costa County Historical Society and Lisa Gorrell, S38–S40 — Institutional holdings guidance and published inventory paraphrased with attribution (adapted)

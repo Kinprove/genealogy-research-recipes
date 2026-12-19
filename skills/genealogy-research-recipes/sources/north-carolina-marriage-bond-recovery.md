@@ -22,8 +22,15 @@
 
 - **S6:** [Heritage Books, North Carolina Marriage Bonds and Certificates Series: Orange County, North Carolina, 1782–1868](https://heritagebooks.com/products/101-fi1029). Reviewed 2026-12-19, catalogue, access read. Read the publisher’s description of Ingmire’s volume on 2026-12-19, including the groom listing, bride cross-index and what the printed dates can represent. The volume itself was not inspected.
 
+- **S7:** Friends of the Orange County Public Library, Orange County Indexed, [About the marriage records](https://focplnc.org/orange-county-books/marriages/about/). Sources and original-record access sections read 2026-12-19. The site gives the Orange Marriage Book and page cited by Chilton and displays variant readings from comparisons with Ingmire and other transcriptions. It identifies the Wall Local History Collection's groom-surname bond reels 60002–60011 and says each entry gives the relevant reel. No individual reel or original bond was inspected.
+
+- **S8:** U.S. National Archives, [Transcription Tips](https://www.archives.gov/citizen-archivist/transcribe/tips). Transcription best practices read 2026-12-19. The guidance preserves the source spelling, keeps corrections separate, and marks readings that cannot be made out.
+
+- **S9:** Susan Goss Johnston, [Building the Case: An Introduction to Evidence Analysis](https://abqgen.org/wp-content/uploads/2022/03/johnston_evidence_analysis_2022.pdf#page=3), 2022. Record linkage guidance on p. 3 read 2026-12-19. It explains the need for independently created records and for comparing date, location and other descriptors to distinguish same-name candidates.
+
 ## Credits
 
 - Heritage Books catalogue description (S6) — Rights reserved by the holder, paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and official reference material — Paraphrased with attribution (adapted)
+- Friends of the Orange County Public Library, U.S. National Archives and Susan Goss Johnston, S7–S9 — Holdings and methods paraphrased with attribution (adapted)
