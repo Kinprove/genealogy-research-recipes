@@ -34,6 +34,8 @@ If a locator from a society index leads to the wrong certificate, compare the en
 
 For a birth or death, read the event date from its own field on the certificate and keep the filing year with the certificate number. If a late-year death has a low certificate number, check whether the index gives the following year as the filing year. [S21], [S7], [S28]
 
+On a death certificate, record the reported birth date and birthplace, place of death and age at death where given. Keep the age as written and label any birth range calculated from it as an estimate. [S37], [S39], [S40] Record the informant’s name and relationship to the deceased if given. Use the parents and spouse named on the certificate as leads to verify in records of those relationships. [S9], [S7]
+
 According to the presenter, **Female** or **Male** in the given-name field of a New York City birth or death index can be a placeholder. [S29†], [S30], [S31] Preserve the index wording and read the certificate’s name field. Record a blank or illegible entry as such and leave the name unresolved if the field gives only a sex label. For an infant, use a recorded survival interval or explicit stillbirth wording to distinguish a death after live birth from a stillbirth. Leave the outcome unresolved if the sex label is all you have. [S31], [S32]
 
 According to the 2023 interview, the city portal offers free scans of original birth, marriage and death records. [S10† @2026-11-22], [S11 @2026-11-22] If an image is missing, check the portal’s [Digital Vital Records coverage charts](https://a860-historicalvitalrecords.nyc.gov/digital-vital-records) for the record type, borough and filing year. [S6 @2026-11-22] Treat the missing image as inconclusive even within the project’s stated dates, since the Municipal Archives holds records that have yet to be digitized. [S12 @2026-11-22]
@@ -45,6 +47,8 @@ If the Birth coverage chart labels a borough and year **Special/delayed births o
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before querying MyHeritage, clear the gate for any names, dates or places you would send to MyHeritage that identify people who may be living.
 
 If the city search stalls, use the collection links in the [MyHeritage guide](https://education.myheritage.com/article/new-york-city-vital-records-an-essential-resource-for-researching-american-heritage/) to search Births (1866–1909), Marriages (1866–1949) or Deaths (1866–1948) and open the associated image if available. [S8 @2026-11-21], [S9 @2026-11-21]
+
+Check image access separately from the search hit. MyHeritage can require a subscription to open a full record. [S37 @2026-12-19], [S38 @2026-12-19] If the image is blocked and the hit supplies a complete locator, search NYC Historical Vital Records by record type, borough, filing year and the number for that filing series. Use the license number for a City Clerk packet. [S6 @2026-12-19], [S7 @2026-12-19]
 
 In MyHeritage’s 1866–1949 marriage collection, use the ceremony year to identify the expected filing. The Health Department certificate series ends in 1937. For 1938–1949, look for the City Clerk’s license packet. [S9 @2026-12-12], [S7 @2026-12-12] For 1908–1937, check the same search result for both filings. MyHeritage groups them when it has both. Preserve each filing’s own locator and use its separate index if it is missing from the result. [S9 @2026-12-12], [S1 @2026-12-12]
 
@@ -72,9 +76,13 @@ In the Clerk’s packet, record the couple as the suppliers of the affidavit, th
 
 Read the Clerk’s affidavit for each applicant’s birthplace and signature and each parent’s full name and birthplace. Preserve each mother’s birth surname when given. [S9], [S36]
 
+If the spouses’ names fit more than one marriage hit, compare each spouse’s reported age, birthplace and parents’ names on the candidate City Clerk affidavits. When an age has been amended, preserve both readings, identify which is marked as a correction and test the discrepancy against another dated record. [S37], [S7], [S9]
+
 Check the reverse of the affidavit or a separate image in the packet for the **Certificate of Consent**. Record any written consent and who gave it. If the form is blank, continue to the officiant’s certificate for evidence of the ceremony. [S36], [S9]
 
 ## Read the historical birth certificate fields
+
+Check a birth-index hit against the child’s birth date and place on the certificate. If the given name differs, compare both parents’ names before dismissing the hit. Transcribe each parent’s name from its own field, including the mother’s name before marriage when shown. [S37], [S7], [S9]
 
 Read each parent’s birthplace field on the image. Preserve the smallest place actually written, even if only one parent’s entry names a county or another subdivision. [S1]
 
