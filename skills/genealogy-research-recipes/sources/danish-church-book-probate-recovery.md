@@ -54,6 +54,14 @@
 
 - **S27:** [Erik Brejl, Vejle amt gejstlige skifteuddrag](https://www.brejl.dk/vejlegejst.html). Reviewed 2026-12-19, web-page, access read. Read 2026-12-19. Checked the editorial introduction and the Holmans herred heading for C 37F-3 and abstract no. 24. Original probate images were not inspected.
 
+- **S28:** [The Family History Guide, Great Databases, Part 5](https://www.thefhguide.com/blog/great-databases-part-5/). Community blog post published 2022-03-06. Reviewed 2026-12-19, web-page, access snippet-only. Checked 2026-12-19. The post page did not open. The supplied excerpt recommends Arkivalieronline for church-book and census scans and gives no dates or locality coverage. To verify the attribution from the publication, consult its Arkivalieronline bullet or an attributable capture of that bullet.
+
+- **S29:** [Rigsarkivet, Folketællinger – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/folketaellinger-kom-godt-i-gang/). Reviewed 2026-12-19, help-page, access read. Read 2026-12-19. Used the Kingdom of Denmark census route through 1940, the instructions for browsing by parish, town, street or quarter as applicable, and the separate guidance for name searches in transcriptions.
+
+- **S30:** [Arkivalieronline, Folketællinger catalogue overview](https://arkivalieronline.rigsarkivet.dk/da/collection/theme/2). Reviewed 2026-12-19, catalogue, access read. Read 2026-12-19. Used the Folketællinger collection link and the 1940 endpoint stated on the catalogue overview.
+
+- **S31:** [Arkivalieronline, Folketællinger series list](https://arkivalieronline.rigsarkivet.dk/da/rif/rif-collection/7). Reviewed 2026-12-19, catalogue, access read. Read 2026-12-19. Used the series headings that distinguish census years and areas, including the 1940 series. No individual census images were inspected.
+
 ## Credits
 
 - Rigsarkivet guides and Dansk Demografisk Database pages in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -62,4 +70,6 @@
 - Rigsarkivet guides and catalogues and Danmarks Statistik's publication descriptions (S17–S24) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
 - Erik Brejl's Bjerre estate extracts and the compilation at Slægtsforskernes Bibliotek (S25–S26) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
 - Erik Brejl’s Vejle clerical probate extracts (S27) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
+- The Family History Guide's Arkivalieronline recommendation (S28) — Rights reserved by the rights holder, paraphrased from the supplied excerpt with attribution (adapted)
+- Rigsarkivet's census guide and Arkivalieronline catalogue (S29–S31) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)

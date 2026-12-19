@@ -24,7 +24,11 @@ Use this recipe to investigate a named person’s possible First World War servi
 
 Search MyHeritage’s British Jewry Book of Honour collection for the historical name. Copy any indexed service number, unit and regiment for comparison with the printed entry. MyHeritage describes its collection as an index derived from scans of the published book. [S1 @2026-12-19] [S2 @2026-12-19]
 
-If the index does not expose a page image, try the [We Were There Too Book of Honour search](https://www.jewsfww.uk/roll-of-honour.php). Start with the surname or a single search term and use the details and documents panes if they are available. If neither source gives you the page, use the edition and record details to locate a copy of the book. [S4 @2026-12-19] [S5 @2026-12-19]
+If the index does not expose a page image, try the [We Were There Too Book of Honour search](https://www.jewsfww.uk/roll-of-honour.php). Start with the surname or a single search term and use the details and documents panes if they are available. [S4 @2026-12-19] [S5 @2026-12-19]
+
+If the Book of Honour search gives you no image, look up the historical name in [Search Existing Records](https://www.jewsfww.uk/personal-record-results.php) on We Were There Too. In a matching Personal Record, check **Roll of Honour** for a link to a numbered book page. The David Isidore Black profile (BLA8632), for example, links to an image labelled page 102. Use the label to locate the page and take the list heading from the print. [S6 @2026-12-19] [S7 @2026-12-19]
+
+If these searches give you no image, use the edition and record details to locate a copy of the book.
 
 ## Read the printed list and its illustrations
 

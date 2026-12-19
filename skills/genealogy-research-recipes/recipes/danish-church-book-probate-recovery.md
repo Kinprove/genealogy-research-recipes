@@ -180,6 +180,10 @@ Read a dødsbo notice (proklama) as a call for claims against the estate. [S13 @
 
 ## Combine the sources into one household
 
+For censuses of the Kingdom of Denmark through 1940, open *Folketællinger* in Arkivalieronline and choose the series for the census year and area. [S29 @2026-12-19], [S30 @2026-12-19], [S31 @2026-12-19] Browse by parish in rural districts, by town and street where listed in market towns, or by quarter or street in Copenhagen. If a name index returns no match, browse the scans for that year and locality before recording a nil. [S29 @2026-12-19]
+
+According to the supplied excerpt, The Family History Guide suggests Arkivalieronline for census scans. [S28†]
+
 1. Start from the census that shows the household, and note each person's age, birthplace and position in it. For census coverage and transcriptions, use [Denmark: go beyond the church books](scandinavian-patronymic-farm-name-record-recovery.md#denmark-go-beyond-the-church-books).
 2. Take each birth, marriage and death to the register that its place, date and event type require, using the church-book, civil-marriage and South Jutland sections above. When an entry is missing, damaged or unreadable in one copy, read the other copy. Use confirmations to tie a child to a later adult, and burials to close each life. Follow the [cause-of-death route](#trace-a-historical-cause-of-death) when the death entry raises that question.
 3. For a man between censuses, follow the levying rolls in [Denmark: go beyond the church books](scandinavian-patronymic-farm-name-record-recovery.md#denmark-go-beyond-the-church-books).

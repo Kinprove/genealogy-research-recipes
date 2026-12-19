@@ -8,6 +8,10 @@
 
 - **S5:** British Jews in the First World War, We Were There Too, [The British Jewry Book of Honour](https://www.jewsfww.uk/the-british-jewry-book-of-honour-126.php). Scope note and link to the digitized book search read on 2026-12-19.
 
+- **S6:** British Jews in the First World War, We Were There Too, [Search Existing Records](https://www.jewsfww.uk/personal-record-results.php). Public Personal Record results list read on 2026-12-19. Used for the separate profile lookup and the listing for David Isidore Black (BLA8632).
+
+- **S7:** British Jews in the First World War, We Were There Too, [David Isidore Black (BLA8632)](https://www.jewsfww.uk/david-isidore-black.php). Public profile and labelled page link under Roll of Honour read on 2026-12-19. The profile supplies a page 102 locator. The linked scan could not be opened during this check, so the printed heading and entry were unexamined.
+
 ## Credits
 
 - Recipe text — Original instructions by Kinprove (kinprove-original)
