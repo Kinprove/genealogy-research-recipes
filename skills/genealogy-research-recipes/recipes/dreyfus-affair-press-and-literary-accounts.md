@@ -28,8 +28,8 @@ Date the report separately from the event it describes. Log the event date along
 
 ## Use a short story for the portrayal of reception
 
-The Yiddish Book Center dates Sholem Aleichem’s short story *Dreyfus in Kasrilevke* to 1902. Retrieve it at printed page 56 of the 1917 Yiddish edition of *Ale ṿerḳ*, volume 6 [S4], [S6].
+The Yiddish Book Center dates Sholem Aleichem’s short story *Dreyfus in Kasrilevke* to 1902. The catalogue locates the story at printed page 56 of the 1917 Yiddish edition of *Ale ṿerḳ*, volume 6 [S4], [S6].
 
-Record the reactions as Sholem Aleichem’s portrayal of the fictional town of Kasrilevke [S8]. Use the scene in which Zaydl reads the news and his neighbors interpret it to describe how the story depicts the reception of the affair [S7].
+Record the reactions as Sholem Aleichem’s portrayal of the fictional town of Kasrilevke [S8]. For the scene in which Zaydl reads the news, use the romanization based on *Ale verk*, volume 5 (1942), pp. 61–68 [S7]. Record his neighbors’ reactions as part of the story’s portrayal of the affair.
 
 For a reaction attributed to an actual town or family, require a dated period article or personal account that identifies the place or person and describes the response. Record the date and page or archival locator. For example, use the Musée du Barreau de Paris’s transcription of Lucie Dreyfus’s mid-December 1894 letter to Captain Meyer to document her appeal for a character witness. Limit the attribution to Lucie’s appeal [S1].
