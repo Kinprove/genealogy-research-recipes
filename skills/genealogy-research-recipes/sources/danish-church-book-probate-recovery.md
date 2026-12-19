@@ -52,6 +52,8 @@
 
 - **S26:** [Uddrag af skifter fra Bjerre og Hatting Herreder samt Stjernholm Amt](https://slaegtsbibliotek.dk/911235.pdf#page=43). Reviewed 2026-12-18, pdf, access read. Read 2026-12-18. Used the volume table (PDF p. 2), Barritskov abstracts 438 and 439 (PDF pp. 42–43) and Boller abstract 2385 (PDF p. 215). The Barritskov abstracts differ on the husband's name. The volume table confirms the successive Boller books G 366-155 and G 366-156. Boller no. 2385 matches the date, widow and folio 631B of Brejl's no. 1829, and the abstract stops at that folio. The original protocol images were not inspected.
 
+- **S27:** [Erik Brejl, Vejle amt gejstlige skifteuddrag](https://www.brejl.dk/vejlegejst.html). Reviewed 2026-12-19, web-page, access read. Read 2026-12-19. Checked the editorial introduction and the Holmans herred heading for C 37F-3 and abstract no. 24. Original probate images were not inspected.
+
 ## Credits
 
 - Rigsarkivet guides and Dansk Demografisk Database pages in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -59,4 +61,5 @@
 - Peter Olsen's archival research advice in Slægtsforskeren (S16) — Rights reserved to the rights holder, research route paraphrased with attribution and no reproduction of article excerpts (adapted)
 - Rigsarkivet guides and catalogues and Danmarks Statistik's publication descriptions (S17–S24) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
 - Erik Brejl's Bjerre estate extracts and the compilation at Slægtsforskernes Bibliotek (S25–S26) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
+- Erik Brejl’s Vejle clerical probate extracts (S27) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
