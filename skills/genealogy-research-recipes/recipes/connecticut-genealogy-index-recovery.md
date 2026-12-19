@@ -28,7 +28,7 @@ Repeat a marriage or death search in the Connecticut Genealogy Index after a mis
 
 After a miss, use the place and a tight date range if the given name could be missing in pre-1925 data. For marriages and deaths from 1969 through 1979, try the recorded name prefix when a full given name misses. Reclaim The Records documents truncated given names in those years [S3 @2026-12-11].
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The manual lookup sends the spouses’ names and any marriage dates or places entered to MyHeritage. Clear the gate before using data about anyone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The manual lookup sends the spouses’ names and any marriage dates or places entered to MyHeritage. Clear the privacy gate before any identifying lookup, including its audience and visibility checks. Obtain permission before using data about anyone who may be living.
 
 For a Connecticut marriage still missing after the statewide search, check the target year against the description for MyHeritage’s [Connecticut, Marriages](https://www.myheritage.it/research/collection-11008/connecticut-marriages) (collection 11008, announced as *Connecticut, Marriage Index*) [S5 @2026-12-19] [S6 @2026-12-19]. MyHeritage describes its coverage as mainly the first half of the twentieth century [S6 @2026-12-19]. If the year fits, offer the researcher a manual search using the spouses’ names and any known marriage date or place [S6 @2026-12-19]. Follow any hit to the original record using the route below.
 

@@ -28,7 +28,7 @@ On pages 236–237, attribute the True Band’s school and relief objectives to 
 
 For continuing arrivals, read J. C. Brown’s testimony on page 247. Attribute the report of ongoing immigration, especially of people escaping slavery, to Brown [S2], [S6], [S7]. Use a record that identifies the arrivals to establish who came and when.
 
-According to the Genealogy Just Ask excerpt, the author uses Drew’s account to describe the town Andrew Nelms, identified in the post as Andrew Smith, would have encountered [S1†].
+According to the Genealogy Just Ask excerpt, the author proposes linking the names Andrew Nelms and Andrew Smith for a person associated with Chatham [S1†]. Look for a dated record that links both names to the same person, or trace the same residence and family relationships through independently identified records under both names. Keep the identification open until the records support it.
 
 ## Keep the two population estimates separate
 

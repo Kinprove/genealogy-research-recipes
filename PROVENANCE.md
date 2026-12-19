@@ -1310,7 +1310,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `connecticut-genealogy-index-recovery#C-02` | portal-availability | 2026-12-11 | 2027-03-11 | S3 |
 | `connecticut-genealogy-index-recovery#C-03` | custody | 2026-12-11 | 2027-06-09 | S2, S4 |
 | `connecticut-genealogy-index-recovery#C-04` | portal-availability | 2026-12-19 | 2027-03-19 | S1, S2, S3 |
-| `connecticut-genealogy-index-recovery#C-05` | platform-ui | 2026-12-19 | 2027-06-17 | S5, S6 |
+| `connecticut-genealogy-index-recovery#C-05` | portal-availability | 2026-12-19 | 2027-03-19 | S5, S6 |
 | `convict-transportation-record-chain#C-ec8f2ba2dc3c` | portal-availability | 2026-11-13 | 2027-02-11 | S12 |
 | `convict-transportation-record-chain#C-4de1c10adda6` | portal-availability | 2026-11-22 | 2027-02-20 | S24, S27 |
 | `convict-transportation-record-chain#C-92c85d016518` | portal-availability | 2026-11-22 | 2027-02-20 | S28, S21 |
