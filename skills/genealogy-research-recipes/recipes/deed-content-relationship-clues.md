@@ -258,6 +258,8 @@ A nominal $1 or $10 recital, including “other good and valuable consideration�
 
 - **Marriage settlement.** Read any separate-estate provisions, trustee appointments and witness signatures. A simple settlement could have no trustee, and a relative could serve where one was appointed [S34]. Record every trustee and witness as a possible relative. Test their identities, including a woman’s married name, in independent records before assigning the relationship [S33].
 
+- **Separate marriage contributions from another party’s payments.** In an account of a colonial Chilean marriage, record each item and amount with its named contributor and the clause that describes it. In Cofré’s *Los Jerez*, Domingo Jerez Silva’s *arras* entry lists livestock and then describes payments his father made on his behalf [S307]. The wine intended for buying goats appears under Nicolás Jerez Silva [S307]. Keep the two men’s entries separate and use the underlying instruments to establish which payments formed part of each marriage contribution.
+
 - **Names in boundary descriptions.** Extract every adjoining owner, including women under a new married surname [S54]. A 1780 Massachusetts deed named the seller’s remarried mother in its boundaries without calling her his mother [S53]. Test each proposed relationship outside the deed.
 
 - **Grant recipient.** Read the issued patent’s granting clause before crediting a historical land grant to a person found in the grant file [S139]. Record an appearance solely as a surveyor, chain carrier or adjoiner as a dated association with the tract. Require a grant naming the person as a grantee before entering an acquisition by grant [S137], [S139].
