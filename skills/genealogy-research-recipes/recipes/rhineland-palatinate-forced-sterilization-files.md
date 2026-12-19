@@ -38,4 +38,4 @@ Ask the holding archive for a case-specific access decision. The archive describ
 
 Anonymize people in any findings prepared for publication under the archive’s undertaking. Check whether remaining dates, places and family links could identify them. Keep third persons in sensitive files out of shared reports and trees. [S3]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/rhineland-palatinate-forced-sterilization-files.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/rhineland-palatinate-forced-sterilization-files.md).

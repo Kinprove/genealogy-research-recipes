@@ -34,4 +34,4 @@ According to the tour, one study grouped its earliest evidenced U.S. families by
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/wikitree-one-name-study-worklists.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/wikitree-one-name-study-worklists.md).

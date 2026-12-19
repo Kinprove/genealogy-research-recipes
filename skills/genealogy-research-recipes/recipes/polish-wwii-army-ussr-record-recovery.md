@@ -38,4 +38,4 @@ From the available excerpt, treat a Soviet name-index miss as a partial check an
 
 Return the formation, recorded unit, service date range, individual file lead, and the sources that place the person in each stage. Keep family testimony and civilian residence on their own evidence rows.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/polish-wwii-army-ussr-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/polish-wwii-army-ussr-record-recovery.md).

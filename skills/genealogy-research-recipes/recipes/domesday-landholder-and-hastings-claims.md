@@ -30,4 +30,4 @@ For a name in a Battle Abbey Roll or later commemorative list, record the compil
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/domesday-landholder-and-hastings-claims.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/domesday-landholder-and-hastings-claims.md).

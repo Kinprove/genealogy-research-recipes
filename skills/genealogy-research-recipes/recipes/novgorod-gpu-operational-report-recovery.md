@@ -30,4 +30,4 @@ From the available excerpt, the author quotes a routine line about political ban
 
 From the available excerpt, the author describes an operational report naming the investigator while the case was still open [S1]. Record the investigator and the action reported at that date. Use those details to identify the authority for a later inquiry or court record. Leave the outcome unresolved until a later document supplies it.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/novgorod-gpu-operational-report-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/novgorod-gpu-operational-report-recovery.md).

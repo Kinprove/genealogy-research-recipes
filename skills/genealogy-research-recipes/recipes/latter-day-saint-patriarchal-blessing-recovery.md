@@ -30,4 +30,4 @@ From the available excerpt, use the family blessing route in the Church account 
 
 From the available excerpt, extract the birth date and named parents when the historical copy supplies them [S1†]. Transcribe the names in the identifying heading and record who supplied them when the copy says. Use a named father to plan a search for independent parentage evidence. Keep a declared religious lineage out of the pedigree. Keep the copy private and follow the library’s restrictions on electronic sharing [S2] [S3].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/latter-day-saint-patriarchal-blessing-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/latter-day-saint-patriarchal-blessing-recovery.md).

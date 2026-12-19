@@ -34,4 +34,4 @@ Treat a biographer’s paraphrase as its own citation. If using Edquist for an A
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f869c349b60abc84f837eea70253996517524f61/skills/genealogy-research-recipes/sources/swedish-funeral-print-clergy-family-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/3b220ba237d3ddb1de6990d752cf6a8f39dbd8e8/skills/genealogy-research-recipes/sources/swedish-funeral-print-clergy-family-recovery.md).
