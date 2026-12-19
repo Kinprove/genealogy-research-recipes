@@ -10,7 +10,7 @@ guardrails: [{"id": "SWEDISH-HOUSE-LOAN-INSURANCE-AND-VALUATION-RECORDS-01", "te
 handoff: []
 checked: null
 checked_basis: null
-capabilities: {"browse": ["historical finding aids and records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
+capabilities: {"browse": ["historical finding aids and records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Nordic countries", "group": "Denmark, Norway, Sweden and Iceland", "order": 2012}
 ---
 
@@ -37,6 +37,8 @@ Copy the roll heading, column label and year as written. Check the instructions 
 **Privacy gate:** <!-- privacy-gate: contact --> Your sender email address and the requested collection name go to Centrum för Näringslivshistoria. Keep property and family details out of the message.
 
 The collection uses a digital reading-room account. If the collection needs activation for your account, email Centrum för Näringslivshistoria at <digitalaccess@naringslivshistoria.se> and name the Brandförsäkringsverket collection [S7 @2026-12-19], [S8 @2026-12-19].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The property name, locality or policy number you submit goes to the Brandförsäkringsverket digital reading room. Clear the gate before using identifying property details and obtain permission if the details identify anyone who may be living.
 
 For a historical Swedish property, search Brandförsäkringsverket by its historical county, parish or locality, property name and period. If you have the policy number, try it as a separate search. Check valuations and maps separately. The published inventory lists fire-insurance valuations for 1782–1951 and larger maps and drawings for 1641–1953. Check that the result covers the target locality and building. A village or town map may have its own entry [S7 @2026-12-19], [S9 @2026-12-19], [S10 @2026-12-19].
 

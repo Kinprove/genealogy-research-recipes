@@ -20,6 +20,8 @@ Use this recipe when you have a town and need its memorial book, or when a passa
 
 ## Find the volume and check translation coverage
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Use public town names and book titles only for JewishGen’s translation browser and the NYPL or Yiddish Book Center catalogue. The catalogue you choose receives those terms. Keep personal names and family details out of the catalogue query.
+
 Start with the town in JewishGen’s Yizkor Book Project translation browser [S1 @2026-12-19]. A miss in the English translation leaves the original volume open. Search the joint New York Public Library and Yiddish Book Center collection by town and book title for the Yiddish or Hebrew volume [S2 @2026-12-19]. Match title, editor, publication place and year against the original’s title page. Compare the original contents with the translation’s chapter links and record which relevant pages are available in English and which still need checking [S3 @2026-12-19], [S4 @2026-12-19].
 
 **Chełm edition check.** NYPL lists separate 1954 and 1981 entries under Chełm, with Khelm and Kholm as alternative names [S4 @2026-12-19]. Use the 1954 entry for JewishGen’s Johannesburg volume [S5 @2026-12-19]. For the Tel Aviv volume edited by Sh. Kanc, compare the 1980/81 translation listing with NYPL’s 1981 entry and the Yiddish Book Center’s 1980 record 314181 [S3 @2026-12-19], [S4 @2026-12-19], [S16 @2026-12-19]. Keep the page locators with their own volumes. The Tarbut school chapter starts at p. 207 in the 1954 contents and p. 255 in the 1980/81 contents [S5 @2026-12-19], [S3 @2026-12-19].
@@ -31,6 +33,8 @@ Read the table of contents for institutions and activities connected with the fa
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A Master Name Index query sends the entered name and any place terms to JewishGen. Clear the gate before any identifying query. Obtain permission for identifying details about someone who may be living. Read the town’s chapters directly while clearance is pending.
 
 Search the JewishGen Yizkor Book Master Name Index for the historical subject and follow a hit to the cited book. Check the index’s coverage list for the edition and material indexed. Read the relevant translated chapters directly even after an index miss, then check the corresponding original-language pages for gaps in translation [S6 @2026-12-19], [S3 @2026-12-19].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Google receives the topic and URL prefix. Submit public topic terms only. Keep personal names and family details out of those queries.
 
 For a cross-book topic search, use a Google URL-prefix query with a non-identifying word, such as `site:https://www.jewishgen.org/yizkor/ kasha`. Run each useful spelling as a separate query. A miss applies to the spelling and prefix searched, and Google can omit pages under that prefix. Follow up in the book’s contents [S1 @2026-12-19], [S7 @2026-12-19].
 

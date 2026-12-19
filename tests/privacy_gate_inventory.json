@@ -18514,5 +18514,23 @@
   "kind": "export",
   "action": "Send the packet to the requested recipient",
   "checkpoint": "Before sending a copy outside the research workspace"
+ },
+ {
+  "recipe": "swedish-house-loan-insurance-and-valuation-records.md",
+  "kind": "third-party-tool",
+  "action": "For a historical Swedish property, search Brandförsäkringsverket",
+  "checkpoint": "you submit goes to the Brandförsäkringsverket digital reading room"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Start with the town in JewishGen’s Yizkor Book Project translation browser",
+  "checkpoint": "Use public town names and book titles only for JewishGen’s translation browser"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For a cross-book topic search, use a Google URL-prefix query",
+  "checkpoint": "Google receives the topic and URL prefix"
  }
 ]
