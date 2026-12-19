@@ -3741,7 +3741,7 @@
   "recipe": "new-york-city-vital-certificate-extraction.md",
   "kind": "third-party-tool",
   "action": "If the city search stalls, use the collection links",
-  "checkpoint": "any names, dates or places you would send to MyHeritage that identify people who may be living"
+  "checkpoint": "any names, dates or places you would send to MyHeritage that identify people"
  },
  {
   "recipe": "irish-civil-registration-jurisdiction-recovery.md",
@@ -6309,7 +6309,7 @@
   "recipe": "new-york-city-vital-certificate-extraction.md",
   "kind": "third-party-tool",
   "action": "Search MyHeritage’s separate",
-  "checkpoint": "any names, dates or places you would send to MyHeritage that identify people who may be living"
+  "checkpoint": "any names, dates or places you would send to MyHeritage that identify people"
  },
  {
   "recipe": "norwegian-refugees-in-wartime-sweden.md",
@@ -15333,7 +15333,7 @@
   "recipe": "new-york-city-vital-certificate-extraction.md",
   "kind": "third-party-tool",
   "action": "For a Health Department certificate, search the",
-  "checkpoint": "names and marriage details about anyone who may be living that you would send to the Italian Genealogical Group or FamilySearch"
+  "checkpoint": "names and marriage details that you would send to the Italian Genealogical Group or FamilySearch"
  },
  {
   "recipe": "newspaper-finder-title-coverage.md",

@@ -20,7 +20,7 @@ Use this recipe when a New York City marriage search returns one certificate, or
 
 ## Find digitized vital records
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting a name or record locator that identifies someone who may be living, clear the gate for the fields sent to NYC Historical Vital Records or to the outside index you use.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting a name or identifying record locator, clear the gate for the fields sent to NYC Historical Vital Records or to the outside index you use. Check each destination on its own and obtain permission for details about anyone who may be living.
 
 Open **Historical Vital Records of NYC** from the [DORIS Genealogy page](https://www.nyc.gov/site/records/historical-records/genealogy.page). [S5 @2026-11-21] If you lack a certificate number, try the portal’s name search for the image, according to the video presenter’s advice. [S4† @2026-11-21], [S6 @2026-11-21] If the name search misses, look up the number in an outside index and search the city portal by record type, number, borough and filing year. For a City Clerk marriage license, start with the separate license index and use its license number. [S6 @2026-11-21], [S7 @2026-11-21]
 
@@ -44,7 +44,7 @@ When a birth or death record is unavailable to the public, check whether the wai
 
 If the Birth coverage chart labels a borough and year **Special/delayed births only**, check those entries and keep the ordinary birth series open. [S21], [S23] Preserve the `S` (Special) or `D` (Delayed) suffix if the birth index gives one. [S7]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before querying MyHeritage, clear the gate for any names, dates or places you would send to MyHeritage that identify people who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before querying MyHeritage, clear the gate for any names, dates or places you would send to MyHeritage that identify people. Check query visibility and obtain permission for identifying details about anyone who may be living.
 
 If the city search stalls, use the collection links in the [MyHeritage guide](https://education.myheritage.com/article/new-york-city-vital-records-an-essential-resource-for-researching-american-heritage/) to search Births (1866–1909), Marriages (1866–1949) or Deaths (1866–1948) and open the associated image if available. [S8 @2026-11-21], [S9 @2026-11-21]
 
@@ -56,7 +56,7 @@ Search MyHeritage’s separate [New York City Marriages, 1829-1938](https://www.
 
 For an undigitized record held by the Municipal Archives, use the [Archives’ appointment guidance](https://www.nyc.gov/site/records/about/frequently-asked-questions-new.page) to view available microfilm on site. [S21 @2026-12-11], [S24 @2026-12-11]
 
-**Privacy gate:** <!-- privacy-gate: request --> An order sends names, event details and any record locator for the people named, plus the requester’s contact information, to the NYC Municipal Archives. If any person named may be living, follow the [Record requests rule](../SKILL.md#record-requests) and keep the order as an unsent draft until the gate is clear.
+**Privacy gate:** <!-- privacy-gate: request --> An order sends names, event details and any record locator for the people named, plus the requester’s contact information, to the NYC Municipal Archives. Follow the [Record requests rule](../SKILL.md#record-requests) and keep the order as an unsent draft until the gate is clear. Obtain permission for identifying details about anyone who may be living.
 
 To order a copy of an undigitized certificate held by the Archives, follow the [NYC311 ordering instructions](https://portal.311.nyc.gov/article/?kanumber=KA-02750). Give the name, event type, borough and year, and include the certificate or license number if known. [S21 @2026-12-11], [S12 @2026-12-11], [S24 @2026-12-11]
 
@@ -66,7 +66,7 @@ According to the podcast adviser, seek the City Clerk license as well as the New
 
 Search both filing series separately for a New York City marriage dated 1908–1937. The Health Department registered the officiant’s certificate and the City Clerk kept a separate license series. Look up each result under its own index and keep its own number. [S1 @2026-11-18], [S2 @2026-11-18]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before searching by name, clear the gate for names and marriage details about anyone who may be living that you would send to the Italian Genealogical Group or FamilySearch.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before searching by name, clear the gate for names and marriage details that you would send to the Italian Genealogical Group or FamilySearch. Check each destination on its own and obtain permission for identifying details about anyone who may be living.
 
 For a Health Department certificate, search the [Italian Genealogical Group’s NYC Brides Record Index](https://www.italiangen.org/databases/brides-grooms-marriages/brides-nyc-brides-record-index/) or [FamilySearch’s New York City marriage index](https://www.familysearch.org/en/search/collection/2143225). [S21 @2026-12-11], [S25 @2026-12-11], [S26 @2026-12-11] For a first marriage, start with the bride’s birth surname. [S21 @2026-12-11], [S27 @2026-12-11]
 
