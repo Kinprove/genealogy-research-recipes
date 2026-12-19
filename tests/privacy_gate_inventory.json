@@ -18490,5 +18490,29 @@
   "kind": "third-party-tool",
   "action": "look up the historical name in",
   "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
+ },
+ {
+  "recipe": "swedish-house-loan-insurance-and-valuation-records.md",
+  "kind": "contact",
+  "action": "If the collection needs activation for your account, email",
+  "checkpoint": "Your sender email address and the requested collection name go to Centrum för Näringslivshistoria"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the JewishGen Yizkor Book Master Name Index for the historical subject",
+  "checkpoint": "A Master Name Index query sends the entered name and any place terms to JewishGen"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the JewishGen Yizkor Book Necrology Database for a possible Holocaust victim",
+  "checkpoint": "A necrology query sends the entered name and any town terms to JewishGen"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "export",
+  "action": "Send the packet to the requested recipient",
+  "checkpoint": "Before sending a copy outside the research workspace"
  }
 ]
