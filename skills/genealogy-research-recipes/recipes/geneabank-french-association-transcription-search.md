@@ -32,11 +32,11 @@ A points-bearing account from a participating association gives its holder acces
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The entered names and event details go to the service that runs the contributor's search form. Identify that recipient and clear the [privacy gate](../SKILL.md#privacy-gate) before any identifying query. Obtain permission for identifying details about someone who may be living.
 
-Submit the query in the contributor's form using the act type, commune, year range and minimum identifying details needed. Search each relevant contributor's database separately [S5 @2026-12-19]. Keep the database name with the search result.
+Submit the query in the contributor's public form using the act type, commune, year range and minimum identifying details needed. Ask the account holder to submit any query that requires their account. Search each relevant contributor's database separately [S5 @2026-12-19]. Keep the database name with the search result.
 
 **Privacy gate:** <!-- privacy-gate: request --> The selected transcription request goes to the service that displays the contributor's results. Confirm the recipient of the request and of any account or points authorization before proceeding. Clear the [privacy gate](../SKILL.md#privacy-gate) before requesting identifying details. Use points only when the researcher has authorised the charge.
 
-Opening a selected transcription can debit the account's points [S5 @2026-12-19]. Use the account's points to open a selected transcription only after confirming the charge. Credit the association whose database supplied the hit and keep the association that issued the account separate in the search log.
+Opening a selected transcription can debit the account's points [S5 @2026-12-19]. Ask the account holder to open the selected transcription themselves after checking the charge, including when they are already signed in. Credit the association whose database supplied the transcription and keep the association that issued the account separate in the search log.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The account holder's username and password go to the service handling the GénéaBank sign-in. Before sign-in, identify the service receiving the credentials and clear the [privacy gate](../SKILL.md#privacy-gate). Keep credentials and session access with the account holder.
 

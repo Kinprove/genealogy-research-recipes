@@ -18644,13 +18644,13 @@
  {
   "recipe": "geneabank-french-association-transcription-search.md",
   "kind": "third-party-tool",
-  "action": "Submit the query in the contributor's form",
+  "action": "Submit the query in the contributor's public form",
   "checkpoint": "The entered names and event details go to the service that runs the contributor's search form"
  },
  {
   "recipe": "geneabank-french-association-transcription-search.md",
   "kind": "request",
-  "action": "Use the account's points to open a selected transcription",
+  "action": "Ask the account holder to open the selected transcription themselves",
   "checkpoint": "The selected transcription request goes to the service that displays the contributor's results"
  },
  {
