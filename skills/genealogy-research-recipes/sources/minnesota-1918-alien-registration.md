@@ -1,0 +1,18 @@
+## Sources
+
+- **S1:** Genealogy TV, [Why Did Your Ancestor Do That? 3 Genealogy Case Studies](https://www.youtube.com/watch?v=Qw1ckfget2M). Indexed description excerpt retrieved 2026-12-19. It locates the Minnesota chapter at 07:02. The earlier review logged a pinned presentation transcript read on 2026-12-12. The excerpt is the extent of current access. The watch page and transcript could not be opened for the current review, so the presenter’s family details would require the transcript at 07:02 or the declaration’s SAM 169 reel and frame.
+- **S2:** Minnesota Historical Society Library, [Naturalization & Immigration Records: Step 5, Other MN Records](https://libguides.mnhs.org/naturalization/s5). Read 2026-12-19. Covers the collection’s scope, index selection, SAM 169 and SAM 169-I, access routes and terms for the types of naturalization papers.
+- **S3:** Minnesota Historical Society, [Inventory of Alien Registration and Declaration of Holdings Forms and Index](https://storage.googleapis.com/mnhs-finding-aids-public/library/findaids/gr00947.html). Read 2026-12-19. Consulted the scope, restrictions, film access and the index and forms container lists, including separate city arrangements and the Duluth gap. The inventory describes the records and their location.
+- **S4:** Iron Range Research Center, [Search Records](https://www.ironrangeresearchcenter.org/search/). Read 2026-12-19. Review stopped at the public search form, including name, county and Record Type. The collection label comes from S2.
+- **S5:** Minnesota Historical Society, [1918 Alien Registration Record Search Request](https://shop.mnhs.org/products/1918-alien-registration-record-search-request). Public product-page snapshot read 2026-12-19. It shows required full name and 1918 county. A more recently indexed excerpt for the same URL shows required full name, roll and frame. The recipe uses the public service route and leaves the field selection to the live form. The checkout and order availability were unverified.
+- **S6:** Minnesota Historical Society, [InterLibrary Loan](https://www.mnhs.org/library/services/interlibrary-loan). Read 2026-12-19. Consulted the section on obtaining Gale Family Library microfilm through a local library.
+- **S7:** Minnesota Commission of Public Safety, [Alien Registration and Declaration of Holdings, document 3, pp. 22–23](https://www.theworldwar.org/sites/default/files/2022-03/wwi-immigration.pdf#page=22), reproduced in a Gilder Lehrman Institute teaching packet, courtesy of the National World War I Museum and Memorial. Read the reproduced form text on 2026-12-19. Consulted questions 22–35 and the oath. This is a blank form, with no case-specific answers.
+- **S8:** Minnesota Commission of Public Safety, [Report of the Minnesota Commission of Public Safety, February 5, 1918 registration order and appended form, pp. 100–103](https://upload.wikimedia.org/wikipedia/commons/1/16/Report_of_Minnesota_Commission_of_Public_Safety_%28IA_reportofminnesot00minnrich%29.pdf#page=105). Read the order and form on 2026-12-19. Consulted the federal-registration exception, form questions and oath in the digitized report.
+
+## Credits
+
+- Kinprove — Workflow and synthesis original to this recipe (kinprove-original)
+- Genealogy TV, S1 — Registration search and interpretation workflow adapted from the credited presentation (adapted)
+- Minnesota Historical Society Library, S2, and Minnesota Historical Society, S3, S5 and S6 — Research guidance and record descriptions paraphrased with attribution (adapted)
+- Iron Range Research Center, S4 — Search form described with attribution (adapted)
+- Minnesota Commission of Public Safety, S7 and S8 — Registration questions and scope paraphrased with attribution (adapted)
