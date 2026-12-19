@@ -18486,6 +18486,12 @@
   "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
  },
  {
+  "recipe": "british-jewry-book-of-honour-recovery.md",
+  "kind": "third-party-tool",
+  "action": "look up the historical name in",
+  "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
+ },
+ {
   "recipe": "canadian-census-interpretation.md",
   "kind": "third-party-tool",
   "action": "After a 1911 name-search miss in LAC Census Search, search for the deceased person by name",
