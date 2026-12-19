@@ -36,6 +36,8 @@ In birth mode, hover over a flag to read the place and country in the tooltip, t
 
 A recognized modern country at the end of the place field takes precedence when assigning the flag. When the entry lacks a country, treat any assigned country flag as a present-day geolocation estimate. A Polish flag for `Danzig` reflects that estimate, so establish the jurisdiction for the event date separately [S2 @2026-11-21] [S3 @2026-11-21].
 
+To look for migration leads, scan one branch across generations in Fan view using birth and baptism flags. Repeat on the same branch with death and burial flags [S2 @2026-12-19] [S6 @2026-12-19]. When a parent and child show different flags in the same pass, check the event type, date and recorded locality on both profiles before narrowing the record search [S3 @2026-12-19]. Leave the route unresolved until dated records establish it.
+
 For a Genetic Group lead, scan the branch across generations in Fan view using the default birth and baptism setting. Check the recorded locality and event type behind each modern country flag [S2 @2026-12-08]. Compare those localities with **Top Places**, the cities and countries where members of the group lived during the selected period. Choose the available periods that best fit the events you are comparing [S5 @2026-12-08]. Use geographic overlap to prioritize branch research. Leave the branch associated with the assignment unresolved until independent evidence links it.
 
 In **Settings**, select U.S. state or Canadian provincial breakdowns when auditing places at that level. Inspect the existing wording first. With U.S. state flags enabled, `Los Angeles, CA` can supply the California flag [S2 @2026-11-21] [S3 @2026-11-21].
