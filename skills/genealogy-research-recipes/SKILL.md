@@ -810,6 +810,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/swedish-land-title-record-recovery.md` — Follow a Swedish parcel through land-title books, court protocols and earlier records when a name search fails.
 - `recipes/swedish-military-record-routing.md` — Route a Swedish soldier, sailor, officer or conscript to the military series that survive for his type and period.
 - `recipes/swedish-noble-pedigree-record-recovery.md` — Trace a Swedish noble branch from the Minerva pedigree to letters of arms, family submissions and cited evidence.
+- `recipes/swedish-building-protection-records.md` — Trace a Swedish building’s heritage label to the designation, protection area or detailed plan provision that actually applies.
 - `recipes/swedish-realm-pulpit-notice-recovery.md` — Trace a Swedish or Finnish pulpit notice from the printed mandate or chapter circular to evidence of reading in a named parish.
 - `recipes/aland-sea-post-route-evidence.md` — Use the Swedish–Finnish postal service periods and route guides to test whether an eighteenth-century traveler could take a reported crossing.
 - `recipes/baltic-passenger-and-passport-recovery.md` — Use G-gruppen’s Baltic traveller database and source table to distinguish an actual passage from the issuance of a passport.
@@ -1196,6 +1197,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/masonic-lodge-membership-recovery.md` — Identify a Masonic lodge from a grave marker, notice or card, then verify the member and office in the records of the right jurisdiction.
 - `recipes/olympic-participation-records.md` — Check Olympic results and trials, then route Olympic publications and archival files to the right finding aid.
 - `recipes/labor-union-archive-recovery.md` — Use labor archives directories and repository finding aids to trace a historical union local and choose a series that could name a member.
+- `recipes/baseball-card-issue-and-ownership.md` — Identify an inherited baseball card by its issue marks and determine when the particular card or box entered the family.
 
 ### Family papers, photographs, oral history and heraldry
 
