@@ -24,9 +24,17 @@ Read the closing attestation before assigning any signature or mark. From the av
 
 **Record signing and oral acknowledgment separately.** The Randers glovers' guild approval of 26 March 1734 reports collectively that the masters signed the agreement of 19 March in their own hands and acknowledged it orally at the meeting [S5]. Attribute both acts to the group as stated. Consult the agreement and its subscriptions before assigning a physical signature to an individual master.
 
+**Record who presented the instrument, whose seal it bore and what the court says was written.** On 17 May 1667, Jens Andersen Hvas presented Helle Jensdatter’s contract on her behalf. The Århus edition describes a three-letter subscription and an impression from her late husband’s signet. Keep the letter count and seal ownership in separate fields. Check the original or a legible image for the letters, their position and any evidence of whose hand made them [S4].
+
+## Trace the signed instrument
+
+When two court entries refer to a signed instrument, log the terms and attributed hand under each sitting. In Rasmus Trøye’s case against Anne Rasmusdatter, the Århus entries for 3 and 17 March 1636 report 22 and 23 daler, respectively. Both name Anne as the issuer and attribute the subscription to Birgitte Jensdatter. The reported document dates are `x/1 1635` and `1635`. Carry both locators to the original entries and seek the underlying instrument before identifying the amount, date or hand [S4].
+
 ## Bound the inference about writing ability
 
 From the available excerpt, treat a personally written name as evidence that the signer could write that name on that occasion [S1†]. Leave reading ability, schooling and broader writing ability open. Consider paper and writing tools before judging an interrupted or hesitant hand, and compare the record’s form before inferring ability from a blank space [S2].
+
+**Attribute a claim of guided signing to its speaker.** In the published edition of Viborg Landsting’s judgment of 28 February 1638, folio 54, the recital of the Skodborg ruling describes Niels Tomasen as unable to read or write. The claim that the clerk guided his hand is attributed to Tomasen. The Landsting set aside the lower ruling on the stated procedural ground. Keep attribution of the hand and assistance open while looking for the written statement and evidence of its execution [S8].
 
 ## Build a dated comparison series
 
@@ -35,5 +43,13 @@ From the available excerpt, gather dated known autographs from records where the
 From the available excerpt, compare the emigrant’s own signature with the clerk’s rendering in the same act when both survive [S1†]. Use the signature to record how the emigrant wrote the name on that occasion and to propose a spelling for origin records.
 
 **Distinguish a proposed handwriting comparison from a result.** Record who proposed the samples and check whether the comparison was ordered, undertaken or reported. In the Århus court-book edition for 27 August 1668, Anne, widow of Rasmus Lassen, disputed the hand of a letter dated 9 June 1653 and proposed comparison with Lassen's books. The court ordered payment while the letter stood uncancelled [S4]. Cite that disposition to the hearing and leave the result of any handwriting comparison open until you find it recorded.
+
+## Check what a historical seal notice actually says
+
+Record the identified signet, the reported loss or recovery and the notice date separately. Copy the notice’s own time boundary. Niels Rasmussen’s 18 August 1636 Århus notice uses `herefter denne dag` for the period after that day [S4]. Under 1 April 1637 in Hvetbo, Morten Pedersen’s notice uses `fra i dag` for the period starting that day [S6]. Compare the terms with any evidence for when the questioned impression was made. Keep an unrecorded sealing date open.
+
+For a recovered signet, record the reported interval at its original precision. The Kær entry of 2 August 1631 says Christen Christensen Hjulmand’s signet went missing around Christmas and was back in his possession by the notice. His statement addresses papers made in the interval. Use that interval to identify which papers need their own execution evidence [S7].
+
+**Separate visible features from claims about concealed contents.** In the Peder Ibsen proceeding, Viborg Landsting’s judgment book, series C, folio 40, reports paper visible in the wax and attributes to Ibsen the claim that it contained a protest. The court left the seal unopened and found the alleged compulsion insufficiently proved. Record the visible feature, Ibsen’s statement and what the court decided separately. Leave the words of the enclosed paper open unless another witness supplies them [S8].
 
 [Source bibliography and credits](../sources/historical-signature-evidence.md).

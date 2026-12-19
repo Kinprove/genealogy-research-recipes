@@ -18634,5 +18634,11 @@
   "kind": "third-party-tool",
   "action": "search for the court as *arkivskaber* (creator)",
   "checkpoint": "A catalogue query sends the creator, series terms and any period filter to Rigsarkivet"
+ },
+ {
+  "recipe": "portuguese-emigration-to-brazil-record-chain.md",
+  "kind": "third-party-tool",
+  "action": "Search the traveler’s name and, when known, the vessel",
+  "checkpoint": "The traveler’s name and any vessel terms go to the Biblioteca Nacional’s Hemeroteca search."
  }
 ]

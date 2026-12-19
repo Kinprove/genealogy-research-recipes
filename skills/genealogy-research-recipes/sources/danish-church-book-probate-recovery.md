@@ -62,6 +62,34 @@
 
 - **S31:** [Arkivalieronline, Folketællinger series list](https://arkivalieronline.rigsarkivet.dk/da/rif/rif-collection/7). Reviewed 2026-12-19, catalogue, access read. Read 2026-12-19. Used the series headings that distinguish census years and areas, including the 1940 series. No individual census images were inspected.
 
+- **S32:** [Erik Brejl, Private personarkiver A](https://www.brejl.dk/privatA.html). Read 2026-12-19. Laurids Arrøe, no. 61, item 1, abstracts a certificate giving home baptism on 27 May 1807 and presentation at Hjerk church on 22 July 1807. The certificate and church book were outside this check.
+
+- **S33:** [Erik Brejl, Private personarkiver B](https://www.brejl.dk/privatB.html). Read 2026-12-19. Peder Bech, no. 108, item 2, abstracts Morten Christian’s certificate with birth on 1 July 1802 and home baptism on 4 July 1802. The certificate and church book were outside this check.
+
+- **S34:** [Erik Brejl, Private personarkiver G](https://www.brejl.dk/privatG.html). Read 2026-12-19. Peder Gjørup, no. 611, item 1, abstracts the presentation at Viborg Nørre church on 31 January 1779. The certificate and church book were outside this check.
+
+- **S35:** [Rigsarkivet, Københavnske skifter – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/skifter-og-testamenter/koebenhavnske-skifter-kom-godt-i-gang/). Read 2026-12-19. The 1679–1771 Københavns Skiftekommission section distinguishes its authority from Hofretten and Borgretten and identifies the joint register for the original letters, drafts and other series.
+
+- **S36:** [Erik Brejl, København originale skiftebreve](https://www.brejl.dk/kbhbreve.html). Read 2026-12-19. Community edition. The later annual headings contain entry 30 (1698, dated 24 November 1697), 187 (1743, dated 12 August 1741), 486 (1753, dated 26 June 1748), 691 (1756, dated 18 May 1752) and 854 (1758, dated 17 September 1757). Abstract 4 refers to draft 120. Abstract 208, dated 22 October 1742, case 24, opslag 383, records Burg, reports a missing online opening and cites draft 2026. Images and current item-level coverage were outside this check.
+
+- **S37:** [Arkivalieronline, Københavns Byting, Københavns Skiftekommission, Originale skiftebreve](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/16/964325/21398179). Read 2026-12-19. The contents list identifies dated and numbered bundles, including 1698, 1742 cases 4–47 and 1743 cases 2–11. The viewer link opened a shell. Individual images were outside this check.
+
+- **S38:** [Erik Brejl, København konceptskifter side 1](https://www.brejl.dk/kbhkoncept.html). Read 2026-12-19. Community edition. Abstract 120, Bernt Olufsen Høj, case 13, opslag 63, points back to Originale skiftebreve abstract 4. The draft image was outside this check.
+
+- **S39:** [Erik Brejl, København konceptskifter 3](https://www.brejl.dk/kbhkoncept3.html). Read 2026-12-19. Community edition. Under the 1743 heading, abstract 2026, dated 30 October 1742, case 112, opslag 170, identifies Bouquet, Judith and the same address and occupation, and points back to Originale skiftebreve abstract 208. The draft image was outside this check.
+
+- **S40:** [Arkivalieronline, Københavns Byting, Københavns Skiftekommission, Konceptskifter](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/16/964325/17056118). Read 2026-12-19. The contents list identifies the distinct draft series and its dated and numbered bundles, including 1743 cases 102–124. Individual images were outside this check.
+
+- **S41:** [Erik Brejl, Vejle skifteuddrag](https://www.brejl.dk/vejle.html). Read 2026-12-19. The Vejle Byfoged section for letters outside the probate protocols identifies B 69-273, headed 1762–1784, nos. 149–158. Abstract 723 gives 1761 and no. 149 and reports missing portions of the pages. The original letter, protocol and present catalogue unit were outside this check.
+
+- **S42:** [Flemming Aagaard Winther, Den Ældre Slægt Pontoppidan](https://www.brejl.dk/flpontop.pdf#page=12). Read footnote 119 on 2026-12-19. The manuscript cites the defective 1761 Vejle letter, B 69-273, letter 149, and Brejl abstract 723. It points to the same letter. The original was outside this check.
+
+- **S43:** [Niels Sørensen, Øster Lisbjerg herreds skifteuddrag](https://www.brejl.dk/Niels/olisbjerg.html). Read 2026-12-19. Community edition. The note before no. 783 under Kalø Gods, 1838–1850 names the children’s death notices omitted from the following abstracts. Original protocol pages and current catalogue access for the block were outside this check.
+
+- **S44:** [Niels Sørensen, Houlbjerg herreds skifteuddrag](https://www.brejl.dk/Niels/houlbjerg.html). Read 2026-12-19. Community edition. In the Bidstrup Gods, Skanderborg amt sections, check abstracts 481 (28 February 1823, p. 68), 493 (4 October 1824, p. 90), 551 (15 June 1829, p. 183) and 682 (24 August 1832, p. 32) for child death reports, reported relationships and lack of an estate to inherit. Original notices and burials were outside this check.
+
+- **S45:** [Rigsarkivet Daisy, Bidstrup Gods, Skifteprotokol](https://daisy.rigsarkivet.dk/arkivserie_detaljer?a=&b=&c=bidstrup+gods&d=1&dir=&e=2023&ed=&ep=&epid=&es=&f=&faid=&g=&gsc=&h=&heid=10888649&henid=10888649&int=&m2rid=&meid=&ngid=548570&ngnid=&side=&sort=). Read 2026-12-19. Daisy identifies the creator and series, 1719–1850, and a link to Arkivalieronline. The image viewer did not expose individual notices in this check.
+
 ## Credits
 
 - Rigsarkivet guides and Dansk Demografisk Database pages in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -72,4 +100,7 @@
 - Erik Brejl’s Vejle clerical probate extracts (S27) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
 - The Family History Guide's Arkivalieronline recommendation (S28) — Rights reserved by the rights holder, paraphrased from the supplied excerpt with attribution (adapted)
 - Rigsarkivet's census guide and Arkivalieronline catalogue (S29–S31) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
+- Erik Brejl’s private archive and probate abstracts (S32–S34, S36, S38–S39 and S41) and Flemming Aagaard Winther’s Pontoppidan manuscript (S42) — Rights reserved by the respective rights holders, paraphrased with attribution (adapted)
+- Niels Sørensen’s Kalø and Bidstrup abstracts (S43–S44) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
+- Rigsarkivet’s Copenhagen guide and catalogue listings (S35, S37, S40 and S45) — Archival guidance and descriptions paraphrased with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)

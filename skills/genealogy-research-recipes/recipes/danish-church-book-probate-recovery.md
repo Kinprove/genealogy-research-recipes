@@ -65,6 +65,8 @@ Some parishes kept lists of people moving in and out (af- og tilgangslister) in 
 
 Use the other entries to link people. A baptism names the child, the parents and their residence; the godparents were often relatives of the parents. A confirmation names the confirmand, the parents or the master (husbond) and their residence, often says whether a parent was dead, and in older books gives grades. A marriage names the couple and their residence, may name their parents, and names the sureties (forlovere), normally close male relatives. A newer burial entry may name the parents and spouse and the couple's last common residence. A confirmand described as the child of a late ("afdøde") parent dates that parent's death before the confirmation, so search the burials backwards from it. [S2]
 
+If a private baptism certificate gives several dates, label birth, home baptism (*hjemmedøbt*) and presentation in church (*fremstillet*) separately. Brejl’s abstracts give a July birth and home baptism for Morten Christian [S33], home baptism and later presentation at Hjerk for Laurids Arrøe [S32], and only a presentation date for Peder Gjørup [S34]. Carry the church named for presentation into the relevant parish search. Leave any unstated birth or baptism date open and check the certificate and matching parish entry.
+
 Church books after 1925 can contain CPR (personal identity) numbers and fall under a 100-year access period. In the books on Arkivalieronline, CPR numbers are blurred, and from 1892 the remarks column of the birth lists is blurred. [S1 @2026-11-18] A blurred field is withheld and an unscanned book is offline; neither is missing, so do not record either as a nil.
 
 ## Trace a historical cause of death
@@ -154,6 +156,14 @@ Some groups had their own probate authority:
 - **Navy crews, their spouses and children, 1659–1771:** the Underadmiralitetsretten, whose oldest surviving probates are from 1659. Its probate books and their registers are scanned; its other series are seen in the reading room. After 1771 navy probates were handled like other citizens'. [S7 @2026-11-18]
 - **Jewish citizens before 1814:** Det Mosaiske Troessamfund. Its probates survive from 1760, without finding aids, in four series kept in date order. [S8 @2026-11-18]
 
+### Follow annual filings and drafts in Copenhagen
+
+For cases routed to Københavns Skiftekommission before the 1771 reorganization, use its joint register to get the series and reference. Arkivalieronline lists *Originale skiftebreve* and *Konceptskifter* under Københavns Byting, Københavns Skiftekommission. The two series have their own dated and numbered units. [S35 @2026-12-19] [S37 @2026-12-19] [S40 @2026-12-19]
+
+When a name search tied to the event year misses, check the opening entries of nearby and later annual units. Keep the unit heading, case number, image (*opslag*) and the date written for the entry in separate fields. In Brejl’s *Originale skiftebreve*, Agnethe Cathrine appears under 1743, case 2, opslag 2, with a printed date of 12 August 1741. Check the original document before assigning that date to a particular event. [S36]
+
+When an original letter and draft point to each other, open and cite each with its own series and locator. For Bernt Olufsen, *Originale skiftebreve* abstract 4 points to *Konceptskifte* abstract 120, which points back [S36] [S38]. The original-letter abstract 208 reports an online gap at the opening and calls the subject Burg. Draft abstract 2026 points back and gives Bouquet, with the same occupation, address and wife Judith. Compare both documents and attribute the date and wording to the record that supplies them. The reported opening stays unchecked until you can inspect it. [S36] [S39]
+
 ### Follow references across estate probate books
 
 Treat square-bracketed details in Brejl's Barritskov G 365-5 extracts as the compiler's additions. Verify each detail in the church register, census or other source that supplies it, and cite that source for the detail. [S25]
@@ -167,6 +177,16 @@ Read *Afkald* in Brejl's Barritskov extracts as an inheritance release. Use *fra
 When using Brejl’s Vejle clerical probate abstracts, check whether he flags missing leaves before reporting a negative search. He describes the Holmans herred protocol C 37F-3 as a fragment missing fols. 1–71, with an abstract on fol. 72. Check the surviving pages in the original series and record their coverage before ruling out a case. [S27]
 
 Read the role and the relationship separately. Brejl’s Vejle introduction says he sometimes leaves a lavværge or formynder out of the role list when he has already identified the person as family. Check the original probate’s wording before concluding that a listed relative held no such role. [S27]
+
+If a Vejle Byfoged probate search misses in the protocol, also check the separate letters listed as *Skiftebreve, der ikke er indført i skifteprotokollen*. Brejl’s abstract 723 gives 1761 for letter 149 in B 69-273, although the bundle heading is 1762–1784. The Pontoppidan manuscript gives the same locator and describes the letter as defective. Use the bundle and letter number, inspect the surviving wording and record the coverage of the protocol search separately. [S41] [S42]
+
+### Look for children’s death notices in estate protocols
+
+For a child who left little or nothing to divide, check short death notices within the estate’s probate protocol as well as any separately catalogued death register. For Bidstrup Gods, Daisy identifies *Skifteprotokol*, 1719–1850. [S45 @2026-12-19]
+
+Browse by date and locality and look for the child under a parent or other named notifier. Bidstrup abstracts 481 and 551 include reports made by a grandfather and a servant. Nos. 493 and 682 record children who left nothing to inherit. Keep the notifier, stated parentage, age, any place of death and the notice date under their own labels. Check the original notice and seek the corresponding burial for an independent date or identity check. [S44]
+
+Check whether the abstract transcribes these notices before reporting a miss. In the Kalø Gods block for 1838–1850 immediately before no. 783, Sørensen says that the following abstracts leave out children’s death notices without special details. Browse the original protocol for the child’s date and locality and record the pages you inspected. Keep the omission rule tied to that block. [S43]
 
 ### Use a Gazette notice to locate a probate
 
