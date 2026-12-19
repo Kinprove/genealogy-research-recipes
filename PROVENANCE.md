@@ -3046,7 +3046,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `gedmatch-practical-dna-workflows#C-gedcom-tree-comparison` | platform-ui | 2026-11-19 | 2027-05-18 | H12, S26, H14, S27, H13 |
 | `gedmatch-practical-dna-workflows#C-ancestrydna-cross-company-matching` | platform-ui | 2026-09-27 | 2027-03-26 | H20, S31, H3 |
 | `gedmatch-practical-dna-workflows#C-ancestrydna-upload-and-basic-matching-fee` | fee | 2026-12-18 | 2027-03-18 | H21, H3 |
-| `gedmatch-practical-dna-workflows#C-terms-scripted-session-use` | platform-ui | 2026-12-10 | 2027-06-08 | H22 |
+| `gedmatch-practical-dna-workflows#C-terms-scripted-session-use` | platform-ui | 2026-12-19 | 2027-06-17 | H22 |
 | `gedmatch-practical-dna-workflows#C-roh-report-thresholds` | platform-ui | 2026-12-11 | 2027-06-09 | H23, S32 |
 | `gedmatch-practical-dna-workflows#C-geographic-ancestor-project-scope` | platform-ui | 2026-12-11 | 2027-06-09 | S34, S35, S36 |
 | `gedmatch-practical-dna-workflows#C-ancestor-project-kit-link` | platform-ui | 2026-12-11 | 2027-06-09 | S36 |
