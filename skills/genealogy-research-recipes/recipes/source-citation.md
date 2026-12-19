@@ -116,6 +116,16 @@ When saving a register crop, record the year and place from the full page alongs
 
 Copy an archival file number as cited and identify the numbering system. In one set of parish extracts the compiler says inventory 3 was renumbered and marks file 964 as new [B4]. No concordance accompanies the post. Check the dated catalogue or concordance for a matching record description before adopting a replacement number.
 
+In a local genealogy project, use the repository call-number field for the holder's
+shelfmark. Match the field by its definition when it is labelled **Cota**, **Número de
+catálogo** or **Número de chamada**. If the shelfmark is reused across parishes, keep
+the parish or its full catalogue reference with the shelfmark in the source identification
+[B180] [B181].
+
+If the local repository form defines **Suporte** as the medium consulted, enter the
+medium of the copy you actually used. For a register read on microfilm, give the film as
+the medium and retain the book's identity with the original record [B180] [B181].
+
 When an old volume-and-page citation fails to locate the entry, look up the name and date in
 the later index if one exists and check which pagination it uses. For an old probate abstract
 whose volume number does not match, compare volume labels and date ranges in the repository's
@@ -189,6 +199,12 @@ Before citing an apparent print page number from an e-text, match its edition to
 locate the passage on the printed page. If the edition or pagination stays unresolved, cite
 the e-text with its own locator [B43] [B44].
 
+In the second edition of *Aarhus-Winther-Slægten*, read `ff.` after a page number as
+“and following pages.” Start at the printed page in the cited edition, read through the
+passage you use, and cite the page span you verified [B178]. For entry no. 44, follow
+`133 ff.` into Axel Kofod's 1934 edition. It gives Peder Jørgen's tutoring on p. 133 and
+his examinations on p. 135 [B178] [B179].
+
 When viewing digitized U.S. National Archives microfilm through another provider, inspect the
 opening title frames for the publication title, publication number and roll number. Cite the
 identified publication with its roll and frame numbers when present. Keep the provider and its
@@ -224,6 +240,12 @@ When an article quotes a memorial preserved in meeting minutes, cite the publica
 passage you read. Credit the quoted words to the memorial's named author and give the
 society's minutes and their date in a separate layer, as identified by the publication
 you consulted [B160] [B161].
+
+Read `cit.e.` in the second edition of *Aarhus-Winther-Slægten* as “quoted from.”
+Record the named intermediary as the compilation's reported source and follow its record
+reference when it supplies one. On p. 17, entry no. 16 names Nygård's slips as the
+intermediary for the Hadbjerg parish register, 1704, p. 65. Keep the register as a lead
+until you inspect it [B178].
 
 For an entry read on a borrowed preservation reel, cite the record reproduced on the
 reel first. Give its creator, title, date, repository when known, and entry locator
@@ -536,6 +558,33 @@ formatted draft [B99] [B104].
 
 ## Connect the citation to the evidence
 
+In a local genealogy project, move any quick reference saved in an event note into the
+dedicated source and citation fields. Associate the citation with the event and check that
+it appears in the source list and in the intended report footnote or bibliography [B180].
+
+Give a parish or notarial volume a display title that identifies it in the local source
+list and report. Use the distinguishing details, such as parish, shelfmark, record type
+and date range, and preserve the volume's own label in the source record. If the parish
+is the documented creator, record it in **Autor** or its equivalent. Omit a repeated parish
+name from the display title only if the list and citation still identify the volume. Keep
+the full title when using **Abreviatura** or its equivalent as a short label for a long
+title, and check the label in the source list [B180].
+
+If the catalogue and volume show that separate baptism, marriage and death references
+point into one mixed register, use one local source entry for the physical volume and keep
+each section reference and entry locator with its event citation [B180] [B183]. For the
+Espinho example reported by GenealogiaFB, start with the parish, shelfmark B-450 and volume
+date range 1563–1691 when tracing the separate section references [B180].
+
+For a delayed baptism entry that gives both dates, enter the date the clerk recorded
+the entry in the local citation's recording-date field, such as **Data de registo na
+fonte**. Use the date of the baptism for the event [B180].
+
+If a local citation form asks for confidence, choose among its defined levels for the
+specific statement. Check how the informant knew the fact and how it reached the record.
+Assess firsthand and secondhand statements separately even when they appear in the same
+record [B180] [B182].
+
 When a history thesis lists only the paper source, check its notes and methods for the
 format the author consulted. Leave that field unresolved if the citation is all you have.
 The Finnish thesis study discussed in the source describes authors naming a paper source
@@ -743,6 +792,17 @@ item details and attach it to the person or fact it supports [N16 @2026-12-12]
 citations [N17 @2026-12-12].
 
 ### Diagnose attachment scope and retain the source image during correction
+
+In a local project with sync disabled, attach an identified photograph of the ceremony
+to the event's media when the program offers that association [B180]. Use documented provenance
+or event details to check what the photograph depicts. Treat a person's recognition as
+their attributed claim and exclude facial resemblance from the identity evidence.
+
+When keeping a complete *Inquirição de Genere* in a local project with sync disabled,
+attach the image set once to the source entry, as a single PDF if supported [B180]. Point
+each event's citation to the page or folio that supports it in that shared copy. When you
+use an owner's scan of a privately held document, keep it with the local source entry and
+identify the original separately from the scan and its maker [B180].
 
 When an image appears in person media but not in a source preview, inspect the
 person-media link and the source attachment separately. Record the expected
