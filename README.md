@@ -867,7 +867,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Search candidate jurisdictions for a missing marriage](skills/genealogy-research-recipes/recipes/missing-marriage-jurisdiction-search.md)
 - [Recover a New Hampshire vital event across state, town and church records](skills/genealogy-research-recipes/recipes/new-hampshire-vital-record-access-and-substitutes.md)
 - [Follow a New Jersey marriage index entry to the underlying record](skills/genealogy-research-recipes/recipes/new-jersey-marriage-index-recovery.md)
-- [Read New York City Clerk marriage packets and historical birth certificates](skills/genealogy-research-recipes/recipes/new-york-city-vital-certificate-extraction.md)
+- [Read New York City Clerk marriage packets and historical vital certificates](skills/genealogy-research-recipes/recipes/new-york-city-vital-certificate-extraction.md)
 - [Read a Pennsylvania German birth and baptism certificate](skills/genealogy-research-recipes/recipes/pennsylvania-german-fraktur-baptism-certificates.md)
 - [Recover Pennsylvania marriage licenses, returns and state copies](skills/genealogy-research-recipes/recipes/pennsylvania-marriage-licenses-and-returns.md)
 - [Find the custodian of a U.S. church record before calling it missing](skills/genealogy-research-recipes/recipes/us-church-record-custody.md)

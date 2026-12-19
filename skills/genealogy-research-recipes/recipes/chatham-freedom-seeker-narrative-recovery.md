@@ -20,13 +20,13 @@ Use this recipe to reconstruct the community a freedom seeker may have encounter
 
 ## Open the Chatham account
 
-Open the Internet Archive copy of Benjamin Drew’s 1856 *A North-Side View of Slavery* at the Chatham heading on printed page 234 [S2], [S4]. Read pages 234–238 for Drew’s town account. Use the contents to locate the individual narratives that follow it under Chatham, up to the Buxton heading on page 291 [S2], [S4].
+Open the Internet Archive copy of Benjamin Drew’s 1856 *A North-Side View of Slavery* at the Chatham heading on printed page 234 [S2], [S4]. Read Drew’s town account from page 234 to the J. C. Brown heading on page 239 [S6]. Use the contents to locate the individual narratives that follow it under Chatham, up to the Buxton heading on page 291 [S2], [S4].
 
-On page 234, use the trades Drew describes as community leads. Keep his town examples, including mills and shops, separate from the farms and gardens he places in the environs [S2], [S3]. On page 236, record the separate public school Drew visited and the private school taught by Alfred Whipper as distinct leads [S2].
+On page 234, use the trades Drew describes as community leads. Keep his town examples, including mills and shops, separate from the farms and gardens he places in the environs [S2], [S3]. On page 236, record the separate public school Drew visited and the private school taught by Alfred Whipper as distinct leads [S5].
 
 On pages 236–237, attribute the True Band’s school and relief objectives to the answer Drew received without an identified speaker. Attribute the results described for Malden and other bands to the reports Drew relays [S2], [S3]. Require a passage or a separate record identifying the person before assigning them a trade, school, True Band membership or receipt of aid.
 
-For continuing arrivals, read J. C. Brown’s testimony on page 247. Attribute the report of ongoing immigration, especially of people escaping slavery, to Brown [S2]. Use a record that identifies the arrivals to establish who came and when.
+For continuing arrivals, read J. C. Brown’s testimony on page 247. Attribute the report of ongoing immigration, especially of people escaping slavery, to Brown [S2], [S6], [S7]. Use a record that identifies the arrivals to establish who came and when.
 
 According to the Genealogy Just Ask excerpt, the author uses Drew’s account to describe the town Andrew Nelms, identified in the post as Andrew Smith, would have encountered [S1†].
 

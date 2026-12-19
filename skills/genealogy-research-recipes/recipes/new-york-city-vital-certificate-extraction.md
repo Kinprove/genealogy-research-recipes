@@ -1,7 +1,7 @@
 ---
 id: "new-york-city-vital-certificate-extraction"
-title: "Read New York City Clerk marriage packets and historical birth certificates"
-summary: "Recover both New York City marriage filings in 1908–1937 and extract birthplace and sibling clues from historical birth certificates."
+title: "Read New York City Clerk marriage packets and historical vital certificates"
+summary: "Recover both New York City marriage filings in 1908–1937 and read family details in historical birth and death certificates."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
@@ -14,9 +14,9 @@ capabilities: {"browse": ["public catalogues, documentation and historical recor
 router: {"section": "United States", "group": "People, vital and church records", "order": 2650}
 ---
 
-# Read New York City Clerk marriage packets and historical birth certificates
+# Read New York City Clerk marriage packets and historical vital certificates
 
-Use this recipe when a New York City marriage search returns one certificate, or an early city birth index leaves the family’s origin or earlier children unresolved.
+Use this recipe when a New York City marriage search returns one certificate, or when an early birth or death index leaves family relationships, origins or ages unresolved.
 
 ## Find digitized vital records
 
