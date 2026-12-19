@@ -18,11 +18,11 @@ router: {"section": "Records by type", "group": "Wars, persecution and displacem
 
 ## Contents
 
-- [Identify the court before selecting a series](#identify-the-court-before-selecting-a-series)
-- [Distinguish a prosecution from a dispute over words](#distinguish-a-prosecution-from-a-dispute-over-words)
-- [Read the sequence of statements](#read-the-sequence-of-statements)
-- [Read Danish panel oaths and reviews](#read-danish-panel-oaths-and-reviews)
-- [Verify the disposition](#verify-the-disposition)
+- Identify the court before selecting a series
+- Distinguish a prosecution from a dispute over words
+- Read the sequence of statements
+- Read Danish panel oaths and reviews
+- Verify the disposition
 
 ## Identify the court before selecting a series
 
