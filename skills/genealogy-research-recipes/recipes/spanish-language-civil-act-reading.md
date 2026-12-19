@@ -40,6 +40,8 @@ Separate what the witnesses say about knowing the couple from what they say abou
 
 Read the death informant’s stated relationship before weighting details about the deceased’s parentage or origin. If the relationship is unclear, compare civil birth and marriage acts for the informant and the deceased for a common relative or an in-law link. If the deceased’s age and parents are missing, carry the reported place of origin into a search of birth or marriage acts and test it against the resulting records [S1].
 
+In a historical Chilean death entry, transcribe the reported age with any qualifier. The 1930 civil-registration law allowed the supporting certificate to report an approximate age and lists kin, household occupants and certain officials among those who could report a death [S5]. Use the age as a birth search interval at the precision given and compare independently matched records made closer to birth. If the declarant was sent to report the death, or their basis of knowledge is unclear, check each reported parent’s name against a matched birth or baptism entry or other direct parentage record [S4].
+
 For a *mortinato*, check the birth and death series and any separate fetal-death series for the jurisdiction and year. Use parents’ names and event date when the entry identifies the child as *N.N.*, *infante* or *párvulo*. Under Spain’s 1958 regulation, follow the *Libro Diario* to the distinct *legajo de abortos* when that rule applies, and preserve whether the entry places death before, during or after delivery [S1], [S3].
 
 ## 5. Locate a supporting file without sharing family details prematurely

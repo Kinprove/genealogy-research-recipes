@@ -173,6 +173,10 @@ only the name in an online tool that offers phonetic transliteration into that s
 Search the database's name field with each generated spelling separately [S94]. Keep those
 spellings in the generated candidate column until a record attests them.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The surname spelling and any date or locality filters go to the provider of the historical collection. Clear the gate before submitting an identifying query and obtain permission for details about anyone who may be living.
+
+**Chilean surname search after a miss.** Cofré describes how surnames can vary in writing where *s* and *z* sound the same in Chile [S165]. After an exact-spelling miss in a historical Chilean collection, test a plausible *s*/*z* variant as a separate query. Keep the date, locality and collection fixed. Add the variant to the attested spelling inventory only after a record supplies it and compare the dated people and relationships before linking entries.
+
 For local Hebrew/Yiddish text, Unicode normalization can reconcile some encoding differences. Decomposition followed by removal of selected Hebrew combining marks is an additional, lossy search transform; normalization alone does not strip points. Apply any such transform to both pattern and search text, preserve the originals and verify retrieved passages. [S1]
 
 Hebrew final letters and Yiddish digraph characters are separately encoded. If needed for retrieval, explicitly test final-to-medial folding (`ךםןףץ` → `כמנפצ`) or digraph expansion (`װ/ױ/ײ` → `וו/וי/יי`) in a search copy. These are application choices, not effects guaranteed by NFC/NFKD or instructions to rewrite source spelling. They can merge distinct strings; inspect the resulting homographs. [S1, S2]

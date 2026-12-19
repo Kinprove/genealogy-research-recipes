@@ -29,6 +29,7 @@ To find the compiled genealogy or periodical article, use [published book catalo
 - 4\. Register: follow identification numbers to full entries
 - 5\. NGSQ: decide continuation by the plus sign
 - 6\. Split given names from surname at the generation superscript
+- 7\. Apply the compiler's corrections and cross-references
 - Return packet
 
 ## What goes wrong
@@ -119,10 +120,33 @@ Read a superscript against the publication's own generation 1, not against the p
 
 The Just Genealogy presenter reports placing a number between the given names and the surname to tell surnames, including unhyphenated ones, from other names [S1†].
 
+## 7. Apply the compiler's corrections and cross-references
+
+### Reconcile numbering and indentation with the errata
+
+Keep the reading of the printed page and the reading corrected by the author in separate fields. If the erratum confirms the numbers and changes only the indentation, retain the numbers and restore the specified nesting in the corrected extraction. In *Ascendências Visienses*, Soveral places Simão, Fernão and Tristão Tavares under Leonor Monteiro de Carvalho (vol. I, p. 35, line 38) [S31].
+
+Check whether the erratum covers a passage, a numbered family or an entire branch. Soveral moves the passage beginning with Rui Lopes de Almeida `4.1.1` under Lopo Martins de Almeida in vol. I, p. 310, line 27. In the correction at p. 356, line 9, use `4.1.2` for Manuel de Almeida de Souza, `4.1.2.1` through `4.1.2.11` for his children, and `4.1.3` and `4.1.4` for his siblings D. Margarida and Francisco de Souza, respectively. Check the original pages for the extent of the Rui passage and the entries corresponding to each corrected number [S31].
+
+When a correction changes a branch prefix, keep the suffixes and apply the change across the author's stated page range. In vol. II, pp. 211–214, Soveral changes `(João) Freire de Andrade` and his descendants from prefix `2.1.3` to `2.3`, with one fewer indent in the descendancy. On p. 211 the adjacent Rodrigo Afonso de Andrade entry has its own correction from `2.1.2` to `2.2`, flush left. If the original is unavailable, cite the erratum and leave individual printed rows unchecked [S31].
+
+### Follow the full reference to its destination
+
+If the chart explicitly points to an earlier position for the same person, follow the chain to the entry without a further pointer. Keep each numbered position on its own ancestry path and record whom the compiler identifies in common. In Soveral's Fernando I pedigree, the cue `acima =>` points back from Alfonso VII at `320` in generation 9 through `192` to `176` in generation 8. Entry `264` in generation 9 points directly to `176` [S32].
+
+Preserve the complete destination label, including dotted components and a Roman generation where present. Check the person in the destination prose as a family entry may be headed by someone else. In *Mello e Souza*, Fernão appears within Martim's entry `1.1(V)`, which points forward to Joana's entry `2(VI)`. Her entry points back to Fernão at `1.1(V)`. A separate Joana at `1(VII)` points to `4.3(VI)`, while the passage agreeing on her spouse and marriage date labels João `4.1(VI)`. Record both locators and leave the intended number unresolved pending further evidence [S33].
+
+Follow the stated direction even when a sketch number and a dotted branch number coexist. In *Paiva Brandão, de Braga*, Geraldo's entry `3.4` points forward to sketch `4` on p. 15. Sketch `5` sends the reader from p. 16 back to Diogo Luiz de Eroza at `1.2.3.1.2.2.4` on p. 8. Check the person and relevant details at both ends [S34].
+
+### Match children to spouse labels within one family
+
+Where the compiler repeats a parenthesized letter beside a spouse and a child, match those letters within the same parent's entry. In *Origem dos Avelar e dos Soveral*, Gil Martins's entry labels Aldara Gonçalves and Senhorinha Gil `(a)`, and Aldonça Martins Cochofel and children `.2` through `.4` `(b)`. João Rodrigues de Azambuja's entry labels Tereza Mendes de Portalegre and Álvaro `(a)`, and Tereza Gil and Maria `(b)`. Leave a missing or conflicting letter unresolved by this method and keep the supported pairings as the compiler's statements [S35].
+
 ## Return packet
 
 - The system name and the page of the key for each document.
-- One row per numbered person: the number exactly as printed (with any plus sign, Roman numeral or superscript), the decoded relationship and generation, the page of the person's full entry if any, and the split between given names and surname.
+- One row per numbered person, with a separate row for each chart position if the compiler repeats an ancestor. Record the number exactly as printed, including any plus sign, Roman numeral or superscript. Add the decoded relationship and generation, the page of the full entry if any, and the split between given names and surname.
 - Each decoded relationship labelled as the compiler's statement, for testing under [evidence/proof judgment](evidence-proof-judgment.md).
 - IDs missing from the extraction, for Register or NGSQ numbering in one sequence from 1 (§5): every ID the check covers, marked captured, printed gap or missing after a re-read of its page, and, for part of a genealogy, the IDs not checked.
+- For a corrected or cross-referenced entry, the printed locator, the erratum or destination locator, and any unchecked rows, unresolved references or uncertain spouse-label assignments (§7).
 - Explicit gaps: no key found, unresolved positions past nine, children not carried forward, superscript placement not confirmed.

@@ -186,6 +186,8 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - **S163:** State Archive of Contemporary History of Saratov Oblast, [Фонд № 6210, опись № 1, том 2](https://www.ogu-ganiso.ru/nsa/part-5/6210/f-6210.1%2Ct-2.pdf#page=209), inventory of filtration and captured documents for 1941–1993, title page and entry 7691 on printed p. 208 read 2026-12-12. The inventory puts `Гундарев` and `Гундаров` in a single case heading. The underlying file and the proposed Shevelyovka links were outside this check.
 - **S164:** Память народа, [Участники войны](https://pamyat-naroda.ru/heroes/?date_birth=&first_name=%D0%98%D0%B2%D0%B0%D0%BD&last_name=%D0%9C%D0%90%D0%9A%D0%90%D0%A0%D0%9E%D0%92&middle_name=%D0%9C%D0%B0%D0%BA%D0%B0%D1%80%D0%BE%D0%B2%D0%B8%D1%87), participant search form read 2026-12-12. The inspected page has a separate `Фамилия` field for surname searches of wartime records. No results for the two variant queries were verified.
 
+- **S165:** [Cristian Cofré F., Lenguas y genealogía](https://www.cristiancofre.cl/post/lenguas-y-genealogia). Read the surname section on 2026-12-19. In the subsection ¿Y los apellidos?, the author discusses s and z sharing a pronunciation in Chile and how this can produce alternative written surnames.
+
 ## Credits
 
 - Community sources S51, S52, S53, S54 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -236,3 +238,4 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - Kaisa Kyläkoski (S155), National Archives of Finland (S156), and Olavi Tähtinen (S157) — Rights not recorded. Historical surname forms and a newspaper issue lead with attribution (adapted)
 - Archives & Culture (S158), Locus Solus (S159), Kevredigezh An Drouizig (S160), and Patrick Bideault (S161) — Rights not recorded. Barred-K search forms and bibliography guidance paraphrased with attribution (adapted)
 - Dzen community post (S162), State Archive of Contemporary History of Saratov Oblast (S163) and Память народа (S164) — Rights not recorded. Historical surname forms and search guidance paraphrased with attribution (adapted)
+- Cristian Cofré F., S165 — The Chilean spelling observation paraphrased with source attribution and rights retained by the author where applicable (adapted)

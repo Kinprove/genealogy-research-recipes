@@ -128,6 +128,8 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 - **Check whether the diocesan archive keeps duplicates.** A book missing in the parish may survive there.
 - **Record originals and duplicates as separate holdings,** with the rules in [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md), step 3.
 
+**If a Spanish parish book is documented as destroyed, look for the corresponding civil birth, marriage or death entry.** Use step 1 to choose the national Registro Civil route or check for a surviving earlier municipal register. Apply that step's privacy gate before ordering a literal certificate. Following Spanish Genealogy's advice from the available excerpt for parish books lost to fire [S91], record the names, places and relationships stated in the civil entry [S93], [S111]. Use those details to test the proposed family link.
+
 **Check the diocesan inventory by parish and sacrament for Castilian events before 1550.** The claimed 1550 start for Castilian church records [S53] would miss the 1494 Nofuentes baptism entry documented by the Archdiocese of Burgos [S54].
 
 **For an Alburquerque death in 1833–1855, check both parish inventories.** The Archivos Eclesiásticos de Mérida-Badajoz lists San Mateo and Santa María separately [S75 @2026-11-22]. For Santa María del Mercado, use books 14 (1827–1841), 15 (1841–1851) and 16 (1851–1856). For San Mateo Apóstol, use books 15 (1832–1848), 16 (1848–1851) and 17 (1851–1856) [S72 @2026-11-22]. Check both adjoining books when the year appears in both spans.
