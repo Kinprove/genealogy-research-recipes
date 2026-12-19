@@ -142,9 +142,16 @@ No archive holding, catalogue structure or online service behaviour is asserted 
 - **S42:** [Arquivo Distrital de Setúbal, Registos de óbitos ocorridos em 1 de novembro de 1755](https://adstb.dglab.gov.pt/registos-de-obitos-ocorridos-em-1-de-novembro-de-1755/). The archive identifies the earthquake list and its exact book and folios in the parish of Anunciada. Archive notice and folio reference read 2026-12-19.
 - **S43:** [tombo.pt, Setúbal, Nossa Senhora da Anunciada](https://tombo.pt/f/stb01). The relevant death-book row starts on 8 November 1755 and uses the same book identifier named in the archive’s notice. Death-book row read 2026-12-19.
 
+- **S44:** Genealogia FB, [Índices de registos paroquiais, todos os distritos](https://genealogiafb.blogspot.com/2020/07/indices-de-registos-paroquiais-todos-os.html). Read district and island directory links on 2026-12-19. The publisher routes each locality to its inventory. Individual spreadsheets were outside this check.
+
+- **S45:** Genealogia FB, [Índice de Registos Paroquiais — Distrito de Bragança](https://genealogiafb.blogspot.com/2016/06/indice-de-registos-paroquiais-distrito.html). Read the Bragança index and note 1 on 2026-12-19. The note points to the local inventory and identifies an early baptism copy in a confraternity book.
+
+- **S46:** Rebordelo parish inventory, [Livros Paroquiais Rebordelo, Vinhais](https://www.rebordelo.net/genealogia/rebordelo/index.html). Read the Misto baptism row and the 1870 Casamentos row on 2026-12-19. The inventory links the two holdings separately. The available scan index and the Digitarq viewer opened, but neither inspection establishes the wording of an entry.
+
 ## Credits
 
 - Kinprove original procedural synthesis; record behaviours and examples paraphrased from a Legacy Tree Genealogists blog post and recorded BYU Family History Library, FamilySearch and Ancestry talks cited as S1 to S4, with facts checked against tombo.pt pages, FamilySearch Research Wiki pages, a FamilySearch class handout, the Civil Online service, a Leiria municipal document, the Portalegre district archive's pages and a FamilySearch collection page cited as S5 to S23 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original district-index search procedure based on the MyHeritage Blog announcements and MyHeritage collection catalogues, with original-record leads checked against the FamilySearch collection pages cited as S24 to S33 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedure for searching forward from a First Republic gap, based on Sandler's advice and checked against the parliamentary history and Loreto register inventory cited as S34 to S36 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original marriage-index search procedure based on the MyHeritage announcement and collection catalogues cited as S37 to S39, with parish-book leads from the FamilySearch catalogues S31 and S32 — FSL-1.1-MIT (kinprove-original)
+- Genealogia FB and the Rebordelo parish inventory, cited as S44–S46 — Index and book-finding procedures paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)

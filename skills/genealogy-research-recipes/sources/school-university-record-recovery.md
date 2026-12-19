@@ -896,6 +896,10 @@ Forum participants supplied the fond numbers, case contents, start years, covera
 
 - **S458:** MyHeritage, [U.S. Yearbooks Name Index](https://www.myheritage.com/research/collection/us-yearbooks-name-index/colid-10569). Read the public collection description on 2026-12-12 UTC. MyHeritage identifies the separate *U.S. Yearbooks, 1890–1979* collection as the source for this name index. The linked collection returned an access screen, so its search form and page viewer were outside the check.
 
+- **S459:** Ana Maria Leitão Bandeira, Arquivo da Universidade de Coimbra, [Percurso académico na Universidade de Coimbra, nos séculos XVI a XX](https://www.uc.pt/site/assets/files/1180323/uc_guiapercursoacademico.pdf). Read printed pp. 1–2 and 5–8 on 2026-12-19. The archive guide explains the mixed books and distinguishes matriculation, proofs of attendance, examinations and degrees. Its table and subsection give different first years for the separate series.
+
+- **S460:** J. Chr. Sixhøj, ed. Carl E. Jørgensen, [Viborg Katedralskoles dimittender, 1630–1879](https://slaegtsbibliotek.dk/2023/937563.pdf), Viborg Byhistoriske Arkiv, publication no. 8 (1968). Read the combined title page and entries 73 and 1181 on 2026-12-19. The entries cite Dombog B, 1633, locator 224, and a 1750 school census respectively. The compiler asks whether the people named at the court locator are Niels Jensen Karmark’s parents.
+
 ## Credits
 
 - Melissa Barker, MyHeritage and William B. Harlan Memorial Library Archives (S456–S458) — Article and catalogue descriptions paraphrased with attribution, with rights retained by their holders where applicable (adapted)
@@ -1144,3 +1148,4 @@ Forum participants supplied the fond numbers, case contents, start years, covera
 - Michael Rose, CompGen DES, Stadtarchiv Bobingen, Technische Universität München and Wolfgang A. Herrmann (S443–S447) — Project scope, field labels, holdings and historical rules paraphrased with attribution. Rights retained where applicable (adapted)
 - Judy G. Russell, FamilySearch and South Dakota State Historical Society (S448–S451) — The research lead and public browse and inventory locators are credited to their sources. No pupil entry reproduced (adapted)
 - Diana Elder, Nicole Elder Dyer, the Archives of Appalachia and Georgia Department of Education (S452–S455) — The tentative credential reading and its documentary context are paraphrased with attribution. Rights retained where applicable (adapted)
+- Arquivo da Universidade de Coimbra and J. Chr. Sixhøj, cited as S459–S460 — Holding guidance and school-list examples paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)
