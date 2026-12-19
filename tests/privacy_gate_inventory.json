@@ -18736,5 +18736,23 @@
   "kind": "contact",
   "action": "stage a private Y-DNA test invitation to her paternal grandfather",
   "checkpoint": "Asking a tester, his family or a male-line relative to supply a sample or take a test"
+ },
+ {
+  "recipe": "sao-paulo-immigration-and-foreigner-registration.md",
+  "kind": "third-party-tool",
+  "action": "Search the Museu da Imigração’s *Registros de matrículas*",
+  "checkpoint": "The Museu da Imigração receives the traveller’s surname and any additional name or voyage filters used to find a lodging entry."
+ },
+ {
+  "recipe": "sao-paulo-immigration-and-foreigner-registration.md",
+  "kind": "third-party-tool",
+  "action": "Search the Museu da Imigração’s *Cartas de Chamada*",
+  "checkpoint": "The Museu da Imigração receives names of the traveller or relatives entered as keywords and any place or period filters used to find the letter."
+ },
+ {
+  "recipe": "sao-paulo-immigration-and-foreigner-registration.md",
+  "kind": "third-party-tool",
+  "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
+  "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
  }
 ]

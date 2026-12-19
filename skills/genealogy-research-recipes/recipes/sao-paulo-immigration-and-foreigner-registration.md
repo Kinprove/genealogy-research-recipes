@@ -32,6 +32,36 @@ Check whether the document records a completed arrival, temporary entry, transit
 
 In MyHeritage’s worked example, the same collection links an immigration card to later special visa requests [S1]. For the person's own record, check for related document links. If absent, search again by the documented name and identifiers. Record dates, addresses and civil status as stated on each form. Record proposed destinations as intentions and use voyage evidence to establish whether travel occurred.
 
+## Search Santos passenger lists and Hospedaria registers
+
+For a ship or voyage clue, search the Museu da Imigração’s *Listas de Bordo* by *Navio*, year range or calendar date. Keep the traveller’s name local and browse the matching list for it [S10 @2026-12-19] [S12 @2026-12-19].
+
+The museum’s collection description covers embarkations chiefly from European ports for Santos in 1888–1965 [S11 @2026-12-19]. Its research guide gives 1888–1973 for the digitized ship lists [S12 @2026-12-19]. Check coverage in the finding aid you use. Record the person’s listed embarkation and intended landing where stated. Enter a Santos landing when the list or a linked record documents that person disembarking there.
+
+For a Santos landing, use the São Paulo state archive’s *Listas de Desembarque do Porto de Santos*. The archive describes holdings from 1888 through 1978 [S13 @2026-12-19] and lists the digitized run as 1888–1973 [S15 @2026-12-19]. Search by ship and approximate arrival date. Read the passenger entry on the matching list [S14 @2026-12-19]. If the ship or date is missing, use the Hospedaria register for a voyage lead.
+
+For admission to the Hospedaria, use the *Livros de Matrícula*. The state archive describes books for 1882–1973 and a name database through 1958, including earlier registers from the Bom Retiro lodging house [S13 @2026-12-19]. For a date beyond the name database, identify the applicable volume before recording a miss.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Museu da Imigração receives the traveller’s surname and any additional name or voyage filters used to find a lodging entry. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting information about anyone who may be living.
+
+Search the Museu da Imigração’s *Registros de matrículas* by surname. Copy the book number and page from a hit and open the register image when available. Verify the age, nationality and kinship where shown. Record the date at its stated precision as admission to the Hospedaria [S16 @2026-12-19]. Use a passenger record to establish a separate Santos landing date.
+
+## Read letters of call for family reunification
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Museu da Imigração receives names of the traveller or relatives entered as keywords and any place or period filters used to find the letter. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting information about anyone who may be living.
+
+Search the Museu da Imigração’s *Cartas de Chamada* for a proposed move to join family. Under *Assunto*, try *União de família*, or use *Palavra-chave* and the period filters. Open the document from a matching entry when available [S17 @2026-12-19].
+
+Record the guarantee of aid as the writer’s declaration and joining the family as the stated intention [S11]. Verify any aid actually given or reunion that took place with separate evidence for each event.
+
+## Trace requests to reimburse passage expenses
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting information about anyone who may be living.
+
+Search the Museu da Imigração’s *Requerimentos SACOP* for requests to recover passage expenses through arrival in Brazil. Try *Interessado* or *Palavra-chave* and inspect the matching request for the person, voyage and requested expenses [S18 @2026-12-19].
+
+Distinguish a reimbursement request from a request for tickets in advance or a statement accounting for an advance [S11]. Record a reimbursement request under its stated date. Record approval from a linked decision and payment from a linked payment record.
+
 ## Find the registration number and federal dossier
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The São Paulo state archive receives the registration subject’s name and search filters, which can include parents’ names and the subject’s nationality. Apply the privacy gate in the skill before sending details of anyone who may be living.
@@ -40,7 +70,7 @@ In MyHeritage’s worked example, the same collection links an immigration card 
 
 Use the police registration ficha as a lead to the separate federal dossier, as the community guide suggests [S5]. Keep the ficha distinct from the *carteira modelo 19*, the identity card introduced by the 1938 decree [S6].
 
-Search the São Paulo state archive’s Delegacia de Estrangeiros index by name for registrations in the city of São Paulo. Use parents’ names or nationality to narrow the results. Copy the registration number for the federal dossier and keep the separately labelled identity-card number distinct [S3 @2026-12-12] [S4 @2026-12-12] [S7 @2026-12-12].
+Search the São Paulo state archive’s Delegacia de Estrangeiros index by name for registrations in the city of São Paulo in 1939–1984. Use parents’ names or nationality to narrow the results. Copy the registration number for the federal dossier and keep the separately labelled identity-card number distinct [S3 @2026-12-12] [S4 @2026-12-12] [S7 @2026-12-12].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> FamilySearch receives the registration subject’s name or record identifiers used to find the image. Apply the privacy gate in the skill before submitting information about anyone who may be living.
 

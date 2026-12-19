@@ -573,7 +573,7 @@ title, and check the label in the source list [B180].
 If the catalogue and volume show that separate baptism, marriage and death references
 point into one mixed register, use one local source entry for the physical volume and keep
 each section reference and entry locator with its event citation [B180] [B183]. For the
-Espinho example reported by GenealogiaFB, start with the parish, shelfmark B-450 and volume
+Espinho example reported by GenealogiaFB, start with the Braga District Archive, parish, shelfmark B-450 and volume
 date range 1563–1691 when tracing the separate section references [B180].
 
 For a delayed baptism entry that gives both dates, enter the date the clerk recorded
