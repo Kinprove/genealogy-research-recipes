@@ -30,6 +30,8 @@ Use Library and Archives Canada’s *Post Offices and Postmasters, 1851 to 1981*
 
 Start with the gazetteer locality, according to the presenter’s advice in the archived excerpt [S1†]. For the Halifax County example, the 1861 *Provincial Wesleyan Almanack* lists the way office as **Pope’s Harbor**, p. 45 [S5]. Use that as a period spelling for a place search.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A place search sends the historical post office or locality and any date filter to Library and Archives Canada. Use public historical place names and dates. Keep identifying names and family details out of the place query.
+
 In Library and Archives Canada’s Collection Search, open Advanced Search and select the **Post Offices and Postmasters** collection [S3 @2026-12-19]. Put the historical office or place name in **All of these words**. If the date filter excludes useful entries, reopen the full office history without it [S2 @2026-12-19].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the postmaster’s name to Library and Archives Canada. Clear the privacy gate or use a valid prior clearance before entering any identifying query. Obtain permission for the identifying details of anyone who may be living.

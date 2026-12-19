@@ -18568,5 +18568,11 @@
   "kind": "third-party-tool",
   "action": "test a plausible *s*/*z* variant as a separate query",
   "checkpoint": "The surname spelling and any date or locality filters go to the provider of the historical collection"
+ },
+ {
+  "recipe": "canadian-post-office-appointment-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Put the historical office or place name in **All of these words**",
+  "checkpoint": "A place search sends the historical post office or locality and any date filter to Library and Archives Canada"
  }
 ]
