@@ -214,6 +214,7 @@
 - **S202:** Günter Junkers, CompGen, [Am Freitag ist Holocaust-Gedenktag: Eine Woche lang 30.000 Namen erfassen!](https://www.compgen.de/2023/01/am-freitag-ist-holocaust-gedenktag-eine-woche-lang-30-000-namen-erfassen/), community post, published 2023-01-23. Reviewed web-page, access read. Read 2026-12-12. The post points readers to free person and topic searches in the Arolsen online archive. S178 confirms free access.
 - **S203:** Archives départementales de l’Orne, [Octobre 1940 : la mention « Juif » sur les cartes d’identité](https://archives.orne.fr/document/octobre-1940-la-mention-juif-sur-les-cartes-didentite). Archive description and transcription read 2026-12-19. Identifies the German command’s 19 October 1940 instruction to the prefect, its relation to the 27 September ordinance and the reference 86 W 5.
 - **S204:** Archives départementales de l’Orne, [Septembre 1940 : le recensement obligatoire](https://archives.orne.fr/document/septembre-1940-le-recensement-obligatoire). Archive description and locator for the draft extract read 2026-12-19. Identifies the prefecture’s 18 October 1940 draft at Alençon, 86 W 5, and describes the page shown. The rest of the draft was outside the check.
+- **S205:** Archives nationales, [La Collaboration (1940–1945), livret de visite](https://www.archives-nationales.culture.gouv.fr/documents/10157/11399/Livret_de_l%27exposition_La_Collaboration_%281940-1945%29.pdf#page=23). Read 2026-12-19. Printed p. 23, exhibit no. 42, describes the marked Aurillac card dated 23 May 1944, the law of 11 December 1942 and checks using lists prepared under the 2 June 1941 statute. Exhibit no. 41 on the same page describes the separate 1940 Paris census file. Review covered the exhibit text and caption. No individual census row was inspected.
 
 ## Credits
 
@@ -246,3 +247,4 @@
 - GeneaVlogger and JewishGen Holocaust Research Division (S200 and S201) — Collection-browsing advice and interface details paraphrased with attribution (adapted)
 - Günter Junkers (S202) — Search access details paraphrased with attribution (adapted)
 - Archives départementales de l’Orne (S203 and S204) — Document descriptions and archival references paraphrased with attribution (adapted)
+- Archives nationales (S205) — Exhibition booklet’s explanation and document caption paraphrased with attribution. Rights remain with the rights holder (adapted)
