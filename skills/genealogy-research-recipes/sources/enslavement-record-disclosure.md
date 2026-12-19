@@ -58,7 +58,7 @@
 
 - **S29:** [National Park Service, Harriet Hawkins](https://www.nps.gov/people/harriet-hawkins.htm). Reviewed 2026-12-19, web-page, access read. Read 2026-12-19. The caption of Eliza Ridgely’s clothing-book entry for Harriet Hawkins credits the Maryland Center for History and Culture, MS 691, Ridgely Account Books. The caption supplies the repository and collection reference.
 
-- **S30:** [10 Million Names family notes or genealogy form](https://nehgsweb.atlassian.net/servicedesk/customer/portal/5/group/5/create/29). Reviewed 2026-12-19, help-page, access read. Read the public form description and field configuration 2026-12-19. The form invites family history notes in digital text files such as Word and PDF. Its fields include Title, Description, a required Attachment and a checkbox for information about enslaved individuals. No submission was tested. The form does not establish how an individual contribution will be indexed or published.
+- **S30:** [10 Million Names family notes or genealogy form](https://nehgsweb.atlassian.net/servicedesk/customer/portal/5/group/5/create/29). Reviewed 2026-12-19, help-page, access read. Read the public form description and field configuration 2026-12-19. The form invites family history notes in digital text files such as Word and PDF. Its fields include Title, Description, a required Attachment and the optional “This submission includes” checkbox group. The group has separate “Information about enslaved individuals” and “I am unsure” options, both initially unchecked. No submission was tested. The form does not establish how an individual contribution will be indexed or published.
 
 ## Credits
 
