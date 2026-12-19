@@ -18514,5 +18514,23 @@
   "kind": "third-party-tool",
   "action": "Narrow the 1926 results by age or occupation",
   "checkpoint": "The research subject’s name, census locality and any age or occupation filters go to the National Archives of Ireland’s 1926 census search"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "search by the deceased person's public name or by the historical place",
+  "checkpoint": "The newspaper query sends the confirmed deceased subject's public name"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "search DPLA by historical town or county",
+  "checkpoint": "The place query sends the historical town or county"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Have the eligible applicant submit their own eCard form",
+  "checkpoint": "The eCard form sends the applicant's name"
  }
 ]
