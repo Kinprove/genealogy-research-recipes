@@ -87,6 +87,8 @@
 - **S82:** M.C. Moran, Ottawa Valley Irish, [Ontario Civil Birth Records: Delayed Registration and Non-Registration](https://www.ottawavalleyirish.com/2010/05/delayed-registration-of-birth-ontario.html), published 2010-05-19. Public article and declaration transcription read 2026-12-19. Used for the reported 1893 Ottawa birth and 1935 filing, and for the grounds of the uncle’s knowledge as he stated them. The original registration image was outside this review.
 - **S83:** George Emery, [Incomplete Registration of Births in Civil Systems: The Example of Ontario, Canada, 1900–1960](https://www.cdc.gov/nchs/data/isp/046_incomplete_regist_of_births_in_civil_system_the_example_of_ontario_canada_1900_1960.pdf#page=9), *Historical Methods* 23(1), winter 1990, reprinted August 1991. Requirements for Delayed Registration and reproduced 1979 application instructions read 2026-12-19. Emery describes the 1931 declarant requirements and treats the shift around 1945 as circumstantial. The reproduced instructions identify acceptable evidence, the facts to establish and the return of personal documents. The original 1931 instructions were outside this review.
 
+- **S84:** Archives of Ontario, [Pathfinder to Birth Registrations](https://www.archives.gov.on.ca/en/access/documents/pathfinder_birth_registrations.pdf#page=2), pp. 1–2. Read steps 1–3 on 2026-12-19. The guide identifies the original indexes and the two delayed series in Inventory 80, with lookup by birth year and registration number. Follow the current archive guide for service availability.
+
 ## Credits
 
 - M.C. Moran, S82 — Published example and declaration account paraphrased with attribution (adapted)
@@ -99,3 +101,4 @@
 - Community source S75 — Rights retained by MyHeritage, with a procedural paraphrase of the Montréal marriage collection lead (adapted)
 - Community source S78 — Rights retained by Connie Davis and Your DNA Guide, with a procedural paraphrase of the advice on provincial, territorial and French-language holdings (adapted)
 - Kinprove original procedural synthesis; registration dates, archive holdings, series numbers, access rules and agency facts checked against Archives of Ontario, Royal BC Museum, Nova Scotia Archives, Library and Archives Canada, Archives of Manitoba and Barnardo's pages, an Ontario Genealogical Society page and a National Archives of Canada research guide, cited as S1 to S12; a Just Genealogy community live stream cited as S13 — FSL-1.1-MIT (kinprove-original)
+- Archives of Ontario, S84 — Index and reel routing paraphrased with source attribution and rights retained by the rights holder where applicable (adapted)

@@ -81,6 +81,10 @@ Gather these before searching:
 - **In Ontario's first years, do not read a missing registration as an absence.** Registration began on 1 July 1869 but was not widely followed for some years [S1]. Search church and census substitutes before you call the event unrecorded.
 - **Write the row on every negative.** Record the province, the series, the years it covers and the cut-off date you read. A miss without that row is not a negative search.
 
+**Find an Ontario delayed birth after a miss in the ordinary registrations.** Start with the index for the birth year and surname. If the annual index gives no name, check the original indexes for the relevant years using the Archives of Ontario’s *Pathfinder to Birth Registrations*, steps 1–2. Record the six-digit registration number and the year of registration separately from the birth year. [S84]
+
+For a registration numbered 500000–599999, use the delayed “50” series in Births Binder Inventory 80, appendix A3. For 900000–999999, use the “90” series in appendix A15. Choose the reel by birth year and registration number. Verify the record and filing date on the image before relying on the index. [S84]
+
 **Read an Ontario delayed birth declaration against its filing date.** Keep the reported date of birth and the filing date separate. Record the declarant’s relationship to the person whose birth was registered, their approximate age at the birth when known, and how they knew each fact. In M.C. Moran’s example, an uncle’s declaration supported a 1935 filing for an 1893 Ottawa birth. He reported seeing the child weeks after the birth and learning its date and place from others [S82].
 
 Use the filing date to choose the period instructions. George Emery describes 1931 instructions calling for a parent’s declaration or, if neither parent was alive, a declaration from someone old enough to have knowledge of the birth. Emery found circumstantial evidence that Ontario began requiring stronger documentary support around 1945. Use the actual declaration and endorsements to establish what evidence was submitted for the filing [S83].

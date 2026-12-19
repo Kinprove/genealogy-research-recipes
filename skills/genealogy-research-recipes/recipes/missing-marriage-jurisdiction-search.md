@@ -166,7 +166,7 @@ When a licence or bond survives without a return, identify whether it is a regis
 
 **Read the heading on an Arizona marriage hit.** James Tanner reported that an Apache County hit around 1920 opened to an affidavit for a marriage licence [S122]. Keep the sworn application, licence issue and ceremony as separate events. Record the age and residence on the affidavit with the date of the oath when shown [S123] [S124]. Look for an endorsement on the licence or a separate image of the return. Use the officiant’s attestation for the ceremony date and place, and record the clerk’s filing or recording date separately when shown [S123] [S125].
 
-For an Arizona marriage certificate, start with the Superior Court clerk in the county where the certificate was filed [S123 @2026-12-19]. If the licence was issued in a different county from the ceremony, use the issuing clerk as a lead to the filed return [S124 @2026-12-19] [S125 @2026-12-19].
+For an Arizona marriage certificate, identify the Superior Court clerk in the county where the certificate was filed [S123 @2026-12-19]. If the licence was issued in a different county from the ceremony, use the issuing clerk as a lead to the filed return [S124 @2026-12-19] [S125 @2026-12-19]. Keep any certificate request as a local draft until the recipient and fields are confirmed and the [record request gate](../SKILL.md#record-requests) is clear.
 
 For historical Apache County marriage records in the Arizona State Archives, use record group 100, Superior Court subgroup 08, Civil series 02. The guide lists approximate endpoints of 1879 and 1964. Check coverage for the year and document type because holdings can have gaps within that range [S123 @2026-12-19].
 
