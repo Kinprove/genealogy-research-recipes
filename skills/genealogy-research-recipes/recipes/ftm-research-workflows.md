@@ -30,7 +30,7 @@ For identity and kinship decisions, use [evidence/proof judgment](evidence-proof
 - 5\. Roll back with Turn Back Time only when later work can go
 - 6\. Collect relatives' corrections through Connect
 - 7\. View your own tree in FTM Connect
-- 8\. Back up before converting an FTM 2019 tree
+- 8\. Back up an FTM 2017 or 2019 tree before upgrading
 - 9\. Enlarge text in the People workspace
 - 10\. Mark DNA-tested relatives in the local tree
 - 11\. Build a family history book in Publish
@@ -64,7 +64,9 @@ FamilySync carries edits from either linked tree, as Crume describes in the tran
 
 Keep a copy of the manual FTM backup with media on a separate external drive the user controls [S37 @2026-12-11], [S38 @2026-12-11]. Use that copy to recover from a working-drive failure. FamilySync omits some FTM data from the linked Ancestry tree [S38 @2026-12-11].
 
-For a correction intended for the online tree, edit the media caption in FTM 2024. Include the caption and anyone it identifies in the privacy gate above. Once the gate is cleared, sync the caption edit to the linked Ancestry tree. FamilySync uses the FTM caption for the Ancestry **Title** field. Open the corresponding media item on Ancestry after the sync and check that field against the corrected caption. [S11 @2026-12-11], [S12 @2026-12-11]
+For a correction intended for the online tree, edit the media caption in FTM 2024. To test uploads after upgrading, choose existing sync-eligible media with an Ancestry counterpart [S12 @2026-12-19]. Start with a few caption corrections the user wants on Ancestry, as Doris Kenney did [S11 @2026-12-19]. Make the manual backup from step 1. Review other pending edits and deletions before the sync because FamilySync can carry them across the link [S12 @2026-12-19]. Include the captions, everyone they identify and the other pending changes in the privacy gate above. Once the gate is cleared, sync the caption edit to the linked Ancestry tree.
+
+If progress appears to pause, check whether sync is still active and let it finish before closing FTM or trying again. Media can still be syncing after the **Media Processing** bar disappears [S44 @2026-12-19]. In Kenney's test, the upload appeared to stall for about 30 seconds and then finished without errors [S11 @2026-12-19]. Once the sync finishes, open each affected media item in Ancestry and check its **Title**, the field FamilySync populates from the FTM caption [S12 @2026-12-19].
 
 ## 2. Keep a FamilySearch branch as a separate comparison file
 
@@ -125,9 +127,11 @@ Reuse the Antenna Tree if it already belongs to the Source tree you need. If the
 
 Before leaving the desktop, sign in to FTM Connect on the phone or tablet with the owner's TreeVault account and verify that the expected tree opens [S25 @2026-11-18], [S28 @2026-11-18].
 
-## 8. Back up before converting an FTM 2019 tree
+## 8. Back up an FTM 2017 or 2019 tree before upgrading
 
-Before upgrading an FTM 2019 tree to FTM 2024, use **File > Backup** in FTM 2019 with **Media files** selected. Keep that backup under a separate name on the user's device [S11 @2026-12-11], [S10 @2026-12-11]. FTM 2024 version 25.0.2 converts the 2019 file on first open [S32 @2026-12-11]. If conversion fails, use the pre-upgrade backup to recover the tree and its media in FTM 2019 [S10 @2026-12-11].
+Make a fresh backup before upgrading a tree from FTM 2017 or 2019 to FTM 2024 [S11 @2026-12-19], [S45 @2026-12-19]. In the source edition, choose **File > Backup**, select **Media files** and save the backup under a separate name on the user's device [S10 @2026-12-19]. MacKiev documents conversion when a 2019 file is first opened in 25.0.2. A file already opened in 25.0.0 keeps that earlier conversion [S32 @2026-12-19]. If conversion fails, use **File > Restore** in the edition that made the backup and save the restored tree under a new local name [S10 @2026-12-19], [S46 @2026-12-19]. If prompted, clear **Allow restored file to resume syncing** [S46 @2026-12-19]. Check that the restored tree opens its media.
+
+If FTM 2024 cannot open a legacy file directly, identify its extension and source edition or format version. Keep the original and its media on the user's device. For an `.FTW` file from FTM versions 1–4, open a copy in **Family Tree Maker 2005 Starter Edition** on Windows. The Starter Edition converts that copy in place. For an `.FBK` from versions 1–4, an `.FBC` or `.AFT`, or a `.GED` earlier than GEDCOM 5.5, open a copy in the Starter Edition and give the converted file a new name when prompted [S48 @2026-12-19]. Close the Starter Edition, import the converted file into FTM 2024 and check the media links [S47 @2026-12-19], [S48 @2026-12-19].
 
 ## 9. Enlarge text in the People workspace
 
