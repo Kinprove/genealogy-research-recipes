@@ -931,7 +931,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/missing-marriage-jurisdiction-search.md` — Replace a marriage missing from the couple's home county with a dated, ranked list of candidate jurisdictions.
 - `recipes/new-hampshire-vital-record-access-and-substitutes.md` — Check New Hampshire’s disclosure window by event type and recover alternate evidence from town reports or church books.
 - `recipes/new-jersey-marriage-index-recovery.md` — Decode New Jersey marriage index numbers and place fields, then route the underlying certificate by marriage year.
-- `recipes/new-york-city-vital-certificate-extraction.md` — Recover both New York City marriage filings in 1908–1937 and extract birthplace and sibling clues from historical birth certificates.
+- `recipes/new-york-city-vital-certificate-extraction.md` — Recover both New York City marriage filings in 1908–1937 and read family details in historical birth and death certificates.
 - `recipes/pennsylvania-german-fraktur-baptism-certificates.md` — Extract the two events, name forms and sponsor clues in a Pennsylvania German Taufschein and compare the underlying evidence.
 - `recipes/pennsylvania-marriage-licenses-and-returns.md` — Recover Pennsylvania county marriage packets from 1885 and compare them with early state copies and older marriage bonds.
 - `recipes/us-church-record-custody.md` — Work out the denominational branch, congregation and current custodian of a U.S. church record.
@@ -985,6 +985,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/roanoke-1587-colonist-evidence.md` — Identify a 1587 Roanoke participant using the voyage roster and evaluate what John White’s return account establishes about the colonists’ destination.
 - `recipes/virginia-1624-1625-muster-household-reconstruction.md` — Read the 1624–1625 Virginia muster by household and ship to distinguish contemporaneous residence, arrival and affiliation from descent.
 - `recipes/virginia-ordinary-license-and-site-recovery.md` — Use court orders, road records and fire insurance declarations to distinguish the licensee, owner and site of a historical Virginia tavern or ordinary.
+- `recipes/virginia-parish-processioning-records.md` — Pair colonial Virginia vestry orders with processioners’ returns to identify adjoining tracts and test a change in landholding.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
 - `recipes/wyoming-valley-susquehanna-company-claims.md` — Distinguish Wyoming Valley company share ownership, settlement and Pennsylvania title by following the relevant lists and tract papers.
 - `recipes/colonial-and-revolutionary-lineage-service-eligibility.md` — Compare documented colonial office or Revolutionary military service with the two societies’ distinct ancestor rules.
@@ -1078,6 +1079,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/carignan-salieres-military-arrival-recovery.md` — Test a Carignan–Salières service or arrival claim by matching the soldier, company and voyage before linking the man to a later Acadian household.
 - `recipes/port-royal-acadian-house-evidence.md` — Interpret a pre-Expulsion Port Royal dwelling from its period description and distinguish successive houses on one archaeological site.
 - `recipes/quebec-adoption-history-access.md` — Determine whether a Québec adoptee or a deceased adoptee’s child can request the summary of family and medical background.
+- `recipes/chatham-freedom-seeker-narrative-recovery.md` — Use Benjamin Drew’s Chatham account to find community and testimony leads and distinguish the town’s population estimate from the combined estimate for the town and its surroundings.
 - `recipes/canadian-post-office-appointment-recovery.md` — Follow a Canadian gazetteer or post office lead to appointment and vacancy evidence, then trace related Post Office Department correspondence.
 - `recipes/lunenburg-anglican-lutheran-register-recovery.md` — Route a Lunenburg baptism, marriage or burial by congregation, event year and register copy, including Blue Rocks and LaHave leads.
 
