@@ -100,7 +100,7 @@ Gather these before searching:
 
 For a parish with a community index, use Genealogia FB’s district and island directory to reach its inventory. Match the municipality, parish, event type and year before opening the linked index. Carry the event label and any book reference into the holding catalogue, then verify the index hit in the register. A linked index can cover fewer years than the book. [S44]
 
-For Rebordelo in Vinhais, follow the Bragança directory’s Rebordelo note to the local book inventory. Its 1870 marriage row identifies Arquivo Distrital de Bragança book PT/ADBGC/PRQ/VNH36/002/00011. For baptisms dated 1623–1629, the same inventory points to parish book 3, labelled for the Confraria de São Venâncio in 1763. Follow the early-baptism link to the parish scans and check the leaves themselves before assuming coverage. [S45], [S46]
+For Rebordelo in Vinhais, follow the Bragança directory’s Rebordelo note to the local book inventory. Its 1870 marriage row identifies Arquivo Distrital de Bragança book PT/ADBGC/PRQ/VNH36/002/00011. For baptisms dated 1623–1629, the same inventory points to parish book 3, labelled for the Confraria de São Venâncio in 1763. The Bragança index describes these early baptisms as a copy. Follow the early-baptism link to the leaves and check for signs of copying before citing an entry as contemporary. [S45], [S46]
 
 **Deaths on 1 November 1755.** Choose the parish before you search. For Nossa Senhora do Monte da Caparica in Almada, start with the death book PT/ADSTB/PRQ/PALM02/003/00010. Isabella Baltar’s index places the first earthquake-day entry at folio 99, image 108. Use the folio to find the entry and check its date and wording in the book. [S40] [S41]
 
