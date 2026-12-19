@@ -20,7 +20,7 @@ Use this recipe to investigate a named person’s possible First World War servi
 
 ## Search the named collection
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a name, service number or dates to MyHeritage or We Were There Too, clear the [privacy gate](../SKILL.md#privacy-gate) if the query contains details about anyone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending a name, service number or dates to MyHeritage or We Were There Too, clear the [privacy gate](../SKILL.md#privacy-gate) for the chosen site. Clear the gate for the new destination if you switch sites. Apply the [Living people rule](../SKILL.md#living-people) when anyone in the query may be living.
 
 Search MyHeritage’s British Jewry Book of Honour collection for the historical name. Copy any indexed service number, unit and regiment for comparison with the printed entry. MyHeritage describes its collection as an index derived from scans of the published book. [S1 @2026-12-19] [S2 @2026-12-19]
 

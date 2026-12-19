@@ -18478,5 +18478,11 @@
   "kind": "third-party-tool",
   "action": "Search MyHeritage’s British Jewry Book of Honour collection",
   "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
+ },
+ {
+  "recipe": "british-jewry-book-of-honour-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Start with the surname or a single search term",
+  "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
  }
 ]
