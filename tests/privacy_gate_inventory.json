@@ -18552,6 +18552,18 @@
   "checkpoint": "Check the fields and recipient for each renewed portal query"
  },
  {
+  "recipe": "trove-historical-newspaper-text-correction.md",
+  "kind": "publish",
+  "action": "Publish the correction with **Save & Exit**",
+  "checkpoint": "The corrected line and the names it contains go to Trove's public searchable transcript"
+ },
+ {
+  "recipe": "trove-historical-newspaper-text-correction.md",
+  "kind": "publish",
+  "action": "Save the note with **Save**",
+  "checkpoint": "The printed and alternate names and any cited evidence go to Trove"
+ },
+ {
   "recipe": "danish-court-book-recovery.md",
   "kind": "third-party-tool",
   "action": "look up the historical locality in DigDag",
