@@ -32,9 +32,9 @@ Use the researcher's authorized, points-bearing account from a participating ass
 
 Submit the query in the contributor's form using the act type, commune, year range and minimum identifying details needed. Search each relevant contributor's database separately [S5 @2026-12-19]. Keep the database name with the search result.
 
-**Privacy gate:** <!-- privacy-gate: request --> The selected transcription request goes to the service that displays the contributor's results, and opening it can authorize a points debit. Confirm the recipient of the request and of any account or points authorization before proceeding. Clear the [privacy gate](../SKILL.md#privacy-gate) before requesting identifying details. Use points only when the researcher has authorised the charge.
+**Privacy gate:** <!-- privacy-gate: request --> The selected transcription request goes to the service that displays the contributor's results. Confirm the recipient of the request and of any account or points authorization before proceeding. Clear the [privacy gate](../SKILL.md#privacy-gate) before requesting identifying details. Use points only when the researcher has authorised the charge.
 
-Use the account's points to open a selected transcription [S5 @2026-12-19]. Credit the association whose database supplied the hit and keep the association that issued the account separate in the search log.
+Opening a selected transcription can debit the account's points [S5 @2026-12-19]. Use the account's points to open a selected transcription only after confirming the charge. Credit the association whose database supplied the hit and keep the association that issued the account separate in the search log.
 
 ## Follow a hit into the register
 

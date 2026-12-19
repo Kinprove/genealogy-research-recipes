@@ -3085,7 +3085,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `geneabank-french-association-transcription-search#C-02` | platform-ui | 2026-12-19 | 2027-06-17 | S3, S4, S2 |
 | `geneabank-french-association-transcription-search#C-03` | portal-availability | 2026-12-19 | 2027-03-19 | S1, S5 |
 | `geneabank-french-association-transcription-search#C-04` | platform-ui | 2026-12-19 | 2027-06-17 | S5 |
-| `geneabank-french-association-transcription-search#C-05` | platform-ui | 2026-12-19 | 2027-06-17 | S5 |
+| `geneabank-french-association-transcription-search#C-05` | fee | 2026-12-19 | 2027-03-19 | S5 |
 | `geneabank-french-association-transcription-search#C-09` | portal-availability | 2026-12-19 | 2027-03-19 | S8, S7 |
 | `genealogical-map-layering-in-qgis#C-point-layer` | platform-ui | 2026-12-11 | 2027-06-09 | S2 |
 | `genealogical-map-layering-in-qgis#C-historical-alignment` | platform-ui | 2026-12-11 | 2027-06-09 | S3 |

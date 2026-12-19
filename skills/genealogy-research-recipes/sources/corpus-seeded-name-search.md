@@ -238,3 +238,4 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - Kaisa Kyläkoski (S155), National Archives of Finland (S156), and Olavi Tähtinen (S157) — Rights not recorded. Historical surname forms and a newspaper issue lead with attribution (adapted)
 - Archives & Culture (S158), Locus Solus (S159), Kevredigezh An Drouizig (S160), and Patrick Bideault (S161) — Rights not recorded. Barred-K search forms and bibliography guidance paraphrased with attribution (adapted)
 - Dzen community post (S162), State Archive of Contemporary History of Saratov Oblast (S163) and Память народа (S164) — Rights not recorded. Historical surname forms and search guidance paraphrased with attribution (adapted)
+- Cristian Cofré F., S165 — The Chilean spelling observation paraphrased with source attribution and rights retained by the author where applicable (adapted)

@@ -27,3 +27,4 @@
 - Laois County Library, S9 — Edition coverage paraphrased with attribution (adapted)
 - Internet Archive, S5 and S10–S11 — Digitized-edition locators and catalogue contents credited to their provider (adapted)
 - Thomas Philip Le Fanu, S12 — Edition and register coverage paraphrased with attribution (adapted)
+- Huguenot Society of London, S14 — The Dublin editors’ description paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)

@@ -467,3 +467,4 @@
 - Kinprove original procedure for shortlisting sitters through an earlier album keeper, drawing on S327–S328 — FSL-1.1-MIT (kinprove-original)
 - Shari Rabin / Center for Jewish History, community lecture excerpt cited as S329 — Rights retained by the rights holders, with short attributed adaptation (adapted)
 - Kinprove original procedure for interpreting family holiday portraits alongside immigration history, drawing on S329–S331 — FSL-1.1-MIT (kinprove-original)
+- National Museum of Denmark and Erik Brejl, S332–S334 — The Herlufmagle portrait and probate examples paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)

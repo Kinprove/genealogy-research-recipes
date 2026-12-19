@@ -6,7 +6,7 @@ kind: "records"
 scope: {"platforms": [], "tasks": ["Portarlington French Church", "Dublin French Conformed and Nonconformist churches", "Irish Extracts CD-ROM"]}
 privacy: "none"
 gates: []
-guardrails: [{"id": "IRISH-HUGUENOT-REGISTER-RECOVERY-01", "text": "Keep St Paul’s French, St Michael’s and Portarlington Union separate in the research log."}]
+guardrails: [{"id": "IRISH-HUGUENOT-REGISTER-RECOVERY-01", "text": "Keep St Paul’s French, St Michael’s and Portarlington Union separate in the research log."}, {"id": "IRISH-HUGUENOT-REGISTER-RECOVERY-02", "text": "After a parish-register miss, check the separate congregation’s baptism and membership records."}]
 handoff: []
 checked: "2026-12-19"
 checked_basis: "read 2026-12-19"
@@ -17,6 +17,8 @@ router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1763}
 # Recover an Irish Huguenot church register
 
 Open this recipe when an Irish record or locality points to a French Protestant congregation and you need its register. Carry the locality, approximate year and event type into the publication lookup.
+
+After a parish-register miss, check the separate congregation’s baptism and membership records.
 
 ## Find the Dublin register
 
