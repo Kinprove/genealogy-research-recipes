@@ -48,10 +48,15 @@
 
 - **S24:** [Arkivalieronline, Danmarks Statistik, Rapporter over selvmord (1885–1894)](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/64/347781/23756064). Reviewed 2026-11-22, catalogue, access read. Read 2026-11-22. Used the labels giving year, region and number ranges for digital bundles. No individual report was used.
 
+- **S25:** [Erik Brejl, Bjerre herreds godsers skifteuddrag](https://www.brejl.dk/bjerre.html). Reviewed 2026-12-18, web-page, access read. Read 2026-12-18. Used the G 365-5 introduction for the square-bracket convention, Barritskov no. 1 for the references to the earlier and later books, and Barritskov nos. 12–13 for the parties, estates and dates in inheritance releases. Boller and Møgelkær no. 1829 (23 December 1848) gives fol. 631B and a continuation at fols. 9B and 23. The two section headings identify G 366-155 and G 366-156. The original protocol images were not inspected.
+
+- **S26:** [Uddrag af skifter fra Bjerre og Hatting Herreder samt Stjernholm Amt](https://slaegtsbibliotek.dk/911235.pdf#page=43). Reviewed 2026-12-18, pdf, access read. Read 2026-12-18. Used the volume table (PDF p. 2), Barritskov abstracts 438 and 439 (PDF pp. 42–43) and Boller abstract 2385 (PDF p. 215). The Barritskov abstracts differ on the husband's name. The volume table confirms the successive Boller books G 366-155 and G 366-156. Boller no. 2385 matches the date, widow and folio 631B of Brejl's no. 1829, and the abstract stops at that folio. The original protocol images were not inspected.
+
 ## Credits
 
 - Rigsarkivet guides and Dansk Demografisk Database pages in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - MyHeritage collection announcement and catalogue, Danish court and ministry guidance, and Det Kgl. Bibliotek's holdings list (S11–S15) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
 - Peter Olsen's archival research advice in Slægtsforskeren (S16) — Rights reserved to the rights holder, research route paraphrased with attribution and no reproduction of article excerpts (adapted)
 - Rigsarkivet guides and catalogues and Danmarks Statistik's publication descriptions (S17–S24) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
+- Erik Brejl's Bjerre estate extracts and the compilation at Slægtsforskernes Bibliotek (S25–S26) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)

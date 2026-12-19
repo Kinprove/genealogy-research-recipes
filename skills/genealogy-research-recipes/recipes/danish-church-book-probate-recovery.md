@@ -154,6 +154,16 @@ Some groups had their own probate authority:
 - **Navy crews, their spouses and children, 1659–1771:** the Underadmiralitetsretten, whose oldest surviving probates are from 1659. Its probate books and their registers are scanned; its other series are seen in the reading room. After 1771 navy probates were handled like other citizens'. [S7 @2026-11-18]
 - **Jewish citizens before 1814:** Det Mosaiske Troessamfund. Its probates survive from 1760, without finding aids, in four series kept in date order. [S8 @2026-11-18]
 
+### Follow references across estate probate books
+
+Treat square-bracketed details in Brejl's Barritskov G 365-5 extracts as the compiler's additions. Verify each detail in the church register, census or other source that supplies it, and cite that source for the detail. [S25]
+
+When an extract points to another probate book, record each book identifier with its own pages or folios and read all the listed passages before combining the heirs. At Barritskov, Brejl's no. 1 points to G 365-5 pp. 3 and 23 and G 365-4 p. 940. [S25], [S26] Abstracts 438 and 439 give different names for the husband. Record both readings and leave the name unresolved until you can inspect the original entries. [S26]
+
+Follow forward references too. The Boller and Møgelkær abstract no. 1829 gives fol. 631B in G 366-155 and points to fols. 9B and 23 in G 366-156. [S25], [S26] Match the date, parties and folio to find the same case in a compilation with different entry numbers. Its abstract no. 2385 stops at fol. 631B. [S26]
+
+Read *Afkald* in Brejl's Barritskov extracts as an inheritance release. Use *fra* for who gives the release, *for arv efter* for whose estate the inheritance came from, and *til* for who receives the release when named. Record the release date and the cited probate date separately. Use the probate date and any cited entry number to find that estate's probate. See G 365-5 nos. 12–13. [S25]
+
 ### Use a Gazette notice to locate a probate
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A search of the National Gazette index sends the deceased's name to MyHeritage. Apply the third-party tool gate before sending the query and leave relatives' details out.

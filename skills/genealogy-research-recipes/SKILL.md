@@ -602,6 +602,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/baden-wuerttemberg-denazification-file-recovery.md` — Use a historical name, birth date and postwar residence to find a Spruchkammer file in the Landesarchiv Baden-Württemberg catalogue and interpret an online search miss.
 - `recipes/german-compensation-file-recovery.md` — Carry a Lastenausgleich or Berlin Wiedergutmachung index hit to the file behind it.
 - `recipes/german-emigrant-origin-sources.md` — Trace a German emigrant's home town through emigration files, indexes and the origin parish register.
+- `recipes/prussian-artisan-travel-permit-reading.md` — Read a historical Prussian artisan’s passport or travel book, then trace documented stops through dated endorsements and municipal visa registers.
 - `recipes/german-local-census-registration-recovery.md` — Recover German nominal census lists, residential-registration entries and related settlement or trade-permission files.
 - `recipes/german-military-record-period-routing.md` — Route a German soldier to the surviving series for his period, army and rank, including hospital books.
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
@@ -667,6 +668,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/filae-historical-record-search.md` — Choose the Filae collection that covers a French event, narrow by relatives and carry the result to the underlying record.
 - `recipes/french-belgian-civil-act-extraction.md` — Extract French or Belgian civil acts field by field, follow marginal notes and copies, and use Paris reconstructions for lost originals.
 - `recipes/french-maritime-registration-and-crew.md` — Use an inscription maritime entry and a French crew roll to test where a sailor went or stayed ashore in the nineteenth or early twentieth century.
+- `recipes/france-pre-1914-military-hospital-records.md` — Choose the French civilian, military or maritime hospital inventory and distinguish admission and death registers for a historical service member.
 - `recipes/french-succession-and-absence-tables.md` — Use a French registration-office index to distinguish a recorded death from declared absence and retrieve the referenced succession declaration.
 - `recipes/swiss-place-of-origin-record-recovery.md` — Distinguish Swiss communal citizenship from birthplace and residence, then choose the municipal, cantonal or parish record for the question.
 - `recipes/vaud-foundling-baptism-and-naming-records.md` — Follow a Vaud foundling’s baptismal note into a dated naming or placement inquiry and identify which relationship each record establishes.
@@ -801,6 +803,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/posttidningar-issue-recovery.md` — Trace a missing early Posttidningar issue through title variants, archived annual directories and surviving microfilm.
 - `recipes/sound-toll-captain-voyage-recovery.md` — Use Sound Toll passages and port notices to trace a merchant captain without treating a register miss as a missing Baltic voyage.
 - `recipes/stockholm-historical-property-ownership.md` — Identify a Stockholm lot across its historical numbers and compare household residence with dated title and probate evidence.
+- `recipes/swedish-apartment-plans-and-unit-identifiers.md` — Find a historical Stockholm apartment plan by its parcel, compare drawing versions, and reconcile Swedish apartment identifiers using dated records.
 - `recipes/stockholm-transkribus-historical-record-search.md` — Search Stockholm City Archives’ transcribed manuscripts for people in church and court proceedings, then verify the original page and bound misses by volume.
 - `recipes/swedish-feast-day-date-conversion.md` — Resolve a Swedish church register’s feast-day date by year and calendar, including Swedish Style and divergent Easter dates.
 - `recipes/swedish-high-court-case-recovery.md` — Follow Swedish and Swedish-era Finnish high-court referrals and notices into the diaries, protocols and surviving case papers.
@@ -912,6 +915,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/usa-immigration-search-recovery.md` — Trace U.S. immigration and naturalization by sea, air or land border, and read manifests, verification marks and federal files.
 - `recipes/american-voter-register-eligibility.md` — Check voting and registration eligibility in the relevant year before using a U.S. voter-register entry or omission as residence evidence.
 - `recipes/cherokee-new-echota-signature-and-protest-records.md` — Use the Treaty of New Echota, the Cherokee delegation’s protest and signed petitions to distinguish signatures, council authority and opposition.
+- `recipes/fort-monroe-civilian-record-recovery.md` — Trace a hotel worker, nearby resident or visitor through Hampton-area records under the locality names used at the time.
 - `recipes/dakota-war-removal-and-confinement-records.md` — Follow Dakota family members through the Fort Snelling camp census, Davenport pardon list and later band or agency records.
 - `recipes/great-miami-hurricane-family-records.md` — Test a reported death, injury or displacement after the 1926 Great Miami Hurricane through named casualty lists, vital records and later households.
 - `recipes/immigrant-congregation-origin-records.md` — Find an immigrant's hometown in the registers of U.S. congregations chosen by language community, dates and address.
@@ -1085,6 +1089,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/australian-wartime-internment-record-recovery.md` — Distinguish a civilian internee from a captured serviceman and use Australian detention, registration and appeal series to reconstruct the person’s records.
 - `recipes/queensland-victuallers-licence-recovery.md` — Find Queensland publicans in gazette notices and licensing files, and distinguish applications from granted licences and transfers.
 - `recipes/british-child-migrant-records-in-australia.md` — Use the sending agency, arrival and receiving institution to locate a British child migrant’s file and route family tracing through the Child Migrants Trust.
+- `recipes/australian-royal-show-catalogue-recovery.md` — Find a Sydney Royal Easter Show entry by year and class, then distinguish a listed exhibitor, judge and named animal.
 
 ### Asia, Africa and the Pacific Islands
 
@@ -1092,6 +1097,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/chinese-lineage-jiapu-records.md` — Recover a Chinese emigrant's character-written name and ancestral village before searching lineage genealogies (jiapu).
 - `recipes/india-great-famine-household-record-recovery.md` — Follow a household across famine-era district, relief, land and migration records without assigning a cause from disappearance alone.
 - `recipes/japanese-koseki-honseki-recovery.md` — Recover the kanji name and full historical domicile (honseki) before requesting a Japanese family register (koseki).
+- `recipes/korean-jokbo-clan-and-descent-evidence.md` — Choose a historical Korean clan genealogy by ancestral seat, branch and edition, then test each parent–child link against independent records.
 - `recipes/philippine-surnames-and-registers.md` — Use parish and civil records to trace a Philippine family through surname adoption or continuity across 1849.
 - `recipes/samoan-matai-and-gafa-research.md` — Follow Samoan chiefly titles and village clues from diaspora records into customary land, church and family sources.
 - `recipes/south-african-death-notices-and-estate-files.md` — Route a South African death notice through the estate index, archive depot and probate file number.
