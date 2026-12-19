@@ -26,7 +26,7 @@ For Hind herred, check the parish return and the *Series pastorum* supplement in
 
 ## Reconstruct the minister’s service
 
-Keep the reported call, ordination and start of service on separate timeline rows. Use the office and place stated for each event. Record who made the call and which minister was serving when the wording identifies them. Give an installation or period as chaplain its own row where reported. Use the report’s author and date to identify the witness for retrospective statements. [S3] [S4]
+Keep the reported call, ordination and start of service on separate timeline rows. Use the office and place stated for each event. Record who made the call and which minister was serving when the wording identifies them. Give an installation or period as chaplain its own row where reported. Record who submitted the report and when. For each retrospective statement, record who supplied the information and whether they had firsthand knowledge of that event. If the informant is unnamed, classify the information as undetermined. [S3] [S4]
 
 In the Åstrup list, C 4-772, entry 5, Iver Gregersen Krabbe was reportedly called as adjunct on 19 June 1692 and became parish priest in 1694. The Vedersø list, C 4-773, entry 7, reports that Birgitte Kaas called Jørgen Rafn to serve as adjunct to Mads Rafn on 13 November 1746. Record that date as the call. Leave the start of service and any later accession undated until each is independently supported. [S3] [S4]
 
