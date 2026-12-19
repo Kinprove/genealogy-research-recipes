@@ -18,6 +18,8 @@ router: {"section": "United States", "group": "Land, courts, law and government"
 
 Use this recipe at the start of county research in the states covered in step 1, before you search deeds, wills, court orders or marriage bonds, and again when an online search of the county finds nothing. Read the state archives' guide to its county holdings first [S2 @2026-11-16], [S10 @2026-11-16], [S14 @2026-11-16]. Build a table of the series it lists for the county, with the format of each, and let that format choose the retrieval route for each series.
 
+For Contra Costa County, California, start with the local holdings in [step 5](#5-record-a-missing-series-as-unlocated).
+
 ## Contents
 
 - What goes wrong

@@ -28,10 +28,10 @@ If the OCR misreads a legible name, use **Match text** in **Article text** and e
 
 ## Annotate a spelling printed in the paper
 
-**Privacy gate:** <!-- privacy-gate: publish --> The printed and alternate names and any cited evidence go to Trove when saved as a note. Check **Keep my Note private** before saving. Public notes are visible to everyone. A signed-in contributor can keep a note visible only to themselves [S4 @2026-12-19]. Get explicit permission before publishing any identifying details about someone who may be living.
+**Privacy gate:** <!-- privacy-gate: publish --> The printed and alternate names and any cited evidence go to Trove when saved as a note. Select **Keep my Note private** for a note visible only to your signed-in account. Leave it clear only when public sharing is authorised [S4 @2026-12-19]. Get explicit permission before publishing any identifying details about someone who may be living.
 
-If a separate historical source supports the alternate spelling for the same person, preserve the printed form in the transcript. After the gate clears, choose **Add** in the article's **Notes** panel and enter a separate note identifying both spellings and citing the source for the alternate form. Publish the note with **Save** once you confirm the visibility [S1 @2026-12-19] [S4 @2026-12-19].
+If a separate historical source supports the alternate spelling for the same person, preserve the printed form in the transcript. After the gate clears, choose **Add** in the article's **Notes** panel and enter a separate note identifying both spellings and citing the source for the alternate form. Save the note with **Save** once you confirm the intended visibility [S1 @2026-12-19] [S4 @2026-12-19].
 
 ## Check the saved item
 
-Use the **Article identifier** in the viewer's **Cite** panel to reopen the article. For a text correction, compare the saved line with the page image. Keep the article identifier with the checked line in your local notes [S2 @2026-12-19] [S5 @2026-12-19].
+Use the **Article identifier** in the viewer's **Cite** panel to reopen the article. For a text correction, compare the saved line with the page image. Keep the article identifier with the checked line in your local notes [S2 @2026-12-19] [S5 @2026-12-19]. For a note, reopen it in **Notes** and verify that the saved visibility matches your intent.

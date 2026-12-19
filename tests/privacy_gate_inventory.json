@@ -18542,7 +18542,7 @@
  {
   "recipe": "trove-historical-newspaper-text-correction.md",
   "kind": "publish",
-  "action": "Publish the note with **Save**",
+  "action": "Save the note with **Save**",
   "checkpoint": "The printed and alternate names and any cited evidence go to Trove"
  }
 ]

@@ -56,7 +56,7 @@ image for the obligation and signatures of a bond, the authority of a license or
 certification of a ceremony. Record the document type you inspected even when the index or catalogue uses a
 different label. [S1 @2026-12-11] [S4 @2026-12-11]
 
-For an Orange County bond, take the reel listed in the index entry to the Wall Local History Collection at Orange County Public Library. Its copies of the State Archives bond microfilm are arranged by groom’s surname across reels 60002–60011 [S7 @2026-12-19].
+For an Orange County bond, find the matching entry and reel number in *Orange County Indexed*. Take that reel number to the Wall Local History Collection at Orange County Public Library. Its copies of the State Archives bond microfilm are arranged by groom’s surname across reels 60002–60011 [S7 @2026-12-19].
 
 Transcribe names as written on the bond, alongside the indexed readings. If the body and a signature differ, give each reading its own location on the bond and mark any uncertain letters [S8].
 
