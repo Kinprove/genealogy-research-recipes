@@ -18506,7 +18506,7 @@
  {
   "recipe": "minnesota-1918-alien-registration.md",
   "kind": "request",
-  "action": "Order a research copy for a deceased registrant",
+  "action": "have the user order a research copy",
   "checkpoint": "The deceased registrant’s full name and required historical locator"
  },
  {

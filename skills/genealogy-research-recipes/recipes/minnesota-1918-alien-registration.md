@@ -8,8 +8,8 @@ privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "MINNESOTA-1918-ALIEN-REGISTRATION-01", "text": "Use the declaration as the registrant’s account of their status and holdings."}]
 handoff: ["usa-immigration-search-recovery"]
-checked: null
-checked_basis: null
+checked: "2026-12-19"
+checked_basis: "Read 2026-12-19"
 capabilities: {"browse": ["public name index, archival finding aids and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
 router: {"section": "United States", "group": "Land, courts, law and government", "order": 3349}
 ---
@@ -22,7 +22,7 @@ Search this series for a possible noncitizen living in Minnesota in February 191
 
 ## Find the index entry
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased registrant’s name and any 1918 county filter go to the Iron Range Research Center. Use only those historical details in the query.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased registrant’s name and any 1918 county filter go to the Iron Range Research Center. Clear the privacy gate before submitting the query and use only those historical identifiers.
 
 Search the [Iron Range Research Center index](https://www.ironrangeresearchcenter.org/search/) for the deceased registrant. Choose **Alien Registration of 1918** under **Record Type** [S2 @2026-12-19], [S4 @2026-12-19]. Keep the indexed name and any filing locality, roll and frame as labelled.
 
@@ -42,9 +42,9 @@ Read the relevant film at the Minnesota Historical Society Library. Use SAM 169-
 
 Request the microfilm through a local library that can provide microfilm viewing. Give the holding institution, series and reel number [S2 @2026-12-19], [S3 @2026-12-19], [S6 @2026-12-19].
 
-**Privacy gate:** <!-- privacy-gate: request --> The deceased registrant’s full name and required historical locator go to the Minnesota Historical Society, along with your checkout and delivery details. Keep information about anyone who may be living out of the research notes you send.
+**Privacy gate:** <!-- privacy-gate: request --> The deceased registrant’s full name and required historical locator go to the verified request recipient. Identify who handles the checkout and receives any delivery details before clearing the gate. Keep information about anyone who may be living out of the research notes you send.
 
-Order a research copy for a deceased registrant using the Minnesota Historical Society’s [1918 Alien Registration Record Search Request](https://shop.mnhs.org/products/1918-alien-registration-record-search-request). Have the registrant’s full name, county of residence in 1918 and any record roll and frame ready. Supply the fields required by the live request form. If it asks for a roll and frame you do not have, inspect the candidate forms reel first [S2 @2026-12-19], [S5 @2026-12-19].
+Before entering identifying or payment details, open the Minnesota Historical Society’s [1918 Alien Registration Record Search Request](https://shop.mnhs.org/products/1918-alien-registration-record-search-request) and check that the service accepts requests and identifies the recipient. Once the gate is clear, have the user order a research copy using the required fields. Have the deceased registrant’s name, 1918 county and any record roll and frame ready. If it asks for a roll and frame you do not have, inspect the candidate forms reel first [S2 @2026-12-19], [S5 @2026-12-19].
 
 ## Read the property and citizenship answers
 
