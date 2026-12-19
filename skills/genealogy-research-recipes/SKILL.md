@@ -805,6 +805,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/danish-census-household-recovery.md` — Find Danish census households by name or historical address and read household position and occupation against the schedule for each census year.
 - `recipes/danish-church-book-probate-recovery.md` — Find a Danish ancestor's church-book entries, civil marriage and probate by choosing the register copy, South Jutland civil register and probate authority that apply to the date.
 - `recipes/danish-viborg-landsting-record-recovery.md` — Find a North Jutland case in the Viborg Landsting books and follow a dated reference back to the lower court.
+- `recipes/danish-court-book-recovery.md` — Find a Danish town, district or birk court entry by historical jurisdiction, court-book volume and sitting date, then follow cited decisions or adjournments.
 - `recipes/norwegian-refugees-in-wartime-sweden.md` — Use the Norwegian reception card and refugee number to trace a border crossing, interview and possible camp placement in wartime Sweden.
 - `recipes/posttidningar-issue-recovery.md` — Trace a missing early Posttidningar issue through title variants, archived annual directories and surviving microfilm.
 - `recipes/sound-toll-captain-voyage-recovery.md` — Use Sound Toll passages and port notices to trace a merchant captain without treating a register miss as a missing Baltic voyage.

@@ -18550,5 +18550,17 @@
   "kind": "third-party-tool",
   "action": "Re-enter any event place or year still needed",
   "checkpoint": "Check the fields and recipient for each renewed portal query"
+ },
+ {
+  "recipe": "danish-court-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "look up the historical locality in DigDag",
+  "checkpoint": "A place search sends the historical locality and any date filter entered to DigDag"
+ },
+ {
+  "recipe": "danish-court-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search for the court as *arkivskaber* (creator)",
+  "checkpoint": "A catalogue query sends the creator, series terms and any period filter to Rigsarkivet"
  }
 ]
