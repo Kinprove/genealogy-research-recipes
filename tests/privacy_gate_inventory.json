@@ -18484,5 +18484,17 @@
   "kind": "third-party-tool",
   "action": "Start with the surname or a single search term",
   "checkpoint": "Before sending a name, service number or dates to MyHeritage or We Were There Too"
+ },
+ {
+  "recipe": "canadian-census-interpretation.md",
+  "kind": "third-party-tool",
+  "action": "After a 1911 name-search miss in LAC Census Search, search for the deceased person by name",
+  "checkpoint": "A pre-1931 collection query sends the deceased person's name to MyHeritage."
+ },
+ {
+  "recipe": "finnish-henkikirja-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "have the user search by name in MyHeritage’s",
+  "checkpoint": "The historical subject’s name and any birth year or residence entered as filters go to MyHeritage"
  }
 ]

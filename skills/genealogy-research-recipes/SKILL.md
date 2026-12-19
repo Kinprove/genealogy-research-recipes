@@ -1075,6 +1075,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/carignan-salieres-military-arrival-recovery.md` — Test a Carignan–Salières service or arrival claim by matching the soldier, company and voyage before linking the man to a later Acadian household.
 - `recipes/port-royal-acadian-house-evidence.md` — Interpret a pre-Expulsion Port Royal dwelling from its period description and distinguish successive houses on one archaeological site.
 - `recipes/quebec-adoption-history-access.md` — Determine whether a Québec adoptee or a deceased adoptee’s child can request the summary of family and medical background.
+- `recipes/chatham-freedom-seeker-narrative-recovery.md` — Use Benjamin Drew’s Chatham account to find community and testimony leads and distinguish the town’s population estimate from the combined estimate for the town and its surroundings.
 
 ### Latin America and the Caribbean
 
