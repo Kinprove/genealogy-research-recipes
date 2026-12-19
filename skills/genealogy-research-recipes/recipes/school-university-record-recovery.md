@@ -254,6 +254,10 @@ For the Texas scholastic censuses of 1854–1855, start with Gifford White’s *
 
 ## 5. For higher schools, check every index hit against the inventory and the file
 
+For University of Coimbra study before the separate *Livros de Matrículas*, use the archive’s inventory to look for the attendance years in the mixed *Livros de Autos e Graus e Provas de Curso*. Classify each entry by its wording and record enrolment, certified attendance, examination and conferral in separate fields. Check the inventory’s volume dates when a citation falls near the split between the mixed books and the separate series. [S459]
+
+For a Viborg Cathedral School lead, find the cohort, printed page and running entry number in Sixhøj’s combined 1630–1879 edition. For example, entry 1181, Andreas (Anders) Harding, cites a separate 1750 school census. Look up the underlying source for the specific event it documents. If the compiler supplies a court reference for a relationship put as a question, as in no. 73 for Niels Jensen Karmark, leave the relationship provisional and check the cited record by its own locator. Use [the Viborg Landsting workflow](danish-viborg-landsting-record-recovery.md) for the Dombog B citation. [S460]
+
 - **Warsaw University (Warsaw archive, f.214).** A participant who photographed the inventories reported the following.
   - The alphabetical index gives status, years, faculty, volume (tom) and old signature (stary szyfr), with remarks such as doctor or candidate. Record the volume and the old signature as separate fields.
   - Then check the volume in the subject inventory. Accept it as a personal file only if that inventory calls it "Akta osobowe studentów".
