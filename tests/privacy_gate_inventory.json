@@ -18566,6 +18566,12 @@
  {
   "recipe": "geneabank-french-association-transcription-search.md",
   "kind": "third-party-tool",
+  "action": "use the commune or parish detail linked from its search form and select the act type",
+  "checkpoint": "The commune or parish and act type go to CGIV35 for its annual coverage lookup"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
   "action": "Submit the query in the contributor's form",
   "checkpoint": "The entered names and event details go to the service that runs the contributor's search form"
  },
@@ -18574,6 +18580,12 @@
   "kind": "request",
   "action": "Use the account's points to open a selected transcription",
   "checkpoint": "The selected transcription request goes to the service that displays the contributor's results"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
+  "action": "Browse the archive's civil or parish register inventory by place of registration, act type and year",
+  "checkpoint": "The place of registration, act type and year go to the departmental archive that runs the register inventory"
  },
  {
   "recipe": "corpus-seeded-name-search.md",
