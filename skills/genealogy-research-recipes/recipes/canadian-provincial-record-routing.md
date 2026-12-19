@@ -109,7 +109,7 @@ Establish the denomination and actual register holder before selecting an archiv
 
 ### Search supplementary vital indexes
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a MyHeritage search sends the subject's or relatives' names, dates and places entered in the query to MyHeritage. A Montréal district index query sends the spouses' names and any marriage year or congregation details entered to BAnQ. A Québec marriage-contract query sends the parties’ names and any dates or residences entered to BAnQ. If anyone named may be living, answer the privacy gate in `SKILL.md` before submitting the query.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a MyHeritage search sends the subject's or relatives' names, dates and places entered in the query to MyHeritage. A Montréal district index query sends the spouses' names and any marriage year or congregation details entered to BAnQ. If anyone named may be living, answer the privacy gate in `SKILL.md` before submitting the query.
 
 Search the named collection for the province, event and year. Log its range separately from the province's official coverage row. Use the [French-Canadian register recovery](french-canadian-register-recovery.md) route to follow up Québec register leads.
 
@@ -130,6 +130,8 @@ In Nova Scotia Archives’ *Church Records* catalogue, locate the community, den
 **Search Québec marriage returns for 1926–1997.** Use MyHeritage's *Quebec Marriage Returns, 1926–1997* for the spouses' birth dates and the marriage date and place [S65 @2026-12-11] [S66 @2026-12-11]. For marriages before 1975, search by the spouses and event details without requiring an indexed parent. From 1975, check for the parents' names and birthplaces [S66 @2026-12-11].
 
 **Choose the Québec index for the event and date.** Search MyHeritage's *Canada, People of Quebec* for birth, baptism, death or burial and the parents' names [S25 @2026-11-21] [S26 @2026-11-21]. For a Québec death from 1926 through 1997, choose the distinct *Canada, Quebec Civil Deaths, 1926–1997* index [S27 @2026-11-21] [S28 @2026-11-21]. Read the deceased person's birth date, residence, parents and spouse where recorded [S27 @2026-11-21].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Québec marriage-contract query sends the parties’ names and any dates or residences entered to BAnQ. If anyone named may be living, answer the privacy gate in `SKILL.md` before submitting the query.
 
 **Search the Québec marriage contracts separately.** Use BAnQ’s *Contrats de mariage* finder for the judicial districts of Québec, Beauce, Charlevoix, Montmagny and Thetford Mines. Its title spans 1636–1953. For contracts before 1902, the scope note specifies holdings preserved at BAnQ Québec. Copy the contract date, notary, source and act number to locate the instrument. A signed contract could be cancelled, so verify the marriage in the ceremony register [S89 @2026-12-19].
 

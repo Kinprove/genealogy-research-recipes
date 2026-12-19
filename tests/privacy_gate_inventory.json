@@ -465,7 +465,7 @@
   "recipe": "canadian-provincial-record-routing.md",
   "kind": "third-party-tool",
   "action": "Search the Québec marriage contracts separately",
-  "checkpoint": "Submitting a MyHeritage search sends"
+  "checkpoint": "A Québec marriage-contract query sends the parties’ names and any dates or residences entered to BAnQ."
  },
  {
   "recipe": "canadian-provincial-record-routing.md",
@@ -3267,7 +3267,7 @@
   "recipe": "us-vital-registration-coverage.md",
   "kind": "third-party-tool",
   "action": "For the state certificate series, check the Archives of Michigan’s free Michiganology collection",
-  "checkpoint": "before sending Michigan death search details to Ancestry"
+  "checkpoint": "A Michiganology death query sends the names, dates or places entered to Michiganology."
  },
  {
   "recipe": "us-vital-registration-coverage.md",

@@ -10,7 +10,7 @@ guardrails: [{"id": "MYHERITAGE-KIT-PROCESSING-AND-DOWNLOADS-01", "text": "Ident
 handoff: ["dna-comparison-controls", "ai-for-dna-research", "ydna-mtdna-interpretation"]
 checked: "2026-11-18"
 checked_basis: "Read 2026-11-18"
-capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["export", "link", "request", "upload"], "contact": []}
+capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": ["Samtools"], "extensions": [], "data_transfer": ["export", "link", "request", "upload"], "contact": []}
 router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 270}
 ---
 
@@ -79,7 +79,7 @@ Choose the regular raw autosomal file when the task expects a genotype file. Cho
 
 If local CRAM decoding requires an external reference, use the sequence that matches the MD5 checksum in the CRAM’s `@SQ` header. [S43]
 
-**Check the required interval in a local CRAM.** Have the tester inspect a copy on their own device. Use the reference sequence name and coordinates for the Y-chromosome or mitochondrial interval the research needs. Resolve the matching reference from local storage before running the coverage check. HTSlib can look up reference sequences using remote entries in `REF_PATH`, so use only local reference locations for this check [S43]. In a local `samtools coverage` report, record the interval, filters, covered bases and mean depth [S55]. This describes aligned reads in that run. Use the actual genotype evidence for a claim about a particular marker.
+**Check the required interval in a local CRAM.** Have the tester inspect a copy on their own device. Use the reference sequence name and coordinates for the Y-chromosome or mitochondrial interval the research needs. Resolve the matching reference from local storage before running the coverage check. HTSlib can look up reference sequences using remote entries in `REF_PATH`, so use only local reference locations for this check [S43]. Check for a matching local `.crai` index, or run `samtools index kit.cram` on a coordinate-sorted local copy [S56]. Run `samtools coverage -r '<reference>:<start>-<end>' kit.cram` with the actual reference name and interval coordinates. Check that the output row matches that interval, then record the filters, covered bases and mean depth. Leave coverage unknown if the interval lookup fails [S55]. This describes aligned reads in that run. Use the actual genotype evidence for a claim about a particular marker.
 
 ## Check which results the kit can provide
 

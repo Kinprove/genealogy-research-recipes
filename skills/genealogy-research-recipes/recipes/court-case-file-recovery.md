@@ -451,7 +451,9 @@ When the file is missing or closed, run the same search from the dates you know,
 
 **Follow a returned summons into publication.** In an earlier Chippewa County divorce described in *Morrison v. Morrison*, the sheriff returned the subpoena unserved. The solicitor filed an affidavit, the judge ordered publication and proof was later filed [S285]. Record the return, application or affidavit, order, issue dates and filed proof separately. A published notice leaves personal service and the eventual outcome open.
 
-**Warren County, Tennessee, divorce notice.** In *Anna Shelton v. James Shelton*, the 22 August 1891 *Southern Standard* notice directs James to appear at the September term of the Warren County Circuit Court, beginning on the third Monday [S286]. Use the term to locate the Circuit Court minutes, volumes 9–10, on Tennessee State Library and Archives reel 7. Check the term and later entries for an appearance or default [S287 @2026-12-19]. The notice gives the deadline and leaves the outcome open.
+**Warren County, Tennessee, divorce notice.** In *Anna Shelton v. James Shelton*, the 22 August 1891 *Southern Standard* notice directs James to appear at the September term of the Warren County Circuit Court, beginning on the third Monday [S286]. The notice gives the deadline and leaves the outcome open.
+
+**Warren County Circuit Court minutes.** Use the September term to locate the civil minutes, volumes 9–10 (September 1888–January 1894), on Tennessee State Library and Archives reel 7. Check the term and later entries for an appearance or default [S287 @2026-12-19].
 
 **Appearance deadline in a published equity order.** Record the last day the named defendants could appear and respond and the stated consequence of default. In the 1840 Cheraw order the bill would be taken *pro confesso* as to the named defendants if they failed to respond by the deadline [S172], [S173]. Use the deadline to locate subsequent entries for an order taking the bill as confessed and for any later decree [S174]. Leave the outcome open until the court record shows it.
 

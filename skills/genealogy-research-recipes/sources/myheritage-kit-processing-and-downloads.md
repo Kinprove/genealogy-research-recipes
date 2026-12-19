@@ -110,8 +110,10 @@
 
 - **S55:** Samtools, [samtools coverage, version 1.25](https://www.htslib.org/doc/samtools-coverage.html), released 2026-10-27. The CRAM synopsis, tabular output definitions and region and filter options were read 2026-12-19. The manual defines covered bases and mean depth for reference sequence intervals. It describes a coverage report and supplies no genotype or completeness guarantee for any service’s file.
 
+- **S56:** Samtools, [samtools index, version 1.25](https://www.htslib.org/doc/samtools-index.html), released 2026-10-27. The synopsis and description were read 2026-12-19. They specify coordinate sorting for indexing and the default `.crai` path for CRAM.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
-- Samtools / Genome Research Limited, coverage manual (S55) — Reuse licence not verified. Local report fields paraphrased with attribution (adapted)
+- Samtools / Genome Research Limited, coverage and index manuals (S55–S56) — Reuse licence not verified. Local command and report details paraphrased with attribution (adapted)

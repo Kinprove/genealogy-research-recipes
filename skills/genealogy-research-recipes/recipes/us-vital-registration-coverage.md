@@ -292,9 +292,11 @@ For a Maryland death entry, record web index and certificate-image availability 
 
 ### Michigan death records
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending Michigan death search details to Ancestry or Michiganology if the query includes names, dates or places identifying anyone who may be living. Use the collection description and non-identifying filters while the gate is pending.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending Michigan death search details to Ancestry if the query includes names, dates or places identifying anyone who may be living. Use the collection description and non-identifying filters while the gate is pending.
 
 For a Michigan death, search Ancestry’s *Michigan, U.S., Death Records* (collection 60872) [S150 @2026-12-11], [S151 @2026-12-11]. Give the 1867–1897 death registers and the certificate series beginning in 1897 separate rows. Check both for an 1897 death and log index coverage and image availability separately for the event year [S151 @2026-12-11], [S152 @2026-12-11].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Michiganology death query sends the names, dates or places entered to Michiganology. If the query identifies anyone who may be living, clear the [privacy gate](../SKILL.md#privacy-gate) before submitting it. Use the collection description and non-identifying filters while the gate is pending.
 
 For the state certificate series, check the Archives of Michigan’s free Michiganology collection *Death Certificates, 1897–1952* for the event year [S220 @2026-12-19] [S223 @2026-12-19]. Follow old Seeking Michigan references to Michiganology [S222 @2026-12-19].
 
