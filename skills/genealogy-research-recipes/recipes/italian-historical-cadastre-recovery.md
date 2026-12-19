@@ -26,6 +26,12 @@ For a locality in the eighteenth-century Kingdom of Naples, look for the *catast
 
 For the Kingdom of Italy’s *Nuovo Catasto Terreni*, look for original survey sheets under *catasto d’impianto*. The 1886 law authorized the land survey. Choose the comune’s sheet by its survey and revision dates. [S1] [S8]
 
+**Florence, Catasto of 1427.** For property declared by a Florence city household, start with the Online Catasto form. Search the recorded head or declarer, using given name and patronymic when a surname is absent. Request the volume and page in the results. Brown’s data cover city assessments from 1427–1429 and may give only the first of several household heads or declarers. [S9 @2026-12-19] [S10 @2026-12-19] [S11 @2026-12-19]
+
+Use the volume and page to read the corresponding entry in the *Campioni*, the official summaries. A test search for Strozzi returned volume 65, page 80, within the range on microfilm reel 122 for Santo Spirito, Nicchio. Match the name and place in the entry itself. For the household’s original declaration, look in the corresponding *Portate* and keep its reference separate. [S9] [S10] [S11] [S12]
+
+For a place outside the city, identify its historical jurisdiction and search the appropriate *contado* or *distretto* series in the Florence archive. For example, the archive lists Fiesole in *contado* 165–166. A miss in the city search leaves the outlying locality open. [S9] [S13]
+
 ## Link a named holder or parcel to the map
 
 From a name, use the holder’s index or matricola for that series, then follow the account or partita to the listed properties. From a known location, use the correct cadastral map and its parcel number in the corresponding parcel book. Record map sheet, parcel number, place, type of property, assessed yield where given, and the literal holder name. Match the number on the map and in the book before locating the house or field. [S1] [S2] [S3] [S4] [S5]
