@@ -7,7 +7,7 @@ scope: {"platforms": [], "tasks": ["pre-1805 Viborg Landsting", "Dombog and Ting
 privacy: "none"
 gates: []
 guardrails: [{"id": "DANISH-VIBORG-LANDSTING-RECORD-RECOVERY-01", "text": "Keep the regional judgment, its account of a lower-court record and any surviving original of that record separate."}]
-handoff: ["danish-church-book-probate-recovery", "court-case-file-recovery"]
+handoff: ["danish-church-book-probate-recovery", "archival-image-coverage-verification"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public archival finding aids and historical court books"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
