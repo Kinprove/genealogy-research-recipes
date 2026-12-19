@@ -1,13 +1,13 @@
 ---
 id: "jewish-landsmanshaft-record-recovery"
 title: "Find and interpret records of Jewish hometown societies"
-summary: "Use landsmanshaft constitutions, membership records, minutes and souvenir journals to document a person’s role in a Jewish immigrant hometown society."
+summary: "Document roles in Jewish hometown societies and trace Yizkor book production records, including Luboml photographs and committee circulars."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "none"
 gates: []
 guardrails: [{"id": "JEWISH-LANDSMANSHAFT-RECORD-RECOVERY-01", "text": "Keep birthplace, formal membership and participation as separate findings."}]
-handoff: ["burial-evidence-packet", "immigrant-congregation-origin-records", "evidence-proof-judgment"]
+handoff: ["burial-evidence-packet", "immigrant-congregation-origin-records", "evidence-proof-judgment", "published-book-catalogue-and-full-text-discovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["historical society catalogues and records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
@@ -17,6 +17,8 @@ router: {"section": "Central and Eastern Europe", "group": "Jewish records", "or
 # Find and interpret records of Jewish hometown societies
 
 Use this for a Jewish immigrant hometown association in New York when a society name, a place of origin or a society plot is the starting clue. Keep birthplace, formal membership and participation as separate findings.
+
+To read a cited Yizkor page, use the [NYPL and Yiddish Book Center lookup](published-book-catalogue-and-full-text-discovery.md#5-carry-the-confirmed-title-across-holders) to find the matching edition. To look for an original print behind a published photograph or to find related manuscript or committee materials, use the [production records route](#trace-a-yizkor-book-through-its-production-records). In the *Luboml* example, use the published page and caption to identify possible prints.
 
 ## Identify the society and its records
 
@@ -39,6 +41,12 @@ According to the presenter, read an officer’s title under the society’s own 
 According to the presenter, read a cash death benefit and a burial provision as distinct obligations [S1†]. Check the society’s own rules or those of the parent order and use the disbursement and cemetery records to establish what was provided [S4] [S8].
 
 According to the presenter, check annual-ball and anniversary souvenir journals for names and accounts of the hometown [S1† @2026-12-12]. Check YIVO’s society files for programs and booklets, then search the New York Public Library catalogue by society name. Record the title, event year and issue or call number for the copy found [S2 @2026-12-12] [S4 @2026-12-12] [S6 @2026-12-12].
+
+## Trace a Yizkor book through its production records
+
+For a hard-to-read photograph in the 1997 English edition of *Luboml: The Memorial Book of a Vanished Shtetl*, record the page and caption. Start with Series 3 (Photographic prints) of the Aaron Ziegelman Foundation collection, AFC 2003/002, at the Library of Congress’s American Folklife Center. The finding aid lists the book manuscript, original photographs and copies at collection level. Compare any candidate print with the book image and caption, and record its item reference and whether the description identifies it as an original or a copy. Until then, leave the link to the published photograph open. [S9 @2026-12-19]
+
+If a society issued a circular for a proposed Yizkor book, record whom it addressed, when and what it requested. For Krzepice, the committee’s circular on pp. 3–5 of the prospectus is dated Nisan 5723 (March/April 1963). It appeals to people from Krzepice around the world for recollections, photographs and documents. Use those requests to identify what the committee was collecting. Look for separate evidence that the materials were received or published. [S10]
 
 ## Sources
 

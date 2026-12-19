@@ -18636,6 +18636,108 @@
   "checkpoint": "A catalogue query sends the creator, series terms and any period filter to Rigsarkivet"
  },
  {
+  "recipe": "minnesota-1918-alien-registration.md",
+  "kind": "third-party-tool",
+  "action": "Search the [Iron Range Research Center index]",
+  "checkpoint": "The deceased registrant’s name and any 1918 county filter"
+ },
+ {
+  "recipe": "minnesota-1918-alien-registration.md",
+  "kind": "request",
+  "action": "Request the microfilm through a local library",
+  "checkpoint": "The series and reel go to your local library for interlibrary loan"
+ },
+ {
+  "recipe": "minnesota-1918-alien-registration.md",
+  "kind": "request",
+  "action": "have the user order a research copy",
+  "checkpoint": "The deceased registrant’s full name and required historical locator"
+ },
+ {
+  "recipe": "irish-1901-1911-census-returns.md",
+  "kind": "third-party-tool",
+  "action": "Narrow the 1926 results by age or occupation",
+  "checkpoint": "The research subject’s name, census locality and any age or occupation filters go to the National Archives of Ireland’s 1926 census search"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "search by the deceased person's public name or by the historical place",
+  "checkpoint": "The newspaper query sends the confirmed deceased subject's public name"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "search DPLA by historical town or county",
+  "checkpoint": "The place query sends the historical town or county"
+ },
+ {
+  "recipe": "wayne-county-ohio-library-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Have the eligible applicant submit their own eCard form",
+  "checkpoint": "The eCard form sends the applicant's name"
+ },
+ {
+  "recipe": "canadian-post-office-appointment-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Enter a postmaster’s name",
+  "checkpoint": "sends the postmaster’s name to Library and Archives Canada"
+ },
+ {
+  "recipe": "canadian-post-office-appointment-recovery.md",
+  "kind": "request",
+  "action": "request the identified RG3 material for consultation or reproduction",
+  "checkpoint": "sends the archival locator and any required identifying details of the postmaster to Library and Archives Canada"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
+  "action": "use the commune or parish detail linked from its search form and select the act type",
+  "checkpoint": "The commune or parish and act type go to CGIV35 for its annual coverage lookup"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
+  "action": "Submit the query in the contributor's public form",
+  "checkpoint": "The entered names and event details go to the service that runs the contributor's search form"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "request",
+  "action": "Ask the account holder to open the selected transcription themselves",
+  "checkpoint": "The selected transcription request goes to the service that displays the contributor's results"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
+  "action": "have the researcher sign in directly in the verified service's form",
+  "checkpoint": "The account holder's username and password go to the service handling the GénéaBank sign-in"
+ },
+ {
+  "recipe": "geneabank-french-association-transcription-search.md",
+  "kind": "third-party-tool",
+  "action": "Browse the archive's civil or parish register inventory by place of registration, act type and year",
+  "checkpoint": "The place of registration, act type and year go to the departmental archive that runs the register inventory"
+ },
+ {
+  "recipe": "corpus-seeded-name-search.md",
+  "kind": "third-party-tool",
+  "action": "test a plausible *s*/*z* variant as a separate query",
+  "checkpoint": "The surname spelling and any date or locality filters go to the provider of the historical collection"
+ },
+ {
+  "recipe": "canadian-post-office-appointment-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Put the historical office or place name in **All of these words**",
+  "checkpoint": "A place search sends the historical post office or locality and any date filter to Library and Archives Canada"
+ },
+ {
+  "recipe": "ydna-mtdna-interpretation.md",
+  "kind": "contact",
+  "action": "stage a private Y-DNA test invitation to her paternal grandfather",
+  "checkpoint": "Asking a tester, his family or a male-line relative to supply a sample or take a test"
+ },
+ {
   "recipe": "portuguese-emigration-to-brazil-record-chain.md",
   "kind": "third-party-tool",
   "action": "Search the traveler’s name and, when known, the vessel",
