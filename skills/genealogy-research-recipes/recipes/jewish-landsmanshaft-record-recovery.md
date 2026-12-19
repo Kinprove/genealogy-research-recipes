@@ -1,7 +1,7 @@
 ---
 id: "jewish-landsmanshaft-record-recovery"
 title: "Find and interpret records of Jewish hometown societies"
-summary: "Use landsmanshaft constitutions, membership records, minutes and souvenir journals to document a person’s role in a Jewish immigrant hometown society."
+summary: "Document roles in Jewish hometown societies and trace Yizkor book production records, including Luboml photographs and committee circulars."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "none"
@@ -17,6 +17,8 @@ router: {"section": "Central and Eastern Europe", "group": "Jewish records", "or
 # Find and interpret records of Jewish hometown societies
 
 Use this for a Jewish immigrant hometown association in New York when a society name, a place of origin or a society plot is the starting clue. Keep birthplace, formal membership and participation as separate findings.
+
+If you have only a Yizkor book title and page, start with [Yizkor book production records](#trace-a-yizkor-book-through-its-production-records). The *Luboml* example traces a published photograph to possible prints using its page and caption.
 
 ## Identify the society and its records
 

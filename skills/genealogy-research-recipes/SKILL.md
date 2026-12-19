@@ -591,7 +591,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-jewish-surname-adoption-records.md` — Link a Jewish household’s earlier name to an adopted or retained surname through the declaration, census or list for its historical jurisdiction.
 - `recipes/israel-aliyah-soviet-document-chain.md` — Use the applicable Nativ checklist and former Soviet records to document parentage, name changes and the claimed ancestry for an Aliyah packet.
 - `recipes/jewish-displaced-persons-camp-record-recovery.md` — Use a parent’s Arolsen registration to identify a Jewish displaced persons camp and locate civil records, camp committee files or relief records.
-- `recipes/jewish-landsmanshaft-record-recovery.md` — Use landsmanshaft constitutions, membership records, minutes and souvenir journals to document a person’s role in a Jewish immigrant hometown society.
+- `recipes/jewish-landsmanshaft-record-recovery.md` — Document roles in Jewish hometown societies and trace Yizkor book production records, including Luboml photographs and committee circulars.
 - `recipes/jewish-wimpel-inscription-and-provenance.md` — Extract names and dates from a Jewish Torah binder and trace a missing binder through synagogue and museum collections.
 - `recipes/obergrombach-jewish-burial-society-records.md` — Find Obergrombach burial society payments and grave records, and test a link to a household in the cemetery’s district.
 - `recipes/synagogue-yahrzeit-plaque-evidence.md` — Find a synagogue memorial plaque and distinguish the inscribed death date from the annual observance and the board’s lighting schedule.
