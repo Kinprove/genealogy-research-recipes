@@ -18514,5 +18514,11 @@
   "kind": "request",
   "action": "Use the account's points to open a selected transcription",
   "checkpoint": "The selected transcription request goes to the service that displays the contributor's results"
+ },
+ {
+  "recipe": "corpus-seeded-name-search.md",
+  "kind": "third-party-tool",
+  "action": "test a plausible *s*/*z* variant as a separate query",
+  "checkpoint": "The surname spelling and any date or locality filters go to the provider of the historical collection"
  }
 ]
