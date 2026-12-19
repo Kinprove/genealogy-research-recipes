@@ -18466,5 +18466,11 @@
   "kind": "contact",
   "action": "If a selected daughter's line still needs a result for the variant comparison",
   "checkpoint": "A request to compare a maternal variant discloses the sender's connection to the line"
+ },
+ {
+  "recipe": "salzburg-historical-archive-routing.md",
+  "kind": "request",
+  "action": "Send the focused lookup request",
+  "checkpoint": "The archive named in the draft receives the subject’s names"
  }
 ]
