@@ -141,11 +141,11 @@ The decision order, the period and diocese routing, the survival-before-loss che
 
 - **S90:** Archivos Eclesiásticos de Mérida-Badajoz, [Cuadro de clasificación del Fondo Capitular de la Catedral de Badajoz](https://archivoeclesiastico.meridabadajoz.net/archivo-de-la-s-i-catedral-de-badajoz/cuadro-de-clasificacion/). Official chapter classification read 2026-11-23. Section 1.2.3 gives the episcopal visitation, decree and correspondence categories. The classification has no dates for individual items.
 
-- **S91:** Spanish Genealogy, [How will the new FAMILYSEARCH-SPANISH GOVERNMENT agreement work?](https://www.youtube.com/watch?v=hr9bKAkPX00) (February 2026). Only the supplied transcript excerpt was read 2026-12-11. The video page did not open. Used for the advice to keep looking for national civil entries through the Registro Civil. S92 and S93 establish the scope of the agreement and the registry's authority.
+- **S91:** Spanish Genealogy, [How will the new FAMILYSEARCH-SPANISH GOVERNMENT agreement work?](https://www.youtube.com/watch?v=hr9bKAkPX00) (February 2026). Only the supplied transcript excerpt was read 2026-12-11. The supplied transcript excerpt on burned parish books was read 2026-12-19. The video page did not open on either date. Used for the advice to keep looking for national civil entries through the Registro Civil and to use their names, places and relationships when parish books burned. S92 and S93 establish the scope of the agreement and the registry's authority.
 
 - **S92:** Boletín Oficial del Estado, [BOE-A-2026-3279, agreement with FamilySearch](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3279) (2026-02-12). Published agreement read 2026-12-11. Recital VII and clause one specify state-owned genealogical holdings in state-owned archives, including those managed by autonomous communities, such as the Archivos Históricos Provinciales.
 
-- **S93:** Boletín Oficial del Estado, [Ley 20/2011, de 21 de julio, del Registro Civil](https://www.boe.es/eli/es/l/2011/07/21/20/con). Consolidated text read 2026-12-11. Articles 2, 4 and 20 establish the Ministry of Justice's authority and list births, marriages and deaths as registrable events.
+- **S93:** Boletín Oficial del Estado, [Ley 20/2011, de 21 de julio, del Registro Civil](https://www.boe.es/eli/es/l/2011/07/21/20/con). Consolidated text read 2026-12-11. Articles 2, 4 and 20 establish the Ministry of Justice's authority and list births, marriages and deaths as registrable events. Articles 44, 49, 59 and 62 read 2026-12-19 for the identifying details, event places and relationships provided for in civil entries. The fields vary by event type.
 
 - **S94:** Esther Shuman, MyHeritage Blog, [MyHeritage Adds 308 Million Historical Records in June and July 2024](https://blog.myheritage.com/2024/08/myheritage-adds-308-million-historical-records-in-june-and-july-2024/) (2024-08-11). Community announcement read 2026-12-11. Used for the index's coverage of published appointments and its typical name, appointment year and official gazette title fields.
 
@@ -180,6 +180,8 @@ The decision order, the period and diocese routing, the survival-before-loss che
 - **S109:** MyHeritage, [Spain, Navarre, Index of Baptisms, 1559–1910](https://www.myheritage.com/research/collection-10878/spain-navarre-index-of-baptisms-1559-1910). Public collection description and search form read 2026-12-11. Used for the title span and the additional coverage in Gipuzkoa and Bizkaia.
 
 - **S110:** MyHeritage, [Spain, Navarre, Index of Deaths, 1592–1986](https://www.myheritage.com/research/collection-10880/spain-navarre-index-of-deaths-1592-1986). Public collection description and search form read 2026-12-11. The page opened in Dutch. Used for the title span and the description of Navarre as the main coverage area.
+
+- **S111:** Gaceta de Madrid, [Ley provisional del Registro Civil of 17 June 1870](https://www.boe.es/gazeta/dias/1870/06/20/pdfs/GMD-1870-171.pdf) (1870-06-20). Articles 20, 48, 67 and 79 of the original publication read 2026-12-19. Used for the names, places and relationships provided for in historical civil birth, marriage and death entries. Record the details actually present in the entry.
 
 ## Credits
 
