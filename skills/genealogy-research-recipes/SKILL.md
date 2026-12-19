@@ -793,6 +793,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/royal-navy-rating-service-and-ship-logs.md` — Read Royal Navy ratings’ registers for appointments, engagements and discharge, then follow a verified vessel into its dated log.
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
 - `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
+- `recipes/british-jewry-book-of-honour-recovery.md` — Find a British or Commonwealth service member in the British Jewry Book of Honour and read the named entry, plates and roll context.
 
 ## Recipes: Nordic countries
 
