@@ -97,13 +97,13 @@ rule, look under both its present-day country and the state that held it at the 
 - **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (6) · [AI and long projects](#ai-and-long-projects) (3) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (6)
 - **[DNA](#dna)** [DNA reasoning](#dna-reasoning) (10) · [DNA testing sites and tools](#dna-testing-sites-and-tools) (20) · [Ethnicity, admixture and match outreach](#ethnicity-admixture-and-match-outreach) (4)
 - **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (5) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (11) · [Other websites and tree software](#other-websites-and-tree-software) (30)
-- **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (11) · [Poland](#poland) (17) · [Czech lands](#czech-lands) (9) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (21)
+- **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (12) · [Poland](#poland) (17) · [Czech lands](#czech-lands) (9) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (21)
 - **[Western Europe](#western-europe)** [Germany](#germany) (60) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (37) · [Italy](#italy) (11) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
-- **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (16) · [Scotland](#scotland) (5) · [Ireland](#ireland) (14) · [Shared British and Irish records](#shared-british-and-irish-records) (13)
-- **[Nordic countries](#nordic-countries)** [Denmark, Norway, Sweden and Iceland](#denmark-norway-sweden-and-iceland) (32) · [Finland: archives, parishes and population](#finland-archives-parishes-and-population) (23) · [Finland: courts, prisons, honours and observances](#finland-courts-prisons-honours-and-observances) (14) · [Finland: farms, property and trades](#finland-farms-property-and-trades) (14) · [Finland: newspapers, letters and folklore](#finland-newspapers-letters-and-folklore) (15)
-- **[United States](#united-states)** [People, vital and church records](#people-vital-and-church-records) (43) · [Colonial and Revolutionary era](#colonial-and-revolutionary-era) (36) · [Military and maritime service](#military-and-maritime-service) (23) · [Land, courts, law and government](#land-courts-law-and-government) (26)
+- **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (16) · [Scotland](#scotland) (5) · [Ireland](#ireland) (14) · [Shared British and Irish records](#shared-british-and-irish-records) (14)
+- **[Nordic countries](#nordic-countries)** [Denmark, Norway, Sweden and Iceland](#denmark-norway-sweden-and-iceland) (33) · [Finland: archives, parishes and population](#finland-archives-parishes-and-population) (23) · [Finland: courts, prisons, honours and observances](#finland-courts-prisons-honours-and-observances) (14) · [Finland: farms, property and trades](#finland-farms-property-and-trades) (14) · [Finland: newspapers, letters and folklore](#finland-newspapers-letters-and-folklore) (15)
+- **[United States](#united-states)** [People, vital and church records](#people-vital-and-church-records) (43) · [Colonial and Revolutionary era](#colonial-and-revolutionary-era) (37) · [Military and maritime service](#military-and-maritime-service) (23) · [Land, courts, law and government](#land-courts-law-and-government) (26)
 - **[Canada, Latin America, the Caribbean, Asia, Africa and Oceania](#canada-latin-america-the-caribbean-asia-africa-and-oceania)** [Canada](#canada) (16) · [Latin America and the Caribbean](#latin-america-and-the-caribbean) (9) · [Australia and New Zealand](#australia-and-new-zealand) (7) · [Asia, Africa and the Pacific Islands](#asia-africa-and-the-pacific-islands) (11)
-- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (8) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (6) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (5) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (5) · [Places and maps](#places-and-maps) (7) · [Ships and the sea](#ships-and-the-sea) (3) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (4) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (3) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (10)
+- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (8) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (6) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (5) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (5) · [Places and maps](#places-and-maps) (7) · [Ships and the sea](#ships-and-the-sea) (3) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (4) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (4) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (10)
 
 ### Research method
 
@@ -278,6 +278,7 @@ rule, look under both its present-day country and the state that held it at the 
 
 #### Habsburg lands and successor states
 
+- [Trace a person in the Salzburg emigration of 1731–1732](skills/genealogy-research-recipes/recipes/salzburg-emigration-record-recovery.md)
 - [Find an Austro-Hungarian soldier in the First World War wounded lists](skills/genealogy-research-recipes/recipes/austro-hungarian-wounded-list-recovery.md)
 - [Find a Galician family or estate paper in the dispersed Czołowski collection](skills/genealogy-research-recipes/recipes/czolowski-manuscript-collection-recovery.md)
 - [Trace a Galician civil official through Vienna personnel records](skills/genealogy-research-recipes/recipes/galician-civil-official-personnel-recovery.md)
@@ -627,6 +628,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Research a family lead in a British unclaimed estate notice](skills/genealogy-research-recipes/recipes/british-unclaimed-estate-notice-research.md)
 - [Trace a Royal Navy rating from service entries to ship logs](skills/genealogy-research-recipes/recipes/royal-navy-rating-service-and-ship-logs.md)
 - [Recover and read a Second World War liberated prisoner questionnaire](skills/genealogy-research-recipes/recipes/wwii-liberated-prisoner-questionnaire-recovery.md)
+- [Trace a British Post Office employee from appointment index to minute](skills/genealogy-research-recipes/recipes/british-post-office-appointment-recovery.md)
 
 ### Nordic countries
 
@@ -647,6 +649,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace a Swedish property's title through the court books](skills/genealogy-research-recipes/recipes/swedish-land-title-record-recovery.md)
 - [Route a Swedish soldier, sailor, officer or conscript to the military series that survive for his type and period](skills/genealogy-research-recipes/recipes/swedish-military-record-routing.md)
 - [Trace a Swedish noble pedigree to its source records](skills/genealogy-research-recipes/recipes/swedish-noble-pedigree-record-recovery.md)
+- [Identify the protection recorded for a Swedish building](skills/genealogy-research-recipes/recipes/swedish-building-protection-records.md)
 - [Trace a Swedish-realm pulpit notice from order to parish](skills/genealogy-research-recipes/recipes/swedish-realm-pulpit-notice-recovery.md)
 - [Test an eighteenth-century crossing of the Åland Sea](skills/genealogy-research-recipes/recipes/aland-sea-post-route-evidence.md)
 - [Find Baltic Sea passengers and passports in Över Östersjön](skills/genealogy-research-recipes/recipes/baltic-passenger-and-passport-recovery.md)
@@ -808,6 +811,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace a serviceman to a company in King Philip’s War](skills/genealogy-research-recipes/recipes/king-philips-war-company-service-recovery.md)
 - [Recover Maryland Revolutionary War service, oaths and public claims](skills/genealogy-research-recipes/recipes/maryland-revolutionary-war-record-recovery.md)
 - [Reconstruct a Massachusetts witchcraft case from its records](skills/genealogy-research-recipes/recipes/massachusetts-witchcraft-trial-evidence.md)
+- [Trace a colonial Connecticut witchcraft case through court and town records](skills/genealogy-research-recipes/recipes/connecticut-colonial-witchcraft-case.md)
 - [Route an early New England pedigree to Mayflower Families or Great Migration sketches](skills/genealogy-research-recipes/recipes/mayflower-and-great-migration-genealogies.md)
 - [Trace a Mecklenburg Declaration signer claim to its source](skills/genealogy-research-recipes/recipes/mecklenburg-declaration-source-recovery.md)
 - [Test a Roanoke colonist lead against the 1587 roster and John White’s return](skills/genealogy-research-recipes/recipes/roanoke-1587-colonist-evidence.md)
@@ -1033,6 +1037,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace historical Freemasonry membership to the lodge](skills/genealogy-research-recipes/recipes/masonic-lodge-membership-recovery.md)
 - [Find a historical Olympic participant or trial entrant](skills/genealogy-research-recipes/recipes/olympic-participation-records.md)
 - [Find labor union records by local and repository](skills/genealogy-research-recipes/recipes/labor-union-archive-recovery.md)
+- [Identify a family baseball card issue and trace its ownership](skills/genealogy-research-recipes/recipes/baseball-card-issue-and-ownership.md)
 
 #### Family papers, photographs, oral history and heraldry
 
@@ -1103,6 +1108,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [baltic-passenger-and-passport-recovery](skills/genealogy-research-recipes/recipes/baltic-passenger-and-passport-recovery.md) | G-gruppen’s Baltic traveller database and Riksarkivet finding aids | — | — | — | — | — |
 | [banyandna-complex-pedigree-analysis](skills/genealogy-research-recipes/recipes/banyandna-complex-pedigree-analysis.md) | record catalogues and documentation | — | — | third-party-tool, upload | — | required |
 | [barts-hospital-benefactor-inscriptions](skills/genealogy-research-recipes/recipes/barts-hospital-benefactor-inscriptions.md) | Barts Health Archives finding aids and Barts North Wing visitor information | — | — | — | — | — |
+| [baseball-card-issue-and-ownership](skills/genealogy-research-recipes/recipes/baseball-card-issue-and-ownership.md) | historical finding aids and records | — | — | — | — | — |
 | [beaubassin-1696-raid-record-recovery](skills/genealogy-research-recipes/recipes/beaubassin-1696-raid-record-recovery.md) | printed editions of Church and Villebon and Acadian census records | — | — | — | — | — |
 | [behold-place-details-event-audit](skills/genealogy-research-recipes/recipes/behold-place-details-event-audit.md) | public documentation, catalogues and historical sources | — | — | — | — | — |
 | [beider-given-name-variants](skills/genealogy-research-recipes/recipes/beider-given-name-variants.md) | — | scripts/lookup_beider_name.py | — | — | — | — |
@@ -1131,6 +1137,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [british-colonial-slave-registers](skills/genealogy-research-recipes/recipes/british-colonial-slave-registers.md) | record catalogues and original images | — | — | — | — | — |
 | [british-india-marriage-notice-and-return-recovery](skills/genealogy-research-recipes/recipes/british-india-marriage-notice-and-return-recovery.md) | public finding aids and historical records | — | — | — | — | — |
 | [british-merchant-crew-agreement-recovery](skills/genealogy-research-recipes/recipes/british-merchant-crew-agreement-recovery.md) | public finding aids, catalogues and historical record images | — | — | — | — | — |
+| [british-post-office-appointment-recovery](skills/genealogy-research-recipes/recipes/british-post-office-appointment-recovery.md) | archival catalogues and historical appointment indexes and minutes | — | — | — | — | — |
 | [british-raf-air-force-list-recovery](skills/genealogy-research-recipes/recipes/british-raf-air-force-list-recovery.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [british-unclaimed-estate-notice-research](skills/genealogy-research-recipes/recipes/british-unclaimed-estate-notice-research.md) | public source guides and the relevant material | — | — | — | — | — |
 | [brzesc-interwar-police-report-recovery](skills/genealogy-research-recipes/recipes/brzesc-interwar-police-report-recovery.md) | Archiwum Akt Nowych and Szukaj w Archiwach | — | — | — | — | — |
@@ -1178,6 +1185,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [colonial-virginia-patent-and-northern-neck-recovery](skills/genealogy-research-recipes/recipes/colonial-virginia-patent-and-northern-neck-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [compgen-genealogienetz-source-search](skills/genealogy-research-recipes/recipes/compgen-genealogienetz-source-search.md) | CompGen project and search documentation | — | — | third-party-tool | — | required |
 | [confederate-hospital-record-recovery](skills/genealogy-research-recipes/recipes/confederate-hospital-record-recovery.md) | public catalogues, documentation and historical records | — | — | — | — | — |
+| [connecticut-colonial-witchcraft-case](skills/genealogy-research-recipes/recipes/connecticut-colonial-witchcraft-case.md) | archival finding aids, transcriptions and images | — | — | — | — | — |
 | [connecticut-genealogy-index-recovery](skills/genealogy-research-recipes/recipes/connecticut-genealogy-index-recovery.md) | Connecticut Genealogy Index and Connecticut State Library vital-record guides | — | — | request, third-party-tool | — | required |
 | [convict-transportation-record-chain](skills/genealogy-research-recipes/recipes/convict-transportation-record-chain.md) | record catalogues and original images | — | — | — | — | — |
 | [coroner-death-investigation-record-recovery](skills/genealogy-research-recipes/recipes/coroner-death-investigation-record-recovery.md) | record catalogues and original images | — | — | request | — | required |
@@ -1655,6 +1663,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [russo-japanese-war-participant-record-recovery](skills/genealogy-research-recipes/recipes/russo-japanese-war-participant-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [ryazan-state-archive-reading-room](skills/genealogy-research-recipes/recipes/ryazan-state-archive-reading-room.md) | public catalogues, guides and historical records | — | — | request | — | required |
 | [saarland-mining-archive-recovery](skills/genealogy-research-recipes/recipes/saarland-mining-archive-recovery.md) | Saarländisches Landesarchiv finding aids and Archivportal-D | — | — | — | — | — |
+| [salzburg-emigration-record-recovery](skills/genealogy-research-recipes/recipes/salzburg-emigration-record-recovery.md) | historical finding aids and records | — | — | — | — | — |
 | [samoan-matai-and-gafa-research](skills/genealogy-research-recipes/recipes/samoan-matai-and-gafa-research.md) | public catalogues, documentation and historical records | — | — | — | contact | required |
 | [sao-paulo-immigration-and-foreigner-registration](skills/genealogy-research-recipes/recipes/sao-paulo-immigration-and-foreigner-registration.md) | record catalogues and original images | — | — | third-party-tool, request | — | required |
 | [scandinavian-parish-record-recovery](skills/genealogy-research-recipes/recipes/scandinavian-parish-record-recovery.md) | record catalogues and original images, Riksarkivet Swedish death and burial index, MyHeritage Swedish household and vital-record indexes, ArkivDigital Swedish household and vital-record indexes, FamilySearch Swedish household and Stockholm church-record indexes, Umeå University Familia parish extracts, Stockholm City Archives church-book indexes, Google search of Stockholm church-book index PDFs | — | — | third-party-tool | — | required |
@@ -1698,6 +1707,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [svenska-herrgardar-estate-and-owner-search](skills/genealogy-research-recipes/recipes/svenska-herrgardar-estate-and-owner-search.md) | Svenska herrgårdar and historical property references | — | — | third-party-tool | — | required |
 | [sveriges-dodbok-death-index-recovery](skills/genealogy-research-recipes/recipes/sveriges-dodbok-death-index-recovery.md) | Swedish historical death index and its edition documentation | — | — | third-party-tool | — | required |
 | [swedish-apartment-plans-and-unit-identifiers](skills/genealogy-research-recipes/recipes/swedish-apartment-plans-and-unit-identifiers.md) | public historical building catalogues and plans | — | — | — | — | — |
+| [swedish-building-protection-records](skills/genealogy-research-recipes/recipes/swedish-building-protection-records.md) | historical finding aids and records | — | — | — | — | — |
 | [swedish-cousin-marriage-dispensation](skills/genealogy-research-recipes/recipes/swedish-cousin-marriage-dispensation.md) | historical Swedish law, royal marriage applications and parish marriage registers | — | — | — | — | — |
 | [swedish-era-diary-news-recovery](skills/genealogy-research-recipes/recipes/swedish-era-diary-news-recovery.md) | public source guides and the relevant material | — | — | — | — | — |
 | [swedish-feast-day-date-conversion](skills/genealogy-research-recipes/recipes/swedish-feast-day-date-conversion.md) | historical calendars and liturgical tables | — | — | — | — | — |

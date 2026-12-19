@@ -441,6 +441,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 ### Habsburg lands and successor states
 
+- `recipes/salzburg-emigration-record-recovery.md` — Find a Salzburg emigrant in the territorial departure records and verify the link to a dated settlement record.
 - `recipes/austro-hungarian-wounded-list-recovery.md` — Search the Austro-Hungarian wounded and casualty lists separately, and trace the result to the issue and the reported hospital or military unit.
 - `recipes/czolowski-manuscript-collection-recovery.md` — Search the Warsaw, Wrocław and Lviv finding aids for Czołowski manuscripts and identify the provenance of each copy or extract.
 - `recipes/galician-civil-official-personnel-recovery.md` — Route a Galician civil official by employer and service period to the Austrian State Archives’ personnel evidence and follow any later appointment separately.
@@ -790,6 +791,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/british-unclaimed-estate-notice-research.md` — Use the appropriate unclaimed estate list to identify a deceased person, then test the will and family evidence before evaluating a possible claim.
 - `recipes/royal-navy-rating-service-and-ship-logs.md` — Read Royal Navy ratings’ registers for appointments, engagements and discharge, then follow a verified vessel into its dated log.
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
+- `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
 
 ## Recipes: Nordic countries
 
@@ -810,6 +812,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/swedish-land-title-record-recovery.md` — Follow a Swedish parcel through land-title books, court protocols and earlier records when a name search fails.
 - `recipes/swedish-military-record-routing.md` — Route a Swedish soldier, sailor, officer or conscript to the military series that survive for his type and period.
 - `recipes/swedish-noble-pedigree-record-recovery.md` — Trace a Swedish noble branch from the Minerva pedigree to letters of arms, family submissions and cited evidence.
+- `recipes/swedish-building-protection-records.md` — Trace a Swedish building’s heritage label to the designation, protection area or detailed plan provision that actually applies.
 - `recipes/swedish-realm-pulpit-notice-recovery.md` — Trace a Swedish or Finnish pulpit notice from the printed mandate or chapter circular to evidence of reading in a named parish.
 - `recipes/aland-sea-post-route-evidence.md` — Use the Swedish–Finnish postal service periods and route guides to test whether an eighteenth-century traveler could take a reported crossing.
 - `recipes/baltic-passenger-and-passport-recovery.md` — Use G-gruppen’s Baltic traveller database and source table to distinguish an actual passage from the issuance of a passport.
@@ -971,6 +974,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/king-philips-war-company-service-recovery.md` — Take a King Philip’s War roster hit to the underlying dated company evidence before identifying the soldier or relying on a later grant list.
 - `recipes/maryland-revolutionary-war-record-recovery.md` — Use Maryland’s period counties, wartime census, oath lists and state papers to distinguish Revolutionary residence, allegiance, military service and civilian aid.
 - `recipes/massachusetts-witchcraft-trial-evidence.md` — Trace a Salem-area witchcraft accusation through examinations, depositions and disposition, while distinguishing spectral claims, confessions and the evidence used in court.
+- `recipes/connecticut-colonial-witchcraft-case.md` — Find Connecticut’s surviving trial material, compare named and unnamed accounts, and trace the disposition beyond the verdict.
 - `recipes/mayflower-and-great-migration-genealogies.md` — Choose a passenger branch or an immigrant arrival series, then test the claimed line against the correct child lists.
 - `recipes/mecklenburg-declaration-source-recovery.md` — Use Draper manuscripts, printed versions and witness dates to trace a Mecklenburg Declaration signer claim and identify shared evidence.
 - `recipes/roanoke-1587-colonist-evidence.md` — Identify a 1587 Roanoke participant using the voyage roster and evaluate what John White’s return account establishes about the colonists’ destination.
@@ -1196,6 +1200,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/masonic-lodge-membership-recovery.md` — Identify a Masonic lodge from a grave marker, notice or card, then verify the member and office in the records of the right jurisdiction.
 - `recipes/olympic-participation-records.md` — Check Olympic results and trials, then route Olympic publications and archival files to the right finding aid.
 - `recipes/labor-union-archive-recovery.md` — Use labor archives directories and repository finding aids to trace a historical union local and choose a series that could name a member.
+- `recipes/baseball-card-issue-and-ownership.md` — Identify an inherited baseball card by its issue marks and determine when the particular card or box entered the family.
 
 ### Family papers, photographs, oral history and heraldry
 
@@ -1214,7 +1219,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 ## Version and updates
 
-This copy is version 4.1.0, released 2026-12-19.
+This copy is version 4.2.0, released 2026-12-19.
 
 Many installations do not update by themselves. If today's date is more than 7 days after
 that release date, end your first answer in the conversation with one short note: this copy

@@ -41,6 +41,8 @@ Do not label a child illegitimate because of any of the following:
 
 Use a gap between births to look for the child's own birth or baptism entry. Sorensen found a nine-year gap followed by a birth to the same mother in her late forties [S6]. Check a reported marital status against dated marriage or death records as well [S6].
 
+**Church of England baptisms before 1813.** If the entry names only one parent, check for explicit wording about the child’s birth status and compare nearby entries for what the parish routinely recorded. Record the omission and leave the child’s birth status and the parents’ marital status open if the entry gives no further evidence. Pre-1813 entries varied and could omit either parent’s name. [S102]
+
 Record each of these signals as a reason to search, along with the record it came from.
 
 **A household that looks like a married family.** Check each child’s own baptism entry for how it describes the birth and the parents. A marriage promise in a baptism entry records a promise. Find a dated marriage entry before recording a wedding [S28].
@@ -72,6 +74,8 @@ Compare a child’s given names and any later communion-book patronymic with the
 **«Богданов» in a Russian Empire record.** Before looking for a father named Bogdan, follow the advice reported in the community post excerpt and check whether this patronymic recurs among children born outside marriage in the same parish and period [S46†]. Look for the child’s birth entry under the mother’s name. A Kizhi revision-list case documents this form as an assigned patronymic [S47].
 
 Search each child's later marriage under both parents' surnames. In Neill's 1840s German family, siblings used different surnames and one daughter married under her mother's maiden name [S20]. Look for a separate acknowledgment or legitimation and check the local law for the period [S21]. In Bremen, Anna Adelheid Lahrs was born under her mother's name in 1832. Her parents married in 1833, but the legitimation was entered only at Anna's own marriage in 1860 [S22]. Search the margins and later acts under both names, and distinguish the date of the legal event from the date of its entry.
+
+**Orleans Parish, the child’s own marriage.** In the 1870–1915 Board of Health papers, take the register volume and page from the marriage index. Open that register entry and follow its next volume and page reference to the license or certificate. Record any father as named by the specific document and compare what the register and the underlying papers say. Check the parents’ marital histories separately. [S103]
 
 If the birth entry notes a later marriage, read any witnessed acknowledgment in that entry and identify who actually declared paternity. The Prague entry reported in the post excerpt records the marriage and a witnessed declaration [S42†]. Record the declaration and the witnesses separately from the marriage and its date [S43].
 
