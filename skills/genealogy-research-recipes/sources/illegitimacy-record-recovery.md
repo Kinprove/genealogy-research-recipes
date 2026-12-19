@@ -165,4 +165,6 @@ routes; neither a later surname nor a foster placement establishes their occurre
 - Dzen community author, I. E. Karachevtsev and the civil laws published by I. M. Tyutryumov, cited as S95–S97 — Community account, archival research and public-domain law paraphrased with attribution (adapted)
 - Kaisa Kyläkoski, Leena Suutala, the Genealogical Society of Finland and Jarkko Keskinen, cited as S98–S101 — Community account, archival studies and register guidance paraphrased with attribution (adapted)
 - Rigsarkivet and Arquivo Nacional da Torre do Tombo (S104, S107) — Official catalogue and index guidance paraphrased with attribution (adapted)
-- Kirstin Nørgaard-Pedersen, Niels Sørensen, Manuel Abranches de Soveral and Cristián Cofré (S105–S106, S108–S111) — Published historical extracts and compilations paraphrased or briefly quoted with attribution. Rights remain with their holders (adapted)
+- Kirstin Nørgaard-Pedersen, Niels Sørensen, Manuel Abranches de Soveral and Cristián Cofré (S105–S106, S108–S111) — Published historical extracts and compilations paraphrased or translated with attribution. Rights remain with their holders (adapted)
+- Manuel Abranches de Soveral (S110) — Brief quotation from the published Sobretâmega marriage extract. Rights remain with their holders (quoted)
+- Cristián Cofré (S111) — Two brief quotations from the compiled filiation. Rights remain with their holders (quoted)
