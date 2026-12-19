@@ -92,7 +92,7 @@ Gather these before searching:
 
 **Search DocJud for Rio births registered in 1929–1940.** Start with the registration date and *pretoria*. If needed, use the subject’s or parents’ names. DocJud standardizes names, and the archive guide says some records can also be found by the recorded spelling in the title field [S74 @2026-12-19].
 
-**Search SIAN for the other Rio registration stubs.** The community guide points to SIAN for civil registration stubs [S73 @2026-12-19]. The archive directs researchers there for marriages, deaths and births from 1940–1961 that are outside DocJud [S74 @2026-12-19]. Search by date and place of registration [S74 @2026-12-19]. Record the archival reference, inspect the linked copy if available and record any access restriction separately.
+**Search SIAN for the other Rio registration stubs.** The community guide points to SIAN for civil registration stubs [S73 @2026-12-19]. For a marriage or death, search SIAN for the registration date and district across the listed 1929–1961 runs, which have gaps. For a birth registered in 1940, start in DocJud and check SIAN if DocJud returns no matching entry. SIAN also covers the later birth stubs through 1961. Use the date and place of registration [S74 @2026-12-19]. Record the archival reference, inspect the linked copy if available and record any access restriction separately.
 
 **Privacy gate:** <!-- privacy-gate: request --> A Rio stub request sends the archive your contact information and the archival reference, plus any identifying names and dates you include. Answer the privacy gate in `SKILL.md` before sending it.
 
@@ -126,9 +126,13 @@ Gather these before searching:
 - **Look for the same register in a larger image set.** A 106-page São Paulo parish book omitted a marriage found in a 792-image set combining several volumes. For Patu, Rio Grande do Norte, the same demonstration found images under the locality when the catalog search had returned none [S24]. Check the title leaf and actual entries against the advertised dates. One volume held an 1889 birth before its listed range. Browse mixed books (*livros mistos*) for marriage investigations [S25].
 - **Match the certificate to its intended use.** A filmed entry predates any marginal note added later. Check the receiving authority’s requirements before you order a recent second original (segunda via). The São Paulo Italian consulate’s December 2023 document list specified Brazilian certificates in full-text form (*inteiro teor*), with apostille and apostilled sworn translation [S26].
 
-**Use the advertised scope of the local index.** Genealogia FB links the contributor indexes from the update dates in its table [S69]. Row 2 lists an incomplete Brumado, Bahia, index for marriages, births and deaths, 1878–1922 [S70]. Row 4 lists Santo António, Garanhuns, Pernambuco, marriages, 1779–1791, and row 5 lists Nossa Senhora das Montanhas, Cimbres, marriages, 1852–1882 [S70]. Identify the original register type from the index citation, then verify the entry in the book. If the index has no match or its link cannot be used, browse the relevant books by event and year.
+**Check the contributor index listings.** Genealogia FB links the contributor indexes from the update dates in its table [S69 @2026-12-19]. Row 2 lists an incomplete Brumado, Bahia, index for marriages, births and deaths, 1878–1922 [S70 @2026-12-19]. Row 4 lists Santo António, Garanhuns, Pernambuco, marriages, 1779–1791, and row 5 lists Nossa Senhora das Montanhas, Cimbres, marriages, 1852–1882 [S70 @2026-12-19].
 
-**Use the Cimbres volume lead.** FamilySearch’s Pernambuco Catholic browse list includes Cimbres [S71 @2026-12-19]. Under Nossa Senhora das Montanhas, look for the marriage volume Fábio Menino de Oliveira cites as November 1852–July 1882 [S72 @2026-12-19]. Check the listed title, dates and access for the target volume before drawing a conclusion.
+**Use the advertised scope of the local index.** Identify the original register type from the index citation, then verify the entry in the book. If the index has no match or its link cannot be used, browse the relevant books by event and year. [S69].
+
+**Find Cimbres in the Pernambuco browse list.** FamilySearch’s Pernambuco Catholic browse list includes Cimbres [S71 @2026-12-19].
+
+**Use the Cimbres volume lead.** Under Nossa Senhora das Montanhas, look for the marriage volume Fábio Menino de Oliveira cites as November 1852–July 1882 [S72]. Check the listed title, dates and access for the target volume before drawing a conclusion.
 
 **After a Jardim do Seridó baptism miss, switch to civil registers.** For early twentieth-century parentage, browse the person's civil marriage and death entries for the parents' names [S3]. For a death in 1889–1920, use *Livro de Registro Civil de Óbitos* no. 1 as a FamilySearch lead [S66]. Verify the volume's title and years before recording a miss.
 

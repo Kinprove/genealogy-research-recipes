@@ -595,7 +595,7 @@ The two Tanner talks give conflicting extents and family relationships for the s
 
 - **S323:** [Erik Brejl, Private personarkiver M](https://www.brejl.dk/privatM.html). Read 2026-12-19. Entry 1416 item 1 lists bills for 1880 and marks the displayed image as a sample. The other bills and current archived container were outside this check.
 
-- **S324:** [Erik Brejl, Private personarkiver S](https://www.brejl.dk/privatS.html). Read 2026-12-19. Entry 2123 item 1 names Niels Christian Støttrup and reports that the abstractor used S 2121 for contents. The latter lists the 1816 probate and Josef Vater Støttrup’s separate 13 February 1832 release to Mads Sørensen. The individual papers were outside this check.
+- **S324:** [Erik Brejl, Private personarkiver S](https://www.brejl.dk/privatS.html). Read 2026-12-19. Entry 2123 item 1 lists Niels Christian Støttrup’s 13 February 1832 release to Mads Sørensen and reports that the abstractor used S 2121 for contents. S 2121 lists the 1816 probate as item 1 and Josef Vater Støttrup’s separate 13 February 1832 release to Mads Sørensen as item 2. The individual papers were outside this check.
 
 ## Credits
 

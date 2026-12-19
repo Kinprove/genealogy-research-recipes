@@ -138,7 +138,9 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 
 **Use the province waypoints to select a FamilySearch image collection.** The *Spain, Catholic Church Records, 1307–2005* browse list includes Barcelona, Ciudad Real, Gerona, Murcia and Salamanca [S112 @2026-12-19] [S117 @2026-12-19]. The *Diocese of Santander* collection, titled 1538–1985, includes waypoints for Burgos, Cantabria and Cuenca [S118 @2026-12-19]. Check the parish’s volume list for the sacrament and event year. Treat the province labels as browsing routes and verify historical diocesan affiliation separately.
 
-**Check named diocesan collections against the older register guide.** FamilySearch lists Segovia as 1533–1987 [S119 @2026-12-19], Albacete as 1504–1979 [S120 @2026-12-19] and Ávila as 1502–1975 [S121 @2026-12-19]. For a Madrigueras baptism before the Albacete title range, the 2001 guide’s provisional table gives 1490 as a lead [S113 @2026-12-19]. Verify the holding and its span for the specific parish and sacrament.
+**Check the listed diocesan collection spans.** FamilySearch lists Segovia as 1533–1987 [S119 @2026-12-19], Albacete as 1504–1979 [S120 @2026-12-19] and Ávila as 1502–1975 [S121 @2026-12-19].
+
+**Check the older register guide for earlier events.** For a Madrigueras baptism before the Albacete title range, the 2001 guide’s provisional table gives 1490 as a lead [S113]. Verify the holding and its span for the specific parish and sacrament.
 
 **Check the diocesan inventory by parish and sacrament for Castilian events before 1550.** The claimed 1550 start for Castilian church records [S53] would miss the 1494 Nofuentes baptism entry documented by the Archdiocese of Burgos [S54].
 

@@ -299,7 +299,7 @@ For a partly digitised series, enumerate the catalogue units across the required
 
 For a classed Copenhagen probate with an apparent scan gap, preserve the class, year, case number, affected protocol and page span. Use the relevant period’s Rigsarkivet guide to identify the registration and handling protocols and the document series. Keep each literal pointer under its own series and check the case at the destination. [S154 @2026-12-19]
 
-Brejl reports an online gap at pp. 98–99 for second-class 1777 no. 332 and gives R711, B730 and D327 [S144]. In fourth-class no. 65 of the 1808–1809 run, he identifies sealing pp. 132–133 and gives D412 as a documents lead [S152]. His third-class abstract no. 379 has a reported gap in registration p. 11 and gives B49 and D202 [S153]. Cite recovered facts to the series that supplies them and leave the affected opening unchecked until it can be inspected.
+Brejl reports an online gap at pp. 98–99 for second-class 1777 no. 332 and gives R711, B730 and D327 [S144]. In fourth-class no. 65 of the 1808–1809 run, he identifies sealing pp. 132–133 and gives D412 as a documents lead [S152]. For third-class probate no. 379, dated 5 November 1794, Brejl gives registration reference R11 alongside B49 and D202 and reports a gap at registration p. 11 [S153]. Cite recovered facts to the series that supplies them and leave the affected opening unchecked until it can be inspected.
 
 Check what a digitisation percentage counts. Use the share of cases digitised within a
 fond or inventory to describe that group [S127, S128], and keep case counts and sheet counts
