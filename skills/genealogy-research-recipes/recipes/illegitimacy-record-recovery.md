@@ -85,6 +85,8 @@ Check the papers filed with the child’s birth-year metrical book for a later n
 
 Take the parents’ wedding date from the marriage entry and the court’s disposition and decision date from the ruling, as in the chronology reported in the community post excerpt [S95†]. For a child legitimated under the 1891 rules or the 1902 revision, record the wedding date as the start of the resulting legal status [S97].
 
+**Portuguese royal legitimation.** Use the monarch and series in the citation to choose an index. For the 23 March 1634 letter for Francisco Gonçalves Pena or Penha, cited as *CFIII, PeL*, check *Chancelaria de D. Filipe III, Perdões e Legitimações*, indexes L 88–92. The Torre do Tombo guide identifies L 92 as digitized. For João Lopes da Guerra’s letter dated 12 July 1716, follow the published locator *Chancelaria de D. João V*, book 135, fol. 280v. For a João V lead with only a name and date, check the coverage of *Próprios* L 106–124 and *Comuns* L 125–136. Log the baptism separately and read the letter for its actual terms. [S107] [S108] [S109]
+
 **Maintenance warrant notices.** When a search under the mother's name in a historical case turns up a newspaper or police gazette notice of a maintenance warrant, record the man named on the warrant and any date the notice explicitly gives as the child's birth date [S26]. Keep the warrant and arrears dates in separate fields [S27]. Compare the child's full birth date with the date in an independent record. Fuller reports that a search under Annie Flynn found a maintenance notice naming Stanley Kenneth Sisson. The child's reported birth date matched her grandmother's, and a linked First World War service file contained a court document in which Sisson acknowledged paternity [S25]. Retrieve the order or acknowledgment and compare the identifiers. A warrant records enforcement, and a date match alone does not establish biological paternity.
 
 **English naming leads.** The double-surname examples below come from Sorensen's UK lecture
@@ -98,6 +100,10 @@ Record double-surname forms as leads, and test them against local usage:
 ## Work a jurisdiction and period series checklist
 
 Before searching, find out which of these series exist for the county and period. Record a status for each series: inspected with a hit, inspected with no hit, unavailable, or not yet searched.
+
+**Danish Crown accounts.** In Rigsarkivet’s *Lensregnskaber*, select the historical *len* and accounting year, then find the relevant district’s *sagefald* section. Look for an entry that ties a payment to a birth. Check the same account under the other named party and link entries when the wording identifies the same event. Keep each payment and the role of its payer with its own entry. In the published Hasle example for 1612–1613, the second Vejlby entry refers back to the parties in the first. [S104 @2026-12-19] [S105 @2026-12-19]
+
+**Danish estate probates.** Read the heir list and any separate provision for a child. In Sørensen’s abstracts of Løvenholm probates, the Gjesing entry names a son born outside marriage among the heirs. The Rygaard entry lists siblings as heirs and sets aside money for a separately mentioned child. Record how each child is described, whether the child is listed as an heir, and the terms of any provision. Use a later distribution or receipt to establish what was paid. [S106]
 
 **Finnish communion books.** If a historical parish baptism search yields no entry, follow the child through successive *rippikirjat*, starting with the mother’s household [S98], [S100]. Transcribe any wording about the child’s birth status with its volume and page. Keep the baptism search result and the communion-book statements as separate observations.
 
@@ -229,6 +235,8 @@ When baptisms for siblings differ, record the father field for each child indepe
 
 **Catholic baptisms.** Check the father’s field even when the entry describes the child as born outside marriage, following the advice reported in the transcript excerpt [S76†], [S77], [S78]. If the entry gives a father’s name, transcribe it with any qualifier and keep it as the register’s attribution.
 
+**Portuguese parish marriages.** Copy a qualifier about parentage with the person’s name. Soveral quotes *fº se dizia de* (“said to be the son of”) in the 13 January 1597 Sobretâmega marriage. Record the man’s name as a qualified attribution of fatherhood. If the mother’s name is blank, record the blank and retain any words describing her. [S110]
+
 **German-language baptisms.** If the father’s column contains only *unehel.*, transcribe the abbreviation and record the child’s status as born outside marriage (*unehelich geboren*) [S54]. Leave the father unnamed in that entry, as in the Lutheran baptism reported in the community post excerpt [S53†].
 
 ## Read absences and surnames narrowly
@@ -242,6 +250,8 @@ When baptisms for siblings differ, record the father field for each child indepe
 **Record the role named in a Bible or will.** Lisson found Sarah Blanks in the family Bible and in a will as the mother of the testator's grandchildren. Lisson reports that Sarah's maiden name was Talley [S3]. Search both surnames, transcribe how each source identifies her, and seek a record linking her to her parents.
 
 When tracing a historical birth outside marriage, look for the child by name in a candidate grandfather’s will [S67], [S69], [S70].
+
+**Colonial Chilean filiations.** Preserve wording that limits a reported absence to legitimate descendants. In Cofré’s *Los Porras*, two entries use *sin sucesión legítima* and *sin descendencia legítima*. Continue the search for children outside that category in baptisms, wills and filiations. Look for a designation such as *hijo natural* and record the evidence that links the child to the specific parent. [S111]
 
 **Russian Empire, a surname shared with a landowner.** When a metrical book gives a peasant the same surname as a local landowner, leave the proposed paternity open. For a child born outside marriage, test for an assigned surname or use of the mother’s surname, the alternatives reported in the community post excerpt [S55†]. Where article 132³ of the 1906 Supplement applies, compare the earliest recorded surname with the child’s patronymic and the mother’s birth surname. The article made the surname match the patronymic by default and allowed the mother’s birth surname with her consent and her father’s if he was living [S56].
 
