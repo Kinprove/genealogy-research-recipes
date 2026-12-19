@@ -32,7 +32,7 @@ For an Ancien Régime French case, search the departmental archive by the local 
 
 Use the Bibliothèque nationale de France catalogue for a printed sentence as a separate witness to the case. Its Loudun record identifies the commissioners’ judgment dated 18 August 1634 and distinguishes it from another edition. Preserve the edition and its date when moving from a printed sentence to manuscript case papers [S4 @2026-12-12].
 
-For a Jutland lead known only by subject, find the case number in the *sagstypologisk register* and carry it into the *Dombogsregest* for the book and folio [S9 @2026-12-19]. For a known place or reference, use the [Viborg Landsting recipe](danish-viborg-landsting-record-recovery.md) to identify the book and check coverage under each lower court’s own creator.
+For a Jutland lead, identify the historical court first. Start with the local court’s books when the lead names a local proceeding and gives no reason to expect review by Viborg Landsting. When the jurisdiction and case evidence make a Viborg hearing or review plausible, use the *sagstypologisk register* for a lead known only by subject. Carry the case number into the *Dombogsregest* for the book and folio [S9 @2026-12-19]. For a known place or reference in a possible Viborg case, use the [Viborg Landsting recipe](danish-viborg-landsting-record-recovery.md) to identify the book. Check lower-court coverage under each court’s own creator.
 
 Start with the 1617 listing in Viborg Landsting’s *Dombog B* as the starting point for the review of 15 March [S10 @2026-12-19].
 
