@@ -565,6 +565,15 @@ Confirm that context for the actual party and period; the label alone does not e
 
 **Use the sentencing clause to identify which relative was condemned.** When later accounts disagree about a given name [S225], copy the given name and any kinship the court states in the clause that sentences that person [S226]. Leave kinship open if the judgment merely lists the defendants together.
 
+### Find the case file behind a disputed tax assessment
+
+For a historical tax dispute, identify the conseil de préfecture responsible for the commune at
+the date of the case. Look for its case files in the local série K finding aid and confirm the
+actual cote. Isère’s 5 K inventory separates the departmental council from the interdepartmental
+council in Grenoble at 1926 [S234 @2026-12-19]. If the case falls near the change, check both
+parts of the inventory. Use the commune and dispute date to narrow the file. The 5 K 204 entry
+for Montbonnot, for example, describes an appeal over expert fees from 1906. [S234 @2026-12-19]
+
 ## 11. Select the creator behind a medal or consular lead
 
 ### Sainte-Hélène: departmental lists and the separate application

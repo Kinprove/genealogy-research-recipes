@@ -20,7 +20,10 @@
   1741–1868](https://ncarchivesstore.com/marriage-bonds-1741-1868/). Reviewed catalogue, access read.
   Bond description and index scope read 2026-12-11.
 
+- **S6:** [Heritage Books, North Carolina Marriage Bonds and Certificates Series: Orange County, North Carolina, 1782–1868](https://heritagebooks.com/products/101-fi1029). Reviewed 2026-12-19, catalogue, access read. Read the publisher’s description of Ingmire’s volume on 2026-12-19, including the groom listing, bride cross-index and what the printed dates can represent. The volume itself was not inspected.
+
 ## Credits
 
+- Heritage Books catalogue description (S6) — Rights reserved by the holder, paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and official reference material — Paraphrased with attribution (adapted)

@@ -441,6 +441,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 ### Habsburg lands and successor states
 
+- `recipes/salzburg-emigration-record-recovery.md` — Find a Salzburg emigrant in the territorial departure records and verify the link to a dated settlement record.
 - `recipes/austro-hungarian-wounded-list-recovery.md` — Search the Austro-Hungarian wounded and casualty lists separately, and trace the result to the issue and the reported hospital or military unit.
 - `recipes/czolowski-manuscript-collection-recovery.md` — Search the Warsaw, Wrocław and Lviv finding aids for Czołowski manuscripts and identify the provenance of each copy or extract.
 - `recipes/galician-civil-official-personnel-recovery.md` — Route a Galician civil official by employer and service period to the Austrian State Archives’ personnel evidence and follow any later appointment separately.

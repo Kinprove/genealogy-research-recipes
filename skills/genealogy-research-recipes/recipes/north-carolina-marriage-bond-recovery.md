@@ -41,6 +41,11 @@ alphabetical search fails, check the out-of-sequence entries at the front of the
 unnamed-bride group in the bride index, as applicable. Use the county and entry details to identify the
 original held by the State Archives. [S2 @2026-12-11] [S3 @2026-12-11] [S5 @2026-12-11]
 
+For Orange County, try Frances T. Ingmire’s *Orange County, North Carolina, 1782–1868* volume if
+the statewide index misses a spelling. Use the groom listing or the bride cross-index. The publisher
+says the printed date can come from the application or filing, so check the bond or certificate
+before assigning the couple a marriage date. [S6]
+
 ## Find the image and identify the document
 
 Take both spouses’ names, the county and the bond date to the FamilySearch North Carolina marriage-record
