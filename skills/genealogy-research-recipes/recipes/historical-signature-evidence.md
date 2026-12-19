@@ -46,7 +46,7 @@ From the available excerpt, compare the emigrant’s own signature with the cler
 
 ## Check what a historical seal notice actually says
 
-Record the identified signet, the reported loss or recovery and the notice date separately. Copy the notice’s own time boundary. Niels Rasmussen’s 18 August 1636 Århus notice uses `herefter denne dag` for the period after that day [S4]. Under 1 April 1637 in Hvetbo, Morten Pedersen’s notice uses `fra i dag` for the period starting that day [S6]. Compare the terms with any evidence for when the questioned impression was made. Keep an unrecorded sealing date open.
+Record the identified signet, the reported loss or recovery and the notice date separately. Copy the wording that gives the time boundary and cite the source you read. Nørgaard-Pedersen’s Århus edition gives `herefter denne dag` (“after this day”) in Niels Rasmussen’s notice of 18 August 1636 [S4]. His Hvetbo edition gives `fra i dag` (“from today”) in Morten Pedersen’s notice under 1 April 1637 [S6]. Compare the wording with the evidence for when the impression was made. If it was made on the date of the notice, check the original entry before deciding whether the notice applies. Keep an unrecorded sealing date open.
 
 For a recovered signet, record the reported interval at its original precision. The Kær entry of 2 August 1631 says Christen Christensen Hjulmand’s signet went missing around Christmas and was back in his possession by the notice. His statement addresses papers made in the interval. Use that interval to identify which papers need their own execution evidence [S7].
 
