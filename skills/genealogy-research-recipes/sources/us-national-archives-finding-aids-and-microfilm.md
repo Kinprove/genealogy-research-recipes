@@ -82,17 +82,17 @@
 
 - **S41:** National Archives, [National Archives Catalog Guide for Genealogists and Family Historians](https://www.archives.gov/research/genealogy/catalog-guide). Catalog guide. Archived Copies locator and digital-image guidance read 2026-12-12. Two sample descriptions for transferred series did not load. The guide’s regional naturalization directory predates the transfer.
 
-- **S43:** National Archives, [Records of the Chiefs of Arms](https://www.archives.gov/research/guide-fed-records/groups/177.html). Guide to Federal Records, RG 177 sections 177.2.2 and 177.2.3, read 2026-12-19. Lists the school’s monthly staff and student returns and the Board’s separate proceedings, subject file and correspondence with their coverage dates. Individual records were outside the check.
+- **S42:** National Archives, [Records of the Chiefs of Arms](https://www.archives.gov/research/guide-fed-records/groups/177.html). Guide to Federal Records, RG 177 sections 177.2.2 and 177.2.3, read 2026-12-19. Lists the school’s monthly staff and student returns and the Board’s separate proceedings, subject file and correspondence with their coverage dates. Individual records were outside the check.
 
-- **S44:** National Archives, [U.S. Military Post Returns, 1800–1916](https://www.archives.gov/files/research/military/post-returns.pdf). Reference report RR #937, p. 1, “Information in the Returns,” read 2026-12-19. The guide identifies units, strengths and officer names among the usual contents. Individual returns were outside the check.
+- **S43:** National Archives, [U.S. Military Post Returns, 1800–1916](https://www.archives.gov/files/research/military/post-returns.pdf). Reference report RR #937, p. 1, “Information in the Returns,” read 2026-12-19. The guide identifies units, strengths and officer names among the usual contents. Individual returns were outside the check.
 
-- **S45:** National Archives, [Returns from U.S. Military Posts, 1800–1916](https://www.archives.gov/files/research/microfilm/m617.pdf#page=28). M617 descriptive pamphlet, PDF pp. 1–2 and 28, read 2026-12-19. The introduction describes the types of material on the film. Page 28 lists the Fort Monroe main post and Artillery School rolls separately. Individual reels were outside the check.
+- **S44:** National Archives, [Returns from U.S. Military Posts, 1800–1916](https://www.archives.gov/files/research/microfilm/m617.pdf#page=28). M617 descriptive pamphlet, PDF pp. 1–2 and 28, read 2026-12-19. The introduction describes the types of material on the film. Page 28 lists the Fort Monroe main post and Artillery School rolls separately. Individual reels were outside the check.
 
-- **S46:** Hampton Public Library, [Virginiana & Genealogy](https://www.hampton.gov/1216/Virginiana-Genealogy). Virginiana Collection “Book” and “Non-Book” listings read 2026-12-19. Lists Hampton and Newport News city directories and local newspaper microfilm. Editions and individual issues were outside the check.
+- **S45:** Hampton Public Library, [Virginiana & Genealogy](https://www.hampton.gov/1216/Virginiana-Genealogy). Virginiana Collection “Book” and “Non-Book” listings read 2026-12-19. Lists Hampton and Newport News city directories and local newspaper microfilm. Editions and individual issues were outside the check.
 
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and independent sources credited above — Source rights remain with their holders. Instructions and source details paraphrased with attribution (adapted)
-- National Archives (S43–S45) — U.S. federal finding aids paraphrased with attribution (adapted)
-- Hampton Public Library (S46) — Collection guidance paraphrased with attribution. Rights remain with the library (adapted)
+- National Archives (S42–S44) — U.S. federal finding aids paraphrased with attribution (adapted)
+- Hampton Public Library (S45) — Collection guidance paraphrased with attribution. Rights remain with the library (adapted)

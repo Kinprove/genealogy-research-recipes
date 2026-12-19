@@ -7484,7 +7484,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `us-national-archives-finding-aids-and-microfilm#C-wra-case-file-request` | custody | 2026-11-23 | 2027-05-22 | S34, S35 |
 | `us-national-archives-finding-aids-and-microfilm#C-confederate-citizens-jackets` | portal-availability | 2026-11-23 | 2027-02-21 | S7, S31, S32 |
 | `us-national-archives-finding-aids-and-microfilm#C-nyc-transferred-series-location` | custody | 2026-12-12 | 2027-06-10 | S38, S39, S40, S41 |
-| `us-national-archives-finding-aids-and-microfilm#C-fort-monroe-hampton-civilian-route` | custody | 2026-12-19 | 2027-06-17 | S46 |
+| `us-national-archives-finding-aids-and-microfilm#C-fort-monroe-hampton-civilian-route` | custody | 2026-12-19 | 2027-06-17 | S45 |
 | `us-new-york-erie-canal-record-recovery#C-000000000001` | custody | 2026-12-12 | 2027-06-10 | S1, S2 |
 | `us-new-york-erie-canal-record-recovery#C-000000000003` | custody | 2026-12-12 | 2027-06-10 | S1, S2 |
 | `us-new-york-erie-canal-record-recovery#C-000000000004` | portal-availability | 2026-12-12 | 2027-03-12 | S1, S3 |

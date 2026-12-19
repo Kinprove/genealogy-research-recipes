@@ -26,13 +26,13 @@ According to Lisa Louise Cooke, start the National Archives Catalog search with 
 
 ### Route a Fort Monroe clue
 
-For an Artillery School or Coast Artillery School staff or student lead at Fort Monroe, start with RG 177, section 177.2.2. Match the month to the school’s staff and student returns, 1906–1912. [S43]
+For an Artillery School or Coast Artillery School staff or student lead at Fort Monroe, start with RG 177, section 177.2.2. Match the month to the school’s staff and student returns, 1906–1912. [S42]
 
-For Coast Artillery Board business, check RG 177, section 177.2.3. Match the event date to the proceedings (1900–1905 and 1908–1916), subject file (1905–1919) or Board correspondence (1919–1942). [S43]
+For Coast Artillery Board business, check RG 177, section 177.2.3. Match the event date to the proceedings (1900–1905 and 1908–1916), subject file (1905–1919) or Board correspondence (1919–1942). [S42]
 
-To place a unit at the fort, check the [M617 post return for the target month](#choose-a-fort-monroe-roll). Post returns usually name officers and report unit strengths as totals. A missing personal name alone cannot rule out service. [S44]
+To place a unit at the fort, check the [M617 post return for the target month](#choose-a-fort-monroe-roll). Post returns usually name officers and report unit strengths as totals. A missing personal name alone cannot rule out service. [S43]
 
-For a home address, hotel job or visit in the Hampton area, follow the [civilian Fort Monroe route](fort-monroe-civilian-record-recovery.md). Start with the Hampton Public Library’s Virginiana Collection listings for city directories and local newspaper microfilm. [S46 @2026-12-19]
+For a home address, hotel job or visit in the Hampton area, follow the [civilian Fort Monroe route](fort-monroe-civilian-record-recovery.md). Start with the Hampton Public Library’s Virginiana Collection listings for city directories and local newspaper microfilm. [S45 @2026-12-19]
 
 ### Follow a series transferred from New York City
 
@@ -80,7 +80,7 @@ For early USS Constitution muster rolls, use T829. According to the presenter, s
 
 ### Choose a Fort Monroe roll
 
-Use the M617 pamphlet’s **Monroe, Fort, VA** entry to pick the main post roll for the target month. Rolls 792–798 span October 1823 to December 1913. The separate **Artillery School** entry is roll 802, April 1906 to December 1916. On the roll, confirm that the target month survives. [S45]
+Use the M617 pamphlet’s **Monroe, Fort, VA** entry to pick the main post roll for the target month. Rolls 792–798 span October 1823 to December 1913. The separate **Artillery School** entry is roll 802, April 1906 to December 1916. On the roll, confirm that the target month survives. [S44]
 
 ## Verify image access
 
