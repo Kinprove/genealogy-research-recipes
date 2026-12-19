@@ -997,6 +997,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/trumbull-history-painting-figure-evidence.md` — Use the specific version and its figure key to identify whom a Trumbull painting depicts and determine where the likeness came from.
 - `recipes/us-continental-congress-delegate-records.md` — Identify a delegate’s constituency and trace official proceedings, printed documents and the delegate’s own account of congressional work.
 - `recipes/virginia-douglas-register-recovery.md` — Find a Douglas Register entry in the 1928 edition and use its recording history to interpret early dates and missing entries.
+- `recipes/penns-colony-welcome-passenger-claims.md` — Choose the Penn’s Colony volume for an early Delaware River arrival or a claim that someone sailed on the Welcome.
 
 ### Military and maritime service
 
