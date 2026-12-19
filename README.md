@@ -1336,7 +1336,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [domesday-landholder-and-hastings-claims](skills/genealogy-research-recipes/recipes/domesday-landholder-and-hastings-claims.md) | record catalogues and original images | — | — | — | — | — |
 | [domus-house-history-recovery](skills/genealogy-research-recipes/recipes/domus-house-history-recovery.md) | public building map, gazetteer and cadastral maps | — | — | — | — | — |
 | [dortmund-urkataster-parcel-recovery](skills/genealogy-research-recipes/recipes/dortmund-urkataster-parcel-recovery.md) | Dortmund historical cadastral maps, source lists and finding aids | — | — | — | — | — |
-| [dreyfus-affair-press-and-literary-accounts](skills/genealogy-research-recipes/recipes/dreyfus-affair-press-and-literary-accounts.md) | historical finding aids, newspapers and literary texts | — | — | — | — | — |
+| [dreyfus-affair-press-and-literary-accounts](skills/genealogy-research-recipes/recipes/dreyfus-affair-press-and-literary-accounts.md) | historical finding aids, newspapers and literary texts | — | — | third-party-tool | — | required |
 | [dunmores-war-payroll-and-claims](skills/genealogy-research-recipes/recipes/dunmores-war-payroll-and-claims.md) | record catalogues and original images | — | — | — | — | — |
 | [durham-home-guard-record-recovery](skills/genealogy-research-recipes/recipes/durham-home-guard-record-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [dutch-archival-transcription-recovery](skills/genealogy-research-recipes/recipes/dutch-archival-transcription-recovery.md) | public finding aids and historical records | — | — | — | — | — |

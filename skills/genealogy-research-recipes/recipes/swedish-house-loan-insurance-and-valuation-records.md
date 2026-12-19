@@ -28,6 +28,8 @@ Check the application and any linked drawing or estimate separately. Identify th
 
 ## Find the assessment roll
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Send only public series and archive creator names, historical county or district names, and assessment years to Sweden’s National Archival Database (NAD). Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting. Match property identifiers and personal names locally in the roll.
+
 Search the National Archival Database (NAD) for *taxeringslängder* or *fastighetstaxeringslängder* under the historical county's *landskontor* (county fiscal office). For a rural property, also check the corresponding *häradsskrivare* (district fiscal officer) if the first series has a gap. Select the property roll for the district and year. Open the creator, series and volume descriptions. Record the holding institution and volume reference, and check whether that volume has online images. If it has none, use the reference to locate it at the holding archive [S3 @2026-12-19], [S4 @2026-12-19], [S5 @2026-12-19].
 
 Copy the roll heading, column label and year as written. Check the instructions for that series and assessment year if the label is ambiguous. Keep the assessment year, any stated construction year and any *värdeår* (year used to calculate the building's age for tax valuation) separate. For example, Skatteverket's 2015–2017 small-house instructions use 1929 as the earliest year in the *värdeår* calculation even for houses built earlier. Apply that example only to the form it explains [S6].

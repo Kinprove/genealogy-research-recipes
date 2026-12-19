@@ -18534,6 +18534,18 @@
   "checkpoint": "clear the gate for the fields sent to NYC Historical Vital Records or to the outside index you use"
  },
  {
+  "recipe": "dreyfus-affair-press-and-literary-accounts.md",
+  "kind": "third-party-tool",
+  "action": "Search American newspapers in Chronicling America",
+  "checkpoint": "Chronicling America receives the public search term `Dreyfus` or `Alfred Dreyfus` and the event date filters."
+ },
+ {
+  "recipe": "swedish-house-loan-insurance-and-valuation-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the National Archival Database (NAD)",
+  "checkpoint": "Send only public series and archive creator names, historical county or district names, and assessment years to Sweden’s National Archival Database (NAD)."
+ },
+ {
   "recipe": "swedish-house-loan-insurance-and-valuation-records.md",
   "kind": "contact",
   "action": "If the collection needs activation for your account, email",
@@ -18567,6 +18579,12 @@
   "recipe": "town-yizkor-book-recovery.md",
   "kind": "third-party-tool",
   "action": "Start with the town in JewishGen’s Yizkor Book Project translation browser",
+  "checkpoint": "Use public town names and book titles only for JewishGen’s translation browser"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the joint New York Public Library and Yiddish Book Center collection",
   "checkpoint": "Use public town names and book titles only for JewishGen’s translation browser"
  },
  {

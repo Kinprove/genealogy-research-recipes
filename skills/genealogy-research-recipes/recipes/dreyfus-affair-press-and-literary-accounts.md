@@ -4,13 +4,13 @@ title: "Find early press and Yiddish literary accounts of the Dreyfus Affair"
 summary: "Find American press coverage of Dreyfus’s first conviction and public degradation, and trace Yiddish literary portrayals of reactions to the affair."
 kind: "records"
 scope: {"platforms": [], "tasks": ["Alfred Dreyfus", "Dreyfus in Kasrilevke"]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "DREYFUS-AFFAIR-PRESS-AND-LITERARY-ACCOUNTS-01", "text": "Date the report separately from the event it describes."}]
 handoff: []
 checked: null
 checked_basis: null
-capabilities: {"browse": ["historical finding aids, newspapers and literary texts"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["historical finding aids, newspapers and literary texts"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands and Switzerland", "order": 1382}
 ---
 
@@ -19,6 +19,8 @@ router: {"section": "Western Europe", "group": "France, Belgium, the Netherlands
 Use this recipe when a family account or contemporary source alludes to the Dreyfus Affair and you need to identify the event or find evidence of how people responded.
 
 ## Search coverage around the event date
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Chronicling America receives the public search term `Dreyfus` or `Alfred Dreyfus` and the event date filters. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep names and details from the family account in local notes.
 
 Search American newspapers in Chronicling America [S2] in two windows. Start on December 22, 1894 for the court-martial conviction and on January 5, 1895 for the public degradation, when Dreyfus was stripped of his rank. File December coverage announcing degradation as part of the sentence with the conviction reports [S1].
 
