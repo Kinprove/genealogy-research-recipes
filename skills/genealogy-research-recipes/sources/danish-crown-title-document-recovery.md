@@ -6,5 +6,6 @@
 
 ## Credits
 
-- Kirstin Nørgaard-Pedersen, historical title extracts and transcriptions hosted by Erik Brejl (S1–S2) — research locators and descriptions paraphrased with source attribution.
-- Rigsarkivet (S3) — archival guide and commission-package identification.
+- Kirstin Nørgaard-Pedersen, historical title extracts and transcriptions hosted by Erik Brejl (S1–S2) — Research locators and descriptions paraphrased with attribution (adapted)
+- Rigsarkivet (S3) — Archival guide and commission-package identification paraphrased with attribution (adapted)
+- Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
