@@ -40,6 +40,12 @@ According to the presenter, read a cash death benefit and a burial provision as 
 
 According to the presenter, check annual-ball and anniversary souvenir journals for names and accounts of the hometown [S1† @2026-12-12]. Check YIVO’s society files for programs and booklets, then search the New York Public Library catalogue by society name. Record the title, event year and issue or call number for the copy found [S2 @2026-12-12] [S4 @2026-12-12] [S6 @2026-12-12].
 
+## Trace a Yizkor book through its production records
+
+For a hard-to-read photograph in the 1997 English edition of *Luboml: The Memorial Book of a Vanished Shtetl*, record the page and caption. Start with Series 3 (Photographic prints) of the Aaron Ziegelman Foundation collection, AFC 2003/002, at the Library of Congress’s American Folklife Center. The finding aid lists the book manuscript, original photographs and copies at collection level. Compare any candidate print with the book image and caption, and record its item reference and whether the description identifies it as an original or a copy. Until then, leave the link to the published photograph open. [S9 @2026-12-19]
+
+If a society issued a circular for a proposed Yizkor book, record whom it addressed, when and what it requested. For Krzepice, the committee’s circular on pp. 3–5 of the prospectus is dated Nisan 5723 (March/April 1963). It appeals to people from Krzepice around the world for recollections, photographs and documents. Use those requests to identify what the committee was collecting. Look for separate evidence that the materials were received or published. [S10]
+
 ## Sources
 
 [Source bibliography and credits](../sources/jewish-landsmanshaft-record-recovery.md).

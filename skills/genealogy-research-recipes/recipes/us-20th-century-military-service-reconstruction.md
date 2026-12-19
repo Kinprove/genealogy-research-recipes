@@ -416,6 +416,14 @@ on one day then does not show that the man was absent from the unit.
 
 If he served in the Navy, Army morning reports and AAD's WWII Army enlistment file do not cover him; his unit records are the muster rolls of each ship and station he passed through. A muster roll records the date a man reported on board or for duty. The personnel diaries, the Navy's equivalent of the Army's morning rosters, record reporting to and transfer from the activity. For 1939–1956 the rolls list enlisted men only; for an officer serving aboard a commissioned ship, use that ship's deck logs [S35 @2026-11-12]. NARA's muster-roll page points to the Ancestry collection *U.S. World War II Navy Muster Rolls, 1938–1949* [S36 @2026-11-12]. Log each "received" and "transferred" entry with its roll and month as a dated row, then add the Notice of Separation and the discharge certificate. Follow transfers through shore stations and naval hospitals as well as ships [S37 @2026-11-12]. The rolls are not daily lists, so a gap between two entries does not place him anywhere [S35 @2026-11-12].
 
+### Test a reported Fort Monroe stay
+
+For a reported Fort Monroe stay, test school attendance and a post assignment separately. Use the Coast Artillery School’s 1907 reorganization and 1946 departure from Fort Monroe to test the school name in the lead. For earlier artillery training at the fort, look under Artillery School. [S194] [S196]
+
+Check the named unit in the target month of each [M617 main post or school run](us-national-archives-finding-aids-and-microfilm.md#choose-a-fort-monroe-roll) that covers the date. In the early 20th century, check the main post on roll 797 (January 1898–December 1907) or 798 (January 1908–December 1913). The Artillery School is on roll 802 (April 1906–December 1916). Use a unit’s listing to choose where to look for an entry naming the soldier. [S195]
+
+For a course lead, check RG 177, section 177.2.2, for monthly staff and student returns (1906–1912) or special orders (1918–1919). Read the entry for the soldier’s name and the role it gives him. [S196]
+
 ### Trace WWI Army assignments in muster rolls and rosters
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> FamilySearch receives the soldier’s name in the Army roster search. Answer the privacy gate in `SKILL.md` before entering it.
