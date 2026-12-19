@@ -32,7 +32,7 @@ Start with the gazetteer locality, according to the presenter’s advice in the 
 
 In Library and Archives Canada’s Collection Search, open Advanced Search and select the **Post Offices and Postmasters** collection [S3 @2026-12-19]. Put the historical office or place name in **All of these words**. If the date filter excludes useful entries, reopen the full office history without it [S2 @2026-12-19].
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the postmaster’s name to Library and Archives Canada. Clear the gate before submitting a name that could identify someone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search sends the postmaster’s name to Library and Archives Canada. Clear the privacy gate or use a valid prior clearance before entering any identifying query. Obtain permission for the identifying details of anyone who may be living.
 
 Enter a postmaster’s name in the same search if the place search leaves several candidates or the office is unknown. Use the **Postmaster** option under **Specific terms** when you need to narrow the search [S2 @2026-12-19].
 
@@ -68,7 +68,7 @@ For the Deputy Postmaster General’s **General correspondence (RG3-B-2)**, choo
 | Letters received | 498–524 | **3-81** identifies volumes to order from Library and Archives Canada. [S2 @2026-12-19] |
 | Correspondence sent | 365–497 | **3-83** identifies the volume and Héritage reel. Each volume has an index. [S2 @2026-12-19] |
 
-**Privacy gate:** <!-- privacy-gate: request --> An order sends the archival locator and any required identifying details of the postmaster to Library and Archives Canada. If the material may concern a living person, keep the order local until the gate is cleared.
+**Privacy gate:** <!-- privacy-gate: request --> An order sends the archival locator and any required identifying details of the postmaster to Library and Archives Canada. Keep the order local until the request gate is clear. Obtain permission for identifying details about anyone who may be living.
 
 For an undigitized volume, check the access conditions in its archival description, then request the identified RG3 material for consultation or reproduction if eligible. Use the volume and file or item locator and supply only the identifying details the custodian requires [S2 @2026-12-19].
 
