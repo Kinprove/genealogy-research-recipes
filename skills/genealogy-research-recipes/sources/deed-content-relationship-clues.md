@@ -334,6 +334,8 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 - **S305:** Virginia General Assembly, [Laws of Virginia, October 1748](https://usgenwebsites.org/vagenweb/hening/vol05-24.htm), Hening’s *Statutes at Large*, vol. 5, processioning provisions in pp. 426–428 read 2026-12-18 in the published transcription. Specifies that returns name the land actually walked, people present and land omitted.
 - **S306:** James H. Smith, [History of Chenango and Madison Counties, New York](https://genealogytrails.com/ny/chenango/historybook_pg16.html), D. Mason & Co., 1880, New Berlin early settlement section of chapter 27 read 2026-12-18 in the Genealogy Trails transcription. The chapter discusses Samuel Anderson and Silas Burlingame as early settlers across lots 76 and 77, with inconsistent lot numbering within the transcription. Use it as a lead to the land records.
 
+- **S307:** Cristián Cofré León, [Los Jerez](https://www.cristiancofre.cl/post/los-jerez). Read 2026-12-19, *Filiación Jerez*, section II, children 2 and 5. The published genealogy lists Domingo Jerez Silva’s livestock contribution under *arras* and separately describes payments by his father. It lists wine for buying goats under Nicolás Jerez Silva. The account supplies the attribution and item grouping. The underlying instruments and the legal treatment of the payments were outside the check.
+
 ## Credits
 
 - Nicole Elder Dyer and Diana Elder, Merriam-Webster, and the Smithsonian Transcription Center (S250–S252) — Episode transcript, dictionary entry and transcription guidance paraphrased with attribution, rights retained by their respective holders (adapted)
@@ -441,3 +443,4 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 - Gerhardt Hørdum and Erik Brejl (S296), Rigsarkivet (S297) and Cristián Cofré León (S298–S299) — Abstracts, finding aid and historical account paraphrased with attribution, rights where applicable retained by the respective holders (adapted)
 - Aimee Cross (S300), and Jana Greenhalgh and Mindy Taylor (S302–S303) — Transcript passages and presentation slides paraphrased with attribution, rights retained by their respective holders (adapted)
 - Supreme Court of North Carolina (S301), Library of Virginia (S304), Virginia General Assembly (S305) and James H. Smith (S306) — Historical sources and research guidance paraphrased with attribution, rights where applicable retained by their respective holders (adapted)
+- Cristián Cofré León (S307) — Published genealogy’s marriage contributions and payments paraphrased with attribution. Rights remain with the author (adapted)
