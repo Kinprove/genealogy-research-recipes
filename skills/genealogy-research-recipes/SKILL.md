@@ -1045,7 +1045,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-national-archives-finding-aids-and-microfilm.md` — Resolve a U.S. National Archives series or film reference into an exact entry, roll and access route.
 - `recipes/court-case-file-recovery.md` — Recover a U.S. state or local civil, divorce, criminal or incapacity case file through the records that point to it.
 - `recipes/colonial-and-state-military-bounty-land.md` — Distinguish a colonial or state military land award from a federal warrant and trace the soldier, heir, assignee and tract separately.
-- `recipes/criminal-court-prison-record-recovery.md` — Trace U.S. arrests and imprisonment to court, prison and clemency records, with specific English, Welsh, Swedish, Finnish and Danish routes.
+- `recipes/criminal-court-prison-record-recovery.md` — Trace U.S., English, Welsh, Swedish, Finnish and Danish court, prison and clemency leads and remember that a state or local court's case file belongs to court case-file recovery.
 - `recipes/florida-spanish-land-grant-claims.md` — Find the papers behind a Florida Spanish land claim and distinguish its supporting evidence from the decision on title.
 - `recipes/georgia-texas-state-land-grant-recovery.md` — Find and read an original Georgia or Texas land grant, and read each lottery entry, headright class or certificate under its own act.
 - `recipes/mexican-cession-jurisdiction-routing.md` — Use the event date and historical boundary to choose a Mexican, territorial, state or federal record series in the U.S. Southwest.
