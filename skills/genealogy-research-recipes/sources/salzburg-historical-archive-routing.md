@@ -10,7 +10,7 @@
 
 - **S5:** Austrian National Library, [Digital offers](https://www.onb.ac.at/en/digital-offers), web page. ANNO listing read 2026-12-19. Routing to the national library’s digital newspaper service. Individual notices were outside the check.
 
-- **S6:** Salzburger Landesarchiv, [Justizverwaltung](https://www.salzburg.gv.at/themen/salzburg/landesarchiv/zentralregistratur-justizverwaltung), catalogue. District court and bound land register descriptions read 2026-12-19. Approximate register range and district exceptions.
+- **S6:** Salzburger Landesarchiv, [Justizverwaltung](https://www.salzburg.gv.at/themen/salzburg/landesarchiv/zentralregistratur-justizverwaltung), catalogue. District court and bound land register descriptions read 2026-12-19. Approximate register range and district exceptions. Under Bezirksgericht Salzburg, Findbuch 31-01 identifies the bound Grundbuch for 1870/1875–1982. The corresponding court entry lists Urkundensammlung coverage for 1853–1964 separately.
 
 - **S7:** Austrian State Archives, [I am looking for an officer, an NCO or a private soldier from the period 1868–1918](https://www.statearchives.gv.at/tasks-and-organisation/kriegsarchiv-information-in-brief/tips-for-researchers1/Researching-in-the-Kriegsarchiv/I-am-looking-for-an-officer-an-NCO-or-a-private-soldier-from-the-period-18681918-after-the-introduction-of-conscription.html), web page. Salzburg conscript routing read 2026-12-19. State archive custody by birth cohort and the FamilySearch catalogue link.
 
@@ -30,7 +30,9 @@
 
 - **S15:** Stadtarchiv Salzburg, [Tariff schedule](https://www.stadt-salzburg.at/fileadmin/landingpages/stadtgeschichte/stadtarchiv/tarifordnung_des_stadtarchivs_salzburg_2016_.pdf#page=1), PDF. Section 2.2 read 2026-12-19 (UTC). It identifies the historical registration-card enquiry service. The cards and a current quote were outside the check.
 
+- **S16:** Amt der Salzburger Landesregierung, [Landesarchiv](https://www.salzburg.gv.at/dienststellen/abteilungen/20033), web page. Vorbestellung von Archivalien instructions read 2026-12-19. Gives cadastral municipality and Einlagezahl for land registers, and year and Tageszahl for contracts in the deed collection.
+
 ## Credits
 
-- Germanology Unlocked and the documentary sources cited as S1–S15 — Advice, catalogue scope and access rules paraphrased with attribution (adapted)
+- Germanology Unlocked and the documentary sources cited as S1–S16 — Advice, catalogue scope and access rules paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
