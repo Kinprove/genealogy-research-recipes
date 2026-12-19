@@ -129,6 +129,8 @@ For Nossa Senhora da Anunciada in Setúbal, read the earthquake list at folios 1
 - **Do not search for national census returns.** The returns from 1864 onward are believed destroyed once the statistics were compiled [S14].
 - **When the vital records run out,** search passports, wills and de genere files (the investigation of a candidate for the priesthood) [S9]. In some municipalities, wills sit in the municipal administration's fonds [S10].
 
+- **Find parish copies inside a clerical inquiry.** For a historical Portuguese *inquirição de genere*, locate the candidate’s file and give each copied parish entry and each witness statement its own reference. Soveral cites Bernardo Álvares Velho’s inquiry in Câmara Eclesiástica de Lisboa, m. 95, p. 18 [S47]. For the 24 March 1625 Rio de Moinhos baptism, the copy he quotes from the inquiry points to folio 52 and the other version he describes points to folio 55 with different residence wording [S48]. Use the parish, date and both folio leads to test the copies against the register. Keep the residence as reported in each copy until the evidence resolves the difference.
+
 ## 5. Expect only what each period recorded
 
 - **Read entries by period** [S9]:

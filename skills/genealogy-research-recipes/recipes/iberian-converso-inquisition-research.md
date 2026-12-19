@@ -10,7 +10,7 @@ guardrails: [{"id":"IBERIAN-CONVERSO-INQUISITION-RESEARCH-01","text":"A baptism 
 handoff: ["portuguese-parish-civil-register-recovery","spanish-civil-parish-record-routing","jewish-genealogy-conditional-hypotheses"]
 checked: null
 checked_basis: null
-capabilities: {"browse":["historical parish registers and Inquisition finding aids"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
+capabilities: {"browse":["historical parish registers and Inquisition finding aids","published Inquisition records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
 router: {"section": "Western Europe", "group": "Spain, Portugal and Andorra", "order": 1542}
 ---
 
@@ -29,6 +29,8 @@ In a Mallorcan source, read *xuetes* as a label for the local community descende
 For a Portuguese case, use the *Tribunal do Santo Ofício* guide at Torre do Tombo and select the tribunal named in the lead, such as Lisbon, Coimbra or Évora. Record the tribunal and case reference together. [S4 @2026-12-12]
 
 For a Barcelona lead dated 1693–1703, check the alphabetical register of the accused in Pitts Theology Library’s MSS 009. Limit a miss to that volume. [S5 @2026-12-12]
+
+For a Ciudad Real or Campo de Calatrava lead without an Inquisition reference, start with the name index in volume IV of Haim Beinart’s *Records of the Trials of the Spanish Inquisition in Ciudad Real*. From the inspected pages of volume IV, the preface gives the index’s scope as volumes I–IV and the table of contents locates the name index at printed page 553 [S6] [S7]. Follow any name reference to the cited volume and document. Check the person’s identity, role and what action the document records before attributing a tribunal action. If the index or underlying document is unavailable, keep the individual lead open.
 
 Read “Judaizing” as the tribunal’s characterization of alleged Jewish observance by someone it regarded as Christian. Record who made the allegation, what they claimed to see and what the court decided in separate fields. In the Ciudad Real cases, the summaries supplied to the defense suppressed witness identities that could be present in the full file. Compare the summary with the underlying deposition and distinguish claimed observation, hearsay and any later restatement of the same testimony. [S1] [S2]
 
