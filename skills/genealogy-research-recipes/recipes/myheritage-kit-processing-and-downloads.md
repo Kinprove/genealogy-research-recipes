@@ -18,6 +18,8 @@ router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 270}
 
 Use this recipe if you need to distinguish an uploaded array result from a sequenced kit, or select a file for the research question. Identify the kit’s processing method from the file header before interpreting it. Apply the [DNA privacy rules](ai-for-dna-research.md#verification--privacy-discipline) before handling a kit.
 
+Have the researcher carry out MyHeritage website and account steps manually. Use permitted independent records and notes free of MyHeritage content for external AI processing, as described in the [provider rules](../SKILL.md#how-to-use).
+
 ## Contents
 
 - Activate and track a new kit
@@ -76,6 +78,8 @@ For matches from a MyHeritage file, rule out AncestryDNA and 23andMe because eac
 Choose the regular raw autosomal file when the task expects a genotype file. Choose the **Specialized Genomic CRAM File** for compressed, reference-aligned sequence reads from a MyHeritage kit processed with WGS. [S42 @2026-12-11], [S1 @2026-12-11], [S2 @2026-12-11] Budget disk space for a roughly 2 GB CRAM from a standard kit. [S2 @2026-12-11] Download the CRAM locally only when the research question requires it.
 
 If local CRAM decoding requires an external reference, use the sequence that matches the MD5 checksum in the CRAM’s `@SQ` header. [S43]
+
+**Check the required interval in a local CRAM.** Have the tester inspect a copy on their own device. Use the reference sequence name and coordinates for the Y-chromosome or mitochondrial interval the research needs. Resolve the matching reference from local storage before running the coverage check. HTSlib can look up reference sequences using remote entries in `REF_PATH`, so use only local reference locations for this check [S43]. In a local `samtools coverage` report, record the interval, filters, covered bases and mean depth [S55]. This describes aligned reads in that run. Use the actual genotype evidence for a claim about a particular marker.
 
 ## Check which results the kit can provide
 

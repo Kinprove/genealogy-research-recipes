@@ -53,6 +53,8 @@ For a Pennsylvania German birth or death before statewide certificates began in 
 
 **Pennsylvania births.** Start the statewide birth-registration row in 1906 and mark coverage for 1906–1915 as partial [S182], [S183]. After a miss in the early statewide series, keep nonregistration open and give the state’s delayed registrations authorized in 1941 their own coverage row [S183].
 
+For a baptism entry, distinguish the reported birth date, the ceremony date and, where established, the date the entry was made. A birth date entered years later is retrospective evidence. The Social Security Administration makes the same date distinction in its guidance on religious records submitted as evidence of age [S219].
+
 For a birth near the Arizona statehood transition, start the territorial registration row in 1909 and check county coverage for the event year. For an early New Mexico death, give FamilySearch’s *New Mexico, Deaths, 1889–1945* its own index row and identify the county, church or other source behind any entry from before statewide registration. In western New Mexico or eastern Arizona, check the New Mexico State Records Center & Archives’ guide to the Diocese of Gallup’s sacramental microfilm for the locality and year [S80 @2026-11-22], [S81 @2026-11-22], [S82 @2026-11-22], [S83 @2026-11-22].
 
 Mark each start date as either `verified` (and name the authority you checked) or `presenter-reported`. Re-check any presenter-reported date with the state archives or the vital-records office before you rely on it. Do not extend one state's arrangement to another state.
@@ -163,6 +165,8 @@ For a birth from 1 July 1904 through 30 June 1906, browse the State Historical S
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending the child’s name, birth date or place, or parents’ names to MyHeritage when those details concern anyone who may be living. Use the collection description and non-identifying filters while the gate is pending.
 
 For a North Carolina birth, look for MyHeritage’s *North Carolina Births* and search it as a finding aid [S122 @2026-12-11]. Copy the birth date and place and any parents’ names from the index entry, and use MyHeritage’s advertised 1815 start only for the index row [S121 @2026-12-11]. Start the statewide registration row in 1913. For earlier births, check coverage for municipal registers and delayed birth certificates on separate rows [S123 @2026-12-11].
+
+For a Johnston County birth, look for MyHeritage’s separate *North Carolina, Johnston County Births*. The 2024 announcement describes an index from 1914 with the child’s birth date and parents’ names [S227 @2026-12-19]. Record that start on the index row. Give the Johnston County Register of Deeds its own coverage row and check the office’s holdings for that year [S229 @2026-12-19].
 
 ### Arkansas and Orleans Parish indexes
 
@@ -288,9 +292,23 @@ For a Maryland death entry, record web index and certificate-image availability 
 
 ### Michigan death records
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending Michigan death search details to Ancestry if the query includes names, dates or places identifying anyone who may be living. Use the collection description and non-identifying filters while the gate is pending.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending Michigan death search details to Ancestry or Michiganology if the query includes names, dates or places identifying anyone who may be living. Use the collection description and non-identifying filters while the gate is pending.
 
 For a Michigan death, search Ancestry’s *Michigan, U.S., Death Records* (collection 60872) [S150 @2026-12-11], [S151 @2026-12-11]. Give the 1867–1897 death registers and the certificate series beginning in 1897 separate rows. Check both for an 1897 death and log index coverage and image availability separately for the event year [S151 @2026-12-11], [S152 @2026-12-11].
+
+For the state certificate series, check the Archives of Michigan’s free Michiganology collection *Death Certificates, 1897–1952* for the event year [S220 @2026-12-19] [S223 @2026-12-19]. Follow old Seeking Michigan references to Michiganology [S222 @2026-12-19].
+
+Log Michiganology as a separate search route in the certificate coverage row. The Library of Michigan’s 2020 guide distinguished certificates through 1946 from indexing through 1952 [S221 @2026-12-19]. Use 1897–1952 as the current catalogue span [S220 @2026-12-19], and record whether the specific hit offers a viewable certificate.
+
+### Washington death records
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting a Washington death query to Washington State Digital Archives, clear the [privacy gate](../SKILL.md#privacy-gate) for any names or dates that identify someone who may be living. Read the collection descriptions and compare year ranges while the gate is pending.
+
+For a Washington death on or after 1 July 1907, check the state Department of Health certificates and the separately catalogued death index. Before that date, start with the county [S226 @2026-12-19]. In Washington State Digital Archives, collection **2597** is titled 1907–2001, while its description gives 1996 as the intended endpoint and says scanning and indexing are incomplete [S224 @2026-12-19].
+
+In death index collection **472**, the title lists 1907–1960 and 1965–2024. The description ends the second span in 2017. For 1961–1964, check the death-index microfilm at the State Archives in Olympia [S225 @2026-12-19].
+
+Log an index hit separately from a viewed certificate. If a scan is available, compare its death date with the independently dated event for which the candidate had to be alive. Keep the statewide certificate series open after an online miss while scanning and indexing are incomplete [S224 @2026-12-19].
 
 ### Rock Island County, Idaho and Harris County indexes
 
@@ -301,6 +319,8 @@ For a Rock Island County birth, look for MyHeritage's *Illinois, Rock Island Cou
 For an Idaho birth, search MyHeritage's *Idaho Births, 1861–1940*. Open the record image when linked and record the child's birth date and place, the parents' names and any details of their births [S71 @2026-11-21], [S74 @2026-11-21].
 
 Keep Idaho's 1907–1911 county birth holdings and the state filing series beginning in July 1911 on separate rows. Use the collection's 1861 start only for the index row. Check both authorities near the transition, since the state also holds some earlier records [S74 @2026-11-21], [S75 @2026-11-21], [S76 @2026-11-21].
+
+For an Idaho death or stillbirth, look for MyHeritage’s *Idaho, Deaths and Stillbirths*. The 2024 release describes a 1906–1972 index with images and possible birth, parent and spouse details [S227 @2026-12-19]. If an image accompanies the hit, check the dates and identify whether it comes from a county register or state certificate. Give the county death registers begun in 1907 and the state certificate series begun in July 1911 separate rows. For an event near the switch, check both rows [S228 @2026-12-19].
 
 For a Harris County event, look for MyHeritage's *Texas, Harris County Births* or *Texas, Harris County Deaths* and search the matching collection if your account offers the event year. Log the birth and death indexes separately and use the indexed name, event date and place to pursue the underlying record. For events within Houston's city limits at the time, add the city series for births from 1882 or deaths from 1874 [S71 @2026-11-21], [S77 @2026-11-21].
 
@@ -313,6 +333,14 @@ Copy the issuing county and any license number, volume or page supplied by the r
 ### Texas state death certificates
 
 For a Texas death cited to the Bureau of Vital Statistics in Austin, keep the state certificate number with the death date, as in the citation reported in The Legal Genealogist [S161† @2026-12-12]. For 1911–1976, use the death year to start browsing the state certificate volumes in FamilySearch’s *Texas, Deaths, 1890–1977*. Match the state certificate number and full death date on the image. Keep the year with the number because the sequence restarts annually [S162 @2026-12-12]. Log any search of the Texas State Library and Archives Commission’s death index separately from the certificate search [S163 @2026-12-12].
+
+### Mississippi and Virginia deaths
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the [privacy gate](../SKILL.md#privacy-gate) before sending identifying death search details about anyone who may be living to MyHeritage. Read the index and holdings descriptions while the gate is pending.
+
+For a Mississippi death, use the date and place in a hit from MyHeritage’s *Mississippi Deaths, 1912–1943* as search leads [S227 @2026-12-19]. Give the published index its own row. The earliest entries in the released index date from around November 1912 and county reporting was uneven [S230 @2026-12-19]. In the Mississippi Department of Archives and History’s Series 2144, use Soundex for 1925–1926 and 1930–1943. Copy the certificate number from the archive index and use it to identify the separate certificate on microfiche [S231 @2026-12-19].
+
+For a Virginia death, use the death date and place in MyHeritage’s *Virginia Deaths, 1853–1897* to choose a locality. Compare any birth year, birthplace and parents in the index with the register [S227 @2026-12-19]. Use 1897 as the index endpoint. The Library of Virginia lists local registers for the 1853–1896 series and surviving records for some localities in 1897–1911. For a death in that later interval, check the locality’s separate entry in the Library’s guide [S232 @2026-12-19].
 
 ### Other state and town indexes
 

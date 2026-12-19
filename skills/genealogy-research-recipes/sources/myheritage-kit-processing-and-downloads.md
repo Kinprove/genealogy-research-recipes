@@ -84,7 +84,7 @@
 
 - **S42:** Roberta Estes, [MyHeritage Introduces a Low-Pass Whole Genome Autosomal DNA Test & Why It Matters](https://dna-explained.com/2025/10/14/myheritage-introduces-a-low-pass-whole-genome-autosomal-dna-test-why-it-matters/), published 2025-10-14. Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. The community post describes the announced CRAM in terms of reference-based compression and leaves its size open. S2 documents the available file and its approximate size, and S43 explains external references. Estes identifies Ancestry and 23andMe as closed to uploads and reports a projected FamilyTreeDNA transfer route. S44 through S46 establish the current matching and transfer rules. Estes describes plans to order a new kit and notes the storage exception. S1 and S4 support retesting after array processing, and S3 documents the stored-sample option.
 
-- **S43:** [HTSlib, Reference Sequences](https://www.htslib.org/doc/reference_seqs.html). Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. The format documentation distinguishes external and embedded references and explains matching an external sequence to the header checksum for decoding.
+- **S43:** [HTSlib, Reference Sequences](https://www.htslib.org/doc/reference_seqs.html). Reviewed 2026-12-11, web-page, access read. Read 2026-12-11. The format documentation distinguishes external and embedded references and explains matching an external sequence to the header checksum for decoding. The reference search order and REF_PATH sections read 2026-12-19 distinguish local paths from remote reference URLs.
 
 - **S44:** [Ancestry, Unexpected DNA Matches](https://redir.ancestry.help/hc/en-us/articles/53933301948051-Unexpected-DNA-Matches). Reviewed 2026-12-11, help-page, access read. Read 2026-12-11. Provider help requires both people to have taken AncestryDNA tests to appear as matches to each other on Ancestry.
 
@@ -108,7 +108,10 @@
 
 - **S54:** Debbie Kennett, [MyHeritage upgrades its consumer DNA test to whole-genome sequencing](https://cruwys.blogspot.com/2025/10/myheritage-upgrades-its-consumer-dna.html), published 2025-10-14. Reviewed 2026-12-12, web-page, access read. Read 2026-12-12. Kennett reproduces MyHeritage’s announcement that kits processed with WGS would include a CRAM download at no additional charge. S2 confirms current availability and the fee policy.
 
+- **S55:** Samtools, [samtools coverage, version 1.25](https://www.htslib.org/doc/samtools-coverage.html), released 2026-10-27. The CRAM synopsis, tabular output definitions and region and filter options were read 2026-12-19. The manual defines covered bases and mean depth for reference sequence intervals. It describes a coverage report and supplies no genotype or completeness guarantee for any service’s file.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- Samtools / Genome Research Limited, coverage manual (S55) — Reuse licence not verified. Local report fields paraphrased with attribution (adapted)

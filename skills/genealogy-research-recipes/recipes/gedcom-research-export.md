@@ -261,6 +261,15 @@ A supplied `QUAY 3` and a source title or research note saying "unverified" are 
 `3 PAGE Film: 1234500, Frame: 82, Line: 6`. Use the labels that identify the
 source's actual locator fields [S56], [S4], [S1].
 
+**Preserve long values when writing a conforming GEDCOM 5.5.1 file.** Check the field’s
+value limit separately from the 255-character limit for a physical line, which includes
+its terminator. Where the structure allows continuation lines, use `CONC` to join text
+without a line break and `CONT` for an intended line break [S4]. If the complete value
+cannot fit the field, keep it in the local research notes. Use a conforming field value if
+one preserves the meaning. Give the omitted detail a locator in the export and compare
+the reconstructed value and locator after a trial import. Kessler’s advice
+to retain the full text in a permissive export prioritizes recovery of the data [S56].
+
 **Keep a source event's role under the citation's `EVEN`.** In 5.5.1 read or write
 the listed role code or put a custom description in parentheses on `ROLE`. Keep up
 to 25 characters of description, or 27 including the parentheses, as the errata
@@ -442,6 +451,12 @@ Storied and check its attachment. List missing items in the export packet.
 - **Never mark anyone deceased from a birth-year cutoff or a missing death date** in order to export, share or publish them. Treat probably living people as living.
 - **State partial coverage,** for example "40 of 200 people parsed", and keep the unsupported fields for review. Work on the parsed part without waiting for the rest.
 - **Do not let a re-import restore an identification rejected earlier.** Keep the rejection, its reason and any justified revision, as the evidence/proof judgment worksheet does when a premise changes.
+
+**Identify the lineage-linked file before import.** When compatible software supplies both
+a FamilySearch GEDCOM X response and a converted `.ged`, preserve both as received.
+FamilySearch’s API uses GEDCOM X [S162]. Use the converted file for the lineage-linked
+import. Read its `HEAD.GEDC.VERS`, check it against the destination’s supported version,
+and compare its people, relationships and attached citations with the received source [S1] [S4].
 
 **Keep a supplied GEDCOM 5.3 file from GEDBAS in scope.** Evaluate its entries and
 citations as research leads when the 5.3 header is the only reason to suspect test
