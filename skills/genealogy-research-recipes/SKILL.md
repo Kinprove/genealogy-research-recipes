@@ -403,6 +403,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/ftm-research-workflows.md` — Use Family Tree Maker to keep Ancestry record images locally, compare a FamilySearch branch, list people by place, search and merge records, undo edits and share with relatives.
 - `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 - `recipes/rootsmagic-tree-reconciliation-workflow.md` — Reconcile selected facts and sources between RootsMagic, Ancestry TreeShare and FamilySearch.
+- `recipes/famgen-cross-portal-person-search.md` — Run the same deceased-person query through selected FamGEN portal buttons and compare the resulting collections and filters.
 - `recipes/rootsweb-broken-link-recovery.md` — Recover a vanished RootsWeb publication, society page or tree lead through archived URLs and successor hosts.
 - `recipes/agelong-tree-filtered-branch-save.md` — Build the desired branch in Древо Жизни and verify the filtered people and attached objects before saving a separate local data file.
 - `recipes/americanancestors-collection-routing.md` — Choose among American Ancestors databases, digitized manuscripts, and member access to NewspaperArchive.

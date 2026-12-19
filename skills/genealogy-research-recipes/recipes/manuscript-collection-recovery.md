@@ -257,6 +257,8 @@ A catalogue hit tells you that a collection exists and who holds it. It does not
 - related or digital links;
 - whether the holding is the original or a copy [S6], [S7], [S8], [S15], [S24].
 
+In Erik Brejl’s private-paper extracts for North Jutland, preserve the details supplied in a description marked *Ikke set*. For example, entry 2485 describes an 1873–1877 diary in one packet. The bare entries 2486 and N 1585 give only *Ses ikke*. Keep their numbers and the note, leave their contents unspecified, and check the archive’s finding aid for the corresponding description [S319] [S320].
+
 In the AMF Archive Database, check the entry for a thumbnail indicating a digitised copy [S224 @2026-12-12]. If none appears, log “no image shown” and leave scan status open. The AMF reports scans made and images uploaded as separate totals [S221 @2026-12-12], following the same distinction in CompGen’s launch report [S220 @2026-12-12].
 
 Read the finding aid’s creator, scope and acquisition fields before assigning a role to a name in the title. DACS rule 2.3.23 illustrates a title naming the subject, Isadora Duncan [S34]. UCLA collection 1839 illustrates two other roles: Miriam Matthews collected the Los Angeles newspapers, and Charles Matthews donated them in 2009 [S68]. The lecture attributed the gift to Miriam [S3]. Use the repository’s acquisition note for the donor.
@@ -314,6 +316,8 @@ Exclude a collection only when its dates or material types cannot hold the targe
 ## Trace the hit to the repository's own finding aid
 
 Use the union portal mainly to learn the repository's name. Then follow its contact link, or search for the repository's own site, and open its catalogue record or finding aid [S1], [S6], [S7], [S25]. There, read the arrangement, container list and folder or correspondent entries. Navigating finding aids is often not intuitive, so ask the archivist or reference librarian how the collection is arranged [S9].
+
+Keep both numbers when a Danish private-paper finding aid redirects to a different list. Brejl’s entry N 1569 points to Pr 2557. The destination lists a baptism certificate dated 15 April 1753 as item 1 and an apprenticeship contract dated 4 January 1775 as item 2 for Rasmus Nielsen. Use the destination heading, item and date to match the target in the archive’s catalogue [S319] [S320].
 
 For early Society of Universal Friends settlements in the Finger Lakes, follow the Cornell lead reported by Sankovitch according to the supplied interview excerpt [S301† @2026-12-12]. In Cornell University Library’s *Jemima Wilkinson Papers* (`357`), check Ruth Spencer’s journal, James Parker’s October 1788 letter about the settlement, and the Jerusalem meeting minutes and land purchase papers for named participants [S302 @2026-12-12]. For Parker’s 1808 travel diary, check the separate *Sidney Ayres Papers* (`1605`) [S303 @2026-12-12].
 
