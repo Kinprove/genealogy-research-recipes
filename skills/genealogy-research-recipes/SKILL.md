@@ -973,6 +973,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/king-philips-war-company-service-recovery.md` — Take a King Philip’s War roster hit to the underlying dated company evidence before identifying the soldier or relying on a later grant list.
 - `recipes/maryland-revolutionary-war-record-recovery.md` — Use Maryland’s period counties, wartime census, oath lists and state papers to distinguish Revolutionary residence, allegiance, military service and civilian aid.
 - `recipes/massachusetts-witchcraft-trial-evidence.md` — Trace a Salem-area witchcraft accusation through examinations, depositions and disposition, while distinguishing spectral claims, confessions and the evidence used in court.
+- `recipes/connecticut-colonial-witchcraft-case.md` — Find Connecticut’s surviving trial material, compare named and unnamed accounts, and trace the disposition beyond the verdict.
 - `recipes/mayflower-and-great-migration-genealogies.md` — Choose a passenger branch or an immigrant arrival series, then test the claimed line against the correct child lists.
 - `recipes/mecklenburg-declaration-source-recovery.md` — Use Draper manuscripts, printed versions and witness dates to trace a Mecklenburg Declaration signer claim and identify shared evidence.
 - `recipes/roanoke-1587-colonist-evidence.md` — Identify a 1587 Roanoke participant using the voyage roster and evaluate what John White’s return account establishes about the colonists’ destination.
