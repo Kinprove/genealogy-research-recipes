@@ -1162,6 +1162,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/historical-newspaper-section-search.md` — Choose historical newspaper sections for social ties, business activity, missing immigrants, and out-of-town deaths.
 - `recipes/newspapers-com-search-recovery.md` — Find notices on Newspapers.com that name searches miss, after checking which titles and issues are actually covered.
 - `recipes/zeitpunkt-nrw-newspaper-search-recovery.md` — Check edition and issue coverage in zeit.punktNRW, then distinguish a missed OCR hit from a newspaper image that is absent.
+- `recipes/trove-historical-newspaper-text-correction.md` — Distinguish a Trove OCR error from the spelling printed in an Australian historical newspaper and choose whether to correct the transcript or add a note.
 
 ### Books, periodicals and manuscripts
 
