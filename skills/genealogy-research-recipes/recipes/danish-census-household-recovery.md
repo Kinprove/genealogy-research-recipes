@@ -30,9 +30,13 @@ When the parents are unlocated or a child is missing from the expected household
 
 Use the schedule heading and the person's row to distinguish household position from occupation. In the 1925 schedule, copy the address from the household heading and read each person’s household position and occupation from the fields provided for that form. Carry blank occupation fields forward as blank. [S3] [S4]
 
-At a shared street address, keep any floor, dwelling or family number and the recorded household role with each person’s row. The Kras genealogy reports a third-floor tenant at Flensborggade 4, Copenhagen 1901, opslag 65. Use the schedule heading and row to verify the floor and tenancy before assigning the person to the household. [S13] [S16]
+At a shared street address, keep any floor, dwelling or family number and the recorded household role with each person’s row. The reproduced 1901 market-town form illustrates floor, family number and household-role fields [S16].
 
-When the form asks for a move into the municipality, keep its arrival year and previous residence separate from census date and birthplace. In the Kras note for Hørby 1911, opslag 100, a move from America in 1910 is a separate lead from birth in Snæbum. Verify both fields in the schedule. [S13] [S17]
+The Kras genealogy reports a third-floor tenant at Flensborggade 4, Copenhagen 1901, opslag 65 [S13]. Check the local schedule heading and row for the reported floor and tenancy before assigning the person to the household.
+
+When the schedule asks about a move into the municipality, keep arrival year and previous residence separate from census date and birthplace. The reproduced 1911 town form illustrates the separate movement and birthplace fields [S17].
+
+The Kras note for Hørby 1911, opslag 100, reports a move from America in 1910 and birth in Snæbum [S13]. Verify the headings and both entries in the local schedule.
 
 In the Danish main schedules from 1834 through 1860 and again in 1880, household position and occupation share a column. [S11] Use row order as a clue when the household’s first row gives an occupation and other rows give relationships. [S10] [S11] Copy each entry as written. If a first-row *gaardmand* (farmer) suggests a household head, record that role as inferred. [S11] [S12] Leave the occupation blank when the entry gives only a relationship. [S11]
 
@@ -44,7 +48,7 @@ In the 1880 main schedule’s *Ægteskabelig Stilling* column, read *gift* (G) a
 
 If two households in the same year might contain the same person, keep both locators and compare the names, ages, roles and household members. Carry a surname variant from a later census into the parish search alongside the name from the earlier record. If identified returns differ on birthplace, preserve each reading and compare the proposed parish against a matched birth or baptism entry. [S13] [S15]
 
-Keep each stated age on its census-date row. Subtract the stated age from the census year for an approximate birth search year. Compare these estimates across returns and keep plausible parish entries separate until names, household details or another record distinguish them. For a foster child or a possible child of another adult in the household, carry the recorded age, role and birthplace into the parish search. Confirm the match before attributing parentage, and retain the reported ages after resolving it. [S13] [S15]
+Keep each stated age on its census-date row. Check the form’s definition of age and its reference date, then search the full birth interval those instructions imply. For example, an age of 30 in completed years on 1 February 1880 allows a birth from 2 February 1849 through 1 February 1850. Compare the intervals across returns and keep plausible parish entries separate until names, household details or another record distinguish them. For a foster child or a possible child of another adult in the household, carry the recorded age, role and birthplace into the parish search. Confirm the match before attributing parentage, and retain the reported ages after resolving it. [S13] [S15]
 
 Keep marital status and any spouse’s age with the dated row. Verify each spouse’s match to the parish record before using its dates. Resolve marriage dates and order from a marriage entry or equivalent evidence. Limit a roster without children to that household on that date. Attribute wording such as *uden Børn* to the schedule or compiler wherever it appears. Follow a missing child’s baptism or confirmation lead as a separate parish search and record each child’s result under its own citation. [S13] [S15]
 
