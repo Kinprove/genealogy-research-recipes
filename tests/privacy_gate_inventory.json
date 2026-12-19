@@ -18740,6 +18740,18 @@
  {
   "recipe": "sao-paulo-immigration-and-foreigner-registration.md",
   "kind": "third-party-tool",
+  "action": "search the Museu da Imigração’s *Listas de Bordo*",
+  "checkpoint": "The Museu da Imigração receives the ship name and any year-range or calendar-date filters entered in its passenger-list search."
+ },
+ {
+  "recipe": "sao-paulo-immigration-and-foreigner-registration.md",
+  "kind": "third-party-tool",
+  "action": "For a Santos landing, use the São Paulo state archive’s *Listas de Desembarque do Porto de Santos*",
+  "checkpoint": "The Arquivo Público do Estado de São Paulo receives the ship name and any year-range or calendar-date filters entered in its disembarkation-list search."
+ },
+ {
+  "recipe": "sao-paulo-immigration-and-foreigner-registration.md",
+  "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Registros de matrículas*",
   "checkpoint": "The Museu da Imigração receives the traveller’s surname and any additional name or voyage filters used to find a lodging entry."
  },

@@ -34,9 +34,13 @@ In MyHeritage’s worked example, the same collection links an immigration card 
 
 ## Search Santos passenger lists and Hospedaria registers
 
-For a ship or voyage clue, search the Museu da Imigração’s *Listas de Bordo* by *Navio*, year range or calendar date. Keep the traveller’s name local and browse the matching list for it [S10 @2026-12-19] [S12 @2026-12-19].
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Museu da Imigração receives the ship name and any year-range or calendar-date filters entered in its passenger-list search. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep the traveller’s name local.
+
+For a ship or voyage clue, search the Museu da Imigração’s *Listas de Bordo* by *Navio*, year range or calendar date. Browse the matching list for the traveller’s name [S10 @2026-12-19] [S12 @2026-12-19].
 
 The museum’s collection description covers embarkations chiefly from European ports for Santos in 1888–1965 [S11 @2026-12-19]. Its research guide gives 1888–1973 for the digitized ship lists [S12 @2026-12-19]. Check coverage in the finding aid you use. Record the person’s listed embarkation and intended landing where stated. Enter a Santos landing when the list or a linked record documents that person disembarking there.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Arquivo Público do Estado de São Paulo receives the ship name and any year-range or calendar-date filters entered in its disembarkation-list search. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep the traveller’s name local.
 
 For a Santos landing, use the São Paulo state archive’s *Listas de Desembarque do Porto de Santos*. The archive describes holdings from 1888 through 1978 [S13 @2026-12-19] and lists the digitized run as 1888–1973 [S15 @2026-12-19]. Search by ship and approximate arrival date. Read the passenger entry on the matching list [S14 @2026-12-19]. If the ship or date is missing, use the Hospedaria register for a voyage lead.
 
@@ -52,7 +56,7 @@ Search the Museu da Imigração’s *Registros de matrículas* by surname. Copy 
 
 Search the Museu da Imigração’s *Cartas de Chamada* for a proposed move to join family. Under *Assunto*, try *União de família*, or use *Palavra-chave* and the period filters. Open the document from a matching entry when available [S17 @2026-12-19].
 
-Record the guarantee of aid as the writer’s declaration and joining the family as the stated intention [S11]. Verify any aid actually given or reunion that took place with separate evidence for each event.
+Keep a keyword, subject or title match as a lead unless the letter or its entry description explicitly states the declaration. Record a guarantee of aid and an intention to join family separately, and cite the source that states each one. The museum’s collection description explains what these letters were used for [S11]. Verify any aid actually given or reunion that took place with separate evidence for each event.
 
 ## Trace requests to reimburse passage expenses
 
