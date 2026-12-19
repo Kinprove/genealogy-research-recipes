@@ -18562,5 +18562,65 @@
   "kind": "publish",
   "action": "Save the note with **Save**",
   "checkpoint": "The printed and alternate names and any cited evidence go to Trove"
+ },
+ {
+  "recipe": "dreyfus-affair-press-and-literary-accounts.md",
+  "kind": "third-party-tool",
+  "action": "Search American newspapers in Chronicling America",
+  "checkpoint": "Chronicling America receives the public search term `Dreyfus` or `Alfred Dreyfus` and the event date filters."
+ },
+ {
+  "recipe": "swedish-house-loan-insurance-and-valuation-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the National Archival Database (NAD)",
+  "checkpoint": "Send only public series and archive creator names, historical county or district names, and assessment years to Sweden’s National Archival Database (NAD)."
+ },
+ {
+  "recipe": "swedish-house-loan-insurance-and-valuation-records.md",
+  "kind": "contact",
+  "action": "If the collection needs activation for your account, email",
+  "checkpoint": "Your sender email address and the requested collection name go to Centrum för Näringslivshistoria"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the JewishGen Yizkor Book Master Name Index for the historical subject",
+  "checkpoint": "A Master Name Index query sends the entered name and any place terms to JewishGen"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the JewishGen Yizkor Book Necrology Database for a possible Holocaust victim",
+  "checkpoint": "A necrology query sends the entered name and any town terms to JewishGen"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "export",
+  "action": "Send the packet to the requested recipient",
+  "checkpoint": "Before sending a copy outside the research workspace"
+ },
+ {
+  "recipe": "swedish-house-loan-insurance-and-valuation-records.md",
+  "kind": "third-party-tool",
+  "action": "For a historical Swedish property, search Brandförsäkringsverket",
+  "checkpoint": "you submit goes to the Brandförsäkringsverket digital reading room"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Start with the town in JewishGen’s Yizkor Book Project translation browser",
+  "checkpoint": "Use public town names and book titles only for JewishGen’s translation browser"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the joint New York Public Library and Yiddish Book Center collection",
+  "checkpoint": "Use public town names and book titles only for JewishGen’s translation browser"
+ },
+ {
+  "recipe": "town-yizkor-book-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For a cross-book topic search, use a Google URL-prefix query",
+  "checkpoint": "Google receives the topic and URL prefix"
  }
 ]
