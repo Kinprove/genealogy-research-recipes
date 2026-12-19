@@ -106,7 +106,7 @@ For confiscation, extract the fraction and asset categories from the operative r
 
 When the text breaks off after a request for confirmation, record the reported local ruling and request separately and search for the response by person, date and named authority. In the 1639 Børglum case the edition marks a missing leaf following the request to confirm the birketing ruling of 5 July on Maren Christensdatter [S24]. The 14 August entry (299) separately cites a 31 July ruling on her denial [S24]. Keep that reference separate from the request for confirmation.
 
-For a death in custody, distinguish reported observations, suspected cause and the inquest’s finding. In the 14 August 1639 Rosborg inquiry, the 30 July Fjends deposition describes a wrapped bundle without identifying its contents, while the review records a suspicion of poisoning and the *sandemænd*’s finding of self-caused death [S24]. Keep the witness’s observation and the finding separately attributed.
+For a death in custody, distinguish reported observations, suspected cause and the inquest’s finding. The published extract of the 14 August 1639 Rosborg review mentions a wrapped bundle when it recounts the 30 July Fjends deposition. Its contents and the deposition’s full wording remain open until the original is checked. The extract separately reports a suspicion of poisoning and the *sandemænd*’s finding of self-caused death [S24].
 
 Return the role of each named person, the dates of the statements and decisions, and the last documented outcome with the court and record locator.
 
