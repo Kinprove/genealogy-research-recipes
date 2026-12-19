@@ -249,6 +249,10 @@ Keep funeral photography in consideration for a dated twentieth-century print. G
 
 **Privacy gate:** <!-- privacy-gate: publish --> The scan and its descriptive clues go to Dead Fred for public posting. The archive also requests the submitter's name and email [S105 @2026-11-21]. Check permission to publish, remove details about anyone who may be living and answer the privacy gate in `SKILL.md` before sending. Read the license in the submission terms [S104 @2026-11-21]. For an eligible unidentified photo, submit a JPEG copy via **Post Photos** with a supported date or place and an identification question [S100 @2026-11-21] [S101 @2026-11-21] [S102 @2026-11-21]. Use the first-submission password to manage the posting [S103 @2026-11-21].
 
+**Photographs of earlier paintings.** Read the object catalogue and its inscriptions before assigning names or relationships to figures. In the Herlufmagle epitaph painting, the frame dates the addition of two Pontoppidan children to 1681, and the catalogue credits the photograph of the painting to Hude in 1904 [S332], [S333]. Give the addition and the photograph separate dates. Match the family’s marriages and the figures’ positions to independent records before assigning identities beyond the inscription.
+
+**Portraits named in probate.** Record the described object, intended recipient and intermediaries as distinct fields. Brejl’s Musse herred abstract 162 reports that a portrait of Magnus Knudsen Haasum was intended for Mogens Haasum Klein to keep it in the family. It names Frederik Toft and Zeuthen in the planned handover [S334]. Keep the handover marked as planned until a receipt, distribution record or other dated source identifies the portrait and records its delivery to Klein. Compare the object with the photograph before joining their custody histories.
+
 ## Bound the date from the photographer's imprint
 
 1. Transcribe a photographer's imprint literally, including a partial name or address, any telephone number and the proprietor, with uncertain letters marked. Record whether the mount was trimmed for an album, separately from captions [S13], [S15], [S17].
