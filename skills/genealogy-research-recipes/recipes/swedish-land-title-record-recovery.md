@@ -26,7 +26,13 @@ For a title-book search starting from the site alone, navigate to it on Lantmät
 
 For an obsolete mid-twentieth-century designation, find a local sheet of *Ekonomiska kartan* (1935–1978) in *Historiska kartor*. Use the county sheet index if you need the sheet number. Check the sheet date and compare the full parcel label, including its number. [S21 @2026-12-19] [S22 @2026-12-19]
 
-For a village holding number from a *husförhörslängd*, look for the local *laga skifte* survey in *Historiska kartor*. Choose *Sök detaljerade kartor*, select the county and municipality with locality or the parish, then choose *Laga skifte* under *Åtgärd*. Match the numbered holding against the map and its description. Check whether the map depicts the building before using it as a locator in the title books. [S22 @2026-12-19] [S23 @2026-12-19]
+For a village holding number from a *husförhörslängd*, use the survey year to choose a route. For a survey through 1875, look for the local *laga skifte* in *Historiska kartor*. Choose *Sök detaljerade kartor*, select the county and municipality with locality or the parish, then choose *Laga skifte* under *Åtgärd*. Match the numbered holding against the map and its description. Check whether the map depicts the building before using it as a locator in the title books. [S22 @2026-12-20] [S23 @2026-12-20] [S37 @2026-12-20]
+
+Lantmäteriet’s service guide gives 1875 as the upper display limit for files from *Lantmäterimyndigheternas arkiv*. Check the years present for each locality. The *Ekonomiska kartan* sheets belong to *Rikets allmänna kartverks arkiv* and follow that map series’ own dates. [S37 @2026-12-20] [S38 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: request --> A cadastral-file request sends the historical locality and survey locators, plus any required reply details, to Lantmäteriet’s customer centre. If the file may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
+
+For a survey after 1875, or an earlier survey file you cannot locate in the portal, request the cadastral file through Lantmäteriet’s customer centre. Use the historical parcel designation, locality, survey year and any act reference to identify it. Compare the map with the accompanying description when the file is available. [S37 @2026-12-20] [S23 @2026-12-20]
 
 A village survey may omit the farm. Riksarkivet’s Ollarsgården example reports that the 1843 *laga skifte* did not include it. The 1857–1865 Karbenning household examination book supplies Olsbenning No. 1. The 1950 tax roll points to Olsbenning 1:6 before its incorporation into 5:1. Keep the 1:6 match as a lead to test against the parcel records. [S20]
 
@@ -62,9 +68,13 @@ For a rural parcel around 1875–1933, use the *lagfartsböcker* database and fo
 
 For *fastighetsböcker* kept from 1933, check the jurisdiction and date coverage at a Riksarkivet reading room. The archive guide places these books in the *inskrivningsmyndighet* archives. If an obsolete parcel is missing from the active book, look for *avställda blad*. Check for a page reference on an active leaf or in a separate card register. Some withdrawn leaves are arranged by parish and parcel designation. [S19 @2026-12-19]
 
+If the court listing lacks the older *lagfartsbok*, check the *inskrivningsdomare* holdings for the dated *domsaga*. Riksarkivet’s guide identifies that creator. Check the period in both creators’ listings. [S19]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> An ArkivDigital archive search sends the creator, county and district entered to ArkivDigital. Follow the [privacy gate](../SKILL.md#privacy-gate) and use only public historical archive details.
 
-If the court listing lacks the older *lagfartsbok*, check the *inskrivningsdomare* holdings for the dated *domsaga*. Riksarkivet’s guide identifies that creator. In Eva Johansson’s ArkivDigital instructions, use *Arkivsökning* with *Inskrivningsdomare* as the archive type, then select the county and district. Check the period in both creators’ listings. [S19] [S29]
+To check ArkivDigital’s archive catalogue, use its documented *Arkivsökning* and look for the creator’s historical name, with the *Län* filter where available. ArkivDigital’s public guide describes the *Arkivtyp* and *Län* filters. [S39 @2026-12-20]
+
+Eva Johansson’s 2018 walkthrough used *Inskrivningsdomare* as the archive type and narrowed by county and court district. Confirm that the current viewer offers those controls before applying that example. [S29]
 
 A miss in the land-title book index leaves the earlier court search open. The orders for *lagfartsböcker* and *inteckningsböcker* date to 1875 and took effect on 1 January 1876. For an earlier transfer, browse the court's *lagfartsprotokoll*, *inteckningsprotokoll* or *småprotokoll*, and check the *dombok* when the separate series is absent [S1], [S2], [S3].
 

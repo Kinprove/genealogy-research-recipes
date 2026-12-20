@@ -17402,7 +17402,7 @@
  {
   "recipe": "swedish-land-title-record-recovery.md",
   "kind": "third-party-tool",
-  "action": "look for the local *laga skifte* survey",
+  "action": "look for the local *laga skifte* in *Historiska kartor*",
   "checkpoint": "A Historiska kartor search sends the historical locality"
  },
  {
@@ -17414,8 +17414,14 @@
  {
   "recipe": "swedish-land-title-record-recovery.md",
   "kind": "third-party-tool",
-  "action": "use *Arkivsökning* with *Inskrivningsdomare*",
+  "action": "To check ArkivDigital’s archive catalogue",
   "checkpoint": "An ArkivDigital archive search sends the creator, county and district"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request the cadastral file through Lantmäteriet’s customer centre",
+  "checkpoint": "A cadastral-file request sends the historical locality and survey locators"
  },
  {
   "recipe": "swedish-land-title-record-recovery.md",
