@@ -233,6 +233,30 @@ Corrections to the lectures rest on outside authorities.
 
 - **S118:** FamilySearch, [Germany, Bremen, Passenger Departure Lists, 1904–1915](https://www.familysearch.org/en/search/collection/1787826), collection 1787826. Opening collection description and explanation of the index cards read 2026-12-20. The FamilySearch description specifies actual index coverage of 1907–1908 and 1913–1914. Its broad display title does not expand that coverage. The cards are based on lists and are not the original manifests. No name search was submitted.
 
+## Sources S119–S129
+
+- **S119:** Joe Beine, GermanRoots, [The Württemberg Emigration Index](https://www.germanroots.com/wuerttemberg.html). Eight-volume print index scope, sample and district list read 2026-12-20. The guide identifies 1986–2002 as the publication dates, gives 1808–1890 as the index span for people with permission, and lists *Oberämter* by volume. The sample labels its date as an application date. Individual original files were outside the check.
+
+- **S120:** Niedersächsisches Landesarchiv, Wolfenbüttel, [Arcinsys list for the Fritz Gruhne papers](https://www.arcinsys.niedersachsen.de/arcinsys/list.action?nodeid=g240949&page=1). Catalogue entries NLA WO, 273 N, nos. 31 and 36 read 2026-12-20. The first entry states the 1846–1871 range and excludes the city of Braunschweig and Landkreis Holzminden. The second identifies Gruhne’s corresponding book by its page proofs.
+
+- **S121:** Sächsische Landesbibliothek – Staats- und Universitätsbibliothek Dresden, [Die Auswanderung aus dem Herzogtum Nassau (1806–1866)](https://katalog.slub-dresden.de/id/0-1077097840). Bibliographic detail for catalogue record 0-1077097840 read 2026-12-20. Identifies Wolf-Heino Struck as the author and describes the 1966 book as a historical study. Its completeness as a personal-name resource was outside this check.
+
+- **S122:** Stadt Steinfurt, [Auswanderungen im 19. Jahrhundert](https://www.steinfurt.de/city_info/display/dokument/show.cfm?id=13761&region_id=125#page=2). Introduction on PDF p. 2 read 2026-12-20. Describes Friedrich Müller’s printed work on the Regierungsbezirk Münster and Martin Holz’s role in bringing the second volume to publication.
+
+- **S123:** Deutsche Nationalbibliothek, [Westfälische Auswanderer aus dem Regierungsbezirk Minden, Part I](https://d-nb.info/890392625/04#page=1). Digitized contents heading and list of indexes read 2026-12-20. It identifies Friedrich Müller, Minden and the 1816–1900 authorized-emigration span. It points to separate person, origin and destination indexes.
+
+- **S124:** Henry Z. Jones Jr., [Westerwald to America](https://www.hankjones.com/westerwald). Co-author’s book description read 2026-12-20. It identifies Annette K. Burgert as co-author and describes work on selected eighteenth-century immigrants and families across several American destinations. An individual book entry was outside this check.
+
+- **S125:** Joe Beine, GermanRoots, [German Immigrants: Lists of Passengers Bound from Bremen to New York](https://www.germanroots.com/bremen.html). Volume list and stated selection read 2026-12-20. It lists all four year spans and explains that the books selected passengers whose place of origin was stated.
+
+- **S126:** Genealogical Publishing Company, [German Immigrants: Lists of Passengers Bound from Bremen to New York, 1847–1854](https://genealogical.com/store/german-immigrants-lists-of-passengers-bound-from-bremen-to-new-york-1847-1854-with-places-of-origin/). Publisher’s description of vol. 1 read 2026-12-20. Confirms the specific-place-of-origin selection and derivation from New York arrivals. The original departure-list survival history is covered by the archive description at S117.
+
+- **S127:** New York State Archives, [Local Government Records Useful in Family History Research](https://www.archives.nysed.gov/sites/archives/files/mr_pub31.pdf#page=8). School Census Records section, PDF p. 8, read 2026-12-20. The state’s historical example documents children’s addresses and parent or guardian names in a school census. These fields can place a household in the destination community. It does not describe German birthplace coverage.
+
+- **S128:** St. Louis County Library Special Collections Department, [United Church of Christ records](https://www.slcl.org/sites/default/files/2024-07/pastports-07-2013.pdf#page=6), *PastPorts* 6(7), July 2013. German Protestant records section, printed pp. 6 and 8, read 2026-12-20. Notes that marriage entries can identify birthplaces and residences separately and that a birthplace can name an immigrant’s village. The fields vary by register and period.
+
+- **S129:** Landschaftsverband Westfalen-Lippe, [Die politische Gliederung Westfalens](https://www.lwl.org/steinmobil/pdf/baustein1/m110_provinz-westfalen.pdf#page=1), M 1.10. Section on the Prussian province and its three district seats read 2026-12-20. Identifies Münster, Arnsberg and Minden as distinct divisions of the nineteenth-century province.
+
 ## Credits
 
 - BYU Family History Library / Larry Jensen, Understanding German Records and Jurisdictions, lecture 2022-10-20 — All rights reserved; short attributed quotation (quoted)
@@ -256,3 +280,4 @@ Corrections to the lectures rest on outside authorities.
 - Kinprove original guidance for interpreting Württemberg emigration dates and locating the permission files, drawing on Garber’s presentation excerpt and the references in S97–S101 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original guidance for following the Oberalben card-scan lead, drawing on Junkers’s post and the VLS notices in S102–S105 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original guidance for archive inquiries, reading emigration files and declarations, narrowing Meyers results and tracing Bremen departure lists, drawing on the sources reopened or introduced for those steps — FSL-1.1-MIT (kinprove-original)
+- Kinprove original guidance for the scoped index list and the school-census and marriage-record fallback, drawing on the bibliography and public guides S119–S129 — FSL-1.1-MIT (kinprove-original)

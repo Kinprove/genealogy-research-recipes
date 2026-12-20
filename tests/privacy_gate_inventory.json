@@ -13430,6 +13430,12 @@
  {
   "recipe": "german-emigrant-origin-sources.md",
   "kind": "third-party-tool",
+  "action": "search Ancestry’s Hamburg departure collection by passenger name",
+  "checkpoint": "A Hamburg passenger search sends the deceased traveler’s name and any entered voyage details to Ancestry."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
   "action": "search by passenger name in MyHeritage’s *Emigrants from Hamburg",
   "checkpoint": "before sending passenger names to MyHeritage"
  },

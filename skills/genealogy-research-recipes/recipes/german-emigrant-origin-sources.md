@@ -199,30 +199,44 @@ hit to its cited source and count a Stader entry found in both formats once.
 
 For every published state or district index, write down its stated geography, date range, arrangement and whether it covers permitted emigrants only, before you search it. Indexes the presenter describes [S1]:
 
-- **Württemberg** emigration index by Trudy Schenk and Ruth Froelke: eight volumes (1986–2002). Fields are emigrant, birth date, birthplace and emigration date, plus Oberamt, destination and film number. Do not assume it covers every Oberamt: check the published volume-by-volume list for yours. It lists only people who had permission to emigrate, 1808–1890. A person who left without permission can be missing from it legitimately.
-- **Former Duchy of Braunschweig** (Gruhne, *Auswandererlisten*, 1846–1871): excludes the city of Braunschweig and Landkreis Holzminden. A "born in Braunschweig" person can therefore be missing from it legitimately. Note too that "Braunschweig" was both a city and a duchy.
-- **Duchy of Nassau**, 1806–1866 (Struck, *Die Auswanderung aus dem Herzogtum Nassau 1806–1866*).
-- **Westphalia**: the Prussian province had three government districts (Münster, Minden, Arnsberg). The work the presenter shows indexes one of them. Published Müller/Holz emigrant lists exist for both Münster and Minden. Record which district's list you searched. A miss covers only that district.
-- **Westerwald**: a landscape area that cuts across several territories and provinces. The book the presenter shows covers people who emigrated from it to America in the 1700s.
-- **Bremen–New York passenger lists** (Zimmerman & Wolfert, *German Immigrants: Lists of Passengers Bound from Bremen to New York*): four volumes (1847–54, 1855–62, 1863–67, 1868–71). They include only passengers whose specific place of origin was given. Entries give the home place with a territory abbreviation, for example "Khe" for Kurhessen. A passenger without a stated origin is not in them.
+- **Württemberg.** Trudy Schenk and Ruth Froelke’s eight-volume emigration index (1986–2002) covers people with permission to emigrate, 1808–1890. Check the published volume list for the *Oberamt* [S119]. Copy the birth date and birthplace, destination and film number when given. Keep the application date separate from actual departure [S98], [S119].
+- **Former Duchy of Braunschweig.** Fritz Gruhne’s *Auswandererlisten*, 1846–1871, excludes the city of Braunschweig and Landkreis Holzminden. A birthplace of Braunschweig leaves city and duchy possibilities open [S1], [S120].
+- **Duchy of Nassau.** Use Wolf-Heino Struck’s *Die Auswanderung aus dem Herzogtum Nassau (1806–1866)* as a study of the place and period. Check whether it names the emigrant before counting it as a personal-name search [S121].
+- **Westphalia.** The Prussian province had separate Regierungsbezirke for Münster, Minden and Arnsberg [S129]. Friedrich Müller’s Münster series, continued by Martin Holz, and Müller’s separate Minden series cover different districts [S122], [S123]. Record exactly which district’s list you searched.
+- **Westerwald.** Use Burgert and Jones’s *Westerwald to America* for selected eighteenth-century emigrants and families whose origin was in the region [S124]. Check the particular historical territory before looking for the underlying records [S1].
+- **Bremen–New York passenger lists.** The Zimmerman and Wolfert *German Immigrants* series covers 1847–1854, 1855–1862, 1863–1867 and 1868–1871 in separate volumes. It includes passengers for whom a specific place of origin was given [S125], [S126]. Check place and territory abbreviations such as *Khe* for Kurhessen before following an origin lead [S1].
 
 **Bremen departure lists.** Most early lists were lost. Lists from 1920–1939 survive with
-gaps. Almost all of 1924 is missing. Die MAUS indexed the Chamber of Commerce lists.
-For earlier departures or a missing sailing, check the [departure-list routes](#find-a-bremen-departure-list-or-extract)
-and the [U.S. arrival manifest](usa-immigration-search-recovery.md#5-recover-an-arrival-through-the-departure-list).
-[S12], [S117]
+gaps. Almost all of 1924 is missing [S117].
 
-**Hamburg departure lists.** The Staatsarchiv Hamburg has lists for 1850–1934, with name,
-reported origin or residence and destination [S13], [S14]. Search through the Staatsarchiv,
-BallinStadt or Ancestry [S13]. CompGen describes free Ancestry access at the two venues
-in 2019. Check the venue’s terms before relying on it [S14]. Read *Wohnort* as residence
-and verify birth separately. Limit a Hamburg miss to the years the chosen source covers.
+Die MAUS provides an online index to the Bremen Chamber of Commerce passenger lists
+[S12 @2026-12-20], [S117 @2026-12-20].
+
+For earlier departures or a missing Bremen sailing, check the [departure-list routes](#find-a-bremen-departure-list-or-extract)
+and the surviving arrival records for the documented port of disembarkation. For a known
+U.S. arrival, check that port’s series and date coverage [S75] and follow the
+[U.S. arrival workflow](usa-immigration-search-recovery.md#5-recover-an-arrival-through-the-departure-list).
+
+**Hamburg departure lists.** The Staatsarchiv Hamburg holds departure lists for 1850–1934
+[S13 @2026-12-20].
+
+Read the listed name, origin or residence, and destination as separate fields [S13], [S14].
+Treat *Wohnort* as residence and check birthplace separately. Limit a Hamburg miss to
+what the chosen source covers. CompGen reported free on-site Ancestry access in 2019 [S14].
+Check the venue’s terms before relying on that report.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Hamburg passenger search sends the deceased traveler’s name and any entered voyage details to Ancestry. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep details about anyone who may be living in local notes.
+
+The Hamburg project guide lists search access through the Staatsarchiv, the BallinStadt
+museum and Ancestry [S13 @2026-12-20]. For a deceased traveler, search Ancestry’s Hamburg
+departure collection by passenger name after the privacy gate.
 
 **Ortsfamilienbücher (village family books).** Use the [online catalogue](https://www.online-ofb.de/)
-and its link to printed family books to look for a compilation [S15]. A hit gives a candidate
-village. Limit a miss to the registers and years the book covers. Follow [German register
-recovery § 7](german-register-image-recovery.md#7-classify-the-register-version-behind-every-image)
-to read its scope note.
+and its link to printed family books to look for a compilation [S15 @2026-12-20].
+
+A village family book hit gives a candidate village. Limit a miss to the registers and years
+the book covers. Follow [German register recovery § 7](german-register-image-recovery.md#7-classify-the-register-version-behind-every-image)
+to read its scope note [S15].
 
 For each state-archive database, record its geographical coverage and the source cited by the entry.
 
@@ -357,16 +371,22 @@ dates in the collection title combine coverage from both ports [S32 @2026-11-22]
 ### Find a Bremen departure list or extract
 
 For a Bremen departure in March or April 1907, or in January, April, October or November 1908,
-check StAB 4.57/5 at the Staatsarchiv Bremen. The fonds has gaps even within those months.
-Match the vessel and departure date to a listed item before expecting a passenger entry.
-For scattered lists from before the First World War in other fonds, use Peter Marschalck’s
-inventory (VStAB 53), under *Namenslisten* or *Passagierlisten*. [S117]
+check StAB 4.57/5 at the Staatsarchiv Bremen [S117 @2026-12-20].
+
+The fonds has gaps even within those months. Match the vessel and departure date to a listed
+item before expecting a passenger entry. For scattered lists from before the First World War
+in other fonds, use Peter Marschalck’s inventory (VStAB 53), under *Namenslisten* or
+*Passagierlisten* [S117].
 
 For Bremen sailings in 1907–1908 or 1913–1914, also check the Deutsches Ausland-Institut
-extracts in Bundesarchiv R 57 or their microfilm in StAB 16,7/4. FamilySearch collection
-1787826 describes list-derived index cards for those same years under a broader 1904–1915
-title. Match the ship and departure date and label the evidence according to what you
-opened. A card or extract can preserve information from a missing list. [S117], [S118]
+extracts in Bundesarchiv R 57 or their microfilm in StAB 16,7/4 at the Staatsarchiv Bremen
+[S117 @2026-12-20].
+
+FamilySearch collection 1787826 describes list-derived index cards for 1907–1908 and 1913–1914
+under a broader 1904–1915 title [S118 @2026-12-20].
+
+Match the ship and departure date, then label the evidence according to what you opened.
+A card or extract can preserve information from a missing list [S117], [S118].
 
 When a U.S. arrival manifest names Bremen as the departure port, start with the vessel in
 MAUS **Shipnames**. Compare the listed passage’s departure date and arrival port with the
@@ -473,6 +493,15 @@ province as written, and enter any former foreign residence separately. The Tamp
 series description distinguishes both fields on Form 2202 [S109]. Before 27 September 1906,
 forms varied by court and might give the country of origin without a town. If the declaration
 gives only the country, leave the town open [S110].
+
+When a declaration gives only a country, use the family’s dated U.S. residence to find the
+records of its local community. If the family included school-age children there, check the historical
+school census where it survives. Read the child’s address and any parent or guardian names to place
+the household, as in the New York State Archives guide [S127]. Use the address and date to
+narrow the [candidate congregations](immigrant-congregation-origin-records.md#2-build-a-candidate-congregation-table-not-a-nearest-church-guess).
+Read the emigrant’s marriage entry for each party’s birthplace and residence. A German
+Protestant register may name the birth village [S128]. Carry that village to the original
+birth or baptism register in § 7.
 
 If a church or naturalization entry garbles the emigrant’s surname or hometown, compare
 corresponding entries for siblings, cousins or documented associates for a clearer
