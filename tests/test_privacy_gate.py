@@ -369,6 +369,12 @@ class InventoryTests(unittest.TestCase):
         sidecar_build = text[text.index(sidecar):].split("\n\n", 1)[0]
         self.assertIn("using only explicitly approved fields", sidecar_build)
         self.assertIn("Omit a sidecar if you cannot rebuild or verify it", sidecar_build)
+        transparency = text.split("**Check color and opacity separately.**", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("Inspect the mask from the exact saved delivery file separately", transparency)
+        self.assertIn("including opacity derived from `tRNS`", transparency)
+        self.assertIn("Remove any identifying shapes outside the approved scope from the mask", transparency)
+        self.assertIn("either the stored colors or the opacity mask while preserving transparency, use the opaque fallback", text)
+        self.assertIn("opaque cover pixels over the entire affected region", text)
 
     def test_photo_sidecars_have_one_verified_pair_in_loose_and_zipped_delivery(self):
         text = (RECIPES / "family-photograph-attribution-and-dating.md").read_text(
