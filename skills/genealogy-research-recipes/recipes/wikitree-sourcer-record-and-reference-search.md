@@ -32,7 +32,9 @@ From a single approved historical Ancestry record in a supported collection, cho
 
 ## Audit an existing FamilySearch citation batch
 
-Work from an existing, authorized **Build All Citations** result. Keep its clipboard output in local notes for review. Obtain FamilySearch’s written permission before any new software-based bulk download, scraping or harvesting. [S3] [S6]
+Work from an existing, authorized **Build All Citations** result. Keep its clipboard output in local notes for review. [S3]
+
+FamilySearch’s Terms of Use require prior written permission before using software to bulk download, scrape or harvest material from the site. [S6 @2026-12-20]
 
 In Sourcer’s **Build All Citations** options, check the FamilySearch settings that applied to the batch. Look for the separate **Exclude sources that reference a FamilySearch image page** setting where available. Compare the output with the authorized source list you already have. Record excluded entries and retrieval failures separately when results report them, and keep an unexplained omission open. [S3 @2026-12-20] [S4 @2026-12-20] [S5 @2026-12-20]
 
