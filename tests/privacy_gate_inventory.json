@@ -7050,6 +7050,24 @@
   "checkpoint": "The archive and volume locator go to ArkivDigital"
  },
  {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "For a historical home locality, choose the separate",
+  "checkpoint": "Searching by home locality or period property designation sends those details, and any identifying terms you enter, to ArkivDigital"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Compare confirmed deceased residents in the separate",
+  "checkpoint": "Searching by home locality or period property designation sends those details, and any identifying terms you enter, to ArkivDigital"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "for a historical Swedish locality and use an aircraft symbol",
+  "checkpoint": "The selected map area goes to ArkivDigital"
+ },
+ {
   "recipe": "austro-hungarian-wounded-list-recovery.md",
   "kind": "publish",
   "action": "Save the verified DES transcription",
