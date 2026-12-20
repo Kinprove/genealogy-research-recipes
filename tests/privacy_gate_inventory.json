@@ -18790,5 +18790,23 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "ancestry-gallery-albums.md",
+  "kind": "publish",
+  "action": "After clearing the metadata, select **Done**",
+  "checkpoint": "Ancestry describes album visibility as following the tree’s privacy settings."
+ },
+ {
+  "recipe": "ancestry-gallery-albums.md",
+  "kind": "link",
+  "action": "Select the approved items already in the tree’s Gallery and choose **Add media**",
+  "checkpoint": "Adding existing items associates those items with the album"
+ },
+ {
+  "recipe": "ancestry-gallery-albums.md",
+  "kind": "publish",
+  "action": "prepare the cleared photos you want to ask them about",
+  "checkpoint": "Showing a photo on a visit discloses the image and any visible names"
  }
 ]

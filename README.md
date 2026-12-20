@@ -197,7 +197,7 @@ rule, look under both its present-day country and the state that held it at the 
 <!-- recipe-list:start -->
 - **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (6) · [AI and long projects](#ai-and-long-projects) (3) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (6)
 - **[DNA](#dna)** [DNA reasoning](#dna-reasoning) (10) · [DNA testing sites and tools](#dna-testing-sites-and-tools) (20) · [Ethnicity, admixture and match outreach](#ethnicity-admixture-and-match-outreach) (4)
-- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (5) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (11) · [Other websites and tree software](#other-websites-and-tree-software) (31)
+- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (6) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (11) · [Other websites and tree software](#other-websites-and-tree-software) (31)
 - **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (13) · [Poland](#poland) (17) · [Czech lands](#czech-lands) (9) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (22)
 - **[Western Europe](#western-europe)** [Germany](#germany) (60) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (11) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
 - **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (16) · [Scotland](#scotland) (5) · [Ireland](#ireland) (15) · [Shared British and Irish records](#shared-british-and-irish-records) (15)
@@ -293,6 +293,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Ancestry record-search recovery](skills/genealogy-research-recipes/recipes/ancestry-record-search-recovery.md)
 - [Repair an incorrectly accepted Ancestry hint](skills/genealogy-research-recipes/recipes/ancestry-accepted-hint-cleanup.md)
 - [Build and verify an Ancestry Pro Tools tree worklist](skills/genealogy-research-recipes/recipes/ancestry-pro-tools-tree-worklists.md)
+- [Organize existing media in Ancestry Gallery albums](skills/genealogy-research-recipes/recipes/ancestry-gallery-albums.md)
 - [Find the right people and relationships in an Ancestry tree](skills/genealogy-research-recipes/recipes/ancestry-tree-navigation-and-scope.md)
 - [Reconcile duplicate profiles in an Ancestry tree](skills/genealogy-research-recipes/recipes/ancestry-duplicate-profile-reconciliation.md)
 
@@ -1210,6 +1211,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [ancestry-accepted-hint-cleanup](skills/genealogy-research-recipes/recipes/ancestry-accepted-hint-cleanup.md) | public collections and documentation | — | — | third-party-tool, link | — | required |
 | [ancestry-dna-match-investigation](skills/genealogy-research-recipes/recipes/ancestry-dna-match-investigation.md) | ancestrydna, gedmatch | — | browser extension view comparison (optional) | link, publish, third-party-tool, upload | contact | required |
 | [ancestry-duplicate-profile-reconciliation](skills/genealogy-research-recipes/recipes/ancestry-duplicate-profile-reconciliation.md) | Ancestry help and the authorized tree | — | — | link | — | required |
+| [ancestry-gallery-albums](skills/genealogy-research-recipes/recipes/ancestry-gallery-albums.md) | authorized tree Gallery, profile Gallery and albums | — | — | link, publish | — | required |
 | [ancestry-pro-tools-tree-worklists](skills/genealogy-research-recipes/recipes/ancestry-pro-tools-tree-worklists.md) | public catalogues, documentation and historical records | — | — | export, third-party-tool | — | required |
 | [ancestry-record-search-recovery](skills/genealogy-research-recipes/recipes/ancestry-record-search-recovery.md) | ancestry, volksbund, Pennsylvania State Archives, Landesarchiv Berlin, Szukaj w Archiwach, Fold3, Forces War Records, Charleston County Public Library, Digital Library of Georgia | — | — | publish, request, third-party-tool | — | required |
 | [ancestry-tree-navigation-and-scope](skills/genealogy-research-recipes/recipes/ancestry-tree-navigation-and-scope.md) | public collections and documentation | — | — | — | — | — |
