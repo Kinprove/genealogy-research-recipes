@@ -7016,7 +7016,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `swedish-land-title-record-recovery#C-goteborg-drawing-register` | platform-ui | 2026-12-19 | 2027-06-17 | S24, S25 |
 | `swedish-land-title-record-recovery#C-extra-register-history-request` | platform-ui | 2026-12-20 | 2027-06-18 | S26, S27 |
 | `swedish-land-title-record-recovery#C-later-property-books-withdrawn-leaves` | portal-availability | 2026-12-19 | 2027-03-19 | S19 |
-| `swedish-land-title-record-recovery#C-earlier-title-act-riksarkivet` | custody | 2026-12-19 | 2027-06-17 | S26, S19, S36 |
+| `swedish-land-title-record-recovery#C-earlier-title-act-riksarkivet` | custody | 2026-12-20 | 2027-06-18 | S26, S36 |
 | `swedish-land-title-record-recovery#C-later-title-act-lantmateriet` | custody | 2026-12-19 | 2027-06-17 | S32, S26 |
 | `swedish-land-title-record-recovery#C-historiska-survey-versus-printed-series` | portal-availability | 2026-12-20 | 2027-03-20 | S37, S38 |
 | `swedish-land-title-record-recovery#C-later-survey-file-request` | portal-availability | 2026-12-20 | 2027-03-20 | S37, S23 |

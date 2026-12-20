@@ -46,7 +46,7 @@ If you can supply the full designation the form requires, request parcel history
 
 From a current designation, request *Tidigare fastighetsbeteckning* with the recorded dates and act references, and *Ursprung* for any parent properties. Follow the cited cadastral acts to verify which earlier units contributed to the present parcel and how. Keep distinct parents separate and leave the period designation open if the necessary link is missing. [S40 @2026-12-20] [S23 @2026-12-20] [S28 @2026-12-20]
 
-From an obsolete designation, put it in the request description and ask for the re-registration reference or the unit it was deregistered into, with the act reference for the change. Use that act to verify the successor. [S26 @2026-12-20] [S28 @2026-12-20]
+From an obsolete designation, ask for the re-registration reference, any split-off parcels, the unit that received the remaining land on deregistration, and the reference for each act. Keep those candidate successors separate. Match the farmstead’s location against the dated cadastral acts and maps before choosing a successor parcel. [S26 @2026-12-20] [S28 @2026-12-20]
 
 ## Choose the book for the place and date
 
@@ -110,9 +110,15 @@ Keep the last registered title dated when there is a gap after a death. Lantmät
 
 ## Request the title act
 
+Before requesting an act registered before 1 June 2008, identify the historical municipality, registration date and act or paragraph number. Lantmäteriet refers older records to Riksarkivet [S26 @2026-12-20]. Stockholm City Archives lists its regional holdings into the 1930s and places later records at Riksarkivet Härnösand. Its site points to the shared Riksarkivet order form. Confirm the office that holds the series and which archive will receive the request before sharing reply details [S36 @2026-12-20].
+
 **Privacy gate:** <!-- privacy-gate: request --> A title-act request to Riksarkivet sends parcel and act locators and the reply details the archive requires. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Riksarkivet. If the record may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
 
-For an act registered before 1 June 2008, request the title act from Riksarkivet. Use the registration date and act or paragraph number from the title entry where known. Check the named holder for older city records. Stockholm City Archives lists its local holdings to the 1930s and points to Riksarkivet’s order form. [S26 @2026-12-19] [S19 @2026-12-19] [S36 @2026-12-19]
+If Riksarkivet is the confirmed recipient, request the title act from Riksarkivet. Include the period designation, registration date and act or paragraph number.
+
+**Privacy gate:** <!-- privacy-gate: request --> A city-archive title request sends the parcel, act locators and any required reply details to the confirmed city archive. Answer the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission to share those details with that archive. Use the [Record requests](../SKILL.md#record-requests) gate if the record may concern a living person.
+
+If a city archive is the confirmed recipient, ask the researcher to submit the title request to that archive through its specified channel. If the recipient of a shared form remains unclear, keep the request local.
 
 **Privacy gate:** <!-- privacy-gate: request --> A title-act request to Lantmäteriet sends parcel and act locators and the requester’s reply email. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Lantmäteriet. If the record may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
 

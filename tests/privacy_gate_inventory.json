@@ -18832,5 +18832,11 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "If a city archive is the confirmed recipient, ask the researcher to submit the title request to that archive",
+  "checkpoint": "A city-archive title request sends the parcel, act locators and any required reply details to the confirmed city archive."
  }
 ]
