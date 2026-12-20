@@ -95,6 +95,20 @@ If an endorsement names a family Bible or another supporting document, follow th
 
 **Use Library and Archives Canada for named historical series.** Open LAC's *Birth, marriage, death and divorce records* guide and choose the series listed for the place and event. For an early Upper or Lower Canada marriage, search the marriage bonds in Collection Search and use a bond as a lead to the ceremony record. A miss in LAC's selected collections leaves the provincial or parish search open [S37 @2026-11-22] [S38 @2026-11-22].
 
+**Read the ceremony record for the marriage procedure.** Keep the bond’s issue date and place separate from the ceremony date and place. A bond was a guarantee and the licence was the permit given to the couple [S38]. Use the parish marriage entry or a district return to establish the officiant and whether the record says the wedding followed banns or a licence. Leave the couple’s reason for using a licence open unless a record states it [S90].
+
+**Check the Upper Canada statute for the wedding date and officiant.** Under the 1831 act, ministers of the listed denominations who were certified through district Quarter Sessions could marry a couple after public declarations on three Sundays or under a licence from the governor or acting provincial authority. Check the officiant’s certification in the district records when their authority is unclear. If the wedding falls under the act’s annual-return rule, also look for the local Clerk of the Peace’s marriage register. The return was to record the ceremony date, witnesses and whether banns or a licence were used [S90].
+
+**Check for a justice of the peace’s certificate under the 1793 Upper Canada act.** Section III provided a posted-notice route if neither spouse lived within 18 miles of a Church of England minister and the district had fewer than five qualifying Anglican ministers. Check the Quarter Sessions records for the district notice ending that authority under section V. If the procedure fits the place and date, look for the marriage certificate in the Clerk of the Peace’s register, where it could be entered on application [S91].
+
+**Follow a Quaker lead to the meeting.** Check the relevant local meeting’s minutes and marriage records in the Archives of Ontario’s Society of Friends fonds F 997. Its guide lists microfilm for in-person use. Choose the meeting and check its dates before treating a gap as a failed search [S92 @2026-12-20].
+
+**Separate scheduled banns from observed readings.** In the published Ancaster register copy, the August 1830 entries for one couple record readings on the 15th, 22nd and 29th and a ceremony on the 31st. The 22 June 1837 entry schedules three readings and a wedding for 12 July. The later entry records the ceremony on 11 July. Mark the proposed readings and date as planned, and use the separate marriage entry to date the ceremony [S93].
+
+**Upper Canada and Canada West bond lookup.** For the main 1803–1845 group, use RG5-B9, volumes 13–44 on reels C-6777–C-6791. Library and Archives Canada also lists a small 1858–1861 group. Use the individual reference on a late hit to locate its record [S38 @2026-12-20] [S94 @2026-12-20]. If the online name search misses, try the nominal cards in Finding Aid 1809 starting at image 91 on H-1126 and continuing on H-1127 and H-1128. Image 91 identifies the Upper Canada index within the shared reel and warns that some bonds were difficult to read [S94 @2026-12-20] [S95 @2026-12-20]. If the index still misses and the year is known, use the shelf list’s year and any surname division to choose the bond volume and reel. The 1834 A–K row, for example, points to volume 27, pp. 3851–4129, on C-6783 [S96 @2026-12-20].
+
+**Lower Canada and Canada East bond lookup.** For the main 1779–1858 group, use RG4-B28, volumes 29–41A on H-1129–H-1132. Library and Archives Canada also lists a small 1860–1861 group. Use the individual reference on a late hit to locate its record. For a missed name try the nominal index and Finding Aid 1808 on H-1125 and H-1126 [S38 @2026-12-20] [S97 @2026-12-20].
+
 **Find the Newfoundland and Labrador death registration for 1950–1968.** Search The Rooms' *Vital Statistics Database – Deaths (1950–68)* by the deceased person's name, death date or death place [S44 @2026-11-22] [S45 @2026-11-22]. Open the attached registration and check for a birth year and birthplace to carry into the birth search [S43 @2026-11-22] [S45 @2026-11-22].
 
 Establish the denomination and actual register holder before selecting an archive. Anglican historical parish registers are with the diocese, sometimes housed in a university or provincial archive [S14 @2026-11-16]. Follow the parish-record recipe for the chosen denomination. Only a transcript excerpt was inspected for the video’s custody suggestion [S19 @2026-11-16].
@@ -153,11 +167,17 @@ In Nova Scotia Archives’ *Church Records* catalogue, locate the community, den
 
 **Privacy gate:** <!-- privacy-gate: request --> An ATIP request for the file of a veteran who survived the war sends the veteran's identity, and the veteran may be living; answer the privacy gate in `SKILL.md` before you send it.
 
-- **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Library and Archives Canada (LAC) digitised more than 600,000 CEF service files and put them in Collection Search [S5]. Almost all are online [S6] and free to view there. Treat a CEF file that is not found as a search problem first, not as a lost file.
-- **Second World War: decide the access category before calling a file unavailable.**
-  - **Died in service, 1939–1947:** the file is open. Download it from Collection Search with the download arrow [S7]. Expect a "genealogy package" of selected documents for most entries; only about 1,600 are complete or partial digitised files [S7].
-  - **Survived the war:** the file is closed. Request it through an ATIP (access to information or privacy) request. LAC requires proof of death, or the consent of the person if still alive [S7].
-- **Record the category and the request route** in the packet. "Not online" for a survivor's file is the access rule, not a loss.
+- **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Almost all Canadian Expeditionary Force service files are available online through Collection Search [S6 @2026-12-20]. LAC reports that more than 600,000 digitised files were integrated into that search [S5 @2026-12-20].
+
+If you cannot find a CEF file, check spelling, regimental number and the force the person served in. Log an unsuccessful search as “not found in Collection Search” and leave the file’s survival unresolved. If the service evidence points to the Valcartier rejection files or the Non-Permanent Active Militia, use LAC’s **Non-digitized records** guidance. The same guidance covers Imperial Gratuities when the Ancestry images are unavailable to you [S6 @2026-12-20].
+
+- **Second World War: identify the serving force and confirm eligibility.** For Canadian forces, check the War Dead criteria, including service-related injury deaths in 1946 and 1947. Follow the British route named in the LAC guide for Canadian personnel who served in British forces. For another serving force, identify that force’s custodian first [S7 @2026-12-20].
+
+- **War Dead collection:** the open files are described in the named Collection Search collection. Follow the [War Dead service-file search](canadian-second-world-war-casualty-recovery.md#find-the-war-dead-service-file) and clear its search privacy checkpoint before entering identifying terms. For a file with online images, open the genealogy package and check whether a separate attachment adds pages or supplies the full file [S7 @2026-12-20].
+
+- **Other files held by LAC:** follow the restricted-file ATIP route and check the requirements for proof of death or the person’s consent [S7 @2026-12-20]. Record the selected access category and request route. If a file or attachment fails to load, record what failed and leave access unverified until the custodian confirms the status.
+
+For a Second World War casualty, use [Canadian Second World War casualty recovery](canadian-second-world-war-casualty-recovery.md) to find the memorial page, match the service file and read dated rank or unit changes.
 
 - **Open the LAC entry even when you already hold an attestation paper.** The service file of a man who served holds one copy of his attestation paper, and most entries have two digitised items: the service file as a PDF and the attestation paper as a JPEG [S6 @2026-11-16]. An attestation paper from another site is one document of the file, not the file.
 
@@ -215,7 +235,7 @@ Return:
 
 - **Coverage rows:** for each province searched, the start date, gaps, archive cut-off per event type with the date read, and the office for later years.
 - **Search rows:** each index, series or image set searched, the years it covers, the result (found, not found, outside coverage, restricted) and the locator.
-- **Military rows:** the war, the force, the access category (CEF online, WWII open war dead, WWII closed survivor) and, for a closed file, the ATIP request and the proof of death or consent it needs. For an American CEF volunteer, add every name and birthplace searched.
+- **Military rows:** the war, the serving force, the office that holds the file and the access category or request route. Record the steps and proof needed for a closed file, or what failed if access is unverified. For an American CEF volunteer, add every name and birthplace searched.
 - **Indigenous-series rows:** the series and finding aid searched, the band, any band or ticket number found, and any restricted years.
 - **Home Child rows:** the agency, the party code, the ship and arrival date, and the agency record request.
 - **Gaps:** registration gaps such as Nova Scotia 1877–1908, years past a cut-off, and restricted series.

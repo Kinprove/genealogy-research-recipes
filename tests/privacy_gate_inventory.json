@@ -432,34 +432,10 @@
   "checkpoint": "Messaging a memorial's contributor about a photograph reaches a living stranger and discloses the user's research interest; answer the privacy gate in `SKILL.md` first."
  },
  {
-  "recipe": "burial-evidence-packet.md",
-  "kind": "contact",
-  "action": "ask the council's bereavement service to search its registers",
-  "checkpoint": "A search request to a council, church, record office or Friends group names the deceased"
- },
- {
-  "recipe": "burial-evidence-packet.md",
-  "kind": "contact",
-  "action": "Ask at the church and the county record office for a plan of the churchyard",
-  "checkpoint": "A search request to a council, church, record office or Friends group names the deceased"
- },
- {
-  "recipe": "burial-evidence-packet.md",
-  "kind": "contact",
-  "action": "ask a Friends group to help find it",
-  "checkpoint": "A search request to a council, church, record office or Friends group names the deceased"
- },
- {
   "recipe": "canadian-provincial-record-routing.md",
   "kind": "request",
   "action": "Past the archive cut-off, route to the provincial registry",
   "checkpoint": "A request to a provincial archive or registry for"
- },
- {
-  "recipe": "canadian-provincial-record-routing.md",
-  "kind": "request",
-  "action": "Request it through an ATIP",
-  "checkpoint": "An ATIP request for the file of a veteran"
  },
  {
   "recipe": "canadian-provincial-record-routing.md",
@@ -19060,5 +19036,131 @@
   "kind": "request",
   "action": "For confirmation of naturalization information, use IRCC's",
   "checkpoint": "The formal search application may disclose the subject's identifiers and consent"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "contact",
+  "action": "request a search from\nthe confirmed register holder",
+  "checkpoint": "A search request to the confirmed register holder can name the deceased"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "contact",
+  "action": "Ask at the church and the county record office for a plan of the churchyard",
+  "checkpoint": "A churchyard plan request shares the site and the requester’s research interest"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "contact",
+  "action": "ask a Friends group to help find it",
+  "checkpoint": "A grave-location request to a Friends group shares the requester’s research interest"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For an additional Queensland index, have the researcher search *Australia, Queensland",
+  "checkpoint": "A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "Open FamilySearch’s *Australia, Queensland, Cemetery Records, 1802–1990*",
+  "checkpoint": "A FamilySearch Queensland cemetery lookup sends the deceased’s name and any entered dates and places to FamilySearch"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For Auckland, have the researcher search MyHeritage’s *New Zealand, Auckland Burials*",
+  "checkpoint": "An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For a Hamilton City burial, use the council’s **Search our cemeteries**",
+  "checkpoint": "A Hamilton cemetery lookup sends the deceased’s surname and any entered names and death years to Hamilton City Council"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For a Scottish gravestone or memorial, have the researcher search MyHeritage’s",
+  "checkpoint": "A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "Have the researcher search *New Zealand, Hamilton City Burials*",
+  "checkpoint": "A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "Search FamilySearch’s *Spain, Madrid, Cemetery Records, 1884–2005*",
+  "checkpoint": "A Madrid cemetery query sends the deceased’s name and any entered dates or locality to FamilySearch"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For Birmingham, have the researcher search MyHeritage’s *England, Birmingham Burials*",
+  "checkpoint": "A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage"
+ },
+ {
+  "recipe": "research-documentation.md",
+  "kind": "third-party-tool",
+  "action": "If the Goldie May Subway Map offers a family view",
+  "checkpoint": "Using the family view can give Goldie May access to tree data for the selected person and relatives"
+ },
+ {
+  "recipe": "irish-chief-secretary-registered-papers.md",
+  "kind": "third-party-tool",
+  "action": "Search the [online catalogue]",
+  "checkpoint": "Search fields go to the National Archives of Ireland’s online catalogue."
+ },
+ {
+  "recipe": "irish-chief-secretary-registered-papers.md",
+  "kind": "request",
+  "action": "Submit the archive’s order docket with the reference",
+  "checkpoint": "The Reading Room order discloses the archival reference and uses the reader’s ticket."
+ },
+ {
+  "recipe": "english-nonregister-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Narrow the FreeREG surname search.",
+  "checkpoint": "A FreeREG person query sends the entered name, locality and event filters to FreeREG."
+ },
+ {
+  "recipe": "canadian-provincial-record-routing.md",
+  "kind": "request",
+  "action": "follow the restricted-file ATIP route",
+  "checkpoint": "An ATIP request for the file of a veteran"
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "In [Search the Books of Remembrance]",
+  "checkpoint": "Veterans Affairs Canada receives the memorial search name and book filter."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "If the death date is known but the name is incomplete",
+  "checkpoint": "Veterans Affairs Canada receives the death date and any name or service filters entered in the memorial profile search."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "export",
+  "action": "If you need to save the memorial page image",
+  "checkpoint": "A saved memorial image includes other entries on the page."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For a grave or memorial lead, search [CWGC Find War Dead]",
+  "checkpoint": "The Commonwealth War Graves Commission receives the name or service number and any service and commemoration filters entered."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "When the serving force points to LAC and the War Dead criteria are met or the cause of death is unresolved, start with the deceased person’s name.",
+  "checkpoint": "Library and Archives Canada receives the search name and any service number or branch entered in Collection Search."
  }
 ]
