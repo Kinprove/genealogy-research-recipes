@@ -2824,12 +2824,16 @@ curator for a referral to local records or a research partner. [S277 @2026-12-12
 According to the supplied Elder excerpt, the researcher made a separate inquiry through
 the local museum about this burial possibility. [S275† @2026-12-12]
 
+**Privacy gate:** <!-- privacy-gate: contact --> A churchyard plan request shares the site and the requester’s research interest with the church or county record office. Give the period or section if needed to identify the plan. Apply the privacy gate in `SKILL.md` for each recipient and the details to be sent before asking.
+
 A churchyard burial is recorded in the parish register, which rarely says where in the ground the
 grave lies [P104], [P127]. Ask at the church and the county record office for a plan of the
 churchyard; at the record office, search the parish's deposited records, including its
 miscellaneous records [P104], [P127]. Then look for a survey or map by the family history
 society, a Friends group or the record office's volunteers; a society's may need membership
 [P104], [P127].
+
+**Privacy gate:** <!-- privacy-gate: contact --> A grave-location request to a Friends group shares the requester’s research interest and can give the cemetery, section, grave number and, if needed, the deceased’s name. Apply the privacy gate in `SKILL.md` before contacting the group, including when a council supplied the grave number.
 
 With a grave number, find the plan before a visit: on the cemetery's own website, the council's
 cemetery pages, which may sell plot maps, a Friends group's site, a local heritage group or the

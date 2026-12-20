@@ -441,13 +441,13 @@
   "recipe": "burial-evidence-packet.md",
   "kind": "contact",
   "action": "Ask at the church and the county record office for a plan of the churchyard",
-  "checkpoint": "A search request to the confirmed register holder can name the deceased"
+  "checkpoint": "A churchyard plan request shares the site and the requester’s research interest"
  },
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "contact",
   "action": "ask a Friends group to help find it",
-  "checkpoint": "A search request to the confirmed register holder can name the deceased"
+  "checkpoint": "A grave-location request to a Friends group shares the requester’s research interest"
  },
  {
   "recipe": "canadian-provincial-record-routing.md",
