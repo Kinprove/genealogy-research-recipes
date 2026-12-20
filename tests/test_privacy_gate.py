@@ -1109,6 +1109,12 @@ class InventoryTests(unittest.TestCase):
         accepting = section(text, "## Verify the accepting session before granting access")
         self.assertIn("Before any step that can grant access through a pending invitation", accepting)
         self.assertIn(prerequisite, accepting)
+        direct = section(text, "## Send an invitation link to one recipient").split("For Ancestry’s initial direct delivery,", 1)[1]
+        pending = direct.split("choose **Send Invites**", 1)[1].split("Apply the [shared session check]", 1)[0]
+        self.assertIn("Compare its saved email address or display name with the independently confirmed recipient details", pending)
+        self.assertIn("If the saved destination is wrong or unverified", pending)
+        self.assertIn("[contain the sent invitation](#contain-a-sent-invitation-with-unsafe-permissions) before giving any go-ahead", pending)
+        self.assertIn("the same pending invitation, saved destination and both saved permissions still match", direct)
 
     def test_ancestry_retry_checks_wrong_address_even_when_current_row_is_correct(self):
         text = (RECIPES / "ancestry-tree-invitation-and-access-audit.md").read_text(encoding="utf-8")
@@ -1368,6 +1374,9 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even after redaction or pseudonymization", first_pass[:attach])
         self.assertIn("confirm a fresh temporary chat before supplying either", first_pass[:attach])
         first_upload = first_pass[:attach]
+        first_mode = first_upload.split("Choose the mode from the cleared first-pass prompt and photo together", 1)[1]
+        self.assertIn("including any retained photo metadata", first_mode)
+        self.assertIn("Require a fresh temporary chat if either input or their combination identifies a living or possibly living person", first_mode)
         self.assertIn("Before entering text or attaching a file", first_upload)
         self.assertIn("the exact conversation is fresh and in the required mode, whether regular or temporary", first_upload)
         self.assertIn("isolation from earlier messages, saved memories and other uncleared context", first_upload)
@@ -1637,6 +1646,10 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Require a denial under the latest saved scope from each of those accounts", verify)
         self.assertIn("even if a different viewer has already verified a group withdrawal", verify)
         self.assertIn("Keep actions that depend on the saved scope on hold until all required same-account checks succeed", verify)
+        public = verify.split("After changing a Public Memory to Private", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("the same verified account actually opened that exact Memory through the Public setting", public)
+        self.assertIn("Verify that the item was Public at that observation and that contributor access or a selected Family Group cannot explain it", public)
+        self.assertIn("record only the current denial and leave Public revocation unverified", public)
         verify_gate = verify.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
         self.assertIn(release_anchor + " before contact, including when revocation is expected", verify_gate)
         self.assertIn("Withhold the link and leave revocation unverified for that viewer", verify_gate)
