@@ -29,8 +29,9 @@ eighteenth-century Spanish pedigree where a surname differs from the father’s,
 the maternal and earlier ancestral forms Cofré describes. Try surnames of documented
 grandparents or earlier relatives, parts of those surnames and plausible combinations
 of the parents’ names. Keep each search candidate tied to how it was derived. Link
-records only once dated parish or notarial entries establish the form and the
-relationship for the particular person [S11].
+records only after dated evidence establishes the form and the relationship for that person.
+Parish and notarial records are examples. A military-order pedigree or another relevant
+record can supply evidence when its source and relationships are independently corroborated [S11].
 
 ## Parse the surname fields and particles
 
