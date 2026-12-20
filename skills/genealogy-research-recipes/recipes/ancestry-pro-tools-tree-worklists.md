@@ -10,7 +10,7 @@ guardrails: [{"id": "ANCESTRY-PRO-TOOLS-TREE-WORKLISTS-01", "text": "Read each T
 handoff: ["research-documentation", "evidence-proof-judgment"]
 checked: "2026-11-22"
 checked_basis: "Read 2026-11-22"
-capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["public catalogues, documentation and historical records", "the authorized private Network and linked tree"], "local_script": [], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 360}
 ---
 

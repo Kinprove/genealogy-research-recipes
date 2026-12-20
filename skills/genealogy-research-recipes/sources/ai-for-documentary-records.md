@@ -496,6 +496,8 @@ used.
 
 - **S319:** Google, [Back up photos and videos on Android](https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-20. Change your backup settings, Back up to a different account and Back up device folders document automatic uploads and the settings for folders and accounts. No device or account was inspected.
 
+- **S320:** Google, [Use Gemini Apps on Android](https://support.google.com/gemini/answer/13275745?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-20. Read Start a temporary chat on Android. The help documents the temporary mode; availability of the Photos control in that mode was not tested.
+
 ## Credits
 
 - Sources S34 and S35, German church-book discussion and GeneaVlogger case — Third-party sources, paraphrased with attribution (adapted)
@@ -600,3 +602,4 @@ used.
 - Smithsonian Transcription Center, OpenAI and Hermann Hartenthaler, S314–S316 — Rights not established, attributed paraphrases (adapted)
 - Google (S317, S318) — Gemini controls paraphrased from provider help (adapted)
 - Google (S319) — Android backup controls paraphrased from provider help (adapted)
+- Google (S320) — Temporary Chat guidance paraphrased from provider help (adapted)

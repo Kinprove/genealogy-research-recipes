@@ -162,7 +162,7 @@ If small print in an independently held document is unreadable in Live, keep the
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A still and the accompanying prompt go to Google when submitted in Gemini chat. Start with an independently held image you have permission to share. Check the actual delivery image for faces, names, addresses and other identifying details outside the cleared scope. Answer the [privacy gate](../SKILL.md#privacy-gate) for the still and prompt before attaching them. If you cannot clear it, check the text locally. [S273 @2026-12-20] [S318 @2026-12-20]
 
-After clearing the still’s gate, use regular chat in the Gemini app on Android and choose **Add files** → **Photos** if available. Ask for the uncertain line and check the returned reading against the original. [S318 @2026-12-20]
+After clearing the still’s gate, leave Live for text chat in the Gemini app on Android. If the approved still contains living-person information, open **Temporary chat** and confirm its indicator before any attachment. Choose **Add files** → **Photos** only after confirming the required chat mode. If temporary mode is required and either it or the Photos control is unavailable there, read the still locally. Ask for the uncertain line and check the returned reading against the original. [S318 @2026-12-20] [S320 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Generating a gallery transcript gives Ancestry’s transcription service the document image and any names, relationships or other details of living or possibly living people in it. Check who can see the gallery item and its transcript, then answer the privacy gate in `SKILL.md` before starting recognition.
 

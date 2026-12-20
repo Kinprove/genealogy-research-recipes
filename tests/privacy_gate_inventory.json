@@ -19106,7 +19106,7 @@
  {
   "recipe": "ai-for-documentary-records.md",
   "kind": "third-party-tool",
-  "action": "use regular chat in the Gemini app on Android and choose **Add files** → **Photos** if available",
+  "action": "Choose **add files** → **photos** only after confirming the required chat mode",
   "checkpoint": "A still and the accompanying prompt go to Google when submitted in Gemini chat."
  },
  {
