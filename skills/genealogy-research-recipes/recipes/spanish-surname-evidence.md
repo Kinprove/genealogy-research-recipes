@@ -24,6 +24,15 @@ Test whether a byname identifies its bearer alone or recurs in documented relati
 
 In a historical patronymic, test the underlying given name, such as Fernando for Fernández. Compare the name with an entry that states the relationship. An inherited form can recur unchanged, and a medieval reference name can point to another relative or patron [S1] [S2] [S3].
 
+**Try documented ancestral surnames as search candidates.** For a sixteenth- through
+eighteenth-century Spanish pedigree where a surname differs from the father’s, consider
+the maternal and earlier ancestral forms Cofré describes. Try surnames of documented
+grandparents or earlier relatives, parts of those surnames and plausible combinations
+of the parents’ names. Keep each search candidate tied to how it was derived. Link
+records only after dated evidence establishes the form and the relationship for that person.
+Parish and notarial records are examples. A military-order pedigree or another relevant
+record can supply evidence when its source and relationships are independently corroborated [S11].
+
 ## Parse the surname fields and particles
 
 Read primer apellido and segundo apellido as positions. In a labelled act, copy *nombre* into the given-name field and keep the entries under *apellidos* in their recorded order. Start with the traditional paternal-then-maternal arrangement as a hypothesis. Compare both positions with each parent’s first surname and use the act’s own parentage statements to establish the relationship [S1] [S4] [S5].
