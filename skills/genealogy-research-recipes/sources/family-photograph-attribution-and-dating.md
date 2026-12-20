@@ -378,6 +378,9 @@
 - **S349:** Adobe, [Photoshop File Formats Specification](https://www.adobe.com/devnet-apps/photoshop/fileformatashtml/). Read 2026-12-20. Image Resource Blocks describes their use in JPEG. Image Resource IDs 1033 and 1036 and Thumbnail resource format describe the separately stored preview pixels.
 
 - **S350:** Nokia, [HEIF: More imaging, fewer bytes](https://www.nokia.com/blog/heif-more-imaging-fewer-bytes/), 2026-10-28. Read 2026-12-20. Image collections and sequences and Advanced photography and computational imaging describe thumbnails, companion images and auxiliary planes. Non-destructive image operations explains that a display crop can leave the underlying coded image intact.
+- **S351:** Adobe, [Adobe XMP Basic namespace](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp/). Read 2026-12-20. The `xmp:Thumbnails` row defines an array of thumbnail images.
+
+- **S352:** Adobe, [Thumbnail](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp-data-types/thumbnails/). Read 2026-12-20. The `xmpGImg:image` row specifies full image data encoded in Base64, and the `xmpGImg:format` row identifies JPEG encoding.
 
 ## Credits
 
@@ -493,3 +496,4 @@
 - IPTC (S348) — Metadata field definitions paraphrased with source attribution (adapted)
 - Adobe (S349) — Embedded thumbnail specification paraphrased with source attribution (adapted)
 - Nokia (S350) — HEIF storage and presentation features paraphrased with source attribution (adapted)
+- Adobe (S351–S352) — XMP thumbnail schema paraphrased with source attribution (adapted)
