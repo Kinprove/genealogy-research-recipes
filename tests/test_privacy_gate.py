@@ -485,12 +485,21 @@ class InventoryTests(unittest.TestCase):
 
     def test_ancestry_network_verifies_living_profile_denial_before_attachment(self):
         text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        neighbor = section(text, "### Add a verified neighbor")
         profile = section(text, "### Verify the linked profile’s status and audience")
         attachment = section(text, "### Add the census source for a participant")
         correction = section(text, "### Correct a linked-tree census attachment or audience")
 
         self.assertIn("If actual profile access exceeds approval even when the saved settings match", profile)
         self.assertIn("[shared correction checks](#correct-a-linked-tree-census-attachment-or-audience)", profile)
+        new_profile = neighbor.split("After saving, check the Network roster", 1)[1]
+        self.assertIn("(#verify-the-linked-profiles-status-and-audience), even if no census citation will be saved", new_profile)
+        mismatch = profile.split("If the profile match is wrong or unverified,", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("alert the user immediately", mismatch)
+        self.assertIn("(#correct-a-linked-tree-census-attachment-or-audience) even without a saved citation", mismatch)
+        self.assertIn("Independently locate the profile actually saved in the approved linked tree", mismatch)
+        self.assertIn("check its saved status and who can see it", mismatch)
+        self.assertIn("Check its saved Living status and applicable access from the profile itself", correction)
         status = attachment.index("(#verify-the-linked-profiles-status-and-audience)")
         self.assertLess(status, attachment.index("use the record’s **Save** control"))
         self.assertLess(status, attachment.index("choose **Add from saved sources**"))
@@ -515,13 +524,17 @@ class InventoryTests(unittest.TestCase):
         public = profile.index("For a public linked tree, before attaching a census or adding facts")
         self.assertIn("neither ownership nor invited access to that tree", profile[public:profile.index(action)])
         self.assertIn("can use only the approved public route", profile[public:profile.index(action)])
+        self.assertIn("same clearance and independent check to the exact former public profile route", profile[public:profile.index(action)])
+        self.assertIn("including after the linked tree becomes private and unsearchable", profile[public:profile.index(action)])
         self.assertIn("exact non-invited account, private channel, message and approved public profile locator or route", profile[:public])
         self.assertIn("the check could disclose a new detail about anyone who is or may be living", profile[:public])
         self.assertIn("verifies the public restriction on their details without revealing any new details", profile[public:])
         self.assertIn("Record the public result separately from saved settings and invited access", profile[public:])
         self.assertIn("keep census attachments and additions to facts pending", profile[public:])
+        self.assertIn("require a denial on the exact former route and rule out membership or other access prerequisites", profile[public:])
         self.assertIn("follow the [shared correction checks](#correct-a-linked-tree-census-attachment-or-audience)", profile[public:])
         approval = attachment.index("require the independent public profile result before saving")
+        self.assertIn("when withdrawing earlier direct public profile access", attachment[:approval])
         self.assertLess(approval, attachment.index("use the record’s **Save** control for that profile"))
         self.assertIn("ask the separately cleared non-invited viewer to check the exact saved census citation", saved)
         self.assertLess(text.index(action), text.index("use the record’s **Save** control for that profile"))
@@ -1462,6 +1475,14 @@ class InventoryTests(unittest.TestCase):
 
     def test_familysearch_rechecks_each_exposed_account_after_narrowing(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        release_anchor = "(#clear-reachable-interviews-for-a-viewer-check)"
+        release = section(text, "##### Clear reachable interviews for a viewer check")
+        self.assertIn("exact recording or excerpt on FamilySearch for that viewer and this use", release)
+        self.assertIn("even for an expected denial and even if the narrator is deceased", release)
+        self.assertIn("withhold the locator and leave access unverified", release)
+        routine = section(text, "##### Use a current viewer access result")
+        routine_gate = routine.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
+        self.assertIn(release_anchor + " before contact, including for a Memory already in Gallery with no visibility change", routine_gate)
         verify = section(text, "##### Verify access after changing visibility")
         self.assertIn("After any saved visibility or Family Group change, including a narrowing-only save", verify)
         self.assertIn("every verified account that previously had unwanted access and remains excluded", verify)
@@ -1469,14 +1490,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even if a different viewer has already verified a group withdrawal", verify)
         self.assertIn("Keep actions that depend on the saved scope on hold until all required same-account checks succeed", verify)
         verify_gate = verify.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
-        self.assertIn("exact recording or excerpt on FamilySearch for this viewer and the proposed access check, even for an expected denial", verify_gate)
-        self.assertIn("even if the narrator is deceased", verify_gate)
-        self.assertIn("withhold the link and leave revocation unverified for that viewer", verify_gate)
+        self.assertIn(release_anchor + " before contact, including when revocation is expected", verify_gate)
+        self.assertIn("Withhold the link and leave revocation unverified for that viewer", verify_gate)
         recheck = section(text, "##### Recheck previously exposed accounts")
         self.assertIn("including a change that only narrows access", recheck)
         self.assertIn("A result from a different member of the same Family Group leaves the exposed account’s access unverified", recheck)
         recheck_gate = recheck.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
-        self.assertIn("[interview release check for this recording, viewer and use](#verify-access-after-changing-visibility)", recheck_gate)
+        self.assertIn("[interview release check for this recording, viewer and use]" + release_anchor, recheck_gate)
         self.assertIn("before contacting the account, even for an expected denial", recheck_gate)
         self.assertIn("withhold the link and leave this account’s revocation unverified", recheck_gate)
 
