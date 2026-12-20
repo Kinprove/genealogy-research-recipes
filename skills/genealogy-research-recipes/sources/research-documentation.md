@@ -350,9 +350,11 @@ are used.
   <https://www.goldiemay.com/learn_more>. Product guide read 2026-12-11. It documents projects,
   positive and negative result markers, separate abstracts and comments, automatic page logging
   and cloud storage.
-- S68. (B68) Goldie May, "Privacy", updated 2026-11-23, <https://www.goldiemay.com/privacy>.
-  Privacy policy read 2026-12-11. It describes capturing page details with the extension, storing
-  that data in research-log entries and letting the user control when logging is active.
+- S68. (B68) Goldie May, "Privacy", updated 2026-12-08, <https://www.goldiemay.com/privacy>.
+  Privacy policy read 2026-12-11. What We Collect and Browser Extension sections checked 2026-12-20 in the current revision.
+  It describes data from connected genealogy services, captures stored in the account, and the
+  names, dates, places and relationships of relatives that this data can include. It gives the
+  user control over extension captures. It does not specify Subway Map storage per field.
 - S69. (B69) Richard K. Miller, "Ethnicity options / DNA citations / AI video / Newspapers video",
   Goldie May Blog, 2025-10-24,
   <https://www.goldiemay.com/blog/whats-new-ethnicity-filters-and-dna-citations>.
@@ -1269,6 +1271,38 @@ are used.
   <https://familylocket.com/using-gedmatch-dna-segment-tools-in-a-research-project/>.
   Community article read 2026-12-12. Elder advises tracking matches from the testing
   companies in a single research log. S58 supplies the Airtable 4.0 table and row layout.
+- S259. (B259) Goldie May, "Subway Map", <https://www.goldiemay.com/>.
+  Subway Map feature description read 2026-12-20. The provider describes its place timeline.
+  Signed-in controls were not exercised.
+- S260. (B260) James Tanner, "RootsTech Connect 2022: Goldiemay.com a breakthrough tool for genealogical research",
+  Genealogy’s Star, 2022-03-03, <https://genealogysstar.blogspot.com/2022/03/rootstech-connect-2022-goldiemaycom.html>.
+  Family overlays and the subsequent child-outlier example read 2026-12-20. Tanner reports
+  adding or removing child lines. The article describes one displayed child’s year as 1855
+  and later groups two outliers as 1755. His screenshots show the plotted views. Neither the
+  underlying profiles nor the original birth records were inspected.
+- S261. (B261) FamilySearch Help Center, "How do I enter dates and places into Family Tree?",
+  <https://articles.familysearch.org/hc/en-us/articles/57883008517787>.
+  Before you start and Steps (website) sections read 2026-12-20. They explain entering the
+  event-time place name, selecting a standard and retaining a place as typed if no option matches.
+- S262. (B262) FamilySearch Help Center, "How do I add vitals and other information to a person in Family Tree?",
+  <https://articles.familysearch.org/hc/en-us/articles/57883336033435>.
+  Vitals and Steps (website) sections read 2026-12-20. They identify Birth and Christening
+  as separate vitals in the Details view. No profile was edited.
+- S263. (B263) FamilySearch Help Center, "How do I see what changes were made about a person in Family Tree?",
+  <https://articles.familysearch.org/hc/en-us/articles/41818464482459>.
+  Latest Changes Steps (website) read 2026-12-20. They locate Show All on the Details tab and
+  document filtering the history by type.
+- S264. (B264) Nicole Elder Dyer, Diana Elder and Richard Miller, "RLP 218: Goldie May Subway Map with Richard Miller",
+  Family Locket, <https://familylocket.com/rlp-218-goldie-may-subway-map-with-richard-miller/>.
+  Publisher’s transcript at 22:51–23:33 and 30:46–31:33 read 2026-12-20. Miller identifies the
+  FamilySearch event-point text as the entered place and the y-axis as the standard in the
+  demonstrated view. He describes hiding childbirth events when assessing parent-child links,
+  because those events can assume that a child attached in the tree was already correctly placed.
+  The transcript documents the September 2022 demonstration.
+- S265. (B265) FamilySearch Help Center, "How do I tag a source in Family Tree to a specific piece of information?",
+  <https://articles.familysearch.org/hc/en-us/articles/41621387477275>.
+  Source tagging overview and Steps (website) read 2026-12-20. They identify Birth as a vital
+  that can have tagged sources and show where to find sources on a profile. No tags were changed.
 - **H1.** Günter Junkers, "Backup für das kulturelle Erbe der Ukraine", Compgen-Blog,
   2022-03-15, <https://www.compgen.de/2022/03/backup-fuer-das-kulturelle-erbe-der-ukraine/>,
   read 2026-11-12. Used for: Wayback captures of Ukrainian museum and library sites mostly saving
@@ -1355,3 +1389,4 @@ are used.
 - Diana Elder, Family Locket, RootsTech and the Modern Language Association (S225–S228) — Third-party rights retained by their holders. Report and court-order documentation methods paraphrased with attribution (adapted)
 - Diana Elder, Nicole Elder Dyer, Anthropic and WordPress.org (S48, S216, S237–S241) — Third-party rights retained by their holders. Log review, reusable drafting and footnote guidance paraphrased with attribution (adapted)
 - Diana Elder and Texas State Genealogical Society (S242–S244) — Source rights retained by their holders. Timeline labeling and report presentation methods paraphrased with attribution (adapted)
+- Goldie May, James Tanner, FamilySearch Help Center and Family Locket, S259–S265 — Product guidance, documentation and published demonstrations paraphrased with attribution (adapted)
