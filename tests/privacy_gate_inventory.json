@@ -19616,7 +19616,7 @@
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "link",
-  "action": "From a verified profile in that tree, open the Networks area",
+  "action": "name the group by locality and census year",
   "checkpoint": "The Network creation form asks for a name and optional description, and the saved Network is tied to one tree."
  },
  {

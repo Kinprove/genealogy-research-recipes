@@ -999,6 +999,16 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("resulting text’s possible audience, separately from playback", before_choice)
         self.assertIn("Keep the file local if transcription or its scope is outside authorization or cannot be cleared", before_choice)
         saved = section(text, "### Verify the saved recording")
+        route = saved[:saved.index("Reopen the item from the intended profile")]
+        self.assertIn("Before opening the player or playing an existing interview", route)
+        self.assertIn("If transcription is possible or unverified", route)
+        self.assertIn("the transcript’s reachable audience on that route, separately from playback", route)
+        self.assertIn("hold playback and dependent sharing", route)
+        actual = section(text, "### Verify actual recording access")
+        before_request = actual[:actual.index("ask the verified viewer to check the exact recording")]
+        self.assertIn("whether opening or playing the recording via their exact route could generate a transcript", before_request)
+        self.assertIn("require the release and privacy clearance to cover that generation and the transcript’s reachable audience", before_request)
+        self.assertIn("Hold the request and dependent sharing if that scope cannot be established", before_request)
         self.assertIn("generation and availability fall within the approval for transcription, even when all of the text is accurate", saved)
         self.assertIn("a transcript appears outside its approved scope, use the [correction checks]", saved)
         self.assertIn("reassess permission to store the recording or transcript on Ancestry separately from permission for viewer access", saved)
@@ -1700,6 +1710,14 @@ class InventoryTests(unittest.TestCase):
         before_attach = text[text.index(checkpoint):text.index(action)]
         self.assertIn("exact verified PDF, destination profile, association, visible source and reason fields and the audience", before_attach)
         self.assertIn("even when the PDF stays contributor-only", before_attach)
+        self.assertIn("any interview text in the visible citation or reason fields for their own purpose and audience", before_attach)
+        upload = text.index("Upload the chosen PDF to Memories")
+        release_check = text.index("Before uploading any report containing interview text")
+        self.assertLess(release_check, upload)
+        before_upload = text[release_check:upload]
+        self.assertIn("each exact excerpt or transcript in the chosen PDF and its initial deposit on FamilySearch", before_upload)
+        self.assertIn("even if the narrator is deceased", before_upload)
+        self.assertIn("Keep the report local if the terms cannot be verified or do not cover the deposit", before_upload)
 
     def test_familysearch_requires_current_memory_access_before_album_additions(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
