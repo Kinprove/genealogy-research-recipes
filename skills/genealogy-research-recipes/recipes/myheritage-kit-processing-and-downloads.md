@@ -10,13 +10,15 @@ guardrails: [{"id": "MYHERITAGE-KIT-PROCESSING-AND-DOWNLOADS-01", "text": "Ident
 handoff: ["dna-comparison-controls", "ai-for-dna-research", "ydna-mtdna-interpretation"]
 checked: "2026-11-18"
 checked_basis: "Read 2026-11-18"
-capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["export", "link", "request", "upload"], "contact": []}
+capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": ["Samtools"], "extensions": [], "data_transfer": ["export", "link", "request", "upload"], "contact": []}
 router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 270}
 ---
 
 # Identify the processing and file type of a MyHeritage DNA result
 
 Use this recipe if you need to distinguish an uploaded array result from a sequenced kit, or select a file for the research question. Identify the kit’s processing method from the file header before interpreting it. Apply the [DNA privacy rules](ai-for-dna-research.md#verification--privacy-discipline) before handling a kit.
+
+Have the researcher carry out MyHeritage website and account steps manually. Use permitted independent records and notes free of MyHeritage content for external AI processing, as described in the [provider rules](../SKILL.md#how-to-use).
 
 ## Contents
 
@@ -75,7 +77,11 @@ For matches from a MyHeritage file, rule out AncestryDNA and 23andMe because eac
 
 Choose the regular raw autosomal file when the task expects a genotype file. Choose the **Specialized Genomic CRAM File** for compressed, reference-aligned sequence reads from a MyHeritage kit processed with WGS. [S42 @2026-12-11], [S1 @2026-12-11], [S2 @2026-12-11] Budget disk space for a roughly 2 GB CRAM from a standard kit. [S2 @2026-12-11] Download the CRAM locally only when the research question requires it.
 
-If local CRAM decoding requires an external reference, use the sequence that matches the MD5 checksum in the CRAM’s `@SQ` header. [S43]
+If local CRAM decoding requires an external reference, use a local FASTA with the sequence that matches the MD5 checksum in the CRAM’s `@SQ` header. Populate a private lookup directory with `seq_cache_populate.pl -root=/path/to/local/ref-cache -subdirs 2 /path/to/verified-reference.fa`. The tool creates checksum-named sequence files for HTSlib. For a CRAM that decodes with an embedded reference or without a reference, use an empty local lookup directory [S43].
+
+**Check the required interval in a local CRAM.** Have the tester inspect a copy on their own device. Confirm that the target Y-chromosome or mitochondrial interval uses the same reference assembly as the CRAM alignment, then match the sequence name in the alignment header. Samtools regions use one-based, inclusive coordinates [S58]. For a nonempty BED interval `[start, end)`, use `start + 1` through `end`. For example, `[100, 101)` becomes `101-101` [S57] [S58]. Leave coverage unknown if you cannot reconcile the reference assembly or interval coordinates. Check for a matching local `.crai` index, or run `samtools index kit.cram` on a coordinate-sorted local copy [S56]. For local-only reference lookup, run `REF_PATH='/path/to/local/ref-cache/%2s/%2s/%s' REF_CACHE='/path/to/local/ref-cache/%2s/%2s/%s' samtools coverage -r '<reference>:<start>-<end>' kit.cram` with the actual local paths, reference name and interval coordinates [S43]. Check that the output row matches that interval, then record the filters, covered bases and mean depth. Leave coverage unknown if the interval lookup fails [S55].
+
+**Compare one marker with the export.** For a single-base marker, repeat the local coverage check with `-r '<reference>:<position>-<position>'` for the one-based site. Check the output coordinates and record that site’s depth after the same filters [S55] [S58]. In the tester’s local export on the same reference build, have the tester look up the marker by rsID when supplied and verify the chromosome and position. If the identifier is absent or yields no row, check that chromosome and position before recording a missing row. Reconcile any alternate identifier and allele coding and leave an ambiguous match unresolved [S10]. Record a missing row, an explicit no-call, or the reported genotype separately from read depth. The export may include an imputed call even when the site has no reads [S1].
 
 ## Check which results the kit can provide
 

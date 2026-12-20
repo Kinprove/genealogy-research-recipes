@@ -18822,6 +18822,102 @@
   "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
  },
  {
+  "recipe": "canadian-provincial-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "For a Nova Scotia baptism, look for MyHeritage’s",
+  "checkpoint": "Submitting a MyHeritage search sends"
+ },
+ {
+  "recipe": "canadian-provincial-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "For a Nova Scotia parish marriage, look for MyHeritage’s",
+  "checkpoint": "Submitting a MyHeritage search sends"
+ },
+ {
+  "recipe": "canadian-provincial-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Search the Québec marriage contracts separately",
+  "checkpoint": "A Québec marriage-contract query sends the parties’ names and any dates or residences entered to BAnQ."
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Johnston County birth, look for MyHeritage’s separate",
+  "checkpoint": "before sending the child’s name, birth date or place, or parents’ names to MyHeritage"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For the state certificate series, check the Archives of Michigan’s free Michiganology collection",
+  "checkpoint": "A Michiganology death query sends the names, dates or places entered to Michiganology."
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Washington death on or after 1 July 1907, check the state Department of Health certificates",
+  "checkpoint": "Before submitting a Washington death query to Washington State Digital Archives"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "In death index collection **472**",
+  "checkpoint": "Before submitting a Washington death query to Washington State Digital Archives"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For an Idaho death or stillbirth, look for MyHeritage’s",
+  "checkpoint": "Before sending names, exact event dates or parents' names"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Mississippi death, use the date and place in a hit from MyHeritage’s",
+  "checkpoint": "before sending identifying death search details about anyone who may be living to MyHeritage"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Virginia death, use the death date and place in MyHeritage’s",
+  "checkpoint": "before sending identifying death search details about anyone who may be living to MyHeritage"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Use the AIDs to find the respective pages",
+  "checkpoint": "Opening a printed-volume page by AID sends its published historical image code to ArkivDigital."
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Open the portrait page by its AID",
+  "checkpoint": "Opening a printed-volume page by AID sends its published historical image code to ArkivDigital."
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "For a historical home locality, choose the separate",
+  "checkpoint": "Population index searches send the historical locality and any entered identifying terms about a deceased resident to ArkivDigital"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Compare confirmed deceased residents in the separate",
+  "checkpoint": "Population index searches send the historical locality and any entered identifying terms about a deceased resident to ArkivDigital"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "for a historical Swedish locality and use an aircraft symbol",
+  "checkpoint": "The selected map area goes to ArkivDigital"
+ },
+ {
+  "recipe": "historical-place-name-resolution.md",
+  "kind": "third-party-tool",
+  "action": "ortsnamen.ch collection when it opens. Look up only the public place name.",
+  "checkpoint": "The Zürich place-name lookup sends the public locality entered to ortsnamen.ch."
+ },
+ {
   "recipe": "irish-chief-secretary-registered-papers.md",
   "kind": "third-party-tool",
   "action": "Search the [online catalogue]",
