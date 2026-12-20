@@ -811,7 +811,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("include the Network association and its possible disclosure in the access check", correction[:gate])
         self.assertIn("leave edits or removals of that association pending while you verify it", correction[gate:remove])
         self.assertIn("wrong saved Network citation or participant association is exactly identified", correction[gate:remove])
-        self.assertIn("verify that exact association is gone", correction[remove:])
+        self.assertIn("record the complete current set of affected participant–citation associations", correction[gate:remove])
+        self.assertIn("even for an already-listed source without an addition baseline", correction[gate:remove])
+        self.assertIn("Keep removal pending if the exact association or complete baseline is unverified", correction[gate:remove])
+        self.assertIn("the pre-removal set minus only the authorized association", correction[remove:])
+        self.assertIn("Verify that exact association is gone and the other relevant associations are retained", correction[remove:])
         self.assertIn("only once the removal and applicable audience checks are verified", correction[remove:])
         self.assertIn("same originally approved exact tree profile and census row", correction[remove:])
         self.assertIn("[saved Network participant and citation](#verify-the-saved-network-participant-and-citation) against the original approved profile and row", correction[remove:])
@@ -1194,6 +1198,19 @@ class InventoryTests(unittest.TestCase):
                          "keep the file local and exclude it from the prospective batch before selecting or dropping files"):
             self.assertIn(required, gate)
 
+    def test_familysearch_reconciles_every_approved_file_in_a_saved_memory_batch(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        batch = section(text, "### Review a Memory batch and its audience")
+        chosen = batch.index("record the exact final selection for this attempt")
+        visible = batch.index("In the authorized contributor’s Gallery, open each saved Memory")
+        reconciled = batch.index("Match the complete final selection one-to-one with the exact saved Memory references")
+        sharing = batch.index("For a verified item cleared to share")
+        self.assertLess(chosen, visible)
+        self.assertLess(visible, reconciled)
+        self.assertLess(reconciled, sharing)
+        self.assertIn("Record missing files, duplicate saves and unexpected items separately from unverified matches", batch[reconciled:sharing])
+        self.assertIn("Keep the affected items contributor-only and the batch incomplete", batch[reconciled:sharing])
+
     def test_familysearch_rechecks_interview_release_before_widening_visibility(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(
             encoding="utf-8"
@@ -1491,6 +1508,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even when the saved membership matches approval", exposure)
         self.assertIn("same authorized account and exact URL", exposure)
         self.assertIn("Leave the exposure unresolved and dependent sharing pending until that check succeeds", exposure)
+        contributor_checkpoint = "A corrective request to a Memory contributor can disclose the affected item, access incident and family associations."
+        contributor_action = "ask that verified contributor to handle the authorized restriction and confirm the saved result"
+        self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
+                       "action": contributor_action, "checkpoint": contributor_checkpoint}, INVENTORY)
+        check_entry(text, "contact", contributor_action, contributor_checkpoint)
+        self.assertIn("clear the verified contributor, private channel, exact message, Memory locator and any incident information",
+                      exposure[exposure.index(contributor_checkpoint):exposure.index(contributor_action)])
         release = album.index("Before any **Add** or drop, apply the [interview release rules]")
         selection = album.index("For any **Add** or drop, match every item")
         self.assertLess(release, selection)

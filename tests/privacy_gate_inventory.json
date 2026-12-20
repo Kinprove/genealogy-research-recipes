@@ -5701,6 +5701,12 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask that verified contributor to handle the authorized restriction and confirm the saved result",
+  "checkpoint": "A corrective request to a Memory contributor can disclose the affected item, access incident and family associations."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "publish",
   "action": "send the verified album link for ordinary use",
   "checkpoint": "The album link can expose its title, photos and family associations"
