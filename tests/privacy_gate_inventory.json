@@ -18811,9 +18811,39 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For an item saved as Public, ask a cleared non-contributor without Family Group access",
+  "checkpoint": "A viewer-check request can disclose the Memory URL and family associations to the recipient."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For a saved group audience, ask a cleared non-contributor whose access can come only through that group",
+  "checkpoint": "A viewer-check request can disclose the Memory URL and family associations to the recipient."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "publish",
   "action": "Use the pencil beside **Visibility** to change a saved Memory",
   "checkpoint": "Changing a saved Memory’s audience can expose the file, the people shown or named, and its displayed associations to additional FamilySearch viewers."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "After changing an item to Public, ask a cleared non-contributor outside all previously and currently selected Family Groups",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each newly added or retained Family Group, ask a cleared non-contributor whose access can come only through that group",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each removed group, ask a cleared non-contributor from that group",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association."
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
