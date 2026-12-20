@@ -199,4 +199,4 @@ No archive holding, catalogue structure or online service behaviour is asserted 
 - Genealogia FB (S49) — Reported municipal baptism-search method paraphrased with source attribution. Rights remain with their holders (adapted)
 - Kinprove workflow using the Arquivo Municipal Alfredo Pimenta catalogue description (S50) — FSL-1.1-MIT (kinprove-original)
 - Manuel Abranches de Soveral (S61), Genealogia FB contributors (S53, S55, S57, S59, S62 to S64) and Isabel Roma de Oliveira (S56) — Published procedures and examples paraphrased with source attribution. Rights remain with their holders (adapted)
-- Kinprove procedural synthesis using holding directories and official inventories S51, S52, S54, S58, S60 and S65 — FSL-1.1-MIT (kinprove-original)
+- Kinprove procedural synthesis using holding directories and official inventories S51, S52, S54, S58, S60, S65 and S66 — FSL-1.1-MIT (kinprove-original)
