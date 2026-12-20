@@ -310,8 +310,9 @@ abstract for Peder Edelberg, the stated placement on 3 September 1773 points to 
 institutional search. His reported death on 20 September 1792 dates a later event [S65].
 Check the original probate wording and the placement or admission entry for each case.
 
-**Try a name reported within the institution.** The Hjortlund and Kalvslund clergy
-return lists Bertel Struck’s fourth child as Dorthe and says Ribe Hospital called her
+**Try a name reported within the institution.** In Brejl’s edition of the Hjortlund and Kalvslund clergy
+return, Dorthe is the fourth child listed under Bertel Struck. Use the number as an entry
+locator and leave birth order open. The return reports that Ribe Hospital called her
 Dorthe Hjortlunds. Search the historical hospital records under both forms. Compare
 dates and other identifying details with the clergy household account before joining a
 hospital entry to the family [S66].

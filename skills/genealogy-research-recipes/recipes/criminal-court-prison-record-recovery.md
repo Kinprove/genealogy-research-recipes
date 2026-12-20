@@ -1,7 +1,7 @@
 ---
 id: "criminal-court-prison-record-recovery"
 title: "Trace a U.S. arrest or imprisonment to its trying court, prison and clemency records, with England/Wales and Swedish routes"
-summary: "Trace U.S., English, Welsh, Swedish, Finnish and Danish court, prison and clemency leads and remember that a state or local court's case file belongs to court case-file recovery."
+summary: "Trace U.S., English, Welsh, Swedish, Finnish and Danish arrest, court, prison and clemency leads and remember that a state or local court's case file belongs to court case-file recovery."
 kind: "records"
 scope: {"platforms": [], "tasks": ["Sing Sing name indexes"]}
 privacy: "living-person"
