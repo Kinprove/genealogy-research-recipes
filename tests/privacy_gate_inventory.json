@@ -7946,8 +7946,8 @@
  {
   "recipe": "rio-de-janeiro-consular-immigration-card-recovery.md",
   "kind": "third-party-tool",
-  "action": "Search for the deceased traveller by name",
-  "checkpoint": "The deceased traveller’s name and any identifying search dates go to MyHeritage or FamilySearch."
+  "action": "Have the researcher search for the deceased traveller by name",
+  "checkpoint": "The deceased traveller’s name and any identifying search dates go to the selected service."
  },
  {
   "recipe": "royal-navy-rating-service-and-ship-logs.md",
@@ -18742,5 +18742,23 @@
   "kind": "contact",
   "action": "stage a private Y-DNA test invitation to her paternal grandfather",
   "checkpoint": "Asking a tester, his family or a male-line relative to supply a sample or take a test"
+ },
+ {
+  "recipe": "enslavement-record-disclosure.md",
+  "kind": "upload",
+  "action": "Attach the source-cited extract as a Word or PDF file",
+  "checkpoint": "The submitter’s details and any family files, scans, estate records or questionnaire answers would go to 10 Million Names through its help center."
+ },
+ {
+  "recipe": "rio-de-janeiro-consular-immigration-card-recovery.md",
+  "kind": "third-party-tool",
+  "action": "have the researcher try the name on the passport for that trip in the same MyHeritage collection",
+  "checkpoint": "The deceased traveller’s name and any identifying search dates go to the selected service."
+ },
+ {
+  "recipe": "rootstech-on-demand-session-recovery.md",
+  "kind": "contact",
+  "action": "Send a brief class question only through a private route",
+  "checkpoint": "The user’s sender details, session title and class question would go to the speaker"
  }
 ]
