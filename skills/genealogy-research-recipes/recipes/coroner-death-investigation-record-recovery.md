@@ -42,4 +42,4 @@ In historical death inquiries, record the physical findings, symptoms reported b
 
 ## Return the finding and its limits
 
-Give the jurisdiction, name and date of death, case number, report component and status, and which version of the cause or manner was read. Use [U.S. vital registration coverage](us-vital-registration-coverage.md) or [Canadian provincial routing](canadian-provincial-record-routing.md) to find the separate death registration.
+Give the jurisdiction, name and date of death, case number, report component and status, and which version of the cause or manner was read. For a separate death record, use [U.S. vital registration coverage](us-vital-registration-coverage.md) for a U.S. death and [Canadian provincial routing](canadian-provincial-record-routing.md) for a Canadian death. For a Danish inquiry, use [Danish church-book recovery](danish-church-book-probate-recovery.md) to identify the parish and check whether a burial register survives for the year.
