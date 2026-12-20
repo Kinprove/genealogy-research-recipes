@@ -967,6 +967,10 @@ class InventoryTests(unittest.TestCase):
         text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
         actual = section(text, "### Verify actual recording access")
         self.assertIn("neither owns the exact tree being tested nor has invited access to it", actual)
+        request = actual.index("ask the verified viewer to check the exact recording")
+        self.assertIn("the account’s current membership lets it view the tree through the relevant public route", actual[:request])
+        self.assertIn("mark public access unverified and hold the request", actual[:request])
+        self.assertIn("a denial that might be explained by membership leaves the recording restriction or removal unverified", actual)
         self.assertIn("unless the verified release covers everything that viewer could reach on the proposed route, even for an expected denial", actual)
         self.assertIn("Use only the cleared public route to the exact recording", actual)
         self.assertIn("including private access through a linked tree", actual)
@@ -1071,6 +1075,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("without access to living profiles", release)
         self.assertIn("that exact viewer’s access on this tree to the recording or excerpt and, separately, any reachable transcript", release)
         self.assertIn("hold the invitation or widening", release)
+        self.assertIn("[sent-invitation containment check](#contain-a-sent-invitation-with-unsafe-permissions) immediately", release)
+        self.assertIn("even when the recipient, role and living-person permissions are unchanged", release)
+        containment = section(text, "## Contain a sent invitation with unsafe permissions")
+        self.assertIn("a delivered invitation could let someone reach an interview or transcript outside the narrator’s current release", containment)
+        self.assertIn("Use independent evidence tied to the exact invitation to confirm it can no longer grant unapproved access", containment)
         actions = (
             ("## Send an invitation link to one recipient", ("use **Invite link** → **Copy link**", "choose **Send Invites**")),
             ("## Recover a missing invitation", ("choose **Reinvite** from the row’s **Tools**",)),
@@ -1339,6 +1348,16 @@ class InventoryTests(unittest.TestCase):
         selection = album.index("For any **Add** or drop, match every item")
         before = album[:album.index("click **Add** for the verified Gallery selection")]
         self.assertIn("its complete saved membership by verified Memory references", before)
+        action = "ask the verified contributor to inspect that exact saved photo in their contributor view"
+        checkpoint = "An authorized contributor check can expose the exact Memory, its audience and family associations."
+        self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
+                       "action": action, "checkpoint": checkpoint}, INVENTORY)
+        check_entry(text, "contact", action, checkpoint)
+        contributor = before.split(action, 1)[1]
+        self.assertIn("complete saved contents, details, visibility and any saved Family Groups", contributor)
+        self.assertIn("have the contributor handle it under the [saved Memory restriction gate]", contributor)
+        self.assertIn("Limit the manager’s changes to the album membership", contributor)
+        self.assertIn("Keep the addition pending if required contributor evidence or a required correction is unavailable or unverified", contributor)
         self.assertIn("all and only those approved items are selected for the exact destination", before[selection:])
         self.assertIn("A selection count, matching title or thumbnail alone leaves identity unverified", before[selection:])
         self.assertIn("If you cannot confirm the exact selection or destination, keep the action pending", before[selection:])

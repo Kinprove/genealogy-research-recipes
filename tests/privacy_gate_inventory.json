@@ -5683,6 +5683,12 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask the verified contributor to inspect that exact saved photo in their contributor view",
+  "checkpoint": "An authorized contributor check can expose the exact Memory, its audience and family associations."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "link",
   "action": "For a photo contributed by someone else, use its existing Memory page",
   "checkpoint": "An album name and its item associations can disclose"
