@@ -1276,6 +1276,10 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("If the photo can be reached with an interview or story and its tag could identify the narrator", before_photo)
         self.assertIn("(#tag-a-person-in-a-story-or-audio-file) before entering a name", before_photo)
         self.assertIn("Keep the tag or profile link pending if the narrator’s terms are unknown or do not cover that identification", before_photo)
+        association = before_photo.split("Before attaching any profile to the photo", 1)[1]
+        self.assertIn("every reachable interview’s release covers the exact new association, route and audience", association)
+        self.assertIn("even if the linked profile belongs to someone else and the narrator remains anonymous", association)
+        self.assertIn("Keep the link pending if reach or release terms cannot be established", association)
 
     def test_familysearch_confirmed_wrong_tag_blocks_reliance_without_requiring_restriction(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
@@ -1548,13 +1552,14 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even when the saved membership matches approval", exposure)
         self.assertIn("same authorized account and exact URL", exposure)
         self.assertIn("Leave the exposure unresolved and dependent sharing pending until that check succeeds", exposure)
-        memory_checkpoint = "Checking the album through an added Memory can disclose the item, album and reachable family associations."
-        memory_action = "ask a separately cleared, independent Memory viewer to check the album from the exact added Memory"
+        memory_checkpoint = "Checking the album through an affected Memory can disclose the item, album and reachable family associations."
+        memory_action = "ask a separately cleared, independent Memory viewer to check the album from the exact affected Memory"
         self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
                        "action": memory_action, "checkpoint": memory_checkpoint}, INVENTORY)
         check_entry(text, "contact", memory_action, memory_checkpoint)
         linked_route = album[album.index(memory_action):share]
-        self.assertIn("starting from each added Memory separately from an album-link result", linked_route)
+        self.assertIn("both newly added Memories and retained Memories whose viewers could find a changed album", linked_route)
+        self.assertIn("starting from each affected Memory separately from an album-link result", linked_route)
         self.assertIn("Hold sharing if any required route remains unverified", linked_route)
         contributor_checkpoint = "A corrective request to a Memory contributor can disclose the affected item, access incident and family associations."
         contributor_action = "ask that verified contributor to handle the authorized restriction and confirm the saved result"
@@ -1621,7 +1626,7 @@ class InventoryTests(unittest.TestCase):
         self.assertLess(check, first_add)
         before_add = album[check:first_add]
         self.assertIn("(#use-a-current-viewer-access-result)", before_add)
-        self.assertIn("existing viewers who could discover the destination album through the Memory", before_add)
+        self.assertIn("each affected audience that could discover the destination album through the new Memory or a Memory already in that album", before_add)
         self.assertIn("including the album title, associated identifying details and other Memories", before_add)
         self.assertIn("Keep the addition pending if a required current viewer result", before_add)
         self.assertIn("Check the saved album and its resulting access separately after the addition", before_add)
