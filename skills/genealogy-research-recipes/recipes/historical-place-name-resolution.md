@@ -220,6 +220,12 @@ A place below the population threshold is outside the later list’s stated scop
 
 - **Riviere Hebere near Pisiquid.** Start with *R. Hebere* in the mid-1750s Nova Scotia map reproduced in Hebert's appendix (NMC 0018107) [S362], [S363]. Follow the St. Croix to the Meander and compare the junction with the Herbert near Mantua on the 2007 Hants County map [S364]. Check which reach each map labels and leave the household's residence open until a dated record places it [S362], [S363].
 
+- **Historical Hobart.** For a colonial record before 1 January 1856, try *Van Diemen’s Land*
+  as a jurisdiction search term. The Tasmanian government dates adoption of the name
+  *Tasmania* to that day. Keep the record’s actual place form with its date, and use
+  Tasmania to orient a modern map search. Verify the event’s locality and jurisdiction in
+  a contemporary record. [S504]
+
 ## 4. Convert phonetic and translated forms back to the source language
 
 - Map each syllable and regional term into the source language, for example Middle→Mittel and Lower Franconia→Unterfranken. Check the national gazetteer first (Meyers), then the alphabetical list in the regional (state-level) gazetteer, in this case Bavaria's [S12].
@@ -240,6 +246,13 @@ A place below the population threshold is outside the later list’s stated scop
 
 - **An Estonian locality in KNAB.** Use Junkers's lead from the National Archives' genealogy guide to the Institute of the Estonian Language's Place Names Database [S387 @2026-12-12], [S388 @2026-12-12]. Search only the public place name and select *name variants* in the English form. Enter *Polva* for *Põlva*, or use the Estonian form to keep the diacritics. Check the feature abbreviation for each hit, such as *t* for a farm or *ms* for a manor [S389 @2026-12-12]. Keep both types in play when the record leaves the feature type open, and verify each plausible match in a period source.
 
+- **Historic names on a modern map.** If a WikiTree Plus pin or another map lead shows a modern
+  place label, open the possible GeoNames feature and inspect **Alternate names**. Record its
+  feature ID, the language and any historical designation or period shown. Istanbul feature
+  `745044` lists English *Constantinople* as historic and gives no dates in that row. Check
+  the name and locality in a source dated to the event before assigning the place.
+  [S502 @2026-12-20] [S503 @2026-12-20]
+
 - **A German village name in a Czech parish register.** In the Czech web version of Mapy.com, centre the map over the likely area within today's Czech Republic and select the 19th-century archival layer (Second Military Survey, 1836–1852) [S304 @2026-12-11]. Locate the German label on the survey and switch back to the modern map at the same spot to look for the present-day name, following Lednická's advice [S303 @2026-12-11]. Verify the candidate and the serving parish for the event date before choosing registers.
 
 - **German, Polish and Ukrainian names in Volhynia.** Look up the German or German-rendered name in the SGGEE *Volhynian Gazetteer* [S67], [S329]. Read the Polish form before the slash and the romanized Ukrainian form after it in parentheses, then take the Cyrillic form from the *Ukrainian name* column when supplied [S329], [S330]. Keep same-named rows separate. For a row marked *lost*, carry the coordinates as a lead to the former site and check it on a map from the event period [S329], [S330].
@@ -259,6 +272,13 @@ A place below the population threshold is outside the later list’s stated scop
 - **A hometown in a relief committee's name.** Use the place-name form embedded in the committee's name as a lead to the community it aided, as in Soyer's Brisker example from the available excerpt [S427†]. For *Brisker*, look under *Brisk* and *Brest-Litovsk* [S429], [S430]. Keep the committee's own location separate from the hometown it names and verify a person's origin in a dated record (§7).
 
 ## 5. Look below the settlement level, and resolve nicknames
+
+- **Zürich settlement and field names.** From the Zürich State Archives’ *Zürcher Geschichte*,
+  follow **Gesamtbestand Siedlungsnamen und Flurnamen des Kantons Zürich** to the combined
+  ortsnamen.ch collection when it opens. Look up only the public place name. Keep plausible
+  settlement and field-name candidates separate, even when they share a spelling. Use a dated
+  record or map to establish which feature the source names. The archive also links a
+  settlement-only GIS view. [S501 @2026-12-20]
 
 - **A Swedish church-book residence called Bryggeriet.** Test the town-block reading, following the suggestion from the available excerpt [S436†]. Check the parish on a dated town plan and compare the entry with any block (*kvarter*) and lot (*tomt*) labels [S437], [S438]. Read a form such as *Bryggeriet 4* as a candidate lot number within the block. Check a dated plan or description for a brewery building before assigning that feature to the residence.
 
@@ -332,6 +352,14 @@ A place below the population threshold is outside the later list’s stated scop
 - Plot each candidate against dated county boundaries, for example in the Newberry Library’s Atlas of Historical County Boundaries. List the counties that might hold records for the event date [S5], [S7]. For Small, Idaho, check Fremont County on the 1909 map, before Clark County was created in 1919 [S15].
 - When a valley crosses a county or state boundary, follow travel along the valley and check marriage records on both sides until dated residence or marriage evidence narrows the search [S8].
 - Measure each candidate’s distance from independently documented family places, comparing like feature classes. Use proximity to prioritise records to check [S9].
+
+- **A death on a sea voyage.** Separate the ports named in a report from its statement of
+  where the person died. The Australian National Herbarium’s account and reproduced
+  *Daily Telegraph* notice place Isaac Robinson’s death aboard ship at sea on 19 November
+  1912 on a voyage described as Norfolk Island to Sydney. [S505] Susan Prior reproduces
+  a separate *Evening News* report that mentions departure from Vila and gives a position
+  for the burial at sea. Keep the position with the burial. Check the original reports
+  and the ship’s itinerary before assigning a precise voyage leg or location for the death. [S506]
 
 - **A nearby town in a travel description.** Use the town to orient the search along the route, then plot the named feature against the jurisdiction at the event date. For the Mankala rapids described in the *Maamme* commentary [S343], use Heinola as a waypoint in the route brochure [S344] and place the rapids on the Kymijoki in Iitti [S345].
 

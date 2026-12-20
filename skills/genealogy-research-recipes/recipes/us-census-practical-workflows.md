@@ -135,6 +135,14 @@ Use the enumerator's instructions to interpret race, sex and marital status on a
 
 Before calculating a birth-year range, check the age unit. An entry such as 10/12 represents ten months. If a years-only formula rejects it, keep the literal age, unit, person and locator and leave the calculation unresolved [S71].
 
+When testing a proposed photograph date for a child on a 1940 schedule with the 1 April
+reference date, calculate the age from a documented birth date at 12:01 a.m. on 1 April 1940.
+Compare completed years with column 11 for a child aged one or older. For a younger child,
+use the schedule’s completed-months table. Keep the reported age, the birth record and the
+calculation separately cited. If the ages conflict, use the documented birth date and independent
+evidence of when the photo was taken to test the proposed date. Keep the identification
+provisional until other evidence supports it. [S109] [S552]
+
 ## Choose a recipe
 
 | Problem | Recipe | Deliverable |
@@ -371,6 +379,14 @@ For the part of Indian Territory that became Love County, Oklahoma, use Chickasa
 Use the ward in each page heading to compare a marriage bondsman and the couple in the 1860 New Orleans free-population schedules [S366] [S367]. Record a shared ward as a locality match even if the entries are several pages apart [S364] [S365]. Leave the distance between households and any relationship unresolved.
 
 Use the prior-residence lead from the available excerpt [S347] in the 1940 population schedule. For a person aged five or older, put the answer from columns 17–20 in the timeline under 1 April 1935. `Same house` points to the same building on the two reference dates. `Same place` points to a different dwelling in the same locality, so look for a separate historical address. Read `R` as rural and use the recorded county and state to focus the search. Leave the exact move date and any intermediate addresses open. [S109]
+
+On the general 1900 population schedule, read `O` in column 25 on the head’s line as reported
+ownership for that census family. A qualifying interest could be held by another family member
+and could include partial title, a life estate or a contract for a deed. A boarder’s interest did
+not qualify. Use the mark to start a [land-record search](land-index-book-series-recovery.md)
+under plausible family members’ names in the recording jurisdiction supported by the evidence.
+Keep the titleholder and nature of the interest open until a deed or other title record identifies
+them. [S108]
 
 Follow the housing comparison from the available excerpt [S347] by reading tenure and amount together on the head's line. Use columns 7–8 in 1930 and 4–5 in 1940. An amount beside `O` gives reported home value and an amount beside `R` gives reported monthly rent or its estimate. Read the separate farm-residence answer in column 10 or 6, respectively. In 1930 a farm family's column 8 was to be left blank. Check dated addresses and deeds for any proposed move or purchase and leave ownership by a particular household member open. [H1] [S109]
 
@@ -721,6 +737,12 @@ On a 1950 Form P12A, P12B or P12C from a self-enumeration district in Ingham or 
 
 For a pre-1940 return, leave the informant unknown unless the record identifies one. When an age, name or other detail conflicts with a signed or first-person source, keep an outside informant such as a neighbor open as a possible explanation. The head's name alone supplies no attribution. [S221] [S234]
 
+If `No` in 1900 column 24 conflicts with independent evidence that the census interview was
+conducted in English, check whether that evidence identifies who answered. For a boarder or
+lodger, the instructions allowed the woman keeping the household to supply missing details on
+a follow-up visit. Record proxy reporting as a possibility and keep the respondent and interview
+language unresolved unless there is evidence for each. [S108]
+
 When a 1920 boarder's recorded age or birthplace conflicts with other evidence, consider that the boarding-house keeper may have answered [S470]. The instructions allowed another person to supply an absent resident's details [S219]. Preserve the conflicting answers and test the match against a dated record in which the boarder supplied the information. Leave the census informant unknown unless identified.
 
 For 1950 Form P1, use the person marked **Head** even when a husband is present elsewhere in the roster. The dwelling fields are usually entered on the head's line. Leave the informant unknown unless an entry identifies one. Read item 7 surname first, follow a surname dash to the preceding entry within the household, and use the form's listing order when the household continues over a page. Trace item 8 to the stated referent. A lodger's wife is related to the lodger, and an institutional label such as `Patient` describes the person's position at the institution. [S170] [S172]
@@ -759,7 +781,7 @@ In 1940, read column 14 for the highest grade completed. Read `H-3` as the third
 
 Column 13 of the 1860 free-population schedule covers free people over age 20 [S316]. For a person recorded as 20 or younger, mark a blank `not_asked` and leave reading and writing ability unknown. Check another return in which the person was eligible for the literacy inquiry [S501, advice from the available excerpt].
 
-Compare reading and writing separately across returns for the same person. In 1870 columns 16–17 and 1880 columns 22–23, a mark records inability [S297] [S103]. In 1900 columns 22–23, read the `Yes` or `No` answers for each ability and keep the English-speaking answer separate [S108]. For each skill, bracket a change in reported ability between the last comparable report of inability and the first subsequent report of ability [S349]. Keep a blank or out-of-scope answer out of the bounds and leave when or how the person learned unresolved.
+Compare reading and writing separately across returns for the same person. In 1870 columns 16–17 and 1880 columns 22–23, a mark records inability [S297] [S103]. In 1900, keep the reading and writing answers in columns 22–23 separate from the speaking answer in column 24. For someone aged ten or older, a `No` in column 24 records reported inability to speak English. A blank there for a child under ten is `not_asked` [S108]. For each skill, bracket a change in reported ability between the last comparable report of inability and the first subsequent report of ability [S349]. Keep a blank or out-of-scope answer out of the bounds and leave when or how the person learned unresolved.
 
 For an own-account entry [S268, advice from the available excerpt], read `OA` in 1910 column 20 and 1920 column 28 and `O` in 1930 column 27 as self-employment without hired help in the reported business [S85] [S219] [H1]. Read `OA` in 1940 column 30 the same way, allowing for unpaid family help [S109]. In 1950, leave hiring unresolved when item 20c gives `O`, which also covers operators who hired workers [S172] [S269].
 
@@ -864,6 +886,13 @@ For the 1940 informant, paragraph 446 specifies a circled X for a household resp
 7. Store literal statement, calculation, proposed event, and supporting record in separate fields. Keep immigration and naturalization statements as leads to the relevant documentary records rather than exact events established by the census alone.
    Extract the language or mother tongue separately from the stated country of birth. In a multinational state, a language such as Magyar can suggest further regions and record languages to investigate [S66], [S194], [S67]. Compare the community, religion and historical boundaries before proposing a birthplace.
 
+In the 1900 Soundex key, `ML` means mother-in-law and `Sml` means stepmother-in-law. Keep the
+card code separate from the wording in column 4 of the general population schedule. Read that
+relationship from the perspective of the listed head. If the woman may be the mother or
+stepmother of the head’s spouse, compare a record naming the spouse’s parents with records of
+the relevant marriages before assigning the link. Include prior spouses in the check when the
+head remarried. [S108] [S553]
+
 On an 1880 return with multiple `Wife` entries in one household, keep each designation on its own line [S415]. Read a bare `Daughter` in column 8 as a relationship to the head [S317]. Assign a daughter to a particular mother only when a record supports that link. Leave maternity open when the roster order supplies the only clue.
 
 When a young person on an 1870 farm household roster is listed as a farm laborer, keep live-in employment among the explanations for co-residence [S455] [S544]. Treat the occupation as a work clue and leave both kinship and the employer open.
@@ -914,7 +943,12 @@ When testing a proposed parent named in the 1850 census, compare that person's b
 
 When a woman is named in an 1870 roster but missing from the linked 1880 household, compare her birthplace in 1870 column 10 with the mother's birthplace in 1880 column 26 on each proposed child's line [S455] [S545] [S544]. Keep each answer with its own locator and carry different places as separate clues. Leave maternity open unless other evidence links her to each child.
 
-Use a reported duration in the United States to set a passenger-list search window [S306]. In 1900, column 17 gives completed years since arrival and includes a `0` for less than one year. Subtract the duration from 1900 and include the preceding calendar year in the search window. Preserve the separate immigration year in column 16 even if it conflicts [S304]. On a surviving 1890 population return, inquiry 13 asked the number of years of U.S. residence only of foreign-born males aged 21 or over. If the reported residence appears to date from arrival, use the subtraction as an approximate search lead [S307]. Carry the literal answers and estimates separately into [immigration record recovery](usa-immigration-search-recovery.md).
+Use a reported duration in the United States to set a passenger-list search window [S306]. In 1900, column 17 gives completed years since arrival and includes a `0` for less than one year. Subtract the duration from 1900 and include the preceding calendar year in the search window. For each foreign-born person with both answers, check whether the year in column 16 falls in the window from that person’s column 17. Keep both readings and flag a conflict on the person’s line if they disagree [S108] [S304]. On a surviving 1890 population return, inquiry 13 asked the number of years of U.S. residence only of foreign-born males aged 21 or over. If the reported residence appears to date from arrival, use the subtraction as an approximate search lead [S307]. Carry the literal answers and estimates separately into [immigration record recovery](usa-immigration-search-recovery.md).
+
+Compare these results across members of the 1900 household. Use agreement to prioritize an
+arrival period and keep differing years as separate leads. To test whether they traveled
+together, check whether arrival records identify each person on the same voyage. Record the
+vessel, port, date and each person’s page and line where available. [S108] [S554]
 
 Compare the 1900 immigration year and the window calculated from reported years in the United States [S304] with the interval suggested by the dates of successive births abroad and then in the United States [S497]. Use that interval as a provisional family arrival window. Check whom each birth places before applying the window to an individual. If the immigration year in 1910 column 15 is hard to read [S483], test each plausible reading against the 1900 answers, the immigration year in 1920 column 13 [S219], and the family arrival window [S497]. Use agreement to prioritize an arrival year for follow-up. Keep the alternatives with the 1910 locator while the image remains ambiguous.
 
