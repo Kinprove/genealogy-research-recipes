@@ -1328,7 +1328,7 @@ cemetery, and take the cemetery and plot from the cemetery's own record (Section
 description names no date range and no contributing firms or cemeteries, so a miss is not a
 negative.
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
 
 For an additional Queensland index, have the researcher search *Australia, Queensland
 Burials*, collection `20817`, manually in their own MyHeritage account if available. The
@@ -1368,7 +1368,7 @@ both are given. [P343 @2026-12-11] [P348 @2026-12-11] Use the City of Winnipeg�
 to check the location for those three municipal cemeteries. Leave other Winnipeg cemeteries
 in play after a miss. [P349 @2026-12-11]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
 
 For Auckland, have the researcher search MyHeritage’s *New Zealand, Auckland Burials*,
 collection `20152`, manually in their own account if available. The catalogue credits
@@ -1390,14 +1390,14 @@ by first or middle name or a death-year range if needed. The council lists Hamil
 Hamilton West and Hamilton Park at Newstead, with records back to the 1860s. Keep other
 grounds in play after a miss. [S300 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
 
 Have the researcher search *New Zealand, Hamilton City Burials*, collection `20174`,
 manually in their own MyHeritage account if available. MyHeritage’s 2022 release names
 the collection. Have the researcher check its supplier before treating agreement with a
 council hit as independent. [S301]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
 
 For a Scottish gravestone or memorial, have the researcher search MyHeritage’s
 *Scotland, Gravestones and Memorials*, collection `20200`, manually in their own account
@@ -2747,7 +2747,7 @@ Gloucestershire Archives list the cemetery records they hold [P126 @2026-11-14].
 published register first where one exists, such as Birmingham's, digitised to 2014
 [P125 @2026-11-14].
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
 
 For Birmingham, have the researcher search MyHeritage’s *England, Birmingham Burials*,
 collection `20169`, manually in their own account if available. Its catalogue describes
