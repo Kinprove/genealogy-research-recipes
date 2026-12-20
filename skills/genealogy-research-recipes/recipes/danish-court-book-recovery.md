@@ -18,6 +18,15 @@ router: {"section": "Nordic countries", "group": "Denmark, Norway, Sweden and Ic
 
 Start with the historical locality, approximate case date and any court name in the lead. Use this route for court sittings of a town *byfoged*, a district *herred* or a *birk*. For a regional appeal, use the [Viborg Landsting route](danish-viborg-landsting-record-recovery.md) where applicable. Route a death inventory or division of an estate through the [Danish probate authority](danish-church-book-probate-recovery.md). For a property register called *tingbog*, use the [land register route](land-index-book-series-recovery.md).
 
+## Contents
+
+- Identify the creator and open the volume
+- Carry an abstract into the original
+- Follow a cited decision or resumed sitting
+- Separate dated facts within the case
+- Check unfamiliar court-book terms
+- Sources
+
 ## Identify the creator and open the volume
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A place search sends the historical locality and any date filter entered to DigDag. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting. Use historical place information only and keep person names local.
