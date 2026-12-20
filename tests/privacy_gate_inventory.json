@@ -19298,19 +19298,13 @@
  {
   "recipe": "family-photograph-attribution-and-dating.md",
   "kind": "export",
-  "action": "Save an edited image in its original format only in its verified folder",
-  "checkpoint": "An edited image or sidecar can still carry identifying location fields or preview pixels."
- },
- {
-  "recipe": "family-photograph-attribution-and-dating.md",
-  "kind": "export",
   "action": "export a fresh opaque delivery file into the verified folder",
   "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
  },
  {
   "recipe": "family-photograph-attribution-and-dating.md",
   "kind": "export",
-  "action": "export a fresh, flattened delivery file containing only the cleared pixels into the verified folder",
+  "action": "Build a fresh delivery file in the verified folder from the complete cleared pixels and explicitly approved metadata",
   "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
  },
  {
@@ -19322,7 +19316,7 @@
  {
   "recipe": "family-photograph-attribution-and-dating.md",
   "kind": "export",
-  "action": "Save any edited sidecar in its verified folder",
+  "action": "Build each outgoing XMP sidecar as a fresh file in its verified folder",
   "checkpoint": "An edited image or sidecar can still carry identifying location fields or preview pixels."
  },
  {

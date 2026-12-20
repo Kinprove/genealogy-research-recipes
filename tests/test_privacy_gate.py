@@ -339,6 +339,37 @@ class InventoryTests(unittest.TestCase):
         }, INVENTORY)
         check_entry(coverage, "third-party-tool", action, checkpoint)
 
+    def test_photo_gps_read_follows_verification_of_the_intended_frame(self):
+        text = (RECIPES / "family-photograph-attribution-and-dating.md").read_text(
+            encoding="utf-8"
+        )
+        gps = section(text, "### Read GPS metadata from the file or archive member")
+        selection = gps.index("Use `seek()` with the intended page’s zero-based frame number")
+        directory = gps.index("GPS directory is referenced from that frame’s own TIFF directory")
+        read = gps.index("read `getexif().get_ifd(ExifTags.IFD.GPSInfo)`")
+        self.assertIn("confirm the selection with `tell()`", gps[selection:directory])
+        self.assertLess(selection, directory)
+        self.assertLess(directory, read)
+        self.assertIn("leave the location unresolved", gps[directory:read])
+
+    def test_photo_delivery_rebuilds_metadata_only_and_sidecar_outputs(self):
+        text = (RECIPES / "family-photograph-attribution-and-dating.md").read_text(
+            encoding="utf-8"
+        )
+        image = "Build a fresh delivery file in the verified folder from the complete cleared pixels and explicitly approved metadata"
+        sidecar = "Build each outgoing XMP sidecar as a fresh file in its verified folder"
+        check_entry(text, "export", image,
+                    "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata.")
+        check_entry(text, "export", sidecar,
+                    "An edited image or sidecar can still carry identifying location fields or preview pixels.")
+        image_build = text[text.index(image):].split("\n\n", 1)[0]
+        self.assertIn("including for metadata-only edits and single-image TIFFs", image_build)
+        self.assertIn("Keep the original local and leave its container, metadata blocks, previews and other opaque payloads out",
+                      image_build)
+        sidecar_build = text[text.index(sidecar):].split("\n\n", 1)[0]
+        self.assertIn("using only explicitly approved fields", sidecar_build)
+        self.assertIn("Omit a sidecar if you cannot rebuild or verify it", sidecar_build)
+
     def test_trove_keyword_fallback_checks_the_combined_query(self):
         recipe = "australia-nz-record-routing.md"
         text = (RECIPES / recipe).read_text(encoding="utf-8")

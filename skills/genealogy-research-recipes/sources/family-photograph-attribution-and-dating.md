@@ -406,6 +406,10 @@
 - **S364:** Pillow, [PNG reader source, PngImageFile.getexif](https://pillow.readthedocs.io/en/stable/_modules/PIL/PngImagePlugin.html#PngImageFile.getexif). The PngImageFile.getexif implementation read on 2026-12-20. When EXIF is absent from the already read metadata, it calls load before reading EXIF. The implementation documents the decode path and supplies no peak memory bound for a particular file.
 - **S365:** State Archives of North Carolina, [Miscellaneous Postcards](https://appx.archives.ncdcr.gov/findingaids/PHC_120_Miscellaneous_Postcard__.html). Series 2, PhC.120.2.524, Scope and Contents and On back notes read in the public capture on 2026-12-20. The note labels the Durham West Main Street view, credits Acmegraph and describes the postmark and correspondence on the reverse. Neither face of the card was inspected.
 
+- **S366:** Pillow, [Reading multi-frame TIFF images](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#reading-multi-frame-tiff-images). Reading multi-frame TIFF images read 2026-12-20. The handbook documents zero-based frame selection and confirmation with seek and tell.
+- **S367:** Pillow, [TIFF loader source](https://pillow.readthedocs.io/en/stable/_modules/PIL/TiffImagePlugin.html). The TIFF open and seek implementations read 2026-12-20. The loader opens frame 0 and loads the selected TIFF directory and reloads EXIF when seeking. Verify the metadata’s attribution to the intended capture in the individual file.
+- **S368:** LibTIFF, [TIFFWriteDirectory](https://libtiff.gitlab.io/libtiff/functions/TIFFWriteDirectory.html). The TIFFRewriteDirectory description read 2026-12-20. It documents writing a replacement directory at the end of the file and updating the preceding pointer. The procedure for a particular editor remains a separate check.
+
 ## Credits
 
 - Kaisa Kyläkoski / Sukututkijan loppuvuosi and Dzen community post excerpt, cited as S294 and S298 — Rights retained by the rights holders, with short attributed adaptations (adapted)
@@ -531,3 +535,5 @@
 - LibTIFF (S363) — TIFF alpha decoding documentation paraphrased (adapted)
 - Pillow (S364) — PNG EXIF handling paraphrased with source attribution (adapted)
 - State Archives of North Carolina (S365) — Postcard finding-aid details paraphrased with attribution (adapted)
+- Pillow (S366–S367) — Multi-frame TIFF navigation and metadata behavior paraphrased with source attribution (adapted)
+- LibTIFF (S368) — TIFF directory rewrite behavior paraphrased with source attribution (adapted)
