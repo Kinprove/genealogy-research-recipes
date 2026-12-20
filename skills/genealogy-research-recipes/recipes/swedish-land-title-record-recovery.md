@@ -20,17 +20,17 @@ Use this recipe when a Swedish deed, parish entry or farm name is the starting p
 
 ## Identify the parcel
 
-For a title-book search starting from the site alone, navigate to it on Lantmäteriet's *Min karta*. Turn on *Fastighetsgränser* and right-click the parcel for the current *fastighetsbeteckning* [S15 @2026-12-12]. Match it to the period designation through the Swedish property-book route below before selecting a volume.
+For a title-book search starting from the site alone, navigate to it on Lantmäteriet's *Min karta*. Turn on *Fastighetsgränser* and right-click the parcel for the current *fastighetsbeteckning* [S15 @2026-12-12]. Use the current-parcel history below to identify the period designation before selecting a volume.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A Historiska kartor search sends the historical locality, survey action and any public parcel identifier entered to Lantmäteriet. Follow the [privacy gate](../SKILL.md#privacy-gate) and keep names and current residential addresses local.
 
 For an obsolete mid-twentieth-century designation, find a local sheet of *Ekonomiska kartan* (1935–1978) in *Historiska kartor*. Use the county sheet index if you need the sheet number. Check the sheet date and compare the full parcel label, including its number. [S21 @2026-12-19] [S22 @2026-12-19]
 
-For a village holding number from a *husförhörslängd*, use the survey year to choose a route. For a survey through 1875, look for the local *laga skifte* in *Historiska kartor*. Choose *Sök detaljerade kartor*, select the county and municipality with locality or the parish, then choose *Laga skifte* under *Åtgärd*. Match the numbered holding against the map and its description. Check whether the map depicts the building before using it as a locator in the title books. [S22 @2026-12-20] [S23 @2026-12-20] [S37 @2026-12-20]
+For a village holding number from a *husförhörslängd*, use the survey year to choose a route. For a survey through 1875, look for the local survey in *Historiska kartor*. Choose *Sök detaljerade kartor* and select the county and municipality with locality or the parish. Set *Åtgärd* to the action documented on a [register card](land-index-book-series-recovery.md#swedish-property-books-follow-rooms-and-changed-parcel-identifiers) or another reliable locator. Leave *Åtgärd* blank when the action is unknown. Use *Laga skifte* only for that action. Match the numbered holding against the map and its description. Check whether the map depicts the building before using it as a locator in the title books. [S22 @2026-12-20] [S23 @2026-12-20] [S37 @2026-12-20]
 
 Lantmäteriet’s service guide gives 1875 as the upper display limit for files from *Lantmäterimyndigheternas arkiv*. Check the years present for each locality. The *Ekonomiska kartan* sheets belong to *Rikets allmänna kartverks arkiv* and follow that map series’ own dates. [S37 @2026-12-20] [S38 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: request --> A cadastral-file request sends the historical locality and survey locators, plus any required reply details, to Lantmäteriet’s customer centre. If the file may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
+**Privacy gate:** <!-- privacy-gate: request --> A cadastral-file request sends the historical locality and survey locators, plus any required reply details, to Lantmäteriet’s customer centre. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Lantmäteriet’s customer centre. If the file may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
 
 For a survey after 1875, or an earlier survey file you cannot locate in the portal, request the cadastral file through Lantmäteriet’s customer centre. Use the historical parcel designation, locality, survey year and any act reference to identify it. Compare the map with the accompanying description when the file is available. [S37 @2026-12-20] [S23 @2026-12-20]
 
@@ -40,9 +40,13 @@ A village survey may omit the farm. Riksarkivet’s Ollarsgården example report
 
 For a historic Göteborg site with an uncertain building location, search Regionarkivet’s *Ritningsregistret* by site or building name. Open the detailed entry for its date and reference. The catalogue lists a 1928–1929 map of Slottsskogen under series C, no. 9251. Check the map or drawing itself against the period parcel designation before choosing a title series. [S24 @2026-12-19] [S25 @2026-12-19]
 
-**Privacy gate:** <!-- privacy-gate: request --> A parcel-history request sends the parcel locators, the fields needed and the requester’s reply email to Lantmäteriet. Keep names and living people’s addresses local. If anyone concerned may be living, follow [Record requests](../SKILL.md#record-requests) and keep the request local until the gate is satisfied.
+**Privacy gate:** <!-- privacy-gate: request --> A parcel-history request sends the parcel locators, the fields needed and the requester’s reply email to Lantmäteriet. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Lantmäteriet. Keep names and living people’s addresses local. If anyone concerned may be living, follow [Record requests](../SKILL.md#record-requests) and keep the request local until the gate is satisfied.
 
-If you can supply the full designation the form requires, request parcel history through Lantmäteriet’s *Ta del av allmän handling* under *Uppgifter ur fastighetsregistret*. Put the obsolete designation in the description and ask for the re-registration reference or the unit it was deregistered into, with the act reference. The standard extract gives selected fields. Check the cited cadastral act to identify the actual change. If you have only an incomplete designation, continue identifying the parcel before ordering. [S26 @2026-12-19] [S27 @2026-12-19] [S28 @2026-12-19]
+If you can supply the full designation the form requires, request parcel history through Lantmäteriet’s *Ta del av allmän handling* under *Uppgifter ur fastighetsregistret*. The standard extract gives selected fields, so specify the historical fields you need. If you have only an incomplete designation, continue identifying the parcel before ordering. [S26 @2026-12-20] [S27 @2026-12-20]
+
+From a current designation, request *Tidigare fastighetsbeteckning* with the recorded dates and act references, and *Ursprung* for any parent properties. Follow the cited cadastral acts to verify which earlier units contributed to the present parcel and how. Keep distinct parents separate and leave the period designation open if the necessary link is missing. [S40 @2026-12-20] [S23 @2026-12-20] [S28 @2026-12-20]
+
+From an obsolete designation, put it in the request description and ask for the re-registration reference or the unit it was deregistered into, with the act reference for the change. Use that act to verify the successor. [S26 @2026-12-20] [S28 @2026-12-20]
 
 ## Choose the book for the place and date
 
@@ -106,11 +110,11 @@ Keep the last registered title dated when there is a gap after a death. Lantmät
 
 ## Request the title act
 
-**Privacy gate:** <!-- privacy-gate: request --> A title-act request to Riksarkivet sends parcel and act locators and the reply details the archive requires. If the record may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
+**Privacy gate:** <!-- privacy-gate: request --> A title-act request to Riksarkivet sends parcel and act locators and the reply details the archive requires. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Riksarkivet. If the record may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
 
 For an act registered before 1 June 2008, request the title act from Riksarkivet. Use the registration date and act or paragraph number from the title entry where known. Check the named holder for older city records. Stockholm City Archives lists its local holdings to the 1930s and points to Riksarkivet’s order form. [S26 @2026-12-19] [S19 @2026-12-19] [S36 @2026-12-19]
 
-**Privacy gate:** <!-- privacy-gate: request --> A title-act request to Lantmäteriet sends parcel and act locators and the requester’s reply email. If the record may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
+**Privacy gate:** <!-- privacy-gate: request --> A title-act request to Lantmäteriet sends parcel and act locators and the requester’s reply email. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Lantmäteriet. If the record may concern a living person, keep the request local until the [Record requests](../SKILL.md#record-requests) gate is satisfied.
 
 For an act registered on or after 1 June 2008, request the title act from Lantmäteriet under *Akt/akter* in *Ta del av allmän handling*. Use the act designation in *Aktbeteckning* and describe the title document you seek. [S32 @2026-12-19] [S26 @2026-12-19]
 
