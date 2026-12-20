@@ -50,9 +50,118 @@ In Nørgaard-Pedersen’s published Skanderup Birk abstract, the 26 March 1686 p
 
 For both Skanderup sittings, open [Skanderup Birkedommer, Justitsprotokol](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/35/522927/20146064), item **1684–1687**. [S7 @2026-12-19]
 
+## Separate dated facts within the case
+
+Treat a numbered call on the *sandemænd* as a step toward their oath. Match later entries by
+people and incident. In the Skanderup abstracts, the tree-damage notice of 27 March 1663 and
+the call over a tithe-collection incident on 28 August 1668 identify distinct proceedings. For the drowning at
+Gesing mill, follow the first call of 12 August 1664 to the inspection and sworn finding of
+9 September. The second call beside the first concerns a different case. Cite the oath and
+any inspection under the entry that records each one. [S8]
+
+When a sitting has several people called in the same proceeding, check each person's
+appearance, any excuse the court accepted and the individual disposition. In the Kolding
+abstract for 4 September 1678, the court fined Rasmus Buchholt for disobedience and cleared
+Johan Ravn on the basis of lawful excuse. Keep a continuance under its own date and follow
+it to the relevant ruling. [P4]
+
+When a *skudsmål* describes an officeholder, record the witness groups, conduct and any
+stated period of service as of that sitting. The Hads abstracts distinguish the twenty-four
+men who testified about a bailiff’s conduct on 13 May 1661 from the two groups who testified
+about a clerk on 22 December 1662. The latter report twenty-seven years of service. Look for
+a dated appointment instrument before entering a start date. [P1]
+
+In a *stokkenævn*, recover the listed attesters and attribute each statement to the person
+or group that gave it. The Jerslev abstract for 4 November 1652 gives the subject’s service,
+birthplace and parents and signals a list of twenty-four men. The 6 September 1655 entry
+records a father obtaining a panel for an absent son. Keep statements of parentage,
+residence and character separately, and check the original for the speakers and their basis
+for knowledge. [P2]
+
+When a court seeks an older debt from a relative, record each person’s stated role and
+residence. Follow accounts and judgments separately. The Århus debt list names a daughter
+in Holme in relation to her father’s debt in Viby and cites a 5 March 1632 account and a
+27 May 1648 Viby birketing judgment. [P5] For a tenant’s arrears, likewise keep predecessors’
+reported annual payments separate from the obligation the current ruling imposes. The
+Smidstrup entry points to two Børglum birketing testimonies on different dates. Verify which
+claim each supports. [P6]
+
+Keep a principal, representative and act on separate fields. In the Århus abstracts,
+Jørgen Nielsen conveyed three booths on Maren Clemendsdatter’s behalf under expressly stated
+authority. In the 25 August 1701 case, Peder Sørensen appeared for Rasmus Værn and had used
+a written summons. The latter identifies the representative and a procedural paper. Look
+separately for the *fuldmagt* and whether the entry says it was produced or requested. [P3]
+
+Date residence statements to the sitting that reports them. The 11 September 1665 Randers
+abstract distinguishes Las Tistrup’s former residence in Kristrup from his residence in
+Tåning in Voer herred. On 24 February 1668, the abstract places Christen Jensen in Hove near
+Mariager and records earlier occupancy of the provost’s farm in 1660–1664. Keep both places
+and any stated occupancy dates. Enter a move date only if the evidence supplies one. [S6]
+
+When minutes cite a care or schooling agreement, take the promised terms from the
+instrument and use separate testimony for what occurred. The 30 March 1685 Randers abstract
+cites a 28 January 1668 undertaking and a 22 August 1668 probate document at (57)–(58).
+The following testimony reports that Oluf Rasmussen was removed from school and took up
+herding at Aldrup. Keep the promised schooling, board and clothing distinct from the actual
+attendance or residence the testimony describes. [S6]
+
+Copy a named demand, the respondent’s argument and the operative order separately. The
+Framlev abstract for 4 May 1670 names *prinsessestyr* as the demand and reports the
+respondents’ argument that the contract omitted it. The ruling uses a broader phrase for
+royal taxes and burdens. Read the cited contract and the original ruling before treating
+every claimed charge as separately adjudicated. [P7]
+
+When the court reads an ordinance, keep the sitting date, the stated instrument date and
+its effective period or event separate. Kolding’s 17 February 1675 abstract records a
+planned commencement on 31 May. Its 23 December 1674 entry gives an issue date of 7 December
+and the governed year as 1675. For Bogense, preserve the abstract’s 2 September 1674
+heading, the stated 6 September instrument date and the annual 10 September market date.
+Check the manuscript and proclamation before interpreting the apparent reversal. [P4]
+
 When reporting a finding, identify who made each claim, who testified to it and what the court actually ordered. Keep an unresolved claim open when the surviving pages do not show the decision. For an unsuccessful search, state the series, dates and images examined and use the [image coverage route](archival-image-coverage-verification.md) for missing or unreadable pages.
 
 For a Danish case involving imprisonment, prison administration or a pardon, follow the [Danish prison and clemency leads](criminal-court-prison-record-recovery.md#denmark-follow-court-prison-and-clemency-leads).
+
+## Check unfamiliar court-book terms
+
+Use Nørgaard-Pedersen’s alphabetic *Ordbog til tingbøgerne* to find candidate meanings for
+an unfamiliar term. Keep the form as written, the complete clause and the court-book locator.
+Check the candidate reading against the clause and the relevant sitting before indexing it. [S10]
+
+Distinguish a summons (*citat* or *citation*) from an appearance (*komparere*). If the
+entry names proceedings by hearings (*høringsdele*), follow any sittings it identifies.
+A *nederfaldsdom* points to a default judgment. For *nederfældig*, check both attendance and
+the ruling because the term can refer to an adverse finding or nonappearance. Record the
+party, the procedural step and the disposition from the relevant entries. [S10]
+
+Check why a witness was challenged. For *bagvidne*, check when the witness came forward
+and how the ruling treated the timing. A *stuevidne* can point to testimony taken at home.
+Look for confirmation in court and its treatment in the ruling. For *sankevidne*, attribute
+the allegation of unreliability or false testimony to whoever made it. Record any court
+finding separately. [S10]
+
+A call to submit to debt-related custody (*indmane*) gives a lead to an *indlager* entry.
+Check the demand, the order and any record of actual custody separately. If the record
+uses *hægte*, determine from the act and any later entry whether it concerns giving security,
+arrest, imprisonment or another restraint. [S10]
+
+When a minute names an *udregt* or *udendregt*, look for the full record from which the
+extract was made. For *forsæt*, look for a written submission among the identified case
+papers. Check who submitted it and keep a defence (*forbed* or *forbeding*) with the party
+who made it. The glossary describes a *bænkebrev* as issued at home and treats it as lacking legal
+validity. Check the original instrument, if identifiable, and what the court actually
+accepted. [S10]
+
+Keep *hjon* open to spouses or members of a household until the clause or another record
+identifies the relationship. Treat *blodsforvandt* as a lead to blood relationship and
+*frænke* as a lead to a female relative. Record the people to whom the term applies and
+look for separate evidence of the relationship or its degree. [S10]
+
+Transcribe a period or named day before calculating a deadline. The glossary gives one
+year and six weeks for *år og dag* and the thirtieth day for *trønding*. Verify the
+applicable rule and starting event before calculating an end date. For *fardag*, find
+which changeover day applied at the place and date. Keep any calculated date separate
+from the date as written. [S10]
 
 ## Sources
 
