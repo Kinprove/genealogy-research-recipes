@@ -261,6 +261,17 @@ A supplied `QUAY 3` and a source title or research note saying "unverified" are 
 `3 PAGE Film: 1234500, Frame: 82, Line: 6`. Use the labels that identify the
 source's actual locator fields [S56], [S4], [S1].
 
+**Preserve long values when writing a conforming GEDCOM 5.5.1 file.** Check the field’s
+value limit separately from the 255-character limit for a physical line, which includes
+its terminator. Check each continuation tag against the grammar for that field. Use
+`CONC` to join text on the same line only if the structure lists `CONC`. Use `CONT`
+for an intended line break only if the structure lists `CONT`. For example, `ADDR`
+allows only `CONT` among its continuation tags and permits up to three such lines [S4].
+If the complete value cannot fit with the permitted tags, keep it in the local research notes. Use a conforming field value if
+one preserves the meaning. Give the omitted detail a locator in the export and compare
+the reconstructed value and locator after a trial import. Kessler’s advice
+to retain the full text in a permissive export prioritizes recovery of the data [S56].
+
 **Keep a source event's role under the citation's `EVEN`.** In 5.5.1 read or write
 the listed role code or put a custom description in parentheses on `ROLE`. Keep up
 to 25 characters of description, or 27 including the parentheses, as the errata
@@ -443,6 +454,12 @@ Storied and check its attachment. List missing items in the export packet.
 - **State partial coverage,** for example "40 of 200 people parsed", and keep the unsupported fields for review. Work on the parsed part without waiting for the rest.
 - **Do not let a re-import restore an identification rejected earlier.** Keep the rejection, its reason and any justified revision, as the evidence/proof judgment worksheet does when a premise changes.
 
+**Identify the lineage-linked file before import.** When compatible software supplies both
+a FamilySearch GEDCOM X response and a converted `.ged`, preserve both as received.
+FamilySearch’s API uses GEDCOM X [S162]. Use the converted file for the lineage-linked
+import. Read its `HEAD.GEDC.VERS`, check it against the destination’s supported version,
+and compare its people, relationships and attached citations with the received source [S1] [S4].
+
 **Keep a supplied GEDCOM 5.3 file from GEDBAS in scope.** Evaluate its entries and
 citations as research leads when the 5.3 header is the only reason to suspect test
 data. In his 2024 GEDBAS review, Zedlitz describes a 5.3 upload he initially took
@@ -581,7 +598,7 @@ For a person independently known to be deceased when both death date and place a
 
 ## 8. Check the written file before handing it over
 
-- **Check that the file conforms to the declared version:** the header, the character set, the date syntax and the tags of that version. A 5.5.1 header needs `SOUR`, `SUBM`, `GEDC` with `VERS` and `FORM LINEAGE-LINKED`, and `CHAR`, and the file needs the SUBM record that `SUBM` points to [S4]. That record needs a `NAME` [S16], and every copy of the file carries it: ask the user, write the name or label the user chooses for the file's submitter, and do not invent one. In a 5.5.1 file every line, counting its level, cross-reference ID, tag, value, delimiters and terminator, is at most 255 characters, and every cross-reference ID, counting its `@` signs, is at most 22 [S16]. Split a longer value with `CONC`, which joins the next part without adding a space or a line break; split between two non-space characters, because a space at the split is lost when an importer trims it. `CONT` marks a line break inside the value [S16].
+- **Check that the file conforms to the declared version:** the header, the character set, the date syntax and the tags of that version. A 5.5.1 header needs `SOUR`, `SUBM`, `GEDC` with `VERS` and `FORM LINEAGE-LINKED`, and `CHAR`, and the file needs the SUBM record that `SUBM` points to [S4]. That record needs a `NAME` [S16], and every copy of the file carries it: ask the user, write the name or label the user chooses for the file's submitter, and do not invent one. In a 5.5.1 file every line, counting its level, cross-reference ID, tag, value, delimiters and terminator, is at most 255 characters, and every cross-reference ID, counting its `@` signs, is at most 22 [S16]. Check the 5.5.1 grammar for the field before continuing a value. Where the field permits `CONC`, split between two non-space characters so the next part joins without adding a space or a line break [S16]. Where the field permits it, `CONT` marks a line break inside the value [S4]. When the full value still cannot fit, use the [research notes and locator instructions](#4-cite-the-source-and-carry-the-status-in-a-note-not-in-quay).
 - **Check that every INDI, FAM and SOUR pointer resolves.** In 7.0, every pointer except the null pointer `@VOID@` must occur as the cross-reference identifier of a structure in the same file [S1].
 - **Compare the exported links, citations and notes with the research notes.**
 - **Privacy gate:** <!-- privacy-gate: export --> A copy prepared for sharing carries tree data that may include living or possibly living people out of the user's own files; answer the privacy gate in `SKILL.md` before handing it over.

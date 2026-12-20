@@ -712,6 +712,13 @@
 
 - **S356:** [Simon Wolf, The Presidents I Have Known from 1860–1918, pages 35–43](https://upload.wikimedia.org/wikipedia/commons/5/55/The_presidents_I_have_known_from_1860-1918_%28IA_presidentsihavekwolf%29.pdf#page=60), published 1918. Reviewed 2026-12-12, pdf, access read. Read Wolf’s reproduction of his 1864 letter and the newspaper’s reply on 2026-12-12. Wolf objects to identifying Jewish suspects by religion while leaving the religion of comparable suspects unmarked. He reports that the *New York Evening Post* published the letter with an editorial response. The original issue was unavailable for inspection.
 
+- **S357:** Landesgeschichtliches Informationssystem Hessen (LAGIS), [Homburger Kur- und Badelisten, Zum Aufbau der Quellen](https://www.lagis-hessen.de/de/klhg/changes). Read the dating exceptions and the 1851 and 1865 reorganization, including the account of no. 13 on 2026-12-20. Describes the presence and new-arrival headings and the separate accommodation categories. Gives the issue date and printed page ranges used in the example. No guest entry was checked.
+- **S358:** Landesgeschichtliches Informationssystem Hessen (LAGIS), [Homburger Kur- und Badelisten, Die Quellen im Faksimile](https://www.lagis-hessen.de/de/klhg/browse). Read the 1865 entry in the year table on 2026-12-20. Links to the 1865 facsimile volume. The year listing, not a particular guest or original page image, establishes the lookup route.
+- **S359:** Klaus Gerlach, Berliner Klassik, Berlin-Brandenburgische Akademie der Wissenschaften, [Nationaltheater](https://www.berliner-klassik.de/forschung/nationaltheater.html). Read sections 2.1 Die Theaterzettel and 2.2 Rezensionen und Zeugnisse on 2026-12-20. Describes cast and play information in Berlin Nationaltheater bills, and identifies contemporary newspapers used for reviews. Individual performances or the proposed Darmstadt example were outside this check.
+
+- **S360:** Colonial Williamsburg Foundation, John D. Rockefeller Jr. Library, [The Virginia Gazette, No. 1236, 15 April 1775](https://cwfjdrlsc.omeka.net/items/show/1300). Read the editor’s transcription of printed p. 4, col. 1, George Davey’s advertisement on 2026-12-20. The opening and debt clause supply two distinct search phrases. The transcribed notice is a private advertiser’s account and warning.
+- **S361:** Carl Robert Keyes, The Adverts 250 Project, [New-Hampshire Gazette, 2 September 1768, Sarah Wiggin’s appeal](https://adverts250project.org/2018/09/02/september-2-3/). Read both columns of the reproduced To the Public advertisement and its issue caption on 2026-12-20. Wiggin queries the implication of elopement and states that she left with her husband’s consent. The surrounding discussion identifies the earlier advertisement and the intervening printers’ notice. No independent conclusion about the couple’s conduct follows.
+
 ## Credits
 
 - Community advice and independent sources in S1–S78, except S43 and S62 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -775,3 +782,6 @@
 - Community post excerpt and historical newspaper transcriptions in S350–S351 — Source wording paraphrased with attribution (adapted)
 - Community post excerpt, historical funeral report, community lecture excerpt, program description and reprinted correspondence in S352–S356 — Source wording paraphrased with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- LAGIS Hessen, Klaus Gerlach and the Berlin-Brandenburgische Akademie der Wissenschaften (S357–S359) — Collection guidance, year index and project descriptions paraphrased with attribution (adapted)
+- Colonial Williamsburg Foundation and Carl Robert Keyes (S360–S361) — Published historical notices and their source context paraphrased with attribution (adapted)
+- George Davey’s 1775 notice, transcribed by the Colonial Williamsburg Foundation (S360) — Two search phrases, “bed and board” and “debts of her contracting,” reproduced with attribution (quoted)
