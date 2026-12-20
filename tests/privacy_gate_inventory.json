@@ -18808,5 +18808,17 @@
   "kind": "link",
   "action": "For an approved attachment, use the image’s **Save** control",
   "checkpoint": "Typing a profile name gives that term to Ancestry, and saving links the book image to the selected tree and person."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "Carry the title and imprint to the linked host or another catalogue",
+  "checkpoint": "The edition lookup sends the published title and imprint to the selected host or catalogue."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "Look up a missing *Svenska gods och gårdar* part in Libris or a local library",
+  "checkpoint": "The farm-volume search sends the title and any parish or region entered to Libris or the selected library catalogue."
  }
 ]
