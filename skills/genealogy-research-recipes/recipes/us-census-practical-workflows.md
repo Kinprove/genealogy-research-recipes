@@ -139,9 +139,9 @@ When testing a proposed photograph date for a child on a 1940 schedule with the 
 reference date, calculate the age from a documented birth date at 12:01 a.m. on 1 April 1940.
 Compare completed years with column 11 for a child aged one or older. For a younger child,
 use the schedule’s completed-months table. Keep the reported age, the birth record and the
-calculation separately cited. If the ages conflict, use the documented birth date and independent
-evidence of when the photo was taken to test the proposed date. Keep the identification
-provisional until other evidence supports it. [S109] [S552]
+calculation separately cited. Compare the documented birth date with independent evidence for
+the proposed photograph date even when the census age agrees. Keep the identification provisional
+until other evidence supports it. [S109] [S552]
 
 ## Choose a recipe
 

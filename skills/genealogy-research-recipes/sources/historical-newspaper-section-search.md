@@ -784,3 +784,4 @@
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
 - LAGIS Hessen, Klaus Gerlach and the Berlin-Brandenburgische Akademie der Wissenschaften (S357–S359) — Collection guidance, year index and project descriptions paraphrased with attribution (adapted)
 - Colonial Williamsburg Foundation and Carl Robert Keyes (S360–S361) — Published historical notices and their source context paraphrased with attribution (adapted)
+- George Davey’s 1775 notice, transcribed by the Colonial Williamsburg Foundation (S360) — Two search phrases, “bed and board” and “debts of her contracting,” reproduced with attribution (quoted)
