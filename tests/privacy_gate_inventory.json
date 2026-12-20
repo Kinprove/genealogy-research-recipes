@@ -18736,5 +18736,41 @@
   "kind": "contact",
   "action": "stage a private Y-DNA test invitation to her paternal grandfather",
   "checkpoint": "Asking a tester, his family or a male-line relative to supply a sample or take a test"
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "upload",
+  "action": "For a batch about different people, start from",
+  "checkpoint": "A batch upload sends the files, their embedded metadata, and the details you enter to FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "Choose the approved Public or Private setting for each item",
+  "checkpoint": "Batch visibility choices can expose the files and identifying details to anyone or to selected Family Groups."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "In the website Memory Viewer, open the photo and select the area to tag.",
+  "checkpoint": "Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "Use the pencil beside **Visibility** to change a saved Memory",
+  "checkpoint": "Changing a saved Memory’s audience can expose the file, the people shown or named, and its displayed associations to additional FamilySearch viewers."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "After clearing the audience, open the deleted Memory",
+  "checkpoint": "Before restoring a deleted Memory, clear the item and its associations for the FamilySearch audience that may regain access."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "For drag-and-drop from the Gallery, confirm the selection count and intended album.",
+  "checkpoint": "An album name and its item associations can disclose"
  }
 ]

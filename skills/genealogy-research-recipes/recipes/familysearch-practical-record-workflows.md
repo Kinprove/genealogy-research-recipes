@@ -1342,8 +1342,16 @@ unavailable, use **Add New Source** as described above.
 
 ### 18. Recover a missing Memory from an independent copy
 
+If you know you uploaded a Memory and it is missing from a person’s **Memories** tab, open **Memories > Gallery** before preparing to upload again. Check **My Archive** there if the Memory was archived. Whether the item opens in the Gallery and whether it is linked to the profile are separate checks. [S363 @2026-12-19] [S368 @2026-12-19]
+
+For a Memory you deleted, FamilySearch documents a 120-day window in **Memories > Gallery > Recently Deleted**. Find the item there before attempting to recover it from a separate copy. [S367 @2026-12-19]
+
+**Privacy gate:** <!-- privacy-gate: publish --> Before restoring a deleted Memory, clear the item and its associations for the FamilySearch audience that may regain access. Keep the item pending if you cannot establish that audience before restoring.
+
+After clearing the audience, open the deleted Memory and choose **Actions > Move to My Memories**. Verify that it opens in the Gallery and check the saved visibility and each affected person’s **Memories** tab separately. FamilySearch documents removal from attached profiles on deletion. Check which links are present after restoration before deciding whether to reattach. [S367 @2026-12-19] [S368 @2026-12-19]
+
 **Privacy gate:** <!-- privacy-gate: upload --> A restored photo or story may show or name living
-people; answer the privacy gate in `SKILL.md` before restoring or re-uploading it.
+people. Answer the privacy gate in `SKILL.md` before re-uploading a separate copy.
 
 Preserve the affected item's references, associated profiles/albums and surviving title,
 tags or text. Locate a separately preserved, authorized original or attributable earlier
@@ -1474,6 +1482,28 @@ attributed claim. Never use facial resemblance as identity evidence.
 
 ## Organize and write Memories
 
+### Review a Memory batch and its audience
+
+**Privacy gate:** <!-- privacy-gate: upload --> A batch upload sends the files, their embedded metadata, and the details you enter to FamilySearch. Clear the full selection before adding files, with permission for any living person shown or named.
+
+For a batch about different people, start from **Memories > Gallery > Add Memories > Upload**. For a batch about one identified deceased person, use **Memories > Add Memories > Upload** on that person’s page. Select or drop the approved files only. The website upload help describes both routes and says person tags are added separately when uploading multiple Memories. Check the linked profiles after saving. [S123 @2026-12-19]
+
+Move through the batch one item at a time and review the title, description, place and date. The FamilySearch Center Connect notes describe changing items with the navigation arrows and filling date or place from file metadata. Check any imported value against what the file depicts. Keep any unapproved information out of the selected files, including embedded location fields. If you cannot correct an unsupported value in the form, keep the item pending until you have a cleared copy. [S123 @2026-12-19] [S364 @2026-12-19]
+
+**Privacy gate:** <!-- privacy-gate: publish --> Batch visibility choices can expose the files and identifying details to anyone or to selected Family Groups. Clear each item for its own audience before saving visibility, including any living person shown or named in a Memory about someone deceased.
+
+Choose the approved Public or Private setting for each item before finishing the batch. If different Family Groups should receive different items, use Private for those items in the batch and set their audiences from the saved Memories individually. Check visibility even when the profile is for someone deceased. A publicly viewable photograph can still show living people. [S123 @2026-12-19] [S186 @2026-12-19] [S190 @2026-12-19] [S366 @2026-12-19]
+
+**Privacy gate:** <!-- privacy-gate: link --> Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch. Clear the tag and profile association for that Memory’s viewers before entering the name or adjusting the tag.
+
+In the website Memory Viewer, open the photo and select the area to tag. Select the verified person’s profile, resize the tag to fit and save with the green check mark. For a tag you created, use **Tagged People > gear > Move or Resize this Tag** to adjust the box, then save. Check the intended person’s **Memories** tab for the same item. If the item is missing there, record the association as unverified and check the profile and audience. [S124 @2026-12-19] [S365 @2026-12-19] [S369 @2026-12-19]
+
+Open each saved Memory and inspect **Information > Visibility**. An item can open in its contributor’s Gallery when only that contributor can see it. Use authorized access from the intended viewer’s side to check access, including which Family Group has access if the item is group-shared. Record any viewer access you could not verify. [S190 @2026-12-19] [S366 @2026-12-19]
+
+**Privacy gate:** <!-- privacy-gate: publish --> Changing a saved Memory’s audience can expose the file, the people shown or named, and its displayed associations to additional FamilySearch viewers. Clear the item for the specific audience before changing visibility or adding a Family Group.
+
+Use the pencil beside **Visibility** to change a saved Memory, then choose the cleared setting and confirm with **Continue**. For group sharing, set that item to **Private** and use **Choose Group** for the approved Family Groups. Check the selected groups before completing each item and reopen it to verify the result. [S190 @2026-12-19] [S366 @2026-12-19]
+
 ### Assemble a FamilySearch album
 
 **Privacy gate:** <!-- privacy-gate: link --> An album name and its item associations can disclose living people’s identities and relationships to FamilySearch and people who can reach the album. Answer the privacy gate in `SKILL.md` before creating the album or adding items.
@@ -1487,6 +1517,8 @@ For a photo contributed by someone else, use its existing Memory page. In the **
 panel, choose the folder icon, then **Add to Album**. Select the album and click **Add**
 [S183 @2026-11-23], [S185 @2026-11-23], [S186 @2026-11-23]. Reopen the album and check that
 it contains the intended Memories.
+
+For drag-and-drop from the Gallery, confirm the selection count and intended album. Drag from one selected Memory onto the album and release when the album name changes color. Compare the album count and open the album to check that the intended items were added. [S185 @2026-12-19]
 
 **Privacy gate:** <!-- privacy-gate: publish --> The album link can expose its title, photos and family associations involving living people to recipients and anyone they forward it to. Answer the privacy gate in `SKILL.md` for the sharing audience before sending the link.
 
