@@ -28,9 +28,11 @@ South Dublin’s Local Studies guide places the main collection at the County Li
 
 ## Identify the series and its coverage
 
+For County Dublin roads and other public works, choose the series by the date and authority of each decision. The 1899 reorganization transferred county-level public works from grand juries to county councils, with some responsibilities assigned to district councils [S6], [S10]. Use Grand Jury records for approvals before the handover and the relevant council series for approvals afterwards. The Dublin County Council description dates its first meeting to 2 May 1899 and includes road decisions in the full council minutes [S2]. If the decision falls near the handover or its date is uncertain, check both series and record the date and creator stated in each entry.
+
 For the former Dublin County Council’s full council minutes, start with the Irish Archives Resource description `IE FCCA/DCC/1`, held by Fingal County Archives [S2 @2026-12-20]. Match the meeting date to the chronological series. The description reports gaps including May 1961–December 1967 and names a descriptive list and database for this series [S2 @2026-12-20]. Record an exact volume reference if the finding aid gives one. If the reference remains unresolved, follow the [gated confirmation step](#confirm-an-archival-item-with-its-holder).
 
-For nineteenth-century County Dublin infrastructure decisions, start with Fingal’s **County of Dublin Grand Jury** collection. The archive describes minutes, baronial and grand jury presentments, and abstracts of presentments and proposals across north and south County Dublin. The 1818–1919 dates describe the collection as a whole [S1 @2026-12-20].
+Fingal describes its **County of Dublin Grand Jury** collection as including minutes, baronial and grand jury presentments, and abstracts of presentments and proposals across north and south County Dublin. The 1818–1919 dates describe the collection as a whole [S1 @2026-12-20].
 
 Use the older *Discovering Historic Fingal* guide, printed p. 42, as a starting point for the record type. It describes manuscript minute books for 1818–1899 and printed presentment books for 1818–1898 [S6]. Verify the record type, sitting date and volume reference before treating any year as covered. When the target falls outside the guide’s narrower spans, check the volume descriptions instead of extending those spans to the collection endpoint [S1], [S6].
 
