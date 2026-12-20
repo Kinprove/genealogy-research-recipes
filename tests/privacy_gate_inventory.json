@@ -9039,13 +9039,13 @@
   "recipe": "australia-nz-record-routing.md",
   "kind": "third-party-tool",
   "action": "Use Trove (Australia)",
-  "checkpoint": "A Trove search sends the exact query to the National Library of Australia’s Trove service."
+  "checkpoint": "The exact search terms go to Trove."
  },
  {
   "recipe": "australia-nz-record-routing.md",
   "kind": "third-party-tool",
   "action": "Run a separate Trove keyword search using the terms checked above",
-  "checkpoint": "A Trove search sends the exact query to the National Library of Australia’s Trove service."
+  "checkpoint": "The exact search terms go to Trove."
  },
  {
   "recipe": "australia-nz-record-routing.md",

@@ -187,7 +187,7 @@ Search the ship name and sailing date for another passenger’s diary, journal o
 
 ## 8. Search Trove and Papers Past inside their digitised runs
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Trove search sends the exact query to the National Library of Australia’s Trove service. Start with public terms that, taken together, do not identify anyone living or possibly living. If a needed term or combination could identify such a person, clear the recipient and exact query under the [privacy gate](../SKILL.md#privacy-gate) before entering or repeating it. Apply this check to name, wildcard and gazette queries too. If you cannot clear it, browse digitised issues by public title and date.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The exact search terms go to Trove. Start with public terms that, taken together, do not identify anyone living or possibly living. If a needed term or combination could identify such a person, clear the recipient and exact query under the [privacy gate](../SKILL.md#privacy-gate) before entering or repeating it. Apply this check to name, wildcard and gazette queries too. If you cannot clear it, browse digitised issues by public title and date.
 
 - **Use Trove (Australia) and Papers Past (New Zealand) for family notices and shipping arrivals.**
 - **Read each title's digitised run before you search it.** A zero-hit search outside that run is a coverage gap, not a negative.

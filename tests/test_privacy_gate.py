@@ -325,7 +325,7 @@ class InventoryTests(unittest.TestCase):
         recipe = "australia-nz-record-routing.md"
         text = (RECIPES / recipe).read_text(encoding="utf-8")
         newspapers = section(text, "## 8. Search Trove and Papers Past inside their digitised runs")
-        checkpoint = "A Trove search sends the exact query to the National Library of Australia’s Trove service."
+        checkpoint = "The exact search terms go to Trove."
         gate = newspapers[newspapers.index(checkpoint):].split("\n\n", 1)[0]
         self.assertIn("public terms that, taken together, do not identify anyone living or possibly living", gate)
         self.assertIn("recipient and exact query under the [privacy gate]", gate)
