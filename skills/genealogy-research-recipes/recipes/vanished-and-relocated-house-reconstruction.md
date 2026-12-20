@@ -42,8 +42,8 @@ From a dated letting advertisement for the house, copy each named room, hall and
 
 **Track successive buildings on one parcel.** Use testimony that explicitly refers
 to the same property to order reported events. The Århus court-book edition under
-15 May 1673 reports a fire described as `før kejserens tid`, followed by Hans
-Jostsen’s acquisition, demolition and rebuilding. It names Jørgen Juel as both
+15 May 1673 describes the fire in relation to the emperor’s time and then
+reports Hans Jostsen’s acquisition, demolition and rebuilding. It names Jørgen Juel as both
 owner and occupant at the time of the testimony. Keep those roles at that date and
 leave earlier occupants open. Carry the sitting and alley dispute to the original
 entry before identifying which structure was demolished or assigning an exact fire date [S5].

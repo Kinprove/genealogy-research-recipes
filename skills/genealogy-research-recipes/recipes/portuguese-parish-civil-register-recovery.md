@@ -64,7 +64,7 @@ Gather these before searching:
 
   One presenter and the FamilySearch Wiki give 1562 for Trent [S2], [S11]. Use the decree dates above. Take each parish's first year from its own list of books.
 
-**Check the day against each 1911 death book.** For Santa Marinha, Vila Nova de Gaia, tombo.pt lists parish death book PT/ADPRT/PRQ/PVNG16/003/0072 from 1 January through 29 March 1911. The separate *Administração do Concelho* death book, PT/ADPRT/AC/ACVNG/003/0002, ends on 28 March [S51 @2026-12-19] [S52 @2026-12-19]. For 29 March 1911, check the parish book and mark the municipal book out of range. From 30 March onward, mark both volumes out of range and check the applicable civil series and any later parish book.
+**Check the day against each 1911 death book.** For Santa Marinha, Vila Nova de Gaia, tombo.pt lists parish death book PT/ADPRT/PRQ/PVNG16/003/0072 from 1 January through 29 March 1911. The separate *Administração do Concelho* death book, PT/ADPRT/AC/ACVNG/003/0002, ends on 28 March [S51 @2026-12-19] [S52 @2026-12-19]. For 29 March 1911, start with the parish book and record that the date is outside the municipal book’s listed range. From 30 March onward, the date is outside the listed range of both books. If a volume may contain the event, inspect its boundary entries before ruling it out and check the applicable civil series or a later parish book.
 
 **Search forward from a First Republic gap.** If the family drops out of the records during the First Republic (1910–1926) [S35], look for the family's later baptisms, marriages and burials in the Catholic parish registers [S34]. Check the date span of each parish series and include books from after 1926 where they survive [S36]. Use the later entries as leads back to the gap.
 
