@@ -54,9 +54,9 @@ Compare confirmed deceased residents in the separate *Sveriges befolkning 1950* 
 
 ## Check the court volume’s text coverage
 
-Open the matching court, series and volume in *Arkivsökning*. The guide describes **Texttolk** as clickable on a text-interpreted volume. If no text view is available, browse the images by date. A broad release range can have gaps. ArkivDigital’s June 2026 release lists *Fryksdals övre tingslags häradsrätt*, *Domböcker m.m.*, 1610–1875, with gaps. After a text-search miss, check the exact volume and record which dates and pages you browse. [S17 @2026-12-20] [S18 @2026-12-20]
+Open the matching court, series and volume in *Arkivsökning*. The guide describes **Texttolk** as clickable on a text-interpreted volume [S17 @2026-12-20]. If no text view is available, browse the images by date. A broad release range can have gaps. ArkivDigital’s June 2026 release lists *Fryksdals övre tingslags häradsrätt*, *Domböcker m.m.*, 1610–1875, with gaps [S18 @2026-12-20]. After a text-search miss, check the exact volume and record which dates and pages you browse.
 
-For a result from *renoverade småprotokoll*, cite the appellate archive and copy actually opened. Record the originating court separately when the heading or volume identifies it, so you can retrieve the local series. The [Swedish land-title workflow](swedish-land-title-record-recovery.md#trace-the-transfer) carries a registration date and act reference into the local protocol. [S17]
+For a result from *renoverade småprotokoll*, cite the appellate archive and copy actually opened. Record the originating court separately when the heading or volume identifies it, so you can retrieve the local series [S17]. The [Swedish land-title workflow](swedish-land-title-record-recovery.md#trace-the-transfer) carries a registration date and act reference into the local protocol.
 
 ## Identify a court volume that needs photography
 
@@ -70,7 +70,7 @@ For an eligible undigitized court book, ask for the volume through *Beställning
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The selected map area goes to ArkivDigital. Use a historical locality and leave current addresses or coordinates tied to a living or possibly living person out of the search. Answer the [privacy gate](../SKILL.md#privacy-gate) before using the map.
 
-Open **Kartsökning > Flygfoton** for a historical Swedish locality and use an aircraft symbol to open the photographed series. When a *Råkopia* proof is available, inspect its front and reverse. The reverse may give a farm name or a resident. Attribute the note to the image and compare it with dated records before identifying the property or a resident. [S19 @2026-12-20]
+Open **Kartsökning > Flygfoton** for a historical Swedish locality and use an aircraft symbol to open the photographed series. If the view or proof is missing from that series, [check nearby flights and matching paper-print series](repository-photograph-collection-search.md#browse-neighboring-aerial-image-series-and-paper-copies) before recording a miss. When a *Råkopia* proof is available, inspect its front and reverse. The reverse may give a farm name or a resident. Attribute the note to the image and compare it with dated records before identifying the property or a resident. [S19 @2026-12-20]
 
 ## Sources
 
