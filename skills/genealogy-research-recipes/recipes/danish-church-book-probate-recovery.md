@@ -174,6 +174,10 @@ Treat square-bracketed details in Brejl's Barritskov G 365-5 extracts as the com
 
 When an extract points to another probate book, record each book identifier with its own pages or folios and read all the listed passages before combining the heirs. At Barritskov, Brejl's no. 1 points to G 365-5 pp. 3 and 23 and G 365-4 p. 940. [S25], [S26] Abstracts 438 and 439 give different names for the husband. Record both readings and leave the name unresolved until you can inspect the original entries. [S26]
 
+**Follow the named ordinary protocol.** In Brejl’s Stevns extracts, no. 227, dated 17 July 1852, points from ecclesiastical fol. 586B to ordinary fol. 585B. The following no. 228 points from fol. 587 to ordinary fol. 496. Locate the two protocols independently, copy the exact folio pair for the person, and compare the parties and statements in both originals. [S53]
+
+For a Serridslevgård probate in Stjernholm amt dated 1791–1800, search both G 356-3 and G 356-4 where applicable. Brejl headings give 1759–1800 for G 356-3 and 1791–1805 for the Stjernholm G 356-4. Erik Jensen’s 26 April 1791 entry is no. 1120, p. 3, under G 356-4. Report which volumes and pages were checked before calling the estate missing. [S58]
+
 Follow forward references too. The Boller and Møgelkær abstract no. 1829 gives fol. 631B in G 366-155 and points to fols. 9B and 23 in G 366-156. [S25], [S26] Match the date, parties and folio to find the same case in a compilation with different entry numbers. Its abstract no. 2385 stops at fol. 631B. [S26]
 
 Date each distribution and marital status from the clause that supplies it. In Brejl’s Rødby no. 354, the heading dates the case to 10 November 1769 at fol. 806B and cites fol. 422B of the next protocol. The abstract reports distributions on 5 February 1788 and describes Anne Malene Christiansdatter first as betrothed and later as Morten Andersen’s widow. Read both folios before assigning the later date to a particular clause or inferring when a marriage occurred [S49].
@@ -182,7 +186,7 @@ Read *Afkald* in Brejl's Barritskov extracts as an inheritance release. Use *fra
 
 When using Brejl’s Vejle clerical probate abstracts, check whether he flags missing leaves before reporting a negative search. He describes the Holmans herred protocol C 37F-3 as a fragment missing fols. 1–71, with an abstract on fol. 72. Check the surviving pages in the original series and record their coverage before ruling out a case. [S27]
 
-Read the role and the relationship separately. Brejl’s Vejle introduction says he sometimes leaves a lavværge or formynder out of the role list when he has already identified the person as family. Check the original probate’s wording before concluding that a listed relative held no such role. [S27]
+Read the role and the relationship separately. Brejl’s Vejle, Viborg and Århus clerical probate introductions describe omitting a separate lavværge or formynder designation when the person has already been identified as family. If the designation is absent, check the original probate’s wording for the role and attach it to the correct person and branch. [S27] [S54] [S55]
 
 If a probate abstract reports a change in who handled the case, read the cited letter and reassignment and record the children’s guardians in separate fields. In Haaning Andersen’s Tandrup no. 171, the 21 September 1758 entry summarizes Christian Gudiksen’s letter to Major von Klingenberg, cites kinship as the reason for declining and reports that the probate was assigned to Peder Hammer. Check fol. 240 and the letter to establish who declined [S52].
 
@@ -193,6 +197,8 @@ In Brejl’s Sorø clerical abstracts, select the district and dated protocol be
 ### Keep child counts with their branches
 
 In Brejl’s hospital abstracts, read *B* as *barn/børn* (child or children) and keep each group under the relative or marriage to which the text attaches it. In Ribe Hospital’s Rørkær contract, no. 347, record the son who takes the farm before the list of the couple’s other children, and attach *3B* under the deceased Niels Sørensen to his branch. In Århus Hospital abstract 7, the count of two minor children leaves both names open. Record the branch and stated count, then check the original and the relevant church entries for each identification. [S48]
+
+In the Ribe abstracts, read Hans A as the husband’s heirs and Hendes A as the wife’s heirs. Keep each nested branch and uncertainty with its own heading. At Ribe Byfoged no. 1033, fol. 298, the husband’s heirs are reported unknown, while the wife’s list names maternal uncles. At Ribe clerical no. 33, C 36A-1, fol. 193B, the husband’s list names a sister and the wife’s describes siblings and their children. Read the original before assigning any person to a branch that is cut off. [S56] [S57]
 
 ### Look for children’s death notices in estate protocols
 

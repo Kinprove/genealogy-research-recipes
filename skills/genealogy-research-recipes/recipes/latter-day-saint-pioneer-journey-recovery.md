@@ -22,6 +22,8 @@ Use when a known or suspected Latter-day Saint pioneer travelled to North Americ
 
 In Saints by Sea, match the ship, departure and arrival ports and sailing year. Under the voyage heading, check *Read accounts of this voyage* alongside the passenger list. The *S. Curling*, also listed as *Samuel Curling*, has separate Liverpool sailings to Boston in 1856 and New York in 1855. Keep their accounts with the sailings that supplied them [S1 @2026-12-11], [S2 @2026-12-11], [S3 @2026-12-11].
 
+**Check how the traveller paid for passage.** Carry the matched ship, ports and departure date to the European Mission emigration records, 1849–1925 (CR 271 25). Look for the voyage’s manifest or ledger and read the traveller’s payment entry against its column heading. Some ledgers have a separate column for borrowing from the Perpetual Emigrating Fund. Leave borrowing open when the entry gives no usable payment evidence [S5 @2026-12-20].
+
 ## Open the overland company’s sources
 
 In the Church History Biographical Database, match the company name and year and check the company roster for the traveller. On the Edmund Ellsworth Company page for 1856, use *Sources* to find diary references and linked transcripts [S1 @2026-12-11], [S4 @2026-12-11].

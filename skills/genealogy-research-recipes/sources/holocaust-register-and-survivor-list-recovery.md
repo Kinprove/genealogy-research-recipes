@@ -216,6 +216,8 @@
 - **S204:** Archives départementales de l’Orne, [Septembre 1940 : le recensement obligatoire](https://archives.orne.fr/document/septembre-1940-le-recensement-obligatoire). Archive description and locator for the draft extract read 2026-12-19. Identifies the prefecture’s 18 October 1940 draft at Alençon, 86 W 5, and describes the page shown. The rest of the draft was outside the check.
 - **S205:** Archives nationales, [La Collaboration (1940–1945), livret de visite](https://www.archives-nationales.culture.gouv.fr/documents/10157/11399/Livret_de_l%27exposition_La_Collaboration_%281940-1945%29.pdf#page=23). Read 2026-12-19. Printed p. 23, exhibit no. 42, describes the marked Aurillac card dated 23 May 1944, the law of 11 December 1942 and checks using lists prepared under the 2 June 1941 statute. Exhibit no. 41 on the same page describes the separate 1940 Paris census file. Review covered the exhibit text and caption. No individual census row was inspected.
 
+- **S206:** Caroline Piketty, Christophe Dubois and Fabrice Launay, *Guide des recherches dans les archives des spoliations et des restitutions*. [PDF pp. 123–124](https://www.vie-publique.fr/files/rapport/pdf/014000425.pdf#page=123). Captured source checked 2026-12-20. Mission d’étude sur la spoliation des Juifs de France, La Documentation française. The Les « fichiers juifs » discussion cites the Rémond commission’s report as evidence of the Paris census file’s destruction. It describes the family file’s Paris and Seine scope for people sought and arrested, the separate individual arrest file, and the Drancy camp file and movement registers. No current item access or individual entry was confirmed.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -248,3 +250,4 @@
 - Günter Junkers (S202) — Search access details paraphrased with attribution (adapted)
 - Archives départementales de l’Orne (S203 and S204) — Document descriptions and archival references paraphrased with attribution (adapted)
 - Archives nationales (S205) — Exhibition booklet’s explanation and document caption paraphrased with attribution. Rights remain with the rights holder (adapted)
+- Caroline Piketty, Christophe Dubois and Fabrice Launay (S206) — Source details paraphrased with attribution (adapted)

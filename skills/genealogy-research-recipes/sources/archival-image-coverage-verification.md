@@ -198,6 +198,7 @@ The page × target ledger, field-specific adjudication, catalogue-conflict handl
 - **S153:** [Erik Brejl, København amt gejstlige skifter](https://www.brejl.dk/kbhgejst.html). Read 2026-12-19. Third-class Gotfred Sedofsky, no. 379, 5 November 1794, gives R11, B49 and D202 and reports registration p. 11 missing online. Current image coverage was outside this check.
 
 - **S154:** [Rigsarkivet, Københavnske skifter – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/skifter-og-testamenter/koebenhavnske-skifter-kom-godt-i-gang/). Read 2026-12-20. The guide separates 1771–1797 and 1798–1850. For ordinary estates it names the 1771–1797 sealing-protocol register and the later year-specific general register. It also distinguishes sealing, registration, handling and documents. No affected case image was inspected.
+- **S155:** Library of Congress, [NDNP OCR Profile v1.15](https://www.loc.gov/ndnp/guidelines/archive/OCRSpecs-1-15.pdf#page=2). Additional clarifications, item 3, physical pages 2–3 read in the public capture on 2026-12-20. The XML example encodes ex and perts with a separate printed line-end hyphen and the whole word experts. It describes the OCR representation. How a particular website displays it was outside this check.
 
 ## Credits
 
@@ -260,3 +261,4 @@ The page × target ledger, field-specific adjudication, catalogue-conflict handl
 - Nørgaard-Pedersen's Viborg edition and the Nyborg, Tørrild and Odense probate abstracts on Erik Brejl's site (S137–S140) — Editorial notes, dates and locators paraphrased with source attribution (adapted)
 - Erik Brejl and Bjarne Nørgaard-Pedersen, S141–S153 — Editorial notes, dates and locators paraphrased with source attribution (adapted)
 - Rigsarkivet, S154 — Archival guidance paraphrased with attribution (adapted)
+- Library of Congress (S155) — OCR specification paraphrased with attribution (adapted)

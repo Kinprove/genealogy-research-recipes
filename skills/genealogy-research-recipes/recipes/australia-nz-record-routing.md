@@ -191,6 +191,8 @@ Search the ship name and sailing date for another passenger’s diary, journal o
 - **Read each title's digitised run before you search it.** A zero-hit search outside that run is a coverage gap, not a negative.
 - **Treat a DigitalNZ API search of Papers Past as a first pass.** A key is optional for public content but recommended for regular use [S15]. Re-run any miss on the Papers Past site, and check each hit on the Papers Past page image with the newspaper recipe.
 
+- **Search Trove by context after a name miss.** Run a separate keyword search using a known place, business name or words describing the event [S110]. Check the item on the page image for wording that identifies the person and their connection to the event.
+
 - **Search Trove's government gazettes as a lane of their own, not only its newspapers.** The National Library of Australia lists certificates of naturalisation, employment notices and military service among what they hold [S27 @2026-11-12] [S29 @2026-11-12]. Its gazette guide adds bankruptcies, company registrations and Public Service appointments. On Trove the Commonwealth gazette runs 1901–2012 and New South Wales 1832–2001; Victoria's, for 1836–1997, are on a State Library Victoria site instead [S28 @2026-11-12].
 
 - **Give at least three letters before Trove's `*` wildcard** [S31 @2026-11-12]. A shorter stem is not a valid search of a variably spelled surname, so its zero is not a negative.

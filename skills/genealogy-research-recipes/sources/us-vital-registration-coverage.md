@@ -454,6 +454,9 @@ Not verified:
 
 - **S232:** Library of Virginia, [Death Records](https://lva-virginia.libguides.com/bmd/death). Read 2026-12-19. The 1853–1896 and 1897–1911 sections distinguish the earlier local registers from surviving records for individual localities during the later interval.
 
+- **S233:** FamilySearch, [FamilySearch Indexing user guide](https://broadcast.lds.org/elearning/FHD/Local_Support/FamilySearchIndexing/EN/fsi_user_guide.pdf#page=52), May 2014. Frozen p. 52, Copying from a Previous Field and Record, read 2026-12-20. The guide describes reading repetition marks from the same field on the preceding row and gives a place field as an example. No specific Ohio entry was checked.
+- **S234:** Rhode Island Department of State, State Archives, [Vital Records, 100-RICR-40-00-1](https://rules.sos.ri.gov/Regulations/Part/100-40-00-1). Frozen 100-RICR-40-00-1 § 1.3(A)(6), (9) and (10) read 2026-12-20. The definitions date the state filings to 1853 and distinguish municipal originals from the digital copies the Department of Health sent to local registrars. Town-specific holdings were outside this review.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -517,3 +520,4 @@ Not verified:
 - Kinprove procedural synthesis using the Connecticut State Library and Department of Public Health guidance, the Open Data datasets and the Reclaim The Records coverage notes cited as S213 to S218 — FSL-1.1-MIT (kinprove-original)
 - MyHeritage, S227 — Public collection descriptions paraphrased with attribution (adapted)
 - Kinprove procedural synthesis using agency, archive, county and research-project sources S219 to S226 and S228 to S232 — FSL-1.1-MIT (kinprove-original)
+- FamilySearch and Rhode Island Department of State, State Archives (S233–S234) — Indexing instructions and record definitions paraphrased with attribution (adapted)

@@ -1,0 +1,51 @@
+---
+id: "wikitree-api-relationship-review"
+title: "Check the scope of a WikiTree API relationship result"
+summary: "Audit WikiTree API ancestor pages and compare the reported links in a connection path within the approved access."
+kind: "platform"
+scope: {"platforms":["wikitree"],"tasks":["WikiTree API ancestor results","WikiTree API connection paths"]}
+privacy: "living-person"
+gates: ["privacy-transfer"]
+guardrails: [{"id":"WIKITREE-API-RELATIONSHIP-REVIEW-01","text":"Use only approved public profiles of people known to be deceased. Keep credentials and unrelated profile data local."}]
+handoff: ["wikitree-dna-relationship-review"]
+checked: "2026-12-20"
+checked_basis: "Read 2026-12-20"
+capabilities: {"browse":["WikiTree API documentation and authorised historical profile results"],"local_script":[],"extensions":[],"data_transfer":["third-party-tool"],"contact":[]}
+router: {"section":"Genealogy websites and tree software","group":"WikiTree and Geni","order":541}
+---
+
+# Check the scope of a WikiTree API relationship result
+
+Use this for a historical tree question based on a WikiTree API response. Check whether an ancestor request reached the relevant profiles or how a path links two approved endpoints. Use the [Relationship Finder workflow](wikitree-dna-relationship-review.md#check-the-competing-relationship-paths) to work in WikiTree’s website.
+
+Use an application the researcher has authorised, with its own `appId` and the access mode cleared for the specific request and response. Keep the work to personal, non-commercial genealogy unless WikiTree has expressly authorised another use. The researcher works through one question at a time and stops on a service limit or access denial. When reviewing an authorized response already in hand, keep any data outside the approved historical scope local and apply the [Living people rule](../SKILL.md#living-people). [S1 @2026-12-20] [S2 @2026-12-20]
+
+## Verify request and response scope
+
+WikiTree distinguishes public access from the additional profile data available through an authenticated viewer’s Trusted List access. Its documentation also describes privacy-limited returns for private profiles [S1 @2026-12-20]. An ancestor page can return related profile IDs and fields [S3 @2026-12-20] [S4 @2026-12-20]. A connection path can include hidden intermediate profiles [S7 @2026-12-20].
+
+Before submitting an ancestor page or connection path, establish what the application and any separate host, proxy or logging service could receive under the exact access mode and request settings. Cover the submitted data and every possible return, including related profile keys, fields, relationships and intermediate or related profiles that are living, private or of unknown status. Submit only when you can verify that the request and all possible returns contain profile information solely about approved public profiles of people known to be deceased. This limit includes related keys and incidental profiles. Verify the full response scope even when you use public starting profiles, a narrow field list or signed-out access. Keep the query local if any living, private or unknown-status profile could be disclosed, or if you cannot verify the response scope, recipients or permissions.
+
+## Check the coverage of an ancestor request
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A getPeople request sends the approved starting profile IDs, relationship settings, field choices, page settings and app identifier to WikiTree. Verify what the application and every host can receive on the first ancestor request and on each later page under the [request and response scope checks](#verify-request-and-response-scope), including related profiles and keys. Clear the [privacy gate](../SKILL.md#privacy-gate) before each submission. Use only approved public profiles of people known to be deceased. Keep credentials and unrelated profile data local.
+
+Have the researcher start a `getPeople` request with the cleared keys and a fixed `ancestors` depth. Ask for the fields needed for the question. For an existing response, record the settings actually used. [S3 @2026-12-20]
+
+`start` and `limit` page related profiles requested through `nuclear`, `ancestors` or `descendants`. The starting profiles are outside that pagination. Record each offset and count successfully mapped starting keys separately from related-profile coverage. [S3 @2026-12-20]
+
+Before advancing `start`, inspect the top-level `status`, then check the mapping for every submitted key. The guide calls the per-key map `resultsByKey` in the table and `resultByKey` in its example. Match each submitted key against the map actually returned. Keep a request-wide error unresolved at the request level and a failed or missing mapping unresolved at the key level. Stop if the effect of a returned status on paging is unclear. [S4 @2026-12-20]
+
+When an approved application identifies a further page to check, have the researcher request the next `getPeople` page with the same keys, ancestor depth and fields. WikiTree’s five-generation example shows other related profiles on a later page. Use an explicit small limit because the guide’s default-limit descriptions differ. Leave an apparent missing branch unresolved while the remaining page coverage is uncertain. [S3 @2026-12-20] [S5 @2026-12-20]
+
+## Read the reported links in a connection path
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A getConnections request sends the two approved endpoint IDs, path settings, field choices and app identifier to WikiTree. Verify what the application and every host can receive from the full connection path under the [request and response scope checks](#verify-request-and-response-scope), including intermediate profiles and relationship data. Clear the [privacy gate](../SKILL.md#privacy-gate) for the endpoints and possible returns before submitting. Use only approved public profiles of people known to be deceased.
+
+If either endpoint’s permission is missing or unclear, leave the connection unresolved and keep the query local. WikiTree documents that it returns no path when the viewer lacks permission for either endpoint. Once both endpoints and the possible response are cleared under the gate, have the researcher request the full `getConnections` path. If no path is returned, record the result for this viewer and request and leave the relationship unresolved. [S6 @2026-12-20]
+
+For a new or authorized saved response, match the first and last entries in `path` to the first and second endpoint of the exact approved request, respectively. Use `Id` for a numeric user ID or `Name` for a WikiTree ID. If the identifier formats differ, use an already verified local mapping. If the request is missing, either endpoint cannot be verified, the order differs or any endpoint identifier conflicts, preserve the response, leave the connection unresolved and stop before reading any `pathType`. [S6 @2026-12-20] [S7 @2026-12-20] After both endpoints match, start with the first entry in `path`. For each later entry, read its own `pathType`, when shown, as its relationship to the immediately preceding entry. Leave an unlabeled link unresolved. If the returned path contains a negative ID for an intermediate profile, keep that position marked as hidden. Treat the sequence as a tree lead and verify each proposed link against sources available to the researcher. [S7 @2026-12-20]
+
+## Sources
+
+[Source bibliography and credits](../sources/wikitree-api-relationship-review.md).

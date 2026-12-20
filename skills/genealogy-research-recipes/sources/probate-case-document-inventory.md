@@ -576,6 +576,9 @@ The linked inventory/queue schema and scope-completion rule are original synthes
 - **S410:** Bjarne Nørgaard-Pedersen, [Børglum herreds tingbøger](https://www.brejl.dk/Bjarne/borglum.html), hosted by Erik Brejl. Saved source passage read 2026-12-19. In the 1673 Horslev mark proceedings for Tomas Laursen’s estate, representatives claimed shares from wards’ source estates. The manuscript and guardianship papers were not inspected.
 - **S411:** Bjarne Nørgaard-Pedersen, [Hids herreds tingbøger](https://www.brejl.dk/Bjarne/hids.html), hosted by Erik Brejl. Saved source passage read 2026-12-19. The 1678 Abildskov estate passage before the next case at (165) lists the wards’ claims under debts and cites a writing dated 18 June 1662. The manuscript and writing were not inspected.
 
+- **S412:** Maryland State Archives, [Guide to Government Records: Prerogative Court (Wills), S538](https://guide.msa.maryland.gov/pages/series.aspx?ID=s538). Series Description and table columns Description and MSA Citation for volume 29 read in the archived catalogue text on 2026-12-20. Rows S538-42 and S538-43 list the two consecutive page ranges. Individual will-book images were outside the check.
+- **S413:** Maryland State Archives, [Guide to Government Records: Colonial Probate Records, Index (SE4)](https://guide.msa.maryland.gov/pages/series.aspx?ID=se4). SE4 Series Description read 2026-12-20 in a saved copy of the catalogue page. The description identifies exceptions to duplicate recording and instruments present in only one set of books. Individual probate instruments were outside this check.
+
 ## Credits
 
 - Jessica Morgan, Sephardic Genealogy and the Center for Jewish History, cited as S389, S390 and S394 — Community advice and examples paraphrased with attribution, with any rights retained by their holders (adapted)
@@ -683,3 +686,5 @@ The linked inventory/queue schema and scope-completion rule are original synthes
 - Tennessee State Library and Archives and FamilySearch, cited as S369–S372 — Catalogue details paraphrased with attribution, with any rights retained by their holders (adapted)
 - Cristián Cofré, cited as S396–S401 — Published family accounts paraphrased with attribution, with rights retained by the author (adapted)
 - Erik Brejl and Bjarne Nørgaard-Pedersen, cited as S402–S411 — Edited probate and court-book extracts paraphrased with attribution (adapted)
+- Maryland State Archives (S412) — Will series and volume descriptions paraphrased with source attribution (adapted)
+- Maryland State Archives (S413) — Record-series description paraphrased with source attribution (adapted)

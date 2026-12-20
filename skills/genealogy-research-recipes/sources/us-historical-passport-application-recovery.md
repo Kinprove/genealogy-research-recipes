@@ -40,8 +40,16 @@
 
 - **S20:** U.S. Department of State, [Circular to American Diplomatic and Consular Officers](https://history.state.gov/historicaldocuments/frus1914Supp/d1152), December 21, 1914. Independent primary source. Circular text read 2026-12-12. The circular directs officers to record intended countries and purposes and lists visiting relatives as one possible purpose.
 
+- **S21:** U.S. Department of State, [public image of Nikola Tesla’s 1891 passport application](https://magazine.myheritage.com/wp-content/uploads/2026/09/passport-application-scaled-e1758191096715.jpg), reproduced in Esther Shuman’s MyHeritage article S14. Read 2026-12-19. The image gives no. 31959, a 30 July 1891 sworn date and 31 July issue notation. The Mouth field in Description of Applicant records a mustache. The image was compared with the catalogue locator in S23; the film itself was outside the check.
+
+- **S22:** Thomas Commerford Martin, [The Inventions, Researches and Writings of Nikola Tesla](https://commons.princeton.edu/josephhenry/wp-content/uploads/sites/71/2019/08/The_Inventions_of_Tesla.pdf#page=13), second edition, 1894, PDF p. 13. Read 2026-12-19. Read the edition and year on the preceding title page and viewed the unnumbered black-and-white frontispiece. The portrait identifies Tesla by name and shows a mustache. It supplies no sitting date.
+
+- **S23:** National Archives, [M1372, Passport Applications, 1795–1905](https://www.archives.gov/files/research/microfilm/m1372.pdf#page=8), PDF p. 8. Read 2026-12-19. The roll list gives 14–31 July 1891 for roll 378. It locates the run by date. This check covered the pamphlet and the separate published image in S21.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and independent sources credited above — Source rights remain with their holders. Instructions and source details paraphrased with attribution (adapted)
 - WikiTree videos cited as S6–S10 — Supplied excerpts paraphrased with attribution, rights retained by their holders (adapted)
+- MyHeritage and Esther Shuman (S14 and S21) — Public image locator and archival details attributed. Image rights remain with their holders where applicable (adapted)
+- Kinprove procedure using Martin’s labelled portrait and the National Archives roll list (S22–S23) — FSL-1.1-MIT (kinprove-original)

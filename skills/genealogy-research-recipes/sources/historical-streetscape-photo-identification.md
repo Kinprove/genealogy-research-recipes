@@ -250,6 +250,8 @@
 
 - **S125:** [Historic England, Understanding Historic Buildings: A Guide to Good Recording Practice](https://historicengland.org.uk/images-books/publications/understanding-historic-buildings/heag099-understanding-historic-buildings/#page=14). Building-recording guidance. Published 2016-05-24. Opened 2026-12-12. Read sections 4.1.3 and 4.2.1–4.2.3 on evaluating historic views and identifying successive construction phases from the fabric. The guide describes the investigative method.
 
+- **S126:** National Park Service, *Fort Monroe National Monument Foundation Document*. [printed p. 7 / PDF p. 11](https://www.nps.gov/fomr/learn/management/upload/FOMR_FD_2015_508.pdf#page=11). Captured source checked 2026-12-20. July 2015. The captured Historical Overview dates the permanent lighthouse to 1802 and the preceding navigational light to 1775. The postcard itself was not read.
+
 ## Credits
 
 - Kinprove workflow and sightline comparisons — FSL-1.1-MIT (kinprove-original)
@@ -350,3 +352,4 @@
 - Roberta Estes, S123 — Community comparison paraphrased with attribution (adapted)
 - City of Weinstadt, S124 — Municipal survey details paraphrased with attribution (adapted)
 - Historic England, S125 — Building-recording guidance paraphrased with attribution (adapted)
+- National Park Service (S126) — Source details paraphrased with attribution (adapted)

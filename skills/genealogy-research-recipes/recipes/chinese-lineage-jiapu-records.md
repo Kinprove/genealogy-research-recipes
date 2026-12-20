@@ -109,6 +109,8 @@ and comes before a given name of one or two characters. [S13], [S14] Keep a comp
 intact. Enter both characters of a two-character given name in the given-name field and leave
 the middle-name field blank for this name form.
 
+For a Malaysian passport, preserve the full name in its printed order. HM Passport Office gives Tan Yun Han as an example with Tan as the surname and Yun Han as the given name. An adopted English forename may appear first on a Malaysian passport [S22]. Compare every element with other records before assigning the surname. Use records of the relevant period and type to assess a historical name order.
+
 - **Name types.** A man can carry a genealogical name, a courtesy name, a pseudonym or alias,
   and a taboo name. Record which one the jiapu entry headlines. Keep Western-record forms,
   including a family’s overseas surname, as labelled alternates. In one search “Fong” was the family’s usual spelling, while Kwang/Kwong represented the lineage surname [S3].

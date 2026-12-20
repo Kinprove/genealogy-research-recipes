@@ -6,7 +6,10 @@
 - **S4:** [FamilySearch, User Tree Access Model](https://developers.familysearch.org/main/docs/user-tree-access-model). Reviewed help-page, access read. Read 2026-12-12. Basis covers which tree roles can access private space.
 - **S5:** [FamilySearch, User Trees API Guide](https://developers.familysearch.org/main/docs/user-tree-api-guide). Reviewed help-page, access read. Read 2026-12-12. Basis covers separate User Trees and the historical record hints they receive.
 
+- **S6:** FamilySearch, [Uploading GEDCOM to FamilySearch](https://cms-z-assets.familysearch.org/54/e1/6504a9da4fea8610472a6211025d/31-uploading-gedcom-to-familysearch.pdf#page=19). Frozen Manage Trees section on PDF p. 19 read 2026-12-20. It lists Uploaded to Genealogies as the section for older static GEDCOM submissions. A signed-in view was outside this review.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community advice and source documentation — Paraphrased with attribution (adapted)
+- FamilySearch (S6) — User guide paraphrased with attribution (adapted)

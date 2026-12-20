@@ -29,7 +29,7 @@
 - **S27:** Google, [Google News Archive Search](https://news.google.com/newspapers). Reviewed catalogue, access read. Read 2026-11-23. The public index lists titles, issue counts and date ranges without a separate publication-place field. The check covers the index rather than the availability of individual images. The O entries were read again 2026-12-19. Ottawa Citizen and The Ottawa Daily Citizen have separate links and displayed date ranges. The Ottawa Citizen title header was readable. A follow-up check on 2026-12-20 of the viewer query for 16 June 1947 (`nid=QBJtjoHflPwC&dat=19470616`) exposed no dated issue entry or newspaper page. Availability of that issue remains unverified.
 - **S28:** Library of Congress, [CONSER Cataloging Manual, Module 33: Newspapers](https://www.loc.gov/aba/pcc/conser/pdf/ccm/CCM-Module-33.pdf). Reviewed pdf, access read. Read 2026-11-23. Sections 33.3.2 and 33.4.1 identify where publication place can appear in the newspaper and explain how place and date distinguish titles. Section 33.14 distinguishes place of publication from area of coverage.
 
-- **S29:** Deutsche Digitale Bibliothek, [Deutsches Zeitungsportal](https://pro.deutsche-digitale-bibliothek.de/ueber-uns/projekte/deutsches-zeitungsportal). Read the project documentation on 2026-12-09. The documentation describes cross-title full-text search over the digitized newspapers and the calendar, place and title routes.
+- **S29:** Deutsche Digitale Bibliothek, [Deutsches Zeitungsportal](https://pro.deutsche-digitale-bibliothek.de/ueber-uns/projekte/deutsches-zeitungsportal). Read the project documentation on 2026-12-09. The documentation describes cross-title full-text search over the digitized newspapers and the calendar, place and title routes. The first-release feature list was read in the public project-description capture on 2026-12-20. It describes full-text search across digitized issues and titles. A live cross-title query and the presence or searchability of a particular issue remain unverified.
 
 - **S30:** Deutsche Nationalbibliothek and Zeitschriftendatenbank, [Zeitungssuche in ZDB und Deutschem Zeitungsportal](https://pro.deutsche-digitale-bibliothek.de/sites/default/files/2026-03/Sprechstunde_ZDB_Zeitungsportal_240326_Handout.pdf#page=4), slides 4 and 23–25. Read the slides’ available text on 2026-12-09. The documentation distinguishes title history, holdings records and full-text links from the digitized search. This check relied on the documentation. It did not confirm any particular issue.
 
@@ -91,6 +91,14 @@
 
 - **S71:** University of Alberta Library, [Peel’s Prairie Provinces: How to Use this Collection](https://library.ualberta.ca/peel/how-to-use-this-collection). The Full Text Search for Newspapers instructions were read 2026-12-19. The library describes the Internet Archive text-contents search and the use of Subject to limit it to a newspaper.
 
+- **S72:** [Hoover Institution Library & Archives, Digital Collections](https://www.hoover.org/library-archives/collections/digital-collections). The Hoji Shinbun Digital Collection description was read in the public catalogue capture on 2026-12-20. It describes image OCR where possible and says publisher agreements restrict some content to Stanford University users. The collection link is labelled View Collection (Subscription May Be Required). The viewer, a particular issue, and Stanford account access remain unverified.
+
+- **S73:** Library of Congress, [Improved Machine-Readable Text for Newspapers](https://guides.loc.gov/chronicling-america/improved-text). Reprocessed Batches table and batch links read in the public capture on 2026-12-20. The dlc_mazda_ver02 row lists selected New-York Tribune issues from 1883, 1888 and 1893 and gives 2025-04-11 as the reprocessing date. Its batch link points to a batch-filtered issue list. The individual issue list and identity of the target issue in that batch were outside this check.
+
+- **S74:** National Digital Newspaper Program, [General Writing Guidelines for Title Essays](https://www.loc.gov/ndnp/guidelines/docs/Guidelines_for_Title_Essays_2021.pdf). September 2021 guidelines, page 1, read in the public capture on 2026-12-20. The content guidance includes changes in name, format and ownership and relationships with other area newspapers. An individual essay and its issue coverage were outside this check.
+
+- **P1:** GenealogiaFB, [Pesquisar no Brasil](https://genealogiafb.blogspot.com/2014/07/pesquisar-no-brasil.html). Frozen published text read 2026-12-20. Chronology from Gazeta Official do Império do Brasil through the 1862 Jornal do Commercio boundary. The published guide leaves 2–31 July 1848 outside its stated bands. The issue inventory and scans were outside the check.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -107,3 +115,7 @@
 - Article verification guidance from S54 and S55 — Facts and methods paraphrased with attribution (adapted)
 - Library and Archives Canada, Archives of Ontario and Nova Scotia Archives (S56–S64) — Holdings and public access guidance paraphrased with attribution. Reuse licence not verified (adapted)
 - Canadian Research Knowledge Network, Bibliothèque et Archives nationales du Québec, University of Alberta Library and Internet Archive (S65–S71) — Catalogue and interface details paraphrased with attribution. Reuse licence not verified (adapted)
+- Hoover Institution Library & Archives (S72) — Collection access and conditional OCR guidance paraphrased from the catalogue (adapted)
+- GenealogiaFB (P1) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- Library of Congress (S73) — Reprocessing table and batch links paraphrased with source attribution (adapted)
+- National Digital Newspaper Program (S74) — Title-essay guidance paraphrased with source attribution (adapted)

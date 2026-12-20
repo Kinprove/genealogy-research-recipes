@@ -33,6 +33,8 @@ date and the 95% placement; the placeholder-wife convention. The calculated West
 - **S20:** San Francisco Public Library, [What is My China Roots and how do I get started?](https://sfpl.libanswers.com/faq/391542), updated 2026-08-13. Institutional help page. Language selector and collection instructions read 2026-12-11. The library's access instructions describe English and Chinese name and place searches and list a burial collection. The library interface was not tested after login.
 - **S21:** Clotilde Yap, My China Roots, [Preserving your New York Story: A Quick Guide to Finding Chinese Ancestors](https://www.newyorkfamilyhistory.org/sites/default/files/2025-06/PreservingYourNewYorkStory_FindingYourChineseAncestors_Handout.pdf#page=4). Provider-authored PDF handout. Step 4 on finding a zupu read 2026-12-11. It gives surname and ancestral place as search fields and specifies Chinese characters for the ancestor's given name in the Full Text search. No live zupu name search was tested.
 
+- **S22:** [HM Passport Office, Malaysia knowledge base profile](https://www.gov.uk/government/publications/malaysia-knowledge-base-profile/malaysia-knowledge-base-profile). The Malaysia: names section was read in the public guidance capture on 2026-12-20. The Chinese naming convention paragraph gives the Tan Yun Han example and says an adopted English forename may appear first on a Malaysian passport. The current guidance does not establish historical name order for a particular record series.
+
 ## Credits
 
 - 人人周報 (S15) — Published calendar dates paraphrased with attribution (adapted)
@@ -44,3 +46,4 @@ date and the 95% placement; the placeholder-wife convention. The calculated West
 - Kinprove original name-field instructions grounded in the MyHeritage and IFLA guidance checked 2026-11-18 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original instructions for comparing Thai-Chinese name forms grounded in David Ridd's advice and Sōkichi Kimura's inscription study (S16–S17) — FSL-1.1-MIT (kinprove-original)
 - Kinprove original search instructions drawing on Bob Taylor's database guide and provider and library documentation (S18–S21) — FSL-1.1-MIT (kinprove-original)
+- HM Passport Office (S22) — Passport name-order guidance paraphrased from the Malaysia knowledge base profile (adapted)

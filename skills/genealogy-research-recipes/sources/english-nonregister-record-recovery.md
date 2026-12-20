@@ -287,6 +287,10 @@ S41 to S102 were read on 2026-11-14; the community posts were read both in a sav
 - **S194:** Ossett Heritage, [The Manor of South Wood Green](https://ossettheritage.co.uk/wp-content/uploads/2021/11/MANOR-OF-SOUTH-WOOD-GREEN-for-Ossett-Heritage-FINAL.pdf#page=32), printed p. 29 (PDF p. 32). Reproduced printed register extract read 2026-12-20. The article reproduces p. 50 of Chadwick’s Dewsbury parish-register extract with February 1592 entries, as printed, for baptisms, burials and marriages.
 - **S195:** FreeREG, [All Saints of Dewsbury](https://www.freereg.org.uk/freereg_contents/54080e9aeca9eb02488eaa3f/show_church). Church register links and coverage table read 2026-12-20. The church page links to Parish Register and Other Transcript. Its 1780–1789 row lists 2,895 baptisms.
 
+- **S196:** Bedfordshire Archives, [Copyhold Tenure](https://bedsarchives.bedford.gov.uk/Using_Our_Collections/Collection-Guides/Manorial-Records/CopyholdTenure.aspx). The conveyance-form and final Manors index passages read in the archived guide text on 2026-12-20. The guide locates the copies sub-section and parish-indexed rolls, and describes court headings, parcel clauses and recitals. Particular title deeds, extracts and rolls were outside the check.
+
+- **S197:** Lisa Rex, Ancestor Audit, [Six orphans, three guardians — but who actually raised them?](https://ancestoraudit.substack.com/p/six-orphans-three-guardians-but-who). The appointment and Moss farm passage, discussion of Ann Dawson and the 1810–1818, 1818–1826 and 1826–1842 sections, and note 3 read in archived article text on 2026-12-20. Rex identifies two Dawson wills proved on the same day and reports a Borthwick locator, the overlapping capacities, conditions and possible carers. The registered will, underlying parish records, payments and sale were unverified.
+
 ## Credits
 
 - The National Archives, UK Parliament and University of York (S103–S111) — Archive guidance and statutory text paraphrased with attribution (adapted)
@@ -317,3 +321,5 @@ S41 to S102 were read on 2026-11-14; the community posts were read both in a sav
 - Jessica Morgan and Nicole Elder Dyer, Family Locket (S171, S181) — Community advice and examples paraphrased with attribution (adapted)
 - The London Archives, Kent Archives, Borthwick Institute for Archives, FamilySearch, Ancestry, Alan H. Nelson, South West Heritage Trust, Ellie Jones, David T. Hawkings, Findmypast, UK Parliament and Fairfax County Public Library (S172–S180, S182–S184) — Archive guidance, catalogue descriptions, historical interpretation and statutory text paraphrased with attribution (adapted)
 - Gloucestershire Archives, The London Archives, FreeREG, Society of Genealogists and Ossett Heritage (S185–S195) — Archive guidance, catalogue and search interfaces, historical guidance and a reproduced printed extract paraphrased with attribution (adapted)
+- Bedfordshire Archives (S196) — Copyhold and Manors index guidance paraphrased with source attribution (adapted)
+- Lisa Rex, Ancestor Audit (S197) — Published case study paraphrased with source attribution (adapted)

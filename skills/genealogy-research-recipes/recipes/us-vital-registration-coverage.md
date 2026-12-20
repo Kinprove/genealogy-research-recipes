@@ -234,6 +234,10 @@ After an online miss for a Massachusetts death certificate [S145 @2026-12-11], i
 
 ### Rhode Island births and deaths
 
+**Give Rhode Island state and municipal filings separate coverage rows.** Set the regular state filing start to 1853. For an earlier birth, marriage or death, check the event city or town’s series. Use the catalogue to check whether a municipal volume or microfilm covers the event type and year [S234].
+
+**Identify the filing authority for the record you actually read.** Log a marriage-index entry separately. Read the underlying record’s heading and copy description to distinguish a state filing, an original record filed directly with the city or town, and a digital **Local Copy** supplied by the Department of Health to the local registrar before the state originals were transferred to the State Archives. Leave the filing authority or copy type open when the record does not identify it [S234].
+
 **Privacy gate:** <!-- privacy-gate: request --> A Rhode Island certificate request can send the subject’s name and event details, parents’ names and the applicant’s identifying details or proof of eligibility to the Department of Health or the Archives. Clear the [Record requests gate](../SKILL.md#record-requests) for the chosen office and anyone who may be living whose details would be sent. Keep the application as an unsent draft until the gate is cleared.
 
 For a Rhode Island birth, count 100 years from the date of birth for public access and check the State Archives’ annual transfer separately [S170 @2026-12-12], [S171 @2026-12-12], [S172 @2026-12-12]. For a birth still closed to the public, check eligibility before using the Rhode Island Department of Health’s birth certificate application [S171 @2026-12-12]. If access is restricted, record that on the birth row and use census and obituary evidence as separate parentage leads [S170 @2026-12-12].
@@ -253,6 +257,8 @@ For a Doña Ana County death after the FamilySearch index’s 1945 endpoint [S13
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering identifying details in the Ohio FamilySearch indexes, clear the [privacy gate](../SKILL.md#privacy-gate) for names, dates or parents’ names of anyone who may be living. Use county and year alone while the gate is pending.
 
 For the Ohio county rows, search FamilySearch's *Ohio, County Births, 1841–2003* and *Ohio, County Death Records, 1840–2001* as applicable. After a name miss, browse the event county and year within the respective collection and check for gaps against the probate court's holdings [S47 @2026-11-20], [S48 @2026-11-20], [S49 @2026-11-20], [S50 @2026-11-20], [S51 @2026-11-20].
+
+**Read a repeated Ohio register place in its own column.** Read the column heading, then follow clear ditto marks up that same column to the written place. Record the place under the heading the register gives. If the heading or the link to the written place is unclear, leave the value open [S233].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending identifying details to either Ohio death index below, clear the [privacy gate](../SKILL.md#privacy-gate) for any names, dates or places that could identify someone who may be living. Treat MyHeritage and the Ohio History Connection as separate destinations. Use the collection descriptions and non-identifying filters while the gate is pending.
 

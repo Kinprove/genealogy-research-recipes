@@ -588,6 +588,12 @@ The working order, the table of misreadings, the inference limits and the readin
 
 - **S542:** Parliament of Great Britain, [Administration of Justice Act, 14 Geo. III c. 39 (1774)](https://avalon.law.yale.edu/18th_century/admin_of_justice_act.asp). Sections I, V–VI and VIII of the Avalon transcription were read 2026-12-20. The provisions separate application from the transfer order and name the receiving court records. The act took effect 1 June 1774 with an original three-year term. No individual transfer order was inspected.
 
+- **S543:** Geiser, [Redemptioners and Indentured Servants in the Colony and Commonwealth of Pennsylvania](https://upload.wikimedia.org/wikipedia/commons/3/38/Redemptioners_and_indentured_servants_in_the_colony_and_commonwealth_of_Pennsylvania_%28IA_cu31924028830490%29.pdf#page=122). Frozen public extract read 2026-12-20. Appendix III, PDF p. 122, 15 December 1784 Hesselbach entry. The published registry excerpt uses a customary clothing clause. The executed indenture and any itemized agreement or applicable rule were outside the check.
+
+- **S544:** Geiser, [Redemptioners and Indentured Servants in the Colony and Commonwealth of Pennsylvania](https://upload.wikimedia.org/wikipedia/commons/3/38/Redemptioners_and_indentured_servants_in_the_colony_and_commonwealth_of_Pennsylvania_%28IA_cu31924028830490%29.pdf#page=124). Frozen public extract read 2026-12-20. Appendix III, PDF p. 124, printed p. 116. Read the 10 November 1817 Anna Maria Stregel binding and the later assignment. The binding describes annual cash in place of apparel and excludes a freedom suit. The subsequent assignment cites indenture p. 5 and records its own consideration. No original or payment record was inspected.
+
+- **S545:** Karl Frederick Geiser, [Redemptioners and Indentured Servants in the Colony and Commonwealth of Pennsylvania](https://upload.wikimedia.org/wikipedia/commons/3/38/Redemptioners_and_indentured_servants_in_the_colony_and_commonwealth_of_Pennsylvania_%28IA_cu31924028830490%29.pdf#page=123). Frozen Appendix III, printed p. 115 (PDF p. 123), read 2026-12-20. The published Philadelphia Registry of Redemptioners extracts give the same consideration and different service terms for Catharina Sterki and Hans Ulrich Kaser, both bound on 5 November 1817. The underlying register, contracts and passage accounts were outside this review.
+
 ## Credits
 
 - Diana Elder, Family Locket, S485 — Third-party rights retained, with the research lead paraphrased with attribution (adapted)
@@ -729,3 +735,5 @@ The working order, the table of misreadings, the inference limits and the readin
 - Seth Barrett Tillman, S528 — Third-party rights retained, with historical research and legislative record locators paraphrased with attribution (adapted)
 - Historical statutes, court materials and institutional descriptions (S529–S532, S534, S537–S542) — Record facts and procedures paraphrased with attribution. Reuse licence not verified (adapted)
 - Bartholomew Sparrow and George Elliott Howard (S533, S535–S536) — Historical accounts and named record locators paraphrased with attribution. Reuse licence not verified (adapted)
+- Geiser (S543–S544) — Two published Philadelphia register extracts paraphrased with source attribution. Reuse licence not verified (adapted)
+- Geiser (S545) — Published Philadelphia register extracts paraphrased with attribution (adapted)

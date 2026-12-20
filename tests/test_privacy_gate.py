@@ -281,6 +281,20 @@ class PrivacyGateSectionTests(unittest.TestCase):
         rule = section(SKILL.read_text(encoding="utf-8"), "### Record requests")
         self.assertIn("unsent draft", rule)
 
+    def test_new_jersey_request_clears_reply_details_even_for_historical_records(self):
+        text = (RECIPES / "us-military-service-type-record-routing.md").read_text(encoding="utf-8")
+        paragraphs = text.split("**Find a certificate interest payment by account and date.**", 1)[1].split("\n\n")
+        checkpoint, send = paragraphs[1:3]
+        self.assertIn(
+            "Before sending a New Jersey archive request, clear the full "
+            "[privacy gate](../SKILL.md#privacy-gate) for the actual recipient, verified request route "
+            "and exact data to be sent, including the researcher’s necessary reply details and the historical locator. "
+            "If the record may concern a living person, also follow the [record request rules]",
+            checkpoint,
+        )
+        self.assertIn("Keep the request as an unsent local draft until all applicable checks are complete.", checkpoint)
+        self.assertIn("only after clearing the gate and obtaining approval for the exact request.", send)
+
     def test_gate_record_reuse_has_its_limits_and_floor(self):
         rule = " ".join(section(SKILL.read_text(encoding="utf-8"), "### Reusing a gate record").split())
         for phrase in (

@@ -6,6 +6,9 @@
 
 - **S3:** State Archives of North Carolina, [DOC Search Guides](https://archives.ncdcr.gov/documents/doc-search-guides). Read the Land Grants search guide and county route on 2026-12-09. The Land Grants section identifies SR.12.7.3 and gives the county child-record route, including a name or grant-file-number search. The guide covers one grant series. Individual grant and deed images were outside this check.
 
+- **S4:** John W. Sheets, *The Americans, The Earl of Selkirk, and Colonsay’s 1806 Emigrants to Prince Edward Island*. [Currie gravestone transcriptions](https://www.islandregister.com/colonsay_selkirk.html). Captured source checked 2026-12-20. The paragraph transcribing the Murdoch and Angus Currie gravestones gives different date precision. The stones and original voyage records were not inspected.
+
 ## Credits
 
 - Kinprove procedural synthesis from the North Carolina publication and the two archival guides (S1–S3) — FSL-1.1-MIT for the original wording (kinprove-original)
+- John W. Sheets (S4) — Source details paraphrased with attribution (adapted)

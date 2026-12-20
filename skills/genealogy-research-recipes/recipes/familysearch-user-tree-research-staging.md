@@ -24,6 +24,8 @@ Prepare a local GEDCOM for the research question. For an address-directory proje
 
 Upload the scoped GEDCOM through the working User Tree option where offered. Confirm that the result is an editable User Tree. Inspect its visibility and approved editing roles before using it as a workspace. The earlier Pedigree Resource File upload created a static submission. An editable User Tree is separate from the shared Family Tree. [S1 @2026-12-12] [S2 @2026-12-12] [S3 @2026-12-12]
 
+**Check for a prior static GEDCOM submission.** In the account that made the submission, look under **Uploaded to Genealogies** in **Manage Trees** if the section is available. The GEDCOM guide lists it as the section for earlier static uploads [S6 @2026-12-20]. A matching row establishes what the account lists. Check a retained GEDCOM copy for its contents. If the section or matching row is absent, record what the account showed and leave the submission’s status open.
+
 ## Check the starting person and viewer’s scope
 
 Choose an already visible profile as the Starting Person if that person’s relationships should open by default. Record that profile’s ID and the tree’s identity together. [S1 @2026-12-12] [S3 @2026-12-12]

@@ -104,6 +104,18 @@
 
 - **S52:** Knud Haaning Andersen, [Mors and Thy probate extracts](https://www.brejl.dk/kmors.html), hosted by Erik Brejl. Read 2026-12-19. Tandrup Gods, no. 171, 21 September 1758, fol. 240, includes Christian Gudiksen’s letter to Major von Klingenberg, the kinship reason, the reported transfer of the probate to Peder Hammer and separately stated supervisors of the child. The original letter and probate were not inspected.
 
+- **S53:** Erik Brejl, [Stevns gejstlige skifteuddrag, 1752–1855](https://www.brejl.dk/prestgejst.html). Frozen published text read 2026-12-20. Abstracts 227–228, 17 and 19 July 1852. The ordinary-protocol references pair ecclesiastical fols. 586B and 587 with ordinary fols. 585B and 496 respectively. The original protocols were outside the check.
+
+- **S54:** Erik Brejl, [Viborg amt gejstlige skifteuddrag](https://www.brejl.dk/viborggejst.html). Frozen published text read 2026-12-20. Editorial introduction, paragraph beginning I skifteuddragene. It describes which guardian and representative designations the compiler omits for named relatives. Original protocols were outside the check.
+
+- **S55:** Erik Brejl, [Århus amt gejstlige skifteuddrag](https://www.brejl.dk/arhusgejst.html). Frozen published text read 2026-12-20. Editorial introduction, paragraph beginning I skifteuddragene. It describes the same omission in this separate abstract collection. Original protocols were outside the check.
+
+- **S56:** Erik Brejl, [Ribe byfogeds skifteuddrag](https://www.brejl.dk/ribe.html). Frozen published text read 2026-12-20. No. 1033, fol. 298, under both spouse headings. The inspected no. 1652 window begins Hans A and does not reach the other heading. Original probate pages were outside the check.
+
+- **S57:** Erik Brejl, [Ribe gejstlige skifteuddrag](https://www.brejl.dk/ribegejst.html). Frozen published text read 2026-12-20. C 36A-1, no. 33, fol. 193B, the spouse-specific lists in the 1773 Bloch abstract. Original probate pages were outside the check.
+
+- **S58:** Erik Brejl, [Voer og Nim herreders skifteuddrag](https://www.brejl.dk/voernim.html). Frozen published text read 2026-12-20. Serridslevgård headings for G 356-3 and G 356-4, entry 867 p. 1 and Erik Jensen entry 1120 p. 3. Original volumes and coverage of other blocks were outside the check.
+
 ## Credits
 
 - Rigsarkivet guides and Dansk Demografisk Database pages in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -121,3 +133,4 @@
 - Erik Brejl’s Copenhagen, Sorø and hospital probate abstracts (S46–S48) — Reuse licences not verified. Procedural details and case examples paraphrased with attribution (adapted)
 - Erik Brejl and Knud Haaning Andersen, cited as S49–S50 and S52 — Edited probate extracts paraphrased with attribution, with rights retained by the holders (adapted)
 - Knud Bierfreund and E. Juel Hansen, cited as S51 — Published genealogy paraphrased with attribution, with rights retained by the holders (adapted)
+- Erik Brejl (S53, S54, S55, S56, S57, S58) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)

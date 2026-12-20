@@ -8863,12 +8863,6 @@
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
-  "kind": "publish",
-  "action": "save the working labels as separate colored Ancestry groups",
-  "checkpoint": "A match note can name living matches and state a tentative relationship"
- },
- {
-  "recipe": "ancestry-dna-match-investigation.md",
   "kind": "link",
   "action": "include the scratch-tree URL and documented ancestor in the AncestryDNA match note",
   "checkpoint": "A tree URL and common-ancestor names in an AncestryDNA match note"
@@ -8902,18 +8896,6 @@
   "kind": "third-party-tool",
   "action": "fill the missing surname in the scratch tree",
   "checkpoint": "A scratch tree or profile search can send the living match's and relatives' names"
- },
- {
-  "recipe": "ancestry-dna-match-investigation.md",
-  "kind": "publish",
-  "action": "use **+ Add All**, if shown in the open cluster, to apply a working group label to its listed members",
-  "checkpoint": "A match note can name living matches and state a tentative relationship"
- },
- {
-  "recipe": "ancestry-dna-match-investigation.md",
-  "kind": "publish",
-  "action": "save the great-grandparent and remainder groups with distinct colors",
-  "checkpoint": "A match note can name living matches and state a tentative relationship"
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
@@ -19240,5 +19222,173 @@
   "kind": "third-party-tool",
   "action": "Start the War Dead search with the deceased person’s name.",
   "checkpoint": "Library and Archives Canada receives the search name and any service number or branch entered in Collection Search."
+ },
+ {
+  "recipe": "irish-civil-registration-jurisdiction-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For each query in the civil index above, try one form at a time with the supported event type, date and place",
+  "checkpoint": "before sending the searcher’s name or the record subject’s name, date or place to the Irish Genealogy civil search"
+ },
+ {
+  "recipe": "us-military-service-type-record-routing.md",
+  "kind": "request",
+  "action": "Request the identified New Jersey volume page or account entry",
+  "checkpoint": "Before sending a New Jersey archive request, clear the full [privacy gate](../SKILL.md#privacy-gate) for the actual recipient, verified request route and exact data to be sent, including the researcher’s necessary reply details and the historical locator."
+ },
+ {
+  "recipe": "irish-local-authority-and-library-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the chosen library catalogue by public title or historical place",
+  "checkpoint": "A library catalogue query sends the entered terms and any selected location to the chosen catalogue provider."
+ },
+ {
+  "recipe": "irish-local-authority-and-library-records.md",
+  "kind": "contact",
+  "action": "ask the holding library’s Local Studies service to check the item",
+  "checkpoint": "A Local Studies inquiry sends your name and contact details, the item description and any project details you include to the holding library’s Local Studies service."
+ },
+ {
+  "recipe": "irish-local-authority-and-library-records.md",
+  "kind": "contact",
+  "action": "ask the documented holding archive to confirm the series",
+  "checkpoint": "An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to the documented holding archive."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "use Preview’s **File** > **Export**, choose **JPEG** and save into the verified folder",
+  "checkpoint": "confirm that the destination folder is on the user’s device and excluded from both automatic cloud sync and backup"
+ },
+ {
+  "recipe": "corpus-seeded-name-search.md",
+  "kind": "third-party-tool",
+  "action": "find **Justitsministeriet 1.",
+  "checkpoint": "This catalogue lookup sends the creator, series and any period filter to Rigsarkivet."
+ },
+ {
+  "recipe": "surname-distribution-locality-leads.md",
+  "kind": "third-party-tool",
+  "action": "enter only the surname spelling",
+  "checkpoint": "Keep the lookup local if you cannot verify the recipients and fields in advance."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "Save or export the combined photo and map only to the verified folder",
+  "checkpoint": "A combined photo and map can expose the full photograph and its precise coordinates."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "Save an edited image in its original format only in its verified folder",
+  "checkpoint": "An edited image or sidecar can still carry identifying location fields or preview pixels."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "export a fresh opaque delivery file into the verified folder",
+  "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "export a fresh, flattened delivery file containing only the cleared pixels into the verified folder",
+  "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "export a fresh, flattened JPEG of the cleared pixels into the verified folder",
+  "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "Save any edited sidecar in its verified folder",
+  "checkpoint": "An edited image or sidecar can still carry identifying location fields or preview pixels."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "encode a fresh, flattened single-image file from the cleared pixels in the verified folder",
+  "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "open a new path with `ZipFile` in mode `x`",
+  "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "save the working labels as separate colored Ancestry groups",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "use **+ Add All**, if shown in the open cluster, to apply a working group label to its listed members",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "save the great-grandparent and remainder groups with distinct colors",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "Choose **Create group** above the DNA match list",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "choose **Add to group**, and select that group",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "Use **Add note** and **Save** for a new, cleared common-ancestor entry",
+  "checkpoint": "A match note can name living matches and state a tentative relationship"
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the Okanagan Historical Society annual reports index by historical place.",
+  "checkpoint": "The Okanagan Historical Society index receives the public place term entered."
+ },
+ {
+  "recipe": "wikitree-api-relationship-review.md",
+  "kind": "third-party-tool",
+  "action": "Have the researcher start a `getPeople` request with the cleared keys",
+  "checkpoint": "Verify what the application and every host can receive on the first ancestor request and on each later page"
+ },
+ {
+  "recipe": "wikitree-api-relationship-review.md",
+  "kind": "third-party-tool",
+  "action": "have the researcher request the next `getPeople` page",
+  "checkpoint": "Verify what the application and every host can receive on the first ancestor request and on each later page"
+ },
+ {
+  "recipe": "wikitree-api-relationship-review.md",
+  "kind": "third-party-tool",
+  "action": "have the researcher request the full `getConnections` path",
+  "checkpoint": "Verify what the application and every host can receive from the full connection path"
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Use the Provincial Archives of Saskatchewan’s search for the Pre-1930 Homestead File Series (S 42)",
+  "checkpoint": "An S 42 lookup sends the name or legal land description to the Provincial Archives of Saskatchewan."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "request",
+  "action": "ask the Provincial Archives to check S 43 using the name and parcel",
+  "checkpoint": "A lookup request sends the proposed homesteader’s name, legal land description, any known locator and requester contact details to the Provincial Archives of Saskatchewan."
  }
 ]

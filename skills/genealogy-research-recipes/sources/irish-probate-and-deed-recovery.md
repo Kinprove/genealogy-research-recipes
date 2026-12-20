@@ -42,6 +42,10 @@ The decision order, the 1858 split, the copy-before-loss stop rule, the two-inde
 - **S34:** Rick T. Wilson, Family Locket, [Identifying John Wilson’s Irish Origins, Part 3: Documentary Evidence and Conclusions](https://familylocket.com/identifying-john-wilsons-irish-origins-part-3-documentary-evidence-and-conclusions/), published 2022-01-21, community case report read 2026-12-11. Wilson attributes the wife's forename and one executor's sonship to the reported will transcript, gives the claimed birth surname from descendants, and leaves the other executor's kinship unresolved. The post summarizes the transcript cited in note 26. The transcript itself was not inspected.
 - **S35:** Gill Molyneux, [How valuable are wills as a tool for family reconstruction in the pre-census era?](https://www.qualifiedgenealogists.org/ojs/index.php/JGFH/article/download/89/54/244), *The Journal of Genealogy and Family History* 4(1), pp. 39–50, published 2020-12-31, study PDF read 2026-12-11. Used for the distinction between stated relationships and inferences when extracting names and roles from wills (p. 42) and the separate categories for family executors and non-family executors or trustees (p. 48, table 12). The study examines Bodicote wills in Oxfordshire.
 
+- **S36:** National Archives of Ireland, [Religious Census, 1766](https://nationalarchives.ie/help-with-research/research-guides/religious-census-1766/). The end of the survival discussion read in the archived guide text on 2026-12-20. It names and links the Virtual Record Treasury Gold Seam for surviving originals, copies and abstracts. Particular images and live browse controls were outside the check.
+
+- **S37:** National Archives of Ireland, [Religious Census, 1766 finding aid](https://www.nationalarchives.ie/wp-content/uploads/2019/02/ReligiousCensus_1766.pdf#page=22). Abbreviations on p. 3 and the Down and Connor table on p. 22 read in archived PDF text on 2026-12-20. The table repeats number 1218 across two parish names and lists three Ahoghill references marked t for transcript. The three items and their sources were outside the check.
+
 ## Credits
 
 - Community sources S24 and S25 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -53,3 +57,5 @@ The decision order, the 1858 split, the copy-before-loss stop rule, the two-inde
 - National Archives of Ireland, S33 — Calendar download route paraphrased with attribution (adapted)
 - Family Locket, S34 — Third-party content, rights retained by its owners. Procedural adaptation of the reported case (adapted)
 - Gill Molyneux, S35 — CC BY 4.0. Procedural adaptation of the published study (adapted)
+- National Archives of Ireland (S36) — Religious Census collection guidance paraphrased with source attribution (adapted)
+- National Archives of Ireland (S37) — Finding-aid abbreviations and references paraphrased with source attribution (adapted)
