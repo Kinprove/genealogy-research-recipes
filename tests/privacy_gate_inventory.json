@@ -18792,6 +18792,36 @@
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
  },
  {
+  "recipe": "portuguese-emigration-to-brazil-record-chain.md",
+  "kind": "third-party-tool",
+  "action": "Search the traveler’s name and, when known, the vessel",
+  "checkpoint": "The traveler’s name and any vessel terms go to the Biblioteca Nacional’s Hemeroteca search."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search DocJud for Rio births registered in 1929–1940.",
+  "checkpoint": "DocJud receives the registration date and district and any names or identifying title terms entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search SIAN for the other Rio registration stubs.",
+  "checkpoint": "SIAN receives the registration date, district and any identifying terms entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "request",
+  "action": "Use the identified Rio stub reference for a copy request.",
+  "checkpoint": "A Rio stub request sends the archive your contact information and the archival reference"
+ },
+ {
+  "recipe": "portuguese-parish-civil-register-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search a Guimarães baptism by a relative",
+  "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
+ },
+ {
   "recipe": "irish-local-authority-and-library-records.md",
   "kind": "third-party-tool",
   "action": "Search Spydus by a public title or historical place",

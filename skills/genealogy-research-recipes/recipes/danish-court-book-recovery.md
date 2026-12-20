@@ -52,6 +52,8 @@ For both Skanderup sittings, open [Skanderup Birkedommer, Justitsprotokol](https
 
 When reporting a finding, identify who made each claim, who testified to it and what the court actually ordered. Keep an unresolved claim open when the surviving pages do not show the decision. For an unsuccessful search, state the series, dates and images examined and use the [image coverage route](archival-image-coverage-verification.md) for missing or unreadable pages.
 
+For a Danish case involving imprisonment, prison administration or a pardon, follow the [Danish prison and clemency leads](criminal-court-prison-record-recovery.md#denmark-follow-court-prison-and-clemency-leads).
+
 ## Sources
 
 [Source bibliography and credits](../sources/danish-court-book-recovery.md).
