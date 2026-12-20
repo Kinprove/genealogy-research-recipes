@@ -32,9 +32,9 @@ router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Ocea
 
 Search the LAC naturalization index by name. If the person is absent from the results, try the relevant spouse or child, or the parent identified through the certificate rules [S1 @2026-12-20].
 
-Use the Secretary of State report ending 31 March 1920 for the combined 1915–1920 list, the annual reports for the subsequent lists through March 1932, and the monthly lists in the *Canada Gazette* from April 1932 through April 1951 [S1]. For 1920–1921, open Schedule II in Sessional Paper 29 (1922), printed page 320 [S5].
+Use the Secretary of State report ending 31 March 1920 for the combined 1915–1920 list, the annual reports for the subsequent lists through March 1932, and the monthly lists in the *Canada Gazette* from April 1932 through April 1951 [S1]. For a 1920–1921 result, follow the index's image link or page locator when given. In a separate copy of the report, use Schedule II of Sessional Paper 29 (1922), for the fiscal year ending 31 March 1921, and verify the certificate series and number on the entry [S1], [S5].
 
-Record the report year or Gazette issue date and the printed page separately from the person's dates. On the Schedule II page for the fiscal year ending 31 March 1921, the certificate date and the oath date are separate columns [S5]. Retain the series letter and certificate number together as a federal locator [S1].
+Record the report year or Gazette issue date and the printed page separately from the person's dates. For example, on printed page 320 of Schedule II for the fiscal year ending 31 March 1921, the certificate date and the oath date are separate columns [S5]. Retain the series letter and certificate number together as a federal locator [S1].
 
 For an imperial Series B entry, look for the children on the parent's certificate, including any marginal additions. Record an addition's date separately from the grant date [S3]. LAC's Series B list legend describes minors as under 18 [S1]. Before excluding a child by age, check the rule in force for the certificate. The 1931 under-21 instruction governed reporting of a foreign-born child's nationality in column 20 [S6].
 
@@ -44,7 +44,7 @@ For an imperial Series B entry, look for the children on the parent's certificat
 
 **Upper Canada and Canada West, 1828–1850.** Look for county registrar entries in LAC's RG 5 B47, reels C-15692 and C-15693 [S1 @2026-12-20]. Archives of Ontario lists both reels and McKenzie's published index for reading-room use. For a land-related oath, check its separately catalogued oath book RG 22-771 (1837–1842) [S2 @2026-12-20].
 
-**Regina, Saskatchewan.** Start with the Judicial District of Regina's *Citizenship* index (1885–1966), FamilySearch film 2316527, item 4 (DGS 8265425). Within the first letter of the surname, browse chronologically and check handwritten additions. Use both date and court file number to identify a matching filmed application. The court numbers restart around 1918, and the filmed application run covers December 1919–1946 [S7 @2026-12-20].
+**Regina, Saskatchewan.** FamilySearch catalogue 1046141 describes the Judicial District of Regina's *Citizenship* index (1885–1966), film 2316527, item 4 (DGS 8265425). It places the restart in court file numbers around 1918 and lists filmed applications for December 1919–1946 [S7 @2026-12-20]. Confirm access to the index and application images before browsing. If you can examine the index, browse chronologically within the surname's first letter and check the handwritten additions [S7 @2026-12-20]. Use the date and court file number together to locate a candidate application. Record inaccessible index or application images as unexamined.
 
 Keep the federal certificate series and number with the published entry, and the Regina file number with its court and year. Use the identifiers in their respective series and confirm the candidate link from the records [S1], [S7].
 
@@ -54,7 +54,9 @@ Keep the federal certificate series and number with the published entry, and the
 
 LAC identifies Immigration, Refugees and Citizenship Canada (IRCC) as custodian of most citizenship and naturalization records from 1854 onward. A list entry supplies an identifier for following up with IRCC [S1 @2026-12-20].
 
-For a federal case dated 1854–1917, the 1998 National Archives guide records that the federal originals were destroyed and that a nominal card index survived. If a card is available, use its court name and location to route a separate court search [S8]. IRCC describes its current pre-1918 historical holdings as incomplete [S9 @2026-12-20].
+For a federal case dated 1854–1917, the 1998 National Archives guide records that the federal originals were destroyed and that a nominal card index survived. If a card is available, use its court name and location to route a separate court search [S8].
+
+IRCC describes its current pre-1918 historical holdings as incomplete [S9 @2026-12-20].
 
 **Privacy gate:** <!-- privacy-gate: request --> A file request may disclose the person's name, birthplace, naturalization date and certificate number, plus supporting documents. Confirm the recipient, eligibility and permission for anyone who may be living before sending information to IRCC.
 
