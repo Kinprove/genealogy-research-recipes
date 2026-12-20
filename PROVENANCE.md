@@ -773,7 +773,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `brazilian-parish-civil-registry-recovery#C-cimbres-familysearch-listing` | portal-availability | 2026-12-19 | 2027-03-19 | S71 |
 | `brazilian-parish-civil-registry-recovery#C-rio-civil-stub-fonds` | custody | 2026-12-19 | 2027-06-17 | S74, S75 |
 | `brazilian-parish-civil-registry-recovery#C-rio-docjud-birth-route` | portal-availability | 2026-12-19 | 2027-03-19 | S74 |
-| `brazilian-parish-civil-registry-recovery#C-rio-sian-stub-route` | portal-availability | 2026-12-19 | 2027-03-19 | S73, S74 |
+| `brazilian-parish-civil-registry-recovery#C-rio-sian-stub-route` | portal-availability | 2026-12-19 | 2027-03-19 | S73, S74, S76 |
 | `brazilian-parish-civil-registry-recovery#C-rio-stub-copy-reference` | portal-availability | 2026-12-19 | 2027-03-19 | S76 |
 | `bremen-postwar-emigrant-card-recovery#C-f127dba597b6` | custody | 2026-12-11 | 2027-06-09 | S1, S2 |
 | `bremen-postwar-emigrant-card-recovery#C-93ce9f5bafc9` | portal-availability | 2026-12-11 | 2027-03-11 | S1, S2, S3 |
