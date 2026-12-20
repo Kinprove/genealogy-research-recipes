@@ -1387,6 +1387,9 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Keep the earlier chat’s transcript and unchecked AI suggestions local", follow_up[:clearance])
         self.assertIn("each photo or verified observation and any earlier context", follow_up[clearance:mode])
         self.assertIn("require a fresh temporary chat even after redaction or pseudonymization", follow_up[clearance:mode])
+        self.assertIn("Determine the required mode from the same combined inputs", follow_up[clearance:mode])
+        self.assertIn("Use a fresh temporary chat if the prompt, any photo, verified observations or prior context identifies a living or possibly living person alone or in combination",
+                      follow_up[clearance:mode])
         self.assertIn("verify its isolation from uncleared context", follow_up[mode:attach])
         self.assertIn("check for **+ → Add photos & files** in the verified mode", follow_up[mode:attach])
         self.assertIn("Verify the exact cleared copy in the picker before selecting it", follow_up[mode:attach])
@@ -1480,7 +1483,14 @@ class InventoryTests(unittest.TestCase):
         remove = section(text, "##### Remove a Memory from an album you manage")
         preserve = "Before restricting the original or removing an unsafe membership, preserve the exact album locator"
         self.assertIn(preserve, remove)
-        self.assertLess(remove.index(preserve), remove.index("**Actions > Remove From Album**"))
+        remove_action = remove.index("**Actions > Remove From Album**")
+        self.assertLess(remove.index(preserve), remove_action)
+        self.assertIn("record the exact album’s complete saved membership by verified Memory reference", remove[:remove_action])
+        self.assertIn("the complete baseline or exact membership to remove cannot be verified", remove[:remove_action])
+        self.assertIn("the baseline minus only the approved removal", remove[remove_action:])
+        self.assertIn("every retained Memory still appears, with no unexpected entries", remove[remove_action:])
+        self.assertIn("If membership differs from the expected set or either list is incomplete", remove[remove_action:])
+        self.assertIn("keep the correction pending and hold dependent actions", remove[remove_action:])
         self.assertIn("account known to have reached unapproved album information", remove)
         recheck = section(text, "##### Verify an album correction from a formerly exposed account")
         action = "ask the verified former viewer to recheck the exact album along the recorded routes"
