@@ -30,7 +30,7 @@
 
 - **S15:** FamilySearch, [Use the RootsTech in-person app](https://www.familysearch.org/en/rootstech/events/rootstech-app). Official event guide. The distinction between the app’s in-person schedule and the web schedule’s online and in-person coverage read 2026-12-11. This guide describes the app for the 2026 event.
 
-- **S16:** Miles Meyer, Miles’ Genealogy Tips, [RootsTech 2022 - Day 1 - Pace Yourself](https://milesgenealogy.blogspot.com/2022/). Community blog. Published 2022-03-03. Advice to check the live session description for recording information read 2026-12-11 in the publisher’s year archive. The individual post page did not load. The advice describes the 2022 event.
+- **S16:** Miles Meyer, Miles’ Genealogy Tips, [RootsTech 2022 - Day 1 - Pace Yourself](https://milesgenealogy.blogspot.com/2022/). Community blog. Published 2022-03-03. Advice to check the live session description for recording information read 2026-12-11 in the publisher’s year archive. The paragraph suggesting speaker-supplied contact details as a fallback for class questions read 2026-12-19 in the same archive. The individual post page did not load. The advice describes the 2022 event. The post gives no exact closing date for class discussions.
 
 - **S17:** Roberta Estes, DNAeXplained, [RootsTech Update, Class Navigation Aids & the Pass Winner](https://dna-explained.com/2023/01/30/rootstech-update-class-navigation-aids-the-pass-winner/). Community blog. Published 2023-01-30. Advice on checking in-person listings and exhibitor booths for the 2023 event read 2026-12-11. The linked 2023 in-person planner could not be opened during the check. S18 supplies the current preview filters.
 
@@ -94,6 +94,26 @@
 
 - **S47:** Roberta Estes, DNAeXplained, [RootsTech 2026 – The Wind Beneath Our Wings](https://dna-explained.com/2026/03/11/rootstech-2026-the-wind-beneath-our-wings/). Community blog. Published 2026-03-11. Estes’s advice to check schedule-linked handouts and her account of supplying her slides as the syllabus for an unrecorded class read 2026-12-12. The linked Y-DNA class page returned No Session Found. S3 describes handouts supplied by speakers.
 
+- **S48:** Miles Meyer, Miles’ Genealogy Tips, [RootsTech 2022 Preview](https://milesgenealogy.blogspot.com/2022/). Community blog. Published 2022-01-23. The preview’s paragraph announcing French, German and Dutch archives sessions and planned handouts read 2026-12-19 in the publisher’s year archive. The individual post did not load. The same archive’s December 31 review names all three classes, but the linked session pages did not load and only the German handout was opened separately.
+
+- **S49:** Miles Meyer, [Discovering Online German Archives](https://cms-b-assets.familysearch.org/c6/28/b46e6ba7e27857841b34ff788372/handout-discovering-online-german-archives-meyer-500563.pdf). Presenter’s PDF syllabus hosted by FamilySearch for RootsTech 2022 class 500563. The title and contact line on page 1, German Archive Links on pages 2–6 and Archives Outside Germany on page 7 read 2026-12-19. The archive links are historical leads. The linked archives’ holdings, the stated contact route’s current status and session playback were outside the check.
+
+- **S50:** Bob Taylor, The Family History Guide Blog, [New: Links to RootsTech 2024 Videos](https://www.thefhguide.com/blog/new-links-to-rootstech-2024-videos/). Community post and publisher announcement. Published 2024-03-10. The country, region and Research Skills lists and Vault instruction for topics listed without links read 2026-12-19. The project entries in S51–S55 show a 2024 year label where the announcement’s page-scanning instruction says 2004.
+
+- **S51:** The Family History Guide, [Research: England, Goal 1](https://www.thefhguide.com/project-9-england.html). Publisher project page. The RT label and 2024 year on Little Known Free Sites for English Research under Choice A, Basics, item 5 read 2026-12-19. The listing links to YouTube.
+
+- **S52:** The Family History Guide, [Form a Strategy: FS Project 4, Goal 3](https://www.thefhguide.com/project-4-discover03.html). Publisher project page. The RT label and 2024 year on 5 Steps for Fact-Checking Online Trees under Choice C, item 4 read 2026-12-19. The listing links to YouTube.
+
+- **S53:** The Family History Guide, [Research: Caribbean](https://thefhguide.com/project-9-caribbean.html). Publisher regional page. The RT label and 2024 year on The Jews of The Caribbean: The Roots of Jewish America under Immigration/Emigration, item 2 read 2026-12-19. The listing links to FamilySearch.
+
+- **S54:** The Family History Guide, [Regional: Pacific, Goal 5](https://thefhguide.com/project-9-pacific05.html). Publisher regional page. The RT label and 2024 year on Researching Oceania under Choice A, item 2 read 2026-12-19. The listing links to YouTube.
+
+- **S55:** The Family History Guide, [Regional: Middle East](https://thefhguide.com/project-9-asia-middle-east.html). Publisher regional page. The RT label and 2024 year on Overcoming Challenges of Connecting With Your Middle Eastern Roots under Goal 6, Choice A, item 6 read 2026-12-19. The listing links to YouTube.
+
+- **S56:** The Family History Guide, [Vault](https://www.thefhguide.com/vault.html). Publisher resource catalogue. The RT abbreviation and the adjacent RT and BYU entries dated 2024 under Germany, 102 Beginning Research, read 2026-12-19. The check covered the listings and their labels.
+
+- **S57:** The Family History Guide, [Research: Germany, Goal 1](https://thefhguide.com/project-9-germany.html). Publisher project page. The Vault link beside the Goal 1 heading read and opened 2026-12-19. The project page does not list the 7 Essential Tips title found in S56.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -110,3 +130,5 @@
 - Günter Junkers, S42 — Source rights remain with their holders. Player settings guidance paraphrased with attribution (adapted)
 - Roberta Estes, FamilySearch and YouTube Help, S43–S46 — Source rights remain with their holders. Replay and transcript guidance paraphrased with attribution (adapted)
 - Roberta Estes and FamilySearch, S47 and S3 — Source rights remain with their holders. Handout recovery guidance paraphrased with attribution (adapted)
+- Miles Meyer, S16, S48 and S49 — Source rights remain with their holders. Handout and class follow-up guidance paraphrased with attribution (adapted)
+- Bob Taylor and The Family History Guide, S50–S57 — Source rights remain with their holders. Project page and Vault navigation paraphrased with attribution (adapted)
