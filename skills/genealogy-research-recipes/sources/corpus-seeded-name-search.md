@@ -244,6 +244,6 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - Archives & Culture (S158), Locus Solus (S159), Kevredigezh An Drouizig (S160), and Patrick Bideault (S161) — Rights not recorded. Barred-K search forms and bibliography guidance paraphrased with attribution (adapted)
 - Dzen community post (S162), State Archive of Contemporary History of Saratov Oblast (S163) and Память народа (S164) — Rights not recorded. Historical surname forms and search guidance paraphrased with attribution (adapted)
 - Cristian Cofré F., S165 — The Chilean spelling observation paraphrased with source attribution and rights retained by the author where applicable (adapted)
-- Erik Brejl (S166–S167) — Rights retained by Erik Brejl. Historical name forms and probate locators used with attribution (adapted)
+- Erik Brejl (S166–S167) — Reuse licence not verified. Historical name forms and probate locators used with attribution (adapted)
 - Bent Nørgaard Larsen and Flemming Aagaard Winther (S168) — Reuse licence not verified. Historical dates and names used with attribution (adapted)
 - Rigsarkivet (S169) — Reuse licence not verified. Archive lookup path paraphrased with attribution (adapted)

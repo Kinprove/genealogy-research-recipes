@@ -156,5 +156,5 @@
 - Avotaynu Books and Lars Menk, A Dictionary of German-Jewish Surnames description and sample (S81 and S82) — Reuse licences not verified, geographic scope and entry fields paraphrased with attribution (adapted)
 - Daniel Paczkowski, Pociejowscy - mizerne efekty poszukiwań archiwalnych, jeszcze mizerniejsze dla Stępniów (S83) — Reuse licence not verified, locality search method adapted from the author's account (adapted)
 - Central Archives of Historical Records in Warsaw / Małgorzata Kośka, Practical advice for people planning genealogical investigations (S84) — Reuse licence not verified, parish-affiliation guidance paraphrased with attribution (adapted)
-- Cristián Cofré León and Familias y Apellidos (S85–S87) — Rights retained by the respective owners. Map method and interface described with attribution (adapted)
-- Cristián Cofré León and Pablo A. Pérez (S88) — Rights retained by the respective owners. Study method and selected ranking facts paraphrased with attribution (adapted)
+- Cristián Cofré León and Familias y Apellidos (S85–S87) — Reuse licence not verified. Map method and interface described with attribution (adapted)
+- Cristián Cofré León and Pablo A. Pérez (S88) — Reuse licence not verified. Study method and selected ranking facts paraphrased with attribution (adapted)
