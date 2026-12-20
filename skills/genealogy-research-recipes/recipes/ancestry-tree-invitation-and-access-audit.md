@@ -24,19 +24,21 @@ Check the tree’s public or private setting and search visibility separately fr
 
 ## Send an invitation link to one recipient
 
-**Privacy gate:** <!-- privacy-gate: contact --> An invitation may give the recipient access to tree details and living profiles permitted by the chosen role. Confirm the tree, intended recipient, delivery channel, role and living-person access. Answer the [privacy gate](../SKILL.md#privacy-gate) before creating and sending the link. Keep it local if any of those checks are unresolved. [S1 @2026-12-20] [S2 @2026-12-20]
+**Privacy gate:** <!-- privacy-gate: contact --> An invitation may give the recipient access to tree details and living profiles permitted by the chosen role. Confirm the tree, intended recipient and Ancestry account, delivery channel, role and living-person access. Answer the [privacy gate](../SKILL.md#privacy-gate) before creating and sending the link. Keep it local if any of those checks are unresolved. [S1 @2026-12-20] [S2 @2026-12-20]
 
-In your approved tree, choose **More** → **Invite**. Choose the least role that meets the task and use **Invite link** → **Copy link**. Use a separate invitation for each intended recipient and send its link only through a private channel you have verified belongs to that person. Record the recipient’s confirmation that they accepted the specific invitation and whether the intended tree opens from their **Trees** tab as separate checks. [S1 @2026-12-20]
+In your approved tree, choose **More** → **Invite**. Choose the least role that meets the task and use **Invite link** → **Copy link**. Use a separate invitation for each intended recipient and send its link only through a private channel you have verified belongs to that person. Before the recipient accepts the link, have them confirm that they are signed in to the approved Ancestry account. After acceptance, check whether the intended tree opens from **Trees** in that same account. Record acceptance of the specific invitation and opening the tree separately. If they need to use a different account, clear that destination before continuing. [S1 @2026-12-20]
 
 ## Recover a missing invitation
 
 When a recipient reports a missing tree invitation, confirm the owner’s tree and whether the invitation was sent. Open **More** → **Tree Settings** → **Invitations** and find the exact row. Compare its email address or Ancestry display name with the recipient’s independently confirmed details. Record what you can verify about the invitation, and leave delivery or acceptance unverified until the recipient confirms it. [S1 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: contact, publish --> A retry can expose the same tree to a new address, account or link recipient. Clear the delivery destination, tree audience, role and living-person access before resending. Verify the intended row and the user’s authorization before removing an incorrect entry. Answer the [privacy gate](../SKILL.md#privacy-gate) before removing or reinviting. [S1 @2026-12-20] [S2 @2026-12-20]
+**Privacy gate:** <!-- privacy-gate: contact, publish --> A retry can expose the same tree to a new address, account or link recipient. Clear the delivery destination, intended Ancestry account, tree audience, role and living-person access before resending. Verify the intended row and the user’s authorization before removing an incorrect entry. Answer the [privacy gate](../SKILL.md#privacy-gate) before removing or reinviting. [S1 @2026-12-20] [S2 @2026-12-20]
 
 If the row has the correct details, follow Ancestry’s linked email troubleshooting, then choose **Reinvite** from the row’s **Tools** when the retry is cleared. [S1 @2026-12-20]
 
 If the row has incorrect details and the removal is authorized, choose **Remove from list** for that row. After clearing the corrected destination, send a new invitation using the verified Ancestry display name or email address. [S1 @2026-12-20]
+
+After either direct retry, use the cleared route to confirm that the recipient accepted from the intended Ancestry account and opened the intended tree from **Trees** in that account. Record acceptance of the specific retry and opening the tree separately. If the recipient cannot confirm access, keep it unverified. [S1 @2026-12-20]
 
 If delivery still fails, use the [cleared link route above](#send-an-invitation-link-to-one-recipient) for the same verified person. Keep any earlier link’s outstanding access unverified until you can establish its state. [S1 @2026-12-20]
 

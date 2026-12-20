@@ -18958,5 +18958,11 @@
   "kind": "publish",
   "action": "Choose **Save Changes**, reopen **Invitations**",
   "checkpoint": "Changing someone’s role or ability to see living people changes what that person can view or edit in the tree."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "use the cleared route to confirm that the recipient accepted",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
  }
 ]
