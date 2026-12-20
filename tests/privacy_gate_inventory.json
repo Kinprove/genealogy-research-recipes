@@ -18800,6 +18800,12 @@
  {
   "recipe": "wikitree-sourcer-record-and-reference-search.md",
   "kind": "third-party-tool",
+  "action": "enter only approved terms in a manual search",
+  "checkpoint": "Sourcer can read the open WikiTree page, and the search sends selected name, date, place or relative terms to FamilySearch."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
   "action": "choose **Search the same collection for the same record** and select FamilySearch if Sourcer offers it",
   "checkpoint": "Sourcer can read the open Ancestry record."
  },
