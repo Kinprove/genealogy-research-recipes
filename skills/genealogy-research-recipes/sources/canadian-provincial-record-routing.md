@@ -89,6 +89,16 @@
 
 - **S84:** Archives of Ontario, [Pathfinder to Birth Registrations](https://www.archives.gov.on.ca/en/access/documents/pathfinder_birth_registrations.pdf#page=2), pp. 1–2. Read steps 1–3 on 2026-12-19. The guide identifies the original indexes and the two delayed series in Inventory 80, with lookup by birth year and registration number. Follow the current archive guide for service availability.
 
+- **S85:** MyHeritage, [MyHeritage Adds 308 Million Historical Records in June and July 2024](https://blog.myheritage.com/2024/08/myheritage-adds-308-million-historical-records-in-june-and-july-2024/), 2024-08-11. Read 2026-12-19. The table and descriptions for the two Nova Scotia parish indexes give the published spans and fields. Current search forms and access terms were outside this check.
+
+- **S86:** Nova Scotia Archives, [Exploring the Church Records database](https://archives.novascotia.ca/churches/exploring/). Read 2026-12-19. The event-specific date ranges, notes and Ecum Secum example explain gaps and referrals to other registers.
+
+- **S87:** Nova Scotia Archives, [Church Records at Nova Scotia Archives](https://archives.novascotia.ca/churches/). Read 2026-12-19. The catalogue introduction and microfilm instructions identify the holdings and the onsite reel lookup.
+
+- **S88:** Nova Scotia Archives, [Church Records](https://archives.novascotia.ca/church-records/). Read 2026-12-19. The Baptism Records and Marriage Records descriptions explain how often entries give parent details.
+
+- **S89:** Bibliothèque et Archives nationales du Québec, [Contrats de mariage des districts judiciaires de Québec, de Beauce, de Charlevoix, de Montmagny et de Thetford Mines (1636–1953)](https://www2.banq.qc.ca/archives/genealogie_histoire_familiale/ressources/bd/recherche.html?id=CONTRATS_DE_MARIAGE_2020). Read 2026-12-19. The presentation and search form specify which earlier contracts are included, describe cancellation, and show date, notary, source and act number. No query was submitted.
+
 ## Credits
 
 - M.C. Moran, S82 — Published example and declaration account paraphrased with attribution (adapted)
@@ -102,3 +112,5 @@
 - Community source S78 — Rights retained by Connie Davis and Your DNA Guide, with a procedural paraphrase of the advice on provincial, territorial and French-language holdings (adapted)
 - Kinprove original procedural synthesis; registration dates, archive holdings, series numbers, access rules and agency facts checked against Archives of Ontario, Royal BC Museum, Nova Scotia Archives, Library and Archives Canada, Archives of Manitoba and Barnardo's pages, an Ontario Genealogical Society page and a National Archives of Canada research guide, cited as S1 to S12; a Just Genealogy community live stream cited as S13 — FSL-1.1-MIT (kinprove-original)
 - Archives of Ontario, S84 — Index and reel routing paraphrased with source attribution and rights retained by the rights holder where applicable (adapted)
+- MyHeritage, S85 — Public collection descriptions paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using Nova Scotia Archives and Bibliothèque et Archives nationales du Québec sources S86 to S89 — FSL-1.1-MIT (kinprove-original)
