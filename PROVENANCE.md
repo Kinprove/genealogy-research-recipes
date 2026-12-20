@@ -600,7 +600,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `archival-image-coverage-verification#C-UAROOTS-CATALOGUE` | platform-ui | 2026-12-06 | 2027-06-04 | S90, S91 |
 | `archival-image-coverage-verification#C-UAROOTS-SEARCH-VIEWS` | platform-ui | 2026-12-06 | 2027-06-04 | S92 |
 | `archival-image-coverage-verification#C-UAROOTS-SCAN-BINDING` | platform-ui | 2026-12-06 | 2027-06-04 | S93 |
-| `archival-image-coverage-verification#C-copenhagen-probate-affected-series` | custody | 2026-12-19 | 2027-06-17 | S154 |
+| `archival-image-coverage-verification#C-copenhagen-probate-affected-series` | custody | 2026-12-20 | 2027-06-18 | S154 |
 | `arizona-pioneers-home-resident-records#C-01` | custody | 2026-12-12 | 2027-06-10 | S2 |
 | `ark-and-dove-passenger-reconstruction#C-03` | portal-availability | 2026-11-18 | 2027-02-16 | S2, S3, S4 |
 | `arkivdigital-archive-and-index-search#C-71cd65c7a4e1` | platform-ui | 2026-12-12 | 2027-06-10 | S1, S2, S3 |

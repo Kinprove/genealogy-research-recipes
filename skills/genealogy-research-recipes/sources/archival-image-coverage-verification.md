@@ -197,7 +197,7 @@ The page × target ledger, field-specific adjudication, catalogue-conflict handl
 
 - **S153:** [Erik Brejl, København amt gejstlige skifter](https://www.brejl.dk/kbhgejst.html). Read 2026-12-19. Third-class Gotfred Sedofsky, no. 379, 5 November 1794, gives R11, B49 and D202 and reports registration p. 11 missing online. Current image coverage was outside this check.
 
-- **S154:** [Rigsarkivet, Københavnske skifter – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/skifter-og-testamenter/koebenhavnske-skifter-kom-godt-i-gang/). Read 2026-12-19. The 1771–1797 and 1797–1850 sections distinguish sealing, registration, handling and documents and give the period-specific routes. No affected case image was inspected.
+- **S154:** [Rigsarkivet, Københavnske skifter – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/skifter-og-testamenter/koebenhavnske-skifter-kom-godt-i-gang/). Read 2026-12-20. The guide separates 1771–1797 and 1798–1850. For ordinary estates it names the 1771–1797 sealing-protocol register and the later year-specific general register. It also distinguishes sealing, registration, handling and documents. No affected case image was inspected.
 
 ## Credits
 
