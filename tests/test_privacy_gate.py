@@ -492,6 +492,11 @@ class InventoryTests(unittest.TestCase):
 
         self.assertIn("If actual profile access exceeds approval even when the saved settings match", profile)
         self.assertIn("[shared correction checks](#correct-a-linked-tree-census-attachment-or-audience)", profile)
+        self.assertIn("For a Network participant, reopen the roster entry", profile)
+        self.assertIn("For an approved census destination who is outside the Network, verify the existing profile directly in the exact linked tree", profile)
+        self.assertIn("Leave that person’s Network membership unchanged", profile)
+        self.assertIn("For every verified destination profile, read the saved status and audience", profile)
+        self.assertIn("apply the linked-tree checks to every selected person and require the roster match for each Network participant", attachment)
         new_profile = neighbor.split("After saving, check the Network roster", 1)[1]
         self.assertIn("(#verify-the-linked-profiles-status-and-audience), even if no census citation will be saved", new_profile)
         mismatch = profile.split("If the profile match is wrong or unverified,", 1)[1].split("\n\n", 1)[0]
@@ -1342,6 +1347,9 @@ class InventoryTests(unittest.TestCase):
                 self.assertLess(block.index("[complete saved tag baseline and approved change]"), block.index(action))
         story = section(text, "#### Tag a person in a story or audio file")
         self.assertIn("use its complete verified tag set as the new baseline before attachment", story)
+        before_attach = story[:story.index("choose **Attach to Tree**")]
+        self.assertIn("establish independent access with the saved name-only tag in place before the second save", before_attach)
+        self.assertIn("Keep the profile link pending if the updated check cannot be cleared or completed", before_attach)
         removal = section(text, "##### Remove a tag or profile link")
         self.assertIn("Compare the complete tag set with the approved result", removal)
 
@@ -1532,7 +1540,13 @@ class InventoryTests(unittest.TestCase):
         check_entry(text, "contact", action, checkpoint)
         contributor = before.split(action, 1)[1]
         self.assertIn("complete saved contents, details, visibility and any saved Family Groups", contributor)
-        self.assertIn("have the contributor handle it under the [saved Memory restriction gate]", contributor)
+        correction_action = "ask the verified contributor to apply the separately authorized restriction"
+        correction_gate = "A pre-addition restriction request can disclose the original Memory and unexpected saved access."
+        self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
+                       "action": correction_action, "checkpoint": correction_gate}, INVENTORY)
+        check_entry(text, "contact", correction_action, correction_gate)
+        self.assertIn("separately clear the exact contributor, Memory locator, private channel, message and any information the request would reveal", contributor)
+        self.assertIn("under the [saved Memory restriction gate]", contributor[contributor.index(correction_action):])
         self.assertIn("Limit the manager’s changes to the album membership", contributor)
         self.assertIn("Keep the addition pending if required contributor evidence or a required correction is unavailable or unverified", contributor)
         self.assertIn("all and only those approved items are selected for the exact destination", before[selection:])
