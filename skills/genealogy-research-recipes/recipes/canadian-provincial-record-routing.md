@@ -176,6 +176,8 @@ For a Second World War casualty, use [Canadian Second World War casualty recover
 
 For possible HBC or North West Company employment, browse HBCA’s alphabetical biographical sheets, a partial set of employee summaries. Copy the references and employment dates, then check the original records [S15 @2026-11-16]. A missing sheet does not exclude employment [S20 @2026-11-16].
 
+For post journals, trade accounts, voyageur engagements and partnership papers, use [Canadian fur-trade record recovery](canadian-fur-trade-record-recovery.md).
+
 ## 5. Trace a British Home Child through the party and the agency
 
 **Privacy gate:** <!-- privacy-gate: request --> A request for a home child's agency case records sends the child's identity and a descendant's consent, and the records can name people who are still living; answer the privacy gate in `SKILL.md` before you send it.

@@ -4052,6 +4052,12 @@
  {
   "recipe": "immigrant-congregation-origin-records.md",
   "kind": "request",
+  "action": "If the local library offers interlibrary loan for the matching volume",
+  "checkpoint": "An interlibrary loan request sends the book citation and any required borrower name, library-card number or contact details to the user’s local library"
+ },
+ {
+  "recipe": "immigrant-congregation-origin-records.md",
+  "kind": "request",
   "action": "request a staff search for the immigrant’s Swedish parish of origin",
   "checkpoint": "before sharing the immigrant’s or named relatives’ names"
  },

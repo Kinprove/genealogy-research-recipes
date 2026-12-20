@@ -1075,6 +1075,7 @@ shared with others. Refer to them by role, for example "a witness".
 ### Canada
 
 - `recipes/canadian-provincial-record-routing.md` — Route a Canadian vital or estate record, war personnel file, Métis or First Nations record, or Home Child to its province, custodian and access category.
+- `recipes/canadian-fur-trade-record-recovery.md` — Follow a fur-trade post, employment, trading, partnership, ship or licence lead into the records that can establish the activity.
 - `recipes/acadian-records-across-the-expulsion.md` — Locate an Acadian household before deportation, then link it to records at a destination or later resettlement.
 - `recipes/american-revolutionary-loyalist-record-recovery.md` — Trace wartime allegiance, evacuation and resettlement through British, Canadian and colonial records for American Revolutionary Loyalists.
 - `recipes/canadian-arrival-record-routing.md` — Choose a Canadian ocean or land arrival series by port and date, and seek substitutes before interpreting a missing entry.
@@ -1143,6 +1144,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/spanish-language-civil-act-reading.md` — Recover delayed births and marriage investigations behind Spanish-language civil acts and distinguish event dates, witnesses and the basis of each claim.
 - `recipes/lakonia-village-church-book-recovery.md` — Search indexed Lakonia village church entries and check the event type and village coverage before drawing conclusions from a miss.
 - `recipes/latter-day-saint-patriarchal-blessing-recovery.md` — Use the Church History Library’s family blessing process and distinguish a blessing’s historical identifiers from its religious lineage and counsel.
+- `recipes/amish-settlement-and-district-records.md` — Distinguish a settlement from its districts, and use dated directories and settlement correspondence to corroborate a historical household.
 
 ### Deaths, burials and memorials
 
