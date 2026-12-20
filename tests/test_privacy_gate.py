@@ -1270,7 +1270,8 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even if the narrator is deceased", before_tag)
         self.assertIn("Keep both name-only tags and profile links pending if the narrator agreed only to anonymous use", before_tag)
         self.assertIn("even when the profile is for someone other than the narrator and the narrator will remain anonymous", before_tag)
-        self.assertIn("that specific profile association and everyone who could reach the interview through it", before_tag)
+        self.assertIn("Include interviews reachable through a linked photo or shared album even when the item being tagged is not itself an interview", before_tag)
+        self.assertIn("every applicable release covers that exact profile association, route and all viewers", before_tag)
         photo = section(text, "#### Tag a person in a photo")
         before_photo = photo[:photo.index("save with the green check mark")]
         self.assertIn("If the photo can be reached with an interview or story and its tag could identify the narrator", before_photo)
@@ -1344,6 +1345,24 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Obtain authorization to restrict it when needed and reopen it to verify **Private** with no Family Groups before continuing.", before[check:])
         self.assertIn("If a required authorization or saved restriction cannot be verified, keep Detach pending.", before[check:])
         self.assertIn("verify the exact remaining wording for the full saved audience", after)
+
+    def test_familysearch_rechecks_removed_tags_from_the_same_viewer_under_final_settings(self):
+        recipe = "familysearch-practical-record-workflows.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        removal = section(text, "##### Remove a tag or profile link")
+        self.assertIn("Preserve each verified account known to have reached the unapproved association", removal)
+        verify = section(text, "##### Check a removed tag from previously exposed accounts")
+        action = "ask that exact account to check whether the withdrawn name or link is still visible"
+        checkpoint = "Rechecking a withdrawn tag or link can expose the Memory locator, names and profile associations."
+        self.assertIn({"recipe": recipe, "kind": "contact", "action": action, "checkpoint": checkpoint}, INVENTORY)
+        check_entry(verify, "contact", action, checkpoint)
+        before_request = verify[:verify.index(action)]
+        self.assertIn("readback of the approved final audience", before_request)
+        self.assertIn("the same verified account, exact Memory and affected route", before_request)
+        self.assertIn("Record whether they can open the Memory separately from whether the withdrawn name or link is visible", verify)
+        self.assertIn("Keep dependent sharing pending if the required result is unsafe to obtain or cannot be verified", verify)
+        visibility = section(text, "##### Verify access after changing visibility")
+        self.assertIn("(#check-a-removed-tag-from-previously-exposed-accounts) under the final verified settings", visibility)
 
     def test_familysearch_rejects_a_denial_older_than_the_same_accounts_unwanted_access(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")

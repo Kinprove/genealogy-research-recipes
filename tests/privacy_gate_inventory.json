@@ -19981,6 +19981,12 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask that exact account to check whether the withdrawn name or link is still visible",
+  "checkpoint": "Rechecking a withdrawn tag or link can expose the Memory locator, names and profile associations."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "link",
   "action": "use the offered **Detach this tag** control and confirm **Detach**",
   "checkpoint": "Removing a Memory tag or profile link changes the saved association on FamilySearch."
