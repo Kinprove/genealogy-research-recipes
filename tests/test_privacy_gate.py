@@ -592,6 +592,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("keep discoverability unverified and the Network selector closed", saved)
         self.assertIn("alert the user and follow the [shared correction checks]", profile[profile.index(profile_action):])
         self.assertIn("require the independent profile discoverability result and clearance of proposed exposure", attachment[:attachment.index("use the record’s **Save** control")])
+        routes = profile[profile.index("Identify every applicable search-result and hint route"):]
+        self.assertIn("After clearance for each route", routes[:routes.index(profile_action)])
+        self.assertIn("Verify both when both apply", routes)
+        self.assertIn("clear what the proposed citation and facts could expose through each applicable route separately", routes)
+        self.assertIn("mark that route unverified and keep the attachment and any added facts pending", routes)
+        self.assertIn("for every applicable search-result and hint route before that same save",
+                      attachment[:attachment.index("use the record’s **Save** control")])
         self.assertLess(text.index(profile_action), text.index("use the record’s **Save** control"))
         self.assertLess(text.index(source_action), text.index("Open the Network source selector"))
         self.assertTrue(selection.split("\n\n", 1)[1].startswith("Open the Network source selector only after the [linked-tree citation and access checks]"))
@@ -1213,6 +1220,29 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("If an unsafe association is shared or you cannot verify the audience, obtain authorization to restrict", removal)
         self.assertLess(removal.index("Obtain the user’s approval under"), removal.index("use the offered **Detach this tag**"))
         self.assertLess(removal.index("use the offered **Detach this tag**"), removal.index("confirm the exact tag or profile link is absent"))
+
+    def test_familysearch_verifies_all_saved_tags_before_and_after_each_change(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        verify = section(text, "#### Verify a saved Memory tag")
+        self.assertIn("record the complete current set of tags on the exact Memory", verify)
+        self.assertIn("Record the one approved change and the complete expected set after it", verify)
+        self.assertIn("compare the complete saved tag set with the baseline and the approved change", verify)
+        self.assertIn("even on an already shared Memory and when no further viewer contact is planned", verify)
+        self.assertIn("Check for unexpected or missing tags or links and changes to other displayed names or boxes", verify)
+        self.assertIn("pause further tags and dependent sharing", verify)
+        entry_points = (
+            ("#### Tag a person in a photo", "save with the green check mark"),
+            ("#### Tag a person in a story or audio file", "choose **Tag People** and type the cleared name"),
+            ("##### Remove a tag or profile link", "use the offered **Detach this tag**"),
+        )
+        for heading, action in entry_points:
+            with self.subTest(action=action):
+                block = section(text, heading)
+                self.assertLess(block.index("[complete saved tag baseline and approved change]"), block.index(action))
+        story = section(text, "#### Tag a person in a story or audio file")
+        self.assertIn("use its complete verified tag set as the new baseline before attachment", story)
+        removal = section(text, "##### Remove a tag or profile link")
+        self.assertIn("Compare the complete tag set with the approved result", removal)
 
     def test_familysearch_clears_the_remaining_living_tag_before_detaching(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")

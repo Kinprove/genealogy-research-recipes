@@ -1324,6 +1324,8 @@ Select **Private** with no Family Groups for the initial save and stop if you ca
 exact saved item and use the [saved Memory checks](#check-a-saved-memory-before-contacting-viewers) immediately to confirm
 contributor-only visibility or correct a wider or unverified audience, even when no wider access is planned. FamilySearch documents a private default [S123 @2026-11-18].
 
+Before each additional subject’s tag, record the [complete saved tag baseline and approved change](#verify-a-saved-memory-tag).
+
 Tag the same Memory for each additional identified subject whose profile it belongs on only after the
 saved audience and applicable access checks are confirmed and the tag is separately cleared. Confirm the
 profile for every tag, then use the [saved tag check](#verify-a-saved-memory-tag) immediately after each save before continuing. Use the tags on the
@@ -1440,9 +1442,11 @@ When Detach relies on a restriction to protect the name, identify every applicab
 
 If detaching could leave a name for a living or possibly living person, review prior access to the exact Memory, even if the Memory is saved as **Private** with no Family Groups. Apply the [same-account recheck before Detach](#recheck-previously-exposed-accounts) to every known former account that remains excluded, including accounts whose prior access was authorized while the linked name was hidden. Require a denial for each account under the verified current settings, with the tag still attached. It must follow that account’s latest demonstrated access, including any unwanted access. Reuse an existing denial only if it meets the [current viewer check requirements](#use-a-current-viewer-access-result) and was separately cleared for the pre-Detach decision. Keep Detach pending when a required current denial is unavailable or the account can still open the item.
 
+Record the [complete saved tag baseline and approved change](#verify-a-saved-memory-tag) before either removal or detachment.
+
 For a separately approved removal of the entire tag on a Memory you uploaded, use **Tagged People > gear > Delete** for that exact tag. To remove only its profile connection, complete the checks above, then use the offered **Detach this tag** control and confirm **Detach**. Use these controls only when they are available to the authorized contributor [S365 @2026-12-20].
 
-If the removal is unauthorized or the control is unavailable, leave it pending. With the verified audience settings kept in place, reopen the Memory in the authorized contributor’s view and confirm the exact tag or profile link is absent from its saved associations. For a removed profile link, also check the former profile using the preserved authorized reference. The Memory’s absence from that view alone does not establish that the saved link was removed. If you cannot verify removal, record it as unverified and hold release and contact. Keep the narrower setting during this check. If detaching leaves a name tag, use the [saved tag readback](#verify-a-saved-memory-tag) to verify the exact remaining wording for the full saved audience. Keep release and viewer contact pending if the remaining tag or its wording cannot be verified and cleared.
+If the removal is unauthorized or the control is unavailable, leave it pending. With the verified audience settings kept in place, reopen the Memory in the authorized contributor’s view and confirm the exact tag or profile link is absent from its saved associations. Compare the complete tag set with the approved result under the [saved tag check](#verify-a-saved-memory-tag), even if no tag should remain. For a removed profile link, also check the former profile using the preserved authorized reference. The Memory’s absence from that view alone does not establish that the saved link was removed. If you cannot verify removal, record it as unverified and hold release and contact. Keep the narrower setting during this check. If detaching leaves a name tag, use the [saved tag readback](#verify-a-saved-memory-tag) to verify the exact remaining wording for the full saved audience. Keep release and viewer contact pending if the remaining tag or its wording cannot be verified and cleared.
 
 ##### Remove a Memory from an album you manage
 
@@ -1615,17 +1619,25 @@ Reuse a grant or denial from the visibility-change workflow only if it meets the
 
 **Privacy gate:** <!-- privacy-gate: link --> Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch. Clear the exact displayed name and profile association for that Memory’s viewers before entering the name or adjusting the tag. Add or adjust the tag only after the saved setting and applicable independent access checks confirm the approved audience.
 
+Before adding a tag or making a separate box adjustment, record the [complete saved tag baseline and approved change](#verify-a-saved-memory-tag).
+
 In the website Memory Viewer, open the photo and select the area to tag. Select the verified person’s profile, resize the tag to fit and save with the green check mark. Immediately follow the [saved tag readback](#verify-a-saved-memory-tag) for its displayed name, profile and box. For a tag you created, use **Tagged People > gear > Move or Resize this Tag** to adjust the box, then save and repeat the readback. Check the intended person’s **Memories** tab for the same item. [S124 @2026-12-19] [S365 @2026-12-19] [S369 @2026-12-19]
 
 #### Tag a person in a story or audio file
 
 **Privacy gate:** <!-- privacy-gate: link --> Tagging a person in a story or audio file sends a name or profile association to FamilySearch and can expose it to Memory viewers. Answer the [privacy gate](../SKILL.md#privacy-gate) for the exact Memory, name, profile association and saved audience before entering the name or saving the tag or attachment. Confirm that the saved setting and applicable independent access checks match the approved audience. Clear the exact displayed wording of a name-only tag separately for the Memory’s audience. Before attaching a profile, also clear the profile association and the wording that could be displayed after attachment. Keep the link pending if you cannot clear that wording. For a proposed tag that could identify an interview narrator, apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing), even if the narrator is deceased. Before entering any name or saving either tag or attachment, verify that the release covers identifying the narrator through the exact displayed name or profile association on this Memory for its audience. Keep both name-only tags and profile links pending if the narrator agreed only to anonymous use or the applicable terms are unknown or insufficient.
 
+Record the [complete saved tag baseline and approved change](#verify-a-saved-memory-tag) before each save. When attaching a profile after a name-only save, verify the prior save and use its complete verified tag set as the new baseline before attachment.
+
 In **Memories > Gallery**, use **Filter** to locate the exact story or audio file. Open it, choose **Tag People** and type the cleared name. If the verified profile is offered, select that profile and click **Tag Selected**, then immediately [verify the saved tag](#verify-a-saved-memory-tag). If the profile is missing from the suggestions and the name-only tag has been separately cleared, choose **Add New > Tag Selected**. Immediately verify the exact saved display wording before looking up or attaching a profile. Once that wording is verified and the attachment is separately cleared, open the saved name tag and choose **Attach to Tree** for that tag and select the intended profile by verified name or PID. Leave the link pending if you cannot establish the profile. After attachment, verify the displayed wording again, along with the saved profile link [S371 @2026-12-20].
 
 Follow the [saved tag readback](#verify-a-saved-memory-tag) after each save, including a name-only save with the profile still pending.
 
 #### Verify a saved Memory tag
+
+Before each tag addition, attachment, adjustment, detachment or removal, record the complete current set of tags on the exact Memory in the authorized contributor’s view. Record each displayed name, exact linked profile or verified absence of a link, and box position when applicable. Record the one approved change and the complete expected set after it. Keep the tag change pending if the exact set or approved result cannot be established.
+
+Immediately after each change, reopen the exact Memory and compare the complete saved tag set with the baseline and the approved change, even on an already shared Memory and when no further viewer contact is planned. Check for unexpected or missing tags or links and changes to other displayed names or boxes. A verified change to the intended tag leaves the complete set unverified until this comparison passes. If any change is outside approval or the complete set is unverified, record the mismatch or uncertainty, pause further tags and dependent sharing, and apply the applicable restriction or correction below.
 
 Reopen the exact Memory in the authorized contributor’s view immediately after saving any tag and compare the displayed name with the exact wording cleared for its audience. Check a name-only tag before any profile lookup or attachment. FamilySearch says a living person’s name in an unattached tag is visible to anyone who can see the Memory [S186 @2026-12-20].
 
