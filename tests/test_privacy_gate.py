@@ -321,6 +321,24 @@ class PrivacyGateSectionTests(unittest.TestCase):
 
 
 class InventoryTests(unittest.TestCase):
+    def test_freecen_nearby_person_search_checks_carried_over_terms(self):
+        recipe = "uk-census-and-1939-register-interpretation.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        coverage = section(text, "## Check what the year covers before reading an absence")
+        checkpoint = "A FreeCEN person search sends the entered terms to FreeCEN."
+        action = "run the cleared FreeCEN person search for the target year with **nearby places**"
+        gate = coverage[coverage.index(checkpoint):].split("\n\n", 1)[0]
+        self.assertIn("Before entering or repeating a person search", gate)
+        self.assertIn("exact names, dates, places and other fields", gate)
+        self.assertIn("including values carried over from a previous search", gate)
+        self.assertIn("browse public records by place, year and piece and keep personal terms local", gate)
+        self.assertIn("use only public historical places, census years and piece references", coverage)
+        self.assertIn({
+            "recipe": recipe, "kind": "third-party-tool",
+            "action": action, "checkpoint": checkpoint,
+        }, INVENTORY)
+        check_entry(coverage, "third-party-tool", action, checkpoint)
+
     def test_trove_keyword_fallback_checks_the_combined_query(self):
         recipe = "australia-nz-record-routing.md"
         text = (RECIPES / recipe).read_text(encoding="utf-8")

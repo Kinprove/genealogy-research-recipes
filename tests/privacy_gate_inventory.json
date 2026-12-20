@@ -2113,6 +2113,12 @@
  },
  {
   "recipe": "uk-census-and-1939-register-interpretation.md",
+  "kind": "third-party-tool",
+  "action": "run the cleared FreeCEN person search for the target year with **nearby places**",
+  "checkpoint": "A FreeCEN person search sends the entered terms to FreeCEN."
+ },
+ {
+  "recipe": "uk-census-and-1939-register-interpretation.md",
   "kind": "request",
   "action": "Ask that county's record office as well",
   "checkpoint": "An inquiry to a county record office about a surviving"
