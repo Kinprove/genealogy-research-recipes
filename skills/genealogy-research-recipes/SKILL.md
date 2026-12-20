@@ -812,6 +812,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/danish-court-book-recovery.md` — Find a Danish town, district or birk court entry by historical jurisdiction, court-book volume and sitting date, then follow cited decisions or adjournments.
 - `recipes/danish-lutheran-clergy-office-recovery.md` — Find the signed submission behind a Ribe clergy list and date each stage of the minister’s service from its own evidence.
 - `recipes/danish-fief-accounts-and-court-fines.md` — Trace fines, entry fees and related payments to the accounting authority, district and entry that recorded them.
+- `recipes/danish-crown-title-document-recovery.md` — Follow a holding in the Skanderborg or Dronningborg title extracts to its deeds, court attestations and land-book entries.
 - `recipes/norwegian-refugees-in-wartime-sweden.md` — Use the Norwegian reception card and refugee number to trace a border crossing, interview and possible camp placement in wartime Sweden.
 - `recipes/posttidningar-issue-recovery.md` — Trace a missing early Posttidningar issue through title variants, archived annual directories and surviving microfilm.
 - `recipes/sound-toll-captain-voyage-recovery.md` — Use Sound Toll passages and port notices to trace a merchant captain without treating a register miss as a missing Baltic voyage.
