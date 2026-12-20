@@ -812,6 +812,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/danish-court-book-recovery.md` — Find a Danish town, district or birk court entry by historical jurisdiction, court-book volume and sitting date, then follow cited decisions or adjournments.
 - `recipes/danish-lutheran-clergy-office-recovery.md` — Find the signed submission behind a Ribe clergy list and date each stage of the minister’s service from its own evidence.
 - `recipes/danish-fief-accounts-and-court-fines.md` — Trace fines, entry fees and related payments to the accounting authority, district and entry that recorded them.
+- `recipes/danish-crown-title-document-recovery.md` — Follow a holding in the Skanderborg or Dronningborg title extracts to its deeds, court attestations and land-book entries.
 - `recipes/norwegian-refugees-in-wartime-sweden.md` — Use the Norwegian reception card and refugee number to trace a border crossing, interview and possible camp placement in wartime Sweden.
 - `recipes/posttidningar-issue-recovery.md` — Trace a missing early Posttidningar issue through title variants, archived annual directories and surviving microfilm.
 - `recipes/sound-toll-captain-voyage-recovery.md` — Use Sound Toll passages and port notices to trace a merchant captain without treating a register miss as a missing Baltic voyage.
@@ -1099,7 +1100,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/buenos-aires-passenger-arrival-recovery.md` — Trace a historical Buenos Aires sea arrival from the CEMLA index to Argentina’s passenger entry books or later migration records.
 - `recipes/haitian-historical-record-recovery.md` — Route searches for deceased people in Haiti to a locality’s civil registers or to the distinct Saint-Domingue compensation volumes.
 - `recipes/jamaican-parish-civil-record-recovery.md` — Route a Jamaican birth, marriage or death to the civil register, Anglican transcripts or separate Dissenter marriage books.
-- `recipes/sao-paulo-immigration-and-foreigner-registration.md` — Distinguish São Paulo consular immigration cards, visa applications and foreigner registration files when reconstructing arrival, onward travel or residence.
+- `recipes/sao-paulo-immigration-and-foreigner-registration.md` — Trace São Paulo arrivals and residence using Santos passenger lists, Hospedaria registers, consular immigration cards, visa applications and foreigner registration files.
 - `recipes/bolivian-republican-land-and-population-records.md` — Find Bolivian community land disputes and tax rolls by period jurisdiction, including Atacama records split across Bolivia and Chile.
 - `recipes/brazilian-enslavement-and-manumission-records.md` — Find a named person in Brazilian estate inventories, sale deeds and manumission papers, and link their entries across emancipation.
 - `recipes/entre-rios-danube-swabian-resettlement.md` — Follow a postwar Entre Rios resettlement lead through Swiss aid project files and test the family’s arrival against Santos passenger lists.
