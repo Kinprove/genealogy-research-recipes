@@ -6,7 +6,7 @@
 
 - **S2:** Archives of Ontario, [Immigration and naturalized citizenship records](https://www.archives.gov.on.ca/topic/immigration-and-naturalized-citizenship-records/). The naturalization registers, court naturalization and published lists sections read 2026-12-20. The guide describes the county or district court route, the Archival search operation, local record types, the Upper Canada microfilm and reading-room index, and the separate land-related oath book.
 
-- **S3:** Immigration, Refugees and Citizenship Canada, [Types of citizenship certificates](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/canadian-citizenship/proof/types-certificates.html). Pre-1947 certificates, local certificates and imperial Series A, B and H read 2026-12-20. The manual describes the transition through 1917, possible inclusion through a widowed mother, spouses' different routes around 15 January 1932, and dated marginal additions of children on imperial certificates.
+- **S3:** Immigration, Refugees and Citizenship Canada, [Types of citizenship certificates](https://www.canada.ca/en/immigration-refugees-citizenship/corporate/publications-manuals/operational-bulletins-manuals/canadian-citizenship/proof/types-certificates.html). Pre-1947 certificates, local certificates and imperial Series A, B, E and H read 2026-12-20. The manual describes the transition through 1917, possible inclusion through a widowed mother, spouses' different routes around 15 January 1932, and dated marginal additions of children on imperial certificates.
 
 - **S4:** Dominion Bureau of Statistics, [Census of Manitoba, Saskatchewan and Alberta, 1936: Instructions to Commissioners and Enumerators](https://publications.gc.ca/collections/collection_2017/statcan/CS98-1936I-eng.pdf#page=42). Printed pages 33–34, instruction 83(6), read 2026-12-20. Its guidance treats residence in Canada with the parent before 1915 as relevant to the old Dominion Act. Its function is census instruction.
 
@@ -26,8 +26,11 @@
 
 - **S12:** Immigration, Refugees and Citizenship Canada, [Search of citizenship records: How to apply](https://www.canada.ca/en/immigration-refugees-citizenship/services/canadian-citizenship/proof-citizenship/search-records/how-to-apply.html). Apply on paper and How to get someone else's record read 2026-12-20. The paper form requires section 4B consent from living subjects. Deceased subjects follow distinct evidence requirements. No application was submitted.
 
+- **S13:** UK Parliament, [British Nationality and Status of Aliens Act 1914, as enacted](https://www.legislation.gov.uk/ukpga/Geo5/4-5/17/enacted), Part III, section 13, read 2026-12-20. Identifies circumstances in which voluntary formal naturalization in a foreign state ended British subject status. Check the law in force for the date and person.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Library and Archives Canada, Archives of Ontario, Immigration, Refugees and Citizenship Canada, Dominion Bureau of Statistics, Department of the Secretary of State of Canada and National Archives of Canada, S1–S6 and S8–S12 — Archival and government records and guidance paraphrased with attribution (adapted)
 - FamilySearch, S7 — Catalogue facts paraphrased with attribution (adapted)
+- UK Parliament, S13 — Enacted legislation paraphrased with attribution (adapted)
