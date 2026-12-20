@@ -689,6 +689,8 @@ After clearing the group-tag privacy gate, save the working labels as separate c
 Ancestry groups. Give the remainder its own color and retain the original group memberships
 [S44 @2026-12-11] [S28 @2026-12-11].
 
+When you have edit access and both the group-tag and match-note gates are cleared, work manually in the browser. Choose **Create group** above the DNA match list, enter a label for the documented ancestral couple, select its color and save with **Create group**. For each match with a documented path through the couple, open the match by name, choose **Add to group**, and select that group. Use **Add note** and **Save** for a new, cleared common-ancestor entry. Return to the match list and clear unrelated filters. Select that group under **Filter** and choose **Apply filters** to retrieve and check its saved roster. [S28 @2026-12-20] [S32 @2026-12-20] [S72 @2026-12-20]
+
 **To isolate one man's line, pair the tester with a match through his other wife.** When the
 tester descends from one wife of an ancestor and a documented match descends from another, their
 shared matches are the network to search for the husband's line (My Family Pattern, 2026-01-01

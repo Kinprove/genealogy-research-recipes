@@ -9043,6 +9043,42 @@
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "From a verified profile in that tree, open the Networks area",
+  "checkpoint": "The Network name, description, chosen tree and any starting profile association go to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "Search the linked tree by the verified census name",
+  "checkpoint": "A name typed into the linked tree’s person finder goes to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "For an identified existing profile, save the person to the Network",
+  "checkpoint": "Saving an existing person sends their profile-to-Network association to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "publish",
+  "action": "For an identified neighbor with no matching profile, choose",
+  "checkpoint": "Creating a new participant stores their details in both the Network and its linked tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "For an initial census attachment, use the index or a saved citation to locate the schedule.",
+  "checkpoint": "Saving the census to a profile attaches the record and may add facts to that profile in Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "Under the Network’s **Sources** tab, choose",
+  "checkpoint": "Adding a saved citation to the Network sends the participant and source association to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "third-party-tool",
   "action": "keep both profiles and choose **Not a duplicate** for that pair",
   "checkpoint": "Dismissing a duplicate flag sends the decision about the two flagged profiles to Ancestry."
@@ -18784,5 +18820,41 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "start the spoken Gemini Live session and turn on the camera only for the view you checked",
+  "checkpoint": "Gemini Live sends speech and, when the camera is on, the camera view to Google."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "use regular chat in the Gemini app on Android and choose **Add files** → **Photos** if available",
+  "checkpoint": "A still and the accompanying prompt go to Google when submitted in Gemini chat."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "After clearing the gate where required, open a person's card in an unshared tree and choose **More options**",
+  "checkpoint": "Saving a custom tree tag sends the tag and its association with the selected profile to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "use the tag controls above to create or apply a custom **Floating** tag",
+  "checkpoint": "Saving a custom tree tag sends the tag and its association with the selected profile to Ancestry."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "Choose **Create group** above the DNA match list",
+  "checkpoint": "A match note can name living matches and state a tentative relationship"
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "Use **Add note** and **Save** for a new, cleared common-ancestor entry",
+  "checkpoint": "A match note can name living matches and state a tentative relationship"
  }
 ]

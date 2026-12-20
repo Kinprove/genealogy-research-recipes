@@ -18,6 +18,8 @@
 - **S16:** [Ancestry, Public Member Trees](https://www.ancestry.com/anc-ext-rl/search/collections/1030?searchOrigin=navigation_header). Reviewed 2026-12-12. Kind: web-page. Access: read. Opened the collection page and read the search fields and its description of member-submitted trees.
 - **S17:** [Roberta Estes, Ancestry’s ProTools – See How Much DNA Your Matches Share and Their Relationship to Each Other](https://dna-explained.com/2024/06/22/ancestrys-protools-see-how-much-dna-your-matches-share-and-their-relationship-to-each-other/), published 2024-06-22. Reviewed 2026-12-12. Kind: web-page. Access: read. Opened the post and read the passage where Estes checks a match’s tree for the names of the match’s children and speculates about their living status. Ancestry’s description of status labels, estimates and viewer access limits the observation to what the tree displays (S13).
 
+- **S18:** Ancestry, [Navigating an Ancestry Family Tree](https://redir.ancestry.help/hc/en-gb/articles/53933347829779). Read 2026-12-20, Viewing a specific person’s tree and Tree orientation, gallery, search, hints, and navigation, item 1, Horizontal. Read the full publisher help page for the person-card control and the position of the focus person.
+
 ## Credits
 
 - Workflow and wording — Original Kinprove instructions (kinprove-original)
@@ -27,3 +29,4 @@
 - Living-profile guidance (S10, S11) — Paraphrased with attribution (adapted)
 - Member-tree search guidance (S14) — Paraphrased with attribution (adapted)
 - Tree visibility example (S17) — Paraphrased with attribution (adapted)
+- Ancestry (S18) — Person-card navigation paraphrased from provider help (adapted)

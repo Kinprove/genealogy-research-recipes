@@ -10,7 +10,7 @@
 
 - **S5:** [Ancestry, Tree Checker in Ancestry Pro Tools](https://redir.ancestry.help/hc/en-us/articles/53933315030419-Tree-Checker-in-Ancestry-Pro-Tools). Reviewed 2026-12-12, help-page, access read. Read 2026-12-12 via the support redirect. Documents owner and editor access, the minimum tree size, the homepage shortcut's tree selection, profile controls and causes of empty results. The checker flags dates that may be wrong. Ancestry says the possible-errors list cannot be downloaded or printed. The 1–10 rating accounts for possible duplicates, people with no sources or only other trees as sources, and other possible errors.
 
-- **S6:** [Ancestry, MyTreeTags](https://redir.ancestry.help/hc/en-us/articles/53933347891091-MyTreeTags). Reviewed 2026-11-22, help-page, access read. Read 2026-11-22. Documents the person card's tag controls, standard and custom labels, and tag visibility.
+- **S6:** [Ancestry, MyTreeTags](https://redir.ancestry.help/hc/en-us/articles/53933347891091-MyTreeTags). Reviewed 2026-11-22, help-page, access read. Read 2026-11-22. Documents the person card's tag controls, standard and custom labels, and tag visibility. Reread 2026-12-20, the person-card instructions and Searching for people with a tag. Custom tags are specific to their tree.
 
 - **S7:** [Ancestry, Finding People in Your Tree](https://redir.ancestry.help/hc/en-us/articles/53933302364691-Finding-People-in-Your-Tree). Reviewed 2026-11-22, help-page, access read. Read 2026-11-22. Documents the Find in tree path to List of all people.
 
@@ -32,7 +32,24 @@
 
 - **S16:** [Diahan Southard, Ancestry Pro Tools for DNA | Should You Subscribe?](https://www.yourdnaguide.com/ydgblog/ancestry-pro-tools), published 2024-08-16. Reviewed 2026-12-12, web-page, access read. Read 2026-12-12. Southard suggests using a descendant chart to look for collateral DNA match paths and candidates for Y-DNA, mtDNA or autosomal testing. She describes auditing profiles without relationships, finding profiles by event details, using Tree Mapper for migration leads, and checking tree errors before using Tree Insights. Her hypothetical longevity example suggests checking for a missing death date. Ancestry's Smart Filters documentation places the filter for profiles without relationships under Family line.
 
+- **S17:** [Ancestry, Networks in Ancestry Pro Tools](https://redir.ancestry.help/hc/en-us/articles/53933347811219-Networks-in-Ancestry-Pro-Tools). Read 2026-12-20 in public Help. Requirements for networks, Accessing networks, and the mobile app question cover the active Pro Tools membership, tree ownership and website shortcuts.
+
+- **S18:** [Ancestry, Creating and Organizing Networks](https://redir.ancestry.help/hc/en-us/articles/53933279937299-Creating-and-Organizing-Networks). Read 2026-12-20 in public Help. Creating a network steps 1–2 document the profile and homepage entry points and type selection. Viewing your networks separately documents View network and using the tree menu if the expected Network is missing. The linked-tree FAQ says the tree link is fixed.
+
+- **S19:** [Ancestry, Managing People in Networks](https://redir.ancestry.help/hc/en-us/articles/53933302132371-Managing-People-in-Networks). Read 2026-12-20 in public Help. Adding people documents existing and new participant routes. The introduction and FAQ explain that new people save in the Network and linked tree, their separate audiences, and the filter for people without relationships.
+
+- **S20:** [Ancestry, Managing Sources in Networks](https://redir.ancestry.help/hc/en-us/articles/53933348148115-Managing-Sources-in-Networks). Read 2026-12-20 in public Help. Adding sources defines Network membership plus a saved source as selector requirements. Viewing network sources gives the readback. The FAQ identifies the linked tree as the source and distinguishes tree privacy from the Network’s visibility.
+
+- **S21:** [Ancestry, Attaching a Source to Multiple People](https://redir.ancestry.help/hc/en-us/articles/53933318427795-Attaching-a-Source-to-Multiple-People). Read 2026-12-20 in public Help. Ancestry sources steps 1–7 route from a source already saved to a profile to the record index and an eligible target profile.
+
+- **S22:** [Ancestry, Managing Facts, Events, and Sources in Trees](https://redir.ancestry.help/hc/en-us/articles/53933348187923-Managing-Facts-Events-and-Sources-in-Trees). Read 2026-12-20 in public Help. Adding facts, events, and sources describes the facts created when saving an Ancestry record to a tree.
+
+- **S23:** [Ancestry, Adding Records to a Tree](https://redir.ancestry.help/hc/en-us/articles/53933314225043-Adding-Records-to-a-Tree). Read 2026-12-20 in public Help. Attaching records from Ancestry search results describes selecting acceptable proposed facts before saving. The multi-person selection decision in the recipe refers to the verified census row.
+
+- **S24:** Genealogy TV, [Organizing the Next Generation](https://genealogytv.org/wp-content/uploads/2023/09/Organizing-The-Next-Generation.pdf#page=7). Read 2026-12-20, PDF p. 7, F.A.N. Club, continuation of Step Six, Adding Floaters on Ancestry. The guide suggests a custom tag as a way to find an existing disconnected profile again.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- Genealogy TV (S24) — Detached-profile tag method paraphrased with source attribution (adapted)
