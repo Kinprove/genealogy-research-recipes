@@ -7,8 +7,11 @@
 - **S5:** Virginia Department of Historic Resources, [African American Cemeteries of Petersburg](https://www.dhr.virginia.gov/pdf_files/SpecialCollections/DW-034_African_Am_Cemeteries_Petersburg_1999_CF_report.pdf#page=95). Read the field survey’s discussion of clasped hands and IHS on 2026-12-11.
 - **S6:** Oregon Heritage, [A Sampling of Oregon Gravestone Symbols](https://www.oregon.gov/oprd/OH/Documents/HB07_Cemetery_Symbols.pdf#page=6). Read the heritage bulletin’s entries for IHS and the lamb on 2026-12-11.
 
+- **S7:** Bjarne Nørgaard-Pedersen, [Viborg Landstings dombøger, Række B 1616–1664](https://www.brejl.dk/Bjarne/viblandB.html). Read 2026-12-19. In the 28 August 1619 sitting, marker (269) records the Niels Mortensen and Bonde Nielsen dispute over a gravestone in Sankt Mortens church, the prior Randers town-hall order, and the parties’ later referral. The lower-court record, wording of the original inscription and outcome were outside this check.
+
 ## Credits
 
 - Recipe text — Original Kinprove instructions (kinprove-original)
 - Genealogy TV and Eric Kozen, S1 — Tour observations paraphrased with attribution (adapted)
 - Cemetery and heritage guidance, S2–S6 — Motif descriptions and field observations paraphrased with attribution (adapted)
+- Bjarne Nørgaard-Pedersen, S7 — Reuse licence not verified. Court-book edition paraphrased with attribution (adapted)
