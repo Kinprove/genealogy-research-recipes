@@ -18806,7 +18806,7 @@
  {
   "recipe": "canadian-second-world-war-casualty-recovery.md",
   "kind": "third-party-tool",
-  "action": "Start with the deceased person’s name.",
+  "action": "Once the serving force and War Dead eligibility point to this LAC collection, start with the deceased person’s name.",
   "checkpoint": "Library and Archives Canada receives the search name and any service number or branch entered in Collection Search."
  }
 ]

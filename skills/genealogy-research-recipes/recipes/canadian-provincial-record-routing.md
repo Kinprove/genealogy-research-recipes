@@ -143,7 +143,9 @@ Search the named collection for the province, event and year. Log its range sepa
 
 **Privacy gate:** <!-- privacy-gate: request --> An ATIP request for the file of a veteran who survived the war sends the veteran's identity, and the veteran may be living; answer the privacy gate in `SKILL.md` before you send it.
 
-- **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Library and Archives Canada (LAC) digitised more than 600,000 CEF service files and put them in Collection Search [S5]. Almost all are online [S6] and free to view there. Treat a CEF file that is not found as a search problem first, not as a lost file.
+- **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Almost all Canadian Expeditionary Force service files are available online through Collection Search [S6 @2026-12-20]. LAC reports that more than 600,000 digitised files were integrated into that search [S5 @2026-12-20].
+
+If you cannot find a CEF file, check spelling, regimental number and the force the person served in before concluding the file is lost.
 
 - **Second World War: identify the serving force and confirm eligibility.** For Canadian forces, check the War Dead criteria, including service-related injury deaths in 1946 and 1947. Follow the British route named in the LAC guide for Canadian personnel who served in British forces. For another serving force, identify that force’s custodian first [S7 @2026-12-20].
 

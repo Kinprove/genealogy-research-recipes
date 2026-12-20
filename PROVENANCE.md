@@ -1083,6 +1083,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `canadian-provincial-record-routing#C-quebec-early-death-index` | portal-availability | 2026-11-21 | 2027-02-19 | S29, S31 |
 | `canadian-provincial-record-routing#C-quebec-marriage-index` | portal-availability | 2026-11-21 | 2027-02-19 | S29, S32 |
 | `canadian-provincial-record-routing#C-quebec-people-and-civil-death-indexes` | portal-availability | 2026-11-21 | 2027-02-19 | S25, S26, S27, S28 |
+| `canadian-provincial-record-routing#C-7daf03a9eb9f` | portal-availability | 2026-12-20 | 2027-03-20 | S5, S6 |
 | `canadian-provincial-record-routing#C-second-world-war-serving-force-custody` | custody | 2026-12-20 | 2027-06-18 | S7 |
 | `canadian-provincial-record-routing#C-second-world-war-public-war-dead-files` | portal-availability | 2026-12-20 | 2027-03-20 | S7 |
 | `canadian-provincial-record-routing#C-second-world-war-restricted-lac-files` | custody | 2026-12-20 | 2027-06-18 | S7 |
