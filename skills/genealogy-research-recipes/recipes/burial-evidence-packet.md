@@ -2421,13 +2421,16 @@ former concession and search that cemetery’s daily burial register. Section 1.
 municipal audit identifies documentation of deposits from reclaimed concessions at Père Lachaise and
 at the cemetery of origin. Record the deposit and earlier burial separately. [P233], [P234], [P200]
 
-For a documented Gettysburg Union casualty missing from named burials, check for evidence
-linking the temporary grave or a removal to reinterment. Weaver’s 19 March 1864 report
+For a Gettysburg Union soldier missing from named burials, first look for evidence of death
+in connection with the battle or of an original burial there. If the outcome is unknown,
+check the [Civil War service records](us-civil-war-service-record-episodes.md#build-the-soldiers-card-timeline-before-writing-a-narrative)
+for capture, later service or death. Once death or an original burial is supported, check
+for evidence linking the temporary grave or a removal to reinterment. Weaver’s 19 March 1864 report
 describes state lots used when the name was unknown but the state could be identified.
 It also describes comparing coffin-book notes against the daily interment returns.
 [S306] The National Park Service places Douglas Fowler probably among the unknown burials
-and leaves his individual grave open. Keep that distinction for a casualty whose grave
-cannot be identified. [S307]
+and leaves his individual grave open. Keep evidence of death or burial separate from
+proof of the individual grave. [S307]
 
 To trace a U.S. service burial or transfer in the World War I era, look in RG 92,
 NM-81 entry 1942, *Burial Case Files*, 1915–1939 (National Archives ID 595318).
@@ -2754,8 +2757,9 @@ collection `20169`, manually in their own account if available. Its catalogue de
 burials and cremations from 1874. Have the researcher keep those events separate. Use the
 council route above independently to check the cemetery and date coverage. [S303 @2026-12-20]
 
-Otherwise ask the council's bereavement service to search its registers for the grave number and
-section, giving the name, the date of death and the cemetery, as Leeds asks [P105 @2026-11-14],
+If no published register covers the relevant cemetery and period, ask the council's bereavement
+service to search its registers for the grave number and section, giving the name, the date of
+death and the cemetery, as Leeds asks [P105 @2026-11-14],
 [P123 @2026-11-14]. Many councils charge for a search: on 2026-11-14 Leeds charged £47, with no
 charge when no location is found, and Wirral £64 [P123 @2026-11-14], [P124 @2026-11-14]. Leeds
 has no computerised records before June 1987, and many of its records are not indexed
