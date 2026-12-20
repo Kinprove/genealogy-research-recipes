@@ -408,7 +408,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/rootsweb-broken-link-recovery.md` — Recover a vanished RootsWeb publication, society page or tree lead through archived URLs and successor hosts.
 - `recipes/agelong-tree-filtered-branch-save.md` — Build the desired branch in Древо Жизни and verify the filtered people and attached objects before saving a separate local data file.
 - `recipes/americanancestors-collection-routing.md` — Choose among American Ancestors databases, digitized manuscripts, and member access to NewspaperArchive.
-- `recipes/arkivdigital-archive-and-index-search.md` — Switch between ArkivDigital’s person indexes and archive volumes, check the selected coverage and identify undigitized Swedish court books.
+- `recipes/arkivdigital-archive-and-index-search.md` — Choose ArkivDigital person, archive, map and photo searches, recover printed and digitized records, and check court-volume text coverage before browsing images or requesting undigitized material.
 - `recipes/behold-place-details-event-audit.md` — Use Behold’s place index to find dated GEDCOM events and check a family record when an expected event is missing.
 - `recipes/compgen-genealogienetz-source-search.md` — Choose a CompGen project or cross-project search, then trace each hit to its source set and bound what a miss covers.
 - `recipes/domus-house-history-recovery.md` — Use Domus to identify a historical building and follow its linked records, dated footprints and images when reconstructing a house history.

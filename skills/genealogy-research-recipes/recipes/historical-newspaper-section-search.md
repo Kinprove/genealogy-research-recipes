@@ -122,6 +122,13 @@ For a deceased person’s travels and civic ties, browse society columns for vis
 
 For a possible late eighteenth-century visit to a health spa in the Swedish realm, browse *Inrikes Tidningar* for guest reports from the spa. [S217], [S216] For Medevi, look for reports naming guests who arrived for the term. [S218] Keep people counted only as a group unidentified. [S216]
 
+For a Homburg spa visit, choose the year under LAGIS’s **Die Quellen im Faksimile**. Read the heading
+and lodging category before recording a date. In no. 13, issued 18 June 1865, pp. 107–115 list
+guests present on 15 June, while pp. 115–116 list new arrivals from 15 to 17 June. Page 115 contains
+both lists, so use the heading for the entry. Keep an arrival window or presence date at the
+precision stated. Use an exact arrival or departure date only when the entry supplies it.
+[S357 @2026-12-20] [S358 @2026-12-20]
+
 For historical spa guests in Wiesbaden, open HLB RheinMain’s *Wiesbadener Bade-Blatt : Kur- und Fremdenliste* (catalogue record 463966). Choose the visit year from the digitized volumes listed for 1877–1933. [S79 @2026-12-06]
 
 For a historical visit to Baden-Baden, open *Zeitungen* and choose *Badeblatt* in the Stadtarchiv’s *Digitaler Lesesaal*. Browse or download the listed volumes, checking whether they cover the visit date. The listings span 1807–1940 with gaps and partial years, including July–December only for 1924. For 1929, also open the separately listed *Hauptfremdenliste*. Publication requires consent from the Stadtmuseum/Stadtarchiv Baden-Baden. [S80 @2026-12-06]
@@ -133,6 +140,12 @@ When a historical death notice gives little about the person’s life, browse sh
 For a deceased person’s civic ties, browse local funeral reports for named organizations. Record stated memberships, dated awards and wreaths laid on an organization’s behalf, following the distinctions reported in Kaisa Kyläkoski’s post excerpt. [S352†] Keep floral tributes with the funeral and assign memberships only where the report identifies the member. A wreath may come from a relative’s organization. [S353]
 
 When coverage of a historical performer goes quiet on tour, browse local news and society columns in the family’s home area for illness, injury or a return home. Include those papers even when the last known stop or reported incident was in another state. [S116], [S117]
+
+For an actor at Berlin’s Nationaltheater around 1800, take the scheduled play, actor, role and
+date from the *Theaterzettel* when given. Follow the production into a dated review in a paper
+such as the *Vossische Zeitung* or *Haude- und Spenersche Zeitung*, identified by Berliner
+Klassik. Check that the account names the actor in that performance before recording an actual
+appearance. Keep scheduled and reported performances separate. [S359]
 
 When a historical performer’s earnings record has a gap, check the performer’s scrapbooks for newspaper clippings of appearances before treating the gap as a break in performing. [S192], [S193]
 
@@ -211,6 +224,18 @@ When tracing a late eighteenth-century Stockholm merchant, browse the business n
 When a historical business partner’s death date is missing, browse stock-sale advertisements for a notice signed by a *surviving partner*, as in the example reported in Judy Russell’s post excerpt. [S159†], [S160], [S161] Once you identify the deceased partner, use the earliest verified printing as a provisional latest date of death. Keep any date printed inside the advertisement separate from the issue date. [S160]
 
 To trace a vanished building, search by historical street address or lot number in auction notices, demolition orders and demolition reports. Record the advertised or reported sale, what was sold, the removal deadline and any planned replacement as separate observations. If the sale covers buildings for removal, attach its price to those buildings and leave the lot’s ownership to separate evidence. Check subsequent issues for completion or corrections. [S36], [S37], [S38]
+
+If a name search misses an eighteenth-century American separation advertisement, try phrases
+from the notice’s opening and debt warning separately. George Davey’s notice in the *Virginia
+Gazette*, 15 April 1775, p. 4, col. 1, supplies *bed and board* and *debts of her contracting*.
+Record the advertiser’s name, the stated parties and the wording as published. Attribute
+the claims and warnings to the advertiser. [S360]
+
+When a notice says that a spouse *eloped*, retain it as the advertiser’s claim and browse later
+issues for a rebuttal or clarification. In the *New-Hampshire Gazette* of 2 September 1768,
+Sarah Wiggin questioned the implication of her husband’s word and stated that she left with
+his consent. Keep the two accounts under their own issue dates and require separate evidence
+before naming another partner. [S361]
 
 For German-language notices published in Philadelphia and Germantown from 1743 to 1800, start with Edward W. Hocker’s *Genealogical Data Relating to the German Settlers of Pennsylvania and Adjacent Territory*, as Alice Childs suggests. [S235 @2026-12-12] Consult the 1980 edition in Internet Archive’s full-text view. The abstracts are grouped by newspaper and issue date and cover a selection from five titles. Carry the title and date to the original issue and keep searching the papers after a miss in the compilation. [S236 @2026-12-12]
 
