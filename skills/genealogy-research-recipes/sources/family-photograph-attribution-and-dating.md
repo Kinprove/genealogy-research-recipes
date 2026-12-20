@@ -373,7 +373,7 @@
 - **S346:** Pillow, [`ImageOps.exif_transpose`](https://pillow.readthedocs.io/en/stable/reference/ImageOps.html#PIL.ImageOps.exif_transpose). Read 2026-12-19. Read the method that transposes according to the EXIF orientation and removes the orientation tag from the resulting image.
 - **S347:** OpenStreetMap Foundation, [Licence and attribution guidelines](https://osmfoundation.org/wiki/Attribution_Guidelines#Static_images). Read 2026-12-19. Read the guidance for static images and the cross-reference for maps that cannot carry hyperlinks.
 
-- **S348:** IPTC, [IPTC Photo Metadata Standard 2025.1](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata-2025.1.html). Read 2026-12-20. Sections 7.2 and 7.24 document legacy IPTC place names. Sections 11.26–11.27 and 12.10.6–12.10.7 document XMP locations and coordinates.
+- **S348:** IPTC, [IPTC Photo Metadata Standard 2025.1](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata-2025.1.html). Read 2026-12-20. Sections 7.2 and 7.24 document legacy IPTC place names. Sections 11.26–11.27 and 12.10.6–12.10.7 document XMP locations and coordinates. Sections 11.36–11.37 identify person-name and person-detail fields. Sections 12.6.1 and 12.6.3 define region boundaries and names.
 
 - **S349:** Adobe, [Photoshop File Formats Specification](https://www.adobe.com/devnet-apps/photoshop/fileformatashtml/). Read 2026-12-20. Image Resource Blocks describes their use in JPEG. Image Resource IDs 1033 and 1036 and Thumbnail resource format describe the separately stored preview pixels.
 
@@ -381,6 +381,8 @@
 - **S351:** Adobe, [Adobe XMP Basic namespace](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp/). Read 2026-12-20. The `xmp:Thumbnails` row defines an array of thumbnail images.
 
 - **S352:** Adobe, [Thumbnail](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp-data-types/thumbnails/). Read 2026-12-20. The `xmpGImg:image` row specifies full image data encoded in Base64, and the `xmpGImg:format` row identifies JPEG encoding.
+
+- **S353:** digiKam, [Metadata Settings](https://docs.digikam.org/en/setup_application/metadata_settings.html). Read 2026-12-20. Behavior Settings describes XMP face tags and their rectangles. Sidecars Settings distinguishes writes to the image and sidecar and explains sidecar-only reads.
 
 ## Credits
 
@@ -497,3 +499,4 @@
 - Adobe (S349) — Embedded thumbnail specification paraphrased with source attribution (adapted)
 - Nokia (S350) — HEIF storage and presentation features paraphrased with source attribution (adapted)
 - Adobe (S351–S352) — XMP thumbnail schema paraphrased with source attribution (adapted)
+- digiKam (S353) — Face-tag and sidecar documentation paraphrased with source attribution (adapted)

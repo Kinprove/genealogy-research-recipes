@@ -18938,6 +18938,12 @@
  {
   "recipe": "family-photograph-attribution-and-dating.md",
   "kind": "export",
+  "action": "Save or export the combined photo and map only to the verified folder",
+  "checkpoint": "A combined photo and map can expose the full photograph and its precise coordinates."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
   "action": "Save the edited JPEG in its verified folder",
   "checkpoint": "An edited JPEG or sidecar can still carry identifying location fields or preview pixels."
  },

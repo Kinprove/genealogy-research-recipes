@@ -63,7 +63,9 @@ Classify each service clue into exactly one working type, and record the basis f
 
 **Regular Army post returns, 1800–1916.** For a posting within the M617 series, use the pamphlet to choose a roll by post heading and date when the company is uncertain. NARA notes that a few returns extend into 1917. Inspect the return for the target month. If the heading is missing, check the pamphlet’s cross-references under old and new names, then the second alphabetical run beginning on roll 1492 [S235] [S236]. For the main post at Fort Monroe, use the [existing roll selection](us-national-archives-finding-aids-and-microfilm.md#choose-a-fort-monroe-roll).
 
-Take the company and date from the post return if it gives them. When it names only the regiment, use the regimental return to identify companies at that post. For the separate Regular Army muster rolls, 1784–1912, search RG 94, entry 53 (NAID 654583), by arm, regiment, company and date. Look for an entry naming the soldier whose recorded station and duty status place him at the post on the relevant date [S235] [S49] [S50].
+**Regular Army muster-roll locator.** NARA identifies the *Muster Rolls of Regular Army Organizations*, 1784–31 October 1912, as RG 94, entry 53 (NAID 654583) [S49 @2026-12-20] [S50 @2026-12-20].
+
+Take the company and date from the post return if it gives them [S235]. When it names only the regiment, use the regimental return to identify companies at that post [S92]. Search the muster rolls by arm of service, regiment, company and date. Find the named soldier and use any recorded station and duty status to test whether the entry places him at the post on the relevant date [S49] [S50].
 
 **Ainsworth List.** If you know the volunteer unit and need to identify the rolls from which its service cards were compiled, browse the FamilySearch catalog entry for T817 by military organization. Follow the unit lookup from the available excerpt [S93 @2026-11-22] [S94 @2026-11-22] [S95 @2026-11-22]. Carry the roll type and covered dates into the record search. Use the list as a unit finding aid.
 
