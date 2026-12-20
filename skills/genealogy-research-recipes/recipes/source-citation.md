@@ -559,8 +559,9 @@ formatted draft [B99] [B104].
 ## Connect the citation to the evidence
 
 In a local genealogy project, move any quick reference saved in an event note into the
-dedicated source and citation fields. Associate the citation with the event and check that
-it appears in the source list and in the intended report footnote or bibliography [B180].
+dedicated source and citation fields. Check for the volume in the source list. Reopen
+the specific event’s citation and verify its entry locator. When the report uses footnotes,
+verify that event’s footnote as well [B180].
 
 Give a parish or notarial volume a display title that identifies it in the local source
 list and report. Use the distinguishing details, such as parish, shelfmark, record type
