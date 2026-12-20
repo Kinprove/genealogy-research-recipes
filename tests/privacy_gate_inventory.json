@@ -18790,5 +18790,131 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "portuguese-emigration-to-brazil-record-chain.md",
+  "kind": "third-party-tool",
+  "action": "Search the traveler’s name and, when known, the vessel",
+  "checkpoint": "The traveler’s name and any vessel terms go to the Biblioteca Nacional’s Hemeroteca search."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search DocJud for Rio births registered in 1929–1940.",
+  "checkpoint": "DocJud receives the registration date and district and any names or identifying title terms entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search SIAN for the other Rio registration stubs.",
+  "checkpoint": "SIAN receives the registration date, district and any identifying terms entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "request",
+  "action": "Use the identified Rio stub reference for a copy request.",
+  "checkpoint": "A Rio stub request sends the archive your contact information and the archival reference"
+ },
+ {
+  "recipe": "portuguese-parish-civil-register-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search a Guimarães baptism by a relative",
+  "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
+ },
+ {
+  "recipe": "canadian-provincial-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "For a Nova Scotia baptism, look for MyHeritage’s",
+  "checkpoint": "Submitting a MyHeritage search sends"
+ },
+ {
+  "recipe": "canadian-provincial-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "For a Nova Scotia parish marriage, look for MyHeritage’s",
+  "checkpoint": "Submitting a MyHeritage search sends"
+ },
+ {
+  "recipe": "canadian-provincial-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Search the Québec marriage contracts separately",
+  "checkpoint": "A Québec marriage-contract query sends the parties’ names and any dates or residences entered to BAnQ."
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Johnston County birth, look for MyHeritage’s separate",
+  "checkpoint": "before sending the child’s name, birth date or place, or parents’ names to MyHeritage"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For the state certificate series, check the Archives of Michigan’s free Michiganology collection",
+  "checkpoint": "A Michiganology death query sends the names, dates or places entered to Michiganology."
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Washington death on or after 1 July 1907, check the state Department of Health certificates",
+  "checkpoint": "Before submitting a Washington death query to Washington State Digital Archives"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "In death index collection **472**",
+  "checkpoint": "Before submitting a Washington death query to Washington State Digital Archives"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For an Idaho death or stillbirth, look for MyHeritage’s",
+  "checkpoint": "Before sending names, exact event dates or parents' names"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Mississippi death, use the date and place in a hit from MyHeritage’s",
+  "checkpoint": "before sending identifying death search details about anyone who may be living to MyHeritage"
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "For a Virginia death, use the death date and place in MyHeritage’s",
+  "checkpoint": "before sending identifying death search details about anyone who may be living to MyHeritage"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Use the AIDs to find the respective pages",
+  "checkpoint": "Opening a printed-volume page by AID sends its published historical image code to ArkivDigital."
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Open the portrait page by its AID",
+  "checkpoint": "Opening a printed-volume page by AID sends its published historical image code to ArkivDigital."
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "For a historical home locality, choose the separate",
+  "checkpoint": "Population index searches send the historical locality and any entered identifying terms about a deceased resident to ArkivDigital"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Compare confirmed deceased residents in the separate",
+  "checkpoint": "Population index searches send the historical locality and any entered identifying terms about a deceased resident to ArkivDigital"
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "for a historical Swedish locality and use an aircraft symbol",
+  "checkpoint": "The selected map area goes to ArkivDigital"
+ },
+ {
+  "recipe": "historical-place-name-resolution.md",
+  "kind": "third-party-tool",
+  "action": "ortsnamen.ch collection when it opens. Look up only the public place name.",
+  "checkpoint": "The Zürich place-name lookup sends the public locality entered to ortsnamen.ch."
  }
 ]

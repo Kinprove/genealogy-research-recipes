@@ -86,6 +86,20 @@ Gather these before searching:
 
 **Read the marriage rules by date.** From 1 January 1889 [S8], the 1888 rules required every couple, whatever their religion, to have their marriage entered within three days by the justice-of-the-peace clerk of their parish of residence, from the celebrant's certificate or statement [S7]. For a church marriage of 1889 or early 1890, search the civil books too. These rules replaced an earlier regulation of 25 April 1874, Decree 5.604 [S7], [S48]. They took effect across the Empire only on 1 January 1889 [S8], so do not take 1874 as the start either. Decree 521 of 26 June 1890 then removed the couple's choice to hold the church ceremony before or after the civil one [S12], [S49]. Under it, the civil marriage was always to come first [S49]. A minister who held the religious ceremony before it faced six months in prison and a fine [S49]. The decree took effect in each jurisdiction three days after the local judge published it [S49], so the date varies by place.
 
+**Find a Rio de Janeiro city registration stub in its own jurisdiction.** The Arquivo Nacional lists birth, marriage and death *livros talões* with gaps across 1929–1961 [S74 @2026-12-19]. Use the registration date and its *pretoria* or *circunscrição* to choose the fonds. For example, the guide lists the first *pretoria* for Candelária and Paquetá as BR RJANRIO 6I for 1929–1940 [S75 @2026-12-19]. Confirm the run for the event type and year before logging a miss.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> DocJud receives the registration date and district and any names or identifying title terms entered. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting search data, and obtain permission before sharing identifying details about anyone who may be living.
+
+**Search DocJud for Rio births registered in 1929–1940.** Start with the registration date and *pretoria*. If needed, use the subject’s or parents’ names. DocJud standardizes names, and the archive guide says some records can also be found by the recorded spelling in the title field [S74 @2026-12-19].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> SIAN receives the registration date, district and any identifying terms entered. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting search data, and obtain permission before sharing identifying details about anyone who may be living.
+
+**Search SIAN for the other Rio registration stubs.** The community guide points to SIAN for civil registration stubs [S73 @2026-12-19]. For a marriage or death, search SIAN for the registration date and district across the listed 1929–1961 runs, which have gaps. For a birth registered in 1940, start in DocJud. Check SIAN before requesting a copy if DocJud returns no matching entry or if the result has no accessible image [S76 @2026-12-19]. SIAN also covers the later birth stubs through 1961. Use the date and place of registration [S74 @2026-12-19]. Record the archival reference, inspect the linked copy if available and record any access restriction separately.
+
+**Privacy gate:** <!-- privacy-gate: request --> A Rio stub request sends the archive your contact information and the archival reference, plus any identifying names and dates you include. Answer the privacy gate in `SKILL.md` before sending it.
+
+**Use the identified Rio stub reference for a copy request.** If the digital copy is unavailable, the archive’s *Reprodução de documentos* guide gives the options of its remote service and in-person service [S76 @2026-12-19]. Check the record’s access conditions before requesting a copy.
+
 ## 3. Search forward for late registrations, and weigh how they were made
 
 - **Extend the search by registration year.** Start with the five years after birth. Widen the search by ten to twenty years where siblings or later documents suggest a delay [S13]. Some births may have gone unregistered [S14].
@@ -113,6 +127,14 @@ Gather these before searching:
 - **Follow the date gap back to the parish.** In the Pombal, Paraíba, search documented in 2024, the filmed marriages ended in 1900 and the deaths in 1889. The parish located the marriage sought for 1904–1906 in its own books [S23]. Give the parish the missing interval and identify which volumes you already checked.
 - **Look for the same register in a larger image set.** A 106-page São Paulo parish book omitted a marriage found in a 792-image set combining several volumes. For Patu, Rio Grande do Norte, the same demonstration found images under the locality when the catalog search had returned none [S24]. Check the title leaf and actual entries against the advertised dates. One volume held an 1889 birth before its listed range. Browse mixed books (*livros mistos*) for marriage investigations [S25].
 - **Match the certificate to its intended use.** A filmed entry predates any marginal note added later. Check the receiving authority’s requirements before you order a recent second original (segunda via). The São Paulo Italian consulate’s December 2023 document list specified Brazilian certificates in full-text form (*inteiro teor*), with apostille and apostilled sworn translation [S26].
+
+**Check the contributor index listings.** Genealogia FB links the contributor indexes from the update dates in its table [S69 @2026-12-19]. Row 2 lists an incomplete Brumado, Bahia, index for marriages, births and deaths, 1878–1922 [S70 @2026-12-19]. Row 4 lists Santo António, Garanhuns, Pernambuco, marriages, 1779–1791, and row 5 lists Nossa Senhora das Montanhas, Cimbres, marriages, 1852–1882 [S70 @2026-12-19].
+
+**Use the advertised scope of the local index.** Identify the original register type from the index citation, then verify the entry in the book. If the index has no match or its link cannot be used, browse the relevant books by event and year. [S69].
+
+**Find Cimbres in the Pernambuco browse list.** FamilySearch’s Pernambuco Catholic browse list includes Cimbres [S71 @2026-12-19].
+
+**Use the Cimbres volume lead.** Under Nossa Senhora das Montanhas, look for the marriage volume Fábio Menino de Oliveira cites as November 1852–July 1882 [S72]. Check the listed title, dates and access for the target volume before drawing a conclusion.
 
 **After a Jardim do Seridó baptism miss, switch to civil registers.** For early twentieth-century parentage, browse the person's civil marriage and death entries for the parents' names [S3]. For a death in 1889–1920, use *Livro de Registro Civil de Óbitos* no. 1 as a FamilySearch lead [S66]. Verify the volume's title and years before recording a miss.
 

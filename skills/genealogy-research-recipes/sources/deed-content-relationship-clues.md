@@ -336,6 +336,14 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 
 - **S307:** Cristián Cofré León, [Los Jerez](https://www.cristiancofre.cl/post/los-jerez). Read 2026-12-19, *Filiación Jerez*, section II, children 2 and 5. The published genealogy lists Domingo Jerez Silva’s livestock contribution under *arras* and separately describes payments by his father. It lists wine for buying goats under Nicolás Jerez Silva. The account supplies the attribution and item grouping. The underlying instruments and the legal treatment of the payments were outside the check.
 
+- **S308:** Kirstin Nørgaard-Pedersen, [Dronningborg rytterdistrikts adkomster](https://www.brejl.dk/Bjarne/dronadk.html), 1996 extract, item 28. Read the Mollerup item on 2026-12-19. It gives the date and the person presenting the deed, and the rendering 28/x 1632. The underlying deed was outside the check.
+
+- **S309:** Bjarne Nørgaard-Pedersen, [Randers byfogeds tingbøger 1573–1698](https://www.brejl.dk/Bjarne/randers.html), 19 January 1685, item after marker (7). Read the Hans Pedersen entry and adjacent dated headings on 2026-12-19. The extract distinguishes presentation of the purchase writing from the following conveyance. The underlying instruments were outside the check.
+
+- **S310:** Bjarne Nørgaard-Pedersen, [Viborg landstings dombøger 1569, 1581 og 1591](https://www.brejl.dk/Bjarne/vibland15xx.html), Viborg snapslandsting 1581, first entry after marker (1). Read the Store and Lille Milsted entry on 2026-12-19. It names both spouses in the recited sale and Mette Mortensdatter in the conveyance. The full court entry was outside the check.
+
+- **S311:** Kirstin Nørgaard-Pedersen, [Skanderborg rytterdistrikts adkomster](https://www.brejl.dk/Bjarne/skanadk.html), Sjelle, nos. 72–73, items 1–2 in each. Read both adjacent submissions and the archival lead in the introduction on 2026-12-19. The compiler points to Rigsarkivet, Renteskriverkontorerne 1679–1771, Diverse 2247.24–25, Skanderborg commission papers, 1767. The full copies and original deeds were outside the check.
+
 ## Credits
 
 - Nicole Elder Dyer and Diana Elder, Merriam-Webster, and the Smithsonian Transcription Center (S250–S252) — Episode transcript, dictionary entry and transcription guidance paraphrased with attribution, rights retained by their respective holders (adapted)
@@ -444,3 +452,4 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 - Aimee Cross (S300), and Jana Greenhalgh and Mindy Taylor (S302–S303) — Transcript passages and presentation slides paraphrased with attribution, rights retained by their respective holders (adapted)
 - Supreme Court of North Carolina (S301), Library of Virginia (S304), Virginia General Assembly (S305) and James H. Smith (S306) — Historical sources and research guidance paraphrased with attribution, rights where applicable retained by their respective holders (adapted)
 - Cristián Cofré León (S307) — Published genealogy’s marriage contributions and payments paraphrased with attribution. Rights remain with the author (adapted)
+- Kirstin Nørgaard-Pedersen and Bjarne Nørgaard-Pedersen (S308–S311) — Edited title and court extracts paraphrased with attribution. Rights remain with their holders (adapted)

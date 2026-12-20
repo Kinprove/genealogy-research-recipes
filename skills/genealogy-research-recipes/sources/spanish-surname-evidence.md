@@ -11,6 +11,9 @@
 - **S9:** Gaceta de Madrid, [Order concerning descendants of people who bore the surname Expósito](https://www.boe.es/gazeta/dias/1934/09/26/pdfs/GMD-1934-269.pdf#page=46). Published 1934-09-26. Read 2026-12-11. Used for its account of earlier naming practice and surname correction procedures, and its provisions for descendants.
 - **S10:** Real Academia Española, Archivo, [Colección de fotografías de la Real Academia Española](https://archivo.rae.es/uploads/r/archivo-de-la-real-academia-espanola-2/9/8/6/9867d123b60a6174a8e3759ba8350c049d3f12433a2e5f53e406c8680ec5f0ba/2018_09_03_Cat__logo_Ana_Lemoine_optimizado.pdf#page=17). Read 2026-12-11. Used for an example of a widow designation in a printed name.
 
+- **S11:** Cristián Cofré León, [Apellidos, familias y linajes](https://www.cristiancofre.cl/post/apellidos-familias-y-linajes). The opening of *Elección de los apellidos*, subsection *Adopción por ancestría*, read 2026-12-19. Cofré describes ancestral surname choices, fragments and combined forms as historical search leads. The original records and frequency estimates were outside this check.
+
 ## Credits
 
+- Cristián Cofré León, Apellidos, familias y linajes (S11) — Reuse licence not verified. Historical surname search suggestions paraphrased with attribution (adapted)
 - Recipe text — Original synthesis by Kinprove (kinprove-original)

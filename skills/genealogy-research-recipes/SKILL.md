@@ -407,7 +407,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/rootsweb-broken-link-recovery.md` — Recover a vanished RootsWeb publication, society page or tree lead through archived URLs and successor hosts.
 - `recipes/agelong-tree-filtered-branch-save.md` — Build the desired branch in Древо Жизни and verify the filtered people and attached objects before saving a separate local data file.
 - `recipes/americanancestors-collection-routing.md` — Choose among American Ancestors databases, digitized manuscripts, and member access to NewspaperArchive.
-- `recipes/arkivdigital-archive-and-index-search.md` — Switch between ArkivDigital’s person indexes and archive volumes, check the selected coverage and identify undigitized Swedish court books.
+- `recipes/arkivdigital-archive-and-index-search.md` — Choose ArkivDigital person, archive, map and photo searches, recover printed and digitized records, and check court-volume text coverage before browsing images or requesting undigitized material.
 - `recipes/behold-place-details-event-audit.md` — Use Behold’s place index to find dated GEDCOM events and check a family record when an expected event is missing.
 - `recipes/compgen-genealogienetz-source-search.md` — Choose a CompGen project or cross-project search, then trace each hit to its source set and bound what a miss covers.
 - `recipes/domus-house-history-recovery.md` — Use Domus to identify a historical building and follow its linked records, dated footprints and images when reconstructing a house history.
@@ -1046,7 +1046,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-national-archives-finding-aids-and-microfilm.md` — Resolve a U.S. National Archives series or film reference into an exact entry, roll and access route.
 - `recipes/court-case-file-recovery.md` — Recover a U.S. state or local civil, divorce, criminal or incapacity case file through the records that point to it.
 - `recipes/colonial-and-state-military-bounty-land.md` — Distinguish a colonial or state military land award from a federal warrant and trace the soldier, heir, assignee and tract separately.
-- `recipes/criminal-court-prison-record-recovery.md` — Trace a U.S., English, Welsh or Swedish arrest or imprisonment to its court, prison and pardon records; a state or local court's case file belongs to court case-file recovery.
+- `recipes/criminal-court-prison-record-recovery.md` — Trace U.S., English, Welsh, Swedish, Finnish and Danish arrest, court, prison and clemency leads and remember that a state or local court's case file belongs to court case-file recovery.
 - `recipes/florida-spanish-land-grant-claims.md` — Find the papers behind a Florida Spanish land claim and distinguish its supporting evidence from the decision on title.
 - `recipes/georgia-texas-state-land-grant-recovery.md` — Find and read an original Georgia or Texas land grant, and read each lottery entry, headright class or certificate under its own act.
 - `recipes/mexican-cession-jurisdiction-routing.md` — Use the event date and historical boundary to choose a Mexican, territorial, state or federal record series in the U.S. Southwest.
