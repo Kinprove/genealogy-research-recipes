@@ -1,7 +1,7 @@
 ---
 id: "family-photograph-attribution-and-dating"
 title: "Attribute and date an inherited family photograph from captions, provenance and imprints"
-summary: "Attribute and date an inherited family photograph from captions, provenance and the photographer's imprint."
+summary: "Attribute and date an inherited family photograph and recover the camera location from embedded GPS."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
@@ -10,15 +10,15 @@ guardrails: [{"id": "FAMILY-PHOTOGRAPH-ATTRIBUTION-AND-DATING-01", "text": "reco
 handoff: []
 checked: "2026-11-02"
 checked_basis: "checked on 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": ["read local EXIF GPS fields and ZIP members", "check and render local camera-location maps"], "extensions": [], "data_transfer": ["link", "publish", "third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": ["read local EXIF GPS fields and ZIP members", "check and render local camera-location maps"], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4090}
 ---
 
 # Attribute and date an inherited family photograph from captions, provenance and imprints
 
-Use this recipe when someone asks who is in an inherited family photograph, or when it was taken. The common mistake is to treat an inherited label, a resemblance or a single date clue as the answer: a caption of unknown authorship becomes a fact, a sitter is named because they look like a known relative, and one studio range or one hairstyle becomes "the date". Instead, record each identification as an attributed claim with its basis, turn every clue into an earliest or latest bound, and test an attribution against the documented lifetime of the person named, never against faces.
+Use this recipe when someone asks who is in an inherited family photograph or when or where it was taken. The common mistake is to treat an inherited label, a resemblance or a single date clue as the answer: a caption of unknown authorship becomes a fact, a sitter is named because they look like a known relative, and one studio range or one hairstyle becomes "the date". Instead, record each identification as an attributed claim with its basis, turn every clue into an earliest or latest bound, and test an attribution against the documented lifetime of the person named, never against faces.
 
-This recipe covers attribution and dating of an image already in hand. Capturing the object, its scans and its inheritance chain belongs to Family collection intake and capture; long recollections belong to Family interviews and oral tradition.
+This recipe covers attribution, dating and camera-location recovery for an image already in hand. Capturing the object, its scans and its inheritance chain belongs to Family collection intake and capture; long recollections belong to Family interviews and oral tradition.
 
 - For restored, colorized or AI-generated images as evidence, use [AI for documentary records](ai-for-documentary-records.md).
 - Identity rulings that combine these claims belong in [evidence/proof judgment](evidence-proof-judgment.md).
@@ -428,11 +428,13 @@ Inspect the GPS fields in the specific file you intend to use. Check an edited o
 
 For a photo already in a ZIP, list the members and identify the intended image before reading it. In Python, `ZipFile.infolist()` lists member records and `ZipFile.open()` reads the selected member as a binary file. If members share a filename, use the exact member record (`ZipInfo`) to select the image. In Pillow, open that byte stream and read `getexif().get_ifd(ExifTags.IFD.GPSInfo)`. Keep the original archive and record which member you read. [S335] [S336] [S337]
 
-Record EXIF latitude and longitude and both hemisphere references. Convert each degree, minute and second triplet to decimal degrees by adding degrees, minutes divided by 60, and seconds divided by 3,600. Apply a negative sign for south or west. Record `GPSMapDatum` if present and check it before transforming the point. If the datum is absent, mark it unknown and label any provisional plot with its assumed datum. Leave the file-derived point unresolved if the values or hemisphere references are missing, malformed or out of range. Keep a separately supplied point attributed to its own source. [S335] [S338]
+Record EXIF latitude and longitude and both hemisphere references. Convert each degree, minute and second triplet to decimal degrees by adding degrees, minutes divided by 60, and seconds divided by 3,600. Apply a negative sign for south or west. Check `GPSStatus` when present. If it is `V` (measurement interrupted), leave the file-derived point unresolved even if the coordinates and hemisphere references look valid. Record `GPSMapDatum` if present and check it before transforming the point. If the datum is absent, mark it unknown and label any provisional plot with its assumed datum. Leave the file-derived point unresolved if the values or hemisphere references are missing, malformed or out of range. Keep a separately supplied point attributed to its own source. [S335] [S338]
 
 An app’s displayed location is a lead to check against the file. In iPhone Photos, swipe up or tap **Info** to view the place. Photos lets the user edit that place. Google Photos can show a camera location, an added location or an estimate. Use a photo already available to the user in the app and check the local file’s GPS fields before using the displayed place as camera evidence. [S339 @2026-12-19] [S340 @2026-12-19]
 
-If you need a JPEG copy of an HEIF image on a Mac, keep the HEIF and use Preview’s **File** > **Export**, then choose **JPEG**. Check the derivative’s GPS fields and compare them with the HEIF in a compatible reader before using the JPEG as location evidence. If you cannot verify a matching point, use the data from the original once it is readable. [S335 @2026-12-19] [S337 @2026-12-19] [S341 @2026-12-19]
+**Privacy gate:** <!-- privacy-gate: export --> The JPEG may retain the photograph’s GPS coordinates and other identifying metadata. Confirm a local, unsynced destination on the user’s device and answer the [privacy gate](../SKILL.md#privacy-gate) before opening Preview’s export command. If the destination cannot be verified, keep the HEIF and skip the export.
+
+To make a JPEG copy of an HEIF image on a Mac, keep the HEIF and use Preview’s **File** > **Export**, choose **JPEG** and save into the verified folder. Check the derivative’s GPS fields and compare them with the HEIF in a compatible reader before using the JPEG as location evidence. If you cannot verify a matching point, use the data from the original once it is readable. [S335 @2026-12-19] [S337 @2026-12-19] [S341 @2026-12-19]
 
 Use the embedded point as a lead to the camera’s position for that capture. If the device photographed an old print, the point belongs to the later capture. Check what is in the frame and verify the subject’s location independently. For a grave marker, use the [cemetery boundary check](burial-evidence-packet.md#4-carry-the-hit-to-the-plot-and-cemetery-records). For a landmark, use [historical streetscape identification](historical-streetscape-photo-identification.md). [S82] [S335]
 
@@ -442,7 +444,7 @@ For the local map, use a suitable projected coordinate system for the point and 
 
 When making a photo and map figure, apply the EXIF orientation before laying out the image, and keep the whole frame and aspect ratio. Put the same point in both views and label it “Camera location.” Record the checked region, coordinates and map-data credit in the local figure. Use the map provider’s attribution instructions for a static image. [S335] [S346] [S347]
 
-Keep the geotagged file, archive, coordinates and figure local while preparing any copy for the [privacy gate](../SKILL.md#privacy-gate). Inspect the file inside any ZIP as well as the visible marker, caption and recognizable landmarks. Locations hidden in a photo app can still be present in a downloaded file. Check the actual copy the recipient would receive and omit details outside the cleared scope. [S335 @2026-12-19] [S336 @2026-12-19] [S340 @2026-12-19]
+Keep the geotagged file, archive, coordinates and figure local while preparing any copy for the [privacy gate](../SKILL.md#privacy-gate). For an outgoing ZIP, inspect each member by its `ZipInfo` record, including every entry with a duplicate name. If any member cannot be inspected or cleared, build a fresh archive from cleared files and check its contents. Inspect any visible marker, caption and recognizable landmarks as well. Locations hidden in a photo app can still be present in a downloaded file. Check the actual copy the recipient would receive and omit details outside the cleared scope. [S335 @2026-12-19] [S336 @2026-12-19] [S340 @2026-12-19]
 
 ## Test an attribution by documented-lifetime consistency
 
