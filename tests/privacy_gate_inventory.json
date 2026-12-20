@@ -8887,12 +8887,6 @@
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
-  "kind": "publish",
-  "action": "save the working labels as separate colored Ancestry groups",
-  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
- },
- {
-  "recipe": "ancestry-dna-match-investigation.md",
   "kind": "link",
   "action": "include the scratch-tree URL and documented ancestor in the AncestryDNA match note",
   "checkpoint": "A tree URL and common-ancestor names in an AncestryDNA match note"
@@ -8926,18 +8920,6 @@
   "kind": "third-party-tool",
   "action": "fill the missing surname in the scratch tree",
   "checkpoint": "A scratch tree or profile search can send the living match's and relatives' names"
- },
- {
-  "recipe": "ancestry-dna-match-investigation.md",
-  "kind": "publish",
-  "action": "use **+ Add All**, if shown in the open cluster, to apply a working group label to its listed members",
-  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
- },
- {
-  "recipe": "ancestry-dna-match-investigation.md",
-  "kind": "publish",
-  "action": "save the great-grandparent and remainder groups with distinct colors",
-  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
@@ -9046,42 +9028,6 @@
   "kind": "publish",
   "action": "After clearing the descendant privacy gate, use **Add to Tree**",
   "checkpoint": "Saving a suggested descendant gives"
- },
- {
-  "recipe": "ancestry-pro-tools-tree-worklists.md",
-  "kind": "link",
-  "action": "From a verified profile in that tree, open the Networks area",
-  "checkpoint": "The Network creation form asks for a name and optional description, and the saved Network is tied to one tree."
- },
- {
-  "recipe": "ancestry-pro-tools-tree-worklists.md",
-  "kind": "third-party-tool",
-  "action": "Search the linked tree by the verified census name",
-  "checkpoint": "The linked tree’s person finder asks for a name."
- },
- {
-  "recipe": "ancestry-pro-tools-tree-worklists.md",
-  "kind": "link",
-  "action": "For an identified existing profile, save the person to the Network",
-  "checkpoint": "Selecting and saving an existing linked-tree profile adds that person to the Ancestry Network."
- },
- {
-  "recipe": "ancestry-pro-tools-tree-worklists.md",
-  "kind": "publish",
-  "action": "For an identified neighbor with no matching profile, choose",
-  "checkpoint": "Creating a new participant stores their details in both the Network and its linked tree."
- },
- {
-  "recipe": "ancestry-pro-tools-tree-worklists.md",
-  "kind": "link",
-  "action": "For an initial census attachment, use the index or a saved citation to locate the schedule.",
-  "checkpoint": "Saving the census to a profile attaches the record and may add facts to that profile in Ancestry."
- },
- {
-  "recipe": "ancestry-pro-tools-tree-worklists.md",
-  "kind": "link",
-  "action": "Under the Network’s **Sources** tab, choose",
-  "checkpoint": "The Network adds a source already saved to a participant, and that source in the linked tree follows the tree’s privacy settings."
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
@@ -18826,6 +18772,90 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "portuguese-emigration-to-brazil-record-chain.md",
+  "kind": "third-party-tool",
+  "action": "Search the traveler’s name and, when known, the vessel",
+  "checkpoint": "The traveler’s name and any vessel terms go to the Biblioteca Nacional’s Hemeroteca search."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search DocJud for Rio births registered in 1929–1940.",
+  "checkpoint": "DocJud receives the registration date and district and any names or identifying title terms entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search SIAN for the other Rio registration stubs.",
+  "checkpoint": "SIAN receives the registration date, district and any identifying terms entered."
+ },
+ {
+  "recipe": "brazilian-parish-civil-registry-recovery.md",
+  "kind": "request",
+  "action": "Use the identified Rio stub reference for a copy request.",
+  "checkpoint": "A Rio stub request sends the archive your contact information and the archival reference"
+ },
+ {
+  "recipe": "portuguese-parish-civil-register-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search a Guimarães baptism by a relative",
+  "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "save the working labels as separate colored Ancestry groups",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "use **+ Add All**, if shown in the open cluster, to apply a working group label to its listed members",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "save the great-grandparent and remainder groups with distinct colors",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "From a verified profile in that tree, open the Networks area",
+  "checkpoint": "The Network creation form asks for a name and optional description, and the saved Network is tied to one tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "Search the linked tree by the verified census name",
+  "checkpoint": "The linked tree’s person finder asks for a name."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "For an identified existing profile, save the person to the Network",
+  "checkpoint": "Selecting and saving an existing linked-tree profile adds that person to the Ancestry Network."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "publish",
+  "action": "For an identified neighbor with no matching profile, choose",
+  "checkpoint": "Creating a new participant stores their details in both the Network and its linked tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "For an initial census attachment, use the index or a saved citation to locate the schedule.",
+  "checkpoint": "Saving the census to a profile attaches the record and may add facts to that profile in Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "Under the Network’s **Sources** tab, choose",
+  "checkpoint": "The Network adds a source already saved to a participant, and that source in the linked tree follows the tree’s privacy settings."
  },
  {
   "recipe": "ai-for-documentary-records.md",
