@@ -18802,5 +18802,17 @@
   "kind": "third-party-tool",
   "action": "enter only the surname spelling",
   "checkpoint": "Keep the lookup local if you cannot verify the recipients and fields in advance."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "write a fresh, flattened single-image file from the cleared pixels in the verified folder",
+  "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
+  "action": "open a new path with `ZipFile` in mode `x`",
+  "checkpoint": "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata."
  }
 ]

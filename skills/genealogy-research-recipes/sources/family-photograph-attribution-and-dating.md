@@ -377,6 +377,8 @@
 
 - **S349:** Adobe, [Photoshop File Formats Specification](https://www.adobe.com/devnet-apps/photoshop/fileformatashtml/). Read 2026-12-20. Image Resource Blocks describes their use in JPEG. Image Resource IDs 1033 and 1036 and Thumbnail resource format describe the separately stored preview pixels.
 
+- **S350:** Nokia, [HEIF: More imaging, fewer bytes](https://www.nokia.com/blog/heif-more-imaging-fewer-bytes/), 2026-10-28. Read 2026-12-20. Image collections and sequences and Advanced photography and computational imaging describe thumbnails, companion images and auxiliary planes. Non-destructive image operations explains that a display crop can leave the underlying coded image intact.
+
 ## Credits
 
 - Kaisa Kyläkoski / Sukututkijan loppuvuosi and Dzen community post excerpt, cited as S294 and S298 — Rights retained by the rights holders, with short attributed adaptations (adapted)
@@ -490,3 +492,4 @@
 - Python, Pillow, CIPA and JEITA, Apple, Google, pyproj, Shapely and OpenStreetMap Foundation, S336–S347 — Technical guidance paraphrased with source attribution (adapted)
 - IPTC (S348) — Metadata field definitions paraphrased with source attribution (adapted)
 - Adobe (S349) — Embedded thumbnail specification paraphrased with source attribution (adapted)
+- Nokia (S350) — HEIF storage and presentation features paraphrased with source attribution (adapted)
