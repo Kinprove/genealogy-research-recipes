@@ -9043,6 +9043,42 @@
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "From a verified profile in that tree, open the Networks area",
+  "checkpoint": "The Network name, description, chosen tree and any starting profile association go to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "Search the linked tree by the verified census name",
+  "checkpoint": "A name typed into the linked tree’s person finder goes to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "For an identified existing profile, save the person to the Network",
+  "checkpoint": "Saving an existing person sends their profile-to-Network association to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "publish",
+  "action": "For an identified neighbor with no matching profile, choose",
+  "checkpoint": "Creating a new participant stores their details in both the Network and its linked tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "If the census is already saved to another verified profile in the intended tree",
+  "checkpoint": "Saving the census to a profile attaches the record and may add facts to that profile in Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "Under the Network’s **Sources** tab, choose",
+  "checkpoint": "Adding a saved citation to the Network sends the participant and source association to Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "third-party-tool",
   "action": "keep both profiles and choose **Not a duplicate** for that pair",
   "checkpoint": "Dismissing a duplicate flag sends the decision about the two flagged profiles to Ancestry."
