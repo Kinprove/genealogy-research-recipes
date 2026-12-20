@@ -19088,14 +19088,20 @@
  {
   "recipe": "family-photograph-attribution-and-dating.md",
   "kind": "export",
+  "action": "Save an edited image in its original format only in its verified folder",
+  "checkpoint": "An edited image or sidecar can still carry identifying location fields or preview pixels."
+ },
+ {
+  "recipe": "family-photograph-attribution-and-dating.md",
+  "kind": "export",
   "action": "Save the edited JPEG in its verified folder",
-  "checkpoint": "An edited JPEG or sidecar can still carry identifying location fields or preview pixels."
+  "checkpoint": "An edited image or sidecar can still carry identifying location fields or preview pixels."
  },
  {
   "recipe": "family-photograph-attribution-and-dating.md",
   "kind": "export",
   "action": "Save any edited sidecar in its verified folder",
-  "checkpoint": "An edited JPEG or sidecar can still carry identifying location fields or preview pixels."
+  "checkpoint": "An edited image or sidecar can still carry identifying location fields or preview pixels."
  },
  {
   "recipe": "family-photograph-attribution-and-dating.md",
