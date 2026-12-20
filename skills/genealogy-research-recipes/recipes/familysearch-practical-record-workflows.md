@@ -1348,7 +1348,7 @@ For a Memory you deleted, FamilySearch documents a 120-day window in **Memories 
 
 **Privacy gate:** <!-- privacy-gate: publish --> Before restoring a deleted Memory, clear the item and its associations for the FamilySearch audience that may regain access. Keep the item pending if you cannot establish that audience before restoring.
 
-After clearing the audience, open the deleted Memory you identified and choose **Actions > Move to My Memories**. Verify that it opens in the Gallery and check the saved visibility and each affected person’s **Memories** tab separately. FamilySearch documents removal from attached profiles on deletion. Check which links are present after restoration before deciding whether to reattach. [S367 @2026-12-19] [S368 @2026-12-19]
+After clearing the audience, open the deleted Memory you identified and choose **Actions > Move to My Memories**. Verify that it opens in the Gallery and check the saved visibility. For a shared Memory, repeat the authorized viewer check from each intended Family Group’s side. Record each group’s access separately and mark it unverified if you cannot confirm it. Check each affected person’s **Memories** tab separately from the viewer-access check. FamilySearch documents removal from attached profiles on deletion. Check which links are present after restoration before deciding whether to reattach. [S367 @2026-12-19] [S368 @2026-12-19] [S190 @2026-12-19] [S366 @2026-12-19]
 
 **Privacy gate:** <!-- privacy-gate: upload --> A restored photo or story may show or name living
 people. Answer the privacy gate in `SKILL.md` before re-uploading a separate copy.
@@ -1363,7 +1363,7 @@ dispatch; verify current available controls rather than assuming a restore tool,
 loss or lossless result.
 
 **Artifact:** A recovery record with the item/copy references, actual file/text inspected,
-associations checked and unrecovered content.
+profile associations, viewer access by intended group and unrecovered content.
 
 ### 19. Record a supported relationship without inventing a parent
 
