@@ -168,6 +168,14 @@ File 1175 includes requests for treatment at the zemstvo’s expense [S50 @2026-
 - Ask whether other relatives were patients too. Norwich staff identified three additional relatives whose files Mangin subsequently obtained [S2]. Apply the checkpoint above to each separate request.
 - Check dated visits and correspondence against the family account. The family said a husband had abandoned his wife; her Norwich file recorded his visits and letters to the superintendent after her 1908 admission [S2]. Those entries document contact. His motives remain unknown.
 
+**Keep an application’s family details and age separate from any admission.** Brejl’s
+Horsens Hospital application abstract, entry 1524 item 1, names the late spouse and lists three
+children. Record the names with the wording that links them to the applicant and check
+the original before assigning parentage. Keep the stated age of 76 on 19 November 1869
+beside the separate birth date of 22 October 1801, which would give age 68 if it refers to
+the applicant. Check the original application, a birth or baptism entry and the admission
+record for their respective claims [S61].
+
 If an out-of-state address on a World War II draft card appears to conflict with a hospital
 stay, identify the address field and copy the registration date written on the card [S52] [S53].
 Compare that date with any dated parole, escape and return entries in the hospital papers
@@ -281,6 +289,33 @@ notification was required or that a notice survives for the person. [S7]
 Where clues suggest municipal funding, check whether the municipality's archival
 descriptions include registers of decisions or resolutions for the period. From a
 relevant entry, copy the decision date and any court or authorization reference. Hoitink traced a death in Deventer to a Leeuwarden resolution abstract dated 6 November 1841. It describes a court order, the city’s decision to pay and its request for permission to place the patient in Deventer [S8]. Use those references to seek the resolution and order.
+
+**Follow the resolution cited by an incapacity inventory.** Brejl’s Fredericia entry 1735
+lists the inventory of Hans Hansen Igens on 6 July 1810, folios 29B, 68, 72 and 117B. It
+cites the county authority’s resolution of 15 September 1809 and reports placement at
+Ribe Dårekiste. Keep the dates attached to their own documents. Check the resolution for
+what it authorized and the institutional records for placement and its date [S62].
+
+**Use a sickroom order to find the intake.** Brejl’s Dragheim entry 428 reports that
+Peder Pedersen Flade arrived ill in Viborg and that the town bailiff’s office ordered
+Madame Dragheim to admit him to the sickroom. The abstract prints the order date as
+`5.3.17849`. Retain that reading and use the issuer and parties to locate the signed
+order. Establish any admission and its date from the intake record [S63].
+
+**Distinguish a reported wait from a retrospective placement date.** The 5 October 1804
+ecclesiastical probate abstract for Frederikke Anne Sofie Skive reports that Niels Skive
+Sidelmann was waiting for Sankt Hans Hospital. Use the probate date to start looking
+for an admission around that date and later [S64]. In the separately filed probate
+abstract for Peder Edelberg, the stated placement on 3 September 1773 points to the
+institutional search. His reported death on 20 September 1792 dates a later event [S65].
+Check the original probate wording and the placement or admission entry for each case.
+
+**Try a name reported within the institution.** In Brejl’s edition of the Hjortlund and Kalvslund clergy
+return, Dorthe is the fourth child listed under Bertel Struck. Use the number as an entry
+locator and leave birth order open. The return reports that Ribe Hospital called her
+Dorthe Hjortlunds. Search the historical hospital records under both forms. Compare
+dates and other identifying details with the clergy household account before joining a
+hospital entry to the family [S66].
 
 ## 4. Estimate admission from an in-institution death certificate
 

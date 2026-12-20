@@ -267,6 +267,20 @@
 - **S244:** Rigsarkivet, [Danmarks kirkebøger](https://www.rigsarkivet.dk/wp-content/uploads/2022/06/Vejledende-Arkivregistraturer-V-Danmarks-kirkeboeger.pdf#page=184), printed p. 177, Roman Catholic congregation in Fredericia. Read the Viede row on 2026-12-19. The marriage coverage shown in that row is 1696–1891.
 - **S245:** National Museum of Denmark, [Danmarks Kirker, Skt. Knuds Kirke in Fredericia](https://danmarkskirker.natmus.dk/uploads/tx_tcchurchsearch/Vejle_0433-0498_01.pdf#page=55), archival references for Fredericia Catholic congregation. Checked the C599F.1 reference on 2026-12-19. This reference gives the outer years of the mixed main parish book.
 
+- **S246:** [Manuel Abranches de Soveral, Mello e Souza](https://www.soveral.info/mas/MelloeSouza.htm). Read 2026-12-19. In § único, no. 2.5.5(IX), the author attributes the month and place of the baptism to the vicar general’s ruling of 19 September 1753. The ruling and parish entry remain archival leads.
+
+- **S247:** [Ana Sandra Meneses, Arquivo do Arcebispo Primaz de Braga](https://revistas.uminho.pt/index.php/forum/article/download/1997/2164/2471#page=37). Read 2026-12-19. Printed p. 155 (PDF p. 37), Quadro 2, places Dispensas de Casamento in Apostólico and Justificações de Estado Livre in Câmara Eclesiástica. It gives the archival classification, with individual file coverage unverified.
+
+- **S248:** [Manuel Abranches de Soveral, Paiva Brandão, de Braga](https://soveral.info/mas/PaivaBrandao.pdf). Read 2026-12-19. P. 21 n. 173 gives process 2052 for the Sande dispensation. P. 24 n. 202 gives no. 7521 for the separate Braga status proof for the 21 November 1870 Briteiros marriage. Both numbers are published leads pending catalogue confirmation. Pp. 25–26 compare the Gondomar spouses’ great-grandparents and propose a sibling link. The cited files and the proposed sibling link were outside the check.
+
+- **S249:** [Manuel Abranches de Soveral, Famílias de Ribeira de Pena, Arco de Baúlhe marriage](https://www.soveral.info/mas/RibeiradePena.pdf#page=23). Read 2026-12-19. P. 23 quotes the 1620 entry’s fourth-degree wording. Soveral proposes a line of four generations on the groom’s side and four from the bride’s father, or five from the bride. This is the author’s reconstruction, with the original instrument unverified.
+
+- **S250:** [Manuel Abranches de Soveral, Famílias de Ribeira de Pena, Santa Marinha de Ribeira de Pena marriage](https://www.soveral.info/mas/RibeiradePena.pdf#page=48). Read 2026-12-19. P. 48, no. 3 and n. 276, reports a third-degree dispensation and separately calls the proposed relationship within the second degree, identifying two and four generations on the reconstructed lines. The original instrument was outside the check.
+
+- **S251:** [Manuel Abranches de Soveral, Um caso setecentista de fraude e falsificação genealógica](https://www.soveral.info/mas/casosetecentista.pdf#page=61). Read 2026-12-19. Printed p. 60, n. 233, places the petition at the front of the Rio de Moinhos Misto by the Viseu chantre’s order dated 20 January 1739. The note gives the two birthplace leads and a stated residence. The original attachment and referenced certificates were outside the check.
+
+- **S252:** [tombo.pt, Rio de Moinhos (Sátão), Registos mistos](https://tombo.pt/f/sat06). Read 2026-12-19. The Misto row lists PT/ADVIS/PRQ/PSAT06/004/0001 and 2 January 1686–17 June 1736. The row supplies the book locator. The opening leaves still require inspection.
+
 ## Credits
 
 - CompGen News-Redaktion, Diözesanarchiv Rottenburg, Matricula Online and Bistum Passau, cited as S232–S234 and S236–S239 — Holdings guidance paraphrased with attribution and rights retained by the respective rights holders where applicable (adapted)
@@ -319,3 +333,4 @@
 - Lisa A. Alzo's Family Tree Magazine guide and the Poznań Archdiocesan Archive's genealogy guide and transfer order, cited as S61–S63 — Advice and archival procedures paraphrased with attribution (adapted)
 - Andrew Koch's Family Tree Magazine article, the Council of Trent decree, the Opera del Duomo holdings guide, *Sacrosanctum Concilium*, the Diocese of St. Augustine guide and the West Yorkshire Archive Service glossary, cited as S64–S69 — Source facts and guidance paraphrased with attribution, with rights retained by the respective rights holders where applicable (adapted)
 - Kinprove original procedural synthesis drawing on talks S1–S13, forum threads S14–S15 and the paraphrased research accounts S16 and S24, with Swiss and Latgale routing cited to the official pages S17–S23 and dispensation-degree counting cited to the reference and archive pages S25–S28, and the Latgale revision and Białystok diocesan-copy leads cited to the reference, journal, catalogue, archive and episcopal pages S29–S35; earlier checks against provider, archive and diocesan pages and the Code of Canon Law do not verify S16's archival or eligibility claims — FSL-1.1-MIT (kinprove-original)
+- Manuel Abranches de Soveral, Ana Sandra Meneses and tombo.pt (S246–S252) — Historical witnesses and archival locators paraphrased with attribution, rights where applicable retained by their holders (adapted)
