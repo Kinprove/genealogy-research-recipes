@@ -357,6 +357,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/ancestry-pro-tools-tree-worklists.md` — Build place or tag worklists, audit Tree Checker flags, and review the scope of Ancestry Pro Tools maps and charts.
 - `recipes/ancestry-tree-navigation-and-scope.md` — Choose a pedigree, family or list view and inspect relationship visibility before interpreting missing people in an Ancestry tree.
 - `recipes/ancestry-duplicate-profile-reconciliation.md` — Confirm that two Ancestry profiles represent the same person, then reconcile their relationships and cited alternate facts through the web merge.
+- `recipes/ancestry-tree-invitation-and-access-audit.md` — Send a tree invitation through a verified route, recover a failed invitation, and recheck saved tree access.
 
 ### FamilySearch
 

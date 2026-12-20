@@ -18820,5 +18820,47 @@
   "kind": "third-party-tool",
   "action": "Search a Guimarães baptism by a relative",
   "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "use **Invite link** → **Copy link**",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "send its link only through a private channel you have verified belongs to that person",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "choose **Reinvite** from the row’s **Tools**",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "publish",
+  "action": "choose **Remove from list** for that row",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "send a new invitation using the verified Ancestry display name or email address",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "use the [cleared link route above](#send-an-invitation-link-to-one-recipient) for the same verified person",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "publish",
+  "action": "Choose **Save Changes**, reopen **Invitations**",
+  "checkpoint": "Changing someone’s role or ability to see living people changes what that person can view or edit in the tree."
  }
 ]
