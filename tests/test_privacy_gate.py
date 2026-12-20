@@ -321,6 +321,28 @@ class PrivacyGateSectionTests(unittest.TestCase):
 
 
 class InventoryTests(unittest.TestCase):
+    def test_trove_keyword_fallback_checks_the_combined_query(self):
+        recipe = "australia-nz-record-routing.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        newspapers = section(text, "## 8. Search Trove and Papers Past inside their digitised runs")
+        checkpoint = "A Trove search sends the exact query to the National Library of Australia’s Trove service."
+        gate = newspapers[newspapers.index(checkpoint):].split("\n\n", 1)[0]
+        self.assertIn("public terms that, taken together, do not identify anyone living or possibly living", gate)
+        self.assertIn("recipient and exact query under the [privacy gate]", gate)
+        self.assertIn("before entering or repeating it", gate)
+        self.assertIn("name, wildcard and gazette queries too", gate)
+        self.assertIn("If you cannot clear it, browse digitised issues by public title and date", gate)
+        for action in (
+            "Use Trove (Australia)",
+            "Run a separate Trove keyword search using the terms checked above",
+        ):
+            with self.subTest(action=action):
+                self.assertIn({
+                    "recipe": recipe, "kind": "third-party-tool",
+                    "action": action, "checkpoint": checkpoint,
+                }, INVENTORY)
+                check_entry(newspapers, "third-party-tool", action, checkpoint)
+
     def test_newspaper_text_queries_follow_their_provider_checkpoints(self):
         recipe = "newspaper-finder-title-coverage.md"
         text = (RECIPES / recipe).read_text(encoding="utf-8")

@@ -9038,6 +9038,18 @@
  {
   "recipe": "australia-nz-record-routing.md",
   "kind": "third-party-tool",
+  "action": "Use Trove (Australia)",
+  "checkpoint": "A Trove search sends the exact query to the National Library of Australia’s Trove service."
+ },
+ {
+  "recipe": "australia-nz-record-routing.md",
+  "kind": "third-party-tool",
+  "action": "Run a separate Trove keyword search using the terms checked above",
+  "checkpoint": "A Trove search sends the exact query to the National Library of Australia’s Trove service."
+ },
+ {
+  "recipe": "australia-nz-record-routing.md",
+  "kind": "third-party-tool",
   "action": "Search MyHeritage’s New Zealand Newspapers from OldNews.com",
   "checkpoint": "before sending the notice subject’s name and any newspaper title, publication place or issue date to MyHeritage"
  },
