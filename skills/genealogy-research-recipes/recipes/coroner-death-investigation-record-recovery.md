@@ -38,6 +38,8 @@ Request the specific report from the custodian after checking the case status, i
 
 For British Columbia, use the Coroners Service report request form. State the interest in the findings and recommendations, or identify the applicable public-interest release basis. If an investigation is still open, record the report as pending and recheck its status before setting an expectation for delivery. [S1 @2026-11-22] [S3 @2026-11-22]
 
+In historical death inquiries, record the physical findings, symptoms reported by witnesses and each statement about cause separately. The Skanderup abstract for Jens Sørensen of Hvolbæk at the 21 February 1662 sitting reports no visible sign that explained the death and attributes a causal explanation to other witnesses [S13]. In the 6 March 1684 Manne inquiry, the Jerslev abstract describes upper-body discoloration, a witness account of prior illness and the inspectors’ conclusion that they could see no cause of death [S14]. Carry the court and sitting into the [Danish court-book search](danish-court-book-recovery.md) to check the original.
+
 ## Return the finding and its limits
 
 Give the jurisdiction, name and date of death, case number, report component and status, and which version of the cause or manner was read. Use [U.S. vital registration coverage](us-vital-registration-coverage.md) or [Canadian provincial routing](canadian-provincial-record-routing.md) to find the separate death registration.

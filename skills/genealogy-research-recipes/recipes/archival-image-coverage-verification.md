@@ -103,6 +103,12 @@ Check sequence independently from totals. Compare foliation, headings and entrie
 
 **Follow both coordinates for displaced leaves.** Record the reported physical insertion point and the location where the edition places the cases. Nørgaard-Pedersen's Viborg B edition says that two leaves placed in the published sequence between (209) and (210) are bound between (59) and (60). A separate case has its own continuation at (60) [S137]. Use the reported binding position to look for images and the published position to identify the cases. Match the leaves by their contents and leave their physical position unconfirmed until you inspect the image sequence or binding.
 
+When two physical leaves reportedly share a number, preserve the full published suffix and inspect both leaves before binding it to an image. Brejl’s Ning abstracts send the Hørret case to 405B and 407 and the Malling case to 405BB and 442B. The Mariager abstract uses 456bB and reports two sheets marked 456. Use the parties, dates and corroborating folios to match each leaf. Keep an editor’s suffix separate from the manuscript number. [S141] [S142]
+
+Check whether later foliation has made an insertion look like part of the host’s sequence. In the Hatting extract for C 35B-2, Brejl identifies leaves pencilled 305 and 306 as Bjerre material and says the Hatting case continues from 304B to 307. Check both faces of the inserts and both host passages. Log any confirmed omission from the host separately from the presence of the inserted leaves. [S143]
+
+When an edition flags a repeated image run, align matching entries before counting their coverage. Brejl reports that the Copenhagen 1767 run from opslag 148 to the next film’s opslag 39 repeats opslag 60–147 and is mostly illegible. Confirm the overlap with anchors such as pairs 60/148 and 70/158. The 1736 concept abstract no. 1759 instead reports a partial repeat at opslag 355–359. Keep both locators and count only the verified overlap once. Read and cite any material unique to either run. [S147] [S145]
+
 When photographing an entry in a bound deed or miscellaneous record book, turn to the next
 page before returning the volume, even if the opening page looks complete [S117]. If the
 entry continues, photograph each continuation page through the end of the entry [S118].
@@ -151,6 +157,10 @@ An inventory line, file title or online catalogue heading can describe only the 
 
 A scanned or user-transcribed inventory can itself be incomplete. Read its heading notes for sheets skipped during scanning, and note any superseded inventories it lists. Treat a gap in file numbers in such a copy as an uninspected stretch of the inventory, not as an absent file. Confirm against the archive's full current inventory before reporting a file or parish-year missing. The [scanned-inventory transcriptions](https://rodgersforum.borda.ru/?1-3-0-00000104-000-0-0-1731557574=) and [their earlier part](https://rodgersforum.borda.ru/?1-3-0-00000101-000-0-0-1701788730=) motivate this. They do not show what the skipped sheets listed or whether the missing numbers exist.
 
+When loose papers have a separate list within an image run, use it to identify candidates before assigning them to a case. In the Copenhagen second-class 1812 abstracts, Brejl places a list at D37 within the *Dokumenter* block D25–D38 and questions the connection to the surrounding estates. Compare each relevant description with the paper itself and look for a case mark, matching text or verified reference before assigning it. [S144]
+
+When a paper is filed under another probate, give its physical host and the case it concerns separate locators. The Copenhagen *Konceptskifter* edition places part of abstract 2009 within abstract 1976 at opslag 471–472. Abstracts 2891 and 2892 both assign the leaf at host opslag 10–11 to no. 2891. Verify the paper’s text and any return pointer in both locations before attaching it to an estate. [S145] [S146]
+
 **Keep the edition's omission marker in the coverage log.** Where an abstract gives a number followed by *Udgår*, record that number and wording under the edition. For example, Nyborg no. 624 sits between entries citing fols. 163 and 170 [S138]. Tørrild no. 322 has neighbours citing pp. 713 and 812 for no. 321 and p. 719 for no. 323 [S139]. Use those references to find the relevant stretch of the register. Leave the reason for the omission and the original's coverage open until you can inspect the register or an authoritative finding aid.
 
 ## Report coverage as pages × targets
@@ -165,6 +175,8 @@ Check the RGADA fond 350 images in your viewer session for watermarks over the t
 as reported in September 2025 [S104†, S105]. If a watermark prevents a reading, log
 the frame and mark the affected lines or fields as unreadable in that rendition [S106].
 Limit any no-hit to the portions you could read.
+
+Keep a dated heading with the exact scope of any note. Framlev’s 26 August 1668 note says there was no further business. On 26 May 1675 the abstract reports both that eight men could not be found and that there was nothing to transact [S148]. Jerslev reports that no one appeared to transact business on 26 February 1663 [S149]. In Voer, 4 and 11 November 1670 are bare headings in the edition [S150]. In Rye, the opening of the 1665 run says it continues from a lost leaf [S151]. Keep a heading without text unresolved and check the original sequence before attributing the gap to a lost leaf or an absent sitting.
 
 When a deed abstract flags damaged text or missing pages, carry the note into the coverage log
 as a lead [S99]. Use the book-and-page references of the affected or neighbouring entries to
@@ -284,6 +296,10 @@ For manual review, provide the exact full source page, citation and neutral ques
 A catalogue entry, a working scan and a searchable name index establish different things. Verify the actual file and case/part correspondence; a repository page or predicted filename alone does not prove scan availability. A failed retrieval leaves availability unknown. In Russian archive catalogues, an оцифровано (digitised) or ЭФП (электронный фонд пользования, the electronic use copy) flag shows that a use copy exists, not how it can be viewed: in the reading room only, by paid remote viewing (see the RGADA example in [muscovite-census-settler-origin-recovery.md](muscovite-census-settler-origin-recovery.md)) or free. [S33] Check that file's access terms before telling the user it is online; until then, keep the cipher and continue with open catalogues and other copies.
 
 For a partly digitised series, enumerate the catalogue units across the required dates and open the scans for each one. Log isolated units without accessible scans and longer gaps between units that open [S81]. When the archive announces an addition or completion, reopen the exact unit and check the previously missing pages before changing their coverage status [S82].
+
+For a classed Copenhagen probate with an apparent scan gap, preserve the class, year, case number, affected protocol and page span. For an ordinary estate opened in 1797, first use the name index *Register til alle forseglingsprotokoller 1771–1797* to find the sealing protocol. From 1798 through 1850, use the year-specific entry in *Generalregister til forseglingsprotokol*. In the sealing entry, follow any references to the registration and handling protocols and identify the document series independently. Keep each pointer under its own series and check the case at the destination. [S154 @2026-12-20]
+
+Brejl reports an online gap at pp. 98–99 for second-class 1777 no. 332 and gives R711, B730 and D327 [S144]. In fourth-class no. 65 of the 1808–1809 run, he identifies sealing pp. 132–133 and gives D412 as a documents lead [S152]. For third-class probate no. 379, dated 5 November 1794, Brejl gives registration reference R11 alongside B49 and D202 and reports a gap at registration p. 11 [S153]. Cite recovered facts to the series that supplies them and leave the affected opening unchecked until it can be inspected.
 
 Check what a digitisation percentage counts. Use the share of cases digitised within a
 fond or inventory to describe that group [S127, S128], and keep case counts and sheet counts
