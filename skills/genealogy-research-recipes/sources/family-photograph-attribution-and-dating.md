@@ -382,7 +382,12 @@
 
 - **S352:** Adobe, [Thumbnail](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp-data-types/thumbnails/). Read 2026-12-20. The `xmpGImg:image` row specifies full image data encoded in Base64, and the `xmpGImg:format` row identifies JPEG encoding.
 
-- **S353:** digiKam, [Metadata Settings](https://docs.digikam.org/en/setup_application/metadata_settings.html). Read 2026-12-20. Behavior Settings describes XMP face tags and their rectangles. Sidecars Settings distinguishes writes to the image and sidecar and explains sidecar-only reads.
+- **S353:** digiKam, [Metadata Settings](https://docs.digikam.org/en/setup_application/metadata_settings.html). Read 2026-12-20. Behavior Settings describes XMP face tags and their rectangles. Sidecars Settings distinguishes writes to the image and sidecar and explains sidecar-only reads. It documents both the full filename plus .xmp and the alternate stem plus .xmp conventions.
+
+- **S354:** Adobe, [Non-destructive editing techniques](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/create-layer-compositions/non-destructive-editing-techniques.html). Non-destructive editing guidance read 2026-12-20. The Camera Raw, Non-destructive cropping and Masking sections explain how edits can preserve the original JPEG or hidden pixels.
+- **S355:** libjpeg-turbo, [Usage guide](https://github.com/libjpeg-turbo/libjpeg-turbo/blob/main/doc/usage.txt). JPEG decompression and djpeg output options read 2026-12-20. The guide documents decoding the stored JPEG into a portable pixmap. A local synthetic test confirmed that the decoder retained the full stored frame despite an embedded XMP crop and returned only the cropped frame after a flattened export.
+
+- **S356:** Adobe, [Camera Raw XMP namespace](https://developer.adobe.com/xmp/docs/xmp-namespaces/crs/). Camera Raw XMP crop fields read 2026-12-20. The crop fields define the coordinates of a crop rectangle in metadata.
 
 ## Credits
 
@@ -500,3 +505,4 @@
 - Nokia (S350) — HEIF storage and presentation features paraphrased with source attribution (adapted)
 - Adobe (S351–S352) — XMP thumbnail schema paraphrased with source attribution (adapted)
 - digiKam (S353) — Face-tag and sidecar documentation paraphrased with source attribution (adapted)
+- Adobe and libjpeg-turbo (S354–S356) — Editing metadata and decoder guidance paraphrased with source attribution (adapted)
