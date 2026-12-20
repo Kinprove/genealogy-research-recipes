@@ -298,7 +298,7 @@ For a Michigan death, search Ancestry’s *Michigan, U.S., Death Records* (colle
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A Michiganology death query sends the names, dates or places entered to Michiganology. If the query identifies anyone who may be living, clear the [privacy gate](../SKILL.md#privacy-gate) before submitting it. Use the collection description and non-identifying filters while the gate is pending.
 
-For the state certificate series, check the Archives of Michigan’s free Michiganology collection *Death Certificates, 1897–1952* for the event year [S220 @2026-12-19] [S223 @2026-12-19]. Follow old Seeking Michigan references to Michiganology [S222 @2026-12-19].
+For the state certificate series, check the Archives of Michigan’s free Michiganology collection *Death Certificates, 1897–1952* for the event year [S220 @2026-12-19] [S223 @2026-12-19]. The archive listed the series, but its linked search page could not be read during that check. If you cannot open the search, record it as unsearched without drawing a conclusion about the certificate [S220 @2026-12-19]. Follow old Seeking Michigan references to Michiganology [S222 @2026-12-19].
 
 Log Michiganology as a separate search route in the certificate coverage row. The Library of Michigan’s 2020 guide distinguished certificates through 1946 from indexing through 1952 [S221 @2026-12-19]. Use 1897–1952 as the current catalogue span [S220 @2026-12-19], and record whether the specific hit offers a viewable certificate.
 
