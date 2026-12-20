@@ -44,7 +44,7 @@ The museum’s collection description covers embarkations chiefly from European 
 
 For a Santos landing, use the São Paulo state archive’s *Listas de Desembarque do Porto de Santos*. The archive describes holdings from 1888 through 1978 [S13 @2026-12-19] and lists the digitized run as 1888–1973 [S15 @2026-12-19]. Search by ship and approximate arrival date. Read the passenger entry on the matching list [S14 @2026-12-19]. If the ship or date is missing, use the Hospedaria register for a voyage lead.
 
-For admission to the Hospedaria, use the *Livros de Matrícula*. The state archive describes books for 1882–1973 and a name database through 1958, including earlier registers from the Bom Retiro lodging house [S13 @2026-12-19]. For a date beyond the name database, identify the applicable volume before recording a miss.
+For admission to the Hospedaria, use the *Livros de Matrícula*. The state archive describes books for 1882–1973 and a name database through 1958, including earlier registers from the Bom Retiro lodging house [S13 @2026-12-19]. For a date beyond the name database, browse the entries in the applicable volume before recording a miss. Log the volume and the dates or pages inspected. If relevant entries are inaccessible, log them as unsearched and state why. The museum reports that some volumes were too deteriorated to scan [S16 @2026-12-19].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The Museu da Imigração receives the traveller’s surname and any additional name or voyage filters used to find a lodging entry. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting information about anyone who may be living.
 

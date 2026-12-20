@@ -800,9 +800,12 @@ their attributed claim and exclude facial resemblance from the identity evidence
 
 When keeping a complete *Inquirição de Genere* in a local project with sync disabled,
 attach the image set once to the source entry, as a single PDF if supported [B180]. Point
-each event's citation to the page or folio that supports it in that shared copy. When you
-use an owner's scan of a privately held document, keep it with the local source entry and
-identify the original separately from the scan and its maker [B180].
+each event’s citation to the supporting page or folio in that shared copy. If the same
+folio is split across scans, give its number and side plus the supporting image number,
+filename or PDF page in each event citation. List both scan locators if the evidence
+spans the split. When you use an owner’s scan of a privately held document, keep it
+with the local source entry and identify the original separately from the scan and its
+maker [B180].
 
 When an image appears in person media but not in a source preview, inspect the
 person-media link and the source attachment separately. Record the expected
