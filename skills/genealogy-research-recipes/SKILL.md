@@ -1100,7 +1100,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/buenos-aires-passenger-arrival-recovery.md` — Trace a historical Buenos Aires sea arrival from the CEMLA index to Argentina’s passenger entry books or later migration records.
 - `recipes/haitian-historical-record-recovery.md` — Route searches for deceased people in Haiti to a locality’s civil registers or to the distinct Saint-Domingue compensation volumes.
 - `recipes/jamaican-parish-civil-record-recovery.md` — Route a Jamaican birth, marriage or death to the civil register, Anglican transcripts or separate Dissenter marriage books.
-- `recipes/sao-paulo-immigration-and-foreigner-registration.md` — Distinguish São Paulo consular immigration cards, visa applications and foreigner registration files when reconstructing arrival, onward travel or residence.
+- `recipes/sao-paulo-immigration-and-foreigner-registration.md` — Trace São Paulo arrivals and residence using Santos passenger lists, Hospedaria registers, consular immigration cards, visa applications and foreigner registration files.
 - `recipes/bolivian-republican-land-and-population-records.md` — Find Bolivian community land disputes and tax rolls by period jurisdiction, including Atacama records split across Bolivia and Chile.
 - `recipes/brazilian-enslavement-and-manumission-records.md` — Find a named person in Brazilian estate inventories, sale deeds and manumission papers, and link their entries across emancipation.
 - `recipes/entre-rios-danube-swabian-resettlement.md` — Follow a postwar Entre Rios resettlement lead through Swiss aid project files and test the family’s arrival against Santos passenger lists.
