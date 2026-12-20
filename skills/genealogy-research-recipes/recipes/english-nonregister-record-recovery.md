@@ -236,6 +236,8 @@ For a birth or baptism, search MyHeritage’s *England & Wales, Nonconformist Bi
 
 For a death or burial, search MyHeritage’s *England & Wales, Nonconformist Deaths and Burials, 1665–1837* (collection 20980). Record the deceased’s name and residence, then capture each event’s date and place separately where given, along with any age at death or names of parents or spouse. A miss in either collection leaves the chapel’s own records and any separate Catholic registers to search [S115 @2026-11-22], [S117 @2026-11-22], [S113 @2026-11-22].
 
+**Check the parish burial register if the chapel appears to have had no burial ground.** For a Baptist or Congregational chapel, look in the Church of England burial register of the parish that served the place at the time [S185]. Check dated evidence for separate local burial grounds as well, and record the person’s denomination only when evidence identifies it [S186].
+
 Check the death or burial hit for a birth date and a stated denomination [S116 @2026-12-11], [S117 @2026-12-11]. Use the birth date to look for a birth or baptism entry. Keep any birth-year estimate from the age at death separate from a stated birth date.
 
 **Compare both hits when one child’s name is shorter.** Compare both parents’ names and the birth date and place. In your account, follow each hit to its image and compare the record references before counting separate births or independent evidence. MyHeritage’s January 2026 example gives Mary Wollstonecraft Godwin and Mary Wollstonecraft for the same birth and parents [S115], a birth TheGenealogist locates in Dr Williams’s Library registry [S118].
@@ -300,6 +302,18 @@ Use §1 to identify any manor that covered the locality, then search its survivi
 **For a baptism at St Mary the Virgin in Dover, search FamilySearch collection 2384987**, *England, Kent, Canterbury Parish Registers, 1538–1986* [S149 @2026-12-12], [S150 @2026-12-12]. The image list includes churches outside Canterbury city [S151 @2026-12-12]. If the index search comes up empty, open the collection’s image browser and choose **Dover, St. Mary-the-Virgin Church** [S150 @2026-12-12], [S151 @2026-12-12]. Use the baptism register’s own dates to establish coverage before logging a miss.
 
 If the images cannot be opened, use the Kent History and Library Centre’s parish register guide. It lists the Dover St Mary parish registers at Canterbury Cathedral Archives and photographic copies at the Kent History and Library Centre [S152 @2026-12-12].
+
+**Find the parish in FreeREG’s Records menu.** Choose the historical county and open the place’s coverage page. FreeREG uses its 1831 county boundaries. Dewsbury is listed under **Yorkshire, West Riding** [S187 @2026-12-20], [S189 @2026-12-20].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A FreeREG person query sends the entered name, locality and event filters to FreeREG. Apply the privacy gate in `SKILL.md` before submitting identifying terms.
+
+**Narrow the FreeREG surname search.** In **Search**, select just that county to enable the place list. Choose the place, enter the surname and use the known event type and year range [S188 @2026-12-20].
+
+**Check coverage at each FreeREG level.** Compare the same event and decade in the place, church and individual register tables. A blank or zero leaves the underlying register’s coverage open. At Dewsbury the place and All Saints church tables both show 2,895 baptisms for 1780–1789. At All Saints the baptism cell for that decade is blank under **Parish Register**, while **Other Transcript** lists 2,895 [S189 @2026-12-20], [S195 @2026-12-20], [S190 @2026-12-20], [S191 @2026-12-20]. Check **Gaps and Embargoes** and the source notes for the register you used. If the blank or the transcript’s source remains unexplained, check the archive’s underlying register for the event and year [S191 @2026-12-20], [S192 @2026-12-20].
+
+**Read the wording of neighbouring entries in an early Anglican register.** If the parish kept baptisms, marriages and burials in one chronological sequence, browse adjacent entries and classify each event before transcribing its date or recording a gap [S193]. Chadwick’s printed Dewsbury extract shows all three types on a single page [S194].
+
+**Check the margin for a death date.** In an Anglican entry using the burial form introduced in 1813, take the burial date from the entry and check its margin for a separately recorded death date. Keep the two dates in separate fields and leave the death date open if the entry gives none [S193].
 
 1. **Check the register’s contents year by year.** Read clerks’ notes and compare entry counts. Tarporley’s clerk explained a break in 1643–1648 [S78]. A reader of the Leeds registers reported missing chapelry baptisms and Interregnum entries copied later from the civil clerk’s notes despite continuity in the dates [S79]. Identify the years, chapelries and event types the surviving entries actually cover.
 2. **1640–1660: expect gaps in the register and in the bishop's transcripts.** In the diocese of Gloucester no transcripts at all were kept between 1640 and 1660 [S80]. Check the diocese's own list of surviving transcripts before relying on one to fill these years. From 1653 an elected parish "register", who need not be the minister, kept the record [S68], and births were entered instead of baptisms [S81]. Treat patchy or missing entries for these years as a coverage gap [S81], [S70].
