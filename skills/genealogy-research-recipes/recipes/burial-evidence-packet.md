@@ -2757,10 +2757,11 @@ collection `20169`, manually in their own account if available. Its catalogue de
 burials and cremations from 1874. Have the researcher keep those events separate. Use the
 council route above independently to check the cemetery and date coverage. [S303 @2026-12-20]
 
-If no published register covers the relevant cemetery and period, ask the council's bereavement
-service to search its registers for the grave number and section, giving the name, the date of
-death and the cemetery, as Leeds asks [P105 @2026-11-14],
-[P123 @2026-11-14]. Many councils charge for a search: on 2026-11-14 Leeds charged £47, with no
+If no published register covers the relevant cemetery and period, confirm which cemetery,
+archive or council holds the relevant register. After clearing the inquiry, request a search from
+the confirmed register holder. Where the council still holds the register, ask its bereavement
+service for the grave number and section and send the cleared name, date of death and cemetery
+when required, as Leeds asks [P105 @2026-11-14], [P123 @2026-11-14]. Many councils charge for a search: on 2026-11-14 Leeds charged £47, with no
 charge when no location is found, and Wirral £64 [P123 @2026-11-14], [P124 @2026-11-14]. Leeds
 has no computerised records before June 1987, and many of its records are not indexed
 [P123 @2026-11-14], so a failed council search means not found, not no burial.

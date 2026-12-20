@@ -434,7 +434,7 @@
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "contact",
-  "action": "ask the council's bereavement service to search its registers",
+  "action": "request a search from\nthe confirmed register holder",
   "checkpoint": "A search request to a council, church, record office or Friends group names the deceased"
  },
  {
