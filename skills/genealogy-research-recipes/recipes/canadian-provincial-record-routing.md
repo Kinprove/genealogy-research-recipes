@@ -145,7 +145,7 @@ Search the named collection for the province, event and year. Log its range sepa
 
 - **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Almost all Canadian Expeditionary Force service files are available online through Collection Search [S6 @2026-12-20]. LAC reports that more than 600,000 digitised files were integrated into that search [S5 @2026-12-20].
 
-If you cannot find a CEF file, check spelling, regimental number and the force the person served in before concluding the file is lost.
+If you cannot find a CEF file, check spelling, regimental number and the force the person served in. Log an unsuccessful search as “not found in Collection Search” and leave the file’s survival unresolved. If the service evidence points to the Valcartier rejection files or the Non-Permanent Active Militia, use LAC’s **Non-digitized records** guidance. The same guidance covers Imperial Gratuities when the Ancestry images are unavailable to you [S6 @2026-12-20].
 
 - **Second World War: identify the serving force and confirm eligibility.** For Canadian forces, check the War Dead criteria, including service-related injury deaths in 1946 and 1947. Follow the British route named in the LAC guide for Canadian personnel who served in British forces. For another serving force, identify that force’s custodian first [S7 @2026-12-20].
 

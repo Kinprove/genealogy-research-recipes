@@ -30,7 +30,7 @@ If the death date is known but the name is incomplete, use **Date of death** in 
 
 View the book page in the browser and zoom there to read the entry. **Download High-Res Copy** links to the full-page JPEG. Use it for viewing if the browser can open the image in a tab. Record the book title, page number from the heading, page URL and wording from the image. Keep the site’s names table as a separate index transcription. For example, the URL ending in `/page/3561` opens page 133 of *Second World War* [S2 @2026-12-20].
 
-**Privacy gate:** <!-- privacy-gate: export --> A saved memorial image includes other entries on the page. Before saving, answer the [privacy gate’s Retention item](../SKILL.md#privacy-gate). Keep the image on the user’s own device outside shared or synced folders. Delete the copy when the research question is answered unless the user asks to keep it.
+**Privacy gate:** <!-- privacy-gate: export --> A saved memorial image includes other entries on the page. Complete the full [privacy gate](../SKILL.md#privacy-gate) for the page and its storage destination before saving. Keep the image on the user’s own device outside shared or synced folders. Delete the copy when the research question is answered unless the user asks to keep it.
 
 If you need to save the memorial page image, use **Download High-Res Copy** only after clearing the checkpoint above.
 
