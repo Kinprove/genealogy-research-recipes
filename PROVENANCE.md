@@ -5216,7 +5216,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `newspaper-finder-title-coverage#C-lac-newspaper-microform-to-aurora` | platform-ui | 2026-12-19 | 2027-06-17 | S57, S58 |
 | `newspaper-finder-title-coverage#C-aurora-newspaper-title-format-and-held-copy` | platform-ui | 2026-12-19 | 2027-06-17 | S57, S58, S59 |
 | `newspaper-finder-title-coverage#C-ontario-newspaper-print-container-versus-film-run` | custody | 2026-12-19 | 2027-06-17 | S60, S61 |
-| `newspaper-finder-title-coverage#C-nova-scotia-newspaper-reels-and-original-index` | custody | 2026-12-19 | 2027-06-17 | S62, S63, S64 |
+| `newspaper-finder-title-coverage#C-nova-scotia-newspaper-reels-and-original-index` | custody | 2026-12-19 | 2027-06-17 | S63, S64, S62 |
 | `newspaper-finder-title-coverage#C-canadiana-serials-issue-number-gap` | platform-ui | 2026-12-19 | 2027-06-17 | S65, S66 |
 | `newspaper-finder-title-coverage#C-banq-historical-newspaper-calendar` | platform-ui | 2026-12-19 | 2027-06-17 | S67, S68 |
 | `newspaper-finder-title-coverage#C-peel-title-filters-to-archive-issue` | platform-ui | 2026-12-19 | 2027-06-17 | S69, S70, S71 |
