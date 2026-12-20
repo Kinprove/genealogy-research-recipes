@@ -4,13 +4,13 @@ title: "Recover a Canadian Second World War casualty’s service file"
 summary: "Find a Canadian Second World War casualty’s service file and read dated rank and unit movements."
 kind: "records"
 scope: {"platforms": ["Veterans Affairs Canada", "Library and Archives Canada", "Commonwealth War Graves Commission"], "tasks": ["locate a memorial-book page by death date", "interpret strength entries"]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "CANADIAN-SECOND-WORLD-WAR-CASUALTY-RECOVERY-01", "text": "Treat the memorial entry as a lead to the service file."}]
 handoff: ["canadian-provincial-record-routing", "burial-evidence-packet"]
 checked: "2026-12-19"
 checked_basis: "read 2026-12-19"
-capabilities: {"browse": ["memorial pages, casualty profiles and service-file images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["memorial pages, casualty profiles and service-file images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Canada", "order": 3415}
 ---
 
@@ -20,11 +20,17 @@ Treat the memorial entry as a lead to the service file. Use the deceased person�
 
 ## Find the memorial entry
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Veterans Affairs Canada receives the memorial search name and book filter. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying terms. Use only the casualty’s published identifiers.
+
 In [Search the Books of Remembrance](https://veterans.gc.ca/en/remembrance/memorials/books-remembrance/search-books-remembrance), search with the deceased person’s name and **Second World War** under **Book Name**. If the book is uncertain, repeat without that filter. Open **Page** in the result to see the book image. Use the separate **Canadian Virtual War Memorial** link to read the casualty profile [S1 @2026-12-19] [S5 @2026-12-19].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Veterans Affairs Canada receives the death date and any name or service filters entered in the memorial profile search. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying terms. Use only the casualty’s published identifiers.
 
 If the death date is known but the name is incomplete, use **Date of death** in the [Canadian Virtual War Memorial’s advanced search](https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial). The field accepts a full date in `YYYY-MM-DD` format. Compare the candidates’ names, dates and service details, then carry the matching profile’s book and page back to the Books of Remembrance [S4 @2026-12-19] [S5 @2026-12-19].
 
 On the book page, use **Download High-Res Copy** and enlarge the image to read the entry. Record the book title, page number from the heading, page URL and wording from the image. Keep the site’s names table as a separate index transcription. For example, the URL ending in `/page/3561` opens page 133 of *Second World War* [S2 @2026-12-19].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Commonwealth War Graves Commission receives the name or service number and any service and commemoration filters entered. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying terms. Use only the casualty’s published identifiers.
 
 For a grave or memorial lead, search [CWGC Find War Dead](https://admin.cwgc.org/find-records/find-war-dead/) with **Second World War** and the known name or service number. Use **Served with (country)** to narrow the force. **Country (commemorated in)** and **Cemetery or Memorial** filter commemoration. Record the grave or memorial separately from the place of death and use the [burial evidence packet](burial-evidence-packet.md) to check the location [S3 @2026-12-19].
 
@@ -32,17 +38,19 @@ For a grave or memorial lead, search [CWGC Find War Dead](https://admin.cwgc.org
 
 Open *Second World War Service Files – War Dead, 1939 to 1947* from [Library and Archives Canada’s personnel guide](https://www.canada.ca/en/library-archives/collection/research-help/military-history/second-world-war/personnel-records-second-world-war.html). It covers casualties killed in action or who died while serving from an accident, illness or injury. For a death in 1946 or 1947, the guide also includes deaths from injuries related to service. Keep that cause requirement when using the later years [S6 @2026-12-19].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Library and Archives Canada receives the search name and any service number or branch entered in Collection Search. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying terms. Use only the casualty’s published identifiers.
+
 Start with the deceased person’s name. Narrow the results with **Branch** when known. In **Service number**, omit the separator after the letter prefix, as in `R88087`. For a Canadian Army officer in this collection, search by name and compare rank because the Army identified officers of this period by name and rank [S6 @2026-12-19].
 
-Record the Collection Search item ID or URL, the archival reference and volume. Read the genealogy package as a selection of service documents. Check any second attachment for more pages and establish whether it supplies the full file. Separate a selected or partial file from an inspected full file in the research log [S6 @2026-12-19].
+Carry the selected memorial profile and any CWGC reference into the service-file comparison. Match the available identifiers, service branch, unit and death date against the file. Keep conflicting candidates separate. Attribute the chronology only after the combined evidence identifies the same person. Record the Collection Search item ID or URL, the archival reference and volume. Read the genealogy package as a selection of service documents. Check any second attachment for more pages and establish whether it supplies the full file. Separate a selected or partial file from an inspected full file in the research log [S6 @2026-12-19].
 
-For someone who survived the war, use the [LAC ATIP assistant](https://aiprp-atip.bac-lac.gc.ca/eng/Home/Wizard) to identify the request route, then follow [Canadian provincial record routing](canadian-provincial-record-routing.md#3-route-a-military-personnel-file-by-war-and-access-category) for access and privacy. If a Canadian airman transferred from the RCAF to the RAF, use the British custody route identified in the LAC personnel guide [S6 @2026-12-19] [S7 @2026-12-19].
+Apply the War Dead eligibility criteria first, including verified service-related injury deaths in 1946 and 1947. For someone outside that public collection, use the [LAC ATIP assistant](https://aiprp-atip.bac-lac.gc.ca/eng/Home/Wizard) to identify the request route, then follow [Canadian provincial record routing](canadian-provincial-record-routing.md#3-route-a-military-personnel-file-by-war-and-access-category) for access and privacy. If a Canadian airman transferred from the RCAF to the RAF, use the British custody route identified in the LAC personnel guide [S6 @2026-12-19] [S7 @2026-12-19].
 
 ## Read rank and unit movements
 
 Start with the Air Force, Navy or Army table for the record’s branch in the [Second World War information package](https://www.canada.ca/en/library-archives/collection/research-help/military-history/lest-we-forget/supporting-documents/sww.html). Check unresolved terms against [Military abbreviations used in service files](https://www.canada.ca/en/library-archives/collection/research-help/military-history/military-abbreviations.html). Before using the LAC guide to reading a casualty form, check the form and war. That guide describes First World War Canadian Expeditionary Force records [S8 @2026-12-19] [S9 @2026-12-19] [S10 @2026-12-19].
 
-Keep an abbreviated or apparently clipped memorial rank as displayed. On a Canadian Army *Statement of the Service*, read **Rank Shown** on the relevant dated row. On *Service and Casualty Form*, Part II, read rank in column (f) at the event date in column (e). Preserve acting or temporary qualifiers. The RCAF table expands `LAC` to Leading Aircraftman. Hogan’s Army Part II records `A/Capt` on 1 April 1943 and reversion to lieutenant on 6 September [S8] [S11] [S12].
+Keep an abbreviated or apparently clipped memorial rank as displayed. On a Canadian Army *Statement of the Service*, read **Rank Shown** on the relevant dated row. On *Service and Casualty Form*, Part II, read rank in column (f) at the event date in column (e). Preserve acting or temporary qualifiers. The RCAF table expands `LAC` to Leading Aircraftman. Hogan’s Army Part II records `A/Capt` on 1 April 1943 and reversion to lieutenant on 6 September [S8] [S11] [S12]. Seek a separate commission or appointment entry to establish the date of his first commission.
 
 In a Canadian wartime personnel movement entry, read `TOS` or `T.O.S.` as taken on strength and `SOS` or `S.O.S.` as struck off strength when the context supports those expansions. Use the named unit and the action to read the entry as joining or leaving its strength. Compare the old unit’s SOS with the receiving unit’s TOS and keep each event’s date. Hogan’s Part II records SOS to 5 DD on 6 September 1943 and TOS there from AITC A-13 on 7 September [S9] [S11] [S12].
 

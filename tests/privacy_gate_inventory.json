@@ -18736,5 +18736,29 @@
   "kind": "contact",
   "action": "stage a private Y-DNA test invitation to her paternal grandfather",
   "checkpoint": "Asking a tester, his family or a male-line relative to supply a sample or take a test"
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "In [Search the Books of Remembrance]",
+  "checkpoint": "Veterans Affairs Canada receives the memorial search name and book filter."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "If the death date is known but the name is incomplete",
+  "checkpoint": "Veterans Affairs Canada receives the death date and any name or service filters entered in the memorial profile search."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "For a grave or memorial lead, search [CWGC Find War Dead]",
+  "checkpoint": "The Commonwealth War Graves Commission receives the name or service number and any service and commemoration filters entered."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Start with the deceased person’s name.",
+  "checkpoint": "Library and Archives Canada receives the search name and any service number or branch entered in Collection Search."
  }
 ]
