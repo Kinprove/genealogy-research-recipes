@@ -10,7 +10,7 @@ guardrails: [{"id": "CANADIAN-SECOND-WORLD-WAR-CASUALTY-RECOVERY-01", "text": "T
 handoff: ["canadian-provincial-record-routing", "burial-evidence-packet"]
 checked: "2026-12-19"
 checked_basis: "read 2026-12-19"
-capabilities: {"browse": ["memorial pages, casualty profiles and service-file images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
+capabilities: {"browse": ["memorial pages, casualty profiles and service-file images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "export"], "contact": []}
 router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Canada", "order": 3415}
 ---
 
@@ -28,7 +28,11 @@ In [Search the Books of Remembrance](https://veterans.gc.ca/en/remembrance/memor
 
 If the death date is known but the name is incomplete, use **Date of death** in the [Canadian Virtual War Memorial’s advanced search](https://veterans.gc.ca/en/remembrance/memorials/canadian-virtual-war-memorial). The field accepts a full date in `YYYY-MM-DD` format. Compare the candidates’ names, dates and service details, then carry the matching profile’s book and page back to the Books of Remembrance [S4 @2026-12-19] [S5 @2026-12-19].
 
-On the book page, use **Download High-Res Copy** and enlarge the image to read the entry. Record the book title, page number from the heading, page URL and wording from the image. Keep the site’s names table as a separate index transcription. For example, the URL ending in `/page/3561` opens page 133 of *Second World War* [S2 @2026-12-19].
+View the book page in the browser and zoom there to read the entry. **Download High-Res Copy** links to the full-page JPEG. Use it for viewing if the browser can open the image in a tab. Record the book title, page number from the heading, page URL and wording from the image. Keep the site’s names table as a separate index transcription. For example, the URL ending in `/page/3561` opens page 133 of *Second World War* [S2 @2026-12-20].
+
+**Privacy gate:** <!-- privacy-gate: export --> A saved memorial image includes other entries on the page. Before saving, answer the [privacy gate’s Retention item](../SKILL.md#privacy-gate). Keep the image on the user’s own device outside shared or synced folders. Delete the copy when the research question is answered unless the user asks to keep it.
+
+If you need to save the memorial page image, use **Download High-Res Copy** only after clearing the checkpoint above.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The Commonwealth War Graves Commission receives the name or service number and any service and commemoration filters entered. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying terms. Use only the casualty’s published identifiers.
 

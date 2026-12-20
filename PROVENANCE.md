@@ -1112,7 +1112,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `canadian-provincial-record-routing#C-quebec-french-divorce-index` | portal-availability | 2026-12-12 | 2027-03-12 | S81 |
 | `canadian-second-world-war-casualty-recovery#C-vac-memorial-book-to-page` | platform-ui | 2026-12-19 | 2027-06-17 | S1, S5 |
 | `canadian-second-world-war-casualty-recovery#C-vac-death-date-to-book-locator` | platform-ui | 2026-12-19 | 2027-06-17 | S4, S5 |
-| `canadian-second-world-war-casualty-recovery#C-vac-page-image-versus-index` | platform-ui | 2026-12-19 | 2027-06-17 | S2 |
+| `canadian-second-world-war-casualty-recovery#C-vac-page-image-versus-index` | platform-ui | 2026-12-20 | 2027-06-18 | S2 |
 | `canadian-second-world-war-casualty-recovery#C-cwgc-service-country-versus-commemoration` | platform-ui | 2026-12-19 | 2027-06-17 | S3 |
 | `canadian-second-world-war-casualty-recovery#C-lac-war-dead-eligibility` | custody | 2026-12-19 | 2027-06-17 | S6 |
 | `canadian-second-world-war-casualty-recovery#C-lac-name-branch-and-officer-search` | platform-ui | 2026-12-19 | 2027-06-17 | S6 |

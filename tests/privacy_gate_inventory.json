@@ -18799,6 +18799,12 @@
  },
  {
   "recipe": "canadian-second-world-war-casualty-recovery.md",
+  "kind": "export",
+  "action": "If you need to save the memorial page image",
+  "checkpoint": "A saved memorial image includes other entries on the page."
+ },
+ {
+  "recipe": "canadian-second-world-war-casualty-recovery.md",
   "kind": "third-party-tool",
   "action": "For a grave or memorial lead, search [CWGC Find War Dead]",
   "checkpoint": "The Commonwealth War Graves Commission receives the name or service number and any service and commemoration filters entered."
