@@ -48,8 +48,9 @@ class GedcomExportTests(unittest.TestCase):
         self.assertIn("is at most 255 characters", check)
         self.assertIn("counting its `@` signs, is at most 22", check)
         self.assertIn("without adding a space or a line break", check)
-        self.assertIn("split between two non-space characters", check)
-        self.assertIn("`CONT` marks a line break inside the value", check)
+        self.assertIn("Where the field permits `CONC`, split between two non-space characters", check)
+        self.assertIn("Where the field permits it, `CONT` marks a line break inside the value", check)
+        self.assertIn("the [research notes and locator instructions]", check)
 
 
 class FamilyCollectionTests(unittest.TestCase):
