@@ -9750,6 +9750,54 @@
   "checkpoint": "A Mount Si index search sends the deceased’s name"
  },
  {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For an additional Queensland index, use *Australia, Queensland Burials*",
+  "checkpoint": "A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "Open FamilySearch’s *Australia, Queensland, Cemetery Records, 1802–1990*",
+  "checkpoint": "A FamilySearch Queensland cemetery lookup sends the deceased’s name and any entered dates and places to FamilySearch"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For Auckland, search MyHeritage’s *New Zealand, Auckland Burials*",
+  "checkpoint": "An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For a Hamilton City burial, use the council’s **Search our cemeteries**",
+  "checkpoint": "A Hamilton cemetery lookup sends the deceased’s surname and any entered names and death years to Hamilton City Council"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For a Scottish gravestone or memorial, use MyHeritage’s",
+  "checkpoint": "A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "Use it as a lead if available in the user’s account",
+  "checkpoint": "A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "Search FamilySearch’s *Spain, Madrid, Cemetery Records, 1884–2005*",
+  "checkpoint": "A Madrid cemetery query sends the deceased’s name and any entered dates or locality to FamilySearch"
+ },
+ {
+  "recipe": "burial-evidence-packet.md",
+  "kind": "third-party-tool",
+  "action": "For Birmingham, consider MyHeritage’s *England, Birmingham Burials*",
+  "checkpoint": "A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage"
+ },
+ {
   "recipe": "canadian-arrival-record-routing.md",
   "kind": "third-party-tool",
   "action": "For arrivals in 1925–1935, try MyHeritage’s",
