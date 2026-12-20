@@ -52,6 +52,8 @@
 
 - **S26:** [Ancestry, Free Registered Guest Accounts](https://redir.ancestry.help/hc/en-us/articles/53933331416467-Free-Registered-Guest-Accounts). Read 2026-12-20 in public Help. The sections listing registered-guest capabilities and limits distinguish invited tree access from access to another member’s public tree and distinguish finding records from opening images or transcriptions. Account and collection-specific access requires separate verification.
 
+- **S27:** [Ancestry, Fixing Relationships in Trees](https://redir.ancestry.help/hc/en-au/articles/53933325058963-Fixing-Relationships-in-Trees). Read 2026-12-20 in public Help. The browser sections Disconnecting people and relationships and Reconnecting people and relationships describe the relationship editor and separate controls to change a link. The guide does not establish which links a census save changed or what a particular viewer can see. The recipe requires before-and-after checks on the exact affected profiles.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -59,3 +61,4 @@
 - Genealogy TV (S24) — Detached-profile tag method paraphrased with source attribution (adapted)
 - Ancestry (S25) — Tree search and privacy scope paraphrased from public Help (adapted)
 - Ancestry (S26) — Registered-guest access and record eligibility paraphrased from public Help (adapted)
+- Ancestry (S27) — Browser relationship correction controls paraphrased from public Help (adapted)

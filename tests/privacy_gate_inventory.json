@@ -20044,5 +20044,11 @@
   "kind": "third-party-tool",
   "action": "add only the exact cleared source copies and titles to the dedicated notebook",
   "checkpoint": "Adding source copies to a separate Gemini Notebook sends their titles and contents to Google through the destination notebook."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "publish",
+  "action": "Use the supported relationship control for the authorized correction",
+  "checkpoint": "An audience correction can change who sees the Network, linked-tree profile or census source. Correcting a census attachment can also change the citation or facts saved in the linked tree."
  }
 ]

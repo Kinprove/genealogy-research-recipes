@@ -625,6 +625,36 @@ class InventoryTests(unittest.TestCase):
             self.assertIn(required, entitlement)
         self.assertLess(text.index(help_heading), text.index("Open the Network source selector"))
 
+    def test_ancestry_network_verifies_and_contains_relationship_only_census_changes(self):
+        recipe = "ancestry-pro-tools-tree-worklists.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        attachment = section(text, "### Add the census source for a participant")
+        saved = section(text, "#### Verify the saved linked-tree census citation")
+        correction = section(text, "### Correct a linked-tree census attachment or audience")
+        before_save = attachment[:attachment.index("use the record’s **Save** control for that profile")]
+        baseline = before_save.index("record the relevant existing relationships alongside the prior sources and facts")
+        self.assertIn("For every profile the multi-person save could affect", before_save[:baseline])
+        self.assertIn("both exact profile references, its relationship type and direction where applicable, or the verified absence of that link", before_save[baseline:])
+        self.assertIn("If you cannot establish the relevant relationship baseline for the proposed save, keep the citation local", before_save[baseline:])
+        self.assertIn("Compare each affected profile’s relevant saved relationships with the recorded baseline and the approved changes", saved)
+        self.assertIn("Record the saved profile, citation, facts and relationship results separately", saved)
+        self.assertIn("even if only a relationship changed and the citation and facts are correct", saved)
+        action = "Use the supported relationship control for the authorized correction"
+        checkpoint = "An audience correction can change who sees the Network, linked-tree profile or census source. Correcting a census attachment can also change the citation or facts saved in the linked tree."
+        entry = {"recipe": recipe, "kind": "publish", "action": action, "checkpoint": checkpoint}
+        self.assertIn(entry, INVENTORY)
+        check_entry(text, "publish", action, checkpoint)
+        self.assertIn("same containment checks to a wrong or unresolved linked-tree relationship even if the citation and facts are correct", correction)
+        self.assertIn("obtain approval for both exact linked profiles, the prior and intended relationship type and direction", correction[correction.index(checkpoint):correction.index(action)])
+        self.assertIn("keep the relationship correction and any retry pending", correction[correction.index(action):])
+        self.assertIn("reopen both exact affected profiles within the authorized read scope", correction)
+        self.assertIn("Read back the saved profile, citation and facts separately from the relationship and its applicable access", correction)
+        self.assertIn("Keep the selector closed and repeat saves pending if any required relationship result remains unverified", correction)
+        marker = "**Privacy gate:** <!-- privacy-gate: publish --> " + checkpoint
+        premature = text.replace(action, "", 1).replace(marker, action + "\n\n" + marker, 1)
+        with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+            check_entry(premature, "publish", action, checkpoint)
+
     def test_ancestry_network_verifies_the_saved_source_audience_before_opening_selector(self):
         text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
         attachment = section(text, "### Add the census source for a participant")
@@ -1052,6 +1082,25 @@ class InventoryTests(unittest.TestCase):
                          "keep the file local and exclude it from the prospective batch before selecting or dropping files"):
             self.assertIn(required, gate)
 
+    def test_familysearch_rechecks_interview_release_before_widening_visibility(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(
+            encoding="utf-8"
+        )
+        change = section(text, "#### Change saved Memory visibility")
+        checkpoint = ("Changing a saved Memory’s audience can expose the file, the people shown or named, "
+                      "and its displayed associations to additional FamilySearch viewers.")
+        check_entry(change, "publish", "Use the pencil beside **Visibility** to change a saved Memory",
+                    checkpoint)
+        gate = change[change.index(checkpoint):].split("\n\n", 1)[0]
+        for required in ("Before making an interview Memory **Public** or adding any Family Group",
+                         "family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing",
+                         "even if the narrator is deceased",
+                         "the exact recording or excerpt on FamilySearch for the full proposed audience",
+                         "keep the current narrower setting and leave widening pending"):
+            self.assertIn(required, gate)
+        self.assertLess(change.index(gate) + len(gate), change.index("confirm with **Continue**"))
+        self.assertLess(change.index(gate) + len(gate), change.index("use **Choose Group** for the approved Family Groups"))
+
     def test_familysearch_confirmed_wrong_tag_blocks_reliance_without_requiring_restriction(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
         verify = section(text, "#### Verify a saved Memory tag")
@@ -1191,6 +1240,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("regular ChatGPT conversation only for inputs eligible for regular chat", first_pass[:attach])
         self.assertIn("even after redaction or pseudonymization", first_pass[:attach])
         self.assertIn("confirm a fresh temporary chat before supplying either", first_pass[:attach])
+        first_upload = first_pass[:attach]
+        self.assertIn("Before entering text or attaching a file", first_upload)
+        self.assertIn("the exact conversation is fresh and in the required mode, whether regular or temporary", first_upload)
+        self.assertIn("isolation from earlier messages, saved memories and other uncleared context", first_upload)
+        self.assertIn("Leave names and identifications from those sources out of the first pass", first_upload)
+        self.assertIn("Clear the complete first-pass prompt and the exact verified photo together under the privacy gate", first_upload)
+        self.assertIn("Keep both inputs local if conversation freshness, mode, isolation or clearance cannot be verified", first_upload)
         follow_up = text.split("For the follow-up, prepare the evidence and prompt locally", 1)[1].split(
             "Before starting Live on Android", 1
         )[0]
