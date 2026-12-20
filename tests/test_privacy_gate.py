@@ -957,8 +957,13 @@ class InventoryTests(unittest.TestCase):
         saved = section(text, "### Verify the saved recording")
         self.assertIn("generation and availability fall within the approval for transcription, even when all of the text is accurate", saved)
         self.assertIn("a transcript appears outside its approved scope, use the [correction checks]", saved)
-        self.assertIn("If an interview release is narrowed or withdrawn, reassess the saved recording and transcript", saved)
+        self.assertIn("reassess permission to store the recording or transcript on Ancestry separately from permission for viewer access", saved)
         correction = section(text, "### Correct the saved recording")
+        deletion = correction.index("choose **Delete audio**")
+        self.assertIn("seek separate authorization to remove the exact recording, transcript or both, even if playback and viewer access are already blocked",
+                      correction[:deletion])
+        self.assertIn("record which affected materials were verified removed and which remain or cannot be verified", correction[deletion:])
+        self.assertIn("Keep unverified removal pending", correction[deletion:])
         self.assertIn("preserve the prior authorization, the observed or unverified transcription and reach", correction)
         self.assertIn("Keep that evidence through restriction or removal", correction)
         self.assertIn("including accurate text from an interview cleared only for playback", correction)
@@ -1171,6 +1176,15 @@ class InventoryTests(unittest.TestCase):
             self.assertIn(required, gate)
         self.assertLess(change.index(gate) + len(gate), change.index("confirm with **Continue**"))
         self.assertLess(change.index(gate) + len(gate), change.index("use **Choose Group** for the approved Family Groups"))
+
+    def test_familysearch_interview_tag_requires_permission_to_identify_the_narrator(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        tag = section(text, "#### Tag a person in a story or audio file")
+        before_tag = tag.split("choose **Tag People** and type the cleared name", 1)[0]
+        self.assertIn("before entering any name or saving either tag or attachment", before_tag.lower())
+        self.assertIn("the release covers identifying the narrator through the exact displayed name or profile association on this Memory for its audience", before_tag)
+        self.assertIn("even if the narrator is deceased", before_tag)
+        self.assertIn("Keep both name-only tags and profile links pending if the narrator agreed only to anonymous use", before_tag)
 
     def test_familysearch_confirmed_wrong_tag_blocks_reliance_without_requiring_restriction(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
@@ -1403,7 +1417,8 @@ class InventoryTests(unittest.TestCase):
         check_entry(text, "contact", action, checkpoint)
         clearance = outgoing[outgoing.index(checkpoint):outgoing.index(action)]
         self.assertIn("clear the exact outgoing URL, verified intended account, private channel, message and everything reachable", clearance)
-        self.assertIn("Keep sharing on hold if the outgoing URL or required result cannot be verified", outgoing)
+        self.assertIn("the intended recipient can open the exact outgoing URL, reach the intended album and see each Memory they are approved and expected to reach", outgoing)
+        self.assertIn("Keep sharing on hold after a denial, incomplete access or an unverified result", outgoing)
         release = album.index("Before any **Add** or drop, apply the [interview release rules]")
         selection = album.index("For any **Add** or drop, match every item")
         self.assertLess(release, selection)
