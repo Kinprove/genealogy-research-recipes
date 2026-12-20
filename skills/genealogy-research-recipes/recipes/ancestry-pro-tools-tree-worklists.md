@@ -18,6 +18,14 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 Use this recipe in an Ancestry tree you can edit, when you need a place or census worklist, a chart for a branch, or a way to triage possible tree errors. Read each Tree Checker flag against the underlying profile and its sources before editing.
 
+## Contents
+
+- Create a locality or census worklist
+- Document a census community in Networks
+- Generate a branch chart with known scope
+- Verify a flagged problem
+- Check which tree Tree Insights summarizes
+
 ## Create a locality or census worklist
 
 According to the interviewee’s advice, use a locality-filtered list as a starting group for a one-place study, or use a common census tag to bring a set of profiles together. [S1†]
@@ -40,7 +48,7 @@ To look for migration across generations, keep the family-line filter fixed and 
 
 ## Document a census community in Networks
 
-Use the [census workflow](us-census-practical-workflows.md) to read the relevant schedule image and support each candidate’s identity. Keep adjacency, household members and documented family relationships as separate observations. Use the Network to group people with a supported reason to follow them.
+Use the relevant census guide to read the original schedule and support each candidate’s identity. Use the [U.S. census workflow](us-census-practical-workflows.md) for U.S. returns and the [UK census guide](uk-census-and-1939-register-interpretation.md) for UK returns. Check the rules for the jurisdiction and year before carrying a census age or birthplace into the profile. Keep adjacency, household members and documented family relationships as separate observations. Use the Network to group people with a supported reason to follow them.
 
 Use the Ancestry website with an active Pro Tools membership and a tree you own. From the homepage’s Pro Tools shortcuts, open **Networks** if shown, or use **More Pro Tools** to open the Network tool. [S17 @2026-12-20] [S18 @2026-12-20]
 
@@ -78,7 +86,7 @@ For an initial census attachment, use the index or a saved citation to locate th
 
 **Privacy gate:** <!-- privacy-gate: link --> The Network adds a source already saved to a participant, and that source in the linked tree follows the tree’s privacy settings. Check the evidence and the linked tree’s audience. Clear the participant and source association in the [privacy gate](../SKILL.md#privacy-gate) before adding the citation. [S20 @2026-12-20]
 
-Under the Network’s **Sources** tab, choose **Add from saved sources**, select the participant, then choose the checked census entry. After saving, reopen the source in the Network and confirm the person, census year and image locator. [S20 @2026-12-20]
+Under the Network’s **Sources** tab, choose **Add from saved sources**, select the participant, then choose the checked census entry. After saving, reopen the source in the Network and confirm the person, census year and image locator. Verify that the Network remains visible only under the account holder’s access, then check separately who can see the profile and source in the linked tree. Record either audience as unverified if the available view cannot establish it. [S20 @2026-12-20]
 
 If a person is missing from the source selector, verify the linked tree, their Network membership and that profile’s saved sources. If the person appears without the required census, return to that profile and verify the exact citation. The selector draws from the linked tree. A census citation saved only in another tree still needs an independently approved attachment to the verified row in the linked tree before it is eligible. [S20 @2026-12-20]
 

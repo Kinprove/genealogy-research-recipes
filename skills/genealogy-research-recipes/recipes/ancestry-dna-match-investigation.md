@@ -580,7 +580,9 @@ Treat a settler or diaspora Journey as a lead for a match search, not as evidenc
 
 **Privacy gate:** <!-- privacy-gate: publish --> A match note can name living matches and state a tentative relationship, and people with whom the test is shared can read it. [S72 @2026-12-20] Before writing or revising a note about a person who may be living, list who can read the test's notes and answer the privacy gate in `SKILL.md`. Access to the matches, or a tester's permission to analyze them, is not permission to show a hypothesis to those readers. Without that permission, keep the hypothesis in a local file and leave the note unchanged.
 
-Begin each note with the ancestral branch, followed by review date, basis and next question (Bartlett, 2024-07-19; 2025-01-01). Notes hold 500 characters. The owner and invitees can see them. Collaborators and managers can edit them. [S72 @2026-12-20]
+Begin each note with the ancestral branch, followed by review date, basis and next question (Bartlett, 2024-07-19; 2025-01-01).
+
+Notes hold 500 characters. The owner and invitees can see them. Collaborators and managers can edit them. [S72 @2026-12-20]
 
 ```text
 M16 hypothesis | reviewed 2026-10-03 | basis: Ruth's tree and census
