@@ -32,6 +32,8 @@ As the article suggests, check taxes and newspapers independently of the claim [
 
 For a merchant, labourer or other resident, follow the article’s property and census route [S1 @2026-12-11]. In the 1852 California state census start with Schedule I for inhabitants. Schedule II records economic production. Check the county and schedule on the volume before you interpret a missing person [S4 @2026-12-11]. Follow any property lead into the county deed and assessment records. Keep residence, occupation, property assessment and a recorded mining claim in separate rows [S3 @2026-12-11] [S4 @2026-12-11].
 
+**Check combined volumes in the 1852 California census.** Open **View Collection Items** and use the county and schedule on the item description to choose the volume. Contra Costa and San Luis Obispo have both schedules in one volume. Look for Mendocino and Klamath together in one volume containing both schedules. Use the historical Klamath county name for the 1852 search. For Colusa and Marin, log that this collection reports no enumerations [S6 @2026-12-20].
+
 ## Sources
 
 [Source bibliography and credits](../sources/california-gold-rush-record-recovery.md).

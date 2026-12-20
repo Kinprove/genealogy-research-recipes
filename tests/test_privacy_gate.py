@@ -281,6 +281,20 @@ class PrivacyGateSectionTests(unittest.TestCase):
         rule = section(SKILL.read_text(encoding="utf-8"), "### Record requests")
         self.assertIn("unsent draft", rule)
 
+    def test_new_jersey_request_clears_reply_details_even_for_historical_records(self):
+        text = (RECIPES / "us-military-service-type-record-routing.md").read_text(encoding="utf-8")
+        paragraphs = text.split("**Find a certificate interest payment by account and date.**", 1)[1].split("\n\n")
+        checkpoint, send = paragraphs[1:3]
+        self.assertIn(
+            "Before sending a New Jersey archive request, clear the full "
+            "[privacy gate](../SKILL.md#privacy-gate) for the actual recipient, verified request route "
+            "and exact data to be sent, including the researcher’s necessary reply details and the historical locator. "
+            "If the record may concern a living person, also follow the [record request rules]",
+            checkpoint,
+        )
+        self.assertIn("Keep the request as an unsent local draft until all applicable checks are complete.", checkpoint)
+        self.assertIn("only after clearing the gate and obtaining approval for the exact request.", send)
+
     def test_gate_record_reuse_has_its_limits_and_floor(self):
         rule = " ".join(section(SKILL.read_text(encoding="utf-8"), "### Reusing a gate record").split())
         for phrase in (
@@ -307,6 +321,168 @@ class PrivacyGateSectionTests(unittest.TestCase):
 
 
 class InventoryTests(unittest.TestCase):
+    def test_freecen_nearby_person_search_checks_carried_over_terms(self):
+        recipe = "uk-census-and-1939-register-interpretation.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        coverage = section(text, "## Check what the year covers before reading an absence")
+        checkpoint = "A FreeCEN person search sends the entered terms to FreeCEN."
+        action = "run the cleared FreeCEN person search for the target year with **nearby places**"
+        gate = coverage[coverage.index(checkpoint):].split("\n\n", 1)[0]
+        self.assertIn("Before entering or repeating a person search", gate)
+        self.assertIn("exact names, dates, places and other fields", gate)
+        self.assertIn("including values carried over from a previous search", gate)
+        self.assertIn("browse public records by place, year and piece and keep personal terms local", gate)
+        self.assertIn("use only public historical places, census years and piece references", coverage)
+        self.assertIn({
+            "recipe": recipe, "kind": "third-party-tool",
+            "action": action, "checkpoint": checkpoint,
+        }, INVENTORY)
+        check_entry(coverage, "third-party-tool", action, checkpoint)
+
+    def test_photo_gps_read_follows_verification_of_the_intended_frame(self):
+        text = (RECIPES / "family-photograph-attribution-and-dating.md").read_text(
+            encoding="utf-8"
+        )
+        gps = section(text, "### Read GPS metadata from the file or archive member")
+        selection = gps.index("Use `seek()` with the intended page’s zero-based frame number")
+        directory = gps.index("GPS directory is referenced from that frame’s own TIFF directory")
+        read = gps.index("read `getexif().get_ifd(ExifTags.IFD.GPSInfo)`")
+        self.assertIn("confirm the selection with `tell()`", gps[selection:directory])
+        self.assertLess(selection, directory)
+        self.assertLess(directory, read)
+        self.assertIn("leave the location unresolved", gps[directory:read])
+
+    def test_photo_delivery_rebuilds_metadata_only_and_sidecar_outputs(self):
+        text = (RECIPES / "family-photograph-attribution-and-dating.md").read_text(
+            encoding="utf-8"
+        )
+        image = "Build a fresh delivery file in the verified folder from the complete cleared pixels and explicitly approved metadata"
+        sidecar = "Build each outgoing XMP sidecar as a fresh file in its verified folder"
+        check_entry(text, "export", image,
+                    "A flattened image or an outgoing ZIP may contain identifying pixels, file names or metadata.")
+        check_entry(text, "export", sidecar,
+                    "An edited image or sidecar can still carry identifying location fields or preview pixels.")
+        image_build = text[text.index(image):].split("\n\n", 1)[0]
+        self.assertIn("including for metadata-only edits and single-image TIFFs", image_build)
+        self.assertIn("Keep the original local and leave its container, metadata blocks, previews and other opaque payloads out",
+                      image_build)
+        sidecar_build = text[text.index(sidecar):].split("\n\n", 1)[0]
+        self.assertIn("using only explicitly approved fields", sidecar_build)
+        self.assertIn("Omit a sidecar if you cannot rebuild or verify it", sidecar_build)
+        transparency = text.split("**Check color and opacity separately.**", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("Inspect the mask from the exact saved delivery file separately", transparency)
+        self.assertIn("including opacity derived from `tRNS`", transparency)
+        self.assertIn("Remove any identifying shapes outside the approved scope from the mask", transparency)
+        self.assertIn("either the stored colors or the opacity mask while preserving transparency, use the opaque fallback", text)
+        self.assertIn("opaque cover pixels over the entire affected region", text)
+
+    def test_photo_sidecars_have_one_verified_pair_in_loose_and_zipped_delivery(self):
+        text = (RECIPES / "family-photograph-attribution-and-dating.md").read_text(
+            encoding="utf-8"
+        )
+        pair = text.split("**Check sidecar pairs for the whole delivery.**", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("match it to its exact source image", pair)
+        self.assertIn("Before sending separate files or a ZIP", pair)
+        self.assertIn("check the actual final names across the whole delivery", pair)
+        self.assertIn("Each included sidecar must match exactly one image", pair)
+        self.assertIn("Omit a sidecar if its source pair or final match cannot be verified", pair)
+        self.assertIn("Apply the whole-delivery sidecar pairing check above before writing the ZIP", text)
+
+    def test_wikitree_paging_preserves_result_scope_and_ignored_ids_are_cleared(self):
+        text = (RECIPES / "wikitree-api-relationship-review.md").read_text(encoding="utf-8")
+        people = section(text, "## Check the coverage of an ancestor request")
+        for field in ("ancestors", "descendants", "nuclear", "siblings", "minGeneration",
+                      "fields", "bioFormat", "limit"):
+            self.assertIn(f"`{field}`", people)
+        self.assertIn("Keep the ordered keys, all expansion settings, fields, filters and page limit fixed and advance only `start`",
+                      people)
+        self.assertIn("or the previous settings cannot be verified", people)
+        self.assertIn("start a new cleared check at `start=0`", people)
+        self.assertIn("identify the target relationship and generation relative to each starting profile", people)
+        self.assertIn("An ancestor-only request with `ancestors=2` covers at most parents and grandparents", people)
+        self.assertIn("leave the interval starting at `start=20` unchecked", people)
+        self.assertIn("Count only the paginated relatives, leaving the starting profiles out of the page count", people)
+        self.assertIn("Record any missing or unverifiable interval", people)
+        self.assertIn("Record the retrieval time and exact request for each inspected page", people)
+        self.assertIn("verify that they describe the same ordered set of paginated relatives", people)
+        self.assertIn("If the set changes or its consistency cannot be established, leave coverage unresolved", people)
+        connections = section(text, "## Read the reported links in a connection path")
+        request = connections.index("have the researcher request the full")
+        self.assertIn("including any ignored IDs", connections[:request])
+        self.assertIn("`ignoreIds`", connections[:request])
+
+    def test_texas_microfilm_lookup_clears_the_public_locator_for_each_catalog(self):
+        recipe = "marks-and-brands-record-recovery.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        checkpoint = "The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive."
+        gate = text[text.index(checkpoint):].split("\n\n", 1)[0]
+        self.assertIn("Use only the public county or reel locator", gate)
+        self.assertIn("Keep registrant names and other identifying details local", gate)
+        for action in (
+            "search by county through **Place**",
+            "search by reel through **Film/Fiche Number**",
+            "search the Texas Digital Archive by county",
+            "search its collection by reel number",
+        ):
+            with self.subTest(action=action):
+                self.assertIn({
+                    "recipe": recipe, "kind": "third-party-tool",
+                    "action": action, "checkpoint": checkpoint,
+                }, INVENTORY)
+                check_entry(text, "third-party-tool", action, checkpoint)
+
+    def test_trove_keyword_fallback_checks_the_combined_query(self):
+        recipe = "australia-nz-record-routing.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        newspapers = section(text, "## 8. Search Trove and Papers Past inside their digitised runs")
+        checkpoint = "The exact search terms go to Trove."
+        gate = newspapers[newspapers.index(checkpoint):].split("\n\n", 1)[0]
+        self.assertIn("public terms that, taken together, do not identify anyone living or possibly living", gate)
+        self.assertIn("recipient and exact query under the [privacy gate]", gate)
+        self.assertIn("before entering or repeating it", gate)
+        self.assertIn("name, wildcard and gazette queries too", gate)
+        self.assertIn("If you cannot clear it, browse digitised issues by public title and date", gate)
+        for action in (
+            "Use Trove (Australia)",
+            "Run a separate Trove keyword search using the terms checked above",
+        ):
+            with self.subTest(action=action):
+                self.assertIn({
+                    "recipe": recipe, "kind": "third-party-tool",
+                    "action": action, "checkpoint": checkpoint,
+                }, INVENTORY)
+                check_entry(newspapers, "third-party-tool", action, checkpoint)
+
+    def test_newspaper_text_queries_follow_their_provider_checkpoints(self):
+        recipe = "newspaper-finder-title-coverage.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        holdings = section(text, "## Find holdings beyond Newspaper Finder")
+        queries = {
+            "A Chronicling America text search sends the exact query to the Library of Congress.": (
+                "Rerun the text search using only the cleared terms",
+            ),
+            "A Hoji Shinbun text search sends the exact query to the collection’s search service.": (
+                "search using only the cleared terms to locate a candidate page",
+            ),
+            "A full-text query sends the exact terms to the Deutsches Zeitungsportal.": (
+                "search the digitized text with the cleared terms",
+                "submit a cross-title full-text query using the cleared terms",
+            ),
+        }
+        entries = {item["action"]: item for item in INVENTORY if item["recipe"] == recipe}
+        for checkpoint, actions in queries.items():
+            gate = holdings[holdings.index(checkpoint):].split("\n\n", 1)[0]
+            self.assertIn("taken together", gate)
+            self.assertIn("exact query under the [privacy gate]", gate)
+            self.assertIn("If you cannot clear it, browse", gate)
+            for action in actions:
+                with self.subTest(action=action):
+                    self.assertEqual(entries[action]["checkpoint"], checkpoint)
+                    check_entry(text, "third-party-tool", action, checkpoint)
+
+        peel = holdings.split("**Peel’s Prairie Provinces.**", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("**Search text contents** with public terms that together do not identify", peel)
+
     def test_inventory_entries_are_well_formed(self):
         self.assertTrue(INVENTORY)
         for entry in INVENTORY:

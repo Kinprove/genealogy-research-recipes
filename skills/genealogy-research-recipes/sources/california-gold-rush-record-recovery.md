@@ -10,7 +10,10 @@
 
 - **S5:** [San Francisco Public Library, Historical Digital Newspaper Collections](https://sfpl.org/locations/main-library/magazines-newspapers-center/digitized-historical-newspapers). California Digital Newspaper Collection section read 2026-12-11. Library guide documents selected early California newspaper issues in the California Digital Newspaper Collection and the available search fields.
 
+- **S6:** California State Archives, [Census of 1852 Collection](https://archives.sos.ca.gov/collections/details/11). Frozen collection description and View Collection Items heading read 2026-12-20. The description dates the collection 1852–1853 and specifies the combined county and schedule volumes and counties without enumerations. No individual census leaf was inspected.
+
 ## Credits
 
 - Community material and institutional sources — Guidance and record descriptions paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- California State Archives (S6) — Catalogue description paraphrased with attribution (adapted)

@@ -199,6 +199,8 @@ Run it for the surname and county first.
 
   Each list covers one class of people, so absence from it does not prove absence from the place.
 
+- For a 1766 candidate, [match its parish and return number and compare surviving transcripts](irish-probate-and-deed-recovery.md#compare-1766-transcripts).
+
 - **Offer a manual search of MyHeritage's 1766 index.** The researcher can search *1766
   Ireland Religious Census* by the name of someone who could have been listed in 1766, using
   the residence field to narrow the results [S56 @2026-11-23]. They can note the

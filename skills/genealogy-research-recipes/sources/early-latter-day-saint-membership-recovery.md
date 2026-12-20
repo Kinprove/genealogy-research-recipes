@@ -10,6 +10,10 @@
 
 - **S5:** [Oliver Cowdery](https://www.churchofjesuschrist.org/study/history/topics/oliver-cowdery?lang=eng), Church History Topics biography, read. Church History Topics biography and citations read 2026-12-11. Used as an example of a published topic biography with dated membership and family leads.
 
+- **S6:** BYU Family History Library, [Early Church Information File Resource Guide](<https://familyhistory.lib.byu.edu/00000194-2fdf-d983-a3dc-ffff22140001/research-outline-membership-of-the-lds-church-1830-1840-tracingldsfamilies-pdf#page=7>). Frozen PDF p. 7, index scope, read 2026-12-20. The guide describes an international alphabetical index to sources about Latter-day Saints and their neighbours, largely from 1830 to the mid-1900s. Individual country or online coverage was outside this review.
+- **S7:** BYU Family History Library, [Early Church Information File Resource Guide](<https://familyhistory.lib.byu.edu/00000194-2fdf-d983-a3dc-ffff22140001/research-outline-membership-of-the-lds-church-1830-1840-tracingldsfamilies-pdf#page=12>). Frozen PDF p. 12, missing and updated call numbers, read 2026-12-20. The guide sends readers to the library catalogue for changed or missing call numbers and suggests a state and county vital-records heading for county marriages. No selected card or cited item was inspected.
+
 ## Credits
 
 - Sources S1–S5 — Third-party sources paraphrased with attribution (adapted)
+- BYU Family History Library (S6–S7) — Archival research guide paraphrased with attribution (adapted)

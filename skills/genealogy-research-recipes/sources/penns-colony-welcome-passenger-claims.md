@@ -5,6 +5,9 @@
 - **S3:** The Welcome Society of Pennsylvania, [Ancestors](https://www.welcomesociety.org/ancestors.html). Voyage headings, historical passenger list and source note read on 2026-12-19. Used for: The introduction explains eligibility, capitalization and the limits of coverage. The Bristol Factor and Society entries identify the correction to the Samuel Allen family’s voyage attribution.
 - **S4:** Penn Treaty Museum, [William Penn](https://penntreatymuseum.org/history-2/william-penn/). Museum history read on 2026-12-19. Used for: The Welcome’s 1682 voyage with William Penn.
 
+- **S5:** Swedish Colonial Society, *Chronology of Colonial Swedes on the Delaware*. [New Sweden Era, 1643](https://colonialswedes.net/chronology/). Captured source checked 2026-12-20. The chronology names Jonas Nilsson among the soldiers and the two ships for Printz’s expedition. The entry does not assign an individual ship and the separate passenger list was not read.
+
 ## Credits
 
 - Recipe text — Original instructions by Kinprove (kinprove-original)
+- Swedish Colonial Society (S5) — Source details paraphrased with attribution (adapted)

@@ -20,11 +20,15 @@ Use this route for petitions, reports and other incoming Dublin Castle correspon
 
 ## Check the date, subseries and access
 
-Use the collection page and its current status before planning a visit. The archive lists online finding aids for 1818–1833 and 1917–1918. The catalogue descriptions identify papers for retrieval. The originals in the general 1835–1924 range are consulted in the Reading Room. Check the subseries and date against the exceptions before assuming an item is available. [S1 @2026-12-20]
+The archive’s English collection page lists online finding aids for 1818–1833 and 1917–1918. The catalogue descriptions identify papers for retrieval. The page gives 1835–1924 as the general span for consulting original documents and registers in the Reading Room. [S1 @2026-12-20]
 
-The archive currently lists the 1833, 1834 and 1835 Outrage Reports and their indexes and registers as unavailable while cataloguing continues. This exception takes precedence over the general Reading Room date range for those reports. Record the report year and subseries and check its status again before arranging a visit. [S1 @2026-12-20]
+The English page lists the 1833, 1834 and 1835 Outrage Reports, with their indexes and registers, as unavailable while processing continues. [S1 @2026-12-20]
 
-January–June 1919 papers and their indexes and registers are also listed as unavailable. When a reference is dated July–December 1919, check that item’s access separately. Preserve the exact date or month if the register gives it. [S1 @2026-12-20]
+The English page also lists January–June 1919 papers and their indexes and registers as unavailable. Check access separately for an item dated July–December 1919 and preserve the exact month when known. [S1 @2026-12-20]
+
+The archive’s separate /ga collection page lists online finding aids for 1818–1833, 1917 and January–June 1918. It lists July–December 1918, the 1834 Outrage Reports and the 1835 Regular series as unavailable while processing continues, and describes the 1835 Outrage Reports as open. [S4 @2026-12-20]
+
+Where the two pages differ, leave finding-aid coverage and paper access unresolved for the disputed year, month and subseries. Before planning a visit or placing an order, use the [gated archival inquiry](irish-local-authority-and-library-records.md#confirm-an-archival-item-with-its-holder) to confirm the applicable finding aid and access to the underlying papers.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Search fields go to the National Archives of Ireland’s online catalogue. Use a public series or document reference where possible. Clear any identifying search field before submitting it. [S1 @2026-12-20]
 

@@ -116,6 +116,8 @@ The community posts and videos below (S23, S25, S26, S29, S32, S36, S37, S39, S4
 - **S106:** Ancestry, [MI5 Spies, Secret Societies & Lost Millions | Heir Hunters | MARATHON | Ancestry](https://www.youtube.com/watch?v=hfbqfRFBntc), 2026-10-29. Supplied transcript excerpt read 2026-12-12. The video page did not open. In the excerpt, the researchers say that the 1939 Register placed the subject in prison and leave the reason and duration of detention open. S85 establishes the Register's date and fields. S107 illustrates the separate evidence available in prison records.
 - **S107:** London Metropolitan Archives, [Wandsworth, HM Prison](https://atom.aim25.com/index.php/wandsworth-hm-prison), published through AIM25. Catalogue description of the nominal registers read 2026-12-12. The entry describes committal dates, offence and sentence details, and discharge dates in a historical prison series. Used as an example of record fields.
 
+- **S108:** FreeCEN, *FreeCEN Help*. [database contents and census location](https://www.freecen.org.uk/help). Captured source checked 2026-12-20. The Database contents and Census location & year sections describe online pieces, name lists, place-year coverage and the nearby-place search. The Ampthill 1851 example is from the help. No live piece status or worked entry was checked.
+
 ## Credits
 
 - Kinprove original procedural synthesis; year-specific facts and worked examples cited as S1-S15 (BYU Family History Library, Genealogy Gems, Family History Fanatics and Lisa Lisson videos), checked against The National Archives census and 1939 Register guides, with the green-coding attribution credited to Findmypast's 1921 occupation-codes guide; Scottish census access and charges checked against ScotlandsPeople pages and the Findmypast and Ancestry 1921 pages — FSL-1.1-MIT (kinprove-original)
@@ -140,3 +142,4 @@ The community posts and videos below (S23, S25, S26, S29, S32, S36, S37, S39, S4
 - Kinprove original wording of the workhouse census rule, informed by Diana Elder's post and checked against the Norfolk Record Office's register examples and Samantha Williams's study (S100–S102) — FSL-1.1-MIT (kinprove-original)
 - Kinprove original wording of the 1901 spouse and boarder rules, informed by Raquel Levy-Toledano's case and checked against the 1901 schedule and the General Register Office's death certificate guidance (S103–S105) — FSL-1.1-MIT (kinprove-original)
 - Kinprove original wording of the 1939 prison-entry rule, informed by Heir Hunters and checked against archive guidance and a prison-register catalogue description (S85, S106, S107) — FSL-1.1-MIT (kinprove-original)
+- FreeCEN (S108) — Source details paraphrased with attribution (adapted)

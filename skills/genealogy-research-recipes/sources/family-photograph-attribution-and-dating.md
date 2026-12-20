@@ -359,6 +359,57 @@
 - **S333:** [National Museum of Denmark, Danmarks Kirker, Herlufmagle, printed p. 631](https://nmdanmarkskirkerprod.blob.core.windows.net/files/Praestoe_0618-0632.pdf#page=14). Read the caption and photograph credit on 2026-12-19. Figure 9 reproduces the memorial. The photograph is credited to Hude in 1904.
 - **S334:** [Erik Brejl, Maribo amt gejstlige skifteuddrag](https://www.brejl.dk/maribogejst.html). Read the Musse herred abstract on 2026-12-19. Entry 162 for Dorthe Emerentze Mikkelsen of Sakskøbing, fols. 15 and 53B, describes the portrait, intended recipient and named intermediaries.
 
+- **S335:** Steve Little, [Fun Prompt Friday: Map Use Cases Solved](https://vibegenealogy.ai/p/fun-prompt-friday-map-use-cases-solved-create-accurate-maps-with-generative-models-using-tradtional-methods). Read 2026-12-19. Read the reported Photoshop derivative and the two-map procedure, including archive selection, old-print copies, signed coordinates, projection and map label checks. The author’s hosted tool results were not reproduced.
+- **S336:** Python 3.13 documentation, [`zipfile.ZipFile.open`](https://docs.python.org/3.13/library/zipfile.html#zipfile.ZipFile.open). Read 2026-12-19. Read `infolist()`, the binary member interface in `open()`, and the `ZipInfo` example for duplicate names. Reread 2026-12-20 for creating a new archive in mode `x`, writing new member records and inspecting the separate archive-level `ZipFile.comment` attribute. Also read the relative archive-name guidance under `ZipFile.write()` and the distinction between member records with the same name under `ZipFile.open()` on 2026-12-20. The `ZipFile.extract()` note describes how extraction normalizes paths and replaces punctuation invalid in Windows names. Read `ZipInfo.file_size` for the declared uncompressed size, `ZipInfo.compress_type` for the member’s compression method and Decompression pitfalls for resource limits.
+- **S337:** Pillow, [`Image.Exif`](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Exif). Read 2026-12-19. Read the GPS IFD `get_ifd()` example and the `Image.open()` binary input requirements. Read the Image.open description on 2026-12-20. It documents lazy image reading, which is why opening the photo does not establish that the ZIP stream was read through EOF. The Image.open warning also documents that the built-in safeguard uses pixel count. It gives no aggregate memory bound.
+- **S338:** CIPA and JEITA, [CIPA DC-008-Translation-2019, Exif Version 2.32](https://www.carlseibert.com/wp-content/uploads/2021/02/Exif_standard_2019_DC-008-Translation-2019-E.pdf#page=78), copy of the published standard hosted by Carl Seibert. Read 2026-12-19. Read §4.6.6, printed pp. 72–73 and 76, for the two hemisphere references, rational triplets, and `GPSMapDatum`. The datum tag has no default in this edition. The `GPSStatus` definition on printed p. 74 was verified 2026-12-20. It defines `V` as measurement interrupted. Read §4.5.8 and Figure 9, printed pp. 22–23, on 2026-12-20 for separately stored EXIF thumbnails.
+- **S339:** Apple, [See photo and video information on iPhone](https://support.apple.com/en-gb/guide/iphone/iph0edb9c18f/ios). Read 2026-12-19. Read the information view and the separate location adjustment instructions. No signed-in app was tested.
+- **S340:** Google Photos, [Understand, find & edit your photos’ locations](https://support.google.com/photos/answer/6153599?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-19. Read the Android help sections on camera, added and estimated locations, and on downloaded files shared outside Google Photos. No account or media was used.
+- **S341:** Apple, [Using HEIF or HEVC media on Apple devices](https://support.apple.com/en-au/116944). Read 2026-12-19. Read the conversion section for exporting a JPEG from Preview on Mac. The instructions give no guarantee of GPS retention.
+- **S342:** pyproj, [`Transformer.from_crs`](https://pyproj4.github.io/pyproj/stable/api/transformer.html#pyproj.transformer.Transformer.from_crs). Read 2026-12-19. Read the source and destination CRS parameters and the traditional GIS order with `always_xy=True`.
+- **S343:** Shapely, [`covers`](https://shapely.readthedocs.io/en/stable/reference/shapely.covers.html). Read 2026-12-19. Read the predicate definition and its example with a point on a polygon corner.
+- **S344:** pyproj, [`Geod.inv`](https://pyproj4.github.io/pyproj/stable/api/geod.html#pyproj.Geod.inv). Read 2026-12-19. Read the inverse geodesic interface for the endpoint longitudes and latitudes and returned distance in meters.
+- **S345:** pyproj, [`Proj.get_factors`](https://pyproj4.github.io/pyproj/stable/api/proj.html#pyproj.Proj.get_factors). Read 2026-12-19. Read the projection factor interface and its `meridian_convergence` result.
+- **S346:** Pillow, [`ImageOps.exif_transpose`](https://pillow.readthedocs.io/en/stable/reference/ImageOps.html#PIL.ImageOps.exif_transpose). Read 2026-12-19. Read the method that transposes according to the EXIF orientation and removes the orientation tag from the resulting image.
+- **S347:** OpenStreetMap Foundation, [Licence and attribution guidelines](https://osmfoundation.org/wiki/Attribution_Guidelines#Static_images). Read 2026-12-19. Read the guidance for static images and the cross-reference for maps that cannot carry hyperlinks.
+
+- **S348:** IPTC, [IPTC Photo Metadata Standard 2025.1](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata-2025.1.html). Read 2026-12-20. Sections 7.2 and 7.24 document legacy IPTC place names. Sections 11.26–11.27 and 12.10.6–12.10.7 document XMP locations and coordinates. Sections 11.36–11.37 identify person-name and person-detail fields. Sections 12.6.1 and 12.6.3 define region boundaries and names. Section 12.7 also defines coordinate units and places the region origin in stored pixel order before any metadata-driven orientation.
+
+- **S349:** Adobe, [Photoshop File Formats Specification](https://www.adobe.com/devnet-apps/photoshop/fileformatashtml/). Read 2026-12-20. Image Resource Blocks describes their use in JPEG. Image Resource IDs 1033 and 1036 and Thumbnail resource format describe the separately stored preview pixels.
+
+- **S350:** Nokia, [HEIF: More imaging, fewer bytes](https://www.nokia.com/blog/heif-more-imaging-fewer-bytes/), 2026-10-28. Read 2026-12-20. Image collections and sequences and Advanced photography and computational imaging describe thumbnails, companion images and auxiliary planes. Non-destructive image operations explains that a display crop can leave the underlying coded image intact.
+- **S351:** Adobe, [Adobe XMP Basic namespace](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp/). Read 2026-12-20. The `xmp:Thumbnails` row defines an array of thumbnail images.
+
+- **S352:** Adobe, [Thumbnail](https://developer.adobe.com/xmp/docs/xmp-namespaces/xmp-data-types/thumbnails/). Read 2026-12-20. The `xmpGImg:image` row specifies full image data encoded in Base64, and the `xmpGImg:format` row identifies JPEG encoding.
+
+- **S353:** digiKam, [Metadata Settings](https://docs.digikam.org/en/setup_application/metadata_settings.html). Read 2026-12-20. Behavior Settings describes XMP face tags and their rectangles. Sidecars Settings distinguishes writes to the image and sidecar and explains sidecar-only reads. It documents both the full filename plus .xmp and the alternate stem plus .xmp conventions. The Rotation Settings section read 2026-12-20 distinguishes display-only rotation from changing the saved pixels and resetting the tag. Viewer behavior with a particular delivery file or sidecar remains to be checked.
+
+- **S354:** Adobe, [Non-destructive editing techniques](https://helpx.adobe.com/photoshop/desktop/create-manage-layers/create-layer-compositions/non-destructive-editing-techniques.html). Non-destructive editing guidance read 2026-12-20. The Camera Raw, Non-destructive cropping and Masking sections explain how edits can preserve the original JPEG or hidden pixels.
+- **S355:** libjpeg-turbo, [Usage guide](https://github.com/libjpeg-turbo/libjpeg-turbo/blob/main/doc/usage.txt). JPEG decompression and djpeg output options read 2026-12-20. The guide documents decoding the stored JPEG into a portable pixmap. A local synthetic test confirmed that the decoder retained the full stored frame despite an embedded XMP crop and returned only the cropped frame after a flattened export.
+
+- **S356:** Adobe, [Camera Raw XMP namespace](https://developer.adobe.com/xmp/docs/xmp-namespaces/crs/). Camera Raw XMP crop fields read 2026-12-20. The crop fields define the coordinates of a crop rectangle in metadata.
+
+- **S357:** CPython, [ZipExtFile in the Python 3.13 zipfile implementation](https://github.com/python/cpython/blob/3.13/Lib/zipfile/__init__.py#L943-L983). Read 2026-12-20. The read method loops to EOF on a full read, and the CRC check raises BadZipFile when the final checksum differs.
+
+- **S358:** Python 3.13 documentation, [hashlib](https://docs.python.org/3.13/library/hashlib.html#hashlib.sha256). Read 2026-12-20. The Usage example shows computing a SHA-256 digest from bytes and returning its hexadecimal representation.
+
+- **S359:** Android Developers, [Motion Photo format 1.0](https://developer.android.com/media/platform/motion-photo-format#video-container). Read 2026-12-20. The Video container section describes video tracks and an optional AAC audio track packaged with a still image.
+
+- **S360:** LibTIFF, [TIFF tags and values](https://libtiff.gitlab.io/libtiff/api/group__libtiff__public__tiff__tags.html). The TIFFTAG_XMLPACKET and image-data tag entries read 2026-12-20. Tag 700 stores XMP separately from pixel data. The format documentation does not establish how a particular editor saves an edit or how a viewer presents the result.
+
+- **S361:** Adobe, [TIFF namespace](https://developer.adobe.com/xmp/docs/xmp-namespaces/tiff/). The tiff:Orientation property read 2026-12-20. Value 1 corresponds to an already top-left frame. The namespace definition does not establish how a particular viewer handles competing embedded and sidecar fields.
+
+- **S362:** W3C, [Portable Network Graphics (PNG) Specification, Third Edition](https://www.w3.org/TR/2025/REC-png-3-20250624/). Sections 6.2, 11.3.1.1 and 13.16 read 2026-12-20. PNG stores color independently of alpha and can also declare transparency in tRNS. Compositing uses the foreground color and an opaque background to obtain the output color. The specification does not establish how an individual editor or attachment picker handles a file.
+
+- **S363:** LibTIFF, [TIFFRGBAImage](https://libtiff.gitlab.io/libtiff/functions/TIFFRGBAImage.html). The Notes section on ExtraSamples and alpha representation read 2026-12-20. It distinguishes straight and premultiplied alpha and says the RGBA reading routines multiply straight-alpha RGB during decoding. The documentation does not verify how any particular TIFF was saved.
+
+- **S364:** Pillow, [PNG reader source, PngImageFile.getexif](https://pillow.readthedocs.io/en/stable/_modules/PIL/PngImagePlugin.html#PngImageFile.getexif). The PngImageFile.getexif implementation read on 2026-12-20. When EXIF is absent from the already read metadata, it calls load before reading EXIF. The implementation documents the decode path and supplies no peak memory bound for a particular file.
+- **S365:** State Archives of North Carolina, [Miscellaneous Postcards](https://appx.archives.ncdcr.gov/findingaids/PHC_120_Miscellaneous_Postcard__.html). Series 2, PhC.120.2.524, Scope and Contents and On back notes read in the public capture on 2026-12-20. The note labels the Durham West Main Street view, credits Acmegraph and describes the postmark and correspondence on the reverse. Neither face of the card was inspected.
+
+- **S366:** Pillow, [Reading multi-frame TIFF images](https://pillow.readthedocs.io/en/stable/handbook/image-file-formats.html#reading-multi-frame-tiff-images). Reading multi-frame TIFF images read 2026-12-20. The handbook documents zero-based frame selection and confirmation with seek and tell.
+- **S367:** Pillow, [TIFF loader source](https://pillow.readthedocs.io/en/stable/_modules/PIL/TiffImagePlugin.html). The TIFF open and seek implementations read 2026-12-20. The loader opens frame 0 and loads the selected TIFF directory and reloads EXIF when seeking. Verify the metadata’s attribution to the intended capture in the individual file.
+- **S368:** LibTIFF, [TIFFWriteDirectory](https://libtiff.gitlab.io/libtiff/functions/TIFFWriteDirectory.html). The TIFFRewriteDirectory description read 2026-12-20. It documents writing a replacement directory at the end of the file and updating the preceding pointer. The procedure for a particular editor remains a separate check.
+
 ## Credits
 
 - Kaisa Kyläkoski / Sukututkijan loppuvuosi and Dzen community post excerpt, cited as S294 and S298 — Rights retained by the rights holders, with short attributed adaptations (adapted)
@@ -468,3 +519,21 @@
 - Shari Rabin / Center for Jewish History, community lecture excerpt cited as S329 — Rights retained by the rights holders, with short attributed adaptation (adapted)
 - Kinprove original procedure for interpreting family holiday portraits alongside immigration history, drawing on S329–S331 — FSL-1.1-MIT (kinprove-original)
 - National Museum of Denmark and Erik Brejl, S332–S334 — The Herlufmagle portrait and probate examples paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)
+- Steve Little, S335 — Reuse licence not verified. File and mapping procedures paraphrased with source attribution (adapted)
+- Python, Pillow, CIPA and JEITA, Apple, Google, pyproj, Shapely and OpenStreetMap Foundation, S336–S347 — Technical guidance paraphrased with source attribution (adapted)
+- IPTC (S348) — Metadata field definitions paraphrased with source attribution (adapted)
+- Adobe (S349) — Embedded thumbnail specification paraphrased with source attribution (adapted)
+- Nokia (S350) — HEIF storage and presentation features paraphrased with source attribution (adapted)
+- Adobe (S351–S352) — XMP thumbnail schema paraphrased with source attribution (adapted)
+- digiKam (S353) — Face-tag and sidecar documentation paraphrased with source attribution (adapted)
+- Adobe and libjpeg-turbo (S354–S356) — Editing metadata and decoder guidance paraphrased with source attribution (adapted)
+- Python (S357–S358) — ZIP integrity checks and digest documentation paraphrased with source attribution (adapted)
+- Android Developers (S359) — Motion Photo container and track documentation paraphrased with source attribution (adapted)
+- LibTIFF (S360) — TIFF metadata and image-data documentation paraphrased with source attribution (adapted)
+- Adobe (S361) — XMP TIFF orientation values paraphrased with source attribution (adapted)
+- W3C (S362) — Alpha and transparency representation and compositing guidance paraphrased (adapted)
+- LibTIFF (S363) — TIFF alpha decoding documentation paraphrased (adapted)
+- Pillow (S364) — PNG EXIF handling paraphrased with source attribution (adapted)
+- State Archives of North Carolina (S365) — Postcard finding-aid details paraphrased with attribution (adapted)
+- Pillow (S366–S367) — Multi-frame TIFF navigation and metadata behavior paraphrased with source attribution (adapted)
+- LibTIFF (S368) — TIFF directory rewrite behavior paraphrased with source attribution (adapted)

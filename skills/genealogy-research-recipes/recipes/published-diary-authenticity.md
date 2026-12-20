@@ -22,6 +22,10 @@ Use this when a printed diary names a historical person as diarist and describes
 
 According to Kyläkoski’s search-result excerpt, check what the preface says about whether a manuscript ever existed, even if the title page says *utgiven* [S1†]. Use the language as a reason to check attribution independently. Larsson identifies the 1935 *Heddas journal* as fiction despite its convincing period voice and historical diarist [S2].
 
+## Cite the version you inspected
+
+Cite the version supplying your quotation. For Henry W. Tisdale’s Civil War diary, the published family account distinguishes handwritten volumes, bound typescripts from 1926, later photocopies and web text made from a digitized disc. Match the entry by date and compare the wording with the corresponding handwritten page or folio if available. Identify which copy you consulted and leave the comparison open if the manuscript page cannot be located. [S4]
+
 ## Check a contemporary review
 
 According to Kyläkoski’s search-result excerpt, look for a contemporary review when the edition leaves its genre unclear [S1†]. For *Heddas journal*, follow the author bibliography to *Bonniers litterära magasin*, February 1936, printed page 156 [S3]. Keep the manuscript question open for other titles until the edition, a catalogue or independent scholarship supplies evidence [S2].

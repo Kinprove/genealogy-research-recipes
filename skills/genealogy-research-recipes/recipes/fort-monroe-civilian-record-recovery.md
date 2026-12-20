@@ -34,7 +34,9 @@ If a dated source names Army civilian work, follow the [quartermaster record rou
 
 Transcribe a postcard's printed caption and separately record any date from the message or postmark. Use the waterfront, road or neighboring building to match the view to a dated map. Then take the establishment name that fits the date into the directory or newspaper search. The view locates the building. A record naming the person is needed to show their presence or employment. [S5]
 
-On the July 1900 Hampton Sanborn map, the sheets headed *Fortress Monroe or Old Point Comfort* show the Hygeia Hotel beside the steamboat landing on sheet 19 and Chamberlin's Hotel on sheet 20. Use the label on the matching sheet for the hotel search. For a Chamberlin view, compare the building with the date: the earlier hotel burned in 1920 and the replacement opened in 1929 as the Chamberlin-Vanderbilt Hotel. The later name gives another search term for notices from that opening period. [S6]
+On the July 1900 Hampton Sanborn map, the sheets headed *Fortress Monroe or Old Point Comfort* show the Hygeia Hotel beside the steamboat landing on sheet 19 and Chamberlin's Hotel on sheet 20. Use the label on the matching sheet for the hotel search. [S6]
+
+For a Chamberlin postcard, confirm which building the image shows. If the photograph shows the original Queen Anne hotel intact, its exposure predates the fire that destroyed it on 7 March 1920. A postcard using that image could have been printed or posted later. Leave the date bound open if the building cannot be identified. For the replacement, keep completion on 7 April 1928 separate from its official opening in 1929 as the Chamberlin-Vanderbilt Hotel. Use the opening name to search notices around that event [S7].
 
 ## Record the result
 

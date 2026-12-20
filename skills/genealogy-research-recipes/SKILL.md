@@ -390,6 +390,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-cemetery-category-audit.md` — Compare WikiTree+ cemetery reports, distinguish cemetery and memorial identifiers, and document verified cemetery links and category gaps.
 - `recipes/wikitree-cross-site-identifier-links.md` — Choose the correct Wikidata identifier or FamilySearch web-link field for a verified WikiTree match and check the saved destination.
 - `recipes/wikitree-extension-profile-evidence-audit.md` — Trace incoming links, compare family timelines and check profile citations using the WikiTree Browser Extension.
+- `recipes/wikitree-api-relationship-review.md` — Audit WikiTree API ancestor pages and compare the reported links in a connection path within the approved access.
 - `recipes/wikitree-sourcer-record-and-reference-search.md` — Search FamilySearch from a historical WikiTree profile or Ancestry record and audit an existing Sourcer citation batch.
 - `recipes/wikitree-fan-chart-sourcing-audit.md` — Use WikiTree Tree Apps to triage source and style flags across a historical pedigree and select the profiles whose sources need inspection.
 - `recipes/wikitree-one-name-study-worklists.md` — Find a WikiTree One Name Study, read its inclusion rules, and use its worklists to test how candidate families connect.
@@ -778,6 +779,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-petty-sessions-and-dog-licences.md` — Find an Irish household locality in Petty Sessions Order Books and the separate registers of dog licences.
 - `recipes/irish-probate-and-deed-recovery.md` — Recover an Irish will, administration or deed after the 1922 losses through surviving calendars, will books and the Registry of Deeds.
 - `recipes/irish-huguenot-register-recovery.md` — Find the published register for a French Protestant congregation in Ireland and match its coverage to the event you need.
+- `recipes/irish-local-authority-and-library-records.md` — Route Dublin County Council files and grand jury volumes to Fingal and distinguish archive holdings from local studies catalogue results.
 - `recipes/irish-chief-secretary-registered-papers.md` — Find Irish Chief Secretary correspondence by index, annual register and linked papers, and check access by year and subseries.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
@@ -1238,7 +1240,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/family-archives-material-storage.md` — Choose protective enclosures for fragile family originals while preserving the evidence that links loose items to their original homes.
 - `recipes/family-interviews-and-oral-tradition.md` — Record a relative's interview, a supplied recording or an inherited story with its speaker, prompter and chain of transmission.
 - `recipes/family-papers-and-bible-register-dating.md` — Separate writing, mailing and event dates in letters, envelopes, address books, family Bible registers and inscribed books.
-- `recipes/family-photograph-attribution-and-dating.md` — Attribute and date an inherited family photograph from captions, provenance and the photographer's imprint.
+- `recipes/family-photograph-attribution-and-dating.md` — Attribute and date an inherited family photograph and recover the camera location from embedded GPS.
 - `recipes/heraldic-arms-bearer-attribution.md` — Trace a crest or coat of arms from an artifact to a recorded bearer and test whether that bearer belongs to the researched branch.
 - `recipes/heraldic-arms-bearer-recovery.md` — Trace arms on a gravestone or in a genealogy to a documented bearer, then test descent under the relevant heraldic authority.
 - `recipes/mylio-historical-photo-date-and-worklist.md` — Use Mylio Photos to keep uncertain original photo dates, review queues, event groups and a local backup for a scan project.

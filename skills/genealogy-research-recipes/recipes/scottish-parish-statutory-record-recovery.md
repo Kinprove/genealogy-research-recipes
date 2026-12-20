@@ -82,10 +82,13 @@ year and include the preceding year because the birthday may still have been ahe
 range when the reported age is uncertain. Try any middle name shown on the marriage entry, then
 repeat without it if needed [S61], [S62].
 
-When two census households fit the parents’ names, use the birth entry’s address and any recorded
-occupation for the father to test both. Compare the house number where available and allow for a
-move or an occupation change between the birth and census. Keep the candidate open if only the
-parents’ names agree [S44].
+When two census households fit the parents’ names, first identify whose address the birth entry
+gives. Record the place of birth, the informant’s stated qualification and any separate informant
+residence in their own fields. If the entry gives the parents’ usual residence, as the 1855 form
+provides for, record that separately [S44]. Use a place as evidence of the parents’ residence only
+when the record identifies it as theirs. Compare the house number where available and any recorded
+occupation for the father. Allow for a move or an occupation change. Keep the candidate open if
+only the parents’ names agree.
 
 ## Classify each OPR entry from the image
 

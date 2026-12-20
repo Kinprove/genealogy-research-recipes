@@ -20,7 +20,13 @@ router: {"section": "Research method", "group": "Evidence and proof", "order": 4
 
 Read the closing attestation before assigning any signature or mark. From the available excerpt, take the roles from the act before attributing the hands [S1†]. In marriage acts identify the spouses and witnesses. In birth and death acts identify the declarants and witnesses. Distinguish each from the registrar. Record whether each party signed, made a mark described in the act, was expressly excused, or has no explained signature. Use the actual explanation, such as a stated inability to write or sign. In one 1814 Piedmont marriage act, only the witnesses could sign [S2] [S3].
 
+**Read both signatures in a Portuguese pastoral visitation deposition.** The account of a completed devassa deposition describes the denouncer signing, possibly with a cross, and the visitor signing separately. When viewing the original, assign each mark or signature only if the closing words or layout identify the signer. Leave the cross unassigned if that link is unclear. [S9]
+
 **Read an endorsement alongside the receipt.** Inspect both faces if they survive, or record the court's separate descriptions of the receipt and endorsement. The Århus court-book edition for 21 March 1667 reports a 6 March receipt for interest on a stated principal, and an endorsement saying that Kirsten Pedersdatter refused to sign despite acknowledging that interest had been paid [S4]. Record the payment and period it covers, the principal amount, and the reported refusal as separate observations. Verify any attribution of handwriting from the document itself.
+
+**Distinguish a pay order from its acknowledgment.** In Soveral’s Casa da Trofa account, D. Luiz de Meneses ordered forty pardaus of pay on 22 September 1522 and Gomes Martins de Lemos reportedly signed for receipt. Record the order’s date, issuer and amount separately from the reported signer. Look for an acknowledgment date, amount and signing capacity on the instrument itself. [S10]
+
+**Read the deposit receipt in a Portuguese habilitação de genere.** Check the receipt for the number of the Câmara deposit book and the deposit entry. The account names earlier Câmara signing arrangements involving the deposit treasurer and the justifications judge or Câmara clerk, and reports the Mitra treasurer from 1842. Use the period to choose which office names to look for, then identify the actual signer from the receipt. [S11]
 
 **Record signing and oral acknowledgment separately.** The Randers glovers' guild approval of 26 March 1734 reports collectively that the masters signed the agreement of 19 March in their own hands and acknowledged it orally at the meeting [S5]. Attribute both acts to the group as stated. Consult the agreement and its subscriptions before assigning a physical signature to an individual master.
 
@@ -29,6 +35,8 @@ Read the closing attestation before assigning any signature or mark. From the av
 ## Trace the signed instrument
 
 When two court entries refer to a signed instrument, log the terms and attributed hand under each sitting. In Rasmus Trøye’s case against Anne Rasmusdatter, the Århus entries for 3 and 17 March 1636 report 22 and 23 daler, respectively. Both name Anne as the issuer and attribute the subscription to Birgitte Jensdatter. The reported document dates are `x/1 1635` and `1635`. Carry both locators to the original entries and seek the underlying instrument before identifying the amount, date or hand [S4].
+
+**Compare a lease opening with its reported subscription.** The published Lyngbygård Gods lease abstract for Hasle on 13 March 1723 opens with Søren Rasmussen, described as born in Roe, and reports a signature in Søren Jensen Roede’s own hand. Keep each name in its stated role and attribute both readings to the abstract. Inspect the original lease before identifying the signer, relating the names or inferring writing ability. [S12]
 
 ## Bound the inference about writing ability
 

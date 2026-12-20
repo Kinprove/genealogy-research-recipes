@@ -191,6 +191,8 @@ Treat burial separately. In the Archdiocese of Philadelphia, the archdiocesan ce
 
 **Mérida–Badajoz ordination files.** Keep the search open after a miss in Fernando Castón's card file, where cards have been misfiled or lost [S86 @2026-11-23]. In the diocesan fonds, open *Expedientes de órdenes sacerdotales* and check every box and *expediente* range that covers the target year [S87 @2026-11-23]. Search the downloadable inventory by name across boxes and record the full box and *expediente* locator for each candidate [S88 @2026-11-23]. The detailed inventory lists files dated 1738 in box 7, whose summary range is 1731–1733. [S87 @2026-11-23], [S88 @2026-11-23]
 
+**Évora ordination inquiries.** In Diligências de Estilo de Vida e Costumes, check the parish priest’s assessment, witness list and examinations separately. The collection description says examinations were taken where applicants lived or had lived. Record the examiner’s location separately from an expressly stated residence and date. Attribute statements about conduct, a promise of marriage or an impediment to their speakers. [S253]
+
 Before you record "not found", check:
 
 - **Closure period.** The Southwark diocesan guidance sets a 110-year restriction on information from parish registers and lists exceptions [S53 @2026-11-19]. A 2021 presentation gave 1907 as a collection endpoint [S13 @2026-11-19]. Findmypast's baptism list gives a later end for individual parishes, including 1916 for Holbeck, St Francis [S54 @2026-11-19]. Check the parish and record type before interpreting a missing year.

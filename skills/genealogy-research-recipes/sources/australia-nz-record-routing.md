@@ -117,6 +117,8 @@ The decision order, the today's-registry rule, the miss-is-not-negative readings
 - **S108:** Findmypast, [Emigrants from Hamburg to Australasia 1850-1879](https://www.findmypast.co.uk/articles/world-records/full-list-of-australia-and-new-zealand-records/travel-and-migration/emigrants-from-hamburg-to-australasia-1850-1879), collection description read 2026-12-12. Describes the departure index’s years, destination coverage, Western Australia exclusion and inclusion of lists that lack Australasian counterparts.
 - **S109:** Kirsten Perris, State Library of Queensland, [Having trouble finding immigrant arrivals in the 1860s?](https://www.slq.qld.gov.au/first5forever/having-trouble-finding-immigrant-arrivals-1860s), 2022-08-05, library guidance read 2026-12-12. Recommends the Kopittkes’ transcriptions of Hamburg departures as a route when the Queensland State Archives arrival lists have gaps.
 
+- **S110:** [National Library of Australia, Newspapers for family history](https://www.library.gov.au/learn/adults/lifelong-learning/newspapers-family-history). Part 2 transcript’s final search tips read in the public capture on 2026-12-20. The presenter recommends event descriptions, place names and businesses as contextual Trove keywords. The webinar adds no worked performer search in this passage.
+
 ## Credits
 
 - Community sources S34 — Third-party content, rights retained by its owners; short attributed paraphrases of the inspected text excerpts (adapted)
@@ -135,3 +137,4 @@ The decision order, the today's-registry rule, the miss-is-not-negative readings
 - Ancestry Unpacked Tips 16, cited as S99 — Third-party content, rights retained by the rights holder (adapted)
 - Your DNA Guide, Finding Living People in Australia, cited as S102 — Third-party content, rights retained by the rights holder (adapted)
 - James M. Beidler, MyHeritage Magazine, Researching German Ancestors on MyHeritage, cited as S106 — Third-party content, rights retained by the rights holder (adapted)
+- National Library of Australia (S110) — Contextual search guidance paraphrased from the webinar transcript (adapted)

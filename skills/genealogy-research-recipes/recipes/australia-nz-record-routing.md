@@ -187,9 +187,13 @@ Search the ship name and sailing date for another passenger’s diary, journal o
 
 ## 8. Search Trove and Papers Past inside their digitised runs
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The exact search terms go to Trove. Start with public terms that, taken together, do not identify anyone living or possibly living. If a needed term or combination could identify such a person, clear the recipient and exact query under the [privacy gate](../SKILL.md#privacy-gate) before entering or repeating it. Apply this check to name, wildcard and gazette queries too. If you cannot clear it, browse digitised issues by public title and date.
+
 - **Use Trove (Australia) and Papers Past (New Zealand) for family notices and shipping arrivals.**
 - **Read each title's digitised run before you search it.** A zero-hit search outside that run is a coverage gap, not a negative.
 - **Treat a DigitalNZ API search of Papers Past as a first pass.** A key is optional for public content but recommended for regular use [S15]. Re-run any miss on the Papers Past site, and check each hit on the Papers Past page image with the newspaper recipe.
+
+- **Search Trove by context after a name miss.** Run a separate Trove keyword search using the terms checked above, such as a known place, business name or words describing the event [S110]. Check the item on the page image for wording that identifies the person and their connection to the event.
 
 - **Search Trove's government gazettes as a lane of their own, not only its newspapers.** The National Library of Australia lists certificates of naturalisation, employment notices and military service among what they hold [S27 @2026-11-12] [S29 @2026-11-12]. Its gazette guide adds bankruptcies, company registrations and Public Service appointments. On Trove the Commonwealth gazette runs 1901–2012 and New South Wales 1832–2001; Victoria's, for 1836–1997, are on a State Library Victoria site instead [S28 @2026-11-12].
 

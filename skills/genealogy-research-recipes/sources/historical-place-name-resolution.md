@@ -569,6 +569,8 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 - **S508:** Australian National Herbarium, [Robinson, Isaac Dunsmure](https://www.anbg.gov.au/biography/robinson-isaac-dunsmure.html). Read the opening biography and the reproduction of The Daily Telegraph, 25 November 1912 on 2026-12-20. Reports death at sea on 19 November and gives Norfolk Island and Sydney as voyage references. The individual original newspaper page and ship’s records were outside this check.
 - **S509:** Susan Prior, Norfolk Island Time, [Isaac Robinson](https://www.norfolkislandtime.com/blog/2024/11/24/isaac-robinson-the-man-credited-with-bringing-the-thanksgiving-tradition-to-norfolk-island). Read the reproduced Evening News report, 23 November 1912, p. 8 on 2026-12-20. Reports the captain’s departure from Vila, Robinson’s death during the voyage and a separately positioned burial at sea. The original issue and precise leg at death were outside this check.
 
+- **S510:** Kirstin Nørgaard-Pedersen, hosted by Erik Brejl, [Fjerde Rytterregiments kop-, kvæg- og rentepengeskat 1678](https://www.brejl.dk/Bjarne/bkopskat.rtf). Frozen published text read 2026-12-20. 2001 edited transcription, editorial place-name note in the opening. The fourth edition of Trap Danmark, 1929 map sheets and original locality lines were outside the check.
+
 ## Credits
 
 - GenealogiaFB / Paulo César Martins and Xunta de Galicia, Nomenclátor lookup (S501–S503) — Reuse licences not verified. Resource guidance, file fields and documented geographic scope paraphrased with attribution (adapted)
@@ -722,3 +724,4 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 - Central Statistical Committee of the Ministry of Internal Affairs and Imperial Academy of Sciences, cited as S495, S499 and S500 — Public-domain locality tables, names and physical settings cited with attribution (adapted)
 - Zürich State Archives (S504) — Public place-name project guidance paraphrased with attribution (adapted)
 - GeoNames, Tasmanian Legislation Online, the Australian National Herbarium and Susan Prior (S505–S509) — Gazetteer guidance, historical notes and reproduced accounts paraphrased with attribution (adapted)
+- Kirstin Nørgaard-Pedersen, hosted by Erik Brejl (S510) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)

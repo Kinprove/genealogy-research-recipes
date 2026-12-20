@@ -11,6 +11,14 @@
 - **S7:** Bjarne Nørgaard-Pedersen, [Kær herreds tingbøger 1631–1635](https://www.brejl.dk/Bjarne/kaer.html), edition on Erik Brejl’s site. The 2 August 1631 Christen Christensen Hjulmand entry before marker (194) was read 2026-12-19. The report gives a loss around Christmas and says the signet had returned to him by the notice. The original and any intervening sealed writings were outside this check.
 - **S8:** Bjarne Nørgaard-Pedersen, [Viborg Landstings dombøger, Række C, del 2](https://www.brejl.dk/Bjarne/viblandC2.html), edition on Erik Brejl’s site. Folio 40 (Peder Ibsen’s proceeding) and the 28 February 1638 entry at folio 54 (the Skodborg ruling concerning Niels Tomasen) read 2026-12-19. The court describes paper in the wax at folio 40 and leaves the seal closed. The separate folio 54 recital attributes the guided-hand account to Tomasen and records the appellate disposition. The original instruments and hands were outside this check.
 
+- **S9:** GenealogiaFB, [Visitas e Devassas](https://genealogiafb.blogspot.com/2015/09/visitas-e-devassas.html). Frozen published text read 2026-12-20. September 2015, paragraph beginning Terminado o inquérito. The description distinguishes the denouncer’s cross or signature from the visitor’s signature. The original depositions were outside the check.
+
+- **S10:** Manuel Abranches de Soveral, [Casa da Trofa, Parte 6](https://www.soveral.info/casadatrofa/trofa6.htm). Frozen published text read 2026-12-20. Gomes Martins de Lemos, pay order dated 22 September 1522 and the following acknowledgment attribution. The original instruments and hand were outside the check.
+
+- **S11:** GenealogiaFB, [O que são as Inquirições de Genere](https://genealogiafb.blogspot.com/2015/03/o-que-sao-as-inquiricoes-de-genere.html). Frozen published text read 2026-12-20. Processo, deposit-receipt paragraph with the reported 1842 change, and the next sentences giving the deposit book and entry numbers. Original receipts and jurisdictional authority were outside the check.
+
+- **S12:** Published on Erik Brejl’s site, [Lyngbygård Gods Fæstebreve](https://www.brejl.dk/Bjarne/blyngbyg.rtf). Frozen published text read 2026-12-20. Hasle entry dated 13 March 1723, opening name and subscription note. The original lease, hand and signatory capacity were outside the check.
+
 ## Credits
 
 - Cited community and institutional sources — Guidance and record descriptions paraphrased with attribution (adapted)
@@ -19,3 +27,6 @@
 - Bjarne Nørgaard-Pedersen and Erik Brejl, Hvetbo, Kær and Viborg editions (S6–S8) — Reuse licences not verified. Historical notices, evidence and dispositions paraphrased with attribution (adapted)
 - Bjarne Nørgaard-Pedersen’s Århus court-book edition (S4) — Short quotation `herefter denne dag`, with source attribution and rights retained by the holder (quoted)
 - Bjarne Nørgaard-Pedersen’s Hvetbo court-book edition (S6) — Short quotation `fra i dag`, with source attribution and rights retained by the holder (quoted)
+- GenealogiaFB (S9, S11) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- Manuel Abranches de Soveral (S10) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- Published on Erik Brejl’s site (S12) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
