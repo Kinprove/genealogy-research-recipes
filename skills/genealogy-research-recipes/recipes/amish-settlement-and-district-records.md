@@ -4,8 +4,8 @@ title: "Trace Amish settlements and church districts"
 summary: "Distinguish a settlement from its districts, and use dated directories and settlement correspondence to corroborate a historical household."
 kind: "records"
 scope: {"platforms": [], "tasks": ["Amish population tables", "Amish church directory", "discontinued Amish settlements"]}
-privacy: "living-person"
-gates: ["privacy-transfer"]
+privacy: "none"
+gates: []
 guardrails: [{"id": "AMISH-SETTLEMENT-AND-DISTRICT-RECORDS-01", "text": "Require a dated record that names the person and supports residence in the settlement."}]
 handoff: ["us-church-record-custody", "historical-place-name-resolution", "newspaper-finder-title-coverage"]
 checked: "2026-12-20"
@@ -22,13 +22,15 @@ Start with the place, county and date of the record. The Young Center at Elizabe
 
 Open the relevant Young Center profile for the reference month and any prose comparison with the prior year [S1 @2026-12-20]. Use the separate dated table for state or province rows and the **Settlements**, **Districts** and **Estimated Population** columns [S2 @2026-12-20]. Use the state, county and settlement table to identify a specific community. Record the edition, row, geographic scope, unit and date of inspection [S4 @2026-12-20].
 
-The Young Center's 2025 tables separate the United States and Canada from the South America block, which lists Bolivia. The scope note covers adults and children in horse-and-buggy Amish groups and excludes car-driving groups such as Beachy Amish and Amish Mennonites [S2]. For a membership rate, use baptized membership for the same place and period as the denominator. The Young Center distinguishes that population from the estimate that includes children and unbaptized teens [S5].
+The Young Center's 2025 tables separate the United States and Canada from the South America block, which lists Bolivia. The scope note covers adults and children in horse-and-buggy Amish groups and excludes car-driving groups such as Beachy Amish and Amish Mennonites [S2]. The Young Center distinguishes baptized members from the population estimate that includes children and unbaptized teens [S5]. To find the share of residents who are baptized members, divide the number of baptized members by the total number of residents in the same defined group, place and period. For example, 60 baptized members among 100 residents gives 60%. For youth retention, use the youth cohort the measure follows [S5].
 
 ## Follow changes in the names and boundaries
 
 Before comparing districts or population across years, check whether both editions assign the same churches to the settlement. The Young Center's Lancaster-area count for 2024 removes southeastern York County districts from the 2023 definition [S6]. In the 2024 state and county table, check the York County **Airville–Delta** row separately from **Glen Rock / New Freedom** [S4]. Require dated evidence of a move before attributing a population change to relocation.
 
-If the district name or number changes, look for a dated division notice and follow both designations. In an Indiana example from *Die Blatt*, Erik Wesner shows how a notice identifies the new district number and describes the dividing roads [S7]. The Ohio Amish Library lists *Die Blatt* among its periodicals. Check whether it holds the issue for the change you are tracing [S8 @2026-12-20].
+If the district name or number changes, look for a dated division notice and follow both designations. In an Indiana example from *Die Blatt*, Erik Wesner shows how a notice identifies the new district number and describes the dividing roads [S7].
+
+The Ohio Amish Library lists *Die Blatt* among its periodicals. Check whether it holds the issue for the change you are tracing [S8 @2026-12-20].
 
 ## Check the directory or settlement column for the date
 

@@ -10,7 +10,7 @@
 
 - **S4:** Young Center, [Amish Population in the United States by State, County, and Settlement, 2024](https://groups.etown.edu/amishstudies/files/2024/08/Amish-Pop-2024_by-state-and-county_c.pdf#page=10). Pennsylvania rows, PDF p. 10, read 2026-12-20. The table provides distinct York County rows for Airville–Delta and Glen Rock / New Freedom.
 
-- **S5:** Young Center, [Frequently Asked Questions](https://groups.etown.edu/amishstudies/frequently-asked-questions/). The answer to “How many Amish live in North America?” read 2026-12-20. Used for the distinction between the estimated population and baptized adult membership.
+- **S5:** Young Center, [Frequently Asked Questions](https://groups.etown.edu/amishstudies/frequently-asked-questions/). The answers to “How many Amish live in North America?” and “Is the Amish population growing?” read 2026-12-20. Used for the distinction between the estimated population and baptized adult membership, and for the separate youth retention measure.
 
 - **S6:** Young Center, [Twelve Largest Settlements, 2024](https://groups.etown.edu/amishstudies/twelve-largest-settlements-2024/). Lancaster County area row and note beneath the table read 2026-12-20. The note explicitly explains the 2023–2024 change in definition and the separate treatment of southeastern York County.
 

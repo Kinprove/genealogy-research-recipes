@@ -1203,7 +1203,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [american-revolutionary-loyalist-record-recovery](skills/genealogy-research-recipes/recipes/american-revolutionary-loyalist-record-recovery.md) | record catalogues and documentation | — | — | — | — | — |
 | [american-voter-register-eligibility](skills/genealogy-research-recipes/recipes/american-voter-register-eligibility.md) | record catalogues and original images | — | — | — | — | — |
 | [americanancestors-collection-routing](skills/genealogy-research-recipes/recipes/americanancestors-collection-routing.md) | American Ancestors | — | — | third-party-tool | — | required |
-| [amish-settlement-and-district-records](skills/genealogy-research-recipes/recipes/amish-settlement-and-district-records.md) | published settlement tables and title-level holdings | — | — | — | — | required |
+| [amish-settlement-and-district-records](skills/genealogy-research-recipes/recipes/amish-settlement-and-district-records.md) | published settlement tables and title-level holdings | — | — | — | — | — |
 | [amsterdam-archival-record-recovery](skills/genealogy-research-recipes/recipes/amsterdam-archival-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [amsterdam-sephardic-notarial-deed-recovery](skills/genealogy-research-recipes/recipes/amsterdam-sephardic-notarial-deed-recovery.md) | Amsterdam notarial catalogues and original deeds | — | — | third-party-tool | — | required |
 | [ancestry-accepted-hint-cleanup](skills/genealogy-research-recipes/recipes/ancestry-accepted-hint-cleanup.md) | public collections and documentation | — | — | third-party-tool, link | — | required |
