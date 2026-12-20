@@ -876,6 +876,13 @@ class InventoryTests(unittest.TestCase):
             self.assertIn(step, correction)
         offsets = [correction.index(step) for step in steps]
         self.assertEqual(offsets, sorted(offsets))
+        audience = correction.split("Before unlinking, establish who could hear the recording", 1)[1]
+        before_unlink = audience.split(unlink_action, 1)[0]
+        self.assertIn("whether losing a link to a living person could widen access in a public tree", before_unlink)
+        self.assertIn("the release covers that audience’s access to the exact recording and any transcript", before_unlink)
+        self.assertIn("obtain authorization for a supported recording restriction first", before_unlink)
+        self.assertIn("its protection does not depend on the link to be removed", before_unlink)
+        self.assertIn("Keep unlinking pending if that restriction cannot be verified", before_unlink)
         self.assertIn("even when the media, details and audience match approval", correction)
         self.assertIn("If a restriction leaves excess access or an unsafe association visible", correction)
         self.assertIn("while an unapproved profile link remains saved, keep the link unresolved and hold dependent sharing", correction)
@@ -1158,6 +1165,11 @@ class InventoryTests(unittest.TestCase):
                                  "on FamilySearch", "if the consent basis is unknown", audience, pending):
                     self.assertIn(required, gate)
                 self.assertIn("verifying any required interview release", before_action)
+        restore_gate = recovery.split("Before restoring a deleted Memory,", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("For every interview that could become reachable", restore_gate)
+        self.assertIn("interviews reachable through returning profile, tag or album associations, including after a photo restoration",
+                      restore_gate)
+        self.assertIn("its use on FamilySearch through the returning route, and everyone who may regain access", restore_gate)
         self.assertIn("For a native FamilySearch story, follow the [Write a Story workflow and its privacy gate]", recovery)
         story = section(text, "### Write a story with photos")
         story_gate = story.split("<!-- privacy-gate: upload, link, publish -->", 1)[1].split("\n\n", 1)[0]
