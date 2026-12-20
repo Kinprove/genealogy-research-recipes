@@ -78,7 +78,7 @@ If the court listing lacks the older *lagfartsbok*, check the *inskrivningsdomar
 
 To check ArkivDigital’s archive catalogue, use its documented *Arkivsökning* and look for the creator’s historical name, with the *Län* filter where available. ArkivDigital’s public guide describes the *Arkivtyp* and *Län* filters. [S39 @2026-12-20]
 
-Eva Johansson’s 2018 walkthrough used *Inskrivningsdomare* as the archive type and narrowed by county and court district. Confirm that the current viewer offers those controls before applying that example. [S29]
+The indexed text of Eva Johansson’s 2018 walkthrough describes using *Inskrivningsdomare* as the archive type and narrowing by county and court district. Confirm that the current viewer offers those controls before applying that example. [S29]
 
 A miss in the land-title book index leaves the earlier court search open. The orders for *lagfartsböcker* and *inteckningsböcker* date to 1875 and took effect on 1 January 1876. For an earlier transfer, browse the court's *lagfartsprotokoll*, *inteckningsprotokoll* or *småprotokoll*, and check the *dombok* when the separate series is absent [S1], [S2], [S3].
 
@@ -88,7 +88,7 @@ For a transfer in 1701–1799, search by the farm's period name for *uppbud* and
 
 ## Trace the transfer
 
-When the online index misses a rural holding, check the opening leaves of the period *lagfartsbok* for an alphabetical property register. In Johansson’s example, the register points from Buskabygd No. 1 in Gällared parish to p. 87 of Faurås *häradsrätt*, CIb:15 (1875–1930). [S29]
+When the online index misses a rural holding, check the opening leaves of the period *lagfartsbok* for an alphabetical property register. The indexed text of Johansson’s account points from Buskabygd No. 1 in Gällared parish to p. 87 of Faurås *häradsrätt*, CIb:15 (1875–1930). Verify the entry against the original register image before citing it. [S29]
 
 Copy any fractional *mantal* with the holding named in the entry. Keep the fiscal assessment separate from any separately stated ownership share. Use the deed or survey to establish acreage, boundaries and buildings. [S19] [S34]
 
@@ -104,7 +104,7 @@ When a title entry names a *stärbhus* as the transferor, record the estate of t
 
 For a pre-1875 sale, look for the *köpebrev* in the protocol, its attachments or the court’s *Inneliggande handlingar*. Record the purchase price and read any accompanying *köpekontrakt* for separate terms. The Riksarkivet guide points to the Byholma mortgage protocol of 25 January 1839, § 15, where it reports both a deed and the accompanying contract reserving a room to the sellers. [S32] [S20]
 
-When a title entry cites auction minutes as the acquisition document, use that reference to locate the minutes. Johansson’s Hallen example points to 30 April 1883 from Hallens *tingslags häradsrätt*, SE/ÖLA/10819/C III b/1, image 90001806_00045, room 7. Check the date and document type against the original title entry before retrieving the minutes. [S29]
+When a title entry cites auction minutes as the acquisition document, use that reference to locate the minutes. The indexed text of Johansson’s Hallen account and image caption point to 30 April 1883 from Hallens *tingslags häradsrätt*, SE/ÖLA/10819/C III b/1, image 90001806_00045, room 7. Check the date and document type against the original title entry, then verify the matching minutes before citing that record. [S29]
 
 Keep the last registered title dated when there is a gap after a death. Lantmäteriet’s handbook describes cases where an undivided estate remains under the deceased’s registered title across generations. Compare the probate inventory and any *arvskifte* for the parcel and share actually distributed. An heir’s interest in an undivided estate leaves acquisition of that parcel open. [S35] [S20]
 
