@@ -1294,8 +1294,11 @@ are used.
   document filtering the history by type.
 - S264. (B264) Nicole Elder Dyer, Diana Elder and Richard Miller, "RLP 218: Goldie May Subway Map with Richard Miller",
   Family Locket, <https://familylocket.com/rlp-218-goldie-may-subway-map-with-richard-miller/>.
-  Publisher’s transcript at 22:51–23:33 read 2026-12-20. Miller identifies the FamilySearch
-  event-point text as the entered place and the y-axis as the standard in the demonstrated view.
+  Publisher’s transcript at 22:51–23:33 and 30:46–31:33 read 2026-12-20. Miller identifies the
+  FamilySearch event-point text as the entered place and the y-axis as the standard in the
+  demonstrated view. He describes hiding childbirth events when assessing parent-child links,
+  because those events can assume that a child attached in the tree was already correctly placed.
+  The transcript documents the September 2022 demonstration.
 - S265. (B265) FamilySearch Help Center, "How do I tag a source in Family Tree to a specific piece of information?",
   <https://articles.familysearch.org/hc/en-us/articles/41621387477275>.
   Source tagging overview and Steps (website) read 2026-12-20. They identify Birth as a vital

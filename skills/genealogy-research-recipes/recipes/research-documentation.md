@@ -603,7 +603,9 @@ Use the user’s already authorized Goldie May extension and tree connection. Li
 
 If the Goldie May Subway Map offers a family view, use it to compare the parent and child lines that the current view offers [B259 @2026-12-20] [B260 @2026-12-20].
 
-Compare the child’s plotted birth with the parent’s dated events and the siblings’ births. Queue the original birth or baptism entries for any outliers, and look for records naming the parents before changing a relationship. Tanner’s March 2022 example identified two outlying child lines. His text gives one child’s year as 1855 and later groups both under 1755. Check each event’s entered date and original source before carrying either year into the working timeline [B260].
+Before checking for outliers, set aside chart points that place a parent at the birth solely because the tree links the child to that parent. Miller described hiding those childbirth events in a 2022 Goldie May demonstration with a FamilySearch tree [B264]. If the chart leaves the points’ sources unclear, use a local timeline of independently sourced events. Keep gaps in the parent’s whereabouts unknown, following the [timeline dependency check](evidence-proof-judgment.md#using-working-hypotheses-without-inheriting-their-assumptions).
+
+Compare the child’s plotted birth with independent records of the parent’s dated events and the siblings’ births. Queue the original birth or baptism entries for any outliers, and look for records naming the parents before changing a relationship. Tanner’s March 2022 example identified two outlying child lines. His text gives one child’s year as 1855 and later groups both under 1755. Check each event’s entered date and original source before carrying either year into the working timeline [B260].
 
 For a gap on a spouse’s line, open **Details → Vitals** on their FamilySearch profile and check the **Birth** entry for a date and place. Follow sources tagged to birth where present. Record whether the entry is missing, a field is incomplete, or the chart omits a detail present in the profile [B262 @2026-12-20] [B265 @2026-12-20].
 
