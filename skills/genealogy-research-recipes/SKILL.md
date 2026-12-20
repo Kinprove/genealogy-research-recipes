@@ -1142,6 +1142,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/spanish-language-civil-act-reading.md` — Recover delayed births and marriage investigations behind Spanish-language civil acts and distinguish event dates, witnesses and the basis of each claim.
 - `recipes/lakonia-village-church-book-recovery.md` — Search indexed Lakonia village church entries and check the event type and village coverage before drawing conclusions from a miss.
 - `recipes/latter-day-saint-patriarchal-blessing-recovery.md` — Use the Church History Library’s family blessing process and distinguish a blessing’s historical identifiers from its religious lineage and counsel.
+- `recipes/amish-settlement-and-district-records.md` — Distinguish a settlement from its districts, and use dated directories and settlement correspondence to corroborate a historical household.
 
 ### Deaths, burials and memorials
 
