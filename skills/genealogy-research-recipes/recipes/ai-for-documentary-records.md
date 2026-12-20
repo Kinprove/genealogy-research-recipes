@@ -154,7 +154,7 @@ Record a person’s recognition only as their attributed claim.
 
 After clearing the Live gate, start the spoken Gemini Live session and turn on the camera only for the view you checked in the device’s camera preview. Stop sharing if the frame or surroundings change beyond what you cleared. [S317 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> An automatic photo backup can send the unredacted still to a cloud photo library before the Gemini check. Before taking a fallback still, check the camera’s actual save destination and whether any photo service backs up or syncs it. Use a confirmed unsynced local destination, or answer the [privacy gate](../SKILL.md#privacy-gate) separately for the unredacted image and the backup service, account and audience. If neither route is cleared, read the text locally without taking a new photo. [S319 @2026-12-20]
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An automatic photo backup can send the unredacted still to a cloud photo library before the Gemini check. Before taking a fallback still, check the camera’s actual save destination and whether any photo service backs up or syncs it. Confirm that the still will stay in an unsynced location on the user’s device before taking it. If you cannot confirm a local unsynced destination, read the text locally without taking a new photo. [S319 @2026-12-20]
 
 If small print in an independently held document is unreadable in Live, keep the original. Once the capture destination is cleared, take a sharp still of the relevant text and enough surrounding context to read it.
 

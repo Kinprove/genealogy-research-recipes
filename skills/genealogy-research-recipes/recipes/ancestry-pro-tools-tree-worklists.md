@@ -70,7 +70,7 @@ For an identified neighbor with no matching profile, choose **Add new person** i
 
 ### Add the census source for a participant
 
-Before opening the Network source selector, open the participant’s **Sources** in the linked tree. Confirm that the exact census citation is attached to that profile and identifies the verified row. A participant can appear in the selector because of a different saved source. If the census is missing, use the authorized initial attachment below when you can verify the row and clear the destination. Otherwise leave the citation local and stop. [S20 @2026-12-20]
+Before opening the Network source selector, open the participant’s **Sources** in the linked tree. Confirm that the exact census citation is attached to that profile and identifies the verified row. A participant can appear in the selector because of a different saved source. If the verified citation is already attached, continue at the privacy gate immediately before **Add from saved sources**. If the citation is missing, use the initial attachment below when you can verify the row and clear the destination. If that missing citation cannot be verified or authorized, keep it local and stop. [S20 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: link --> Saving the census to a profile attaches the record and may add facts to that profile in Ancestry. Check the selected person, record contents, linked tree and its audience. Answer the [privacy gate](../SKILL.md#privacy-gate) before saving the attachment. [S22 @2026-12-20]
 
