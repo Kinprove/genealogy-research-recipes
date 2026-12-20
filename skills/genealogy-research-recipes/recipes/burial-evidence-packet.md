@@ -42,6 +42,10 @@ for the ordinary log and source-citation for citation construction; this packet 
 identifiers. Transcription and translation belong to ai-for-documentary-records, and identity or
 conflicting-date conclusions belong to evidence-proof-judgment.
 
+For MyHeritage lookups, have the researcher work manually in their own account. Use
+permitted independent records and notes free of MyHeritage content for assistant analysis.
+See the [manual workflow](../SKILL.md#how-to-use).
+
 ## 1. Check coverage before changing the name
 
 Choose a database that covers the plausible cemetery or locality. In JOWBR, check the cemetery
@@ -1324,11 +1328,12 @@ cemetery, and take the cemetery and plot from the cemetery's own record (Section
 description names no date range and no contributing firms or cemeteries, so a miss is not a
 negative.
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage. Answer the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
 
-For an additional Queensland index, use *Australia, Queensland Burials*, collection `20817`,
-if available in the user’s MyHeritage account. The 2024 release describes images, a death year
-and a burial date and place. Keep each in its own field and open the image if supplied. [S304]
+For an additional Queensland index, have the researcher search *Australia, Queensland
+Burials*, collection `20817`, manually in their own MyHeritage account if available. The
+2024 release describes images, a death year and a burial date and place. Have the researcher
+open any supplied image in their account and record each field separately. [S304]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A FamilySearch Queensland cemetery lookup sends the deceased’s name and any entered dates and places to FamilySearch. Answer the privacy gate in `SKILL.md` before submitting those details.
 
@@ -1363,12 +1368,12 @@ both are given. [P343 @2026-12-11] [P348 @2026-12-11] Use the City of Winnipeg�
 to check the location for those three municipal cemeteries. Leave other Winnipeg cemeteries
 in play after a miss. [P349 @2026-12-11]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage. Answer the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
 
-For Auckland, search MyHeritage’s *New Zealand, Auckland Burials*, collection `20152`, if
-available in the user’s account. The catalogue credits Auckland Council. Record whether the
-entry describes burial or cremation, and keep any plot locator with the cemetery.
-[S297 @2026-12-20]
+For Auckland, have the researcher search MyHeritage’s *New Zealand, Auckland Burials*,
+collection `20152`, manually in their own account if available. The catalogue credits
+Auckland Council. Have the researcher distinguish burial from cremation and keep any plot
+locator with the cemetery. [S297 @2026-12-20]
 
 For a Waikumete burial in 1886–1948, browse the burial records in FamilySearch collection
 `2365063`. Preserve *Waikomiti* when it appears as the cemetery name. A catalogue date span
@@ -1385,18 +1390,20 @@ by first or middle name or a death-year range if needed. The council lists Hamil
 Hamilton West and Hamilton Park at Newstead, with records back to the 1860s. Keep other
 grounds in play after a miss. [S300 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage. Answer the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
 
-MyHeritage’s 2022 release names *New Zealand, Hamilton City Burials*, collection `20174`.
-Use it as a lead if available in the user’s account, and check the supplier before treating
-agreement with a council hit as independent. [S301]
+Have the researcher search *New Zealand, Hamilton City Burials*, collection `20174`,
+manually in their own MyHeritage account if available. MyHeritage’s 2022 release names
+the collection. Have the researcher check its supplier before treating agreement with a
+council hit as independent. [S301]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage. Answer the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
 
-For a Scottish gravestone or memorial, use MyHeritage’s *Scotland, Gravestones and
-Memorials*, collection `20200`, if available in the user’s account. The catalogue describes
-photographs and transcriptions. Compare the transcription with any supplied image. Check an
-interment record before treating a commemorated person as buried there. [S302 @2026-12-20]
+For a Scottish gravestone or memorial, have the researcher search MyHeritage’s
+*Scotland, Gravestones and Memorials*, collection `20200`, manually in their own account
+if available. The catalogue describes photographs and transcriptions. Have the researcher
+compare the transcription with any image in that account. Check an independent interment
+record before treating a commemorated person as buried there. [S302 @2026-12-20]
 
 For Christchurch, search MyHeritage’s *New Zealand, Canterbury, Christchurch Burials* from 1851.
 Its entries were made public by the Christchurch City Council, so agreement with a council
@@ -2721,9 +2728,14 @@ microform inventory. Verify the actual year and entry before crediting a registe
 [S289 @2026-12-20] [S290 @2026-12-20]
 
 For a death before 1882 associated with Oak Hill, prioritize the interment record and check
-for earlier local death evidence for the year and place. Indiana’s archives distinguish
-the 1882 local recording requirement from the start of state recording in 1907. The
-statutory threshold leaves earlier local records open. [S291]
+for earlier local death evidence for the year and place. Indiana’s archives date the local
+death-recording requirement to 1882 and suggest checking newspapers and religious records
+for earlier deaths. [S291]
+
+Indiana Department of Health state death records begin in 1900. For a death before 1900,
+check the local health department in the county where the death occurred. For deaths from
+1900 through 1917, identify the city or county of death to locate the state record. State birth
+records begin in October 1907. [S314 @2026-12-20]
 
 In England and Wales, the registers of a council-run cemetery are held by the council's
 bereavement service, often called Cemeteries and Crematoria ('Cems and Crems') or Bereavement
@@ -2735,12 +2747,12 @@ Gloucestershire Archives list the cemetery records they hold [P126 @2026-11-14].
 published register first where one exists, such as Birmingham's, digitised to 2014
 [P125 @2026-11-14].
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage. Answer the privacy gate in `SKILL.md` before submitting those details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage. The researcher answers the privacy gate in `SKILL.md` before submitting those details.
 
-For Birmingham, consider MyHeritage’s *England, Birmingham Burials*, collection `20169`,
-if available in the user’s account. Its catalogue describes burials and cremations from
-1874. Keep those events separate and use the council route above to check the cemetery
-and date coverage. [S303 @2026-12-20]
+For Birmingham, have the researcher search MyHeritage’s *England, Birmingham Burials*,
+collection `20169`, manually in their own account if available. Its catalogue describes
+burials and cremations from 1874. Have the researcher keep those events separate. Use the
+council route above independently to check the cemetery and date coverage. [S303 @2026-12-20]
 
 Otherwise ask the council's bereavement service to search its registers for the grave number and
 section, giving the name, the date of death and the cemetery, as Leeds asks [P105 @2026-11-14],

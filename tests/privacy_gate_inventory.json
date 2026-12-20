@@ -9752,7 +9752,7 @@
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "third-party-tool",
-  "action": "For an additional Queensland index, use *Australia, Queensland Burials*",
+  "action": "For an additional Queensland index, have the researcher search *Australia, Queensland",
   "checkpoint": "A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage"
  },
  {
@@ -9764,7 +9764,7 @@
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "third-party-tool",
-  "action": "For Auckland, search MyHeritage’s *New Zealand, Auckland Burials*",
+  "action": "For Auckland, have the researcher search MyHeritage’s *New Zealand, Auckland Burials*",
   "checkpoint": "An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage"
  },
  {
@@ -9776,13 +9776,13 @@
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "third-party-tool",
-  "action": "For a Scottish gravestone or memorial, use MyHeritage’s",
+  "action": "For a Scottish gravestone or memorial, have the researcher search MyHeritage’s",
   "checkpoint": "A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage"
  },
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "third-party-tool",
-  "action": "Use it as a lead if available in the user’s account",
+  "action": "Have the researcher search *New Zealand, Hamilton City Burials*",
   "checkpoint": "A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage"
  },
  {
@@ -9794,7 +9794,7 @@
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "third-party-tool",
-  "action": "For Birmingham, consider MyHeritage’s *England, Birmingham Burials*",
+  "action": "For Birmingham, have the researcher search MyHeritage’s *England, Birmingham Burials*",
   "checkpoint": "A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage"
  },
  {
