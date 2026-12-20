@@ -18962,7 +18962,7 @@
  {
   "recipe": "ancestry-tree-invitation-and-access-audit.md",
   "kind": "contact",
-  "action": "use the cleared route to confirm that the recipient accepted",
+  "action": "use the cleared route to confirm that the recipient is signed in to the intended Ancestry account before they accept",
   "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
  }
 ]

@@ -36,9 +36,9 @@ When a recipient reports a missing tree invitation, confirm the owner’s tree a
 
 If the row has the correct details, follow Ancestry’s linked email troubleshooting, then choose **Reinvite** from the row’s **Tools** when the retry is cleared. [S1 @2026-12-20]
 
-If the row has incorrect details and the removal is authorized, choose **Remove from list** for that row. After clearing the corrected destination, send a new invitation using the verified Ancestry display name or email address. [S1 @2026-12-20]
+If the row has incorrect details and the removal is authorized, choose **Remove from list** for that row. Reopen **Invitations** and verify that the incorrect row is gone before sending a replacement. If the row remains, keep the replacement pending and record the earlier access as unverified. A missing row still leaves an earlier link’s access unverified. After clearing the corrected destination, send a new invitation using the verified Ancestry display name or email address. [S1 @2026-12-20]
 
-After either direct retry, use the cleared route to confirm that the recipient accepted from the intended Ancestry account and opened the intended tree from **Trees** in that account. Record acceptance of the specific retry and opening the tree separately. If the recipient cannot confirm access, keep it unverified. [S1 @2026-12-20]
+After either direct retry is sent, use the cleared route to confirm that the recipient is signed in to the intended Ancestry account before they accept. If the account changes, repeat the privacy check before proceeding. After acceptance, confirm that they opened the intended tree from **Trees** in that same account. Record acceptance of the specific retry and opening the tree separately. If the recipient cannot confirm access, keep it unverified. [S1 @2026-12-20]
 
 If delivery still fails, use the [cleared link route above](#send-an-invitation-link-to-one-recipient) for the same verified person. Keep any earlier link’s outstanding access unverified until you can establish its state. [S1 @2026-12-20]
 
