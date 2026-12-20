@@ -19044,6 +19044,84 @@
   "checkpoint": "The formal search application may disclose the subject's identifiers and consent"
  },
  {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "contact",
+  "action": "ask the Landesarchiv branch which emigration-permission",
+  "checkpoint": "An emigration-fonds inquiry to the Landesarchiv Baden-Württemberg shares the requester’s name and contact details"
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "search Meyers using only the public town name",
+  "checkpoint": "A Meyers Gazetteer lookup sends the place term to the site."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "search Ancestry’s Hamburg departure collection by passenger name",
+  "checkpoint": "A Hamburg passenger search sends the deceased traveler’s name and any entered voyage details to Ancestry."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "use the Sourcer popup in read mode",
+  "checkpoint": "Sourcer can read the open WikiTree page, and the search sends selected name, date, place or relative terms to FamilySearch."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "select **Search FamilySearch** for its default search when offered",
+  "checkpoint": "Sourcer can read the open WikiTree page, and the search sends selected name, date, place or relative terms to FamilySearch."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "enter only approved terms in a manual search",
+  "checkpoint": "Sourcer can read the open WikiTree page, and the search sends selected name, date, place or relative terms to FamilySearch."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "choose **Search the same collection for the same record** and select FamilySearch if Sourcer offers it",
+  "checkpoint": "Sourcer can read the open Ancestry record."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "try a cleared manual search without that place filter",
+  "checkpoint": "Sourcer can read the open Ancestry record."
+ },
+ {
+  "recipe": "scottish-highland-tenant-and-emigration-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the NRS catalogue for the historical proprietor",
+  "checkpoint": "A catalogue query sends the entered historical estate, proprietor, place, dates and references to NRS, Discovery or FamilySearch."
+ },
+ {
+  "recipe": "scottish-highland-tenant-and-emigration-records.md",
+  "kind": "third-party-tool",
+  "action": "search the FamilySearch Catalog by the public place or estate keyword",
+  "checkpoint": "A catalogue query sends the entered historical estate, proprietor, place, dates and references to NRS, Discovery or FamilySearch."
+ },
+ {
+  "recipe": "scottish-highland-tenant-and-emigration-records.md",
+  "kind": "third-party-tool",
+  "action": "look for the proprietor or estate in the Discovery catalogue",
+  "checkpoint": "A catalogue query sends the entered historical estate, proprietor, place, dates and references to NRS, Discovery or FamilySearch."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "start with the vessel in\nMAUS **Shipnames**",
+  "checkpoint": "The MAUS passenger-list website receives the vessel selected from its index and the vessel, date or ports in a selected passage link."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "Open the compatible arrival-port entry before comparing",
+  "checkpoint": "The MAUS passenger-list website receives the vessel selected from its index and the vessel, date or ports in a selected passage link."
+ },
+ {
   "recipe": "ancestry-dna-match-investigation.md",
   "kind": "publish",
   "action": "save the working labels as separate colored Ancestry groups",
