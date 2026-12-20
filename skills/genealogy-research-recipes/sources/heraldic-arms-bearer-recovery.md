@@ -40,6 +40,8 @@
 
 - **S20:** Jully Ramsay, [Frälsesläkter i Finland intill stora ofreden, p. 345](https://runeberg.org/frfinl/0363.html). Project Runeberg’s digitized text of the Rosencröel entry was read 2026-12-12. Ramsay gives the family number and records that Johan Cröell was ennobled with the armorial design of his maternal grandfather, Bishop Paavali Juusten. The grant was outside the source check.
 
+- **S21:** Manuel Abranches de Soveral, [Ensaio sobre a origem dos Magalhães](https://www.soveral.info/mas/Magalhaes.pdf#page=16), §3.5.1.1, printed pp. 17–18 (PDF pp. 16–17), note 87. Read 2026-12-19. Soveral gives the grant date and grantee, points to Sanches de Baena (1872), pp. 607–608, and discusses which generation the grant’s reference to João Homem may describe. The 1872 transcription and original grant were outside this check.
+
 ## Credits
 
 - Just Genealogy, S1 — Source material paraphrased with attribution (adapted)
@@ -62,3 +64,4 @@
 - Kaisa Kyläkoski, S18 — Source material paraphrased with attribution (adapted)
 - Anders Anton von Stiernman, S19 — Public-domain work identified by its bibliographic record (adapted)
 - Jully Ramsay, S20 — Source material paraphrased with attribution (adapted)
+- Manuel Abranches de Soveral, S21 — Reuse licence not verified. The transcription locator and ambiguity paraphrased with attribution (adapted)
