@@ -18789,7 +18789,13 @@
   "recipe": "published-book-catalogue-and-full-text-discovery.md",
   "kind": "third-party-tool",
   "action": "For a name-free context pass, enter the period terms only",
-  "checkpoint": "The historical name, place, year and keywords entered for Full Text Search go to Ancestry."
+  "checkpoint": "The historical name, place, year and keywords entered for Full Text Search go to Ancestry. A collection search also sends any entered terms to Ancestry."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "use its own search form",
+  "checkpoint": "The historical name, place, year and keywords entered for Full Text Search go to Ancestry. A collection search also sends any entered terms to Ancestry."
  },
  {
   "recipe": "published-book-catalogue-and-full-text-discovery.md",
