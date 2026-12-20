@@ -24,7 +24,7 @@ Before selecting the file, use the [outstanding-invitation check](ancestry-tree-
 
 Record the exact approved tree and profile identifiers locally before uploading. Keep the recording local if you cannot distinguish an approved profile from a namesake.
 
-Before selecting an audio file, check the intended tree’s [whole-tree Gallery and Linked to list](ancestry-gallery-albums.md#find-media-missing-from-a-persons-gallery) for the exact recording or any plausible copy from an earlier attempt. Verify the identity and profile links of a matching saved item separately from its visibility in a person’s Gallery. Keep a new upload pending while an existing copy or its association is unresolved. Use the existing recording’s saved-item checks when you establish that it is already in the tree.
+Before selecting an audio file, check the intended tree’s [whole-tree Gallery and Linked to list](ancestry-gallery-albums.md#find-media-missing-from-a-persons-gallery) for the exact recording or any plausible copy from an earlier attempt. Verify the identity and profile links of a matching saved item separately from its visibility in a person’s Gallery. Keep a new upload pending while an existing copy or its association is unresolved. If the exact recording is already in the tree, continue with the [saved recording checks](#verify-the-saved-recording) on that item, including the independent access check before dependent sharing.
 
 Open the intended person’s **Profile** → **Gallery**. Choose **Add Media** → **Upload Audio** where offered in the browser [S1 @2026-12-20].
 
@@ -58,7 +58,7 @@ From the authorized account, play the saved recording through to the end and com
 
 Check any offered transcript for uncleared details in the authorized view. Verify separately that its generation and availability fall within the approval for transcription, even when all of the text is accurate. If it reveals unapproved content or a transcript appears outside its approved scope, use the [correction checks](#correct-the-saved-recording) immediately. Use the same checks if the offered transcript cannot be verified and other viewers may already reach it. A missing transcript display alone leaves generation and availability unverified. If an interview release is narrowed or withdrawn, reassess permission to store the recording or transcript on Ancestry separately from permission for viewer access. Use the correction checks if either kind of permission is missing, insufficient or unverified.
 
-If the initial upload’s saved readback needs no correction, complete the [actual recording access check](#verify-actual-recording-access) before any dependent sharing.
+If the saved readback needs no correction, complete the [actual recording access check](#verify-actual-recording-access) before any dependent sharing for both a newly uploaded recording and an existing recording found in the tree.
 
 ### Correct the saved recording
 
