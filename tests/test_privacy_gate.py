@@ -639,6 +639,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Compare each affected profile’s relevant saved relationships with the recorded baseline and the approved changes", saved)
         self.assertIn("Record the saved profile, citation, facts and relationship results separately", saved)
         self.assertIn("even if only a relationship changed and the citation and facts are correct", saved)
+        relationship_access = saved.split("For each relationship added or changed by the save,", 1)[1]
+        self.assertIn("both affected linked-tree profiles before opening the Network selector", relationship_access)
+        self.assertIn("separately authorized read-only item access check for each applicable audience and exact profile route", relationship_access)
+        self.assertIn("Keep the selector closed", relationship_access)
+        self.assertIn("either route can reveal the link beyond approval or its access remains unverified", relationship_access)
         action = "Use the supported relationship control for the authorized correction"
         checkpoint = "An audience correction can change who sees the Network, linked-tree profile or census source. Correcting a census attachment can also change the citation or facts saved in the linked tree."
         entry = {"recipe": recipe, "kind": "publish", "action": action, "checkpoint": checkpoint}
@@ -1020,7 +1025,12 @@ class InventoryTests(unittest.TestCase):
         ):
             with self.subTest(phrase=phrase):
                 self.assertIn(phrase, shared)
-        self.assertIn(prerequisite, section(text, "## End all invited access for the exact account"))
+        revocation = section(text, "## End all invited access for the exact account")
+        self.assertIn(prerequisite, revocation)
+        hold = revocation.split("Keep exposure unresolved and dependent sharing and replacement invitations on hold until", 1)[1]
+        self.assertIn("the owner’s readback confirms that the exact account’s invited entry and permissions are gone", hold)
+        self.assertIn("the independent check verifies that invited access ended", hold)
+        self.assertIn("every outstanding invitation that could restore access is verified unable to do so", hold)
         self.assertIn(prerequisite, section(text, "## Restrict confirmed excess access"))
 
     def test_ancestry_retry_checks_wrong_address_even_when_current_row_is_correct(self):
@@ -1458,9 +1468,17 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Require a denial under the latest saved scope from each of those accounts", verify)
         self.assertIn("even if a different viewer has already verified a group withdrawal", verify)
         self.assertIn("Keep actions that depend on the saved scope on hold until all required same-account checks succeed", verify)
+        verify_gate = verify.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("exact recording or excerpt on FamilySearch for this viewer and the proposed access check, even for an expected denial", verify_gate)
+        self.assertIn("even if the narrator is deceased", verify_gate)
+        self.assertIn("withhold the link and leave revocation unverified for that viewer", verify_gate)
         recheck = section(text, "##### Recheck previously exposed accounts")
         self.assertIn("including a change that only narrows access", recheck)
         self.assertIn("A result from a different member of the same Family Group leaves the exposed account’s access unverified", recheck)
+        recheck_gate = recheck.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("[interview release check for this recording, viewer and use](#verify-access-after-changing-visibility)", recheck_gate)
+        self.assertIn("before contacting the account, even for an expected denial", recheck_gate)
+        self.assertIn("withhold the link and leave this account’s revocation unverified", recheck_gate)
 
     def test_inventory_entries_are_well_formed(self):
         self.assertTrue(INVENTORY)
