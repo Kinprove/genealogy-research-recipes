@@ -18,6 +18,22 @@ router: {"section": "Records by type", "group": "Slavery and the slave trade", "
 
 Use this recipe to share privately held records of enslavement and relevant family knowledge. Prepare an extract that preserves the names as written and gives a locator for the original. Keep an association in the record distinct from a family relationship inferred from it.
 
+## Contents
+
+- Review inherited papers for names
+- Publish the names with a way back to the record
+- Propose a local dataset to Enslaved.org
+- Publish a bill of sale profile on WikiTree
+- Preserve access to the source
+- Contribute family materials to 10 Million Names
+- Describe a documented parent-child relationship
+
+## Review inherited papers for names
+
+Among the enslaving family’s inherited papers already available to you, review Bibles, letters, receipts and account books alongside deeds, wills and other estate papers, following the advice from the available excerpt of Genealogy Just Ask’s deed-book guide [S11†]. Keep each account entry’s date, stated place and description of work with the name and page. Leave enslavement status open when the entry gives only a payment or an allotment. The Hampton study identifies formerly enslaved paid workers in John Ridgely’s 1829–1835 account book [S28].
+
+For a Hampton lead, look for Eliza Ridgely’s *Servants Clothing Book* (1835–1854) in the Ridgely Account Books, MS 691, at the Maryland Center for History and Culture [S29 @2026-12-19]. Use the National Park Service report’s locator “1841/A Memorandum of Hawkins Servants” to find the names, ages and stated parents. For clothing entries, browse by person in the earlier lists and by allotment date after about 1842 [S28 @2026-12-19].
+
 ## Publish the names with a way back to the record
 
 **Scope.** The community author suggests sharing names and details with genealogy groups or societies tied to the document’s place. The Beyond Kin directory takes the researched enslaver or institution as its entry point. [S1 @2026-11-18], [S2 @2026-11-18]
@@ -73,6 +89,8 @@ On the 10 Million Names homepage, select “Read More” under “Share Names of
 **Privacy gate:** <!-- privacy-gate: upload --> The submitter’s details and any family files, scans, estate records or questionnaire answers would go to 10 Million Names through its help center. The material could include living relatives’ details or a living narrator’s voice and may be made available to researchers. Apply the [privacy gate](../SKILL.md#privacy-gate) before submission and redact living-person data outside the cleared scope.
 
 Submit existing family material through the form for the matching category: GEDCOM, oral history, family notes or genealogy, or family records from a religious text such as a Bible. [S6 @2026-11-21]
+
+When permission covers sharing the extract and the image stays private, follow the advice from the available excerpt of Genealogy Just Ask’s deed-book guide to contribute the recorded information [S11† @2026-12-19]. Attach the source-cited extract as a Word or PDF file in “I’d like to upload family notes or a genealogy” [S30 @2026-12-19]. Put the record type, date and locality in the title or description and the locator for the original in the file. Under **This submission includes**, select “Information about enslaved individuals” only when the submitted material documents enslavement. If the extract contains only uncorroborated wage or clothing entries, leave that option unchecked, select “I am unsure” and explain in **Description** what the entries record and why the person’s status remains open [S30 @2026-12-19].
 
 Use the family history questionnaire when the user has relevant family knowledge and no tree, notes or image to share. Enter family members’ names only if they are known to be deceased. Mark uncertain names or places with a question mark. [S7 @2026-11-21]
 
