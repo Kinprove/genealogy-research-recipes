@@ -1623,7 +1623,7 @@ Reuse a grant or denial from the visibility-change workflow only if it meets the
 
 #### Tag a person in a photo
 
-**Privacy gate:** <!-- privacy-gate: link --> Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch. Clear the exact displayed name and profile association for that Memory’s viewers before entering the name or adjusting the tag. Add or adjust the tag only after the saved setting and applicable independent access checks confirm the approved audience.
+**Privacy gate:** <!-- privacy-gate: link --> Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch. Clear the exact displayed name and profile association for that Memory’s viewers before entering the name or adjusting the tag. Add or adjust the tag only after the saved setting and applicable independent access checks confirm the approved audience. If the photo can be reached with an interview or story and its tag could identify the narrator, use the [interview release check for a proposed tag](#tag-a-person-in-a-story-or-audio-file) before entering a name, saving a name-only tag or attaching a profile. Clear the proposed identification for everyone who could reach it through the photo and its associated routes. Keep the tag or profile link pending if the narrator’s terms are unknown or do not cover that identification.
 
 Before adding a tag or making a separate box adjustment, record the [complete saved tag baseline and approved change](#verify-a-saved-memory-tag).
 

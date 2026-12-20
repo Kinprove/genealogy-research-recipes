@@ -980,6 +980,12 @@ class InventoryTests(unittest.TestCase):
         deletion = correction.index("choose **Delete audio**")
         self.assertIn("seek separate authorization to remove the exact recording, transcript or both, even if playback and viewer access are already blocked",
                       correction[:deletion])
+        remove_transcript = "Use a verified removal control for the authorized scope"
+        checkpoint = ("Restricting access changes who can open the recording. "
+                      "Unlinking changes where it appears and can leave it available through the tree or other profiles.")
+        self.assertIn({"recipe": "ancestry-browser-audio-upload.md", "kind": "publish",
+                       "action": remove_transcript, "checkpoint": checkpoint}, INVENTORY)
+        check_entry(text, "publish", remove_transcript, checkpoint)
         self.assertIn("record which affected materials were verified removed and which remain or cannot be verified", correction[deletion:])
         self.assertIn("Keep unverified removal pending", correction[deletion:])
         self.assertIn("preserve the prior authorization, the observed or unverified transcription and reach", correction)
@@ -1070,6 +1076,10 @@ class InventoryTests(unittest.TestCase):
         self.assertLess(change.index(prerequisite), change.index("Choose **Save Changes**"))
         self.assertIn("You can proceed with the authorized reduction while an earlier invitation remains unresolved.", change)
         self.assertIn("keep dependent sharing pending until both checks are complete", change)
+        readback = change.split("reopen **Invitations**", 1)[1]
+        self.assertIn("If an attempted reduction still shows a verified excessive role or living-person permission", readback)
+        self.assertIn("[failed restriction response](#respond-to-a-confirmed-failed-restriction) immediately", readback)
+        self.assertIn("Keep any unreadable result unverified", readback)
 
         shared = section(text, "### Check invitations that could restore withdrawn access")
         for phrase in (
@@ -1084,6 +1094,14 @@ class InventoryTests(unittest.TestCase):
                 self.assertIn(phrase, shared)
         revocation = section(text, "## End all invited access for the exact account")
         self.assertIn(prerequisite, revocation)
+        release_check = "(#clear-interview-releases-for-a-tree-access-check)"
+        release = section(text, "### Clear interview releases for a tree access check")
+        self.assertIn("even if the narrator is deceased and even for an expected denial", release)
+        self.assertIn("that exact account, route and access-check use on Ancestry", release)
+        self.assertIn("withhold the request and leave access unverified", release)
+        self.assertLess(revocation.index(release_check), revocation.index("ask the cleared account holder"))
+        actual = section(text, "## Verify actual access from the approved account")
+        self.assertLess(actual.index(release_check), actual.index("ask the cleared collaborator to open"))
         hold = revocation.split("Keep exposure unresolved and dependent sharing and replacement invitations on hold until", 1)[1]
         self.assertIn("the owner’s readback confirms that the exact account’s invited entry and permissions are gone", hold)
         self.assertIn("the independent check verifies that invited access ended", hold)
@@ -1239,6 +1257,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("the release covers identifying the narrator through the exact displayed name or profile association on this Memory for its audience", before_tag)
         self.assertIn("even if the narrator is deceased", before_tag)
         self.assertIn("Keep both name-only tags and profile links pending if the narrator agreed only to anonymous use", before_tag)
+        photo = section(text, "#### Tag a person in a photo")
+        before_photo = photo[:photo.index("save with the green check mark")]
+        self.assertIn("If the photo can be reached with an interview or story and its tag could identify the narrator", before_photo)
+        self.assertIn("(#tag-a-person-in-a-story-or-audio-file) before entering a name", before_photo)
+        self.assertIn("Keep the tag or profile link pending if the narrator’s terms are unknown or do not cover that identification", before_photo)
 
     def test_familysearch_confirmed_wrong_tag_blocks_reliance_without_requiring_restriction(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")

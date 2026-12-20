@@ -19874,6 +19874,12 @@
  {
   "recipe": "ancestry-browser-audio-upload.md",
   "kind": "publish",
+  "action": "Use a verified removal control for the authorized scope",
+  "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
   "action": "choose **Delete audio** and confirm **Delete**",
   "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
  },
