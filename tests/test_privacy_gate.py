@@ -500,6 +500,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Independently locate the profile actually saved in the approved linked tree", mismatch)
         self.assertIn("check its saved status and who can see it", mismatch)
         self.assertIn("Check its saved Living status and applicable access from the profile itself", correction)
+        invitation_check = "(#check-outstanding-invitations-before-a-linked-tree-write)"
+        invites = section(text, "#### Check outstanding invitations before a linked-tree write")
+        self.assertIn("even if they are absent from the current roster or cannot open the tree today", invites)
+        self.assertIn("Require independent evidence for each identified outstanding attempt", invites)
+        self.assertIn("Keep the write pending if access could be restored outside the approved audience", invites)
+        self.assertLess(neighbor.index(invitation_check), neighbor.index("choose **Add new person**"))
+        self.assertLess(attachment.index(invitation_check), attachment.index("use the record’s **Save** control"))
         status = attachment.index("(#verify-the-linked-profiles-status-and-audience)")
         self.assertLess(status, attachment.index("use the record’s **Save** control"))
         self.assertLess(status, attachment.index("choose **Add from saved sources**"))
@@ -537,6 +544,10 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("when withdrawing earlier direct public profile access", attachment[:approval])
         self.assertLess(approval, attachment.index("use the record’s **Save** control for that profile"))
         self.assertIn("ask the separately cleared non-invited viewer to check the exact saved census citation", saved)
+        citation_request = saved.index("ask the separately cleared non-invited viewer to check the exact saved census citation")
+        citation_public_check = saved.index("independently verify that the chosen account has no ownership or invited access")
+        self.assertIn("can use only the cleared public route", saved[citation_public_check:citation_request])
+        self.assertIn("Withhold the request if either check is unverified", saved[citation_public_check:citation_request])
         self.assertLess(text.index(action), text.index("use the record’s **Save** control for that profile"))
         self.assertLess(text.index("use the record’s **Save** control for that profile"),
                         text.index("ask the separately cleared non-invited viewer to check the exact saved census citation"))
@@ -1366,8 +1377,20 @@ class InventoryTests(unittest.TestCase):
         outgoing = before_share.split("Compare the outgoing URL with the exact locator tested for that recipient", 1)[1]
         self.assertIn("If it differs, withhold ordinary sharing", outgoing)
         self.assertIn("(#clear-reachable-interviews-for-a-viewer-check)", outgoing)
-        self.assertIn("fresh independent access result from that exact verified account using the outgoing URL", outgoing)
+        action = "ask that exact verified account for a fresh read-only access check using the outgoing URL"
+        checkpoint = "Checking a different outgoing album URL can disclose the album and every Memory or association reachable through it."
+        self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
+                       "action": action, "checkpoint": checkpoint}, INVENTORY)
+        check_entry(text, "contact", action, checkpoint)
+        clearance = outgoing[outgoing.index(checkpoint):outgoing.index(action)]
+        self.assertIn("clear the exact outgoing URL, verified intended account, private channel, message and everything reachable", clearance)
         self.assertIn("Keep sharing on hold if the outgoing URL or required result cannot be verified", outgoing)
+        release = album.index("Before any **Add** or drop, apply the [interview release rules]")
+        selection = album.index("For any **Add** or drop, match every item")
+        self.assertLess(release, selection)
+        self.assertIn("the proposed album association and use, and everyone who could reach it", album[release:selection])
+        self.assertIn("a viewer result can be reused or the narrator is deceased", album[release:selection])
+        self.assertIn("Keep the addition pending if the reach or any release terms are unknown or insufficient", album[release:selection])
 
     def test_familysearch_rechecks_former_album_exposure_after_membership_removal(self):
         recipe = "familysearch-practical-record-workflows.md"

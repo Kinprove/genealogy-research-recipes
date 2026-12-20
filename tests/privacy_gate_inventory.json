@@ -5689,6 +5689,12 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask that exact verified account for a fresh read-only access check using the outgoing URL",
+  "checkpoint": "Checking a different outgoing album URL can disclose the album and every Memory or association reachable through it."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "publish",
   "action": "send the verified album link for ordinary use",
   "checkpoint": "The album link can expose its title, photos and family associations"
