@@ -10,7 +10,7 @@ guardrails: [{"id": "FAMILY-PHOTOGRAPH-ATTRIBUTION-AND-DATING-01", "text": "reco
 handoff: []
 checked: "2026-11-02"
 checked_basis: "checked on 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": ["read local EXIF GPS fields and ZIP members", "check and render local camera-location maps"], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": ["inspect local image metadata and ZIP members", "build and verify outgoing photo archives locally", "check and render local camera-location maps"], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4090}
 ---
 
@@ -442,9 +442,13 @@ For regional and local maps, load public boundary and basemap data locally witho
 
 For the local map, use a suitable projected coordinate system for the point and the roads or other visible features. If you show a scale bar, inverse-project a segment of its indicated length near the map center and check the distance between its endpoints on the appropriate ellipsoid. If you label an arrow as true north, check the projection’s meridian convergence at the same point. Use the [QGIS map workflow](genealogical-map-layering-in-qgis.md#import-the-places-and-align-the-map) for layer alignment. [S335] [S342] [S344] [S345]
 
-When making a photo and map figure, apply the EXIF orientation before laying out the image, and keep the whole frame and aspect ratio. Put the same point in both views and label it “Camera location.” Record the checked region, coordinates and map-data credit in the local figure. Use the map provider’s attribution instructions for a static image. [S335] [S346] [S347]
+When making a photo and map figure, apply the EXIF orientation before laying out the image, and keep the whole frame and aspect ratio. Put the same point and label in both views. Use “Embedded geotag (unverified)” until independent evidence supports the position of the camera for that capture. Use “Camera location” once the capture position is supported. Record the checked region, coordinates and map-data credit in the local figure. Use the map provider’s attribution instructions for a static image. [S335] [S346] [S347]
 
-Keep the geotagged file, archive, coordinates and figure local while preparing any copy for the [privacy gate](../SKILL.md#privacy-gate). For an outgoing ZIP, inspect each member by its `ZipInfo` record, including every entry with a duplicate name. Inspect the archive-level comment separately (`ZipFile.comment`). If any member or the comment cannot be inspected or cleared, build a fresh archive from cleared files without carrying over the original comment. Reopen the outgoing ZIP and check both its members and comment. Inspect any visible marker, caption and recognizable landmarks as well. Locations hidden in a photo app can still be present in a downloaded file. Check the actual copy the recipient would receive and omit details outside the cleared scope. [S335 @2026-12-19] [S336 @2026-12-19] [S340 @2026-12-19]
+Keep the geotagged file, archive, coordinates and figure local while preparing any copy for the [privacy gate](../SKILL.md#privacy-gate). Inspect any visible marker, caption and recognizable landmarks. Locations hidden in a photo app can still be present in a downloaded file. Check the actual copy the recipient would receive and omit details outside the cleared scope. [S335 @2026-12-19] [S340 @2026-12-19]
+
+Use a local metadata inspector that displays EXIF, XMP and IPTC to inspect the actual outgoing file. Check coordinates in XMP, IPTC place names such as city and sublocation, and the XMP location-created and location-shown fields. Inspect any accompanying sidecars you plan to send. Remove unapproved location fields from the delivery copy and reopen the saved file and any included sidecars locally to confirm the removals. Keep the copy local if you cannot verify the result. [S348]
+
+Build a fresh outgoing ZIP each time from the cleared files. Use reviewed filenames and new member metadata, including cleared timestamps and comments. In Python, open a new path with `ZipFile` in mode `x` and write new member records from the cleared file bytes. Reopen the result and inspect every `ZipInfo` record, including any duplicate names, and the payload it identifies. Check the separate archive-level comment (`ZipFile.comment`) on the actual outgoing copy. [S336 @2026-12-20]
 
 ## Test an attribution by documented-lifetime consistency
 

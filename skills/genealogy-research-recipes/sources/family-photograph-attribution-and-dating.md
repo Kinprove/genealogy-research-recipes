@@ -360,7 +360,7 @@
 - **S334:** [Erik Brejl, Maribo amt gejstlige skifteuddrag](https://www.brejl.dk/maribogejst.html). Read the Musse herred abstract on 2026-12-19. Entry 162 for Dorthe Emerentze Mikkelsen of Sakskøbing, fols. 15 and 53B, describes the portrait, intended recipient and named intermediaries.
 
 - **S335:** Steve Little, [Fun Prompt Friday: Map Use Cases Solved](https://vibegenealogy.ai/p/fun-prompt-friday-map-use-cases-solved-create-accurate-maps-with-generative-models-using-tradtional-methods). Read 2026-12-19. Read the reported Photoshop derivative and the two-map procedure, including archive selection, old-print copies, signed coordinates, projection and map label checks. The author’s hosted tool results were not reproduced.
-- **S336:** Python 3.13 documentation, [`zipfile.ZipFile.open`](https://docs.python.org/3.13/library/zipfile.html#zipfile.ZipFile.open). Read 2026-12-19. Read `infolist()`, the binary member interface in `open()`, and the `ZipInfo` example for duplicate names. Reread 2026-12-20 for the separate archive-level `ZipFile.comment` attribute.
+- **S336:** Python 3.13 documentation, [`zipfile.ZipFile.open`](https://docs.python.org/3.13/library/zipfile.html#zipfile.ZipFile.open). Read 2026-12-19. Read `infolist()`, the binary member interface in `open()`, and the `ZipInfo` example for duplicate names. Reread 2026-12-20 for creating a new archive in mode `x`, writing new member records and inspecting the separate archive-level `ZipFile.comment` attribute.
 - **S337:** Pillow, [`Image.Exif`](https://pillow.readthedocs.io/en/stable/reference/Image.html#PIL.Image.Exif). Read 2026-12-19. Read the GPS IFD `get_ifd()` example and the `Image.open()` binary input requirements.
 - **S338:** CIPA and JEITA, [CIPA DC-008-Translation-2019, Exif Version 2.32](https://www.carlseibert.com/wp-content/uploads/2021/02/Exif_standard_2019_DC-008-Translation-2019-E.pdf#page=78), copy of the published standard hosted by Carl Seibert. Read 2026-12-19. Read §4.6.6, printed pp. 72–73 and 76, for the two hemisphere references, rational triplets, and `GPSMapDatum`. The datum tag has no default in this edition. The `GPSStatus` definition on printed p. 74 was verified 2026-12-20. It defines `V` as measurement interrupted.
 - **S339:** Apple, [See photo and video information on iPhone](https://support.apple.com/en-gb/guide/iphone/iph0edb9c18f/ios). Read 2026-12-19. Read the information view and the separate location adjustment instructions. No signed-in app was tested.
@@ -372,6 +372,8 @@
 - **S345:** pyproj, [`Proj.get_factors`](https://pyproj4.github.io/pyproj/stable/api/proj.html#pyproj.Proj.get_factors). Read 2026-12-19. Read the projection factor interface and its `meridian_convergence` result.
 - **S346:** Pillow, [`ImageOps.exif_transpose`](https://pillow.readthedocs.io/en/stable/reference/ImageOps.html#PIL.ImageOps.exif_transpose). Read 2026-12-19. Read the method that transposes according to the EXIF orientation and removes the orientation tag from the resulting image.
 - **S347:** OpenStreetMap Foundation, [Licence and attribution guidelines](https://osmfoundation.org/wiki/Attribution_Guidelines#Static_images). Read 2026-12-19. Read the guidance for static images and the cross-reference for maps that cannot carry hyperlinks.
+
+- **S348:** IPTC, [IPTC Photo Metadata Standard 2025.1](https://www.iptc.org/std/photometadata/specification/IPTC-PhotoMetadata-2025.1.html). Read 2026-12-20. Sections 7.2 and 7.24 document legacy IPTC place names. Sections 11.26–11.27 and 12.10.6–12.10.7 document XMP locations and coordinates.
 
 ## Credits
 
@@ -484,3 +486,4 @@
 - National Museum of Denmark and Erik Brejl, S332–S334 — The Herlufmagle portrait and probate examples paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)
 - Steve Little, S335 — Reuse licence not verified. File and mapping procedures paraphrased with source attribution (adapted)
 - Python, Pillow, CIPA and JEITA, Apple, Google, pyproj, Shapely and OpenStreetMap Foundation, S336–S347 — Technical guidance paraphrased with source attribution (adapted)
+- IPTC (S348) — Metadata field definitions paraphrased with source attribution (adapted)
