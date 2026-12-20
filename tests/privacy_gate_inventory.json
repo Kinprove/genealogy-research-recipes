@@ -18790,5 +18790,17 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "irish-local-authority-and-library-records.md",
+  "kind": "third-party-tool",
+  "action": "Search Spydus by a public title or historical place",
+  "checkpoint": "A Spydus query sends the entered terms and selected location to the library catalogue."
+ },
+ {
+  "recipe": "irish-local-authority-and-library-records.md",
+  "kind": "contact",
+  "action": "ask Fingal Local Studies & Archives to confirm the series",
+  "checkpoint": "An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to Fingal Local Studies & Archives."
  }
 ]

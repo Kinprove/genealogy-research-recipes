@@ -1,0 +1,51 @@
+---
+id: "irish-local-authority-and-library-records"
+title: "Find Dublin local authority records and local studies material"
+summary: "Route Dublin County Council files and grand jury volumes to Fingal and distinguish archive holdings from local studies catalogue results."
+kind: "records"
+scope: {"platforms": [], "tasks": ["Dublin County Council minute books", "County Dublin grand jury minutes and presentments", "Fingal Local Studies catalogue"]}
+privacy: "living-person"
+gates: ["privacy-transfer"]
+guardrails: [{"id": "IRISH-LOCAL-AUTHORITY-AND-LIBRARY-RECORDS-01", "text": "Choose the archive by the authority that created the record and the event date."}, {"id": "IRISH-LOCAL-AUTHORITY-AND-LIBRARY-RECORDS-02", "text": "Check both barony and county charges in a printed presentment abstract arranged by charge"}]
+handoff: ["irish-civil-registration-jurisdiction-recovery", "irish-famine-relief-record-recovery", "published-book-catalogue-and-full-text-discovery"]
+checked: "2026-12-20"
+checked_basis: "read 2026-12-20"
+capabilities: {"browse": ["local authority archival descriptions, library catalogues and historical editions"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
+router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1764}
+---
+
+# Find Dublin local authority records and local studies material
+
+Use this recipe when a Dublin address, townland or public project gives you a place and approximate date and you need council papers, grand jury records or local studies material. Choose the archive by the authority that created the record and the event date. For a civil event, use [Irish civil registration jurisdictions](irish-civil-registration-jurisdiction-recovery.md). For an indoor relief entry, use [Irish Famine relief and workhouse records](irish-famine-relief-record-recovery.md).
+
+## Start with the record creator
+
+For records of the former Dublin County Council, start with Fingal Local Studies & Archives. Fingal kept the former council’s surviving archival material when the authority was split into Fingal, South Dublin and Dún Laoghaire–Rathdown. Follow that route even if the historical place is now in one of the other two county areas [S1 @2026-12-20], [S2 @2026-12-20]. Use the record type to refine the route. Fingal’s holdings guide directs former Dublin County Council planning files to its Planning Department [S1 @2026-12-20].
+
+If the creator is uncertain, compare descriptions by series, creator and year. Dublin City’s voter-register guide describes the switch from Dublin Corporation to Fingal electoral registers for Howth. Check the responsible authority for the register year and use the street index for that year where available [S3]. Dún Laoghaire–Rathdown’s 2015–2019 guidelines describe its own Dún Laoghaire Council minutes and registers of electors, and distinguish material held by Fingal and Dublin’s Gilbert Library [S4]. South Dublin’s Local Studies guide points to its County Library at Tallaght for local publications, photographs and maps [S5]. Check the individual series before assigning custody from a guide.
+
+## Identify the series and its coverage
+
+For the former Dublin County Council’s full council minutes, start with the Irish Archives Resource description `IE FCCA/DCC/1`, held by Fingal County Archives [S2 @2026-12-20]. Match the meeting date to the chronological series. The description reports gaps including May 1961–December 1967 and names a descriptive list and database for this series. Confirm the exact volume with the archive before planning a lookup [S2 @2026-12-20].
+
+For nineteenth-century County Dublin infrastructure decisions, start with Fingal’s **County of Dublin Grand Jury** collection. The archive describes minutes, baronial and grand jury presentments, and abstracts of presentments and proposals across north and south County Dublin. The 1818–1919 dates describe the collection as a whole [S1 @2026-12-20].
+
+Use the older *Discovering Historic Fingal* guide, printed p. 42, as a starting point for the record type. It describes manuscript minute books for 1818–1899 and printed presentment books for 1818–1898 [S6]. Verify the record type, sitting date and volume reference before treating any year as covered. When the target falls outside the guide’s narrower spans, check the volume descriptions instead of extending those spans to the collection endpoint [S1], [S6].
+
+## Read a printed presentment abstract by its charge headings
+
+Check both barony and county charges in a printed presentment abstract arranged by charge [S7]. Start with the historical barony and scan the county-charge headings for the same locality or project. The County Longford assizes authorised repairs to a short section of the Athlone–Longford road in spring 1759 and charged the cost to the county [S7], [S8]. Confirm the headings in the actual Dublin volume. Read the opening pages for the sitting date and keep approval, payment and completion as separate observations [S7], [S8].
+
+## Use the library catalogue and archive finding aids separately
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Spydus query sends the entered terms and selected location to the library catalogue. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting. Use public historical titles or place names and keep personal details in local notes.
+
+For a local publication, photograph or map, open Spydus from Fingal’s **What do we have?** section. Fingal’s guide says to select the **Fingal Local Studies & Archives** location to search much of its Local Studies collection [S1 @2026-12-20]. Search Spydus by a public title or historical place. Use [published book discovery](published-book-catalogue-and-full-text-discovery.md) to verify a book’s title and edition.
+
+For archival records, start with Fingal’s separate public collection descriptions and note the creator, record type and date. The overview establishes a collection lead. Verify the series or volume through an archival description or inventory before recording it as searched. A library catalogue miss leaves the archive lookup open [S1], [S2].
+
+**Privacy gate:** <!-- privacy-gate: contact --> An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to Fingal Local Studies & Archives. Draft the request locally with public record details and apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+If the public descriptions leave a target volume unidentified, ask Fingal Local Studies & Archives to confirm the series, surviving sitting date and volume reference. The archive’s visit guide says many collections are stored off site and usually asks researchers to arrange an appointment in advance [S1 @2026-12-20]. Keep the item and its access status open until the archive confirms them.
+
+Return the historical creator, locality or barony, record type, sitting or meeting date, holder and exact reference where verified. Record the pages inspected and any unverified years or volume gaps separately.

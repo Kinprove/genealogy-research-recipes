@@ -775,6 +775,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-petty-sessions-and-dog-licences.md` — Find an Irish household locality in Petty Sessions Order Books and the separate registers of dog licences.
 - `recipes/irish-probate-and-deed-recovery.md` — Recover an Irish will, administration or deed after the 1922 losses through surviving calendars, will books and the Registry of Deeds.
 - `recipes/irish-huguenot-register-recovery.md` — Find the published register for a French Protestant congregation in Ireland and match its coverage to the event you need.
+- `recipes/irish-local-authority-and-library-records.md` — Route Dublin County Council files and grand jury volumes to Fingal and distinguish archive holdings from local studies catalogue results.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
