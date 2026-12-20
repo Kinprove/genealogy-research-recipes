@@ -40,7 +40,9 @@ A rental entry naming a household head can leave other family members unlisted. 
 
 For an estate documented as forfeited after the 1715 or 1745 Jacobite rising, check the Scottish Exchequer forfeited-estate papers in NRS, `E600–E687` and `E701–E788`, with a stated range of 1716–1824. The guide identifies rentals, accounts and plans among the holdings. Verify the estate and date in the individual series before counting a year as covered [S5 @2026-12-20].
 
-For an estate in the post-1745 group, use `E707` for rentals and surveys dated 1747–1776 and the former owners’ names in the contents lists. Follow the individual estate into **Particular Management** (`E734–E788`) and match the county, parish and date. Some judicial rentals record tenants’ statements about their tenancies. Identify whether the document is a statement, rental or abstract and record any relationship only as the tenant or clerk stated it [S6], [S7].
+For an estate in the post-1745 group, use `E707` for rentals and surveys dated 1747–1776 and the former owners’ names in the contents lists. Follow the individual estate into **Particular Management** (`E734–E788`) and match the county, parish and date. [S6 @2026-12-20], [S7 @2026-12-20]
+
+Some judicial rentals record tenants’ statements about their tenancies. Identify whether the document is a statement, rental or abstract and record any relationship only as the tenant or clerk stated it [S6].
 
 Keep the entry date separate from the dates of the series that preserves it. NRS archivist Tessa Spencer’s catalogue example puts the barony of Kahan abstract rental `E777/1`, dated 1730–1731, under `E777` for the Perth estate in the 1745 forfeited-estates papers [S6], [S8]. This gives a reference to inspect. Verify the current catalogue entry and request or viewing conditions before planning access.
 
