@@ -18765,13 +18765,13 @@
   "recipe": "brazilian-parish-civil-registry-recovery.md",
   "kind": "third-party-tool",
   "action": "Search DocJud for Rio births registered in 1929–1940.",
-  "checkpoint": "DocJud and SIAN receive the registration date and district entered."
+  "checkpoint": "DocJud receives the registration date and district and any names or identifying title terms entered."
  },
  {
   "recipe": "brazilian-parish-civil-registry-recovery.md",
   "kind": "third-party-tool",
   "action": "Search SIAN for the other Rio registration stubs.",
-  "checkpoint": "DocJud and SIAN receive the registration date and district entered."
+  "checkpoint": "SIAN receives the registration date, district and any identifying terms entered."
  },
  {
   "recipe": "brazilian-parish-civil-registry-recovery.md",

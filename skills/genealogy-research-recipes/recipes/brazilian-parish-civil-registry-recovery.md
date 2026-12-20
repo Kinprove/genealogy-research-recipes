@@ -88,9 +88,11 @@ Gather these before searching:
 
 **Find a Rio de Janeiro city registration stub in its own jurisdiction.** The Arquivo Nacional lists birth, marriage and death *livros talões* with gaps across 1929–1961 [S74 @2026-12-19]. Use the registration date and its *pretoria* or *circunscrição* to choose the fonds. For example, the guide lists the first *pretoria* for Candelária and Paquetá as BR RJANRIO 6I for 1929–1940 [S75 @2026-12-19]. Confirm the run for the event type and year before logging a miss.
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> DocJud and SIAN receive the registration date and district entered. DocJud can also receive the subject’s and parents’ names or identifying information entered in the title field. Answer the privacy gate in `SKILL.md` before submitting data about anyone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> DocJud receives the registration date and district and any names or identifying title terms entered. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting search data, and obtain permission before sharing identifying details about anyone who may be living.
 
 **Search DocJud for Rio births registered in 1929–1940.** Start with the registration date and *pretoria*. If needed, use the subject’s or parents’ names. DocJud standardizes names, and the archive guide says some records can also be found by the recorded spelling in the title field [S74 @2026-12-19].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> SIAN receives the registration date, district and any identifying terms entered. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting search data, and obtain permission before sharing identifying details about anyone who may be living.
 
 **Search SIAN for the other Rio registration stubs.** The community guide points to SIAN for civil registration stubs [S73 @2026-12-19]. For a marriage or death, search SIAN for the registration date and district across the listed 1929–1961 runs, which have gaps. For a birth registered in 1940, start in DocJud. Check SIAN before requesting a copy if DocJud returns no matching entry or if the result has no accessible image [S76 @2026-12-19]. SIAN also covers the later birth stubs through 1961. Use the date and place of registration [S74 @2026-12-19]. Record the archival reference, inspect the linked copy if available and record any access restriction separately.
 
