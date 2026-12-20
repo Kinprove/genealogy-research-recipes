@@ -435,19 +435,19 @@
   "recipe": "burial-evidence-packet.md",
   "kind": "contact",
   "action": "request a search from\nthe confirmed register holder",
-  "checkpoint": "A search request to a council, church, record office or Friends group names the deceased"
+  "checkpoint": "A search request to the confirmed register holder can name the deceased"
  },
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "contact",
   "action": "Ask at the church and the county record office for a plan of the churchyard",
-  "checkpoint": "A search request to a council, church, record office or Friends group names the deceased"
+  "checkpoint": "A search request to the confirmed register holder can name the deceased"
  },
  {
   "recipe": "burial-evidence-packet.md",
   "kind": "contact",
   "action": "ask a Friends group to help find it",
-  "checkpoint": "A search request to a council, church, record office or Friends group names the deceased"
+  "checkpoint": "A search request to the confirmed register holder can name the deceased"
  },
  {
   "recipe": "canadian-provincial-record-routing.md",

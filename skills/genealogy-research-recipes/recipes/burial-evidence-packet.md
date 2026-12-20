@@ -1285,11 +1285,11 @@ two listed grounds fits the burial. Look for an inscription or interment record 
 identified site. [P383 @2026-12-11]
 
 For a burial in Hyattstown, Maryland, find *The Cemeteries of Hyattstown* in the Maryland
-State Archives’ Montgomery County bibliography. [S308] Use the book’s foreword to choose
-among the four grounds and its name index to find the inscription. The Baltimore County
-Genealogical Society’s review describes lot maps and inscriptions arranged by lot for the
-larger grounds. Use the map to carry a hit to its lot and check the cemetery’s own record
-before assigning interment. [S309]
+State Archives’ Montgomery County bibliography. [S308] Confirm which edition you have before relying on its contents. Check whether its foreword
+identifies the grounds and whether its index locates the inscription. The Baltimore County
+Genealogical Society’s review describes a name index, lot maps and inscriptions arranged by lot
+for the larger grounds. If your copy has the relevant map, carry the hit to its lot and check
+the cemetery’s own record before assigning interment. [S309]
 
 For an Armenian burial, use **Pochowani na cmentarzach** in the Virtual Archive of Polish
 Armenians. Check the cemetery selector and retain the displayed section and grave location
@@ -2695,7 +2695,7 @@ and make permission conditional on the manner of death. [P573†] Copy the preci
 the permission. Use a burial entry to establish where interment took place and separate evidence
 to establish whether a condition was met. [P455] [P574]
 
-**Privacy gate:** <!-- privacy-gate: contact --> A search request to a council, church, record office or Friends group names the deceased and the burial place and discloses the user's research interest; answer the privacy gate in `SKILL.md` before you send it.
+**Privacy gate:** <!-- privacy-gate: contact --> A search request to the confirmed register holder can name the deceased. This may be a private cemetery operator, council, church, record office or Friends group. Clear the actual recipient and the identifying details needed for the search, such as the name, date of death and cemetery, under the privacy gate in `SKILL.md` before sending.
 
 **Privacy gate:** <!-- privacy-gate: contact --> A former cemetery inquiry shares the historical site locator and the user's research interest with a local heritage group or a resident the user already knows. Use an authorized contact route and answer the privacy gate in `SKILL.md` before sending.
 
