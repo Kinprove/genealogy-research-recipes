@@ -1106,8 +1106,8 @@
  {
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "upload",
-  "action": "check the intended image or complete story before using an available restore/upload",
-  "checkpoint": "A restored photo or story may show or name living"
+  "action": "Before uploading the replacement, verify that it is the authorized version",
+  "checkpoint": "A replacement photograph, story, PDF or recording may disclose living people’s details."
  },
  {
   "recipe": "french-departmental-record-routing.md",
