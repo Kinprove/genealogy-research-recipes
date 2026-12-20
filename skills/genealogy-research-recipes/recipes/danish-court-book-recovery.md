@@ -157,7 +157,7 @@ Use Nørgaard-Pedersen’s alphabetic *Ordbog til tingbøgerne* to find candidat
 an unfamiliar term. Keep the form as written, the complete clause and the court-book locator.
 Check the candidate reading against the clause and the relevant sitting before indexing it. [S10]
 
-In a lower-court afkald, record separately who gives the release, who receives it and whose estate it concerns. In Brejl’s Hvetbo abstract (104), Jens Jensen receives the release from his stepson Mads Nielsen for inheritance after Niels Ibsen. Attach the step relationship to the recipient and the reported father wording to the estate named in the instrument, then check the original for the exact referents. [P10]
+In a lower-court afkald, record separately who gives the release, who receives it and whose estate it concerns. In Nørgaard-Pedersen’s Hvetbo abstract (104), Jens Jensen receives the release from his stepson Mads Nielsen for inheritance after Niels Ibsen. Attach the step relationship to the recipient and the reported father wording to the estate named in the instrument, then check the original for the exact referents. [P10]
 
 For a release with several branches, record each beneficiary, any representative and the precise estate for that branch. Keep a foster relationship with the person named in its clause. Enter a recipient only when the release identifies one. If it says an inheritance might fall to the beneficiary, retain that condition and check accrued entitlement or receipt separately. When one release names different maternal estates, preserve a distinct parentage and share row for each group. [P1] [P6] [P12]
 
