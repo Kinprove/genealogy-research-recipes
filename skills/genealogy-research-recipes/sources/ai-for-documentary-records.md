@@ -490,7 +490,7 @@ used.
 - **S315:** OpenAI, [Privacy policy](https://openai.com/policies/privacy-policy/), updated 2026-12-10. Reviewed. Public provider privacy policy read 2026-12-12. The user-content section includes prompts and other submitted content. No account settings or actual transfers were tested.
 - **S316:** Hermann Hartenthaler, genealogy.net, [ChatGPT “spricht” GEDCOM – Möglichkeiten und Grenzen für die Genealogie](https://discourse.genealogy.net/t/chatgpt-spricht-gedcom-moeglichkeiten-und-grenzen-fuer-die-genealogie/815635). Reviewed. Public author follow-up read 2026-12-12. In post 17, dated 2023-05-08, Hartenthaler gives the wording of his text-only people and event prompts, including the relationship to the first-person narrator. The discussion does not verify the extracted relationships.
 
-- **S317:** Google, [Talk naturally with Gemini Live on Android](https://support.google.com/gemini/answer/15274899?hl=en-gb). Read 2026-12-20. Read Switch between Live and non-Live chat modes and Share your camera in Live for the spoken and camera inputs.
+- **S317:** Google, [Talk naturally with Gemini Live on Android](https://support.google.com/gemini/answer/15274899?hl=en-gb). Read 2026-12-20. Read Switch between Live and non-Live chat modes and Share your camera in Live for the spoken and camera inputs. The Android instructions also describe background Live with notifications and tapping End to switch to text mode.
 
 - **S318:** Google, [Attach and analyze files in Gemini Apps on Android](https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-20. Read Attach supported files, In the Gemini mobile app, for Add files, Photos and Submit.
 
