@@ -1079,6 +1079,12 @@ class InventoryTests(unittest.TestCase):
         readback = change.split("reopen **Invitations**", 1)[1]
         self.assertIn("alert the tree owner immediately, regardless of whether the intended change increased or reduced access", readback)
         self.assertIn("For any other confirmed excess, start the [separately authorized restriction procedure]", readback)
+        restriction = section(text, "## Restrict confirmed excess access")
+        self.assertIn("If no supported narrower control can remove the confirmed excess", restriction)
+        self.assertIn("even if the currently saved role or permission differs from approval", restriction)
+        fallback = section(text, "### Respond to a confirmed failed restriction")
+        self.assertIn("no supported narrower control can remove confirmed excess", fallback)
+        self.assertIn("Seek separate authorization to suspend all invited access for the exact account", fallback)
         self.assertIn("If an attempted reduction still shows a verified excessive role or living-person permission", readback)
         self.assertIn("[failed restriction response](#respond-to-a-confirmed-failed-restriction) immediately", readback)
         self.assertIn("Keep any unreadable result unverified", readback)
@@ -1263,6 +1269,8 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("the release covers identifying the narrator through the exact displayed name or profile association on this Memory for its audience", before_tag)
         self.assertIn("even if the narrator is deceased", before_tag)
         self.assertIn("Keep both name-only tags and profile links pending if the narrator agreed only to anonymous use", before_tag)
+        self.assertIn("even when the profile is for someone other than the narrator and the narrator will remain anonymous", before_tag)
+        self.assertIn("that specific profile association and everyone who could reach the interview through it", before_tag)
         photo = section(text, "#### Tag a person in a photo")
         before_photo = photo[:photo.index("save with the green check mark")]
         self.assertIn("If the photo can be reached with an interview or story and its tag could identify the narrator", before_photo)
@@ -1540,6 +1548,14 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even when the saved membership matches approval", exposure)
         self.assertIn("same authorized account and exact URL", exposure)
         self.assertIn("Leave the exposure unresolved and dependent sharing pending until that check succeeds", exposure)
+        memory_checkpoint = "Checking the album through an added Memory can disclose the item, album and reachable family associations."
+        memory_action = "ask a separately cleared, independent Memory viewer to check the album from the exact added Memory"
+        self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
+                       "action": memory_action, "checkpoint": memory_checkpoint}, INVENTORY)
+        check_entry(text, "contact", memory_action, memory_checkpoint)
+        linked_route = album[album.index(memory_action):share]
+        self.assertIn("starting from each added Memory separately from an album-link result", linked_route)
+        self.assertIn("Hold sharing if any required route remains unverified", linked_route)
         contributor_checkpoint = "A corrective request to a Memory contributor can disclose the affected item, access incident and family associations."
         contributor_action = "ask that verified contributor to handle the authorized restriction and confirm the saved result"
         self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",

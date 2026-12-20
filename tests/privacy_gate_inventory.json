@@ -5707,6 +5707,12 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask a separately cleared, independent Memory viewer to check the album from the exact added Memory",
+  "checkpoint": "Checking the album through an added Memory can disclose the item, album and reachable family associations."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "publish",
   "action": "send the verified album link for ordinary use",
   "checkpoint": "The album link can expose its title, photos and family associations"

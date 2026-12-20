@@ -452,6 +452,8 @@ locality-guide search only; its wording is not reproduced.
 
 - **S371:** FamilySearch Help Center, [How do I tag people in stories and audio files?](https://articles.familysearch.org/hc/en-us/articles/41730444165787-How-do-I-tag-people-in-stories-and-audio-files). Website person-tag steps read 2026-12-20. The guide documents Gallery filters, Tag People, Tag Selected, and attaching a name-only tag to an existing Tree profile by name or PID. Verify the saved link and item in the permitted contributor view.
 
+- **S372:** FamilySearch Help Center, [How do I use memories as sources in Family Tree?](https://articles.familysearch.org/hc/en-us/articles/41075594931611). Website source attachment steps read 2026-12-20. The guide documents attaching an existing Gallery document as a source from the person’s Sources tab. It does not verify the document’s actual audience.
+
 ## Credits
 
 - Community sources S96, S97, S98, S99 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -515,4 +517,4 @@ locality-guide search only; its wording is not reproduced.
 - Family Locket article S360 — Rights retained by Family Locket, method adapted from the published case study (adapted)
 - Community talk S361 and FamilySearch slide S362 — Rights retained by their respective owners, browsing advice adapted from the supplied excerpt and checked against the illustrated example (adapted)
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
-- FamilySearch, refreshed S123, S124, S185, S186, S189–S191 and S363–S371 — Website workflows and audience guidance paraphrased with source attribution (adapted)
+- FamilySearch, refreshed S123, S124, S185, S186, S189–S191 and S363–S372 — Website workflows and audience guidance paraphrased with source attribution (adapted)
