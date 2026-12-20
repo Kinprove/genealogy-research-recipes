@@ -1,7 +1,7 @@
 ---
 id: "arkivdigital-archive-and-index-search"
 title: "Choose an ArkivDigital search and recover the underlying volume"
-summary: "Switch between ArkivDigital’s person indexes and archive volumes, check the selected coverage and identify undigitized Swedish court books. Find printed volumes and historical aerial photographs."
+summary: "Choose ArkivDigital person, archive, map and photo searches, recover printed and digitized records, and check court-volume text coverage before browsing images or requesting undigitized material."
 kind: "platform"
 scope: {"platforms": ["ArkivDigital"], "tasks": ["Arkivsökning", "Registersökning", "Beställningsfotografering"]}
 privacy: "living-person"
@@ -10,7 +10,7 @@ guardrails: [{"id": "ARKIVDIGITAL-ARCHIVE-AND-INDEX-SEARCH-01", "text": "An arch
 handoff: ["scandinavian-parish-record-recovery", "archival-image-coverage-verification"]
 checked: "2026-12-12"
 checked_basis: "Read 2026-12-12"
-capabilities: {"browse": ["public platform documentation", "historical map, aerial-photo series and proof images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
+capabilities: {"browse": ["public platform documentation", "historical map, aerial-photo series and proof images", "printed-volume pages", "population-index entries and underlying record images", "court-book images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 653}
 ---
 
