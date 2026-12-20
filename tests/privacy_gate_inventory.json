@@ -18754,5 +18754,29 @@
   "kind": "contact",
   "action": "Send a brief class question only through a private route",
   "checkpoint": "The user’s sender details, session title and class question would go to the speaker"
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "For a name-free context pass, enter the period terms only",
+  "checkpoint": "The historical name, place, year and keywords entered for Full Text Search go to Ancestry."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "In Google Books Advanced Book Search, combine",
+  "checkpoint": "The historical names, jurisdiction and case terms you enter go to Google Books."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "For an approved attachment, use the image’s **Save** control",
+  "checkpoint": "Typing a profile name gives that term to Ancestry, and saving links the book image to the selected tree and person."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "link",
+  "action": "For an approved attachment, use the image’s **Save** control",
+  "checkpoint": "Typing a profile name gives that term to Ancestry, and saving links the book image to the selected tree and person."
  }
 ]

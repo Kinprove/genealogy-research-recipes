@@ -1753,7 +1753,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [prussian-artisan-travel-permit-reading](skills/genealogy-research-recipes/recipes/prussian-artisan-travel-permit-reading.md) | historical finding aids and records | — | — | — | — | — |
 | [prussian-civil-act-reading](skills/genealogy-research-recipes/recipes/prussian-civil-act-reading.md) | public catalogues and documentation | — | — | — | — | — |
 | [prussian-heroldsamt-family-file-recovery](skills/genealogy-research-recipes/recipes/prussian-heroldsamt-family-file-recovery.md) | Geheimes Staatsarchiv Preußischer Kulturbesitz | — | — | — | — | — |
-| [published-book-catalogue-and-full-text-discovery](skills/genealogy-research-recipes/recipes/published-book-catalogue-and-full-text-discovery.md) | record catalogues and original images | — | — | request, third-party-tool | contact | required |
+| [published-book-catalogue-and-full-text-discovery](skills/genealogy-research-recipes/recipes/published-book-catalogue-and-full-text-discovery.md) | record catalogues and original images | — | — | link, request, third-party-tool | contact | required |
 | [published-diary-authenticity](skills/genealogy-research-recipes/recipes/published-diary-authenticity.md) | exact editions, manuscript catalogues, literary bibliographies and reviews | — | — | — | — | — |
 | [published-pennsylvania-archives-recovery](skills/genealogy-research-recipes/recipes/published-pennsylvania-archives-recovery.md) | public archival guides and historical source editions | — | — | — | — | — |
 | [quaker-meeting-record-recovery](skills/genealogy-research-recipes/recipes/quaker-meeting-record-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
