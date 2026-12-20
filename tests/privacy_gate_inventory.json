@@ -17394,6 +17394,48 @@
   "checkpoint": "Send ArkivDigital only the period farm name, court and years for the historical property."
  },
  {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "find a local sheet of *Ekonomiska kartan*",
+  "checkpoint": "A Historiska kartor search sends the historical locality"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "look for the local *laga skifte* survey",
+  "checkpoint": "A Historiska kartor search sends the historical locality"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search Regionarkivet’s *Ritningsregistret*",
+  "checkpoint": "A Ritningsregistret search sends the historic public site"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "use *Arkivsökning* with *Inskrivningsdomare*",
+  "checkpoint": "An ArkivDigital archive search sends the creator, county and district"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request parcel history through Lantmäteriet’s",
+  "checkpoint": "A parcel-history request sends the parcel locators"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request the title act from Riksarkivet",
+  "checkpoint": "A title-act request to Riksarkivet sends parcel and act locators"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request the title act from Lantmäteriet",
+  "checkpoint": "A title-act request to Lantmäteriet sends parcel and act locators"
+ },
+ {
   "recipe": "swedish-noble-pedigree-record-recovery.md",
   "kind": "third-party-tool",
   "action": "search *Finlands Allmänna Tidning* by surname and last recorded rank",
