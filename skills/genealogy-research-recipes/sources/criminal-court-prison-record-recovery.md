@@ -300,6 +300,16 @@ The routing row, request log, series-status vocabulary, conflict list and lead t
 
 - **S167:** Hawaiʻi Office of Information Practices, [Police Blotter Information, Opinion Letter No. 07-04](https://ags.hawaii.gov/oip/wp-content/blogs.dir/11/files/2007/03/0322-OIP-Op.-Ltr.-No.-07-04-KPD-re-Police-Blotter-Information-U-RFO-G-07-44.pdf), 2007-03-22. Opinion letter read 2026-03-06. The facts section describes the Kauai Police Department’s daily arrest log and addresses entries for people released without charges or pending investigation.
 
+- **S168:** Bjarne Nørgaard-Pedersen, [Randers byfogeds tingbøger 1573–1698](https://www.brejl.dk/Bjarne/randers.html), hosted by Erik Brejl. Saved edition passage read 2026-12-19. The 17 July 1665 block at (91) distinguishes the admission about leather from witnesses’ reports of reputation. The 31 July block between (96) and (100) recites the 3 July council testimony, two 17 July town-court testimonies, a 24 July testimony and a sentence. The original register and separate testimony documents were not inspected.
+
+- **S169:** Bjarne Nørgaard-Pedersen, [Hjelmslev herred, Skanderup og Rye birkers tingbøger 1688–1719](https://www.brejl.dk/Bjarne/hjelmslev.html), hosted by Erik Brejl. Saved edition passage read 2026-12-19. Søren Sørensen’s case falls under the 9 March 1691 edition heading before (365), which starts 16 March. The abstract refers to a 26 January proceeding and reports the apprehension order. The original court book and later custody records were not inspected.
+
+- **S170:** Bjarne Nørgaard-Pedersen, [Voer herreds tingbøger 1656–1688](https://www.brejl.dk/Bjarne/voer.html), hosted by Erik Brejl. Saved edition passage read 2026-12-19. The 10 July 1657 sitting reports a petition awaiting a response and a conditional offer from Peder Christensen of Kattrup and his son in Karen Pedersdatter’s case. The original court book, pardon petition and custody records were not inspected.
+
+- **S171:** Erik Brejl, [Private personarkiver i Landsarkivet for Nørrejylland, N](https://www.brejl.dk/privatN.html). Saved edition passage read 2026-12-19. No. 1560, item 1, describes the 14 October 1886 royal decision for Niels Nielsen (Kjeldsen) and cites the Fjends-Nørlyng herred ekstraret judgment dated 10 August 1886. The original judgment, pardon and prison records were not inspected.
+
+- **S172:** Erik Brejl, [Private personarkiver i Landsarkivet for Nørrejylland, B](https://www.brejl.dk/privatB.html). Saved edition passage read 2026-12-19. No. 297, under Gravers Nielsen Baadsgaard and Mette Marie Hensemann, lists one 1800–1832 packet of administrative material and identifies it as uninspected. The packet and current archive catalogue were not inspected.
+
 ## Credits
 
 - Melanie G., MyHeritage Knowledge Base (S165) — Community advice paraphrased with attribution, with rights retained by the source owners (adapted)
@@ -360,3 +370,4 @@ The routing row, request log, series-status vocabulary, conflict list and lead t
 - The National Archives (UK), research guides on mental health records, gay, lesbian and bisexual history and criminal court cases, cited as S33, S39 and S40 — Crown copyright, Open Government Licence; paraphrase with attribution (adapted)
 - Esther Shuman, MyHeritage Blog, cited as S41 — Paraphrased for the NSW gaol card reading rules; no card or photograph reproduced (adapted)
 - Kinprove original NSW gaol lookup and evidence-handling procedure, drawing on S41–S46 — FSL-1.1-MIT (kinprove-original)
+- Bjarne Nørgaard-Pedersen and Erik Brejl, cited as S168–S172 — Edited court-book extracts and private-paper descriptions paraphrased with attribution (adapted)
