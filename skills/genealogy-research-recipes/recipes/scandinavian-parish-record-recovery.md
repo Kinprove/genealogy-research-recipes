@@ -105,6 +105,8 @@ When an index hit gives a banns number and a wedding number, copy each with its 
 
 On the register image, copy any first- or later-marriage notation for the spouse it describes. Use a later-marriage notation to follow that spouse back through the household books to an earlier wedding entry. Leave the marriage order open if the entry is silent. [S81] [S82]
 
+When a Swedish statistical marriage extract gives both prior civil status and marriage order, record each field for the spouse it describes. A later-marriage number gives the order. Look for an explicit status or an earlier death or divorce record before deciding how the previous marriage ended. [S82]
+
 Read the marriage remarks for sponsor names and the roles written beside them. Carry those names and any stated residence into the household comparison, and preserve the role the record gives each person. [S52] [S53]
 
 If the household books give no birth parish for one spouse, check the Swedish banns or marriage entry for a stated birthplace. Browse that parish's birth and baptism book and compare the father's name when the marriage entry identifies him. [S117] [S91] [S53]
@@ -224,6 +226,10 @@ When a Swedish death entry gives an approximate birth year, browse birth and bap
 
 If the reported birthplace is also the parish of the deceased's first wedding, keep baptism candidates from other parishes open. Use dated household or vital entries to test each candidate's connection to the wedding. If the death entry leaves the informant unnamed, consider whether a spouse or child supplied the wedding parish as the birthplace. Keep that explanation provisional. [S121] [S122]
 
+Check a death biography’s statements about the parents independently of its birth information. In Åstrand’s comparison of the 1795 Övre Ullerud death entry, the birth date and parish agree with the earlier evidence, while the father’s occupation and mother’s patronymic differ. Compare the parent names and roles in the birth parish’s records before carrying them into the tree. [S122]
+
+When a death entry gives the locality of an incident, keep that place separate from any current or former residence. In Viveca Sundberg’s published transcription of Delsbo F:1, SE/HLA/1010029/F/1, p. 121, the ditch is near Gryttjesbo and the description of the former farmer names Knaggälfve. Compare the transcription with the death entry and use the household book to establish residence at the time. [S170]
+
 ### Test namesakes across births and remarriages
 
 For an eighteenth-century Swedish family, test each proposed pair of grandparents against the children's given names in birth order. Try the first and second sons against the paternal and maternal grandfathers respectively, and the first and second daughters against the corresponding grandmothers. If the other children depart from the pattern, keep a single match as a clue. [S96] [S100]
@@ -258,6 +264,8 @@ If the birth entry remains missing, check whether a Swedish confirmation book (*
 
 When the household trail loses a person, check their line in the family entry for a marriage notice from another parish office. Record the reporting office, stated wedding place and date, and spouse. If the wedding place is in Finland, browse its marriage register for that date and confirm both spouses there. Keep the reporting office and the place of the wedding separate. [S115] [S90] [S116]
 
+For the 1878 wedding reported by the Lidköping office in Kyläkoski’s Hammerdal lead, start with Tampere’s *Vihityt* (1832–1882), TK 636, image 86, pp. 161–162 [S116]. The 1878 section starts on the right, and the 3 March entry names Anders Källgren and Maria Lindblad. Carry the register’s Källgren spelling into the Swedish search and verify the link against the dated Swedish notice. [S115] [S169]
+
 When a Swedish household entry records a child's birth or a stay in Finland, log the Finnish place and date separately from any official move date in the Swedish record. Take the Finnish lead to the birth register or communion book even if the Swedish entry shows no move to Finland. Leave the family's arrival date and length of stay open until dated records establish them. [S115] [S87] [S59]
 
 If the Swedish baptism trail has a gap and the parents married in a Finnish parish, browse that parish's birth and baptism book for the intervening years, following the example reported in the community excerpt. [S166†] Compare both parents and record any birth locality as given. Leave the dates of travel and any parish transfer open. [S167]
@@ -283,7 +291,7 @@ For Stockholm city from 1878 to 1926, the roteman offices kept the population re
 
 ### Check Stockholm City Archives' older church-book indexes
 
-Check *Äldre kyrkböcker i Stockholms stad* by parish, book type and year, following the lead from the available excerpt [S150 @2026-12-12]. The listed *Födelse- och dopböcker 1787–1861* index for Jakobs and Johannes starts in 1787. For an earlier baptism, go to the parish's baptism book for the target year and log the index's years separately. [S151 @2026-12-12]
+Check *Äldre kyrkböcker i Stockholms stad* by parish, book type and year, following the lead from the available excerpt [S150 @2026-12-12]. For Jakobs and Johannes, the catalogue labels the *Födelse- och dopböcker 1787–1861 A–R* file as OCR text. Check the file’s letter range and years before interpreting an empty search. For an earlier baptism or an initial outside the listed range, use the baptism book or another verified index file. [S151 @2026-12-12]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Apply the privacy gate to the historical names and any parish or date details the query sends to Google about each person it identifies. Send only the terms needed for the search.
 
@@ -369,9 +377,15 @@ This route leaves unverified holdings, unindexed fields and Finnish bulletin cov
   - Identify the parish's separate moving-in and moving-out series and their surviving spans before searching them. If no separate volume covers the move, inspect the examination's own moving columns. [S2]
 - Before you claim any volume is missing, check that parish's actual holdings.
 
+For a Swedish census lead before 1860, check whether you have a population table. From 1749 *Tabellverket* collected parish totals and distributions. Use the parish books or poll-tax registers for a named household in that period. [S168]
+
+For a diocesan lead in Västerås from 1622 to the 1686 Church Law, check the parish inventory for baptism, marriage and burial books and early population lists. Riksarkivet’s history identifies these record types in Rudbeckius’s 1622 instructions. Verify the surviving years for each series. [S53]
+
 Read *AI:1* as volume 1 of the Swedish household examination series. Check the inventory for earlier material and notes of missing volumes. [S141] If *AI:1* is the earliest surviving book listed, use its start year to bound surviving coverage, following the suggestion from the available excerpt [S24]. Leave the start of parish recordkeeping open until other evidence dates it.
 
 For a late eighteenth-century Piteå origin search, distinguish the town parish (*Piteå stadsförsamling*) from the rural parish (*Piteå landsförsamling*). The directory lists the town's household examination series from 1811. Check any earlier town transcripts against their own years. Mark the rural parish's 1770–1789 examination book as missing. Leave a proposed Finnish birthplace open when the Piteå book needed to test it falls in a gap. [S134 @2026-12-12] [S135 @2026-12-12] [S136 @2026-12-12] [S137 @2026-12-12]
+
+In Pitebygdens Forskarförening’s *1700-talets Piteå*, the town section lists examination material for 1720–1749 and 1770. For the rural parish’s 1770–1789 gap, use the separately listed reconstruction as a guide to the underlying birth, marriage and death entries. Label the kind of source consulted for each finding. Piteå museum reports that the reconstruction does not list Sámi people. Leave absence from the missing examination book unresolved. [S136] [S137]
 
 ## Bridge gaps with poll-tax registers and probate
 
@@ -393,6 +407,8 @@ For a Danish probate, use [Danish church books and probate](danish-church-book-p
 
 Use a dated Stockholm poll-tax locality to select a candidate parish. Check the parish-by-record coverage table for the Stockholm City Archives church-book index on FamilySearch, then search the index for the death date and register reference. Take the reference to the original death book and compare the age, residence and any stated office or affiliation with the tax entry. Browse the parish book directly when the index omits the series or years. [S56 @2026-11-22] [S57 @2026-11-22]
 
+For Klara, match the year to the row for the relevant record type. The catalogue lists *Döda* for 1680–1747 and *Död- och begravningsbok* for 1748–1860. Use the applicable row to choose an index search. Verify any resulting locator in the parish’s book. [S57 @2026-12-20]
+
 ## Before 1869, look for emigrants in the moving-out registers
 
 Swedish emigration registration began in 1869. The lists were filed with the police in the ports of departure, Gothenburg being the largest. [S10 @2026-11-13] The Gothenburg series is in the archive of Göteborgs poliskammare at Riksarkivet. [S11 @2026-11-13] For earlier emigration, Riksarkivet's administrative history names only the parish moving-out registers (utflyttningslängder) and, possibly, military records. [S10] From 1861 a second source lists emigrants: the clergy's summary population reports to Statistics Sweden (summariska folkmängdsredogörelser). They give each parish's emigrants with name, occupation, year of birth and destination country, and Riksarkivet indexes them as *Emigranter 1861–1940*. They cover only legal emigration, that is, people who asked for a moving certificate. [S30 @2026-11-13] A port-list nil before 1869 is not a negative: search *Emigranter 1861–1940* (from 1861) and the moving-out register, then cross-check the household examination rolls.
@@ -402,6 +418,10 @@ Emiweb hosts the Swedish port passenger lists (*Passagerarlistor för svenska ha
 ### Match the Swedish departure to the voyage
 
 From the U.S. manifest, copy the ship, arrival date and port of embarkation. Use the arrival date to bound the earlier sailing window. If the manifest names a Swedish port, browse that port's police departure lists for the ship. If the itinerary points to an earlier Swedish sailing, allow for a change of ship when you browse the Swedish departure lists. From the matching departure entry, copy the stated home parish and any named travel companions. Use the home parish to open its moving-out register and household books. Establish birthplace and kinship separately. [S85] [S86] [S88]
+
+On the Swedish police departure page, record the ship’s destination and the passenger’s own stated destination separately. Skogsjö’s example from Göteborgs poliskammare EIX:39, p. 343, image 1730, gives a Gothenburg–Hull sailing on 18 June 1889 and New York as the passenger’s stated destination. Continue from Hull into the onward-journey records and leave arrival open until a record establishes it. [S88]
+
+If a Swedish departure points to Canada, record the Canadian passenger list’s arrival port and date separately from its stated destination. Use an inland destination to choose the locality for a follow-up search and seek a dated record that places the person there. [S113]
 
 For a Swedish church departure index hit, compare the full name, birth date and birth parish with the household or birth entries. Compare each parent the index names. [S162] When those details support the match, copy the indexed departure date, departure place, occupation and any statement about travelling alone or with others. Use the date and place to check the parish moving-out entry. Leave travel companions open if the index is silent. [S161] [S162]
 
