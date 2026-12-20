@@ -18820,5 +18820,17 @@
   "kind": "third-party-tool",
   "action": "Search a Guimarães baptism by a relative",
   "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
+ },
+ {
+  "recipe": "irish-chief-secretary-registered-papers.md",
+  "kind": "third-party-tool",
+  "action": "Search the [online catalogue]",
+  "checkpoint": "Search fields go to the National Archives of Ireland’s online catalogue."
+ },
+ {
+  "recipe": "irish-chief-secretary-registered-papers.md",
+  "kind": "request",
+  "action": "Submit the archive’s order docket with the reference",
+  "checkpoint": "The Reading Room order discloses the archival reference and uses the reader’s ticket."
  }
 ]
