@@ -42,6 +42,10 @@ For an upside-down torch, a laurel wreath, a closed book or a hand pointing up, 
 
 Transcribe IHS as carved and recognize it as a Christogram derived from the first three letters of Jesus’s name in Greek. The reading from the available excerpt of the tour identifies it as a Jesus monogram [S1]. Look to church or burial records for the person’s denomination. [S5] [S6]
 
+## Check for recutting or relocation
+
+If a gravestone may have been recut or moved, look for a dated inscription copy or church survey and check any court or church records about the change. The Viborg Landsting entry for 28 August 1619, at marker (269), recounts a Randers town-hall judgment requiring the former name and letters to be cut again and the stone returned to its former place in Sankt Mortens church. The entry then records both parties referring the dispute to named men. Record the order, the referral and any independently documented work or placement separately. [S7]
+
 ## Sources
 
 [Source bibliography and credits](../sources/cemetery-monument-symbol-evidence.md).

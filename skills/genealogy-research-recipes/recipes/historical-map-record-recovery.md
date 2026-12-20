@@ -48,6 +48,12 @@ Use this recipe when you are about to use a Sanborn fire-insurance sheet, a land
 3. A keyword hit is a hit on catalogue information. On David Rumsey, a keyword finds any term in a map's metadata [S7]. So check that the map image actually shows the target place before you count it as coverage. Start with a broad search without exact-phrase quotes, then narrow it [S7].
 4. Land-ownership maps are rarely indexed, so expect to browse. Narrow the search with the census township name or the land description [S11]. Not every county had an atlas published [S11]. Record which sites, holders and editions you checked. A site you did not check is a gap, not a negative result.
 
+**Follow each map named in a parish reply.** In the Vedersø reply to the bishop’s letter of 18 November 1767, question 2 points to the enclosed map, questions 5–7 point to both the existing submission and the enclosure, and question 20 points to the earlier submission. Use the parish and question numbers to locate the reply, then look for the two submissions separately. Record the criticism of the Lundenæs and Bøvling county map as the reply writer’s assessment [S736].
+
+**Check the court-book cross-reference before equating survey exhibits.** In the 16 May 1714 Høver Sønderskov case, the edition reports a 16 June 1713 survey extract with a pointer to `(492)`. Around that marker, it also records a 1712 Høver by Alballe fald survey extract under 13 June 1714. Keep both localities, dates and sitting locators. Check the original court-book references and seek each survey separately before identifying either extract or assuming a plan survives [S737].
+
+**Use a named holder to trace the exemplar.** Soveral quotes a copy inscription for the Mondego plan from Coimbra to the sea. It distinguishes the 1703 plan, a revision in March 1747 and Isidoro Paulo Pereira’s copy in May 1780. It names Guilherme Joaquim Paes de Menezes as holder of the exemplar. Use his name and the river reach to identify candidate catalogue records for that exemplar, and compare their stage dates and attributed roles with the copy [S738].
+
 **OldMapsOnline by date.** According to CompGen’s guide, set the timeline to the year of interest [S411† @2026-12-11]. In **Maps**, use that year to narrow the search and open each candidate sheet to verify its date and coverage [S412 @2026-12-11]. Use the **History** timeline’s changing region boundaries as leads. Check the boundary on a dated map or jurisdiction record before choosing a record office [S413 @2026-12-11].
 
 **OldMapsOnline coverage.** Use the area search across participating collections, including David Rumsey, as CompGen suggests [S452 @2026-12-12], [S453 @2026-12-12]. Follow a hit to its holder’s record. After a miss, search the holder directly since the shared index can cover only selected collections from an institution [S453 @2026-12-12].
@@ -144,7 +150,7 @@ Ombudsman’s Hufvudtofta report points to the filing of the 1856 boundary map a
 1856, and to a case opened in Inlands Fräkne at the 1901 winter session. In the later case, look for
 the 1856 map, minutes and description, the 1858 partition-map extract and the 1897 partition papers.
 Record the court-file and exhibit locator of each recovered item before comparing the copies. The
-report establishes the historical filing and submissions. Check present custody in the inventory. [S736]
+report establishes the historical filing and submissions. Check present custody in the inventory. [S740]
 
 **Bloody Creek annotations.** In the *Plan of the River of Annapolis Royal* that Estes discusses, read **C** at the creek mouth against the dated note in the key [S283]. Record 8 December 1757 for the event in that note, with 1733 for the survey and 1753 for the corrections [S284], [S285]. Leave the 1711 ambush under its own date and site on the Annapolis River [S285].
 
@@ -244,7 +250,7 @@ When the holder permits scanning in sections, capture overlapping portions of th
 again. The Library of Congress pairs Coney Island sheet 22 in 1906 with sheet 57 in 1930 and 1950.
 A former footprint can also be split among several later sheets. Check corners, street alignments and
 surviving features on all the covering sheets. Record the sheet number with its edition and use
-dated address records to establish any household move. [S742]
+dated address records to establish any household move. [S746]
 
 **Mixed use.** Check use abbreviations on each part of the building and record any floors the sheet assigns to a use. A shop label can coexist with dwelling space. Use colour for the material indicated by the edition's key and check the use labels separately [S98], [S100].
 
@@ -272,7 +278,7 @@ plan. Jefferys’s 1771 county map shows the church and the road layout but lack
 lower date bound on that building. Use an earlier omission as a possible lower bound only if the
 map’s coverage, purpose and treatment of comparable buildings make the feature likely to be drawn.
 Use the survey or revision date of the first verified depiction, and seek separate construction
-evidence for an exact date. [S743]
+evidence for an exact date. [S747]
 
 **Damage reported after the map date.** For the 1690 Port Royal raid, use the circa-1686 bay-and-river map (BnF GE SH 18 PF 133 DIV 8 P 1) to orient the comparison suggested by Estes [S729], [S732]. Mark the reported areas separately on a local copy. Compare the lower-river reach described in the archival account with the damage Coleman places near the sea and at Le Cap [S730], [S731]. Leave the boundaries of the burned area and losses at individual houses open unless a dated record identifies them.
 
@@ -365,6 +371,8 @@ If several blocks match, find the known deceased resident’s probate inventory 
 **Finnish postal roads.** If the introductory window reported by Kyläkoski obscures the topics in Postimuseo’s *Postitiet*, open the page for the road directly [S407† @2026-12-11]. Use **Post Houses** on the King’s Road page for mail handoff points [S408 @2026-12-11], **Post Offices** on the Ostrobothnian Coastal Road page for town offices [S409 @2026-12-11], or **Kestikievarit** (inns) on the Kuopio–Vaasa Road page for the posting system [S410 @2026-12-11]. Check the stop and date against the period map or postal record before using it in an itinerary.
 
 ## Test a mapped migration route
+
+**Distinguish a route inspected from a route agreed afterward.** The Jerslev court-book entry for 7 June 1666, `(67)`, describes a blocked hollow road west from Bomborg toward Krattet. The 14 June agreement, `(70)`, names a driving route over Rendals bæk by the northern boundary of Svend Jensen’s field. Use the crossing and field boundary to place the agreed route on candidate maps. Keep the inspected route separate until a dated plan or record establishes any shared alignment [S739].
 
 **French postal relays toward Bordeaux.** To test the Saint-Jean-de-Luz–Bayonne–Bordeaux corridor reported in the lecture excerpt [S571†], trace the relay stops on Cushing Memorial Library’s 1632 copy of Sanson’s *Carte geographicque des postes qui traversent la France* [S572]. If a stop is hard to read, compare the relay list transcribed from Berey’s map [S573]. Use the mapped corridor to choose localities to search and leave the border crossing and the family’s route open until dated records place them.
 
@@ -574,20 +582,20 @@ For other countries, use these historical map services. Link the maps rather tha
 village’s *sakägarkopia* with the county surveyor’s *konceptkarta* or the central office’s
 *renovation* where they survive. Keep each copy’s holder, type, survey date and item reference.
 This was the usual later distribution. The earliest maps bound in the *geometriska jordeböcker*
-were made in single copies. [S737]
+were made in single copies. [S741]
 
 **Maps in Swedish farm archives.** For a missing party copy, inspect the inventory of the named
 farm or estate fonds. In Riksarkivet in Uppsala’s guide, maps and drawings in the private fonds
 usually have series signum `J`. Verify the signum in the actual fonds and the survey or copy
-mark on the map before assigning it to the landowner. [S738 @2026-12-20]
+mark on the map before assigning it to the landowner. [S742 @2026-12-20]
 
 **Kartrummet sheet indexes.** In Stockholm University Library’s *Kartrummet*, choose a listed
 county under **Ekonomiska kartor**, a north or south General Staff list under **Topografiska
-kartor**, or **Stockholmskartor** for the capital and its surroundings. [S739 @2026-12-20]
+kartor**, or **Stockholmskartor** for the capital and its surroundings. [S743 @2026-12-20]
 The Uppsala county list gives 1860–1864. For *Stockholms stad med omnejd*, use the sheet diagram
 in the twelve-sheet index and keep the 1917–1924 preparation dates separate from the 1921–1927
 publication dates. Check the readable sheet for the exact date and coverage, and its rights
-statement before reuse. [S740 @2026-12-20] [S741 @2026-12-20]
+statement before reuse. [S744 @2026-12-20] [S745 @2026-12-20]
 
 **Swedish farms on historical maps and aerials.** Follow the Kartbild comparison suggested by the presenters, as reported in ArkivDigital’s transcript excerpt [S603† @2026-12-12]. Find the public locality in Kartbild and compare the *Häradskartan* or *Ekonomiska kartan* layer with a historical aerial layer. Use the **årtal** layer at the site for the actual photograph year. A mosaic’s reference year can differ from the date of the frame [S604 @2026-12-12], [S605 @2026-12-12]. Compare the same landmarks with **Karta** or **Flygbild** in Lantmäteriet’s *Min karta* to check what survives [S606 @2026-12-12].
 

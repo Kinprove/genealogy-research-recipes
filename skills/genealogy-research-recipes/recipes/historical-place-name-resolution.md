@@ -224,9 +224,16 @@ A place below the population threshold is outside the later list’s stated scop
   as a jurisdiction search term. The Tasmanian government dates adoption of the name
   *Tasmania* to that day. Keep the record’s actual place form with its date, and use
   Tasmania to orient a modern map search. Verify the event’s locality and jurisdiction in
-  a contemporary record. [S504]
+  a contemporary record. [S507]
 
 ## 4. Convert phonetic and translated forms back to the source language
+
+**A Galician place in a Portuguese record.** Keep the place as written and follow the
+*GenealogiaFB* lead to the Xunta’s [Nomenclátor de Galicia](https://abertos.xunta.gal/catalogo/territorio-vivienda-transporte/-/dataset/0270/nomenclator-galicia/)
+for Galicia, Spain. Search the official 2026 CSV locally in both the `NG2003` and `NG2025`
+columns. Record which column supplies the form and the listed province, municipality and
+parish. Compare nearby places named in the record and verify the locality and historical
+jurisdiction in a source from the event period [S501 @2026-12-19] [S502 @2026-12-19] [S503 @2026-12-19].
 
 - Map each syllable and regional term into the source language, for example Middle→Mittel and Lower Franconia→Unterfranken. Check the national gazetteer first (Meyers), then the alphabetical list in the regional (state-level) gazetteer, in this case Bavaria's [S12].
 - Compare the gazetteer district for each syllable match with the district as written. If the district itself looks phonetic, test that reading against its period spelling before accepting the locality [S12].
@@ -251,7 +258,7 @@ A place below the population threshold is outside the later list’s stated scop
   feature ID, the language and any historical designation or period shown. Istanbul feature
   `745044` lists English *Constantinople* as historic and gives no dates in that row. Check
   the name and locality in a source dated to the event before assigning the place.
-  [S502 @2026-12-20] [S503 @2026-12-20]
+  [S505 @2026-12-20] [S506 @2026-12-20]
 
 - **A German village name in a Czech parish register.** In the Czech web version of Mapy.com, centre the map over the likely area within today's Czech Republic and select the 19th-century archival layer (Second Military Survey, 1836–1852) [S304 @2026-12-11]. Locate the German label on the survey and switch back to the modern map at the same spot to look for the present-day name, following Lednická's advice [S303 @2026-12-11]. Verify the candidate and the serving parish for the event date before choosing registers.
 
@@ -280,7 +287,7 @@ A place below the population threshold is outside the later list’s stated scop
   ortsnamen.ch collection when it opens. Look up only the public place name. Keep plausible
   settlement and field-name candidates separate, even when they share a spelling. Use a dated
   record or map to establish which feature the source names. The archive also links a
-  settlement-only GIS view. [S501 @2026-12-20]
+  settlement-only GIS view. [S504 @2026-12-20]
 
 - **A Swedish church-book residence called Bryggeriet.** Test the town-block reading, following the suggestion from the available excerpt [S436†]. Check the parish on a dated town plan and compare the entry with any block (*kvarter*) and lot (*tomt*) labels [S437], [S438]. Read a form such as *Bryggeriet 4* as a candidate lot number within the block. Check a dated plan or description for a brewery building before assigning that feature to the residence.
 
@@ -358,10 +365,10 @@ A place below the population threshold is outside the later list’s stated scop
 - **A death on a sea voyage.** Separate the ports named in a report from its statement of
   where the person died. The Australian National Herbarium’s account and reproduced
   *Daily Telegraph* notice place Isaac Robinson’s death aboard ship at sea on 19 November
-  1912 on a voyage described as Norfolk Island to Sydney. [S505] Susan Prior reproduces
+  1912 on a voyage described as Norfolk Island to Sydney. [S508] Susan Prior reproduces
   a separate *Evening News* report that mentions departure from Vila and gives a position
   for the burial at sea. Keep the position with the burial. Check the original reports
-  and the ship’s itinerary before assigning a precise voyage leg or location for the death. [S506]
+  and the ship’s itinerary before assigning a precise voyage leg or location for the death. [S509]
 
 - **A nearby town in a travel description.** Use the town to orient the search along the route, then plot the named feature against the jurisdiction at the event date. For the Mankala rapids described in the *Maamme* commentary [S343], use Heinola as a waypoint in the route brochure [S344] and place the rapids on the Kymijoki in Iitti [S345].
 
