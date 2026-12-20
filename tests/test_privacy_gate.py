@@ -1092,6 +1092,10 @@ class InventoryTests(unittest.TestCase):
         containment = section(text, "## Contain a sent invitation with unsafe permissions")
         self.assertIn("a delivered invitation could let someone reach an interview or transcript outside the narrator’s current release", containment)
         self.assertIn("Use independent evidence tied to the exact invitation to confirm it can no longer grant unapproved access", containment)
+        accepted = containment.split("If the invitation was accepted,", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("including any change before or after acceptance", accepted)
+        self.assertIn("ancestry-browser-audio-upload.md#correct-the-saved-recording", accepted)
+        self.assertIn("even while an authorized reduction or removal is underway", accepted)
         actions = (
             ("## Send an invitation link to one recipient", ("use **Invite link** → **Copy link**", "choose **Send Invites**")),
             ("## Recover a missing invitation", ("choose **Reinvite** from the row’s **Tools**",)),
@@ -1148,6 +1152,13 @@ class InventoryTests(unittest.TestCase):
                                  "on FamilySearch", "if the consent basis is unknown", audience, pending):
                     self.assertIn(required, gate)
                 self.assertIn("verifying any required interview release", before_action)
+        self.assertIn("For a native FamilySearch story, follow the [Write a Story workflow and its privacy gate]", recovery)
+        story = section(text, "### Write a story with photos")
+        story_gate = story.split("<!-- privacy-gate: upload, link, publish -->", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("For a new or recreated story containing interview text", story_gate)
+        self.assertIn("before entering any of that text, even if the narrator is deceased", story_gate)
+        self.assertIn("the exact excerpt or transcript and its initial deposit on FamilySearch with the approved contributor-only setting", story_gate)
+        self.assertIn("Keep the text local and the story pending", story_gate)
 
     def test_familysearch_clears_each_interview_before_selecting_a_memory_batch(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(
@@ -1175,10 +1186,11 @@ class InventoryTests(unittest.TestCase):
         check_entry(change, "publish", "Use the pencil beside **Visibility** to change a saved Memory",
                     checkpoint)
         gate = change[change.index(checkpoint):].split("\n\n", 1)[0]
-        for required in ("Before making an interview Memory **Public** or adding any Family Group",
+        for required in ("Before making a Memory **Public** or adding any Family Group",
                          "family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing",
                          "even if the narrator is deceased",
-                         "the exact recording or excerpt on FamilySearch for the full proposed audience",
+                         "interviews newly reachable through a photo, profile, tag or album association, even if no link will be sent",
+                         "the exact recording or excerpt on FamilySearch, the route and use, and the full proposed audience",
                          "keep the current narrower setting and leave widening pending"):
             self.assertIn(required, gate)
         self.assertLess(change.index(gate) + len(gate), change.index("confirm with **Continue**"))
@@ -1449,6 +1461,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("clear the exact outgoing URL, verified intended account, private channel, message and everything reachable", clearance)
         self.assertIn("the intended recipient can open the exact outgoing URL, reach the intended album and see each Memory they are approved and expected to reach", outgoing)
         self.assertIn("Keep sharing on hold after a denial, incomplete access or an unverified result", outgoing)
+        exposure = outgoing.split("If any album link check shows unapproved access,", 1)[1]
+        self.assertIn("alert the user immediately", exposure)
+        self.assertIn("Record the verified account, exact URL and route", exposure)
+        self.assertIn("even when the saved membership matches approval", exposure)
+        self.assertIn("same authorized account and exact URL", exposure)
+        self.assertIn("Leave the exposure unresolved and dependent sharing pending until that check succeeds", exposure)
         release = album.index("Before any **Add** or drop, apply the [interview release rules]")
         selection = album.index("For any **Add** or drop, match every item")
         self.assertLess(release, selection)
