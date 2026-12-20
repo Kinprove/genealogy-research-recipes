@@ -197,10 +197,10 @@ rule, look under both its present-day country and the state that held it at the 
 <!-- recipe-list:start -->
 - **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (6) · [AI and long projects](#ai-and-long-projects) (3) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (6)
 - **[DNA](#dna)** [DNA reasoning](#dna-reasoning) (10) · [DNA testing sites and tools](#dna-testing-sites-and-tools) (20) · [Ethnicity, admixture and match outreach](#ethnicity-admixture-and-match-outreach) (4)
-- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (7) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (11) · [Other websites and tree software](#other-websites-and-tree-software) (31)
+- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (7) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (12) · [Other websites and tree software](#other-websites-and-tree-software) (31)
 - **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (13) · [Poland](#poland) (17) · [Czech lands](#czech-lands) (9) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (22)
 - **[Western Europe](#western-europe)** [Germany](#germany) (60) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (11) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
-- **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (16) · [Scotland](#scotland) (5) · [Ireland](#ireland) (15) · [Shared British and Irish records](#shared-british-and-irish-records) (15)
+- **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (16) · [Scotland](#scotland) (6) · [Ireland](#ireland) (15) · [Shared British and Irish records](#shared-british-and-irish-records) (15)
 - **[Nordic countries](#nordic-countries)** [Denmark, Norway, Sweden and Iceland](#denmark-norway-sweden-and-iceland) (39) · [Finland: archives, parishes and population](#finland-archives-parishes-and-population) (23) · [Finland: courts, prisons, honours and observances](#finland-courts-prisons-honours-and-observances) (14) · [Finland: farms, property and trades](#finland-farms-property-and-trades) (14) · [Finland: newspapers, letters and folklore](#finland-newspapers-letters-and-folklore) (15)
 - **[United States](#united-states)** [People, vital and church records](#people-vital-and-church-records) (44) · [Colonial and Revolutionary era](#colonial-and-revolutionary-era) (40) · [Military and maritime service](#military-and-maritime-service) (23) · [Land, courts, law and government](#land-courts-law-and-government) (27)
 - **[Canada, Latin America, the Caribbean, Asia, Africa and Oceania](#canada-latin-america-the-caribbean-asia-africa-and-oceania)** [Canada](#canada) (21) · [Latin America and the Caribbean](#latin-america-and-the-caribbean) (9) · [Australia and New Zealand](#australia-and-new-zealand) (7) · [Asia, Africa and the Pacific Islands](#asia-africa-and-the-pacific-islands) (11)
@@ -329,6 +329,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Reconcile a WikiTree cemetery category with Find a Grave](skills/genealogy-research-recipes/recipes/wikitree-cemetery-category-audit.md)
 - [Check and add links from Wikidata and FamilySearch to WikiTree](skills/genealogy-research-recipes/recipes/wikitree-cross-site-identifier-links.md)
 - [Audit WikiTree profile evidence with the browser extension](skills/genealogy-research-recipes/recipes/wikitree-extension-profile-evidence-audit.md)
+- [Find records and check citations with WikiTree Sourcer](skills/genealogy-research-recipes/recipes/wikitree-sourcer-record-and-reference-search.md)
 - [Triage WikiTree pedigree sources in the Fan Chart](skills/genealogy-research-recipes/recipes/wikitree-fan-chart-sourcing-audit.md)
 - [Find research leads in a WikiTree One Name Study](skills/genealogy-research-recipes/recipes/wikitree-one-name-study-worklists.md)
 - [Build and audit a WikiTree+ profile search](skills/genealogy-research-recipes/recipes/wikitree-plus-profile-search.md)
@@ -412,7 +413,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Recover a family or holding from the Ołpiny village court papers](skills/genealogy-research-recipes/recipes/olpiny-village-court-record-recovery.md)
 - [Build a Polish citizenship confirmation chronology](skills/genealogy-research-recipes/recipes/polish-citizenship-transmission-evidence.md)
 - [Build a Polish-origin evidence packet for repatriation](skills/genealogy-research-recipes/recipes/polish-repatriation-origin-document-chain.md)
-- [Trace Polish Second World War military service that began in the USSR](skills/genealogy-research-recipes/recipes/polish-wwii-army-ussr-record-recovery.md)
+- [Trace Polish Second World War military service by formation and command](skills/genealogy-research-recipes/recipes/polish-wwii-army-ussr-record-recovery.md)
 - [Reconstruct a Wieliczka family across the 1788 parish census and registers](skills/genealogy-research-recipes/recipes/wieliczka-census-family-reconstruction.md)
 - [Trace German colonist households on the Zamoyski estates](skills/genealogy-research-recipes/recipes/zamoyski-estate-german-colonist-records.md)
 
@@ -702,6 +703,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace a Church of Scotland minister in the Fasti](skills/genealogy-research-recipes/recipes/church-of-scotland-fasti-minister-recovery.md)
 - [Trace a historical participant in Scottish golf or curling](skills/genealogy-research-recipes/recipes/scottish-golf-and-curling-participant-recovery.md)
 - [Find and read Scottish High Court precognitions and trial papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md)
+- [Trace a Scottish Highland tenant through estate records](skills/genealogy-research-recipes/recipes/scottish-highland-tenant-and-emigration-records.md)
 - [Recover a Scottish railway worker’s employment record](skills/genealogy-research-recipes/recipes/scottish-railway-employment-record-recovery.md)
 
 #### Ireland
@@ -1821,6 +1823,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [school-university-record-recovery](skills/genealogy-research-recipes/recipes/school-university-record-recovery.md) | record catalogues and original images | — | — | third-party-tool, request | — | required |
 | [scottish-golf-and-curling-participant-recovery](skills/genealogy-research-recipes/recipes/scottish-golf-and-curling-participant-recovery.md) | public finding aids, catalogues and historical record images | — | — | — | — | — |
 | [scottish-high-court-precognitions-trial-papers](skills/genealogy-research-recipes/recipes/scottish-high-court-precognitions-trial-papers.md) | Scottish Indexes and NRS catalogue searches, MyHeritage High Court index search | — | — | request, third-party-tool | — | required |
+| [scottish-highland-tenant-and-emigration-records](skills/genealogy-research-recipes/recipes/scottish-highland-tenant-and-emigration-records.md) | public estate catalogues, guide publications and rental or lease images | — | — | third-party-tool | — | required |
 | [scottish-parish-statutory-record-recovery](skills/genealogy-research-recipes/recipes/scottish-parish-statutory-record-recovery.md) | record catalogues and original images | — | — | request | — | required |
 | [scottish-railway-employment-record-recovery](skills/genealogy-research-recipes/recipes/scottish-railway-employment-record-recovery.md) | catalogues and historical records | — | — | request | — | required |
 | [sedan-reformed-register-and-migration-recovery](skills/genealogy-research-recipes/recipes/sedan-reformed-register-and-migration-recovery.md) | public catalogues, guides and historical records | — | — | — | — | — |
@@ -1973,6 +1976,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [wikitree-plus-profile-search](skills/genealogy-research-recipes/recipes/wikitree-plus-profile-search.md) | WikiTree, WikiTree+ | — | — | third-party-tool, publish | — | required |
 | [wikitree-profile-revision-audit](skills/genealogy-research-recipes/recipes/wikitree-profile-revision-audit.md) | public WikiTree profile history | — | — | — | — | — |
 | [wikitree-record-annotation-audit](skills/genealogy-research-recipes/recipes/wikitree-record-annotation-audit.md) | historical register images and WikiTree profiles | — | WikiTree Record Annotator | third-party-tool | — | required |
+| [wikitree-sourcer-record-and-reference-search](skills/genealogy-research-recipes/recipes/wikitree-sourcer-record-and-reference-search.md) | authorized historical profiles and record pages | — | WikiTree Sourcer | third-party-tool | — | required |
 | [wikitree-suggestions-profile-audit](skills/genealogy-research-recipes/recipes/wikitree-suggestions-profile-audit.md) | public suggestions reports, public historical profiles and original records | — | — | publish | — | required |
 | [world-war-one-us-navy-record-recovery](skills/genealogy-research-recipes/recipes/world-war-one-us-navy-record-recovery.md) | public catalogues and historical records | — | — | — | — | — |
 | [world-war-two-us-navy-battle-records](skills/genealogy-research-recipes/recipes/world-war-two-us-navy-battle-records.md) | public catalogues, documentation and historical records | — | — | third-party-tool, request | — | required |

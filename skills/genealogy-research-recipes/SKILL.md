@@ -391,6 +391,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-cemetery-category-audit.md` — Compare WikiTree+ cemetery reports, distinguish cemetery and memorial identifiers, and document verified cemetery links and category gaps.
 - `recipes/wikitree-cross-site-identifier-links.md` — Choose the correct Wikidata identifier or FamilySearch web-link field for a verified WikiTree match and check the saved destination.
 - `recipes/wikitree-extension-profile-evidence-audit.md` — Trace incoming links, compare family timelines and check profile citations using the WikiTree Browser Extension.
+- `recipes/wikitree-sourcer-record-and-reference-search.md` — Search FamilySearch from a historical WikiTree profile or Ancestry record and audit an existing Sourcer citation batch.
 - `recipes/wikitree-fan-chart-sourcing-audit.md` — Use WikiTree Tree Apps to triage source and style flags across a historical pedigree and select the profiles whose sources need inspection.
 - `recipes/wikitree-one-name-study-worklists.md` — Find a WikiTree One Name Study, read its inclusion rules, and use its worklists to test how candidate families connect.
 - `recipes/wikitree-plus-profile-search.md` — Use WikiTree+ field searches and unconnected reports to build a historical profile worklist and check gaps in the indexed result.
@@ -474,7 +475,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/olpiny-village-court-record-recovery.md` — Use the Ołpiny court book, loose cases and estate correspondence to trace a holding or identify the people behind a dispute.
 - `recipes/polish-citizenship-transmission-evidence.md` — Trace Polish citizenship along the direct line and date foreign naturalization, military service and other events that may affect transmission.
 - `recipes/polish-repatriation-origin-document-chain.md` — Choose the generations and official records that can document Polish origin for a repatriation application and identify the applicable consular procedure.
-- `recipes/polish-wwii-army-ussr-record-recovery.md` — Distinguish the Anders and Berling formations and route a Polish wartime service lead to the relevant military, unit or refugee records.
+- `recipes/polish-wwii-army-ussr-record-recovery.md` — Distinguish the Anders and Berling formations and trace a possible change from Wehrmacht service to a Polish unit under British command.
 - `recipes/wieliczka-census-family-reconstruction.md` — Use the 1788 Wieliczka parish census to separate co-resident families and test competing baptism, marriage and burial links.
 - `recipes/zamoyski-estate-german-colonist-records.md` — Use the 1785 colonist inventory, estate contracts and parish records to connect a Zamoyski estate holding to a German colonist family.
 
@@ -764,11 +765,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/church-of-scotland-fasti-minister-recovery.md` — Use the Fasti Ecclesiae Scoticanae to identify a Church of Scotland minister and carry family details to original records.
 - `recipes/scottish-golf-and-curling-participant-recovery.md` — Find a Scottish golfer or curler in evidence of informal play, club competitions, or a dated Grand Match and identify the correct venue and team.
 - `recipes/scottish-high-court-precognitions-trial-papers.md` — Find a Scottish High Court of Justiciary criminal case in the precognitions, trial papers and minute books, and read what each record does and does not show.
+- `recipes/scottish-highland-tenant-and-emigration-records.md` — Identify the estate and proprietor, find rentals and tacks, and distinguish private estate papers from the Exchequer series for forfeited estates.
 - `recipes/scottish-railway-employment-record-recovery.md` — Trace a Scottish railway occupation to the company operating the line at the time and its surviving staff records.
 
 ### Ireland
 
-- `recipes/irish-civil-registration-jurisdiction-recovery.md` — Carry an Irish civil-registration index entry or townland lead to the matching certificate and its jurisdiction chain.
+- `recipes/irish-civil-registration-jurisdiction-recovery.md` — Trace Irish civil-registration certificates and jurisdictions from an index, a townland, or an Irish Constabulary service or pension lead.
 - `recipes/irish-catholic-parish-image-recovery.md` — Find an Irish Catholic baptism or marriage in the National Library of Ireland's parish-register images.
 - `recipes/irish-1901-1911-census-returns.md` — Search, retrieve and read the Irish 1901, 1911 and 1926 census returns.
 - `recipes/irish-emigrant-origin-locality.md` — Resolve an Irish place named by an emigrant's records or family tradition to a searchable locality.
