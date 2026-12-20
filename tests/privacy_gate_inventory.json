@@ -18880,5 +18880,11 @@
   "kind": "third-party-tool",
   "action": "for a historical Swedish locality and use an aircraft symbol",
   "checkpoint": "The selected map area goes to ArkivDigital"
+ },
+ {
+  "recipe": "historical-place-name-resolution.md",
+  "kind": "third-party-tool",
+  "action": "ortsnamen.ch collection when it opens. Look up only the public place name.",
+  "checkpoint": "The Zürich place-name lookup sends the public locality entered to ortsnamen.ch."
  }
 ]

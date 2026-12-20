@@ -10,7 +10,7 @@ guardrails: [{"id": "HISTORICAL-PLACE-NAME-RESOLUTION-01", "text": "The recipe l
 handoff: ["bessarabia-moldova-record-routing", "galicia-bukovina-habsburg-record-routing", "historical-map-record-recovery"]
 checked: "2026-11-02"
 checked_basis: "opened 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Records by type", "group": "Places and maps", "order": 3900}
 ---
 
@@ -272,6 +272,8 @@ A place below the population threshold is outside the later list’s stated scop
 - **A hometown in a relief committee's name.** Use the place-name form embedded in the committee's name as a lead to the community it aided, as in Soyer's Brisker example from the available excerpt [S427†]. For *Brisker*, look under *Brisk* and *Brest-Litovsk* [S429], [S430]. Keep the committee's own location separate from the hometown it names and verify a person's origin in a dated record (§7).
 
 ## 5. Look below the settlement level, and resolve nicknames
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Zürich place-name lookup sends the public locality entered to ortsnamen.ch. Leave names and addresses of living people and private research details out. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
 
 - **Zürich settlement and field names.** From the Zürich State Archives’ *Zürcher Geschichte*,
   follow **Gesamtbestand Siedlungsnamen und Flurnamen des Kantons Zürich** to the combined
