@@ -19196,6 +19196,12 @@
  {
   "recipe": "ancestry-tree-invitation-and-access-audit.md",
   "kind": "contact",
+  "action": "Give the go-ahead only after confirming the account and both saved settings",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
   "action": "have them confirm that they are signed in to the approved Ancestry account",
   "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
  }
