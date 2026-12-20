@@ -24,6 +24,8 @@ Before selecting the file, use the [outstanding-invitation check](ancestry-tree-
 
 Record the exact approved tree and profile identifiers locally before uploading. Keep the recording local if you cannot distinguish an approved profile from a namesake.
 
+Before selecting an audio file, check the intended tree’s [whole-tree Gallery and Linked to list](ancestry-gallery-albums.md#find-media-missing-from-a-persons-gallery) for the exact recording or any plausible copy from an earlier attempt. Verify the identity and profile links of a matching saved item separately from its visibility in a person’s Gallery. Keep a new upload pending while an existing copy or its association is unresolved. Use the existing recording’s saved-item checks when you establish that it is already in the tree.
+
 Open the intended person’s **Profile** → **Gallery**. Choose **Add Media** → **Upload Audio** where offered in the browser [S1 @2026-12-20].
 
 Ancestry describes automatic transcription in its app audio guide [S4 @2026-12-20]. Its browser upload steps cover file selection and saving, and leave transcription for that upload route unverified, including when it can occur or whether it can be prevented [S1 @2026-12-20].

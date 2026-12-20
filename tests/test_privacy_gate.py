@@ -967,6 +967,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("for a new recording after establishing it is not already saved in the intended tree", route)
         self.assertIn("[whole-tree Gallery and linked-profile check](#find-media-missing-from-a-persons-gallery)", route)
         self.assertIn("Keep a duplicate upload pending while the existing recording or its association is unresolved", route)
+        upload = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
+        destination = section(upload, "## Confirm the destination")
+        before_selection = destination[:destination.index("Use **Choose files**")]
+        self.assertIn("Before selecting an audio file, check the intended tree’s [whole-tree Gallery and Linked to list]", before_selection)
+        self.assertIn("Keep a new upload pending while an existing copy or its association is unresolved", before_selection)
 
     def test_ancestry_audio_checks_transcription_scope_before_file_selection(self):
         text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
@@ -1366,6 +1371,9 @@ class InventoryTests(unittest.TestCase):
         before_request = verify[:verify.index(action)]
         self.assertIn("readback of the approved final audience", before_request)
         self.assertIn("the same verified account, exact Memory and affected route", before_request)
+        self.assertIn("Carry forward each still-excluded account from the pre-Detach checks", removal)
+        self.assertIn("If Detach left a name-only tag, include every still-excluded account from the pre-Detach checks", before_request)
+        self.assertIn("Require a fresh, separately cleared denial from each of those accounts after detachment and under the final verified settings", before_request)
         self.assertIn("Record whether they can open the Memory separately from whether the withdrawn name or link is visible", verify)
         self.assertIn("Keep dependent sharing pending if the required result is unsafe to obtain or cannot be verified", verify)
         visibility = section(text, "##### Verify access after changing visibility")
@@ -1472,6 +1480,8 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even after redaction or pseudonymization", first_pass[:attach])
         self.assertIn("confirm a fresh temporary chat before supplying either", first_pass[:attach])
         first_upload = first_pass[:attach]
+        self.assertIn("Use a neutral filename for the first-pass photo and remove identifying person labels from the delivery copy", first_upload)
+        self.assertIn("keep proposed names and identifications for the follow-up", first_upload)
         first_mode = first_upload.split("Choose the mode from the cleared first-pass prompt and photo together", 1)[1]
         self.assertIn("including any retained photo metadata", first_mode)
         self.assertIn("the exact filename that the upload sends or may send", first_mode)
