@@ -19028,6 +19028,12 @@
  {
   "recipe": "ancestry-gallery-albums.md",
   "kind": "publish",
+  "action": "Select the approved items already in the tree’s Gallery and choose **Add media**",
+  "checkpoint": "Adding existing items associates those items with the album"
+ },
+ {
+  "recipe": "ancestry-gallery-albums.md",
+  "kind": "publish",
   "action": "prepare the cleared photos you want to ask them about",
   "checkpoint": "Showing a photo on a visit discloses the image and any visible names"
  },
