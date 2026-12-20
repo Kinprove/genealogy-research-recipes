@@ -18784,5 +18784,23 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "select **Search FamilySearch** for its default search when offered",
+  "checkpoint": "Sourcer can read the open WikiTree page, and the search sends selected name, date, place or relative terms to FamilySearch."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "choose **Search the same collection for the same record** and select FamilySearch if Sourcer offers it",
+  "checkpoint": "Sourcer can read the open Ancestry record."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
+  "action": "try a cleared manual search without that place filter",
+  "checkpoint": "Sourcer can read the open Ancestry record."
  }
 ]

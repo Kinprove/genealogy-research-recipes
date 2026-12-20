@@ -389,6 +389,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-cemetery-category-audit.md` — Compare WikiTree+ cemetery reports, distinguish cemetery and memorial identifiers, and document verified cemetery links and category gaps.
 - `recipes/wikitree-cross-site-identifier-links.md` — Choose the correct Wikidata identifier or FamilySearch web-link field for a verified WikiTree match and check the saved destination.
 - `recipes/wikitree-extension-profile-evidence-audit.md` — Trace incoming links, compare family timelines and check profile citations using the WikiTree Browser Extension.
+- `recipes/wikitree-sourcer-record-and-reference-search.md` — Search FamilySearch from a historical WikiTree profile or Ancestry record and audit an existing Sourcer citation batch.
 - `recipes/wikitree-fan-chart-sourcing-audit.md` — Use WikiTree Tree Apps to triage source and style flags across a historical pedigree and select the profiles whose sources need inspection.
 - `recipes/wikitree-one-name-study-worklists.md` — Find a WikiTree One Name Study, read its inclusion rules, and use its worklists to test how candidate families connect.
 - `recipes/wikitree-plus-profile-search.md` — Use WikiTree+ field searches and unconnected reports to build a historical profile worklist and check gaps in the indexed result.
