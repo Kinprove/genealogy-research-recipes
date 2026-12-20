@@ -321,6 +321,36 @@ class PrivacyGateSectionTests(unittest.TestCase):
 
 
 class InventoryTests(unittest.TestCase):
+    def test_newspaper_text_queries_follow_their_provider_checkpoints(self):
+        recipe = "newspaper-finder-title-coverage.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        holdings = section(text, "## Find holdings beyond Newspaper Finder")
+        queries = {
+            "A Chronicling America text search sends the exact query to the Library of Congress.": (
+                "Rerun the text search using only the cleared terms",
+            ),
+            "A Hoji Shinbun text search sends the exact query to the collection’s search service.": (
+                "search using only the cleared terms to locate a candidate page",
+            ),
+            "A full-text query sends the exact terms to the Deutsches Zeitungsportal.": (
+                "search the digitized text with the cleared terms",
+                "submit a cross-title full-text query using the cleared terms",
+            ),
+        }
+        entries = {item["action"]: item for item in INVENTORY if item["recipe"] == recipe}
+        for checkpoint, actions in queries.items():
+            gate = holdings[holdings.index(checkpoint):].split("\n\n", 1)[0]
+            self.assertIn("taken together", gate)
+            self.assertIn("exact query under the [privacy gate]", gate)
+            self.assertIn("If you cannot clear it, browse", gate)
+            for action in actions:
+                with self.subTest(action=action):
+                    self.assertEqual(entries[action]["checkpoint"], checkpoint)
+                    check_entry(text, "third-party-tool", action, checkpoint)
+
+        peel = holdings.split("**Peel’s Prairie Provinces.**", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("**Search text contents** with public terms that together do not identify", peel)
+
     def test_inventory_entries_are_well_formed(self):
         self.assertTrue(INVENTORY)
         for entry in INVENTORY:

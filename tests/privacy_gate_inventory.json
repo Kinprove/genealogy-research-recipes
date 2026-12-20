@@ -19390,5 +19390,29 @@
   "kind": "request",
   "action": "ask the Provincial Archives to check S 43 using the name and parcel",
   "checkpoint": "A lookup request sends the proposed homesteader’s name, legal land description, any known locator and requester contact details to the Provincial Archives of Saskatchewan."
+ },
+ {
+  "recipe": "newspaper-finder-title-coverage.md",
+  "kind": "third-party-tool",
+  "action": "Rerun the text search using only the cleared terms",
+  "checkpoint": "A Chronicling America text search sends the exact query to the Library of Congress."
+ },
+ {
+  "recipe": "newspaper-finder-title-coverage.md",
+  "kind": "third-party-tool",
+  "action": "search using only the cleared terms to locate a candidate page",
+  "checkpoint": "A Hoji Shinbun text search sends the exact query to the collection’s search service."
+ },
+ {
+  "recipe": "newspaper-finder-title-coverage.md",
+  "kind": "third-party-tool",
+  "action": "search the digitized text with the cleared terms",
+  "checkpoint": "A full-text query sends the exact terms to the Deutsches Zeitungsportal."
+ },
+ {
+  "recipe": "newspaper-finder-title-coverage.md",
+  "kind": "third-party-tool",
+  "action": "submit a cross-title full-text query using the cleared terms",
+  "checkpoint": "A full-text query sends the exact terms to the Deutsches Zeitungsportal."
  }
 ]
