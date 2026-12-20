@@ -1,7 +1,7 @@
 ---
 id: "ancestry-pro-tools-tree-worklists"
 title: "Build and verify an Ancestry Pro Tools tree worklist"
-summary: "Build place or tag worklists, audit Tree Checker flags, and review the scope of Ancestry Pro Tools maps and charts. Organize census neighbors and their saved records in Networks."
+summary: "Build place or tag worklists, organize census neighbors and sources in Networks, audit Tree Checker flags, and verify Ancestry Pro Tools maps and charts."
 kind: "platform"
 scope: {"platforms": ["Ancestry"], "tasks": []}
 privacy: "living-person"
@@ -54,21 +54,25 @@ Search the linked tree by the verified census name before creating a profile. Fr
 
 For an identified existing profile, save the person to the Network and reopen the roster entry to verify that it opens the intended linked-tree profile. [S19 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: publish --> Creating a new participant stores their details in both the Network and its linked tree. The account holder alone can see the Network. The linked tree has its own visibility and invited users. Inspect that audience and answer the [privacy gate](../SKILL.md#privacy-gate) before entering or saving the person. Keep identifying details local if permission is unresolved for anyone who may be living.
+The account holder alone can view or edit the Network. People and sources stored in its linked tree follow that tree’s visibility settings and invited access. [S19 @2026-12-20] [S20 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: publish --> Creating a new participant stores their details in both the Network and its linked tree. Inspect the linked tree’s audience and answer the [privacy gate](../SKILL.md#privacy-gate) before entering or saving the person. Keep identifying details local if permission is unresolved for anyone who may be living.
 
 For an identified neighbor with no matching profile, choose **Add new person** in the **People** tab’s add-person form. Keep the profile unattached until evidence establishes a family relationship. After saving, check the Network roster and open the person’s profile in the linked tree to verify the identity and relationship fields. The [tree worklist filter](#verify-a-flagged-problem) can help retrieve profiles saved without relationships. [S19 @2026-12-20]
 
 ### Add the census source for a participant
 
+Before opening the Network source selector, open the participant’s **Sources** in the linked tree. Confirm that the exact census citation is attached to that profile and identifies the verified row. A participant can appear in the selector because of a different saved source. If the census is missing, use the authorized initial attachment below when you can verify the row and clear the destination. Otherwise leave the citation local and stop. [S20 @2026-12-20]
+
 **Privacy gate:** <!-- privacy-gate: link --> Saving the census to a profile attaches the record and may add facts to that profile in Ancestry. Check the selected person, record contents, linked tree and its audience. Answer the [privacy gate](../SKILL.md#privacy-gate) before saving the attachment.
 
-If the census is already saved to another verified profile in the intended tree, open that source’s record index. Use its **Save** menu to attach the record to the verified neighbor’s existing profile in the same tree. Reopen the target’s **Sources** and check any added facts against that neighbor’s own row before using the citation in the Network. [S21 @2026-12-20] [S22 @2026-12-20]
+For an initial census attachment, use the index or a saved citation to locate the schedule. In a multi-person entry, select the verified neighbor’s own row before choosing the destination profile. Check every proposed fact, including age, birthplace and any parents, against that row and the profile’s other evidence. Leave unsupported facts and relationships unchecked. If you cannot select the neighbor’s row or inspect the facts before saving, keep the citation local. When the evidence and destination are cleared, use the record’s **Save** control for that profile. Reopen the linked-tree profile and verify the citation and saved facts. [S21 @2026-12-20] [S22 @2026-12-20] [S23 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: link --> Adding a saved citation to the Network sends the participant and source association to Ancestry. Check the evidence and clear the association in the [privacy gate](../SKILL.md#privacy-gate). Check the linked tree’s audience too, because the tree citation follows its settings.
 
 Under the Network’s **Sources** tab, choose **Add from saved sources**, select the participant, then choose the checked census entry. After saving, reopen the source in the Network and confirm the person, census year and image locator. [S20 @2026-12-20]
 
-If a person is missing from the source selector, verify the linked tree, then check the person’s Network membership and that profile’s saved sources. The selector lists members with sources attached in the linked tree. A census citation saved only to a profile in another tree belongs to that other tree’s source list. [S20 @2026-12-20]
+If a person is missing from the source selector, verify the linked tree, their Network membership and that profile’s saved sources. If the person appears without the required census, return to that profile and verify the exact citation. The selector draws from the linked tree. A census citation saved only in another tree still needs an independently approved attachment to the verified row in the linked tree before it is eligible. [S20 @2026-12-20]
 
 ## Generate a branch chart with known scope
 

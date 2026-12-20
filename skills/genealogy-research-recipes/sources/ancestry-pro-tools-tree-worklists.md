@@ -44,6 +44,8 @@
 
 - **S22:** [Ancestry, Managing Facts, Events, and Sources in Trees](https://redir.ancestry.help/hc/en-us/articles/53933348187923-Managing-Facts-Events-and-Sources-in-Trees). Read 2026-12-20 in public Help. Adding facts, events, and sources describes the facts created when saving an Ancestry record to a tree.
 
+- **S23:** [Ancestry, Adding Records to a Tree](https://redir.ancestry.help/hc/en-us/articles/53933314225043-Adding-Records-to-a-Tree). Read 2026-12-20 in public Help. Attaching records from Ancestry search results describes selecting acceptable proposed facts before saving. The multi-person selection decision in the recipe refers to the verified census row.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
