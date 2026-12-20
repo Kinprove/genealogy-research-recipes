@@ -842,5 +842,5 @@ These parts are authored synthesis: the error list, the rule to record both base
 - Kinprove original procedures for dating mapped railways, testing travel directions and finding Helsinki map editions, catalogue records and overlays using S472–S490 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedures for orienting exhibition plans, comparing Töölö surveys, finding Bavarian topographic maps and reading the Port Royal and Červená plans using S159–S160 and S491–S505 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedures for testing tract placements, tracing former church approaches and finding Finnish maps using S506–S515 — FSL-1.1-MIT (kinprove-original)
-- Swedish Parliamentary Ombudsman, Riksantikvarieämbetet, Riksarkivet in Uppsala and Stockholm University Library (S736–S741) — Published inquiry, archival guidance and catalogue descriptions paraphrased with attribution (adapted)
-- Library of Congress and North Yorkshire Archives (S742–S743) — Map sequence guidance and case comparisons paraphrased with attribution (adapted)
+- Swedish Parliamentary Ombudsman, Riksantikvarieämbetet, Riksarkivet in Uppsala and Stockholm University Library (S740–S745) — Published inquiry, archival guidance and catalogue descriptions paraphrased with attribution (adapted)
+- Library of Congress and North Yorkshire Archives (S746–S747) — Map sequence guidance and case comparisons paraphrased with attribution (adapted)

@@ -720,5 +720,5 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 - Roberta Estes, P. Michael Hebert, Conestoga-Rovers & Associates, Nova Scotia Archives and Parks Canada, cited as S362–S366 — Rights retained by the respective rights holders where claimed, map and locality evidence paraphrased (adapted)
 - Dzen community article excerpts, VGD Genealogy Forum contributors and A. G. Zaytsev, cited as S494 and S496–S498 — Rights retained by the respective rights holders where claimed, locality leads and archival locators paraphrased (adapted)
 - Central Statistical Committee of the Ministry of Internal Affairs and Imperial Academy of Sciences, cited as S495, S499 and S500 — Public-domain locality tables, names and physical settings cited with attribution (adapted)
-- Zürich State Archives (S501) — Public place-name project guidance paraphrased with attribution (adapted)
-- GeoNames, Tasmanian Legislation Online, the Australian National Herbarium and Susan Prior (S502–S506) — Gazetteer guidance, historical notes and reproduced accounts paraphrased with attribution (adapted)
+- Zürich State Archives (S504) — Public place-name project guidance paraphrased with attribution (adapted)
+- GeoNames, Tasmanian Legislation Online, the Australian National Herbarium and Susan Prior (S505–S509) — Gazetteer guidance, historical notes and reproduced accounts paraphrased with attribution (adapted)
