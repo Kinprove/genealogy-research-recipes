@@ -77,6 +77,14 @@ Carry the registration district from an index hit to the register search, along 
 
 Search relevant O’ and Mac surnames with and without their prefix. Matheson recorded prefixed and unprefixed forms in the same record [S18]. Log each form separately and compare the person, place and event before linking hits [S23].
 
+**Separate an Irish Constabulary member’s native county from postings.** The National Archives’ HO 184 service-register guide routes constables by service number to HO 184/1–43 and officers by appointment date to HO 184/45–48. Check both sequences if a constable was promoted to officer [S55 @2026-12-20]. Keep the member’s native county, the wife’s native county if named as such, and counties served with dates in separate fields. Check the entry’s headings and keep any missing value open [S52 @2026-12-20] [S53 @2026-12-20].
+
+**Follow a dated marriage annotation.** When the service entry explicitly gives a marriage date, use it to narrow the [civil or parish register search](#3-carry-the-index-locator-to-the-certificate). Check the ceremony’s date, jurisdiction and denomination when deciding which series covers it. If the denomination is uncertain before 1864, keep the parish route and any applicable civil marriage route open [S37]. Use a wife’s native county as an origin lead and confirm the ceremony locality separately. The usual HO 184 service entry leaves her unnamed. Establish her name from the marriage entry or another record linked to the couple [S52] [S53] [S54].
+
+Check an earlier baptism independently if its named parents match the candidates. Read reports a possible 1851 baptism at Fenagh for the same parents as a reported 1853 marriage. Keep both dated leads open until the parish entry, the marriage evidence and the parents’ identities can be compared [S56].
+
+**Check a dependant’s pension payment.** After a service entry gives a pension lead, start with the pension ledgers in PMG 48. Carry the pension number or the name and residence into the pension search. If payment after his death went to dependants, the ledger may name a widow or dependent children. Identify the payee and compare the pension dates and places before linking the family [S54 @2026-12-20] [S55 @2026-12-20].
+
 ## 3. Carry the index locator to the certificate
 
 From the index entry, copy these fields exactly: year, quarter (from 1878 only), registration district, volume, page and mother's maiden name if shown. [S1] The national indexes for 1864–1877 are annual and have no quarter. For those years, record the year only and leave the quarter field empty rather than guessing one.
@@ -108,6 +116,8 @@ Where the actual search expands name variants only for the primary party and tre
 From the civil birth register image, transcribe the birth date, the exact birthplace and the recorded parents’ names, including the mother’s maiden surname where given. Keep the birthplace and the father’s dwelling place in separate fields. [S35] [S17]
 
 **Transcribe the historical register by event type.** Use the suggested fields from the available excerpt [S50], confirmed by the civil register guides [S17] [S51]. For a birth, also record the father’s occupation where given. For a marriage, record each spouse’s name, residence at marriage and marital status, and associate each father’s name and occupation with the corresponding spouse. For a death, record the age at death, cause of death and informant’s name in separate fields. Mark blank register fields as unrecorded.
+
+**A birth entry without a forename.** Leave the forename blank in the transcription. Compare the candidate birth’s parents, date and locality with other family records. Look for an explicit next-of-kin entry in a sibling’s service file where one survives. Read reproduces an army history sheet that names a sister and gives her address. Use that information to test the identification independently against the birth and household evidence [S56].
 
 Record a nineteenth-century Irish marriage’s "full age" as the reported status of 21 or over, retaining the literal wording. The CSO describes full-age/minor entries in the 1864 registers [S14], and the historical full-age threshold was 21 [S15]. Use it as a reported lower bound, not an exact age or calculated birth year [S20].
 
