@@ -747,4 +747,4 @@ Authored synthesis in the 2026-11-16 additions: adding each daughter's husband t
 - Kinprove original Finnish art bibliography cross-check and acquisition proposal instructions supported by S533–S537 and S539–S540 — FSL-1.1-MIT (kinprove-original)
 - Kaisa Kyläkoski (S541 and S544) and Center for Jewish History (S546) — Rights retained by the rights holders, with attributed paraphrases of the research leads (adapted)
 - Kinprove original edition verification, travel chronology and local history lookup instructions supported by S542–S543, S545 and S547 — FSL-1.1-MIT (kinprove-original)
-- Catalogue providers, archives, publishers and authors in S565–S588 — Reuse licences not verified. Bibliographic facts and research procedures paraphrased with attribution (adapted)
+- Catalogue providers, archives, publishers and authors in S565–S590 — Reuse licences not verified. Bibliographic facts and research procedures paraphrased with attribution (adapted)
