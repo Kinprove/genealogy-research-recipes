@@ -1,7 +1,7 @@
 ---
 id: "sao-paulo-immigration-and-foreigner-registration"
 title: "Trace travel and foreigner registration through São Paulo records"
-summary: "Distinguish São Paulo consular immigration cards, visa applications and foreigner registration files when reconstructing arrival, onward travel or residence."
+summary: "Trace São Paulo arrivals and residence using Santos passenger lists, Hospedaria registers, consular immigration cards, visa applications and foreigner registration files."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
