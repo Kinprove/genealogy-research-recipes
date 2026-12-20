@@ -24,6 +24,16 @@ According to the presenter, carry the record group, inventory title or edition, 
 
 According to Lisa Louise Cooke, start the National Archives Catalog search with the record type or collection [S8† @2026-11-22]. Start in **All Records** so you can see descriptions without images. Once you have the series, search within it. Use **Available to access online** when you specifically need digitized material. [S9 @2026-11-22]
 
+### Route a Fort Monroe clue
+
+For an Artillery School or Coast Artillery School staff or student lead at Fort Monroe, start with RG 177, section 177.2.2. Match the month to the school’s staff and student returns, 1906–1912, or check the special orders for a course lead in 1918–1919. [S42]
+
+For Coast Artillery Board business, check RG 177, section 177.2.3. Match the event date to the proceedings (1900–1905 and 1908–1916), subject file (1905–1919) or Board correspondence (1919–1942). [S42]
+
+To place a unit at the fort, check the [M617 post return for the target month](#choose-a-fort-monroe-roll). Post returns usually name officers and report unit strengths as totals. A missing personal name alone cannot rule out service. [S43]
+
+For a home address, hotel job or visit in the Hampton area, follow the [civilian Fort Monroe route](fort-monroe-civilian-record-recovery.md). Start with the Hampton Public Library’s Virginiana Collection listings for city directories and local newspaper microfilm. [S45 @2026-12-19]
+
 ### Follow a series transferred from New York City
 
 If an older finding aid names the National Archives at New York City, recheck where the series is held. [S38 @2026-12-12] The old New York page redirects to Philadelphia [S39 @2026-12-12]. Check both the Philadelphia and Kansas City sections of NARA’s [records-move tables](https://www.archives.gov/research/news/new-york-move-2024). Match the National Archives Identifier (NAID) or use the series title and record group to find candidate rows. [S40 @2026-12-12] Open the Catalog description by NAID to confirm the series and use **Archived Copies** to check the holding unit. Check for digital images of the item you need before planning a visit. [S41 @2026-12-12]
@@ -68,6 +78,10 @@ For a World War I draft card, locate the registrant’s board before choosing a 
 
 For early USS Constitution muster rolls, use T829. According to the presenter, start with the National Archives’ Navy muster-roll guide [S22†]. Then distinguish muster rolls from payrolls in the T829 roll list. For the muster roll dated 1803–1824, select roll 90. [S23] [S24]
 
+### Choose a Fort Monroe roll
+
+Use the M617 pamphlet’s **Monroe, Fort, VA** entry to pick the main post roll for the target month. Rolls 792–798 span October 1823 to December 1913. The separate **Artillery School** entry is roll 802, April 1906 to December 1916. On the roll, confirm that the target month survives. [S44]
+
 ## Verify image access
 
 Keep the description, roll list and actual images distinct. For a partner listing, check the publication row and verify that the named partner opens the target roll. For catalogue access, follow the series to the National Archives Catalog and open the actual digital objects. If an image is absent, record the host, publication number and roll you checked and use the film’s viewing locator. [S6 @2026-11-21] [S7 @2026-11-21]
@@ -95,4 +109,4 @@ If you need subscription access to a partner copy, open Ancestry or Fold3 throug
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/us-national-archives-finding-aids-and-microfilm.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/us-national-archives-finding-aids-and-microfilm.md).

@@ -36,4 +36,4 @@ Use the University of Florida’s Caribbean collections guide to follow the Hait
 
 Return the locality, dates and series checked, the exact act or volume locator, and the evidence still missing. Use [FamilySearch record workflows](familysearch-practical-record-workflows.md) for catalogue and images, [French act extraction](french-belgian-civil-act-extraction.md) for fields in a French-language act, [archival image coverage](archival-image-coverage-verification.md) for gaps, and [published book discovery](published-book-catalogue-and-full-text-discovery.md) for locating a volume.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/haitian-historical-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/haitian-historical-record-recovery.md).

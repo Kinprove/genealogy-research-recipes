@@ -32,4 +32,4 @@ Use the 1920 and 1930 censuses as anchors and place 1925–1927 directory and ot
 
 Return an event timeline with dated claims and one next test for any unresolved fate. Use [newspaper section search](historical-newspaper-section-search.md) for follow-ups, [obituary search and interpretation](us-obituary-search-and-interpretation.md) for notices, and [city-directory observations](city-directory-observation-workflow.md) for annual coverage.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/great-miami-hurricane-family-records.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/great-miami-hurricane-family-records.md).

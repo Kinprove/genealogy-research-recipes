@@ -26,4 +26,4 @@ Read *Taxquadrat* as a postal square about 15 km on each side. In this directory
 
 Read an entered zone for Austria-to-Germany parcel post as a distance band from the sending office to the destination square. In this scheme zone 5 covers 100–150 geographical miles. To establish the mileage used by a particular office, look separately for its *Tabelle zur Berechnung der Fahrpostgebühren nach Deutschland*. The directory itself leaves that lookup unresolved [S1].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/austro-german-historical-postal-directory.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/austro-german-historical-postal-directory.md).

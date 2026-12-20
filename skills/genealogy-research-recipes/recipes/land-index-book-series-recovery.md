@@ -411,6 +411,30 @@ If the historical title chain points to inheritance, look for a registered will 
 
 If a register or protocol marks an entry *udslettet*, record the cancellation against the specific registration and copy its date. Follow any separate volume and page to the cancellation entry [S142].
 
+**Follow a Danish town-court reference to a separate mortgage book.** When an entry names a *pantebog*, use the historical *byfoged* to find the appropriate *skøde- og panteprotokol*. Take the sitting date, parties and a distinctive property description or debt amount into the search [S143]. Keep an instruction to enter the instrument separate from a report that it was entered. The Århus abstract of 15 November 1683 directs entry of Kruse’s purchase letter for a house between his own property and Eske Hjortshøj’s. The Randers abstract of 26 May 1697 reports entry of the 120-rigsdaler Piper obligation. Record a separate protocol locator if you find the entry [S272] [S273].
+
+When a power of attorney is produced during a Danish *lovbud*, use the power’s date and place, principal, agent and share to find the resulting conveyance. In the Oldrup abstracts, match the Atentorp power dated 29 September 1660 across the 4 March 1661 offer at marker (2) and the 11 March conveyance at marker (9). The latter names Søren Rasmussen’s brother Hans as recipient and Søren’s late father Rasmus Sørensen as the former occupier [S274 @2026-12-19]. For those sittings, use Hads Herredsfoged’s *Tingbog*, 1657–1668, in Arkivalieronline [S275 @2026-12-19].
+
+#### Follow early Danish court entries and cited instruments
+
+Follow a *lovbud* through its offers to the dated conveyance. Nørgaard-Pedersen’s abstracts put the Kvottrup conveyance of inherited shares with the fourth offer on 14 April 1706, and the Storring conveyance a week after the fourth offer of 5 August 1705 [S276]. Give every sitting its own locator. Keep the bidder and claimed priority with the offer, and record the parties and interest conveyed from the conveyance. The Hads abstracts distinguish these in the Ovdrup entries of 19 December 1659 and 9 January 1660 [S277].
+
+When an offer cites an older instrument, retain the type, parties, property and instrument date as lookup keys, with the sitting date in its own field. In the Framlev, Gjern and Sabro abstracts, the 1 July 1696 sitting cites a 1662 deed covering Bjarup and Volstrup. The 1 April 1696 Snåstrup sitting cites a purchase letter of 19 April 1694 and leaves the presenter’s name uncertain [S276].
+
+When a conveyance places an agent’s power in the offering testimony (*lovbudsvidne*), follow the cited testimony to establish the scope of the power. For the Sødrup half-farm, the Hads-Ning abstracts point from 6 March 1702 at marker (171) to the testimony. Compare the 27 February reference to the 13 February sitting. Keep the abstracts’ Jens and Hans Jørgensen readings separate until you check the records [S278].
+
+If a court entry cites testimony that was copied into a mortgage instrument, retrieve both records by their own locators. The Kolding abstract for 12 August 1696 cites the 8 March 1682 town-court testimony (*pantevidne*) and says it was entered in Morten Pedersen’s mortgage instrument (*pantebrev*). Use the Klostergade property and boundaries in the 1682 abstract to find the mortgage. Log the purchase and assignment dated 17 May 1692 as separate acts and leave the physical document count open [S279].
+
+When a court abstract gives only an endorsement, log what it identifies and pursue the deed separately. In Brejl’s Nørvang abstract for 21 August 1666, B 69A - 4, folio 33, entry 230 identifies the Liebreich–Blome endorsement and reports the deed as omitted. Verify the court folio, then use the parties and estate designations to look for a loose deed or copy [S282].
+
+#### Follow references from Danish probate and private papers
+
+When probate gives the land-protocol folio and leaves the volume unstated, use the historical creator, likely period and party index to resolve the book. In the Kolding abstract of 30 November 1784, probate folio 281B points to folio 425 for Christiane Hach’s deed and Bahnsen contract [S281 @2026-12-19]. Use the name index and deed-and-mortgage protocol listed under Kolding Byfoged [S286 @2026-12-19]. Retrieve each cited instrument under its own locator.
+
+If a probate recital names a deed registration and a subdivision approval, trace the two through separate records. In the Tandrup abstract of 25 July 1834 at folio 167, the widower attributed his Grurup holding to a deed through his father-in-law, dated 18 December and registered 20 December 1787, plus a subdivision approval of 29 March 1800 [S280 @2026-12-19]. Take the registration date into Hassing-Refs Herredsfoged’s deed-and-mortgage series [S284 @2026-12-19]. For the approval, check the 1800 journals and case papers of Rentekammeret’s Jysk-Fynske Landvæsenskontor with the named farm and parties [S285 @2026-12-19]. Compare the parcel descriptions before linking the records.
+
+If an old letter asks for an extract of a lost obligation, carry the recipient’s office, parties and obligation date into the register search. In the 15 June 1735 Boller abstract, the request to Viborg town clerk Montros gives the debt parties and the obligation date of 27 September 1727 [S283 @2026-12-19]. Check Viborg Byfoged’s name index and deed-and-mortgage protocol [S287 @2026-12-19]. Keep the request, register entry and any surviving extract separate.
+
 ### Turku plot cards: follow the historical source reference
 
 For a known nineteenth-century Turku plot, look up its historical plot number in the topographic section of Dahlström's card index in the National Archives of Finland's Astia service [S151 @2026-11-22]. Follow the plot-number approach from the available excerpt [S150 @2026-11-22]. Keep the stated share, transaction and source citation for each card so a sale of part of a share does not become a sale of the whole plot.

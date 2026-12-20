@@ -34,4 +34,4 @@ According to the presenter, check the statute used for the inspection [S1†]. F
 
 Record the series, year, page, firm, location, inspection date, workforce counts and observed conditions. For any individually named worker, add the source and the evidence tying that person to the ancestor.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/pennsylvania-factory-inspection-report-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/pennsylvania-factory-inspection-report-recovery.md).

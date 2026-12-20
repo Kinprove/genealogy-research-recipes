@@ -10,7 +10,7 @@ guardrails: [{"id": "PUBLISHED-BOOK-CATALOGUE-AND-FULL-TEXT-DISCOVERY-01", "text
 handoff: ["hebrewbooks-search-recovery"]
 checked: "2026-11-02"
 checked_basis: "opened 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["link", "request", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Books, periodicals and manuscripts", "order": 3890}
 ---
 
@@ -265,6 +265,12 @@ Search the National Library of Finland for the selected part by its own title an
 
 **If an old Colonial Roots number yields no Antient Press title, browse the Antient Press Books collection at Heritage Books.** Use the county, record type and date range to narrow the listings [S209 @2026-12-11]. Record any matching title, ISBN and Heritage Books stock number in separate fields [S210 @2026-12-11]. If the title is still unresolved, have the user ask Heritage Books customer service to identify it from the old number and any known bibliographic details [S211 @2026-12-11]. According to the transcript excerpt, the presenter described a numbering change for reprints and said he had answered such queries [S205† @2026-12-11].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The edition lookup sends the published title and imprint to the selected host or catalogue. Use public bibliographic terms and leave private research details out. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+**Browse WikiTree’s source pages for a title lead.** The Source Free-Space directory groups pages by place and subject, including Family Genealogies [S565 @2026-12-20]. The Massachusetts page links Charles Flagg’s *A Guide to Massachusetts Local History* (Salem, 1907) [S566 @2026-12-20]. Carry the title and imprint to the linked host or another catalogue and verify the edition there.
+
+**Check the publisher’s catalogue issue separately from the book listing.** Heritage Books directs readers from **Catalog Requests** to its digital catalogues [S587 @2026-12-20]. The *Catalog - Mid-Atlantic* listing describes delivery of a link after checkout and displays an **Unavailable** label [S588 @2026-12-20]. Record any issue you can open and its date. Use the individual book listing for format and availability.
+
 ## 3. Browse the classification range from a relevant hit
 
 **Use a relevant WorldCat record to start a new subject or author search.** In the item details, expand **Show More** under **Subjects** and click the heading that matches the place, topic and period [S100 @2026-11-21]. Run a separate **Author** search in **Advanced Search** for other works by the author [S101 @2026-11-21]. Log both queries. According to the episode transcript, Sunny Jane Morton demonstrates following a subject heading and suggests searching by author [S99† @2026-11-21].
@@ -391,6 +397,16 @@ In these sources a given name is often not spelled out. Genealogy Indexer's guid
 Fold3 has page images of all ten series, which you can search by name or browse by series and volume, under the title "US, Pennsylvania Archives, 1660-1780"; the title understates the set's dates [S40 @2026-11-13], [S42 @2026-11-13]. The Pennsylvania Historical and Museum Commission names Ancestry and HathiTrust as other hosts, and its summary of each series helps you choose a volume [S41 @2026-11-13]. Wikipedia's volume list covers only the Colonial Records and the First to Seventh Series; it links the volumes to scans at Internet Archive, Google Books and FamilySearch [S43 @2026-11-13].
 
 **For colonial Virginia, use the Antient Press surname index to choose which volumes to open.** Just Genealogy suggests looking under the surname's initial or using the combined index, according to the transcript excerpt [S61† @2026-11-18]. Heritage Books lists both kinds of entry under [Antient Press Indexes](https://heritagebooks.com/collections/antient-press-indexes) [S62 @2026-11-18]. If you have only a listing, locate the matching alphabetical volume of Ruth and Sam Sparacio's *Virginia County Court Records Surname Indexes* in a library catalogue [S63 @2026-11-18]. Record the surname range you searched and follow each hit into the cited volume to read the abstract.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical name, place, year and keywords entered for Full Text Search go to Ancestry. A collection search also sends any entered terms to Ancestry. Use public historical terms and names of deceased people. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+**Search selected family history books by words from the text.** Ancestry’s public Help includes family history books among its selected Full Text Search collections and describes the feature as a beta for All Access members that may still be missing from an eligible account [S567 @2026-12-20]. Check both your account’s **Search** menu and the target book’s coverage. For a name-free context pass, enter the period terms only, such as a locality and date or the name of a documented regiment or ship. Verify the resulting passage in the source image, and keep it as context until a separate record connects the person to the event or voyage. If Full Text Search is unavailable in your account or the book is outside its coverage, find the collection in the Card Catalog and use its own search form [S589 @2026-12-20]. Browse the book’s images if your account can open them [S590 @2026-12-20]. See [Ancestry collection coverage and browsing](ancestry-record-search-recovery.md#5-diagnose-coverage-inside-the-collection).
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical names, jurisdiction and case terms you enter go to Google Books. Use names of deceased people and leave private research details out. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+**Use book search to find published legal leads.** In Google Books Advanced Book Search, combine the historical surname, county or state, and an event term such as guardianship or divorce in the all-words field. Choose **All content** if the publication type is unknown. Use an opened printed hit to identify the jurisdiction and record series to inspect. [S575 @2026-12-20]
+
+**Follow a reported opinion to its underlying court.** *McMahan v. Trautvetter*, 297 Ill. 604, identifies the Hancock County Circuit Court as the court appealed from and describes the earlier county court guardianship petition of 12 February 1920 [S577]. Keep those as separate record targets. For a legislative hit, separate the petition recital from the operative law. Maryland’s 1837-session ch. 51, passed 12 February 1838, directed Harford County to fund an amount William Rampley could substantiate for the Deer Creek bridge [S576]. Look for the petition and commissioners’ records to establish the amount or payment.
 
 ### Choose the compilation by place, period and question
 
@@ -533,6 +549,24 @@ Fold3 has page images of all ten series, which you can search by name or browse 
 **For someone who disappears from Memphis-area records around 1878, search J. M. Keating's *The Yellow Fever Epidemic of 1878, in Memphis, Tenn.* (1879).** Check the Memphis mortality index [S162] and the lists of deaths elsewhere, physicians and nurses, contributors, and names associated with the Howard Association [S161]. Record the page and list heading so each name hit retains its role. According to the supplied transcript excerpt, the presenter suggests looking up names in Keating's volume [S160†].
 
 **If a Missouri county history omits the ancestor, read the county section and search its sketches for documented associates.** Look for Goodspeed's *History of Franklin, Jefferson, Washington, Crawford & Gasconade Counties, Missouri* (1888) and the added index in Southern Historical Press's 2001 reprint [S122]. Treat anyone found as an associate only when a record or passage supports the connection. According to the episode transcript, the presenter suggests the county history and the sketches of possible associates as alternate leads [S121†].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The farm-volume search sends the title and any parish or region entered to Libris or the selected library catalogue. Limit the lookup to the published title and public locality terms. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+
+**Check both illustrated entries and back-of-volume farm lists.** Compare county or regional parts of *Svenska gods och gårdar* and the rural *Sveriges bebyggelse* for the relevant parish. Look up a missing *Svenska gods och gårdar* part in Libris or a local library [S571]. Lange describes separate back lists of properties without illustrations, with owner, area and assessed value [S569]. Record whether you checked both sections and leave the reason for an individual omission open.
+
+**Keep the building and each printed attribution separate.** In Lange’s comparison for Barkö 3, *Svenska gods och gårdar* gives 1931 and 1937 for different outbuildings, while the *Sveriges bebyggelse* entry for Barkö 3:6 gives the outbuildings as 1935 [S569]. Record each building, year and edition. Look for the dated building record before choosing a year. For Grumphult 1:2, Skogsjö’s text and the viewer caption give different county-part numbers. Confirm the county part against the printed volume. Record the builder attributed in Skogsjö’s later account separately [S570]. Check the printed farm entry or the plan it cites for any builder or designer attribution and keep the author’s later account separately cited.
+
+**Follow separate homestead, illustration and family locators.** In the 1897 *Old King William Homes and Families*, open **Old Homes** for the Aspen Grove description and the illustrations list for its plate facing printed p. 32. For a family cross-reference, **Old Families**, p. 78, Lewis entry 8 sends the reader to **Edwards’ Genealogy** for Anne Barbara Lewis’s marriage. Cite each section separately and check it in the edition you actually read. [S578]
+
+**Read a genealogy’s explanation of entry numbers before following a line.** In the 1889 *Descendants of William White of Haverhill*, a smaller cross-reference returns to the parentage entry and a larger one advances to the marriage and family entry. Record both entry numbers and the pages from their respective passages. [S579]
+
+**For an early Ipswich family, use the index to *The Hammatt Papers*.** The Ipswich Public Library guide gives the spelling Hammatt and the title span 1633–1700. Use the entry’s references to choose original wills, deeds, inventories or court orders to check, and retain the original record’s locator separately from the compilation. [S580]
+
+**Use an article’s note to locate a cited office roster.** In *A History of Lloyd House*, the Jacob Hoffman account’s endnote 24 points to T. Michael Miller’s *Alexandria (Virginia) City Officialdom, 1749–1992* (1992), pp. 9–12, 14 and 15. Use the note as a locator for that edition and check the office and term in the book or contemporary record before recording them. [S581]
+
+**Check the main *Visitation of England and Wales* and its separate *Notes*.** The available transcription of the main series, vol. 2 (1894), gives “Hopkins, Mr.” with p. 102 [S582]. Use the spelling and page as leads until you check the printed index image. *Notes*, vol. 1 (1896), has a separate entry headed with Sir John Hopkins’s will and 1796 [S583]. Keep the two series and their people separate until the passages establish an identity. Follow the cited original when a conclusion depends on the will.
+
+**Find a recollection by the dinner year and speaker.** The Springfield-Greene County Library’s transcription of *Personal Reminiscences* (1914) has dinner sections for 1907–1911 [S584]. For example, open the 1907 section at bracketed p. 5 for Judge J. Y. Fulbright [S585]. Hubble’s foreword dates his first dinner to March 1906 [S586]. Record the speaker, dinner date and publication date separately from the date of the remembered event.
 
 ### Follow a separate all-person index into the biography
 
@@ -687,6 +721,8 @@ verified here; use the procedure to check the actual case rather than copy its e
 
 **For a family account of U.S.–Canadian migration, check Allen County Public Library's Family Resources.** The article suggests Allen County Public Library, according to its search-result extract [S75† @2026-11-20]. Open **Family Resources** from the Genealogy Center's Research Resources and check for a submitted family history or file even if a published-title search found nothing [S76 @2026-11-20]. Record the account and the places it actually covers.
 
+**Check the item-level listing for a printed yizkor edition.** The JewishGen Press listing for *Memorial Book of David-Horodok* identifies *Sefer zikaron Dawidgrodek* as the original and specifies a 516-page hardcover translation [S572] [S573]. Match language, edition and format on the particular listing. Kestenbaum’s Auction 32, lot 186, lists two Babroisk volumes in a mixed lot [S574]. Use the listing as a title lead and check each volume’s title page for language and imprint. Confirm access to the individual copy separately.
+
 ## 6. Open the copy and cite the real host
 
 **Verify a claimed digital copy.** A result advertising a free copy of the 1964 Tanner book led to advertisements [S6]. Open the title page and the relevant printed page. If neither is available, record the listing as a lead and try a library holding.
@@ -713,6 +749,10 @@ Record both the aggregator locator and the host or sponsor locator.
 **Record the Heritage Books edition of Horace A. Keach's *Burrillville* as a retypeset edition.** According to the transcript excerpt, the presenter describes the retyping [S212† @2026-12-11]. Use Patricia A. Mehrtens's added index for names, places and subjects [S219 @2026-12-11]. To cite the 1856 edition, locate the passage by its heading or wording in Internet Archive item `burrillvilleasit00keac` and take the page number from that copy [S220 @2026-12-11].
 
 **Search for a separate reprint when you have a reference to a periodical or printed archives volume.** Try the article or record-set title with the parent publication and the reprint publisher. Check the reprint's contents and citation to the original. For *The Pennsylvania Magazine of History and Biography*, check *Genealogies of Pennsylvania Families* [S120]. For Virginia land entries and Pennsylvania donation lands, check William Henry Egle's *Virginia Claims to Land in Western Pennsylvania Published with an Account of the Donation Lands of Pennsylvania*, the Clearfield reprint of two *Pennsylvania Archives* excerpts [S131]. According to the chapter transcript, Jacobus describes separate reprints of previously published records [S112†].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool, link --> Typing a profile name gives that term to Ancestry, and saving links the book image to the selected tree and person. Check the image’s reuse terms and who can see the tree. Clear that audience and any living people named on the page through the [privacy gate](../SKILL.md#privacy-gate) before entering a name or saving.
+
+**Save a book image to a verified profile only when the supported option is present.** For an approved attachment, use the image’s **Save** control and the option to save to a person in your tree. Select the intended tree and verified person, then check the resulting citation and image in that profile. Use a local citation when the book viewer offers no attachment route. Keep the printed page number alongside the viewer locator. [S568 @2026-12-20]
 
 ## 7. Search photographs and other non-text items through their descriptions
 

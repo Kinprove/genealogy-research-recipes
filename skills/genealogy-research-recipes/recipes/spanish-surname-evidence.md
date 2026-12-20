@@ -24,6 +24,15 @@ Test whether a byname identifies its bearer alone or recurs in documented relati
 
 In a historical patronymic, test the underlying given name, such as Fernando for Fernández. Compare the name with an entry that states the relationship. An inherited form can recur unchanged, and a medieval reference name can point to another relative or patron [S1] [S2] [S3].
 
+**Try documented ancestral surnames as search candidates.** For a sixteenth- through
+eighteenth-century Spanish pedigree where a surname differs from the father’s, consider
+the maternal and earlier ancestral forms Cofré describes. Try surnames of documented
+grandparents or earlier relatives, parts of those surnames and plausible combinations
+of the parents’ names. Keep each search candidate tied to how it was derived. Link
+records only after dated evidence establishes the form and the relationship for that person.
+Parish and notarial records are examples. A military-order pedigree or another relevant
+record can supply evidence when its source and relationships are independently corroborated [S11].
+
 ## Parse the surname fields and particles
 
 Read primer apellido and segundo apellido as positions. In a labelled act, copy *nombre* into the given-name field and keep the entries under *apellidos* in their recorded order. Start with the traditional paternal-then-maternal arrangement as a hypothesis. Compare both positions with each parent’s first surname and use the act’s own parentage statements to establish the relationship [S1] [S4] [S5].
@@ -50,4 +59,4 @@ For devotional given-name searches and migrant variants, use [Hispanic Catholic 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/spanish-surname-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/spanish-surname-evidence.md).

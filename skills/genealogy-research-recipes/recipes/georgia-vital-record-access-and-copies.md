@@ -10,7 +10,7 @@ guardrails: [{"id": "GEORGIA-VITAL-RECORD-ACCESS-AND-COPIES-01", "text": "Check 
 handoff: ["us-vital-registration-coverage", "state-archives-county-records-guides"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["Georgia Archives and Georgia vital-record statutes and rules"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["Georgia Archives and Georgia vital-record statutes and rules", "MyHeritage", "FamilySearch"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "United States", "group": "People, vital and church records", "order": 2747}
 ---
 
@@ -19,6 +19,18 @@ router: {"section": "United States", "group": "People, vital and church records"
 ## Separate archive transfer from copy access
 
 According to the available excerpt, Russell discusses Georgia’s 125-year and 100-year thresholds [S1† @2026-12-12]. Under O.C.G.A. § 31-10-25(e), count 125 years from birth or 100 years from death to determine when the state registrar’s record is due for transfer to the State Archives. Check archive holdings separately from copy eligibility. Use the Archives’ event-specific guides to look for copies already available, including copies from separate early local series [S2 @2026-12-12] [S4 @2026-12-12].
+
+## Find the image for a 1917–1928 death
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased’s name and death details entered in the query go to MyHeritage. Answer the privacy gate in `SKILL.md` before the search and keep living relatives’ details out of the query.
+
+For a Georgia death in 1917–1928, have the user search MyHeritage’s **Georgia Deaths, 1917–1928** (collection 20874) if they can open it [S5 @2026-12-19] [S6 @2026-12-19]. Have them use the deceased’s name and known death details. Carry any indexed death date and place into the certificate lookup.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The deceased’s name, death details or certificate locator entered for this lookup go to FamilySearch. Answer the privacy gate in `SKILL.md` before the lookup and keep living relatives’ details out of the query.
+
+Search FamilySearch for the certificate before ordering a registrar copy if you have no usable image. For a death in 1917–1927, use **Georgia, Deaths, 1914–1927** (collection 1320969). Expect scattered certificates for 1917–1918, before statewide registration began in 1919 [S6 @2026-12-19]. For a 1928 death, use **Georgia, Deaths, 1928–1943** (collection 1385727) [S7 @2026-12-19]. If you have the certificate number, browse by death year and number [S6 @2026-12-19] [S7 @2026-12-19]. The Georgia Archives directs researchers to use a free FamilySearch account to view the images [S8 @2026-12-19].
+
+Read the birth date or age as recorded, the death date and place, and the parents’ and spouse’s names from the certificate when given [S6] [S7]. Keep index-only values as leads.
 
 ## Choose a registrar copy
 
@@ -30,4 +42,4 @@ Prepare the registrar request only for the necessary record and copy type. Apply
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/georgia-vital-record-access-and-copies.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/georgia-vital-record-access-and-copies.md).

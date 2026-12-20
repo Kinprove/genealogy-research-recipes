@@ -30,4 +30,4 @@ When an otherwise plausible record places a person far from home, check Plotniko
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/nizhny-novgorod-rural-trades-and-seasonal-work.md)
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/nizhny-novgorod-rural-trades-and-seasonal-work.md)

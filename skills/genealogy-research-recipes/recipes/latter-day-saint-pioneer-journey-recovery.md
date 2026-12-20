@@ -32,4 +32,4 @@ Use a fellow traveller’s diary or memoir to describe the documented voyage or 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/latter-day-saint-pioneer-journey-recovery.md)
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/latter-day-saint-pioneer-journey-recovery.md)

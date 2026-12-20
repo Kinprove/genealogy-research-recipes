@@ -70,7 +70,9 @@ Read the destination on the Canadian arrival record when one is given. Use a sta
 
 For a family linked to Canadian National Railway farm settlement, look in the Canadian National Land Settlement Association reports in the Canadian National Railway Company fonds (MIKAN 4958005 and 5085592) [S7 @2026-11-22] [S8 @2026-11-22]. Use the recorded family details and place of settlement to follow the household after landing. If a report gives a ship and landing date, use them to locate the ocean record [S9 @2026-11-22]. Verify participation in the settlement program separately from the railway journey.
 
-To trace later naturalization, use Library and Archives Canada's published 1915–1951 lists to identify the certificate number and series letter. Immigration, Refugees and Citizenship Canada holds the corresponding federal files [S7 @2026-11-22] [S10 @2026-11-22]. Where the Montréal Circuit Court citizenship files (1851–1945) apply, use any stated years of residence to narrow the arrival window. Keep the date of naturalization separate from the date of arrival [S10 @2026-11-22].
+To trace later naturalization, use Library and Archives Canada's published 1915–1951 lists to identify the certificate number and series letter. Immigration, Refugees and Citizenship Canada holds most federal citizenship and naturalization records from 1854 onward [S7 @2026-11-22] [S10 @2026-11-22]. Where the Montréal Circuit Court citizenship files (1851–1945) apply, use any stated years of residence to narrow the arrival window. Keep the date of naturalization separate from the date of arrival [S10 @2026-11-22].
+
+[Recover historical Canadian naturalization records](canadian-historical-naturalization-records.md) for the applicable published list, family certificate, court record or federal request.
 
 ## Arrivals from 1936 onward
 

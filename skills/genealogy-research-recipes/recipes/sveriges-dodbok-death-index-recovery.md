@@ -30,4 +30,4 @@ Record the name, birth and death dates, birth parish, death or registration loca
 
 Record the edition and any source note on the result. Distinguish parish-book entries indexed or corrected through Namn åt de döda from government-register inputs. In edition 9, the 2020–2022 deaths came from government databases. Give the supporting church or civil record its own citation when recovered. [S1] [S2] [S4] [S5]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/f425b332ae764e803ff5062d376f9e94f88fce00/skills/genealogy-research-recipes/sources/sveriges-dodbok-death-index-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/sveriges-dodbok-death-index-recovery.md).

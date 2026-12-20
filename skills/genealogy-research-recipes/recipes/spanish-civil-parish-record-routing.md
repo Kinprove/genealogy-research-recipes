@@ -96,6 +96,10 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 - **Test an index miss in the book.** Use the rules in [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md), step 4, and the surname lanes in [Hispanic Catholic register recovery](hispanic-catholic-register-recovery.md), step 3.
 - **Where a diocese has no online index, write to its archive.** Give the parish, the record type, the approximate date and the names.
 
+**Identify the parish before choosing the register.** For a diocese listed in the Conferencia Episcopal Española’s *Parroquias* directory, compare locality, dedication, municipality and province [S112 @2026-12-19] [S114 @2026-12-19]. For Ourense, compare the dedication and *arciprestazgo* in the alphabetical diocesan list. For example, Abeleda’s San Vicente is listed under Allariz and its Santa María under Os Milagres [S115 @2026-12-19]. Verify the parish’s affiliation on the event date before checking the holder’s book inventory.
+
+**Use the 2001 *Guía de los Archivos de la Iglesia en España* for older custody leads.** Read the relevant diocese and parish for the archive description and the first listed year by register type [S112] [S113]. Confirm who holds the book now and verify the parish, register type and event year in that holder’s inventory.
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a Basque-area parish search sends names and any dates, places or other identifying details you enter about the subject or relatives to MyHeritage. Some relatives may be living. Answer the privacy gate in `SKILL.md` before submitting it.
 
 **Search MyHeritage's Basque-area parish collections by locality and event.** Use the catalogue spans to pick a collection [S102 @2026-12-11]. Confirm that the index covered the parish and year before using a miss as negative evidence.
@@ -127,6 +131,16 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 - **Read the diocesan survival list for the parish before you request a book or call it lost.** Urgell, for example, publishes a per-parish spreadsheet with the first and last years of each surviving sacramental book [S6].
 - **Check whether the diocesan archive keeps duplicates.** A book missing in the parish may survive there.
 - **Record originals and duplicates as separate holdings,** with the rules in [Catholic parish and diocesan record recovery](catholic-parish-diocesan-record-recovery.md), step 3.
+
+**If a Spanish parish book is documented as destroyed, look for the corresponding civil birth, marriage or death entry.** Use step 1 to choose the national Registro Civil route or check for a surviving earlier municipal register. Apply that step's privacy gate before ordering a literal certificate. Following Spanish Genealogy's advice from the available excerpt for parish books lost to fire [S91], record the names, places and relationships stated in the civil entry [S93], [S111]. Use those details to test the proposed family link.
+
+**Check deposited parish books in Santiago de Compostela.** In the Archivo Histórico Diocesano’s *Fondos* guide, follow *Fondos parroquiales* to *Índice de fondos parroquiales* [S112 @2026-12-19] [S116 @2026-12-19]. Match parish, municipality or *arciprestazgo*, then compare the register type and dates. Record the volume locator and consultation status when listed.
+
+**Use the province waypoints to select a FamilySearch image collection.** The *Spain, Catholic Church Records, 1307–2005* browse list includes Barcelona, Ciudad Real, Gerona, Murcia and Salamanca [S112 @2026-12-19] [S117 @2026-12-19]. The *Diocese of Santander* collection, titled 1538–1985, includes waypoints for Burgos, Cantabria and Cuenca [S118 @2026-12-19]. Check the parish’s volume list for the sacrament and event year. Treat the province labels as browsing routes and verify historical diocesan affiliation separately.
+
+**Check the listed diocesan collection spans.** FamilySearch lists Segovia as 1533–1987 [S119 @2026-12-19], Albacete as 1504–1979 [S120 @2026-12-19] and Ávila as 1502–1975 [S121 @2026-12-19].
+
+**Check the older register guide for earlier events.** For a Madrigueras baptism before the Albacete title range, the 2001 guide’s provisional table gives 1490 as a lead [S113]. Verify the holding and its span for the specific parish and sacrament.
 
 **Check the diocesan inventory by parish and sacrament for Castilian events before 1550.** The claimed 1550 start for Castilian church records [S53] would miss the 1494 Nofuentes baptism entry documented by the Archdiocese of Burgos [S54].
 
@@ -190,6 +204,8 @@ Inspect the margins of the marriage entry as well as its main text. The SSA’s 
 - **Update old navy citations.** The former Archivo General de la Marina "Álvaro de Bazán" (Viso del Marqués, Ciudad Real) is now a sede of the Archivo Histórico de la Armada, which took over all its holdings under Real Decreto 33/2023 [S31]. Send a request that cites the old name to the new archive.
 - **Label a death date taken from a pension notice as an inference.** If a notice transfers a pension from the day after the previous holder's death, that start date bounds the death. Record it as calculated, not as a death record.
 - **Use the full-text option in the Biblioteca Virtual de Prensa Histórica.** Its search form offers "Buscar en el texto completo" beside the field (metadata) search [S32]. Tick it for a name search, and run the surname lanes from [Hispanic Catholic register recovery](hispanic-catholic-register-recovery.md), step 3.
+
+**Search for an early company pay account by captain and date.** Cofré reports a pay account of 19 July 1580 for Lázaro de Briones Quintanilla’s infantry company. He describes Bernabé de Armijo as an arquebusier aged 20 and gives Bernabé de la Barrera as a second name [S122]. Treat the *Ayuntamiento de Carmona* as a candidate fonds. Its description covers the fonds as a whole [S123]. If the account is located, record its series, reference and any stated residence. Copy a link between the two names only if the account makes one. Otherwise, attribute the second form to Cofré and keep the identification open while searching both forms separately.
 
 ## 10. Route Civil War and repression files by holder
 
