@@ -10,7 +10,7 @@ guardrails: [{"id": "FAMILY-PHOTOGRAPH-ATTRIBUTION-AND-DATING-01", "text": "reco
 handoff: []
 checked: "2026-11-02"
 checked_basis: "checked on 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": ["inspect local image metadata and ZIP members", "build and verify outgoing photo archives locally", "check and render local camera-location maps"], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": ["inspect local image metadata, embedded previews and ZIP members", "build and verify outgoing photo archives locally", "check and render local camera-location maps"], "extensions": [], "data_transfer": ["export", "link", "publish", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4090}
 ---
 
@@ -447,6 +447,8 @@ When making a photo and map figure, apply the EXIF orientation before laying out
 Keep the geotagged file, archive, coordinates and figure local while preparing any copy for the [privacy gate](../SKILL.md#privacy-gate). Inspect any visible marker, caption and recognizable landmarks. Locations hidden in a photo app can still be present in a downloaded file. Check the actual copy the recipient would receive and omit details outside the cleared scope. [S335 @2026-12-19] [S340 @2026-12-19]
 
 Use a local metadata inspector that displays EXIF, XMP and IPTC to inspect the actual outgoing file. Check coordinates in XMP, IPTC place names such as city and sublocation, and the XMP location-created and location-shown fields. Inspect any accompanying sidecars you plan to send. Remove unapproved location fields from the delivery copy and reopen the saved file and any included sidecars locally to confirm the removals. Keep the copy local if you cannot verify the result. [S348]
+
+For an outgoing JPEG, inspect its embedded image previews locally, including any EXIF thumbnail and Photoshop preview. If you crop or redact the image for delivery, remove any embedded preview or regenerate it from the cleared pixels. Reopen the saved delivery file and verify that the previews are absent or show only the cleared frame. Keep the file local if you cannot verify its embedded previews. [S338] [S349]
 
 Build a fresh outgoing ZIP each time from the cleared files. Use reviewed filenames and new member metadata, including cleared timestamps and comments. In Python, open a new path with `ZipFile` in mode `x` and write new member records from the cleared file bytes. Reopen the result and inspect every `ZipInfo` record, including any duplicate names, and the payload it identifies. Check the separate archive-level comment (`ZipFile.comment`) on the actual outgoing copy. [S336 @2026-12-20]
 
