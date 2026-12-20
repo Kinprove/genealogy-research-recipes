@@ -34,9 +34,13 @@ Have the researcher start a `getPeople` request with the cleared keys and `start
 
 `start` and `limit` page related profiles requested through `nuclear`, `ancestors` or `descendants`. The starting profiles are outside that pagination. Record each offset and count successfully mapped starting keys separately from related-profile coverage. [S3 @2026-12-20]
 
+Before interpreting a miss, identify the target relationship and generation relative to each starting profile. Compare it with the effective request range, including the relevant expansion depth and any `minGeneration`. An ancestor-only request with `ancestors=2` covers at most parents and grandparents, so it leaves a great-grandparent unresolved. Record the branch as unresolved if its generation is outside the actual range or the range cannot be verified. [S8 @2026-12-20]
+
 Before advancing `start`, inspect the top-level `status`, then check the mapping for every submitted key. The guide calls the per-key map `resultsByKey` in the table and `resultByKey` in its example. Match each submitted key against the map actually returned. Keep a request-wide error unresolved at the request level and a failed or missing mapping unresolved at the key level. Stop if the effect of a returned status on paging is unclear. [S4 @2026-12-20]
 
 When an approved application identifies a further page to check, have the researcher request the next `getPeople` page only after confirming the previous request and access settings. Keep the ordered keys, all expansion settings, fields, filters and page limit fixed and advance only `start` [S3 @2026-12-20] [S8 @2026-12-20]. If any of those settings or the application or viewer scope changes, or the previous settings cannot be verified, leave the earlier coverage unresolved and start a new cleared check at `start=0`. WikiTree’s five-generation example shows other related profiles on a later page. Use an explicit small limit because the guide’s default-limit descriptions differ. Leave an apparent missing branch unresolved while the remaining page coverage is uncertain. [S3 @2026-12-20] [S5 @2026-12-20]
+
+Check that the inspected pages cover a continuous range of related-profile positions from `start=0` through the end of the range needed for the question. Use the actual offset and coverage of each page. Count only the paginated relatives, leaving the starting profiles out of the page count. For example, with `limit=20`, saved pages at `start=0` and `start=40` leave the interval starting at `start=20` unchecked. Record any missing or unverifiable interval, including an unverified endpoint when all related profiles are needed, and leave the branch unresolved. [S3 @2026-12-20]
 
 ## Read the reported links in a connection path
 
