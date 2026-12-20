@@ -438,7 +438,7 @@ Not verified:
 
 - **S224:** Washington State Archives, [Department of Health, Death Certificates, July 1, 1907–2001](https://digitalarchives.wa.gov/Collections/TitleInfo/2597), collection 2597. Read 2026-12-19. The title and description give different end years. Scope and Content explains the intended endpoint and incomplete digitization and indexing. No query was submitted.
 
-- **S225:** Washington State Archives, [Department of Health, Death Index, 1907–1960 and 1965–2024](https://digitalarchives.wa.gov/Collections/TitleInfo/472), collection 472. Read 2026-12-19. The description ends the later span in 2017 and identifies the separate 1961–1964 index microfilm at the State Archives in Olympia. No query was submitted.
+- **S225:** Washington State Archives, [Department of Health, Death Index, 1907–1960 and 1965–2024](https://digitalarchives.wa.gov/Collections/TitleInfo/472), collection 472. Title and description rechecked 2026-12-20. The description ends the later span in 2017 and identifies the separate 1961–1964 index microfilm at the State Archives in Olympia. No query was submitted.
 
 - **S226:** Washington State Library, [How to Find Washington State Death Records](https://www2.sos.wa.gov/_assets/library/HOW%20TO%20...%20DEATH%20RECORDS.pdf#page=1), p. 1. Read 2026-12-19. The county and state date ranges distinguish pre-July 1907 county registration from statewide registration beginning 1 July 1907.
 

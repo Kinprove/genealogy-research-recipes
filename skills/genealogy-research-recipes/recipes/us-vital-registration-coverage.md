@@ -308,7 +308,9 @@ Log Michiganology as a separate search route in the certificate coverage row. Th
 
 For a Washington death on or after 1 July 1907, check the state Department of Health certificates and the separately catalogued death index. Before that date, start with the county [S226 @2026-12-19]. In Washington State Digital Archives, collection **2597** is titled 1907–2001, while its description gives 1996 as the intended endpoint and says scanning and indexing are incomplete [S224 @2026-12-19].
 
-In death index collection **472**, the title lists 1907–1960 and 1965–2024. The description ends the second span in 2017. For 1961–1964, check the death-index microfilm at the State Archives in Olympia [S225 @2026-12-19].
+In death index collection **472**, the title lists 1907–1960 and 1965–2024. The catalogue description ends the later span in 2017 [S225 @2026-12-20].
+
+For Washington deaths from 1961 through 1964, check the death-index microfilm at the State Archives in Olympia [S225 @2026-12-20].
 
 Log an index hit separately from a viewed certificate. If a scan is available, compare its death date with the independently dated event for which the candidate had to be alive. Keep the statewide certificate series open after an online miss while scanning and indexing are incomplete [S224 @2026-12-19].
 

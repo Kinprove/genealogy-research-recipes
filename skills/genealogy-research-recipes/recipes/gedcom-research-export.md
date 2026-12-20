@@ -263,9 +263,11 @@ source's actual locator fields [S56], [S4], [S1].
 
 **Preserve long values when writing a conforming GEDCOM 5.5.1 file.** Check the field’s
 value limit separately from the 255-character limit for a physical line, which includes
-its terminator. Where the structure allows continuation lines, use `CONC` to join text
-without a line break and `CONT` for an intended line break [S4]. If the complete value
-cannot fit the field, keep it in the local research notes. Use a conforming field value if
+its terminator. Check each continuation tag against the grammar for that field. Use
+`CONC` to join text on the same line only if the structure lists `CONC`. Use `CONT`
+for an intended line break only if the structure lists `CONT`. For example, `ADDR`
+allows only `CONT` among its continuation tags and permits up to three such lines [S4].
+If the complete value cannot fit with the permitted tags, keep it in the local research notes. Use a conforming field value if
 one preserves the meaning. Give the omitted detail a locator in the export and compare
 the reconstructed value and locator after a trial import. Kessler’s advice
 to retain the full text in a permissive export prioritizes recovery of the data [S56].

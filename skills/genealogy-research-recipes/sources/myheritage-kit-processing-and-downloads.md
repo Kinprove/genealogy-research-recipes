@@ -112,8 +112,13 @@
 
 - **S56:** Samtools, [samtools index, version 1.25](https://www.htslib.org/doc/samtools-index.html), released 2026-10-27. The synopsis and description were read 2026-12-19. They specify coordinate sorting for indexing and the default `.crai` path for CRAM.
 
+- **S57:** UCSC Genome Browser, [Data File Format FAQ: BED](https://genome.ucsc.edu/FAQ/FAQformat.html#format1). The chromStart and chromEnd definitions were read 2026-12-20. The BED start is zero-based and the end is excluded.
+
+- **S58:** Samtools, [samtools view, version 1.25](https://www.htslib.org/doc/samtools-view.html#REGIONS). The Regions section was read 2026-12-20. The syntax uses one-based positions and its bounded example includes both endpoints.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
-- Samtools / Genome Research Limited, coverage and index manuals (S55–S56) — Reuse licence not verified. Local command and report details paraphrased with attribution (adapted)
+- Samtools / Genome Research Limited, coverage, index and view manuals (S55–S56, S58) — Reuse licence not verified. Local command and report details paraphrased with attribution (adapted)
+- UCSC Genome Browser, BED coordinate definitions (S57) — Reuse licence not verified. File format guidance paraphrased with attribution (adapted)
