@@ -494,6 +494,8 @@ used.
 
 - **S318:** Google, [Attach and analyze files in Gemini Apps on Android](https://support.google.com/gemini/answer/14903178?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-20. Read Attach supported files, In the Gemini mobile app, for Add files, Photos and Submit.
 
+- **S319:** Google, [Back up photos and videos on Android](https://support.google.com/photos/answer/6193313?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-20. Change your backup settings, Back up to a different account and Back up device folders document automatic uploads and the settings for folders and accounts. No device or account was inspected.
+
 ## Credits
 
 - Sources S34 and S35, German church-book discussion and GeneaVlogger case — Third-party sources, paraphrased with attribution (adapted)
@@ -597,3 +599,4 @@ used.
 - Hermann Hartenthaler, CompGen, S313 — CC BY 4.0, attributed paraphrase (adapted)
 - Smithsonian Transcription Center, OpenAI and Hermann Hartenthaler, S314–S316 — Rights not established, attributed paraphrases (adapted)
 - Google (S317, S318) — Gemini controls paraphrased from provider help (adapted)
+- Google (S319) — Android backup controls paraphrased from provider help (adapted)

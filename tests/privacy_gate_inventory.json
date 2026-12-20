@@ -8883,7 +8883,7 @@
   "recipe": "ancestry-dna-match-investigation.md",
   "kind": "publish",
   "action": "save the working labels as separate colored Ancestry groups",
-  "checkpoint": "A match note can name living matches and state a tentative relationship"
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
@@ -8925,13 +8925,13 @@
   "recipe": "ancestry-dna-match-investigation.md",
   "kind": "publish",
   "action": "use **+ Add All**, if shown in the open cluster, to apply a working group label to its listed members",
-  "checkpoint": "A match note can name living matches and state a tentative relationship"
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
   "kind": "publish",
   "action": "save the great-grandparent and remainder groups with distinct colors",
-  "checkpoint": "A match note can name living matches and state a tentative relationship"
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
@@ -9045,19 +9045,19 @@
   "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "link",
   "action": "From a verified profile in that tree, open the Networks area",
-  "checkpoint": "The Network name, description, chosen tree and any starting profile association go to Ancestry."
+  "checkpoint": "The Network creation form asks for a name and optional description, and the saved Network is tied to one tree."
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "third-party-tool",
   "action": "Search the linked tree by the verified census name",
-  "checkpoint": "A name typed into the linked tree’s person finder goes to Ancestry."
+  "checkpoint": "The linked tree’s person finder asks for a name."
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "link",
   "action": "For an identified existing profile, save the person to the Network",
-  "checkpoint": "Saving an existing person sends their profile-to-Network association to Ancestry."
+  "checkpoint": "Selecting and saving an existing linked-tree profile adds that person to the Ancestry Network."
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
@@ -9075,7 +9075,7 @@
   "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "link",
   "action": "Under the Network’s **Sources** tab, choose",
-  "checkpoint": "Adding a saved citation to the Network sends the participant and source association to Ancestry."
+  "checkpoint": "The Network adds a source already saved to a participant, and that source in the linked tree follows the tree’s privacy settings."
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
@@ -18837,24 +18837,36 @@
   "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "third-party-tool",
   "action": "After clearing the gate where required, open a person's card in an unshared tree and choose **More options**",
-  "checkpoint": "Saving a custom tree tag sends the tag and its association with the selected profile to Ancestry."
+  "checkpoint": "A custom tree tag is saved against the selected profile in that Ancestry tree."
  },
  {
   "recipe": "ancestry-pro-tools-tree-worklists.md",
   "kind": "third-party-tool",
   "action": "use the tag controls above to create or apply a custom **Floating** tag",
-  "checkpoint": "Saving a custom tree tag sends the tag and its association with the selected profile to Ancestry."
+  "checkpoint": "A custom tree tag is saved against the selected profile in that Ancestry tree."
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
   "kind": "publish",
   "action": "Choose **Create group** above the DNA match list",
-  "checkpoint": "A match note can name living matches and state a tentative relationship"
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
+ },
+ {
+  "recipe": "ancestry-dna-match-investigation.md",
+  "kind": "publish",
+  "action": "choose **Add to group**, and select that group",
+  "checkpoint": "Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit."
  },
  {
   "recipe": "ancestry-dna-match-investigation.md",
   "kind": "publish",
   "action": "Use **Add note** and **Save** for a new, cleared common-ancestor entry",
   "checkpoint": "A match note can name living matches and state a tentative relationship"
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "Once the capture destination is cleared, take a sharp still",
+  "checkpoint": "An automatic photo backup can send the unredacted still to a cloud photo library before the Gemini check."
  }
 ]
