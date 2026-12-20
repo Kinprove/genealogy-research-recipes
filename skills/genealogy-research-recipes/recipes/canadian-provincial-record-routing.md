@@ -144,10 +144,10 @@ Search the named collection for the province, event and year. Log its range sepa
 **Privacy gate:** <!-- privacy-gate: request --> An ATIP request for the file of a veteran who survived the war sends the veteran's identity, and the veteran may be living; answer the privacy gate in `SKILL.md` before you send it.
 
 - **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Library and Archives Canada (LAC) digitised more than 600,000 CEF service files and put them in Collection Search [S5]. Almost all are online [S6] and free to view there. Treat a CEF file that is not found as a search problem first, not as a lost file.
-- **Second World War: decide the access category before calling a file unavailable.**
-  - **Died in service, 1939–1947:** the file is open. Download it from Collection Search with the download arrow [S7]. Expect a "genealogy package" of selected documents for most entries; only about 1,600 are complete or partial digitised files [S7].
-  - **Survived the war:** the file is closed. Request it through an ATIP (access to information or privacy) request. LAC requires proof of death, or the consent of the person if still alive [S7].
-- **Record the category and the request route** in the packet. "Not online" for a survivor's file is the access rule, not a loss.
+- **Second World War: identify the serving force and check eligibility before choosing an access route.** For Canadian forces, check the War Dead criteria first, including the branch for service-related injury deaths in 1946 and 1947 [S7].
+  - **War Dead collection:** use Collection Search to find the file and download the genealogy package. Check for a separate attachment with additional pages or the full file [S7].
+  - **Other files held by LAC:** follow the restricted-file ATIP route and check the requirements for proof of death or the person’s consent [S7]. For a different serving force, identify that force’s custodian first.
+- **Record the category and request route** in the packet. Record an inaccessible file as restricted until its status can be checked.
 
 For a Second World War casualty, use [Canadian Second World War casualty recovery](canadian-second-world-war-casualty-recovery.md) to find the memorial page, match the service file and read dated rank or unit changes.
 

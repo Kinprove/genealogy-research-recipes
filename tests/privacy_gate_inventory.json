@@ -458,7 +458,7 @@
  {
   "recipe": "canadian-provincial-record-routing.md",
   "kind": "request",
-  "action": "Request it through an ATIP",
+  "action": "follow the restricted-file ATIP route",
   "checkpoint": "An ATIP request for the file of a veteran"
  },
  {

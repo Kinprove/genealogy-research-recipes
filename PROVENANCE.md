@@ -8203,7 +8203,7 @@ records fail CI. Source IDs and numbering gaps are preserved, including unresolv
 | [canadian-federal-voters-list-recovery](provenance/canadian-federal-voters-list-recovery.yml) | 0 | 0 | 0 | — |
 | [canadian-great-war-project-cross-border-enlistment](provenance/canadian-great-war-project-cross-border-enlistment.yml) | 0 | 0 | 0 | — |
 | [canadian-post-office-appointment-recovery](provenance/canadian-post-office-appointment-recovery.yml) | 0 | 0 | 0 | — |
-| [canadian-provincial-record-routing](provenance/canadian-provincial-record-routing.yml) | 10 | 8 | 3 | — |
+| [canadian-provincial-record-routing](provenance/canadian-provincial-record-routing.yml) | 8 | 7 | 3 | — |
 | [canadian-second-world-war-casualty-recovery](provenance/canadian-second-world-war-casualty-recovery.yml) | 0 | 0 | 0 | — |
 | [canadian-war-of-1812-militia-roll-recovery](provenance/canadian-war-of-1812-militia-roll-recovery.yml) | 0 | 0 | 0 | — |
 | [cape-fear-highland-emigrant-records](provenance/cape-fear-highland-emigrant-records.yml) | 0 | 0 | 0 | — |
