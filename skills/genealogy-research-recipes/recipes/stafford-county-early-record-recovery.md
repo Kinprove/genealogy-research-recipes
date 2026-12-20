@@ -30,11 +30,17 @@ Use Potomac Run to choose the locality history. Search *Land of Herrings and Per
 
 For work in the iron industry, start with *Laying the Hoe*. For Accokeek Furnace, check its transcription of the 1749–1760 business ledger and record the wording that links the person to the furnace [S5].
 
+In *Laying the Hoe*, check the genealogical notes separately from the furnace ledger [S5] [S10]. Keep a family-note citation separate from any dated ledger entry. For a person known only from the notes, follow any cited records to check whether the person was linked to the furnace or to a worker’s family.
+
 For a freestone worker, start with *The Great Rock of Aquia* [S5]. Use the Frederick Manning Collection locator given by Jerrilynn Eby MacGregor for the public quarry in 1794, *Miscellaneous Records from 1794*, box 43. Check the July payroll and the surviving portions for June and August. Record the role given on the roll and keep the worker and any named enslaver or payee in separate fields [S7].
+
+Use the book’s list of sites that used Aquia stone to identify a possible construction project [S5]. The National Park Service describes rough cutting at the quarry and finishing at the building site [S8]. To test a particular worker’s link to a site, look for the person, dates and role in a site roll or hire voucher. The National Archives identifies the December 1794 payroll for laborers at the President’s House in Record Group 217 [S9]. Record stone supply and an individual’s employment separately.
 
 ## Read the militia abstracts by year
 
 Use Eby’s *45th Regiment of Virginia Militia* for the 1781–1856 reports. Search by name and follow each indexed year. The reports name officers and include lists of men who missed required musters. A miss in those lists leaves membership open. Check the dated report for the role it gives and follow a biographical note back to the record it cites [S6].
+
+Decode a compiled service citation before assigning a role. The Virginia SAR volume’s entry for William Waller Sr. cites EJ p. 4 alongside other references [S12]. Its source key identifies EJ as Eby’s 45th Regiment book [S11]. Read that page to see which role or event it supports and check the cited sources separately for the other service claims.
 
 ## Sources
 
