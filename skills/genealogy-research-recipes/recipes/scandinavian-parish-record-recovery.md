@@ -264,7 +264,7 @@ If the birth entry remains missing, check whether a Swedish confirmation book (*
 
 When the household trail loses a person, check their line in the family entry for a marriage notice from another parish office. Record the reporting office, stated wedding place and date, and spouse. If the wedding place is in Finland, browse its marriage register for that date and confirm both spouses there. Keep the reporting office and the place of the wedding separate. [S115] [S90] [S116]
 
-For the 1878 wedding reported by the Lidköping office in Kyläkoski’s Hammerdal lead, start with Tampere’s *Vihityt* (1832–1882), TK 636, image 86, pp. 161–162. The 1878 section starts on the right, and the 3 March entry names Anders Källgren and Maria Lindblad. Carry the register’s Källgren spelling into the Swedish search and verify the link against the dated Swedish notice. [S115] [S169]
+For the 1878 wedding reported by the Lidköping office in Kyläkoski’s Hammerdal lead, start with Tampere’s *Vihityt* (1832–1882), TK 636, image 86, pp. 161–162 [S116]. The 1878 section starts on the right, and the 3 March entry names Anders Källgren and Maria Lindblad. Carry the register’s Källgren spelling into the Swedish search and verify the link against the dated Swedish notice. [S115] [S169]
 
 When a Swedish household entry records a child's birth or a stay in Finland, log the Finnish place and date separately from any official move date in the Swedish record. Take the Finnish lead to the birth register or communion book even if the Swedish entry shows no move to Finland. Leave the family's arrival date and length of stay open until dated records establish them. [S115] [S87] [S59]
 
