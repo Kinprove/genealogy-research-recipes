@@ -18794,6 +18794,12 @@
  {
   "recipe": "wikitree-sourcer-record-and-reference-search.md",
   "kind": "third-party-tool",
+  "action": "use the Sourcer popup in read mode",
+  "checkpoint": "Sourcer can read the open WikiTree page, and the search sends selected name, date, place or relative terms to FamilySearch."
+ },
+ {
+  "recipe": "wikitree-sourcer-record-and-reference-search.md",
+  "kind": "third-party-tool",
   "action": "select **Search FamilySearch** for its default search when offered",
   "checkpoint": "Sourcer can read the open WikiTree page, and the search sends selected name, date, place or relative terms to FamilySearch."
  },
