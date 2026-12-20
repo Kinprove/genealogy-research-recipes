@@ -64,6 +64,12 @@ Expect these files to be handwritten, with several documents per emigrant. The p
 
 Record only what the opened file actually shows.
 
+In an opened emigration-permission file, transcribe the applicant’s stated reason for leaving
+and record any debt clearance or creditor claim as a separate observation [S107], [S108].
+In the Braunschweig application excerpt reproduced by Historisches Museum Hellental, the
+applicants say they could no longer adequately support their families [S108]. Attribute the
+motive to the applicants. Use each debt document to establish what was claimed or cleared.
+
 Access: search the FamilySearch catalogue under the town and under the district office for your years before you plan anything around these files. Finding an office does not mean its files survive, were filmed or are online. [S6]
 
 For an eighteenth- or nineteenth-century emigrant from what is now Baden-Württemberg,
@@ -73,6 +79,15 @@ Check surviving passport registers or applications for the same place and period
 index on films 1125018 (A–R) and 1125019 (S–Z) to locate the passport papers. The
 index also includes internal moves, so verify a foreign destination and the actual
 departure separately [S73].
+
+**Privacy gate:** <!-- privacy-gate: contact --> An emigration-fonds inquiry to the Landesarchiv Baden-Württemberg shares the requester’s name and contact details and any included deceased emigrant’s name, home town, departure years and life dates. Draft it locally and apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+For a deceased emigrant with a home-town lead in what is now Baden-Württemberg, identify
+the historical district office and the relevant Landesarchiv branch. If the catalogue
+search yields no file reference, ask the Landesarchiv branch which emigration-permission
+fonds to check. Give the emigrant’s name, home town and approximate departure years, with
+life dates if known and needed to distinguish the person. The archive offers guidance on
+holdings. Keep survival of the file open. [S22], [S106]
 
 For an eighteenth-century emigrant from Baden-Durlach, look for a *Manumissionsschein*
 among the emigration papers [S81], [S82], [S83]. Read it as a release from *Leibeigenschaft*
@@ -190,8 +205,24 @@ For every published state or district index, write down its stated geography, da
 - **Westphalia**: the Prussian province had three government districts (Münster, Minden, Arnsberg). The work the presenter shows indexes one of them. Published Müller/Holz emigrant lists exist for both Münster and Minden. Record which district's list you searched. A miss covers only that district.
 - **Westerwald**: a landscape area that cuts across several territories and provinces. The book the presenter shows covers people who emigrated from it to America in the 1700s.
 - **Bremen–New York passenger lists** (Zimmerman & Wolfert, *German Immigrants: Lists of Passengers Bound from Bremen to New York*): four volumes (1847–54, 1855–62, 1863–67, 1868–71). They include only passengers whose specific place of origin was given. Entries give the home place with a territory abbreviation, for example "Khe" for Kurhessen. A passenger without a stated origin is not in them.
-- **Original Bremen and Hamburg departure lists.** Most Bremen lists are lost. From 1875 to 1908, lists older than three years were discarded for lack of space, and nearly all the rest were lost in World War II. About 3,000 lists from 1920–1939 survive, held by the Bremen Chamber of Commerce, and are indexed online at passagierlisten.de. [S12] Before 1920, apart from a few fragments, no Bremen departure list survives, so search the arrival manifest. The Hamburg emigrant lists in the Staatsarchiv Hamburg cover 1850–1934. [S13] They give each emigrant's name, place of origin and destination. They are searchable on Ancestry, which is free of charge in the Staatsarchiv reading room and at the BallinStadt museum. [S13], [S14] Ancestry labels the place as the residence (*Wohnort*). [S14] Treat it as the last home, not as the birthplace. A Hamburg miss counts only for the years your search platform indexes. For pairing a departure list with the arrival, see [U.S. immigration search recovery § 5](usa-immigration-search-recovery.md#5-recover-an-arrival-through-the-departure-list).
-- **Ortsfamilienbücher (village family books).** Online books are listed at online-ofb.de; many exist only in print. [S15] A hit gives a candidate village. A miss counts only for the registers and years the book covers. For reading a book and its scope note, see [German register recovery § 7](german-register-image-recovery.md#7-classify-the-register-version-behind-every-image).
+
+**Bremen departure lists.** Most early lists were lost. Lists from 1920–1939 survive with
+gaps. Almost all of 1924 is missing. Die MAUS indexed the Chamber of Commerce lists.
+For earlier departures or a missing sailing, check the [departure-list routes](#find-a-bremen-departure-list-or-extract)
+and the [U.S. arrival manifest](usa-immigration-search-recovery.md#5-recover-an-arrival-through-the-departure-list).
+[S12], [S117]
+
+**Hamburg departure lists.** The Staatsarchiv Hamburg has lists for 1850–1934, with name,
+reported origin or residence and destination [S13], [S14]. Search through the Staatsarchiv,
+BallinStadt or Ancestry [S13]. CompGen describes free Ancestry access at the two venues
+in 2019. Check the venue’s terms before relying on it [S14]. Read *Wohnort* as residence
+and verify birth separately. Limit a Hamburg miss to the years the chosen source covers.
+
+**Ortsfamilienbücher (village family books).** Use the [online catalogue](https://www.online-ofb.de/)
+and its link to printed family books to look for a compilation [S15]. A hit gives a candidate
+village. Limit a miss to the registers and years the book covers. Follow [German register
+recovery § 7](german-register-image-recovery.md#7-classify-the-register-version-behind-every-image)
+to read its scope note.
 
 For each state-archive database, record its geographical coverage and the source cited by the entry.
 
@@ -323,6 +354,31 @@ especially for a third-class passenger [S31].
 Germany, Passenger Lists, 1869–1901*. Check the port's own years before searching. The
 dates in the collection title combine coverage from both ports [S32 @2026-11-22].
 
+### Find a Bremen departure list or extract
+
+For a Bremen departure in March or April 1907, or in January, April, October or November 1908,
+check StAB 4.57/5 at the Staatsarchiv Bremen. The fonds has gaps even within those months.
+Match the vessel and departure date to a listed item before expecting a passenger entry.
+For scattered lists from before the First World War in other fonds, use Peter Marschalck’s
+inventory (VStAB 53), under *Namenslisten* or *Passagierlisten*. [S117]
+
+For Bremen sailings in 1907–1908 or 1913–1914, also check the Deutsches Ausland-Institut
+extracts in Bundesarchiv R 57 or their microfilm in StAB 16,7/4. FamilySearch collection
+1787826 describes list-derived index cards for those same years under a broader 1904–1915
+title. Match the ship and departure date and label the evidence according to what you
+opened. A card or extract can preserve information from a missing list. [S117], [S118]
+
+When a U.S. arrival manifest names Bremen as the departure port, start with the vessel in
+MAUS **Shipnames**. Compare the listed passage’s departure date and arrival port with the
+U.S. manifest. The *Columbus* has Southampton, Cherbourg and New York entries for its
+17 January 1926 Bremen departure. Open the compatible arrival-port entry before comparing
+the passengers. [S113 @2026-12-20], [S114 @2026-12-20]
+
+Check the heading before carrying a locality into the parish search. The *Columbus* New York
+transcription, AIII15-17.01.1926_N, labels the column *Place of residence* [S115]. The project’s
+example form P.395 calls column 8 *Bisheriger Wohnort* (previous residence) [S116]. For a
+matched passenger, keep any last residence as a parish lead and verify birth separately.
+
 ### Find a Bremen passport-register entry
 
 When a Bremen passenger list is missing, use the passport registers for an origin lead
@@ -412,6 +468,12 @@ relative or associate whose arrival falls within its coverage [S68]. For U.S. pa
 lists, check the arrival port’s own surviving years before choosing which later arrivals
 to look up [S75]. Use a stated origin to choose a locality to test for the earlier emigrant.
 
+Read the emigrant’s U.S. declaration of intention itself. Copy any birthplace town, state or
+province as written, and enter any former foreign residence separately. The Tampa RG 21
+series description distinguishes both fields on Form 2202 [S109]. Before 27 September 1906,
+forms varied by court and might give the country of origin without a town. If the declaration
+gives only the country, leave the town open [S110].
+
 If a church or naturalization entry garbles the emigrant’s surname or hometown, compare
 corresponding entries for siblings, cousins or documented associates for a clearer
 rendering [S68]. If a common name makes the emigrant hard to trace, start with a documented
@@ -472,6 +534,14 @@ index. Neither German birth nor a HETRINA miss selects one of those service hist
 [S19], [S20]
 
 ## 7. Confirm the hit in the original birth or baptism register
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Meyers Gazetteer lookup sends the place term to the site. Apply the [privacy gate](../SKILL.md#privacy-gate) before entering it. Keep the person’s name, dates and family details in local notes.
+
+For an uncertain town spelling, search Meyers using only the public town name. If the
+initial search misses, try **sounds like**. If the region selector is offered, use the
+recorded state or province only when it matches a Meyers region of the Second German Empire
+(1871–1918). Keep plausible towns open until a dated record links the emigrant to one of
+them. [S111 @2026-12-20], [S112 @2026-12-20]
 
 Check the original birth or baptism register for the candidate’s place, confession and date. In a Württemberg baptism, Johann Michael’s entry recorded birth outside marriage and named his father. The later marriage and the father’s subsequent legitimation were distinct events [S1]. Search under the mother’s surname at birth and the father’s surname in later records. Date each name from the entry that uses it.
 

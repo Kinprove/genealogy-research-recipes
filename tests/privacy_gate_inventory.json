@@ -13411,6 +13411,18 @@
  },
  {
   "recipe": "german-emigrant-origin-sources.md",
+  "kind": "contact",
+  "action": "ask the Landesarchiv branch which emigration-permission",
+  "checkpoint": "An emigration-fonds inquiry to the Landesarchiv Baden-Württemberg shares the requester’s name and contact details"
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "search Meyers using only the public town name",
+  "checkpoint": "A Meyers Gazetteer lookup sends the place term to the site."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
   "kind": "third-party-tool",
   "action": "Search MyHeritage’s *Germany, Emigrants from Southwestern",
   "checkpoint": "before sending the emigrant's name, birth date, or emigration date or place to MyHeritage"
