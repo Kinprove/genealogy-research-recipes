@@ -144,10 +144,12 @@ Search the named collection for the province, event and year. Log its range sepa
 **Privacy gate:** <!-- privacy-gate: request --> An ATIP request for the file of a veteran who survived the war sends the veteran's identity, and the veteran may be living; answer the privacy gate in `SKILL.md` before you send it.
 
 - **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Library and Archives Canada (LAC) digitised more than 600,000 CEF service files and put them in Collection Search [S5]. Almost all are online [S6] and free to view there. Treat a CEF file that is not found as a search problem first, not as a lost file.
-- **Second World War: identify the serving force and check eligibility before choosing an access route.** For Canadian forces, check the War Dead criteria first, including the branch for service-related injury deaths in 1946 and 1947 [S7].
-  - **War Dead collection:** use Collection Search to find the file and download the genealogy package. Check for a separate attachment with additional pages or the full file [S7].
-  - **Other files held by LAC:** follow the restricted-file ATIP route and check the requirements for proof of death or the person’s consent [S7]. For a different serving force, identify that force’s custodian first.
-- **Record the category and request route** in the packet. Record an inaccessible file as restricted until its status can be checked.
+
+- **Second World War: identify the serving force and confirm eligibility.** For Canadian forces, check the War Dead criteria, including service-related injury deaths in 1946 and 1947. Follow the British route named in the LAC guide for Canadian personnel who served in British forces. For another serving force, identify that force’s custodian first [S7 @2026-12-20].
+
+- **War Dead collection:** the open files are described in the named Collection Search collection. Follow the [War Dead service-file search](canadian-second-world-war-casualty-recovery.md#find-the-war-dead-service-file) and clear its search privacy checkpoint before entering identifying terms. For a file with online images, open the genealogy package and check whether a separate attachment adds pages or supplies the full file [S7 @2026-12-20].
+
+- **Other files held by LAC:** follow the restricted-file ATIP route and check the requirements for proof of death or the person’s consent [S7 @2026-12-20]. Record the selected access category and request route. If a file or attachment fails to load, record what failed and leave access unverified until the custodian confirms the status.
 
 For a Second World War casualty, use [Canadian Second World War casualty recovery](canadian-second-world-war-casualty-recovery.md) to find the memorial page, match the service file and read dated rank or unit changes.
 
@@ -205,7 +207,7 @@ Return:
 
 - **Coverage rows:** for each province searched, the start date, gaps, archive cut-off per event type with the date read, and the office for later years.
 - **Search rows:** each index, series or image set searched, the years it covers, the result (found, not found, outside coverage, restricted) and the locator.
-- **Military rows:** the war, the force, the access category (CEF online, WWII open war dead, WWII closed survivor) and, for a closed file, the ATIP request and the proof of death or consent it needs. For an American CEF volunteer, add every name and birthplace searched.
+- **Military rows:** the war, the serving force, the office that holds the file and the access category or request route. Record the steps and proof needed for a closed file, or what failed if access is unverified. For an American CEF volunteer, add every name and birthplace searched.
 - **Indigenous-series rows:** the series and finding aid searched, the band, any band or ticket number found, and any restricted years.
 - **Home Child rows:** the agency, the party code, the ship and arrival date, and the agency record request.
 - **Gaps:** registration gaps such as Nova Scotia 1877–1908, years past a cut-off, and restricted series.
