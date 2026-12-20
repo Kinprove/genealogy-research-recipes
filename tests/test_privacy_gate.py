@@ -1077,6 +1077,8 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("You can proceed with the authorized reduction while an earlier invitation remains unresolved.", change)
         self.assertIn("keep dependent sharing pending until both checks are complete", change)
         readback = change.split("reopen **Invitations**", 1)[1]
+        self.assertIn("alert the tree owner immediately, regardless of whether the intended change increased or reduced access", readback)
+        self.assertIn("For any other confirmed excess, start the [separately authorized restriction procedure]", readback)
         self.assertIn("If an attempted reduction still shows a verified excessive role or living-person permission", readback)
         self.assertIn("[failed restriction response](#respond-to-a-confirmed-failed-restriction) immediately", readback)
         self.assertIn("Keep any unreadable result unverified", readback)
@@ -1138,6 +1140,10 @@ class InventoryTests(unittest.TestCase):
         accepting = section(text, "## Verify the accepting session before granting access")
         self.assertIn("Before any step that can grant access through a pending invitation", accepting)
         self.assertIn(prerequisite, accepting)
+        self.assertIn("which profiles, facts, records and media the approved account could reach", accepting)
+        self.assertIn("compare the account’s current prospective reach with that approved scope", accepting)
+        self.assertIn("for any change in people, data, audience or route", accepting)
+        self.assertIn("pause the go-ahead and apply the [sent-invitation containment check]", accepting)
         direct = section(text, "## Send an invitation link to one recipient").split("For Ancestry’s initial direct delivery,", 1)[1]
         pending = direct.split("choose **Send Invites**", 1)[1].split("Apply the [shared session check]", 1)[0]
         self.assertIn("Compare its saved email address or display name with the independently confirmed recipient details", pending)
@@ -1364,7 +1370,9 @@ class InventoryTests(unittest.TestCase):
         regular = fallback.index("Use a fresh regular chat only when Temporary chat is not required")
         attachment = fallback.index("Choose **Add files** → **Photos**")
         self.assertIn("answer the [privacy gate](../SKILL.md#privacy-gate) for both", fallback[:requirement])
+        self.assertIn("Include the exact filename when it is sent or may be sent with the attachment", fallback[:requirement])
         self.assertIn("even if both inputs have been redacted or pseudonymized", fallback[requirement:verification])
+        self.assertIn("including through the exact filename that the upload sends or may send", fallback[requirement:verification])
         self.assertIn("Confirm the Temporary chat indicator in the exact conversation", fallback[requirement:verification])
         self.assertIn("Keep both inputs local if the required mode or isolation cannot be verified", fallback[verification:regular])
         self.assertIn("cannot use past-chat memory or personal connected context", fallback[regular:attachment])
@@ -1404,7 +1412,7 @@ class InventoryTests(unittest.TestCase):
             "Confirm the file contains only the intended frame",
             "every embedded preview or thumbnail",
             "Inspect the saved file for identifying metadata",
-            "Keep the copy local if you cannot verify the saved pixels, previews or metadata",
+            "Keep the copy local if you cannot verify the saved pixels, previews, metadata or attachment name",
         ):
             self.assertIn(required, photo[prep:first])
         self.assertIn("Apply the saved-file checks above to the exact first photo", photo[first:follow_up])
@@ -1428,6 +1436,7 @@ class InventoryTests(unittest.TestCase):
         first_upload = first_pass[:attach]
         first_mode = first_upload.split("Choose the mode from the cleared first-pass prompt and photo together", 1)[1]
         self.assertIn("including any retained photo metadata", first_mode)
+        self.assertIn("the exact filename that the upload sends or may send", first_mode)
         self.assertIn("Require a fresh temporary chat if either input or their combination identifies a living or possibly living person", first_mode)
         self.assertIn("Before entering text or attaching a file", first_upload)
         self.assertIn("the exact conversation is fresh and in the required mode, whether regular or temporary", first_upload)
@@ -1448,7 +1457,7 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Keep the earlier chat’s transcript and unchecked AI suggestions local", follow_up[:clearance])
         self.assertIn("each photo or verified observation and any earlier context", follow_up[clearance:mode])
         self.assertIn("require a fresh temporary chat even after redaction or pseudonymization", follow_up[clearance:mode])
-        self.assertIn("Determine the required mode from the same combined inputs", follow_up[clearance:mode])
+        self.assertIn("Determine the required mode from the same combined inputs, including the exact attachment filename of each proposed photo", follow_up[clearance:mode])
         self.assertIn("Use a fresh temporary chat if the prompt, any photo, verified observations or prior context identifies a living or possibly living person alone or in combination",
                       follow_up[clearance:mode])
         self.assertIn("verify its isolation from uncleared context", follow_up[mode:attach])
