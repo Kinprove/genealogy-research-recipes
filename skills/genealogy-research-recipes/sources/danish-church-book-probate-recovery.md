@@ -54,6 +54,56 @@
 
 - **S27:** [Erik Brejl, Vejle amt gejstlige skifteuddrag](https://www.brejl.dk/vejlegejst.html). Reviewed 2026-12-19, web-page, access read. Read 2026-12-19. Checked the editorial introduction and the Holmans herred heading for C 37F-3 and abstract no. 24. Original probate images were not inspected.
 
+- **S28:** [The Family History Guide, Great Databases, Part 5](https://www.thefhguide.com/blog/great-databases-part-5/). Community blog post published 2022-03-06. Reviewed 2026-12-19, web-page, access snippet-only. Checked 2026-12-19. The post page did not open. The supplied excerpt recommends Arkivalieronline for church-book and census scans and gives no dates or locality coverage. To verify the attribution from the publication, consult its Arkivalieronline bullet or an attributable capture of that bullet.
+
+- **S29:** [Rigsarkivet, Folketællinger – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/folketaellinger-kom-godt-i-gang/). Reviewed 2026-12-19, help-page, access read. Read 2026-12-19. Used the Kingdom of Denmark census route through 1940, the instructions for browsing by parish, town, street or quarter as applicable, and the separate guidance for name searches in transcriptions.
+
+- **S30:** [Arkivalieronline, Folketællinger catalogue overview](https://arkivalieronline.rigsarkivet.dk/da/collection/theme/2). Reviewed 2026-12-19, catalogue, access read. Read 2026-12-19. Used the Folketællinger collection link and the 1940 endpoint stated on the catalogue overview.
+
+- **S31:** [Arkivalieronline, Folketællinger series list](https://arkivalieronline.rigsarkivet.dk/da/rif/rif-collection/7). Reviewed 2026-12-19, catalogue, access read. Read 2026-12-19. Used the series headings that distinguish census years and areas, including the 1940 series. No individual census images were inspected.
+
+- **S32:** [Erik Brejl, Private personarkiver A](https://www.brejl.dk/privatA.html). Read 2026-12-19. Laurids Arrøe, no. 61, item 1, abstracts a certificate giving home baptism on 27 May 1807 and presentation at Hjerk church on 22 July 1807. The certificate and church book were outside this check.
+
+- **S33:** [Erik Brejl, Private personarkiver B](https://www.brejl.dk/privatB.html). Read 2026-12-19. Peder Bech, no. 108, item 2, abstracts Morten Christian’s certificate with birth on 1 July 1802 and home baptism on 4 July 1802. The certificate and church book were outside this check.
+
+- **S34:** [Erik Brejl, Private personarkiver G](https://www.brejl.dk/privatG.html). Read 2026-12-19. Peder Gjørup, no. 611, item 1, abstracts the presentation at Viborg Nørre church on 31 January 1779. The certificate and church book were outside this check.
+
+- **S35:** [Rigsarkivet, Københavnske skifter – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/skifter-og-testamenter/koebenhavnske-skifter-kom-godt-i-gang/). Read 2026-12-19. The 1679–1771 Københavns Skiftekommission section distinguishes its authority from Hofretten and Borgretten and identifies the joint register for the original letters, drafts and other series.
+
+- **S36:** [Erik Brejl, København originale skiftebreve](https://www.brejl.dk/kbhbreve.html). Read 2026-12-19. Community edition. The later annual headings contain entry 30 (1698, dated 24 November 1697), 187 (1743, dated 12 August 1741), 486 (1753, dated 26 June 1748), 691 (1756, dated 18 May 1752) and 854 (1758, dated 17 September 1757). Abstract 4 refers to draft 120. Abstract 208, dated 22 October 1742, case 24, opslag 383, records Burg, reports a missing online opening and cites draft 2026. Images and current item-level coverage were outside this check. Abstract 795 identifies Christian Sigfred Hammelev’s death on 2 March 1755, case 23, opslag 123, and names Hans as his son and as priest in Lynge and Broby.
+
+- **S37:** [Arkivalieronline, Københavns Byting, Københavns Skiftekommission, Originale skiftebreve](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/16/964325/21398179). Read 2026-12-19. The contents list identifies dated and numbered bundles, including 1698, 1742 cases 4–47 and 1743 cases 2–11. The viewer link opened a shell. Individual images were outside this check.
+
+- **S38:** [Erik Brejl, København konceptskifter side 1](https://www.brejl.dk/kbhkoncept.html). Read 2026-12-19. Community edition. Abstract 120, Bernt Olufsen Høj, case 13, opslag 63, points back to Originale skiftebreve abstract 4. The draft image was outside this check.
+
+- **S39:** [Erik Brejl, København konceptskifter 3](https://www.brejl.dk/kbhkoncept3.html). Read 2026-12-19. Community edition. Under the 1743 heading, abstract 2026, dated 30 October 1742, case 112, opslag 170, identifies Bouquet, Judith and the same address and occupation, and points back to Originale skiftebreve abstract 208. The draft image was outside this check.
+
+- **S40:** [Arkivalieronline, Københavns Byting, Københavns Skiftekommission, Konceptskifter](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/16/964325/17056118). Read 2026-12-19. The contents list identifies the distinct draft series and its dated and numbered bundles, including 1743 cases 102–124. Individual images were outside this check.
+
+- **S41:** [Erik Brejl, Vejle skifteuddrag](https://www.brejl.dk/vejle.html). Read 2026-12-19. The Vejle Byfoged section for letters outside the probate protocols identifies B 69-273, headed 1762–1784, nos. 149–158. Abstract 723 gives 1761 and no. 149 and reports missing portions of the pages. The original letter, protocol and present catalogue unit were outside this check.
+
+- **S42:** [Flemming Aagaard Winther, Den Ældre Slægt Pontoppidan](https://www.brejl.dk/flpontop.pdf#page=12). Read footnote 119 on 2026-12-19. The manuscript cites the defective 1761 Vejle letter, B 69-273, letter 149, and Brejl abstract 723. It points to the same letter. The original was outside this check.
+
+- **S43:** [Niels Sørensen, Øster Lisbjerg herreds skifteuddrag](https://www.brejl.dk/Niels/olisbjerg.html). Read 2026-12-19. Community edition. The note before no. 783 under Kalø Gods, 1838–1850 names the children’s death notices omitted from the following abstracts. Original protocol pages and current catalogue access for the block were outside this check.
+
+- **S44:** [Niels Sørensen, Houlbjerg herreds skifteuddrag](https://www.brejl.dk/Niels/houlbjerg.html). Read 2026-12-19. Community edition. In the Bidstrup Gods, Skanderborg amt sections, check abstracts 481 (28 February 1823, p. 68), 493 (4 October 1824, p. 90), 551 (15 June 1829, p. 183) and 682 (24 August 1832, p. 32) for child death reports, reported relationships and lack of an estate to inherit. Original notices and burials were outside this check.
+
+- **S45:** [Rigsarkivet Daisy, Bidstrup Gods, Skifteprotokol](https://daisy.rigsarkivet.dk/arkivserie_detaljer?a=&b=&c=bidstrup+gods&d=1&dir=&e=2023&ed=&ep=&epid=&es=&f=&faid=&g=&gsc=&h=&heid=10888649&henid=10888649&int=&m2rid=&meid=&ngid=548570&ngnid=&side=&sort=). Read 2026-12-19. Daisy identifies the creator and series, 1719–1850, and a link to Arkivalieronline. The image viewer did not expose individual notices in this check.
+
+- **S46:** [Erik Brejl, Københavns Hof- og Stadsret, Bevillinger og Samfrændeskifter, part 3](https://www.brejl.dk/kbhstadsamfrende3.html#stad1805). Read 2026-12-19. Under 1805–1806, abstracts 2467–2468 share 1805 no. 1 with distinct opslag and instrument types. Abstracts 2530–2531 print nos. 57A and 57B. The published compilation provides these locators. The instrument images were outside this check.
+
+- **S47:** [Erik Brejl, Sorø amt gejstlige skifteuddrag](https://www.brejl.dk/sorogejst.html#alsted). Read 2026-12-19. The preface identifies the district deaneries and the compiler’s references to known estates of named people. Under Alsted herred, 1759–1814, abstract 5 at fol. 21 for Hans Christian Hammelev points to Christian Sigfred Hammelev in Copenhagen’s *Originale skiftebreve*, abstract 795, giving 2 March 1755. The Copenhagen abstract labels that date as his death (S36). The original probate records were outside this check.
+
+- **S48:** [Erik Brejl, Hospitals skifteuddrag](https://www.brejl.dk/hosp.html). Read 2026-12-19. Ribe Hospital C 658-45, Rørkær contract no. 347, 18 March 1778, fol. 149B, and Søndernæs contract no. 348, 21 March 1778, fol. 151, name the child receiving the farm before listing other children. No. 347 gives two separate groups of three children under deceased heirs. Århus Hospital C 652-69, Maren Pedersdatter at Hammelev, no. 7, 3 September 1720, fol. 91, gives two unnamed minor children. The original registers were outside this check.
+
+- **S49:** [Erik Brejl, Rødby Byfoged skifteuddrag](https://www.brejl.dk/rodby.html). Read 2026-12-19. No. 354, Kirsten Jørgensdatter, 10 November 1769, fol. 806B, points to fol. 422B of the next protocol. The extract dates three distributions to 5 February 1788 and gives later marital-status wording. The cited protocol pages were not inspected.
+
+- **S50:** [Erik Brejl, København amt gejstlige skifter](https://www.brejl.dk/kbhgejst.html). Read 2026-12-19. No. 1041, Johan Bernhard Lassen, 28 September 1816, p. 38, no. 19, D115, gives Caroline Kolvig as widow, reports her first marriage on 21 February 1802 at Sankt Hans Hospital and cites *Slægten Lindam*, p. 55. The probate and church registers were not inspected.
+
+- **S51:** Knud Bierfreund and E. Juel Hansen, [Slægten Lindam](https://www.genealogi.dk/images/pht/1962_1-2/1962_1-2.pdf#page=58), *Personalhistorisk Tidsskrift* 82 (1962), printed pp. 54–55 (PDF pp. 57–58). Read 2026-12-19. The closing discussion reports Caroline Kolvig’s baptism on 3 March 1782 at Helliggejst and gives 5 February 1802 for her first marriage. It also discusses her relationship to Anna Marie Lindom and the two spouses of Brockdorff. The baptism and marriages were not inspected.
+
+- **S52:** Knud Haaning Andersen, [Mors and Thy probate extracts](https://www.brejl.dk/kmors.html), hosted by Erik Brejl. Read 2026-12-19. Tandrup Gods, no. 171, 21 September 1758, fol. 240, includes Christian Gudiksen’s letter to Major von Klingenberg, the kinship reason, the reported transfer of the probate to Peder Hammer and separately stated supervisors of the child. The original letter and probate were not inspected.
+
 ## Credits
 
 - Rigsarkivet guides and Dansk Demografisk Database pages in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -62,4 +112,12 @@
 - Rigsarkivet guides and catalogues and Danmarks Statistik's publication descriptions (S17–S24) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
 - Erik Brejl's Bjerre estate extracts and the compilation at Slægtsforskernes Bibliotek (S25–S26) — Rights reserved to the respective holders, paraphrased with attribution (adapted)
 - Erik Brejl’s Vejle clerical probate extracts (S27) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
+- The Family History Guide's Arkivalieronline recommendation (S28) — Rights reserved by the rights holder, paraphrased from the supplied excerpt with attribution (adapted)
+- Rigsarkivet's census guide and Arkivalieronline catalogue (S29–S31) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
+- Erik Brejl’s private archive and probate abstracts (S32–S34, S36, S38–S39 and S41) and Flemming Aagaard Winther’s Pontoppidan manuscript (S42) — Rights reserved by the respective rights holders, paraphrased with attribution (adapted)
+- Niels Sørensen’s Kalø and Bidstrup abstracts (S43–S44) — Rights reserved by the rights holder, paraphrased with attribution (adapted)
+- Rigsarkivet’s Copenhagen guide and catalogue listings (S35, S37, S40 and S45) — Archival guidance and descriptions paraphrased with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- Erik Brejl’s Copenhagen, Sorø and hospital probate abstracts (S46–S48) — Reuse licences not verified. Procedural details and case examples paraphrased with attribution (adapted)
+- Erik Brejl and Knud Haaning Andersen, cited as S49–S50 and S52 — Edited probate extracts paraphrased with attribution, with rights retained by the holders (adapted)
+- Knud Bierfreund and E. Juel Hansen, cited as S51 — Published genealogy paraphrased with attribution, with rights retained by the holders (adapted)

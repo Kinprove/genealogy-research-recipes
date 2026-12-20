@@ -44,7 +44,7 @@ S10, like S1–S5, supplies presenter experience and examples, not statute text 
 
 - **S23:** Library and Archives Canada, [1901 census](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/dominion-canada/1901.html). Census description and schedule headings read 2026-11-19. District and sub-district links and Schedule 1 headings read 2026-12-11.
 
-- **S24:** Library and Archives Canada, [1911 census](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/dominion-canada/1911.html). Census description and schedule headings read 2026-11-19.
+- **S24:** Library and Archives Canada, [1911 census](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/dominion-canada/1911.html). Census description and schedule headings read 2026-11-19. Schedule 1 columns 8–10 reread 2026-12-19. They give birth month, birth year and age at last birthday before 1 June for people aged one or older, with fractions of a year for infants.
 
 - **S25:** Library and Archives Canada, [1921 census](https://www.canada.ca/en/library-archives/collection/research-help/genealogy-family-history/censuses/dominion-canada/1921.html). Census description and schedule headings read 2026-11-19. Occupation and employment headings reread 2026-12-11. Column 31's question depends on the worker class recorded in column 30. Reference date reread 2026-12-12.
 
@@ -124,6 +124,12 @@ S10, like S1–S5, supplies presenter experience and examples, not statute text 
 
 - **S63:** Dominion Bureau of Statistics, [Seventh Census of Canada, 1931, Volume I, §22, Plan of the Census Report](https://publications.gc.ca/collections/collection_2017/statcan/CS98-1931-1-eng.pdf#page=65), Government of Canada Publications scan. The Volume I–III entries in §22 read 2026-12-12. The plan describes the general summary, small-area totals and classifications by age for provinces and other larger areas.
 
+- **S64:** Esther, MyHeritage Blog, [Celebrate Canada Day with Free Access to All Canadian Records on MyHeritage!](https://blog.myheritage.com/2023/06/celebrate-canada-day-with-free-access-to-all-canadian-records-on-myheritage/), published 2023-06-29. Community and provider source. Article read 2026-12-19. Esther reports that the 1911 entry for Lester Bowles Pearson gives age 14 and links to MyHeritage record 10447-2639186. The linked record and the blog image did not open during the check. Confirming the entry requires the original Schedule 1 image with the district, sub-district, page and line for Pearson's name and age. The 2023 access offer was time-limited.
+
+- **S65:** MyHeritage, [1911 Canada Census](https://www.myheritage.com/research/collection-10447/1911-canada-census), collection 10447. Public name-search form and collection description read at the German-language redirect 2026-12-19. The description includes age at last birthday among the census fields. Search results, display of indexed age and signed-in image access were untested.
+
+- **S66:** Census and Statistics Office, [Fifth Census of Canada 1911: Instructions to Officers, Commissioners and Enumerators](https://ccri.library.ualberta.ca/en1911census/enumeratorinstructions/1911%20enumerator%20instructions%20-%20english.pdf), digitized by Canadian Century Research Infrastructure. Instructions 1 and 86–88 read 2026-12-19. They set the June reference date, identify the two birth fields and define the age entries, including twelfths of a year and days for infants.
+
 ## Credits
 
 - Community sources S20 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -143,3 +149,4 @@ S10, like S1–S5, supplies presenter experience and examples, not statute text 
 - Connie Davis, Your DNA Guide (S58), census closure and participant consent, scoped to the statute in S59 — Third-party content, rights retained by its owners (adapted)
 - Roberta Estes, DNAeXplained (S60), census placement, age and field interpretation — Third-party content, rights retained by its owners (adapted)
 - Kathryn Lake Hogan, Family Tree Magazine (S10), advice on using published statistics and including immigrant relatives in a 1931 search — Third-party content, rights retained by its owners (adapted)
+- Esther, MyHeritage Blog (S64), 1911 collection and reported age lead — Third-party content, rights retained by its owners (adapted)

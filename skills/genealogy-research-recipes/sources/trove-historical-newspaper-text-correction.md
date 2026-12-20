@@ -1,0 +1,12 @@
+## Sources
+
+- **S1:** Trove, [Text Correction](https://trove.nla.gov.au/help/become-voluntrove/text-correction). Public help snapshot read 2026-12-19. How to Edit Text documents Match text and Save & Exit. Why Text Needs Editing explains that corrections affect the searchable transcript and its downloadable text. Editing Guidelines, Spelling and Formatting distinguishes the author's printed spelling and an OCR misreading, and directs alternate spellings to a separate note. The guidelines also list limited normalisations. No correction was submitted.
+- **S2:** National Library of Australia, [Newspapers for family history](https://www.library.gov.au/learn/adults/lifelong-learning/newspapers-family-history). Webinar transcripts read 2026-12-19. Part 1 describes the permanent article identifier and the separate page identifier. Part 2 demonstrates saving an OCR correction for Essery in a *Herald* family notice and seeing the corrected line remain. The webinar does not identify that notice by article number or establish how quickly searches reflect an edit.
+- **S3:** State Library Victoria, [How to fix Trove articles](https://www.slv.vic.gov.au/how-fix-trove-articles). Campaign guide read 2026-12-19. Start fixing and Tag it as done describe checking the article transcription beside the image and matching the two. The campaign's tagging request applies to its own articles. The recipe uses Trove's help for the spelling rules.
+- **S4:** Trove, [Notes](https://trove.nla.gov.au/help/your-trove-tools/notes). Public help snapshot read 2026-12-19. In a Newspaper or Gazette Article documents the Notes panel, Add and Save controls, visibility of public notes and the Keep my Note private checkbox for a signed-in contributor. No note was added and no signed-in visibility was tested.
+- **S5:** *Northern Star*, [Aboriginal Wedding](https://trove.nla.gov.au/newspaper/article/94511880), 25 January 1935, p. 9. Public article viewer snapshot read 2026-12-19. The Cite panel labels the article identifier `nla.news-article94511880` and the page identifier `nla.news-page9403708` separately. The viewer is used only for the locator controls.
+
+## Credits
+
+- Kinprove — Workflow for distinguishing a correction from an attributed annotation and checking it against the image — FSL-1.1-MIT (kinprove-original)
+- National Library of Australia, Trove and State Library Victoria, S1–S5 — Rights unverified. Documentary and interface guidance paraphrased with attribution (adapted)

@@ -44,7 +44,7 @@ No register, archive catalogue record or book was inspected beyond the tombo.pt 
   - district–municipality–parish navigation and the Azores island step
   - extinct parishes
   - unlinked titles as books not online, and the per-book contact link
-- **S9:** tombo.pt / João Ventura, [How to create your Portuguese Family Tree](https://tombo.pt/en) (an article in the site's English content section), viewed 2026-10-23. Used for:
+- **S9:** tombo.pt / João Ventura, tombo.pt’s [English content](https://tombo.pt/en), “How to create your Portuguese Family Tree,” viewed 2026-10-23. Vital records and Parish records read 2026-12-20. Used for:
   - what entries contain in the three periods
   - the 1859 standard form
   - side notes on civil birth entries
@@ -142,9 +142,61 @@ No archive holding, catalogue structure or online service behaviour is asserted 
 - **S42:** [Arquivo Distrital de Setúbal, Registos de óbitos ocorridos em 1 de novembro de 1755](https://adstb.dglab.gov.pt/registos-de-obitos-ocorridos-em-1-de-novembro-de-1755/). The archive identifies the earthquake list and its exact book and folios in the parish of Anunciada. Archive notice and folio reference read 2026-12-19.
 - **S43:** [tombo.pt, Setúbal, Nossa Senhora da Anunciada](https://tombo.pt/f/stb01). The relevant death-book row starts on 8 November 1755 and uses the same book identifier named in the archive’s notice. Death-book row read 2026-12-19.
 
+- **S44:** Genealogia FB, [Índices de registos paroquiais, todos os distritos](https://genealogiafb.blogspot.com/2020/07/indices-de-registos-paroquiais-todos-os.html). Read district and island directory links on 2026-12-19. The publisher routes each locality to its inventory. Individual spreadsheets were outside this check.
+
+- **S45:** Genealogia FB, [Índice de Registos Paroquiais — Distrito de Bragança](https://genealogiafb.blogspot.com/2016/06/indice-de-registos-paroquiais-distrito.html). Read the Bragança index and note 1 on 2026-12-19. The note points to the local inventory and identifies an early baptism copy in a confraternity book.
+
+- **S46:** Rebordelo parish inventory, [Livros Paroquiais Rebordelo, Vinhais](https://www.rebordelo.net/genealogia/rebordelo/index.html). Read the Misto baptism row and the 1870 Casamentos row on 2026-12-19. The inventory links the two holdings separately. The available scan index and the Digitarq viewer opened, but neither inspection establishes the wording of an entry.
+
+- **S47:** Manuel Abranches de Soveral, [Um caso setecentista de fraude e falsificação genealógica](https://www.soveral.info/mas/casosetecentista.pdf#page=61). Printed p. 60, note 236, read 2026-12-19. Soveral gives Câmara Eclesiástica de Lisboa, m. 95, p. 18, for Bernardo Álvares Velho’s *inquirição de genere*. The archival file was outside the check.
+
+- **S48:** Manuel Abranches de Soveral, [Um caso setecentista de fraude e falsificação genealógica](https://www.soveral.info/mas/casosetecentista.pdf#page=58). Printed p. 57, note 210, read 2026-12-19. Soveral reproduces the 24 March 1625 Rio de Moinhos baptism copy from the inquiry, citing folio 52. He describes another version in papers attributed to Félix José Machado with folio 55 and a different description of the residence. Review covered the published note. The parish book and the two underlying versions were outside the check.
+
+- **S49:** Genealogia FB, [Arquivos Municipais](https://genealogiafb.blogspot.com/2014/07/arquivos-municipais.html), July 2014. Read the Guimarães subsection on 2026-12-19. The post reports searching city-parish baptisms by named parents or grandparents, dates and parish. That report describes the 2014 catalogue; the current relative-name and combined filters were outside the check.
+
+- **S50:** Arquivo Municipal Alfredo Pimenta, [Paróquia de Creixomil (São Miguel)](https://archeevo.amap.pt/descriptions/5913), fonds PT/AMAP/PRQ/PGMR13. Read the public rendered catalogue description on 2026-12-19. Identificação gives the fonds reference, custody and inclusive dates. Coverage of a particular baptism book and image was outside the check.
+
+- **S51:** tombo.pt, [Santa Marinha (Vila Nova de Gaia)](https://hades.tombo.pt/f/vng16). Read 2026-12-19. The Óbitos row for PT/ADPRT/PRQ/PVNG16/003/0072 gives 1 January to 29 March 1911. The underlying pages were outside the check.
+
+- **S52:** tombo.pt, [Vila Nova de Gaia](https://hades.tombo.pt/m/vng), Administração do Concelho. Read 2026-12-19. The municipal death row PT/ADPRT/AC/ACVNG/003/0002 ends on 28 March 1911. The underlying pages were outside the check.
+
+- **S53:** Paula Peixoto, Genealogia FB, [Índice de Registos Paroquiais, Distrito de Aveiro](https://genealogiafb.blogspot.com/2016/10/indice-de-registos-paroquiais-distrito.html?m=0). Read 2026-12-19. The dated updates give two marriage indexes for Mogofores, overlapping Sangalhos baptism parts, the Arões book index and separate entry index, and Ovar marriage blocks. The linked table rows were compared with the relevant updates.
+
+- **S54:** Arquivo Distrital de Aveiro, [Inventário Fundo Paroquial de Ovar](https://adavr.dglab.gov.pt/wp-content/uploads/sites/5/2016/09/ADAVR_POVR05.pdf#page=8), p. 8. Read 2026-12-19. Série 2, rows PT/ADAVR/POVR05/2/11 and PT/ADAVR/POVR05/2/75, gives each register’s dates and reproduction links. The register pages were outside the check.
+
+- **S55:** Genealogia FB, [Bragança parish indexes, published table](https://docs.google.com/spreadsheets/d/e/2PACX-1vS8Ob-1AA4ezwU_C0lWDS3gFbbxrvkMAFuZyEHCrxcOb7qbC1MJ2ZXo4LAt4SMdk8cHPWdCfsmhVQt6/pubhtml?gid=0&single=true&widget=false&headers=false&chrome=false&range=A:E). Read 2026-12-19. Vinhais rows show the Moimenta variant, Rebordelo note and consolidated Vinhais marriage file alongside the date-block files. The linked original records were outside the check.
+
+- **S56:** Isabel Roma de Oliveira, Memorial das Gavetas, [Índice dos livros de batismos de Vinhais, Moimenta ((1719) 1744–1774)](https://memorialdasgavetas.wordpress.com/2024/07/12/indice-dos-livros-de-batismos-de-vinhais-moimenta-1719-1744-1774/). Read 2026-12-19. The post describes the additional early baptisms and links a date-sorted index for the mixed material.
+
+- **S57:** Maria do Céu Barros, Genealogia FB, [Índices de Registos Paroquiais, Distrito de Castelo Branco](https://genealogiafb.blogspot.com/2016/02/indices-de-registos-paroquiais-distrito.html?m=0). Read 2026-12-19. Note (a) describes parish separation and index locator conventions; the 15 April 2019 update reports the missing deaths in the Palhais mixed index.
+
+- **S58:** tombo.pt, [Palhais (Sertã)](https://tombo.pt/f/srt10). Read 2026-12-19. The directory lists a mixed book from 1676 through 1763 and a separate death book beginning in 1763, with links to the holding archive.
+
+- **S59:** Maria do Céu Barros, Genealogia FB, [Índices de Registos Paroquiais, Distrito de Faro](https://genealogiafb.blogspot.com/2015/02/indices-de-registos-paroquiais-distrito.html?m=1). Read 2026-12-19. The legend identifies index-image PDFs and rows indexing other naturalidades. The introduction states that the Giões death index is incomplete.
+
+- **S60:** Arquivo Distrital de Faro, [Freguesia de Giões](https://adfar.dglab.gov.pt/genealogia-imagens-online/concelho-de-alcoutim/freguesia-de-gioes/), Óbitos. Read 2026-12-19. The official Óbitos inventory identifies the 1803–1824 book as PT/TT/PRQ/PACT02/003/O 2 and the 1905 book as PT/ADFAR/PRQ/ACT02/003/00 49. Individual book images were outside the check.
+
+- **S61:** Manuel Abranches de Soveral, [Cristóvão Mendes de Carvalho: história de um alto magistrado quinhentista e de sua família](https://ceh.fcsh.unl.pt/pdf/rev/2017/FH5.pdf#page=11), Fragmenta Historica 5 (2017). Read 2026-12-19. Modalities and cited examples checked at pp. 15, 55, 57, 62–63, 68, 72, 76, 79–81, 83–84 and 86–89, including notes 375, 389, 461–462, 522–525, 587, 615, 647, 677, 693–694, 703–708, 732, 739, 752 and 756–758. The paper’s published citations and transcriptions were inspected. The underlying manuscripts and register images were outside the check.
+
+- **S62:** Maria do Céu Barros, Genealogia FB, [Assentos curiosos 2: A história da defunta](https://genealogiafb.blogspot.com/2015/03/assentos-curiosos-2-historia-da-defunta.html). Read 2026-12-19. The São Torcato transcription gives place and relationship assertions through different speakers. The original book was outside the check.
+
+- **S63:** Maria do Céu Barros, Genealogia FB, [Assentos curiosos 3: O baptismo](https://genealogiafb.blogspot.com/2015/03/assentos-curiosos-3-o-baptismo-de.html). Read 2026-12-19. The 20 March 1716 São Torcato memorandum recounts an earlier baptism in São Cosme Damião da Lobeira, including requests, named actions and witnesses. The earlier baptism entry was outside the check.
+
+- **S64:** Genealogia FB, [Assentos curiosos 4](https://genealogiafb.blogspot.com/2015/03/assentos-curiosos-4.html). Read 2026-12-19. Published transcripts selected for Painzela 1640, Monte de Fralães 1569, Cedofeita 1833, Infantas 1642 and 1657, São João de Lobrigos 1752, Costa 1760 and Arco de Baúlhe 1599. The original register images were outside the check.
+
+- **S65:** Arquivo Municipal Alfredo Pimenta, [Índice de Arquivos](https://www.amap.pt/p/indice-arquivos), Paroquial. Read 2026-12-19. The municipal directory links separately to each named parish fonds. The linked Creixomil description was checked in S50. This directory was used to select the parish before the book.
+
+- **S66:** tombo.pt / João Ventura, [Braga civil and parish holdings](https://hades.tombo.pt/m/brg), Registos de reconhecimentos e legitimações. Read the register and index rows on 2026-12-20. The directory groups acknowledgement of paternity and legitimation records. Original pages were outside this check.
+
 ## Credits
 
 - Kinprove original procedural synthesis; record behaviours and examples paraphrased from a Legacy Tree Genealogists blog post and recorded BYU Family History Library, FamilySearch and Ancestry talks cited as S1 to S4, with facts checked against tombo.pt pages, FamilySearch Research Wiki pages, a FamilySearch class handout, the Civil Online service, a Leiria municipal document, the Portalegre district archive's pages and a FamilySearch collection page cited as S5 to S23 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original district-index search procedure based on the MyHeritage Blog announcements and MyHeritage collection catalogues, with original-record leads checked against the FamilySearch collection pages cited as S24 to S33 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedure for searching forward from a First Republic gap, based on Sandler's advice and checked against the parliamentary history and Loreto register inventory cited as S34 to S36 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original marriage-index search procedure based on the MyHeritage announcement and collection catalogues cited as S37 to S39, with parish-book leads from the FamilySearch catalogues S31 and S32 — FSL-1.1-MIT (kinprove-original)
+- Genealogia FB and the Rebordelo parish inventory, cited as S44–S46 — Index and book-finding procedures paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)
+- Manuel Abranches de Soveral (S47–S48) — Published archival locator and comparison of parish copies paraphrased with attribution. Rights remain with their holders (adapted)
+- Genealogia FB (S49) — Reported municipal baptism-search method paraphrased with source attribution. Rights remain with their holders (adapted)
+- Kinprove workflow using the Arquivo Municipal Alfredo Pimenta catalogue description (S50) — FSL-1.1-MIT (kinprove-original)
+- Manuel Abranches de Soveral (S61), Genealogia FB contributors (S53, S55, S57, S59, S62 to S64) and Isabel Roma de Oliveira (S56) — Published procedures and examples paraphrased with source attribution. Rights remain with their holders (adapted)
+- Kinprove procedural synthesis using holding directories and official inventories S51, S52, S54, S58, S60, S65 and S66 — FSL-1.1-MIT (kinprove-original)

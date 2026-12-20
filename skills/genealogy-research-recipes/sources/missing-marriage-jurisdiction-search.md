@@ -220,8 +220,21 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 
 - **S121:** Lindsay B. Nauen, South Dakota State Historical Society, [Dakota Resources: School Census Records at the South Dakota Archives Resource Center](https://www.sdhspress.com/journal/south-dakota-history-10-1/dakota-resources-school-census-records-at-the-south-dakota-archives-resource-center/vol-10-no-1-dakota-resources.pdf#page=4), *South Dakota History* 10, no. 1 (1979), p. 62. Reproduced Aberdeen school census summary read 2026-08-08. Its year heading, census reference date and filing date differ. The Mobridge entry’s date remains unresolved.
 
+- **S122:** James Tanner, The Family History Guide Blog, [Comments on the Limitations of Online Genealogical Research](https://www.thefhguide.com/blog/comments-on-the-limitations-of-online-genealogical-research/), published 2022-12-19. Public republication read 2026-12-19. Tanner reports that a result for an Apache County marriage around 1920 opened to an affidavit for a marriage licence. The underlying record was outside this review.
+
+- **S123:** Arizona State Library, Archives and Public Records, [Arizona Genealogy Resources, Vital Records: Marriage & Divorce](https://azsos.libguides.com/azgenealogy/marriagedivorce). Marriage Records section and county coverage table read 2026-12-19. Identifies affidavits as a source of ages and residences and directs certificate requests to the Superior Court clerk in the filing county. The coverage table gives record group 100, subgroup 08, Civil series 02, and approximate endpoints of 1879 and 1964 for Apache County. The guide warns of potential gaps and supplies no volume-level inventory. The reproduced 1927 Navajo County affidavit shows age, residence and oath fields. The reproduced 1890 Cochise County certificate shows the officiant’s statement of ceremony date and place and a separate filing date.
+
+- **S124:** Arizona Legislature, [A.R.S. § 25-121, Marriage license, application and affidavit](https://www.azleg.gov/ars/25/00121.htm). Subsections A and B in the Arizona Legislature’s online compilation read 2026-12-19. Covers obtaining a licence from the Superior Court clerk in any county and an application with a sworn affidavit giving age and residence. This entry documents the online compilation.
+
+- **S125:** Arizona Legislature, [A.R.S. § 25-123, Recording licenses, endorsement of solemnization, recording return and lost licenses](https://www.azleg.gov/ars/25/00123.htm). Subsections A and B in the Arizona Legislature’s online compilation read 2026-12-19. Distinguishes the clerk’s record of licences issued from the solemnization endorsement, return to the clerk and recording of the returned licence. This entry documents the online compilation.
+
+- **S126:** Geoffrey May, [Marriage Laws and Decisions in the United States](https://www.russellsage.org/sites/default/files/Marriage-Laws-Decisions.pdf#page=46), Russell Sage Foundation, 1929, pp. 43–46. Arizona licensing and return passages read 2026-12-19. The digest points to Civil Code paragraphs 3833–3834 and 1922 Session Laws chapter 34 for licensing and to paragraph 3836 for the return, on p. 46. Use the original provisions and their amendments to determine the law in force on a particular date.
+
 ## Credits
 
+- James Tanner, S122 — Published case paraphrased with attribution (adapted)
+- Arizona State Library, Archives and Public Records and Arizona Legislature, S123–S125 — Official holdings guidance and statutory text paraphrased with attribution (adapted)
+- Geoffrey May, S126 — Historical digest cited for the statutory locators (adapted)
 - Judy G. Russell, Ann Jenks, the State Historical Society of North Dakota, North Dakota Health and Human Services and Lindsay B. Nauen (S116–S119, S121) — Third-party sources paraphrased with attribution, with rights retained by the respective holders (adapted)
 - U.S. Bureau of the Census (S120) — Public-domain enumeration instructions paraphrased with attribution (adapted)
 - Roberta Estes, the LaGrange County Economic Development Corporation and the Indiana State Library (S112–S114) — Third-party sources paraphrased with attribution, with rights retained by the respective holders (adapted)

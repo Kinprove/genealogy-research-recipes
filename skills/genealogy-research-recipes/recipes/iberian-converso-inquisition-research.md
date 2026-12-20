@@ -10,7 +10,7 @@ guardrails: [{"id":"IBERIAN-CONVERSO-INQUISITION-RESEARCH-01","text":"A baptism 
 handoff: ["portuguese-parish-civil-register-recovery","spanish-civil-parish-record-routing","jewish-genealogy-conditional-hypotheses"]
 checked: null
 checked_basis: null
-capabilities: {"browse":["historical parish registers and Inquisition finding aids"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
+capabilities: {"browse":["historical parish registers and Inquisition finding aids","published Inquisition records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
 router: {"section": "Western Europe", "group": "Spain, Portugal and Andorra", "order": 1542}
 ---
 
@@ -30,7 +30,11 @@ For a Portuguese case, use the *Tribunal do Santo Ofício* guide at Torre do Tom
 
 For a Barcelona lead dated 1693–1703, check the alphabetical register of the accused in Pitts Theology Library’s MSS 009. Limit a miss to that volume. [S5 @2026-12-12]
 
+For a Ciudad Real or Campo de Calatrava lead without an Inquisition reference, start with the name index in volume IV of Haim Beinart’s *Records of the Trials of the Spanish Inquisition in Ciudad Real*. From the inspected pages of volume IV, the preface gives the index’s scope as volumes I–IV and the table of contents locates the name index at printed page 553 [S6] [S7]. Follow any name reference to the cited volume and document. Check the person’s identity, role and what action the document records before attributing a tribunal action. If the index or underlying document is unavailable, keep the individual lead open.
+
 Read “Judaizing” as the tribunal’s characterization of alleged Jewish observance by someone it regarded as Christian. Record who made the allegation, what they claimed to see and what the court decided in separate fields. In the Ciudad Real cases, the summaries supplied to the defense suppressed witness identities that could be present in the full file. Compare the summary with the underlying deposition and distinguish claimed observation, hearsay and any later restatement of the same testimony. [S1] [S2]
+
+**Keep a published correction separate from the case file.** In his *Ascendências Visienses* errata, Manuel Abranches de Soveral describes Catarina Viegas as *cristã-velha*, born in Viseu and residing in Salvador da Baía. His proposed identification involving Manuel de Vargas and Inez Viegas begins with *talvez* (“perhaps”) [S8]. Preserve that qualifier and keep the status label, birthplace and residence in separate fields. Soveral reports detention on 24 October 1591 for allegedly disclosing a denunciation, and acquittal the following day [S8]. Record the allegation, detention and judgment separately and preserve the relative timing as written. Check the identification, detention and judgment in the Lisbon Inquisition process 1277 before treating those details as verified from the case file.
 
 ## Test the descent
 

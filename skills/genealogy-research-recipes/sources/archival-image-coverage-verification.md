@@ -166,6 +166,38 @@ The page × target ledger, field-specific adjudication, catalogue-conflict handl
 - **S134:** State Archive of Altai Krai, [Barnaul district court inventory, fond 75, inventory 1](https://altarchives.ru/inventory/465300379). Inventory entries 3 and 4 read 2026-12-12 (UTC). The inventory lists the court's register of decisions under file 3 and documents on investigations under file 4. The listing supports the distinction between an archival file and the cases recorded within it. The underlying records were uninspected.
 - **S135:** Nicole Elder Dyer, Family Locket, [Back to the Basics with Marriage Records Part 4: Civil Marriage Records](https://familylocket.com/back-to-the-basics-with-marriage-records-part-4-civil-marriage-records/) (2023-07-08). The bound marriage book citation section of the community post was read 2026-12-12 (UTC). Dyer describes using handwritten section-opening notes and a loose groom-surname index heading to identify volumes in a digitized Utah County marriage film. The linked FamilySearch frames could not be opened for direct inspection.
 - **S136:** Utah Division of Archives and Records Service, [Inventory of Marriage record books from Utah County (Utah). County Clerk, Series 23290](https://axaemarchives.utah.gov/cgi-bin/eadseriesgethtml.cgi?WEBINPUT_BIBLGRPC_RID=23290). Finding aids and reel listing read 2026-12-12 (UTC). The inventory lists several marriage books and indexes on reel 1 and describes the indexes' references to book pages. The inventory supports checking the index and volume separately. The review covered the inventory entries.
+- **S137:** Bjarne Nørgaard-Pedersen, [Viborg Landstings dombøger, række B](https://www.brejl.dk/Bjarne/viblandB.html), published edition on Erik Brejl's site. Read the 1635 notes between (59) and (60) and after (209), and the continuation at (60), on 2026-12-19. Both notes describe the displacement. The binding and original image sequence were outside this check.
+- **S138:** [Nyborg Byfoged, Skifteprotokol 1630–1814](https://www.brejl.dk/nyborg.html), probate abstracts on Erik Brejl's site. Read nos. 623–625 and 792–794 on 2026-12-19. Nos. 624 and 793 carry the editorial marker. The reviewed neighbours point to fols. 163 and 170, and 466B and 471, respectively. The corresponding register stretches were outside this check.
+- **S139:** Erik Brejl, [Tørrild herred](https://www.brejl.dk/torrild.html), published probate abstracts. Read nos. 321–323 on 2026-12-19. No. 322 carries the editorial marker, and the neighbouring abstracts supply page references. The original pages were outside this check.
+- **S140:** [Odense skifteuddrag](https://www.brejl.dk/odense.html), probate abstracts on Erik Brejl's site. Read nos. 3501–3506 and the shared-opening note immediately after no. 3506 on 2026-12-19. The notes give fol. 520 and 23 December 1717 for the opening, alongside dates in 1766–1767 in the individual abstracts. Neither the opening nor the individual entries were checked against the register.
+
+- **S141:** [Erik Brejl, Ning herreds skifteuddrag](https://www.brejl.dk/ning.html). Read 2026-12-19. Nos. 552–553 give the two readings of folio 405, the Hørret and Malling cases and the corroborating fols. 407 and 442B. The leaves were outside this check.
+
+- **S142:** [Erik Brejl, Mariager skifteuddrag](https://www.brejl.dk/mariager.html). Read 2026-12-19. No. 425, 18 February 1819, gives 456bB and reports two sheets marked 456. The sheets were outside this check.
+
+- **S143:** [Erik Brejl, Vejle amt gejstlige skifter](https://www.brejl.dk/vejlegejst.html). Read 2026-12-19. Hatting Herred, C 35B-2, note after no. 29. The note distinguishes the two pencilled Bjerre leaves and the Hatting continuation from 304B to 307. The binding and images were outside this check.
+
+- **S144:** [Erik Brejl, København, 2. klasse, skifteprotokol](https://www.brejl.dk/kbh2klasse.html). Read 2026-12-19. 1777 case no. 332 reports pp. 98–99 missing online and lists R711, B730 and D327. The 1812 note between abstracts 2957 and 2958 identifies the D25–D38 block, its list at D37 and the editor’s tentative assessment of estate attribution. Current image coverage and the original papers were outside this check.
+
+- **S145:** [Erik Brejl, København konceptskifter side 2](https://www.brejl.dk/kbhkoncept2.html). Read 2026-12-19. Abstract 1759 reports a partial repetition at opslag 355–359. Abstracts 1976 and 2009 give the host insertion at opslag 471–472 and the cited main location at opslag 521. The frames and original papers were outside this check.
+
+- **S146:** [Erik Brejl, København konceptskifter 3](https://www.brejl.dk/kbhkoncept3.html). Read 2026-12-19. The notes under nos. 2891 and 2892 assign the leaf at opslag 10–11 under the latter case to the former. Original leaves and image coverage were outside this check.
+
+- **S147:** [Erik Brejl, København originale skiftebreve](https://www.brejl.dk/kbhbreve.html). Read 2026-12-19. Under 1767, nos. 1896 and 1897 give paired anchors 60/148 and 70/158. The note immediately before no. 1899 reports that the repetition of opslag 60–147 ends at opslag 39 of the next film and is mostly illegible. The films were outside this check.
+
+- **S148:** [Bjarne Nørgaard-Pedersen, Framlev herreds tingbøger 1661–1679](https://www.brejl.dk/Bjarne/framlev.html). Read 2026-12-19. The notes under 26 August 1668 and 26 May 1675 distinguish further business from a shortage of court men. The originals were outside this check.
+
+- **S149:** [Bjarne Nørgaard-Pedersen, Jerslev herreds tingbøger, part 2](https://www.brejl.dk/Bjarne/jerslev2.html). Read 2026-12-19. The 26 February 1663 entry after (13) records no one appearing to transact business. The original was outside this check.
+
+- **S150:** [Bjarne Nørgaard-Pedersen, Voer herreds tingbøger 1656–1688](https://brejl.dk/Bjarne/voer.html). Read 2026-12-19. The edition prints bare headings for 4 and 11 November 1670 around (87). The original dated run was outside this check.
+
+- **S151:** [Bjarne Nørgaard-Pedersen, Rye birks tingbøger 1661–1689](https://www.brejl.dk/Bjarne/rye.html). Read 2026-12-19. The 1665 opening at (1) is marked as a continuation from a leaf that is not preserved. The edition alone leaves the original sequence and extent to verify.
+
+- **S152:** [Erik Brejl, København, 4. klasse, skifteprotokol](https://www.brejl.dk/kbh4klasse.html). Read 2026-12-19. Abstract 1096, case no. 65, in the 1808–1809 run gives D412 and reports sealing pp. 132–133 missing online. Current image coverage was outside this check.
+
+- **S153:** [Erik Brejl, København amt gejstlige skifter](https://www.brejl.dk/kbhgejst.html). Read 2026-12-19. Third-class Gotfred Sedofsky, no. 379, 5 November 1794, gives R11, B49 and D202 and reports registration p. 11 missing online. Current image coverage was outside this check.
+
+- **S154:** [Rigsarkivet, Københavnske skifter – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/skifter-og-testamenter/koebenhavnske-skifter-kom-godt-i-gang/). Read 2026-12-20. The guide separates 1771–1797 and 1798–1850. For ordinary estates it names the 1771–1797 sealing-protocol register and the later year-specific general register. It also distinguishes sealing, registration, handling and documents. No affected case image was inspected.
 
 ## Credits
 
@@ -225,3 +257,6 @@ The page × target ledger, field-specific adjudication, catalogue-conflict handl
 - State Archive of Altai Krai (S134) — Official inventory descriptions paraphrased with attribution (adapted)
 - Nicole Elder Dyer, Family Locket (S135) — Copyright retained by the rights holder, with the volume identification method paraphrased and attributed (adapted)
 - Utah Division of Archives and Records Service (S136) — Official inventory descriptions paraphrased with attribution (adapted)
+- Nørgaard-Pedersen's Viborg edition and the Nyborg, Tørrild and Odense probate abstracts on Erik Brejl's site (S137–S140) — Editorial notes, dates and locators paraphrased with source attribution (adapted)
+- Erik Brejl and Bjarne Nørgaard-Pedersen, S141–S153 — Editorial notes, dates and locators paraphrased with source attribution (adapted)
+- Rigsarkivet, S154 — Archival guidance paraphrased with attribution (adapted)

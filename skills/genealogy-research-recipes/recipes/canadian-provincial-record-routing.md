@@ -81,6 +81,16 @@ Gather these before searching:
 - **In Ontario's first years, do not read a missing registration as an absence.** Registration began on 1 July 1869 but was not widely followed for some years [S1]. Search church and census substitutes before you call the event unrecorded.
 - **Write the row on every negative.** Record the province, the series, the years it covers and the cut-off date you read. A miss without that row is not a negative search.
 
+**Find an Ontario delayed birth after a miss in the ordinary registrations.** Start with the index for the birth year and surname. If the annual index gives no name, check the original indexes for the relevant years using the Archives of Ontario’s *Pathfinder to Birth Registrations*, steps 1–2. Record the six-digit registration number and the year of registration separately from the birth year. [S84]
+
+For a registration numbered 500000–599999, use the delayed “50” series in Births Binder Inventory 80, appendix A3. For 900000–999999, use the “90” series in appendix A15. Choose the reel by birth year and registration number. Verify the record and filing date on the image before relying on the index. [S84]
+
+**Read an Ontario delayed birth declaration against its filing date.** Keep the reported date of birth and the filing date separate. Record the declarant’s relationship to the person whose birth was registered, their approximate age at the birth when known, and how they knew each fact. In M.C. Moran’s example, an uncle’s declaration supported a 1935 filing for an 1893 Ottawa birth. He reported seeing the child weeks after the birth and learning its date and place from others [S82].
+
+Use the filing date to choose the period instructions. George Emery describes 1931 instructions calling for a parent’s declaration or, if neither parent was alive, a declaration from someone old enough to have knowledge of the birth. Emery found circumstantial evidence that Ontario began requiring stronger documentary support around 1945. Use the actual declaration and endorsements to establish what evidence was submitted for the filing [S83].
+
+If an endorsement names a family Bible or another supporting document, follow that lead separately. Record the supporting proof as unidentified in a copy that gives only the declaration. Ontario’s 1979 instructions, reproduced by Emery, include Bible records among the alternatives when the specified early evidence was unavailable and say that personal documents would be returned. Assess the evidence for the birth date, birthplace and each parent’s identity separately [S83].
+
 **Request an official Québec civil-status document through the Directeur de l’état civil.** Check that the event is entered in the Québec register and confirm eligibility before applying. The applicant must be named in the act or establish an interest in obtaining it. For a deceased subject, a qualifying spouse, child or sibling can establish eligibility by documenting that relationship. Apply the proof rule for the act and applicant. An age threshold alone does not determine the request route [S39 @2026-11-22] [S40 @2026-11-22] [S64 @2026-11-22].
 
 **Use Library and Archives Canada for named historical series.** Open LAC's *Birth, marriage, death and divorce records* guide and choose the series listed for the place and event. For an early Upper or Lower Canada marriage, search the marriage bonds in Collection Search and use a bond as a lead to the ceremony record. A miss in LAC's selected collections leaves the provincial or parish search open [S37 @2026-11-22] [S38 @2026-11-22].
@@ -105,6 +115,12 @@ Search the named collection for the province, event and year. Log its range sepa
 
 **Check Nova Scotia birth hits for baptism evidence.** Use MyHeritage's *Canada, Nova Scotia Births, 1836–1921* as a second index and open the image behind the hit. Copy the birth date, place and any registration number [S23 @2026-11-21]. A birth hit can open on a baptism certificate [S22 @2026-11-21]. If it does, record birth and baptism separately, and transcribe the child's given names, parents, their residence and the officiating priest where stated. For a delayed birth registration at Nova Scotia Archives, open the supporting pages for copies of church-register entries [S24 @2026-11-21].
 
+For a Nova Scotia baptism, look for MyHeritage’s *Canada, Nova Scotia Parish Baptisms*, announced for 1748–1930. Copy any birth date, baptism date and place, and the parents’ names to guide the register search [S85]. Give the parish index a separate row from the civil birth index.
+
+For a Nova Scotia parish marriage, look for MyHeritage’s *Canada, Nova Scotia Parish Marriages*, announced for 1728–1989. Use the spouses, date and place to narrow the register search. Compare any indexed parents with the original entry. Nova Scotia Archives notes that many marriage entries omit parents, so keep incomplete parent fields open [S85] [S88].
+
+In Nova Scotia Archives’ *Church Records* catalogue, locate the community, denomination and congregation. Check the span for the specific event and read the Notes for gaps, places served by the congregation, referrals to other registers and any viewing restrictions. For example, the guide sends an Anglican search in Ecum Secum before its 1910 start to the earlier Port Dufferin or Liscomb registers. Copy the applicable microfilm number to view the register on site [S86 @2026-12-19] [S87 @2026-12-19].
+
 **Include stillbirths in a Québec birth search.** Search MyHeritage's *Canada, Quebec Births, 1820–1917* for the birth date and place and the parents' names. Use the parent fields if the child's name is unavailable. Check a stillbirth entry for a death date too [S29 @2026-11-21] [S30 @2026-11-21].
 
 **Use Québec death entries from 1825–1917 for birth and kinship leads.** Search MyHeritage's *Canada, Quebec Deaths, 1825–1917* for the death date and place. Check the entry for the deceased person's birth date and the names of parents and spouse [S29 @2026-11-21] [S31 @2026-11-21].
@@ -114,6 +130,10 @@ Search the named collection for the province, event and year. Log its range sepa
 **Search Québec marriage returns for 1926–1997.** Use MyHeritage's *Quebec Marriage Returns, 1926–1997* for the spouses' birth dates and the marriage date and place [S65 @2026-12-11] [S66 @2026-12-11]. For marriages before 1975, search by the spouses and event details without requiring an indexed parent. From 1975, check for the parents' names and birthplaces [S66 @2026-12-11].
 
 **Choose the Québec index for the event and date.** Search MyHeritage's *Canada, People of Quebec* for birth, baptism, death or burial and the parents' names [S25 @2026-11-21] [S26 @2026-11-21]. For a Québec death from 1926 through 1997, choose the distinct *Canada, Quebec Civil Deaths, 1926–1997* index [S27 @2026-11-21] [S28 @2026-11-21]. Read the deceased person's birth date, residence, parents and spouse where recorded [S27 @2026-11-21].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Québec marriage-contract query sends the parties’ names and any dates or residences entered to BAnQ. If anyone named may be living, answer the privacy gate in `SKILL.md` before submitting the query.
+
+**Search the Québec marriage contracts separately.** Use BAnQ’s *Contrats de mariage* finder for the judicial districts of Québec, Beauce, Charlevoix, Montmagny and Thetford Mines. Its title spans 1636–1953. For contracts before 1902, the scope note specifies holdings preserved at BAnQ Québec. Copy the contract date, notary, source and act number to locate the instrument. A signed contract could be cancelled, so verify the marriage in the ceremony register [S89 @2026-12-19].
 
 **Search Montréal's non-Catholic marriages separately.** In MyHeritage's *Canada, Montréal, Non-Catholic Marriages*, search by the spouses and any known marriage year or place [S75 @2026-12-11] [S76 @2026-12-11]. For a marriage in the Montréal judicial district from 1766 through 1899, search BAnQ's *Mariages non catholiques de la région de Montréal*. Use the parish, denomination, CE reference and folio (including the side where given) to locate the register entry [S77 @2026-12-11]. Keep a Catholic-index miss scoped to the Catholic series.
 
@@ -159,6 +179,8 @@ Search the named collection for the province, event and year. Log its range sepa
 - **Hudson's Bay Company servants and posts: search the Hudson's Bay Company Archives at the Archives of Manitoba.** The HBCA is part of the Archives of Manitoba and holds servants' contracts and pre-1870 records from almost five hundred HBC posts [S9].
 
 For possible HBC or North West Company employment, browse HBCA’s alphabetical biographical sheets, a partial set of employee summaries. Copy the references and employment dates, then check the original records [S15 @2026-11-16]. A missing sheet does not exclude employment [S20 @2026-11-16].
+
+For post journals, trade accounts, voyageur engagements and partnership papers, use [Canadian fur-trade record recovery](canadian-fur-trade-record-recovery.md).
 
 ## 5. Trace a British Home Child through the party and the agency
 

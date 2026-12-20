@@ -141,11 +141,11 @@ The decision order, the period and diocese routing, the survival-before-loss che
 
 - **S90:** Archivos Eclesiásticos de Mérida-Badajoz, [Cuadro de clasificación del Fondo Capitular de la Catedral de Badajoz](https://archivoeclesiastico.meridabadajoz.net/archivo-de-la-s-i-catedral-de-badajoz/cuadro-de-clasificacion/). Official chapter classification read 2026-11-23. Section 1.2.3 gives the episcopal visitation, decree and correspondence categories. The classification has no dates for individual items.
 
-- **S91:** Spanish Genealogy, [How will the new FAMILYSEARCH-SPANISH GOVERNMENT agreement work?](https://www.youtube.com/watch?v=hr9bKAkPX00) (February 2026). Only the supplied transcript excerpt was read 2026-12-11. The video page did not open. Used for the advice to keep looking for national civil entries through the Registro Civil. S92 and S93 establish the scope of the agreement and the registry's authority.
+- **S91:** Spanish Genealogy, [How will the new FAMILYSEARCH-SPANISH GOVERNMENT agreement work?](https://www.youtube.com/watch?v=hr9bKAkPX00) (February 2026). Only the supplied transcript excerpt was read 2026-12-11. The supplied transcript excerpt on burned parish books was read 2026-12-19. The video page did not open on either date. Used for the advice to keep looking for national civil entries through the Registro Civil and to use their names, places and relationships when parish books burned. S92 and S93 establish the scope of the agreement and the registry's authority.
 
 - **S92:** Boletín Oficial del Estado, [BOE-A-2026-3279, agreement with FamilySearch](https://www.boe.es/diario_boe/txt.php?id=BOE-A-2026-3279) (2026-02-12). Published agreement read 2026-12-11. Recital VII and clause one specify state-owned genealogical holdings in state-owned archives, including those managed by autonomous communities, such as the Archivos Históricos Provinciales.
 
-- **S93:** Boletín Oficial del Estado, [Ley 20/2011, de 21 de julio, del Registro Civil](https://www.boe.es/eli/es/l/2011/07/21/20/con). Consolidated text read 2026-12-11. Articles 2, 4 and 20 establish the Ministry of Justice's authority and list births, marriages and deaths as registrable events.
+- **S93:** Boletín Oficial del Estado, [Ley 20/2011, de 21 de julio, del Registro Civil](https://www.boe.es/eli/es/l/2011/07/21/20/con). Consolidated text read 2026-12-11. Articles 2, 4 and 20 establish the Ministry of Justice's authority and list births, marriages and deaths as registrable events. Articles 44, 49, 59 and 62 read 2026-12-19 for the identifying details, event places and relationships provided for in civil entries. The fields vary by event type.
 
 - **S94:** Esther Shuman, MyHeritage Blog, [MyHeritage Adds 308 Million Historical Records in June and July 2024](https://blog.myheritage.com/2024/08/myheritage-adds-308-million-historical-records-in-june-and-july-2024/) (2024-08-11). Community announcement read 2026-12-11. Used for the index's coverage of published appointments and its typical name, appointment year and official gazette title fields.
 
@@ -181,7 +181,36 @@ The decision order, the period and diocese routing, the survival-before-loss che
 
 - **S110:** MyHeritage, [Spain, Navarre, Index of Deaths, 1592–1986](https://www.myheritage.com/research/collection-10880/spain-navarre-index-of-deaths-1592-1986). Public collection description and search form read 2026-12-11. The page opened in Dutch. Used for the title span and the description of Navarre as the main coverage area.
 
+- **S111:** Gaceta de Madrid, [Ley provisional del Registro Civil of 17 June 1870](https://www.boe.es/gazeta/dias/1870/06/20/pdfs/GMD-1870-171.pdf) (1870-06-20). Articles 20, 48, 67 and 79 of the original publication read 2026-12-19. Used for the names, places and relationships provided for in historical civil birth, marriage and death entries. Record the details actually present in the entry.
+
+- **S112:** [Manuela Alves, Pesquisas genealógicas em Espanha](https://genealogiafb.blogspot.com/search/label/Espanha). Read 2026-12-19. The article dated 6 August 2014, marked updated 13 August 2017, points to the Hispagen-credited guide, Santiago parish holdings, locality directories and FamilySearch collection leads. Read the article within the Espanha label page.
+
+- **S113:** [José María Martí Bonet, ed., Guía de los Archivos de la Iglesia en España](https://www.cultura.gob.es/dam/jcr%3Af28cc317-7893-40a3-9561-d821b6caf030/archivosiglesia.pdf#page=17). Read 2026-12-19. The 2001 introduction, sections IV–V and its provisional earliest-record tables, describes the diocesan and parish holdings data and their limits. Its Albacete heading lists a Madrigueras baptism in 1490. The dates and custody descriptions are evidence of the guide’s historical survey.
+
+- **S114:** [Conferencia Episcopal Española, Parroquias](https://www.conferenciaepiscopal.es/parroquias/). Read 2026-12-19. The directories displayed for the listed dioceses give population, parish dedication, municipality and province. They describe the directory’s current localities, with event-date affiliation and register custody left to separate records.
+
+- **S115:** [Diocese of Ourense, Parroquias de la diócesis de Ourense](https://www.obispadodeourense.com/doc/diocesis/parroquias.pdf#page=1). Read 2026-12-19. The alphabetic list on p. 1 gives several entries for Abeleda with different dedications and arciprestazgos, including San Vicente in Allariz and Santa María in Os Milagres.
+
+- **S116:** [Archivo Histórico Diocesano de Santiago de Compostela, Fondos](https://www.ahds.es/fondo). Read 2026-12-19. The Fondos parroquiales section links the Índice de fondos parroquiales and describes municipality, arciprestazgo, document units, dates and consultation status. The embedded catalogue did not display item rows during this check.
+
+- **S117:** [FamilySearch, Spain, Catholic Church Records, 1307–2005, Province browse list](https://www.familysearch.org/es/search/image/index?owc=https%3A%2F%2Fwww.familysearch.org%2Fservice%2Fcds%2Frecapi%2Fcollections%2F1784529%2Fwaypoints). Read 2026-12-19. The top-level browse page lists Barcelona, Ciudad Real, Gerona, Murcia and Salamanca. The check establishes collection waypoints, leaving parish and volume coverage for the specific search.
+
+- **S118:** [FamilySearch, Diocese of Santander, Catholic Church Records, 1538–1985, Province browse list](https://www.familysearch.org/en/search/image/index?owc=https%3A%2F%2Fwww.familysearch.org%2Fservice%2Fcds%2Frecapi%2Fcollections%2F2078544%2Fwaypoints). Read 2026-12-19. The province waypoints include Burgos, Cantabria and Cuenca under the diocesan collection title. A waypoint is an organizational label. Target book coverage and access remain to be verified.
+
+- **S119:** [FamilySearch, Diocese of Segovia, Parish Registers, 1533–1987](https://www.familysearch.org/es/search/collection/1433451). Read 2026-12-19. The collection description identifies the title range and browse route. No claim is made about a particular parish volume.
+
+- **S120:** [FamilySearch, Diocese of Albacete, Catholic Church Records, 1504–1979](https://www.familysearch.org/en/search/collection/1431011). Read 2026-12-19. The collection title and browse entry supply a lead. The 2001 Spanish guide separately lists a 1490 Madrigueras baptism within its Albacete section.
+
+- **S121:** [FamilySearch, Diocese of Ávila, Catholic Church Records, 1502–1975](https://www.familysearch.org/en/search/collection/1449880). Read 2026-12-19. The collection description identifies the title range and browse route. No claim is made about a particular parish volume.
+
+- **S122:** [Cristián Cofré León, Los Armijo, de la guerra a la tierra (I)](https://www.cristiancofre.cl/post/los-armijo). Read 2026-12-19. The paragraph on the 19 July 1580 company payment names Captain Lázaro de Briones Quintanilla and describes an arquebusier by age, reported alternate name and physical description. The author gives the alternate name in narrative, without citing an item-level reference or quoting the original wording that connects the names.
+
+- **S123:** [Portal de Archivos de Andalucía, Ayuntamiento de Carmona](https://www.juntadeandalucia.es/cultura/archivos/DetalleFonCol?id=12994). Read 2026-12-19. The record identifies the municipal fonds and archive. Its fonds-level scope cannot establish custody or survival of the named 1580 company account.
+
 ## Credits
 
 - Kinprove original procedural synthesis; civil-registration dates, diocesan boundaries, custody, series scope and access rules checked against BOE and Gaceta legal texts, the Acta Apostolicae Sedis, PARES and Archivo Histórico Nacional pages, diocesan, provincial, foral and notarial-college pages, Defence and Culture ministry pages and the Army's personnel-custody guide, INE statistics, open-data and university library records, reference pages, an Andorran law and archive pages and a journal article cited as S1 to S45 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedural additions; community passages and separately checked guides listed above are paraphrased with attribution, without reproducing their expression — FSL-1.1-MIT (kinprove-original)
+- Manuela Alves, the Spanish church archives guide, the Conferencia Episcopal Española and the diocesan archives of Ourense and Santiago de Compostela (S112–S116) — Guide and locator information paraphrased with source attribution, rights where applicable retained by their holders (adapted)
+- Kinprove collection routing from FamilySearch’s browse lists and catalogue descriptions (S117–S121) — FSL-1.1-MIT (kinprove-original)
+- Cristián Cofré León and Portal de Archivos de Andalucía (S122–S123) — Historical account and fonds description paraphrased with source attribution, rights where applicable retained by their holders (adapted)
