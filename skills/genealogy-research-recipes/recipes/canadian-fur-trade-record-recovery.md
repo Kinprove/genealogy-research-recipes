@@ -4,8 +4,8 @@ title: "Recover Canadian fur-trade records"
 summary: "Follow a fur-trade post, employment, trading, partnership, ship or licence lead into the records that can establish the activity."
 kind: "records"
 scope: {"platforms": [], "tasks": ["Hudson’s Bay Company Archives", "North West Company partnership records", "voyageur engagements", "fur-trade licences"]}
-privacy: "living-person"
-gates: ["privacy-transfer"]
+privacy: "none"
+gates: []
 guardrails: [{"id": "CANADIAN-FUR-TRADE-RECORD-RECOVERY-01", "text": "Enter the dated application, obligation or authorization in the timeline and leave actual travel or trade open until a separate record supports it."}]
 handoff: ["canadian-provincial-record-routing", "french-canadian-register-recovery", "manuscript-collection-recovery"]
 checked: "2026-12-20"
