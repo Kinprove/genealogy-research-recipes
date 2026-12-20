@@ -115,6 +115,12 @@ Search the named collection for the province, event and year. Log its range sepa
 
 **Check Nova Scotia birth hits for baptism evidence.** Use MyHeritage's *Canada, Nova Scotia Births, 1836–1921* as a second index and open the image behind the hit. Copy the birth date, place and any registration number [S23 @2026-11-21]. A birth hit can open on a baptism certificate [S22 @2026-11-21]. If it does, record birth and baptism separately, and transcribe the child's given names, parents, their residence and the officiating priest where stated. For a delayed birth registration at Nova Scotia Archives, open the supporting pages for copies of church-register entries [S24 @2026-11-21].
 
+For a Nova Scotia baptism, look for MyHeritage’s *Canada, Nova Scotia Parish Baptisms*, announced for 1748–1930. Copy any birth date, baptism date and place, and the parents’ names to guide the register search [S85]. Give the parish index a separate row from the civil birth index.
+
+For a Nova Scotia parish marriage, look for MyHeritage’s *Canada, Nova Scotia Parish Marriages*, announced for 1728–1989. Use the spouses, date and place to narrow the register search. Compare any indexed parents with the original entry. Nova Scotia Archives notes that many marriage entries omit parents, so keep incomplete parent fields open [S85] [S88].
+
+In Nova Scotia Archives’ *Church Records* catalogue, locate the community, denomination and congregation. Check the span for the specific event and read the Notes for gaps, places served by the congregation, referrals to other registers and any viewing restrictions. For example, the guide sends an Anglican search in Ecum Secum before its 1910 start to the earlier Port Dufferin or Liscomb registers. Copy the applicable microfilm number to view the register on site [S86 @2026-12-19] [S87 @2026-12-19].
+
 **Include stillbirths in a Québec birth search.** Search MyHeritage's *Canada, Quebec Births, 1820–1917* for the birth date and place and the parents' names. Use the parent fields if the child's name is unavailable. Check a stillbirth entry for a death date too [S29 @2026-11-21] [S30 @2026-11-21].
 
 **Use Québec death entries from 1825–1917 for birth and kinship leads.** Search MyHeritage's *Canada, Quebec Deaths, 1825–1917* for the death date and place. Check the entry for the deceased person's birth date and the names of parents and spouse [S29 @2026-11-21] [S31 @2026-11-21].
@@ -124,6 +130,10 @@ Search the named collection for the province, event and year. Log its range sepa
 **Search Québec marriage returns for 1926–1997.** Use MyHeritage's *Quebec Marriage Returns, 1926–1997* for the spouses' birth dates and the marriage date and place [S65 @2026-12-11] [S66 @2026-12-11]. For marriages before 1975, search by the spouses and event details without requiring an indexed parent. From 1975, check for the parents' names and birthplaces [S66 @2026-12-11].
 
 **Choose the Québec index for the event and date.** Search MyHeritage's *Canada, People of Quebec* for birth, baptism, death or burial and the parents' names [S25 @2026-11-21] [S26 @2026-11-21]. For a Québec death from 1926 through 1997, choose the distinct *Canada, Quebec Civil Deaths, 1926–1997* index [S27 @2026-11-21] [S28 @2026-11-21]. Read the deceased person's birth date, residence, parents and spouse where recorded [S27 @2026-11-21].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Québec marriage-contract query sends the parties’ names and any dates or residences entered to BAnQ. If anyone named may be living, answer the privacy gate in `SKILL.md` before submitting the query.
+
+**Search the Québec marriage contracts separately.** Use BAnQ’s *Contrats de mariage* finder for the judicial districts of Québec, Beauce, Charlevoix, Montmagny and Thetford Mines. Its title spans 1636–1953. For contracts before 1902, the scope note specifies holdings preserved at BAnQ Québec. Copy the contract date, notary, source and act number to locate the instrument. A signed contract could be cancelled, so verify the marriage in the ceremony register [S89 @2026-12-19].
 
 **Search Montréal's non-Catholic marriages separately.** In MyHeritage's *Canada, Montréal, Non-Catholic Marriages*, search by the spouses and any known marriage year or place [S75 @2026-12-11] [S76 @2026-12-11]. For a marriage in the Montréal judicial district from 1766 through 1899, search BAnQ's *Mariages non catholiques de la région de Montréal*. Use the parish, denomination, CE reference and folio (including the side where given) to locate the register entry [S77 @2026-12-11]. Keep a Catholic-index miss scoped to the Catholic series.
 
