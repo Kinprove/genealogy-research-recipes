@@ -1,7 +1,7 @@
 ---
 id: "irish-civil-registration-jurisdiction-recovery"
 title: "Recover an Irish civil-registration certificate and its jurisdiction chain"
-summary: "Carry an Irish civil-registration index entry or townland lead to the matching certificate and its jurisdiction chain."
+summary: "Trace Irish civil-registration certificates and jurisdictions from an index, a townland, or an Irish Constabulary service or pension lead."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "living-person"

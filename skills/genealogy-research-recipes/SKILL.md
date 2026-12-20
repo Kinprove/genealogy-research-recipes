@@ -766,7 +766,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 ### Ireland
 
-- `recipes/irish-civil-registration-jurisdiction-recovery.md` — Carry an Irish civil-registration index entry or townland lead to the matching certificate and its jurisdiction chain.
+- `recipes/irish-civil-registration-jurisdiction-recovery.md` — Trace Irish civil-registration certificates and jurisdictions from an index, a townland, or an Irish Constabulary service or pension lead.
 - `recipes/irish-catholic-parish-image-recovery.md` — Find an Irish Catholic baptism or marriage in the National Library of Ireland's parish-register images.
 - `recipes/irish-1901-1911-census-returns.md` — Search, retrieve and read the Irish 1901, 1911 and 1926 census returns.
 - `recipes/irish-emigrant-origin-locality.md` — Resolve an Irish place named by an emigrant's records or family tradition to a searchable locality.
