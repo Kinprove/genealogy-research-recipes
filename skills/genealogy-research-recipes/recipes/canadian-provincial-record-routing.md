@@ -165,7 +165,7 @@ In Nova Scotia Archives’ *Church Records* catalogue, locate the community, den
 
 ## 3. Route a military personnel file by war and access category
 
-**Privacy gate:** <!-- privacy-gate: request --> An ATIP request for the file of a veteran who survived the war sends the veteran's identity, and the veteran may be living; answer the privacy gate in `SKILL.md` before you send it.
+**Privacy gate:** <!-- privacy-gate: request --> Every restricted-file ATIP request to Library and Archives Canada sends the veteran’s identifying details and can include information about the requester or other people in supporting documents, such as proof of death, consent or identity documents. Complete the privacy gate in `SKILL.md` for the request and all supporting documents before sending any of them.
 
 - **First World War: open the Canadian Expeditionary Force file in LAC Collection Search.** Almost all Canadian Expeditionary Force service files are available online through Collection Search [S6 @2026-12-20]. LAC reports that more than 600,000 digitised files were integrated into that search [S5 @2026-12-20].
 

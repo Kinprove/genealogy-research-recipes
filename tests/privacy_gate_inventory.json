@@ -19131,7 +19131,7 @@
   "recipe": "canadian-provincial-record-routing.md",
   "kind": "request",
   "action": "follow the restricted-file ATIP route",
-  "checkpoint": "An ATIP request for the file of a veteran"
+  "checkpoint": "Every restricted-file ATIP request to Library and Archives Canada sends the veteran’s identifying details"
  },
  {
   "recipe": "canadian-second-world-war-casualty-recovery.md",
@@ -19160,7 +19160,7 @@
  {
   "recipe": "canadian-second-world-war-casualty-recovery.md",
   "kind": "third-party-tool",
-  "action": "When the serving force points to LAC and the War Dead criteria are met or the cause of death is unresolved, start with the deceased person’s name.",
+  "action": "Start the War Dead search with the deceased person’s name.",
   "checkpoint": "Library and Archives Canada receives the search name and any service number or branch entered in Collection Search."
  }
 ]
