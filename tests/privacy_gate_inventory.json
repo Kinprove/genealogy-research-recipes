@@ -18937,14 +18937,20 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "For a tag you created, use **Tagged People > gear > Move or Resize this Tag** to adjust the box",
+  "checkpoint": "Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "contact",
-  "action": "For an item saved as Public, ask a cleared non-contributor without Family Group access",
+  "action": "For an item approved and saved as Public, ask a cleared non-contributor without Family Group access",
   "checkpoint": "A viewer-check request can disclose the Memory URL and family associations to the recipient."
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "contact",
-  "action": "For a saved group audience, ask a cleared non-contributor whose access can come only through that group",
+  "action": "For each approved group in the saved audience, ask a cleared non-contributor whose access can come only through that group",
   "checkpoint": "A viewer-check request can disclose the Memory URL and family associations to the recipient."
  },
  {
@@ -18975,6 +18981,12 @@
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "contact",
   "action": "For each removed group, ask a cleared non-contributor from that group",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask that viewer to try the exact item",
   "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association."
  },
  {
