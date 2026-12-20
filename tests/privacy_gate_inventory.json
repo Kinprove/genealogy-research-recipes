@@ -11216,6 +11216,12 @@
  {
   "recipe": "english-nonregister-record-recovery.md",
   "kind": "third-party-tool",
+  "action": "Narrow the FreeREG surname search.",
+  "checkpoint": "A FreeREG person query sends the entered name, locality and event filters to FreeREG."
+ },
+ {
+  "recipe": "english-nonregister-record-recovery.md",
+  "kind": "third-party-tool",
   "action": "For a PCC name search on Ancestry, use collection 5111",
   "checkpoint": "The historical decedent’s name and any probate date entered go to Ancestry"
  },
