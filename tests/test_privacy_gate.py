@@ -961,6 +961,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Reconfirm that no known or outstanding invitation can grant access outside the approved recording or transcript audience",
                       save[:save.index("select **Done**")])
 
+    def test_ancestry_gallery_checks_for_existing_audio_before_routing_to_upload(self):
+        text = (RECIPES / "ancestry-gallery-albums.md").read_text(encoding="utf-8")
+        route = text.split("## Create a working album in the intended tree", 1)[0]
+        self.assertIn("for a new recording after establishing it is not already saved in the intended tree", route)
+        self.assertIn("[whole-tree Gallery and linked-profile check](#find-media-missing-from-a-persons-gallery)", route)
+        self.assertIn("Keep a duplicate upload pending while the existing recording or its association is unresolved", route)
+
     def test_ancestry_audio_checks_transcription_scope_before_file_selection(self):
         text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
         destination = section(text, "## Confirm the destination")
@@ -1633,9 +1640,24 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even if its locator, contents, associations, settings and memberships match their pre-deletion values", reusable)
         self.assertIn("A change followed by a return to the same recorded state still requires a newer result", reusable)
         recovered = section(text, "#### Check a saved Memory before contacting viewers")
-        self.assertIn("For a restored original with a record of unwanted access, use the [same-account rechecks](#recheck-previously-exposed-accounts)", recovered)
+        self.assertIn("including one found in Gallery or My Archive without restoration or a visibility change", recovered)
+        self.assertIn("use the [same-account rechecks](#recheck-previously-exposed-accounts) after verifying its current saved audience", recovered)
+        self.assertIn("Require a current denial from each verified account that remains excluded", recovered)
+        self.assertIn("including after a change to the contents", recovered)
+        self.assertIn("Keep dependent sharing and any widening pending until every required result is verified", recovered)
         recheck = section(text, "##### Recheck previously exposed accounts")
         self.assertIn("unless a denial from that same account meets the [current viewer check requirements](#use-a-current-viewer-access-result)", recheck)
+
+    def test_familysearch_pdf_attachment_clears_the_profile_link_and_visible_citation(self):
+        recipe = "familysearch-practical-record-workflows.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        action = "select the exact PDF through Add New Memory Source"
+        checkpoint = "Attaching a PDF as a Family Tree source exposes its profile association and visible citation fields."
+        self.assertIn({"recipe": recipe, "kind": "link", "action": action, "checkpoint": checkpoint}, INVENTORY)
+        check_entry(text, "link", action, checkpoint)
+        before_attach = text[text.index(checkpoint):text.index(action)]
+        self.assertIn("exact verified PDF, destination profile, association, visible source and reason fields and the audience", before_attach)
+        self.assertIn("even when the PDF stays contributor-only", before_attach)
 
     def test_familysearch_requires_current_memory_access_before_album_additions(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")

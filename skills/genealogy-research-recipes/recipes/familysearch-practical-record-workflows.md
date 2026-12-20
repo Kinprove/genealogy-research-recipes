@@ -1299,6 +1299,8 @@ the attachment and the person’s role.
 
    In the contributor’s view, use the [saved Memory checks](#check-a-saved-memory-before-contacting-viewers) to compare every saved page with the exact approved report and each applicable saved title, description, date and place with the cleared details. Do this even when the PDF stays contributor-only. Mark a confirmed mismatch separately from any unreadable page or unverified detail. Keep attachment pending if the exact item, full contents, saved details or approved saved visibility differ from approval or cannot be verified. For a shared or unknown audience, use the same checks to address any mismatched or unverified content or details. Complete the saved Memory checks before allowing a wider audience.
 
+   **Privacy gate:** <!-- privacy-gate: link --> Attaching a PDF as a Family Tree source exposes its profile association and visible citation fields. Clear the exact verified PDF, destination profile, association, visible source and reason fields and the audience that could reach each under the [privacy gate](../SKILL.md#privacy-gate) before attaching. Verify that scope separately even when the PDF stays contributor-only. Hold the attachment if the profile, visible fields or audience remain unverified or uncleared.
+
    On the intended Family Tree profile’s **Sources** tab, open **Add Source** and select the exact PDF through Add New Memory Source using **Select from Gallery** [S372 @2026-12-20]. Uploading or attaching a source does not establish public visibility.
 
 3. If the PDF stays private, put a self-contained, shareable evidence summary and underlying citations in visible source/reason fields so collaborators can assess the correction without opening the PDF.
@@ -1398,7 +1400,7 @@ Record missing, changed or unexpected contents and saved details separately from
 
 After verifying a restored item in the Gallery, reopen its preserved URL in the authorized contributor’s view if a URL is available. Compare the item reference and full contents with the verified Gallery item. Reuse the old URL only if it opens that same item. If the URL is broken or opens a different item, record it as stale alongside the verified current Gallery URL. If the old URL is missing or its result is inconclusive, record the old locator as unverified. Use the verified current URL in either case. A stale or unverified old URL leaves a usable restored item in place and the replacement on hold. FamilySearch’s help does not say whether old URLs reopen the restored item [S367 @2026-12-19] [S368 @2026-12-19].
 
-For a restored original with a record of unwanted access, use the [same-account rechecks](#recheck-previously-exposed-accounts) after verifying its current saved audience, complete contents and associations. Keep dependent sharing and any widening pending until those results are verified.
+For an original with a record of unwanted access, including one found in Gallery or My Archive without restoration or a visibility change, use the [same-account rechecks](#recheck-previously-exposed-accounts) after verifying its current saved audience, complete contents and associations. Require a current denial from each verified account that remains excluded, even when the approved audience can already open the Memory. Apply the current-result rules to any previous denial, including after a change to the contents. Keep dependent sharing and any widening pending until every required result is verified.
 
 #### Inspect a Memory before widening or contacting viewers
 

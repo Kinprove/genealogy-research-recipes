@@ -16,7 +16,7 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 # Organize existing media in Ancestry Gallery albums
 
-For a recording you want to add to a profile, use [the browser audio upload workflow](ancestry-browser-audio-upload.md).
+Use [the browser audio upload workflow](ancestry-browser-audio-upload.md) for a new recording after establishing it is not already saved in the intended tree. If a recording may already be saved but is missing from one person’s Gallery, start with the [whole-tree Gallery and linked-profile check](#find-media-missing-from-a-persons-gallery). Keep a duplicate upload pending while the existing recording or its association is unresolved.
 
 ## Create a working album in the intended tree
 

@@ -19435,6 +19435,12 @@
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "select the exact PDF through Add New Memory Source",
+  "checkpoint": "Attaching a PDF as a Family Tree source exposes its profile association and visible citation fields."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
   "kind": "publish",
   "action": "choose **Make Private** and select **Save Visibility**",
   "checkpoint": "A story’s title, text and images can name or depict living people"
