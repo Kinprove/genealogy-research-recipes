@@ -18678,6 +18678,24 @@
   "checkpoint": "The eCard form sends the applicant's name"
  },
  {
+  "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the LAC naturalization index by name.",
+  "checkpoint": "A name or other identifying search field goes to Library and Archives Canada"
+ },
+ {
+  "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "request",
+  "action": "For a copy of the underlying record, check IRCC's current access instructions.",
+  "checkpoint": "A file request may disclose the person's name, birthplace, naturalization date and certificate number"
+ },
+ {
+  "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "request",
+  "action": "For confirmation of naturalization information, use IRCC's",
+  "checkpoint": "The formal search application may disclose the subject's identifiers and consent"
+ },
+ {
   "recipe": "canadian-post-office-appointment-recovery.md",
   "kind": "third-party-tool",
   "action": "Enter a postmaster’s name",

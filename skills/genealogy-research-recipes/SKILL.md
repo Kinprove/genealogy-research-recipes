@@ -1078,6 +1078,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/acadian-records-across-the-expulsion.md` — Locate an Acadian household before deportation, then link it to records at a destination or later resettlement.
 - `recipes/american-revolutionary-loyalist-record-recovery.md` — Trace wartime allegiance, evacuation and resettlement through British, Canadian and colonial records for American Revolutionary Loyalists.
 - `recipes/canadian-arrival-record-routing.md` — Choose a Canadian ocean or land arrival series by port and date, and seek substitutes before interpreting a missing entry.
+- `recipes/canadian-historical-naturalization-records.md` — Follow Canadian naturalization lists into family certificates, local court records, and federal case records.
 - `recipes/canadian-census-interpretation.md` — Read a historical Canadian census line as a de jure listing, and browse by geography when a name search misses.
 - `recipes/canadian-federal-voters-list-recovery.md` — Use election-year ridings and polling-station lists to recover Canadian voter entries and interpret missing returns.
 - `recipes/canadian-great-war-project-cross-border-enlistment.md` — Search for a possibly U.S.-born Canadian Expeditionary Force volunteer and confirm the candidate in the original service file.
