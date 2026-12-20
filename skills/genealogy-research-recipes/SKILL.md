@@ -472,7 +472,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/olpiny-village-court-record-recovery.md` — Use the Ołpiny court book, loose cases and estate correspondence to trace a holding or identify the people behind a dispute.
 - `recipes/polish-citizenship-transmission-evidence.md` — Trace Polish citizenship along the direct line and date foreign naturalization, military service and other events that may affect transmission.
 - `recipes/polish-repatriation-origin-document-chain.md` — Choose the generations and official records that can document Polish origin for a repatriation application and identify the applicable consular procedure.
-- `recipes/polish-wwii-army-ussr-record-recovery.md` — Distinguish the Anders and Berling formations and route a Polish wartime service lead to the relevant military, unit or refugee records.
+- `recipes/polish-wwii-army-ussr-record-recovery.md` — Distinguish the Anders and Berling formations and trace a possible change from Wehrmacht service to a Polish unit under British command.
 - `recipes/wieliczka-census-family-reconstruction.md` — Use the 1788 Wieliczka parish census to separate co-resident families and test competing baptism, marriage and burial links.
 - `recipes/zamoyski-estate-german-colonist-records.md` — Use the 1785 colonist inventory, estate contracts and parish records to connect a Zamoyski estate holding to a German colonist family.
 

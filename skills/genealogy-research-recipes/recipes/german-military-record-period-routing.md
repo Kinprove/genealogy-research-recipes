@@ -7,7 +7,7 @@ scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "GERMAN-MILITARY-RECORD-PERIOD-ROUTING-01", "text": "A regimental canton, a gazette notice or a casualty-list line is a lead with limits. None of them is a birthplace, a death date or an identity."}]
-handoff: ["galicia-bukovina-habsburg-record-routing"]
+handoff: ["galicia-bukovina-habsburg-record-routing", "polish-wwii-army-ussr-record-recovery"]
 checked: "2026-11-06"
 checked_basis: "checked 2026-11-06"
 capabilities: {"browse": ["record catalogues and original images"], "local_script": ["filter the downloaded CompGen casualty-list data"], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
@@ -236,6 +236,8 @@ survives before you record the route as destroyed.
 **Privacy gate:** <!-- privacy-gate: request --> A request for a Wehrmacht soldier's personnel documents sends his identity and any required proof of your kinship to the Bundesarchiv. The same applies to a Waffen-SS personnel request. Clear the privacy gate in `SKILL.md` before sending either request. The subject or relatives named in the file may be living.
 
 **Request the man's documents from the Bundesarchiv.** Use its guide *Personenbezogene Unterlagen militärischer Herkunft* [S105 @2026-12-12], [S21 @2026-12-12]. Direct personnel inquiries about Wehrmacht Army or Luftwaffe service, or Navy service below admiral rank, to the Abteilung Deutsches Reich at Berlin-Tegel [S21 @2026-12-12]. Direct Waffen-SS personnel inquiries to the same department at Berlin-Lichterfelde [S21 @2026-12-12].
+
+If a source also points to service in a Polish unit under British command, [check the change of forces](polish-wwii-army-ussr-record-recovery.md#check-a-possible-change-from-the-wehrmacht-to-polish-service).
 
 **Include the WASt central personnel card in the Berlin-Tegel inquiry.** Specify *Zentrale Personenkartei*, B 563-1 KARTEI [S109 @2026-12-12], [S21 @2026-12-12]. Read both sides and any continuation cards. Record each stated place and wound with the date, event and report type given [S108 @2026-12-12], [S109 @2026-12-12]. Leave postings between reported events open.
 

@@ -410,7 +410,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Recover a family or holding from the Ołpiny village court papers](skills/genealogy-research-recipes/recipes/olpiny-village-court-record-recovery.md)
 - [Build a Polish citizenship confirmation chronology](skills/genealogy-research-recipes/recipes/polish-citizenship-transmission-evidence.md)
 - [Build a Polish-origin evidence packet for repatriation](skills/genealogy-research-recipes/recipes/polish-repatriation-origin-document-chain.md)
-- [Trace Polish Second World War military service that began in the USSR](skills/genealogy-research-recipes/recipes/polish-wwii-army-ussr-record-recovery.md)
+- [Trace Polish Second World War military service by formation and command](skills/genealogy-research-recipes/recipes/polish-wwii-army-ussr-record-recovery.md)
 - [Reconstruct a Wieliczka family across the 1788 parish census and registers](skills/genealogy-research-recipes/recipes/wieliczka-census-family-reconstruction.md)
 - [Trace German colonist households on the Zamoyski estates](skills/genealogy-research-recipes/recipes/zamoyski-estate-german-colonist-records.md)
 
