@@ -44,7 +44,7 @@ No register, archive catalogue record or book was inspected beyond the tombo.pt 
   - district–municipality–parish navigation and the Azores island step
   - extinct parishes
   - unlinked titles as books not online, and the per-book contact link
-- **S9:** tombo.pt / João Ventura, [How to create your Portuguese Family Tree](https://tombo.pt/en) (an article in the site's English content section), viewed 2026-10-23. Used for:
+- **S9:** tombo.pt / João Ventura, tombo.pt’s [English content](https://tombo.pt/en), “How to create your Portuguese Family Tree,” viewed 2026-10-23. Vital records and Parish records read 2026-12-20. Used for:
   - what entries contain in the three periods
   - the 1859 standard form
   - side notes on civil birth entries
@@ -185,6 +185,8 @@ No archive holding, catalogue structure or online service behaviour is asserted 
 - **S64:** Genealogia FB, [Assentos curiosos 4](https://genealogiafb.blogspot.com/2015/03/assentos-curiosos-4.html). Read 2026-12-19. Published transcripts selected for Painzela 1640, Monte de Fralães 1569, Cedofeita 1833, Infantas 1642 and 1657, São João de Lobrigos 1752, Costa 1760 and Arco de Baúlhe 1599. The original register images were outside the check.
 
 - **S65:** Arquivo Municipal Alfredo Pimenta, [Índice de Arquivos](https://www.amap.pt/p/indice-arquivos), Paroquial. Read 2026-12-19. The municipal directory links separately to each named parish fonds. The linked Creixomil description was checked in S50. This directory was used to select the parish before the book.
+
+- **S66:** tombo.pt / João Ventura, [Braga civil and parish holdings](https://hades.tombo.pt/m/brg), Registos de reconhecimentos e legitimações. Read the register and index rows on 2026-12-20. The directory groups acknowledgement of paternity and legitimation records. Original pages were outside this check.
 
 ## Credits
 

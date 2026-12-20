@@ -64,7 +64,7 @@ Gather these before searching:
 
   One presenter and the FamilySearch Wiki give 1562 for Trent [S2], [S11]. Use the decree dates above. Take each parish's first year from its own list of books.
 
-**Check the day against each 1911 death book.** For Santa Marinha, Vila Nova de Gaia, tombo.pt lists parish death book PT/ADPRT/PRQ/PVNG16/003/0072 from 1 January through 29 March 1911. The separate *Administração do Concelho* death book, PT/ADPRT/AC/ACVNG/003/0002, ends on 28 March [S51 @2026-12-19] [S52 @2026-12-19]. For 29 March 1911, start with the parish book and record that the date is outside the municipal book’s listed range. From 30 March onward, the date is outside the listed range of both books. If a volume may contain the event, inspect its boundary entries before ruling it out and check the applicable civil series or a later parish book.
+**Check the day against each 1911 death book.** For Santa Marinha, Vila Nova de Gaia, tombo.pt lists parish death book PT/ADPRT/PRQ/PVNG16/003/0072 from 1 January through 29 March 1911. The separate *Administração do Concelho* death book, PT/ADPRT/AC/ACVNG/003/0002, ends on 28 March [S51 @2026-12-19] [S52 @2026-12-19]. For 29 March 1911, start with the parish book and record that the date is outside the municipal book’s listed range. From 30 March onward, the date is outside the listed range of both books. If a volume may contain the event, inspect its boundary entries before ruling it out and search both the applicable civil series and the parish register covering the date.
 
 **Search forward from a First Republic gap.** If the family drops out of the records during the First Republic (1910–1926) [S35], look for the family's later baptisms, marriages and burials in the Catholic parish registers [S34]. Check the date span of each parish series and include books from after 1926 where they survive [S36]. Use the later entries as leads back to the gap.
 
@@ -169,16 +169,17 @@ For São Miguel de Creixomil, start with the municipal parish fonds PT/AMAP/PRQ/
 
 **Check what a published genealogy actually cites.** For the reported Aveleda marriage before the surviving series, follow Soveral’s reference to Gayo, *Farias*, §169. Check whether Gayo gives a transcription or cites the book. Soveral treats Gayo’s access to the register as probable. Use any locator to look for the original or a surviving copy [S61 p. 72].
 
-## 5. Expect only what each period recorded
+## 5. Read the fields and extra details in each period
 
-- **Read entries by period** [S9]:
-  - **16th century to the late 17th century:** a baptism names the child, parents, godparents and date. A marriage names the couple and witnesses. A death gives the name and, at most, widowhood.
-  - **Late 17th century to 1860:** a baptism adds the parents' birthplaces. A marriage adds the couple's birthplaces and parents.
-  - **1860 to 1911:** the decree of 19 August 1859 standardized the entries. A baptism names the grandparents. A marriage gives the couple's ages. A death names the parents and the birthplace.
-- **Do not log a missing grandparent in a pre-1860 baptism as an omission.** The form did not ask for one.
-- **Read the margins of a civil birth entry.** It can carry later notes of the person's marriage or death [S9]. Treat each note as its own event and as a lead to that record.
-- **Search legitimations in their own series.** A later legitimation of a child born outside marriage sits in a separate civil series [S1], [S12]. In Braga it is filed with acknowledgements of paternity [S10].
-- **Allow for baptism dates in emigrant records.** One presenter says Azorean and Madeiran Catholics sometimes gave the baptism or confirmation date as a birth date [S4]. For the date roles, use the Hispanic register recipe.
+**Use the period as a guide to typical fields.** Ventura’s overview describes early baptisms as commonly recording the child, parents, godparents and date, and early marriages as recording the couple, witnesses and date. Early deaths often record the name, date and sometimes widowhood [S9]. Read the complete entry and record any additional kinship, former residence or individual cause of death, as the published early examples show [S64].
+
+In Ventura’s outline, baptisms from the late seventeenth century into the nineteenth century can add the parents’ birthplaces, and marriages can add the couple’s birthplaces and parents. After the decree of 19 August 1859, the standardized entries can give the grandparents in a baptism, the spouses’ ages in a marriage, and the deceased’s parents and birthplace in a death. A pre-1860 entry can omit grandparents even when complete [S9].
+
+**Read the margins of a civil birth entry.** A civil birth entry can carry later notes of the person’s marriage or death [S9]. Treat each note as a separate event and follow it to the corresponding record.
+
+**Search legitimations in their own series.** For Braga, use the directory section for acknowledgements of paternity and legitimations. Open the register or index covering the relevant period and find the corresponding entry [S66 @2026-12-20].
+
+**Check the date role in emigrant records.** According to the available presentation summary, Azorean and Madeiran Catholics sometimes gave the baptism or confirmation date as a birth date [S4†]. Check which event each date represents before using it as a birth date.
 
 ### Read baptism and marriage clauses
 
@@ -198,7 +199,7 @@ For São Miguel de Creixomil, start with the municipal parish fonds PT/AMAP/PRQ/
 
 **Cite the leaf that contains the entry.** If a cross-reference occupies the expected chronological position, log it as a locator and follow it. For the 1757 Óis da Ribeira death, Soveral reports that the preceding leaf points to folio 41. Confirm the subject on folio 41 before citing the entry [S61 p. 88].
 
-**Follow a correction on an adjacent leaf.** For the Costa baptism in AMAP P-226, link the 18 February 1760 correction on folio 95v to the baptism on folio 95. Retain the original maternal identification in the evidence log and follow the corrected name, locality and named parents as leads [S64].
+**Follow a correction on an adjacent leaf.** The published transcription for Costa in AMAP P-226 links the correction dated 18 February 1760 on folio 95v to the baptism on folio 95. Retain the earlier maternal identification, and follow the corrected name, locality and named parents as leads [S64]. Mark both original folios unchecked until you inspect them.
 
 ### Read death and burial clauses
 
@@ -237,8 +238,8 @@ Return:
 
 - **Jurisdiction row:** district or island, municipality, and parish under its name at the event date, plus the diocese.
 - **Register decision:** parish, civil or both for each event, with the reason (date, religion, the 1940 transcription rule).
-- **Holdings rows:** one per book or set of books, with the holding archive's code, the years covered, whether it is online, its locator, and the level inspected (index, catalogue entry or image).
-- **Civil-book rows:** whether each book has passed its transfer threshold, and the custodian checked.
+- **Holdings rows:** one per book or set of books, with the holding archive's code, the years covered, whether it is online, its locator, and the level inspected (index, catalogue entry, published transcript or original image).
+- **Civil-book rows:** whether each book has passed its transfer threshold, and the office or archive checked.
 - **Separate-series rows:** marriage-process file, dispensation, confession roll and passport register, each marked searched, found or not found.
 - **Name register:** every form in Portuguese order, and which surname was searched where.
 - **Coverage gaps:** books listed but not online, books withheld for condition, post-1911 parish books held by the church, and the Lamego, Elvas and Lisbon exceptions checked.
