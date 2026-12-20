@@ -19126,5 +19126,17 @@
   "kind": "third-party-tool",
   "action": "look for the proprietor or estate in the Discovery catalogue",
   "checkpoint": "A catalogue query sends the entered historical estate, proprietor, place, dates and references to NRS, Discovery or FamilySearch."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "start with the vessel in\nMAUS **Shipnames**",
+  "checkpoint": "The MAUS passenger-list website receives the vessel selected from its index and the vessel, date or ports in a selected passage link."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "Open the compatible arrival-port entry before comparing",
+  "checkpoint": "The MAUS passenger-list website receives the vessel selected from its index and the vessel, date or ports in a selected passage link."
  }
 ]

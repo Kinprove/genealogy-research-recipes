@@ -86,8 +86,11 @@ For a deceased emigrant with a home-town lead in what is now Baden-Württemberg,
 the historical district office and the relevant Landesarchiv branch. If the catalogue
 search yields no file reference, ask the Landesarchiv branch which emigration-permission
 fonds to check. Give the emigrant’s name, home town and approximate departure years, with
-life dates if known and needed to distinguish the person. The archive offers guidance on
-holdings. Keep survival of the file open. [S22], [S106]
+life dates if known and needed to distinguish the person. Keep survival of the file open.
+[S22], [S106]
+
+The Landesarchiv’s inquiry guidance offers help identifying relevant fonds or another
+repository. Its written advice concerns identifying relevant material. [S106 @2026-12-20]
 
 For an eighteenth-century emigrant from Baden-Durlach, look for a *Manumissionsschein*
 among the emigration papers [S81], [S82], [S83]. Read it as a release from *Leibeigenschaft*
@@ -387,6 +390,8 @@ under a broader 1904–1915 title [S118 @2026-12-20].
 
 Match the ship and departure date, then label the evidence according to what you opened.
 A card or extract can preserve information from a missing list [S117], [S118].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The MAUS passenger-list website receives the vessel selected from its index and the vessel, date or ports in a selected passage link. Clear the selected voyage details and destination before following the links. Keep the passenger’s identifying information in your local notes.
 
 When a U.S. arrival manifest names Bremen as the departure port, start with the vessel in
 MAUS **Shipnames**. Compare the listed passage’s departure date and arrival port with the
