@@ -145,6 +145,13 @@ Keep the estimated map-production date, the case-file span and any dated event s
 separate. Seek the case's actual statements before dating the depicted event or moving a
 same-named person to another generation. [S31]
 
+**Swedish boundary exhibits.** Use a known case reference to look for survey exhibits. The Parliamentary
+Ombudsman’s Hufvudtofta report points to the filing of the 1856 boundary map and minutes on 17 October
+1856, and to a case opened in Inlands Fräkne at the 1901 winter session. In the later case, look for
+the 1856 map, minutes and description, the 1858 partition-map extract and the 1897 partition papers.
+Record the court-file and exhibit locator of each recovered item before comparing the copies. The
+report establishes the historical filing and submissions. Check present custody in the inventory. [S740]
+
 **Bloody Creek annotations.** In the *Plan of the River of Annapolis Royal* that Estes discusses, read **C** at the creek mouth against the dated note in the key [S283]. Record 8 December 1757 for the event in that note, with 1733 for the survey and 1753 for the corrections [S284], [S285]. Leave the 1711 ambush under its own date and site on the Annapolis River [S285].
 
 **Google Earth Pro:** For a known historical locality, look for the Rumsey Historical Maps layer under Gallery and check it for maps of the area. The layer is a selection from the David Rumsey collection. If it is unavailable or yields no map for the locality, search the full collection and other holders. [S69 @2026-11-18], [S70 @2026-11-18]
@@ -239,6 +246,12 @@ When the holder permits scanning in sections, capture overlapping portions of th
 4. Open the individual sheet and its neighbour where a mosaic overlaps: in the Spanish Fork mosaic, the upper sheet’s border hid shops visible on the underlying sheet [S1].
 5. Compare the same lot across dated editions, recording each structure that appears or disappears. Trace ownership independently through a dated plat and the underlying land records [S9].
 
+**Sheets redrawn between editions.** Use each edition’s street and graphic indexes to find the block
+again. The Library of Congress pairs Coney Island sheet 22 in 1906 with sheet 57 in 1930 and 1950.
+A former footprint can also be split among several later sheets. Check corners, street alignments and
+surviving features on all the covering sheets. Record the sheet number with its edition and use
+dated address records to establish any household move. [S746]
+
 **Mixed use.** Check use abbreviations on each part of the building and record any floors the sheet assigns to a use. A shop label can coexist with dwelling space. Use colour for the material indicated by the edition's key and check the use labels separately [S98], [S100].
 
 **Houses and porches.** When no photograph survives, describe the house as mapped in that edition. Record the footprint, story count and wall and roof materials shown [S300], [S301]. Read **D** or **Dwg** as a dwelling-use label if the edition supports that reading [S300], [S100]. Check whether a dashed outline attached to the house denotes a porch. Read any roof mark inside that outline separately from the roof mark on the main house [S300], [S301].
@@ -258,6 +271,14 @@ When following a household across addresses, plot each residence on the Sanborn 
 **Helsinki shipyards.** For a mid-1840s shipbuilding lead, check the shipyard beside Kaivopuisto reported by Kyläkoski [S404†]. Locate the Ullanlinna yard on the 1841–1843 Töölö survey (B7 Helsinki 3119-27) reproduced in the city’s study of Valkosaari, Luoto and Ryssänsaari [S405]. Keep the Ullanlinna yard separate from the Helsingfors Skeppsdocka founded at Hietalahti in 1865 [S406].
 
 **Port Royal buildings burned in 1707.** Use de Labat’s 1708 *Plan de la banlieue du Fort Royal* (Ayer MS map 30, sheet 91). Read the damage wording in the lettered key even where the plan still draws the building. Record 1707 as the year of the attacks and 1708 as the plan date [S192], [S193]. According to Estes’s account, the plan helped place a home and a workshop [S191†]. Verify the building’s occupant or use in a dated record.
+
+**Dating a building from successive maps.** Establish the site from fixed features before comparing
+the sheets. At Alne, the North Yorkshire Archives guide identifies the earlier building on the 1795
+plan. Jefferys’s 1771 county map shows the church and the road layout but lacks enough detail for a
+lower date bound on that building. Use an earlier omission as a possible lower bound only if the
+map’s coverage, purpose and treatment of comparable buildings make the feature likely to be drawn.
+Use the survey or revision date of the first verified depiction, and seek separate construction
+evidence for an exact date. [S747]
 
 **Damage reported after the map date.** For the 1690 Port Royal raid, use the circa-1686 bay-and-river map (BnF GE SH 18 PF 133 DIV 8 P 1) to orient the comparison suggested by Estes [S729], [S732]. Mark the reported areas separately on a local copy. Compare the lower-river reach described in the archival account with the damage Coleman places near the sea and at Le Cap [S730], [S731]. Leave the boundaries of the burned area and losses at individual houses open unless a dated record identifies them.
 
@@ -556,6 +577,25 @@ For other countries, use these historical map services. Link the maps rather tha
 - **Netherlands:** Topotijdreis (topotijdreis.nl) shows Kadaster's topographic maps from 1815 to the present [S42 @2026-11-13]; choose the year on the slider [S43 @2026-11-13]. Different zoom levels show different map series, so zoom in to the most detailed one before you read a feature [S43 @2026-11-13]. Each sheet has its own edition years, so record the sheet's edition year, not the slider year [S42 @2026-11-13].
 - **Norway:** Kartverket's historical map archive (Historiske kart on kartverket.no) has thousands of scanned maps, among them amtskart and gradteigskart, free to download, with a map-based entry [S48 @2026-11-13].
 - **Sweden:** Lantmäteriet's Historiska kartor (historiskakartor.lantmateriet.se) shows maps and survey files from 1628. It shows the survey authorities' material only up to 1875; ask Lantmäteriet for later files [S47 @2026-11-13].
+
+**Copies of Swedish large-scale survey maps.** For a later survey, compare the landowner’s or
+village’s *sakägarkopia* with the county surveyor’s *konceptkarta* or the central office’s
+*renovation* where they survive. Keep each copy’s holder, type, survey date and item reference.
+This was the usual later distribution. The earliest maps bound in the *geometriska jordeböcker*
+were made in single copies. [S741]
+
+**Maps in Swedish farm archives.** For a missing party copy, inspect the inventory of the named
+farm or estate fonds. In Riksarkivet in Uppsala’s guide, maps and drawings in the private fonds
+usually have series signum `J`. Verify the signum in the actual fonds and the survey or copy
+mark on the map before assigning it to the landowner. [S742 @2026-12-20]
+
+**Kartrummet sheet indexes.** In Stockholm University Library’s *Kartrummet*, choose a listed
+county under **Ekonomiska kartor**, a north or south General Staff list under **Topografiska
+kartor**, or **Stockholmskartor** for the capital and its surroundings. [S743 @2026-12-20]
+The Uppsala county list gives 1860–1864. For *Stockholms stad med omnejd*, use the sheet diagram
+in the twelve-sheet index and keep the 1917–1924 preparation dates separate from the 1921–1927
+publication dates. Check the readable sheet for the exact date and coverage, and its rights
+statement before reuse. [S744 @2026-12-20] [S745 @2026-12-20]
 
 **Swedish farms on historical maps and aerials.** Follow the Kartbild comparison suggested by the presenters, as reported in ArkivDigital’s transcript excerpt [S603† @2026-12-12]. Find the public locality in Kartbild and compare the *Häradskartan* or *Ekonomiska kartan* layer with a historical aerial layer. Use the **årtal** layer at the site for the actual photograph year. A mosaic’s reference year can differ from the date of the frame [S604 @2026-12-12], [S605 @2026-12-12]. Compare the same landmarks with **Karta** or **Flygbild** in Lantmäteriet’s *Min karta* to check what survives [S606 @2026-12-12].
 
