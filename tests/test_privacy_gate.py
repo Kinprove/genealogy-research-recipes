@@ -483,6 +483,929 @@ class InventoryTests(unittest.TestCase):
         peel = holdings.split("**Peel’s Prairie Provinces.**", 1)[1].split("\n\n", 1)[0]
         self.assertIn("**Search text contents** with public terms that together do not identify", peel)
 
+    def test_ancestry_network_verifies_living_profile_denial_before_attachment(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        profile = section(text, "### Verify the linked profile’s status and audience")
+        attachment = section(text, "### Add the census source for a participant")
+        correction = section(text, "### Correct a linked-tree census attachment or audience")
+
+        self.assertIn("If actual profile access exceeds approval even when the saved settings match", profile)
+        self.assertIn("[shared correction checks](#correct-a-linked-tree-census-attachment-or-audience)", profile)
+        status = attachment.index("(#verify-the-linked-profiles-status-and-audience)")
+        self.assertLess(status, attachment.index("use the record’s **Save** control"))
+        self.assertLess(status, attachment.index("choose **Add from saved sources**"))
+        self.assertIn("Keep new census attachments and additions to saved facts pending", correction)
+        self.assertIn("ancestry-tree-invitation-and-access-audit.md#restrict-confirmed-excess-access", correction)
+        regrant = correction.index("ancestry-tree-invitation-and-access-audit.md#check-invitations-that-could-restore-withdrawn-access")
+        denial = correction.index("verify from the same verified account that access to the exact previously exposed living-profile details is denied")
+        first_save = correction.index("If the profile access problem arose before the first census attachment")
+        self.assertLess(regrant, first_save)
+        self.assertLess(denial, first_save)
+        self.assertIn("without revealing additional details", correction)
+        self.assertIn("if any invitation could restore unapproved access or its ability to do so is unverified", correction)
+
+    def test_ancestry_network_checks_the_public_profile_and_living_restriction_before_the_first_save(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        profile = section(text, "### Verify the linked profile’s status and audience")
+        attachment = section(text, "### Add the census source for a participant")
+        saved = section(text, "#### Verify the saved linked-tree census citation")
+        action = "ask the verified non-invited viewer to check the exact linked-tree profile’s public view"
+        checkpoint = "A public profile access check can disclose the exact linked-tree profile and family associations."
+        check_entry(text, "contact", action, checkpoint)
+        public = profile.index("For a public linked tree, before attaching a census or adding facts")
+        self.assertIn("neither ownership nor invited access to that tree", profile[public:profile.index(action)])
+        self.assertIn("can use only the approved public route", profile[public:profile.index(action)])
+        self.assertIn("exact non-invited account, private channel, message and approved public profile locator or route", profile[:public])
+        self.assertIn("the check could disclose a new detail about anyone who is or may be living", profile[:public])
+        self.assertIn("verifies the public restriction on their details without revealing any new details", profile[public:])
+        self.assertIn("Record the public result separately from saved settings and invited access", profile[public:])
+        self.assertIn("keep census attachments and additions to facts pending", profile[public:])
+        self.assertIn("follow the [shared correction checks](#correct-a-linked-tree-census-attachment-or-audience)", profile[public:])
+        approval = attachment.index("require the independent public profile result before saving")
+        self.assertLess(approval, attachment.index("use the record’s **Save** control for that profile"))
+        self.assertIn("ask the separately cleared non-invited viewer to check the exact saved census citation", saved)
+        self.assertLess(text.index(action), text.index("use the record’s **Save** control for that profile"))
+        self.assertLess(text.index("use the record’s **Save** control for that profile"),
+                        text.index("ask the separately cleared non-invited viewer to check the exact saved census citation"))
+        marker = "**Privacy gate:** <!-- privacy-gate: contact --> " + checkpoint
+        premature = text.replace(action, "", 1).replace(marker, action + "\n\n" + marker, 1)
+        with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+            check_entry(premature, "contact", action, checkpoint)
+
+    def test_ancestry_network_verifies_private_search_discoverability_at_both_saves(self):
+        recipe = "ancestry-pro-tools-tree-worklists.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        profile = section(text, "### Verify the linked profile’s status and audience")
+        attachment = section(text, "### Add the census source for a participant")
+        saved = section(text, "#### Verify the saved linked-tree census citation")
+        selection = section(text, "#### Add or verify the Network citation")
+        correction = section(text, "### Correct a linked-tree census attachment or audience")
+        profile_action = "ask that non-invited viewer to check the exact profile’s discoverability through the applicable Ancestry search result or hint"
+        source_action = "ask that non-invited viewer to check the exact saved census citation’s discoverability through the applicable Ancestry search result or hint"
+        checked_routes = (
+            (profile, profile_action, "A public profile access check can disclose the exact linked-tree profile and family associations."),
+            (saved, source_action, "A public census citation access check can disclose the exact linked-tree citation and family associations."),
+        )
+        rows = {item["action"]: item for item in INVENTORY if item["recipe"] == recipe}
+        for block, action, checkpoint in checked_routes:
+            with self.subTest(action=action):
+                self.assertEqual(rows[action]["checkpoint"], checkpoint)
+                check_entry(text, "contact", action, checkpoint)
+                before_action = block[block.index(checkpoint):block.index(action)]
+                self.assertIn("neither ownership nor invited access to that tree", before_action)
+                self.assertIn("or when verifying withdrawal of earlier private-tree search or hint exposure", before_action)
+                self.assertIn("Use only a cleared existing result or a cleared non-identifying browsing route", before_action)
+                self.assertIn("Do not send the viewer a new identifying query or submit one to Ancestry", before_action)
+                moved = text.replace(action, "", 1).replace(checkpoint, action + "\n\n" + checkpoint, 1)
+                with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+                    check_entry(moved, "contact", action, checkpoint)
+        public_withdrawal = "or when verifying withdrawal of earlier public access"
+        self.assertIn(public_withdrawal, saved)
+        self.assertIn("including one that has always been private", saved)
+        self.assertIn("A direct citation view leaves discoverability unverified", saved)
+        self.assertIn("Verify search and hint exposure on each applicable route", saved)
+        self.assertIn("including the saved census row, attached facts and identifying profile details or family associations", saved)
+        self.assertIn("keep discoverability unverified and the Network selector closed", saved)
+        self.assertIn("alert the user and follow the [shared correction checks]", profile[profile.index(profile_action):])
+        self.assertIn("require the independent profile discoverability result and clearance of proposed exposure", attachment[:attachment.index("use the record’s **Save** control")])
+        self.assertLess(text.index(profile_action), text.index("use the record’s **Save** control"))
+        self.assertLess(text.index(source_action), text.index("Open the Network source selector"))
+        self.assertTrue(selection.split("\n\n", 1)[1].startswith("Open the Network source selector only after the [linked-tree citation and access checks]"))
+        self.assertIn("on the same cleared search or hint route and from the same verified account under the corrected saved settings", correction)
+
+    def test_ancestry_network_verifies_the_full_census_save_selection_and_readback(self):
+        recipe = "ancestry-pro-tools-tree-worklists.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        attachment = section(text, "### Add the census source for a participant")
+        saved = section(text, "#### Verify the saved linked-tree census citation")
+        selector = section(text, "#### Add or verify the Network citation")
+        action = "use the record’s **Save** control for that profile."
+        checkpoint = "Saving the census to a profile attaches the record and may add facts to that profile in Ancestry."
+        check_entry(text, "link", action, checkpoint)
+        selection = attachment[attachment.index(checkpoint):attachment.index(action)]
+        for required in (
+            "for that full selection before saving",
+            "Inspect every selected person and fact, including any offered relatives",
+            "Deselect every unapproved person, fact or relationship, even if the census supports it",
+            "cannot clear an extra selection, keep the citation local",
+            "Recheck the final selection against the approval immediately before saving",
+        ):
+            self.assertIn(required, selection)
+        readback = saved.split("For a first, corrected or already attached citation,", 1)[0]
+        for required in (
+            "ancestry-record-search-recovery.md#check-the-saved-record-on-each-intended-person",
+            "Independently reopen every selected profile and any other profile the save indicates it changed",
+            "each person’s own row, and resulting facts and relationships with that person’s approved change",
+            "Check those authorized unchecked profiles for an unexpected attachment or added fact",
+            "if you cannot establish the complete affected scope or verify a required profile, keep the selector closed",
+            "for each affected profile and change. Correct or contain only exact changes authorized under that gate",
+        ):
+            self.assertIn(required, readback)
+        self.assertIn("for every approved destination profile before attaching a census", attachment[:attachment.index(action)])
+        self.assertIn("Open the Network source selector only after the [linked-tree citation and access checks]", selector)
+
+    def test_ancestry_network_separates_tree_visibility_and_collection_entitlement(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        profile = section(text, "### Verify the linked profile’s status and audience")
+        saved = section(text, "#### Verify the saved linked-tree census citation")
+        correction = section(text, "### Correct a linked-tree census attachment or audience")
+        check = "[viewer entitlement check](#check-the-viewers-tree-and-record-entitlement)"
+        help_heading = "##### Check the viewer’s tree and record entitlement"
+        entitlement = section(text, help_heading)
+        self.assertIn("Apply the " + check + " before treating a denial as proof", profile)
+        self.assertIn("Apply the " + check + " to every affected profile and applicable route", saved)
+        self.assertIn("Apply the " + check + " before recording any denial as proof", correction)
+        for required in (
+            "record which citation details and attached facts the viewer can see in the tree",
+            "Record separately whether the viewer can open the underlying census index entry, transcription or image",
+            "A visible citation or fact is still visible when the underlying image is blocked",
+            "check the exact account’s current tree-view eligibility and its plan’s coverage for the record’s country, host and collection",
+            "If a free account, subscription level or collection entitlement could explain a denial needed to verify the audience, leave that result unverified and keep the Network selector closed",
+        ):
+            self.assertIn(required, entitlement)
+        self.assertLess(text.index(help_heading), text.index("Open the Network source selector"))
+
+    def test_ancestry_network_verifies_the_saved_source_audience_before_opening_selector(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        attachment = section(text, "### Add the census source for a participant")
+        self.assertIn("#### Verify the saved linked-tree census citation", attachment)
+        self.assertIn("#### Add or verify the Network citation", attachment)
+        saved = section(text, "#### Verify the saved linked-tree census citation")
+        selection = section(text, "#### Add or verify the Network citation")
+        entry = "(#verify-the-saved-linked-tree-census-citation)"
+        save = attachment.index("use the record’s **Save** control for that profile")
+        self.assertIn("If it is already attached, continue directly to the [saved linked-tree citation check]" + entry,
+                      attachment[:save])
+        self.assertIn("Immediately continue to the [saved linked-tree citation check]" + entry,
+                      attachment[save:attachment.index("#### Verify the saved linked-tree census citation")])
+        for required in ("saved citation identifies the intended census row", "saved facts match the approved selection",
+                         "Verify the saved audience of the exact census source and attached facts against their approval",
+                         "verify-actual-access-from-the-approved-account", "verified linked-tree citation locator or route",
+                         "each applicable independent access result"):
+            self.assertIn(required, saved)
+        self.assertIn("source audience or applicable independent access exceeds approval or remains unverified", saved)
+        self.assertIn("alert the user immediately and use the [shared correction checks]", saved)
+        self.assertIn("even if the row and facts are correct, no Network source exists or you plan no Network operation", saved)
+        self.assertIn("Keep the selector closed", saved)
+        self.assertLess(selection.index("Open the Network source selector only after"),
+                        selection.index("choose **Add from saved sources**"))
+        self.assertIn("before reopening it", selection)
+
+    def test_ancestry_network_verifies_the_public_citation_route_without_invited_access(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        saved = section(text, "#### Verify the saved linked-tree census citation")
+        network = section(text, "#### Add or verify the Network citation")
+        action = "ask the separately cleared non-invited viewer to check the exact saved census citation"
+        checkpoint = "A public census citation access check can disclose the exact linked-tree citation and family associations."
+        check_entry(text, "contact", action, checkpoint)
+        public = saved.index("For a public linked tree, or when verifying withdrawal of earlier public access")
+        before_contact = saved[saved.index(checkpoint):public]
+        for required in ("exact non-invited account, private channel, message and verified public item locator or route",
+                         "saved census row, attached facts and associated profile information",
+                         "Keep the locator local if the reach or clearance is uncertain"):
+            self.assertIn(required, before_contact)
+        check = saved[public:]
+        self.assertIn("no ownership or invited access to that tree", check)
+        self.assertIn("only the cleared public route", check)
+        self.assertIn("exact saved census row, attached facts and any identifying details or associations", check)
+        self.assertIn("Record the public result separately from invited-account results and saved settings", check)
+        self.assertIn("record public access as unverified and keep the Network selector closed", check)
+        self.assertIn("Open the Network source selector only after the [linked-tree citation and access checks]", network)
+        marker = "**Privacy gate:** <!-- privacy-gate: contact --> " + checkpoint
+        moved = text.replace(action, "", 1).replace(marker, action + "\n\n" + marker, 1)
+        with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+            check_entry(moved, "contact", action, checkpoint)
+
+    def test_ancestry_network_corrects_the_exact_initial_source_without_a_network_attachment(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        correction = section(text, "### Correct a linked-tree census attachment or audience")
+        start = "This correction starts in the linked tree even without a Network source"
+        self.assertIn(start, correction)
+        self.assertLess(correction.index(start), correction.index("<!-- privacy-gate: publish -->"))
+        self.assertIn("If a census attachment was already saved, read back its correction in the source list", correction)
+        self.assertIn("verify denial for that exact linked-tree citation or those facts from the same verified account", correction)
+        self.assertIn("resume at the [saved linked-tree citation check](#verify-the-saved-linked-tree-census-citation)", correction)
+        self.assertIn("exact source audience and applicable independent access match approval", correction)
+
+    def test_ancestry_network_verifies_the_complete_selected_and_saved_source_set(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        add = section(text, "#### Add or verify the Network citation")
+        saved = section(text, "##### Verify the complete saved Network source set")
+        correction = section(text, "### Correct a linked-tree census attachment or audience")
+        action = "use **Add selected sources** for the checked census entry"
+        checkpoint = "The Network adds a source already saved to a participant, and that source in the linked tree follows the tree’s privacy settings."
+        check_entry(text, "link", action, checkpoint)
+        start = add.index("record the complete current set of participant–citation associations that the save could affect")
+        choose = add.index("choose **Add from saved sources**")
+        save = add.index(action)
+        self.assertIn("including every saved source for the intended participant", add[start:choose])
+        self.assertIn("exact Network, linked-tree profile and verified citation references", add[start:choose])
+        self.assertIn("If you cannot establish the complete relevant baseline, keep the addition pending", add[start:choose])
+        self.assertIn("full selection of source associations", add[add.index(checkpoint):choose])
+        self.assertIn("Use the individual checkbox for the approved citation", add[choose:save])
+        self.assertIn("Inspect every checked entry, including any selection already present", add[choose:save])
+        self.assertIn("Deselect every extra entry and confirm that all and only the approved association is selected", add[choose:save])
+        self.assertIn("close the selector without saving", add[choose:save])
+        self.assertIn("Immediately use the [complete saved Network source check]", add[save:])
+        self.assertIn("Use the complete list for that scope before applying any filter", saved)
+        self.assertIn("Compare the exact saved associations with the baseline plus all and only the approved additions", saved)
+        self.assertIn("Check for extra, duplicate, missing or changed associations, including an unexpected citation for the intended participant", saved)
+        self.assertIn("A matching count or one matching citation leaves the set unverified", saved)
+        self.assertIn("separately verify the [saved participant, citation and audiences]", saved)
+        self.assertIn("pause dependent use, further saves and sharing", saved)
+        self.assertIn("Correct or contain only exact changes authorized under that gate", saved)
+        self.assertIn("no other change remains unresolved", saved)
+        self.assertIn("with a fresh baseline and the same original approval scope", saved)
+        self.assertIn("compare the whole relevant saved set against the recorded baseline and the remaining originally approved changes", correction)
+
+    def test_ancestry_network_verifies_the_saved_participant_independently_of_the_census_row(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        selection = section(text, "#### Add or verify the Network citation")
+        self.assertIn("##### Verify the saved Network participant and citation", selection)
+        saved = section(text, "##### Verify the saved Network participant and citation")
+        before_save = selection[:selection.index("use **Add selected sources**")]
+        self.assertIn("select the participant who resolves to the recorded exact approved linked-tree profile", before_save)
+        self.assertIn("If it is already listed, use the [saved Network participant and citation check]", before_save)
+        self.assertIn("Keep a replacement save pending until the earlier association is verified or corrected", before_save)
+        exact = saved.index("Compare its exact tree and profile reference with the approved reference recorded before selection")
+        self.assertIn("Through the verified roster entry of that saved participant", saved[:exact])
+        self.assertIn("mark the participant unverified", saved[exact:])
+        stop = saved.index("If the saved participant resolves to a different profile or remains unverified")
+        row = saved.index("After verifying the participant, confirm that the reopened citation")
+        self.assertLess(exact, stop)
+        self.assertLess(stop, row)
+        self.assertIn("[shared correction checks](#correct-a-linked-tree-census-attachment-or-audience)", saved[stop:row])
+        self.assertIn("even when the census row, saved facts and audiences otherwise match approval", saved[stop:row])
+
+    def test_ancestry_network_contains_a_wrong_participant_and_retries_only_the_approved_profile_and_row(self):
+        text = (RECIPES / "ancestry-pro-tools-tree-worklists.md").read_text(encoding="utf-8")
+        correction = section(text, "### Correct a linked-tree census attachment or audience")
+        gate = correction.index("<!-- privacy-gate: publish -->")
+        remove = correction.index("use **Remove from network** for that exact citation")
+        self.assertIn("include the Network association and its possible disclosure in the access check", correction[:gate])
+        self.assertIn("leave edits or removals of that association pending while you verify it", correction[gate:remove])
+        self.assertIn("wrong saved Network citation or participant association is exactly identified", correction[gate:remove])
+        self.assertIn("verify that exact association is gone", correction[remove:])
+        self.assertIn("only once the removal and applicable audience checks are verified", correction[remove:])
+        self.assertIn("same originally approved exact tree profile and census row", correction[remove:])
+        self.assertIn("[saved Network participant and citation](#verify-the-saved-network-participant-and-citation) against the original approved profile and row", correction[remove:])
+
+    def test_ancestry_audio_contains_unsafe_content_even_with_approved_access(self):
+        recipe = "ancestry-browser-audio-upload.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        verify = section(text, "### Verify the saved recording")
+        correction = section(text, "### Correct the saved recording")
+        self.assertIn("If the saved title, description, links or audience differ from approval", verify)
+        self.assertIn("If playback reveals unapproved content, stop and use the [correction checks]", verify)
+        self.assertIn("Check any offered transcript for uncleared details", verify)
+        self.assertIn("If playback is unavailable, incomplete or inconclusive, mark it unverified and use the correction checks if other viewers may already reach the item.", verify)
+        self.assertIn("if the offered transcript cannot be verified and other viewers may already reach it", verify)
+        self.assertIn("even when the saved audience and profile links match approval", correction)
+        self.assertIn("Use the same containment if complete playback, either saved detail or an offered transcript cannot be verified and other viewers may already reach it.", correction)
+        visibility_trigger = "Use the same containment for confirmed excess visibility even when the file, details and links match approval"
+        self.assertIn(visibility_trigger, correction)
+        visibility = correction.index(visibility_trigger)
+        unknown = correction.index("if actual audience remains unverified and the recording may already be accessible")
+        locator = correction.index("Record the exact item locator and all known linked locations locally before changing anything")
+        removal = correction.index("seek separate authorization for permanent removal")
+        self.assertLess(visibility, unknown)
+        self.assertLess(locator, visibility)
+        self.assertLess(unknown, removal)
+        audit = correction.index("(ancestry-tree-invitation-and-access-audit.md#restrict-confirmed-excess-access)")
+        self.assertLess(audit, correction.index("restrict the exact unsafe recording using a supported control"))
+        actions = (
+            "restrict the exact unsafe recording using a supported control",
+            "remove the exact unsafe recording using the verified removal control",
+            "choose **Delete audio** and confirm **Delete**",
+        )
+        entries = {entry["action"]: entry for entry in INVENTORY if entry["recipe"] == recipe}
+        marker = "**Privacy gate:** <!-- privacy-gate: publish --> Restricting"
+        for action in actions:
+            with self.subTest(action=action):
+                entry = entries[action]
+                self.assertEqual(entry["kind"], "publish")
+                check_entry(text, entry["kind"], action, entry["checkpoint"])
+                moved = text.replace(action, "", 1).replace(marker, action + "\n\n" + marker, 1)
+                with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+                    check_entry(moved, entry["kind"], action, entry["checkpoint"])
+        self.assertIn("For a retained item, reopen the exact recording", correction)
+        self.assertIn("For a removed item, check the preserved item locator, the whole-tree Gallery and each known linked location", correction)
+
+    def test_ancestry_audio_contains_unsafe_associations_when_unlink_is_unverified(self):
+        recipe = "ancestry-browser-audio-upload.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        correction = section(text, "### Correct the saved recording")
+        actual = section(text, "### Verify actual recording access")
+        unlink_action = "choose **Unlink Person** only if that control is offered"
+        steps = (
+            "Record the exact item locator and all known linked locations locally",
+            unlink_action,
+            "verify the link’s absence from the item and affected profile routes",
+            "an unsafe association that cannot be identified, unlinked or independently verified gone",
+            "If the complete saved profile list cannot be verified and an unsafe association remains possible",
+            "restrict the exact unsafe recording using a supported control",
+            "seek separate authorization for permanent removal",
+        )
+        for step in steps:
+            self.assertIn(step, correction)
+        offsets = [correction.index(step) for step in steps]
+        self.assertEqual(offsets, sorted(offsets))
+        self.assertIn("even when the media, details and audience match approval", correction)
+        self.assertIn("If a restriction leaves excess access or an unsafe association visible", correction)
+        self.assertIn("while an unapproved profile link remains saved, keep the link unresolved and hold dependent sharing", correction)
+        self.assertIn("after the latest save, unlink, restriction or removal", actual)
+        self.assertIn("Verify the visibility of the association separately from access to the audio and its details", actual)
+        self.assertIn("Check the preserved item locator and every affected linked route, including formerly linked profiles", actual)
+        self.assertIn("including any profile and association the route may reveal, even when you expect denial", actual)
+        entry = next(row for row in INVENTORY if row["recipe"] == recipe and row["action"] == unlink_action)
+        check_entry(text, entry["kind"], unlink_action, entry["checkpoint"])
+
+    def test_ancestry_audio_uses_same_actual_access_check_before_sharing(self):
+        text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
+        save = section(text, "## Save and verify the audio item")
+        verify = section(text, "### Verify the saved recording")
+        correction = section(text, "### Correct the saved recording")
+        recheck = "verify the exact tree, profile and approved audience again"
+        self.assertIn(recheck, save)
+        self.assertLess(save.index(recheck), save.index("select **Done**"))
+        gate = "(#verify-actual-recording-access)"
+        self.assertIn(gate + " before any dependent sharing", verify)
+        self.assertIn(gate + " for the final retained or removed state", correction)
+        actual = section(text, "### Verify actual recording access")
+        self.assertIn("separately authorized independent read-only view", actual)
+        self.assertIn("same recording and verified account", actual)
+        self.assertIn("before involving any viewer", actual)
+        self.assertIn("even when you expect denial", actual)
+        self.assertIn("each required retained viewer can open the item and play the cleared recording", actual)
+        self.assertIn("each affected excluded account or route", actual)
+        self.assertIn("For a permanent removal, verify denial along each affected former route", actual)
+        self.assertIn("Keep dependent sharing on hold if any required check fails or cannot be verified", actual)
+
+        audit_recipe = "ancestry-tree-invitation-and-access-audit.md"
+        self.assertIn(f"({audit_recipe}#verify-actual-access-from-the-approved-account)", actual)
+        audit = (RECIPES / audit_recipe).read_text(encoding="utf-8")
+        check = section(audit, "## Verify actual access from the approved account")
+        checkpoint, = [line for line in check.splitlines() if "<!-- privacy-gate: contact -->" in line]
+        self.assertIn("exact account, private channel, message, route and everything the account could reach", checkpoint)
+        self.assertIn("even for an expected denial", checkpoint)
+        self.assertIn("For a tree-wide check, send only the verified and approved tree locator and access question", checkpoint)
+        self.assertIn("For a required item check, send only the verified exact item locator separately approved for that route and the access question", checkpoint)
+
+    def test_ancestry_audio_verification_stops_before_delivery(self):
+        text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
+        actual = section(text, "### Verify actual recording access")
+        self.assertIn("End this workflow by reporting the verification result.", actual)
+        self.assertIn("Approval for a read-only check covers that observation only.", actual)
+        self.assertIn(
+            "Any later delivery of a retained item requires a separate [privacy gate](../SKILL.md#privacy-gate) "
+            "for the exact recording or link and accompanying details, the verified recipient, and the delivery channel.",
+            actual,
+        )
+        self.assertIn("Keep any delivery draft local until that separate authorization is complete.", actual)
+        self.assertNotIn("Share a retained item only after", actual)
+
+    def test_ancestry_audio_requires_a_release_before_selecting_an_interview(self):
+        text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
+        destination = section(text, "## Confirm the destination")
+        choose = destination.index("Use **Choose files** for a single recording")
+        gate = destination.index("<!-- privacy-gate: upload -->")
+        self.assertLess(gate, choose)
+        before_choice = destination[gate:choose]
+        self.assertIn("For an interview, verify its [recording consent, release and restrictions]", before_choice)
+        self.assertIn("before choosing a file, whether the narrator is living or deceased", before_choice)
+        self.assertIn("its upload to the intended Ancestry tree, profile and audience", before_choice)
+        self.assertIn("consent basis or release is unknown or the terms do not cover that use", before_choice)
+        save = section(text, "## Save and verify the audio item")
+        self.assertIn("check that any interview release covers the change", save[:save.index("select **Done**")])
+
+    def test_ancestry_audio_checks_transcription_scope_before_file_selection(self):
+        text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
+        destination = section(text, "## Confirm the destination")
+        before_choice = destination.split("Use **Choose files** for a single recording", 1)[0]
+        self.assertIn("automatic transcription in its app audio guide", before_choice)
+        self.assertIn("leave transcription for that upload route unverified", before_choice)
+        self.assertIn("Before selecting or otherwise submitting the file", before_choice)
+        self.assertIn("If transcription is possible or unverified", before_choice)
+        self.assertIn("require its verified release to cover automatic transcription of this exact recording or excerpt on Ancestry", before_choice)
+        self.assertIn("resulting text’s possible audience, separately from playback", before_choice)
+        self.assertIn("Keep the file local if transcription or its scope is outside authorization or cannot be cleared", before_choice)
+        saved = section(text, "### Verify the saved recording")
+        self.assertIn("generation and availability fall within the approval for transcription, even when all of the text is accurate", saved)
+        self.assertIn("a transcript appears outside its approved scope, use the [correction checks]", saved)
+        self.assertIn("If an interview release is narrowed or withdrawn, reassess the saved recording and transcript", saved)
+        correction = section(text, "### Correct the saved recording")
+        self.assertIn("preserve the prior authorization, the observed or unverified transcription and reach", correction)
+        self.assertIn("Keep that evidence through restriction or removal", correction)
+        self.assertIn("including accurate text from an interview cleared only for playback", correction)
+
+    def test_ancestry_audio_public_access_excludes_owner_and_invited_routes(self):
+        text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
+        actual = section(text, "### Verify actual recording access")
+        self.assertIn("neither owns the exact tree being tested nor has invited access to it", actual)
+        self.assertIn("unless the verified release covers everything that viewer could reach on the proposed route, even for an expected denial", actual)
+        self.assertIn("Use only the cleared public route to the exact recording", actual)
+        self.assertIn("including private access through a linked tree", actual)
+        self.assertIn("isolate the public route, mark public access unverified", actual)
+
+    def test_ancestry_audio_checks_saved_restriction_despite_unchanged_uncleared_content(self):
+        text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
+        correction = section(text, "### Correct the saved recording")
+        retained = correction.split("For a retained item, reopen the exact recording", 1)[1]
+        self.assertIn("confirm the saved restriction and record its exact scope", retained)
+        self.assertIn("Record any known unchanged uncleared content separately from the saved restriction", retained)
+        self.assertIn("Keep content correction and dependent sharing pending while that material remains uncleared", retained)
+        self.assertIn("proceed to the separately authorized access check below without repeating the same correction solely because that content is unchanged", retained)
+        self.assertNotIn("(#verify-the-saved-recording)", retained)
+        self.assertIn("If the correction reveals a new or changed exposure route", retained)
+        self.assertIn("use further separately authorized containment", retained)
+        actual = section(text, "### Verify actual recording access")
+        self.assertIn("Record containment separately and keep dependent sharing pending while any content issue remains", actual)
+        self.assertIn("Report a retained item as verified for sharing only after its full contents", actual)
+
+    def test_ancestry_audio_tracks_contact_and_checks_clearance_before_asking(self):
+        recipe = "ancestry-browser-audio-upload.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        header = text.split("\n---\n", 1)[0]
+        self.assertIn('"contact": ["contact"]', header)
+        actual = section(text, "### Verify actual recording access")
+        action = "ask the verified viewer to check the exact recording using only the cleared route"
+        entry = next(row for row in INVENTORY if row["recipe"] == recipe and row["action"] == action)
+        self.assertEqual(entry["kind"], "contact")
+        check_entry(text, "contact", action, entry["checkpoint"])
+        marker = "**Privacy gate:** <!-- privacy-gate: contact --> " + entry["checkpoint"]
+        before = actual[actual.index(marker):actual.index(action)]
+        self.assertIn("shared viewer-contact gate", before)
+        self.assertIn("verified account, private channel, message, exact route, item locator", before)
+        self.assertIn("unless the verified release covers everything that viewer could reach on the proposed route, even for an expected denial", before)
+        self.assertIn("Keep the request local if its scope or clearance is unresolved", before)
+        moved = text.replace(action, "", 1).replace(marker, action + "\n\n" + marker, 1)
+        with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+            check_entry(moved, "contact", action, entry["checkpoint"])
+
+    def test_ancestry_audio_audits_access_before_restricting_it(self):
+        recipe = "ancestry-browser-audio-upload.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        correction = section(text, "### Correct the saved recording")
+        audit_link = "(ancestry-tree-invitation-and-access-audit.md#restrict-confirmed-excess-access)"
+        self.assertIn(audit_link, correction)
+        invitations = correction.index("(ancestry-tree-invitation-and-access-audit.md#check-invitations-that-could-restore-withdrawn-access)")
+        self.assertLess(correction.index(audit_link), invitations)
+        restriction_steps = (
+            "follow the audit’s separately authorized narrower restriction",
+            "use the [full revocation for the exact account]",
+            "restrict the exact unsafe recording using a supported control",
+        )
+        step_entries = {entry["action"]: entry for entry in INVENTORY if entry["recipe"] == recipe}
+        marker = "**Privacy gate:** <!-- privacy-gate: publish --> Restricting"
+        for action in restriction_steps:
+            with self.subTest(action=action):
+                entry = step_entries[action]
+                self.assertEqual(entry["kind"], "publish")
+                self.assertLess(invitations, correction.index(action))
+                check_entry(text, entry["kind"], action, entry["checkpoint"])
+                moved = text.replace(action, "", 1).replace(marker, action + "\n\n" + marker, 1)
+                with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+                    check_entry(moved, entry["kind"], action, entry["checkpoint"])
+        self.assertIn("(ancestry-tree-invitation-and-access-audit.md#end-all-invited-access-for-the-exact-account)", correction)
+        self.assertIn("verify the saved restriction and actual retained and withdrawn capabilities separately", correction)
+        self.assertIn("verify loss of invited access from the exact account independently of saved roster readback", correction)
+
+    def test_ancestry_access_reduction_checks_invitation_regrant_separately(self):
+        text = (RECIPES / "ancestry-tree-invitation-and-access-audit.md").read_text(encoding="utf-8")
+        prerequisite = "(#check-invitations-that-could-restore-withdrawn-access)"
+        change = section(text, "## Verify a saved access change")
+        self.assertIn(prerequisite, change)
+        self.assertLess(change.index(prerequisite), change.index("Choose **Save Changes**"))
+        self.assertIn("You can proceed with the authorized reduction while an earlier invitation remains unresolved.", change)
+        self.assertIn("keep dependent sharing pending until both checks are complete", change)
+
+        shared = section(text, "### Check invitations that could restore withdrawn access")
+        for phrase in (
+            "exact tree and verified account",
+            "role capability or permission to see living people",
+            "separate authorization",
+            "independent evidence tied to the exact invitation",
+            "leaves the invitation unopened",
+            "an independent denial of current access as insufficient",
+        ):
+            with self.subTest(phrase=phrase):
+                self.assertIn(phrase, shared)
+        self.assertIn(prerequisite, section(text, "## End all invited access for the exact account"))
+        self.assertIn(prerequisite, section(text, "## Restrict confirmed excess access"))
+
+    def test_ancestry_retry_checks_wrong_address_even_when_current_row_is_correct(self):
+        text = (RECIPES / "ancestry-tree-invitation-and-access-audit.md").read_text(encoding="utf-8")
+        prerequisite = "[earlier-invitation check](#check-earlier-invitations-before-retrying)"
+        retry = section(text, "## Recover a missing invitation")
+        self.assertIn("Check earlier attempts even when the pending row for the intended recipient is correct.", retry)
+        self.assertIn("its delivery address or display name and any known accepting account separate", retry)
+        hold = retry.index("Keep Reinvite, a corrected invitation and every alternative route pending")
+        for action in (
+            "use the cleared route to ask the verified recipient",
+            "choose **Reinvite** from the row’s **Tools**",
+            "send a new invitation using the verified Ancestry display name or email address",
+            "use the [cleared link route above]",
+        ):
+            with self.subTest(action=action):
+                self.assertLess(hold, retry.index(action))
+        send = section(text, "## Send an invitation link to one recipient")
+        self.assertIn(prerequisite, send.split("**Privacy gate:**", 1)[0])
+        self.assertIn(prerequisite, retry.split("If delivery still fails,", 1)[1])
+
+    def test_familysearch_checks_interview_release_before_restore_or_replacement_upload(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(
+            encoding="utf-8"
+        )
+        recovery = section(text, "### 18. Recover a missing Memory from an independent copy")
+        for kind, action, checkpoint, audience, pending in (
+            ("publish", "choose **Actions > Move to My Memories**",
+             "Before restoring a deleted Memory, clear the item and its associations for the FamilySearch audience that may regain access.",
+             "everyone who may regain access", "Keep restoration pending"),
+            ("upload", "Select only the fully verified replacement file",
+             "A replacement photo, PDF or audio file can disclose living people’s details.",
+             "including the initial contributor-only upload", "Keep the replacement local and pending"),
+        ):
+            with self.subTest(kind=kind):
+                check_entry(recovery, kind, action, checkpoint)
+                before_action = recovery[recovery.index(checkpoint):recovery.index(action)]
+                gate = before_action.split("\n\n", 1)[0]
+                self.assertIn("family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing",
+                              gate)
+                for required in ("even if the narrator is deceased", "this exact recording or excerpt",
+                                 "on FamilySearch", "if the consent basis is unknown", audience, pending):
+                    self.assertIn(required, gate)
+                self.assertIn("verifying any required interview release", before_action)
+
+    def test_familysearch_clears_each_interview_before_selecting_a_memory_batch(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(
+            encoding="utf-8"
+        )
+        batch = section(text, "### Review a Memory batch and its audience")
+        checkpoint = "A batch upload sends the files, their embedded metadata, and the details you enter to FamilySearch."
+        action = "Select or drop the approved files only"
+        check_entry(batch, "upload", action, checkpoint)
+        gate = batch[batch.index(checkpoint):batch.index(action)].split("\n\n", 1)[0]
+        for required in ("Before selecting or dropping any files",
+                         "family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing",
+                         "each interview in the prospective batch, even if its narrator is deceased",
+                         "including the initial contributor-only upload",
+                         "keep the file local and exclude it from the prospective batch before selecting or dropping files"):
+            self.assertIn(required, gate)
+
+    def test_familysearch_confirmed_wrong_tag_blocks_reliance_without_requiring_restriction(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        verify = section(text, "#### Verify a saved Memory tag")
+        mismatch = verify.split("If a saved profile or box placement is confirmed wrong,", 1)
+        self.assertEqual(len(mismatch), 2)
+        unsafe, correction = mismatch
+        self.assertIn("Do the same for a confirmed unsafe profile or position mismatch.", unsafe)
+        self.assertIn("obtain authorization to restrict it and confirm the saved restriction", unsafe)
+        self.assertIn("pause work that relies on the tag", correction)
+        self.assertIn("even when the displayed name matches the approved wording and the mismatch exposes no uncleared information", correction)
+        hold = correction.index("pause work that relies on the tag")
+        readback = correction.index("Reopen the exact Memory after the authorized correction")
+        for gate in (
+            "[photo tag gate and adjustment](#tag-a-person-in-a-photo)",
+            "[authorized tag or profile removal](#remove-a-tag-or-profile-link)",
+        ):
+            with self.subTest(gate=gate):
+                self.assertLess(hold, correction.index(gate))
+                self.assertLess(correction.index(gate), readback)
+        self.assertIn("confirm the wrong association is gone and the required name, profile link, profile entry and box match", correction)
+        self.assertIn("Keep dependent work pending if authorization or any required readback is missing.", correction)
+
+        removal = section(text, "##### Remove a tag or profile link")
+        self.assertIn("For a confirmed error that exposes no uncleared information, keep the saved audience", removal)
+        self.assertIn("If an unsafe association is shared or you cannot verify the audience, obtain authorization to restrict", removal)
+        self.assertLess(removal.index("Obtain the user’s approval under"), removal.index("use the offered **Detach this tag**"))
+        self.assertLess(removal.index("use the offered **Detach this tag**"), removal.index("confirm the exact tag or profile link is absent"))
+
+    def test_familysearch_clears_the_remaining_living_tag_before_detaching(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        removal = section(text, "##### Remove a tag or profile link")
+        action = removal.index("use the offered **Detach this tag** control and confirm **Detach**")
+        before, after = removal[:action], removal[action:]
+        self.assertIn("An unattached tag containing that person’s name is visible to everyone who can see the Memory", before)
+        check = before.index("Before detaching a profile link for a living or possibly living person")
+        self.assertLess(check, before.index("Clear any wording that could remain for everyone in the full current saved audience"))
+        self.assertIn("If you cannot establish what will remain or its wording is outside that approval", before[check:])
+        self.assertIn("Obtain authorization to restrict it when needed and reopen it to verify **Private** with no Family Groups before continuing.", before[check:])
+        self.assertIn("If a required authorization or saved restriction cannot be verified, keep Detach pending.", before[check:])
+        self.assertIn("verify the exact remaining wording for the full saved audience", after)
+
+    def test_familysearch_rejects_a_denial_older_than_the_same_accounts_unwanted_access(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        reusable = section(text, "##### Use a current viewer access result")
+        self.assertIn("A reused denial must also follow the latest demonstrated unwanted access to that exact Memory by the same verified account", reusable)
+        self.assertIn("even if the saved settings and memberships stayed the same", reusable)
+        failure = section(text, "##### Act on a failed restriction")
+        self.assertIn("the time of its latest observed access and the saved scope at that observation", failure)
+        self.assertIn("If the item was already verified contributor-only when access was observed, keep that setting and leave the exposure unresolved.", failure)
+        recheck = section(text, "##### Recheck previously exposed accounts")
+        self.assertIn("[current viewer check requirements](#use-a-current-viewer-access-result)", recheck)
+        self.assertIn("Require a denial under the verified current settings after that account’s latest demonstrated unwanted access to this Memory.", recheck)
+        self.assertIn("Earlier denials leave the exposure unresolved even if the item is already contributor-only and the settings and memberships are unchanged.", recheck)
+        self.assertIn("Confirm each exact account’s denial under that saved scope before widening.", recheck)
+
+    def test_familysearch_rejects_a_grant_older_than_the_same_accounts_denial(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        reusable = section(text, "##### Use a current viewer access result")
+        self.assertIn("Use the latest conclusive applicable observation for that account and Memory.", reusable)
+        self.assertIn("A later denial supersedes an earlier grant even if the saved settings and memberships stayed the same.", reusable)
+        self.assertIn("If a later outcome or the order of applicable results and changes is unclear, leave access unverified until a fresh, separately cleared check.", reusable)
+
+    def test_gemini_still_keeps_temporary_mode_required_after_redaction(self):
+        text = (RECIPES / "ai-for-documentary-records.md").read_text(encoding="utf-8")
+        live_gate = "Gemini Live sends speech and, when the camera is on, the camera view to Google."
+        live_check = text.split(live_gate, 1)[1].split("\n\n", 1)[0]
+        self.assertIn("Keep Live off for any record about a living or possibly living person", live_check)
+        self.assertIn("even with redacted or pseudonymized inputs", live_check)
+
+        still_gate = "A still and the accompanying prompt go to Google when submitted in Gemini chat."
+        fallback = text.split(still_gate, 1)[1].split(
+            "Generating a gallery transcript gives Ancestry", 1
+        )[0]
+        requirement = fallback.index("If the still or prompt is based on a record about a living or possibly living person")
+        verification = fallback.index("before entering the prompt or opening the attachment picker")
+        regular = fallback.index("Use a fresh regular chat only when Temporary chat is not required")
+        attachment = fallback.index("Choose **Add files** → **Photos**")
+        self.assertIn("answer the [privacy gate](../SKILL.md#privacy-gate) for both", fallback[:requirement])
+        self.assertIn("even if both inputs have been redacted or pseudonymized", fallback[requirement:verification])
+        self.assertIn("Confirm the Temporary chat indicator in the exact conversation", fallback[requirement:verification])
+        self.assertIn("Keep both inputs local if the required mode or isolation cannot be verified", fallback[verification:regular])
+        self.assertIn("cannot use past-chat memory or personal connected context", fallback[regular:attachment])
+        self.assertLess(verification, attachment)
+
+    def test_notebooklm_video_checks_studio_sources_and_separate_notebook_intake(self):
+        text = (RECIPES / "ai-for-documentary-records.md").read_text(encoding="utf-8")
+        video = section(text, "### Prepare a source-based Video Overview")
+        self.assertIn("Where your exact Studio setup offers a per-item source list", video)
+        self.assertIn("verify the actual list for this generation", video)
+        check_entry(video, "third-party-tool",
+                    "add only the exact cleared source copies and titles to the dedicated notebook",
+                    "Adding source copies to a separate Gemini Notebook sends their titles and contents to Google through the destination notebook.")
+        expected = (
+            "Verify that its full source list matches the cleared set",
+            "verify the effective source set and any notes, prior context or handoff",
+            "Keep the work local if the source set or its isolation from uncleared context cannot be verified",
+            "enter the exact cleared prompt",
+            "choose **Generate** only after confirming the match",
+        )
+        positions = [video.index(step) for step in expected]
+        self.assertEqual(positions, sorted(positions))
+
+    def test_chatgpt_checks_actual_saved_photos_before_first_and_follow_up_attachments(self):
+        text = (RECIPES / "ai-for-documentary-records.md").read_text(encoding="utf-8")
+        photo = text.split("The photograph and any follow-up names, family details", 1)[1].split(
+            "Before starting Live on Android", 1
+        )[0]
+        prep = photo.index("Before the first ChatGPT attachment or any follow-up with a photo")
+        first = photo.index("For a first pass on a historical photograph")
+        follow_up = photo.index("For the follow-up, prepare the evidence and prompt locally")
+        for required in (
+            "family-photograph-attribution-and-dating.md#recover-the-camera-location-from-a-file",
+            "build the delivery copy from cleared pixels and approved metadata",
+            "After the last edit and save, independently decode the exact saved copy",
+            "inspect the full stored frame",
+            "Confirm the file contains only the intended frame",
+            "every embedded preview or thumbnail",
+            "Inspect the saved file for identifying metadata",
+            "Keep the copy local if you cannot verify the saved pixels, previews or metadata",
+        ):
+            self.assertIn(required, photo[prep:first])
+        self.assertIn("Apply the saved-file checks above to the exact first photo", photo[first:follow_up])
+        self.assertLess(photo.index("clearing both inputs and verifying the required conversation mode"),
+                        photo.index("attach the exact cleared copy"))
+        follow_check = photo.index("apply the same saved-file checks to every proposed photo", follow_up)
+        follow_clearance = photo.index("Before entering text or attaching a file, clear the complete prompt", follow_up)
+        follow_attach = photo.index("select and attach only that copy", follow_up)
+        self.assertLess(follow_check, follow_clearance)
+        self.assertLess(follow_clearance, follow_attach)
+        self.assertIn("visual observations you checked against the original", photo[follow_up:follow_clearance])
+        self.assertIn("including when the photo must be supplied again in a fresh chat", photo[follow_attach:])
+
+    def test_chatgpt_photo_fallback_preserves_the_temporary_mode_check(self):
+        text = (RECIPES / "ai-for-documentary-records.md").read_text(encoding="utf-8")
+        first_pass = text.split("For a first pass on a historical photograph", 1)[1].split("\n\n", 1)[0]
+        attach = first_pass.index("attach the exact cleared copy")
+        self.assertIn("regular ChatGPT conversation only for inputs eligible for regular chat", first_pass[:attach])
+        self.assertIn("even after redaction or pseudonymization", first_pass[:attach])
+        self.assertIn("confirm a fresh temporary chat before supplying either", first_pass[:attach])
+        follow_up = text.split("For the follow-up, prepare the evidence and prompt locally", 1)[1].split(
+            "Before starting Live on Android", 1
+        )[0]
+        clearance = follow_up.index("Before entering text or attaching a file, clear the complete prompt")
+        mode = follow_up.index("Confirm the required mode in the exact conversation")
+        attach = follow_up.index("select and attach only that copy")
+        send = follow_up.index("Send only the exact cleared follow-up prompt")
+        self.assertIn("Keep all proposed inputs local until the combined clearance and conversation checks below pass", follow_up[:clearance])
+        self.assertNotIn("supply the verified copy or observations anew", follow_up[:clearance])
+        self.assertIn("visual observations you checked against the original", follow_up[:clearance])
+        self.assertIn("Keep the earlier chat’s transcript and unchecked AI suggestions local", follow_up[:clearance])
+        self.assertIn("each photo or verified observation and any earlier context", follow_up[clearance:mode])
+        self.assertIn("require a fresh temporary chat even after redaction or pseudonymization", follow_up[clearance:mode])
+        self.assertIn("verify its isolation from uncleared context", follow_up[mode:attach])
+        self.assertIn("check for **+ → Add photos & files** in the verified mode", follow_up[mode:attach])
+        self.assertIn("Verify the exact cleared copy in the picker before selecting it", follow_up[mode:attach])
+        self.assertIn("Keep the image-dependent follow-up local", follow_up[mode:attach])
+        self.assertLess(clearance, mode)
+        self.assertLess(mode, attach)
+        self.assertLess(attach, send)
+        self.assertIn("including when the photo must be supplied again in a fresh chat", follow_up[attach:send])
+        self.assertIn("including the verified observations for a text-only question", follow_up[send:])
+        self.assertIn("In a fresh chat, include those observations anew in that cleared prompt", follow_up[send:])
+
+    def test_familysearch_album_checks_the_exact_items_before_every_add_or_drop(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        album = section(text, "### Assemble a FamilySearch album")
+        selection = album.index("For any **Add** or drop, match every item")
+        before = album[:album.index("click **Add** for the verified Gallery selection")]
+        self.assertIn("its complete saved membership by verified Memory references", before)
+        self.assertIn("all and only those approved items are selected for the exact destination", before[selection:])
+        self.assertIn("A selection count, matching title or thumbnail alone leaves identity unverified", before[selection:])
+        self.assertIn("If you cannot confirm the exact selection or destination, keep the action pending", before[selection:])
+        for action in ("click **Add** for the verified Gallery selection", "click **Add** for the verified single Memory",
+                       "release when the album name changes color"):
+            self.assertLess(selection, album.index(action))
+        self.assertIn("Verify that the open Memory is the exact cleared item", album)
+        self.assertIn("verify the full selected set and intended album before starting", album)
+
+    def test_familysearch_album_flags_an_unexpected_saved_item_at_the_same_count(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        album = section(text, "### Assemble a FamilySearch album")
+        readback = album.index("Compare the complete saved membership by exact Memory reference")
+        self.assertIn("the baseline plus all and only the approved additions", album[readback:])
+        self.assertIn("the newly saved entries are A and C, record B as missing and C as unexpected", album[readback:])
+        keep_pending = album.index("Hold further additions, routine viewer contact and sharing", readback)
+        self.assertIn("[authorized album membership removal](#remove-a-memory-from-an-album-you-manage)", album[keep_pending:])
+        self.assertIn("Do not retry an uncertain batch", album[keep_pending:])
+        share = album.index("open the album’s **Share** control and send the link")
+        self.assertLess(keep_pending, share)
+        self.assertIn("Once the membership comparison succeeds", album[keep_pending:share])
+
+    def test_familysearch_album_sharing_requires_current_cleared_viewer_access(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        album = section(text, "### Assemble a FamilySearch album")
+        share = album.index("open the album’s **Share** control and send the link")
+        check = album.index("Once the membership comparison succeeds")
+        self.assertLess(check, share)
+        before_share = album[check:share]
+        for required in ("[local association check](#inspect-a-memory-before-widening-or-contacting-viewers)",
+                         "[current viewer check and contact gate](#use-a-current-viewer-access-result)",
+                         "the verified locator and the intended viewer’s exact verified account",
+                         "Clear the complete reachable album scope for that viewer before sending anything",
+                         "current independent result", "Hold sharing if the required result is stale or unverified"):
+            self.assertIn(required, before_share)
+
+    def test_familysearch_rechecks_former_album_exposure_after_membership_removal(self):
+        recipe = "familysearch-practical-record-workflows.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        remove = section(text, "##### Remove a Memory from an album you manage")
+        preserve = "Before restricting the original or removing an unsafe membership, preserve the exact album locator"
+        self.assertIn(preserve, remove)
+        self.assertLess(remove.index(preserve), remove.index("**Actions > Remove From Album**"))
+        self.assertIn("account known to have reached unapproved album information", remove)
+        recheck = section(text, "##### Verify an album correction from a formerly exposed account")
+        action = "ask the verified former viewer to recheck the exact album along the recorded routes"
+        entry = next(row for row in INVENTORY if row["recipe"] == recipe and row["action"] == action)
+        self.assertEqual(entry["kind"], "contact")
+        check_entry(text, entry["kind"], action, entry["checkpoint"])
+        self.assertIn("After verifying the corrected saved album membership", recheck)
+        self.assertIn("original album locator and each recorded affected route", recheck)
+        self.assertIn("everything else the account could reach for each check even when denial is expected", recheck)
+        self.assertIn("If any scope or permission is unresolved, keep the request and locator local.", recheck)
+        self.assertIn("Ask for the access result only and keep the observation read-only", recheck)
+        self.assertIn("demonstrated unwanted access by that account", recheck)
+        self.assertIn("routine viewer contact and sharing until the applicable former-account checks are verified", recheck)
+        album = section(text, "### Assemble a FamilySearch album")
+        before_share = album.split("open the album’s **Share** control and send the link", 1)[0]
+        self.assertIn("(#verify-an-album-correction-from-a-formerly-exposed-account) before a dependent retry or release", before_share)
+        self.assertIn("applicable former album viewer checks are current and verified", before_share)
+
+    def test_familysearch_rejects_an_access_result_from_before_restoration(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        reusable = section(text, "##### Use a current viewer access result")
+        self.assertIn("A reused grant or denial must postdate the latest restoration of the exact Memory", reusable)
+        self.assertIn("even if its locator, contents, associations, settings and memberships match their pre-deletion values", reusable)
+        self.assertIn("A change followed by a return to the same recorded state still requires a newer result", reusable)
+        recovered = section(text, "#### Check a saved Memory before contacting viewers")
+        self.assertIn("For a restored original with a record of unwanted access, use the [same-account rechecks](#recheck-previously-exposed-accounts)", recovered)
+        recheck = section(text, "##### Recheck previously exposed accounts")
+        self.assertIn("unless a denial from that same account meets the [current viewer check requirements](#use-a-current-viewer-access-result)", recheck)
+
+    def test_familysearch_requires_current_memory_access_before_album_additions(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        album = section(text, "### Assemble a FamilySearch album")
+        check = album.index("Before adding each Memory, establish its applicable actual access")
+        first_add = album.index("click **Add** for the verified Gallery selection")
+        self.assertLess(check, first_add)
+        before_add = album[check:first_add]
+        self.assertIn("(#use-a-current-viewer-access-result)", before_add)
+        self.assertIn("existing viewers who could discover the destination album through the Memory", before_add)
+        self.assertIn("including the album title, associated identifying details and other Memories", before_add)
+        self.assertIn("Keep the addition pending if a required current viewer result", before_add)
+        self.assertIn("Check the saved album and its resulting access separately after the addition", before_add)
+
+    def test_familysearch_acts_on_an_unverified_narrowing_with_possible_access(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        visibility = section(text, "#### Change saved Memory visibility")
+        branch = visibility.split("After a narrowing-only save", 1)
+        self.assertEqual(len(branch), 2)
+        self.assertIn("its scope cannot be verified and former viewers may still reach the item", branch[1])
+        self.assertIn("alert the user immediately", branch[1])
+        self.assertIn("Preserve the original audience and prior access evidence for the exact Memory.", branch[1])
+        self.assertIn("[separately authorized restriction and verification steps](#check-a-saved-memory-before-contacting-viewers)", branch[1])
+        self.assertIn("carry forward every outstanding removal", branch[1])
+
+    def test_familysearch_detach_holds_on_unresolved_access_despite_private_settings(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        workflow = section(text, "#### Remove an unsafe Memory association")
+        self.assertIn("Hold release and routine viewer contact while an unsafe association remains unresolved.", workflow)
+        self.assertIn("[separately authorized read-only denial check](#recheck-previously-exposed-accounts)", workflow)
+        removal = section(text, "##### Remove a tag or profile link")
+        before_detach = removal.split("use the offered **Detach this tag**", 1)[0]
+        guard = before_detach.split("If detaching could leave a name", 1)
+        self.assertEqual(len(guard), 2)
+        self.assertIn("even if the Memory is saved as **Private** with no Family Groups", guard[1])
+        self.assertIn("(#recheck-previously-exposed-accounts)", guard[1])
+        self.assertIn("It must follow that account’s latest demonstrated access, including any unwanted access.", guard[1])
+        self.assertIn("Keep Detach pending when a required current denial is unavailable", guard[1])
+        self.assertIn("For a separately approved removal of the entire tag", removal)
+        recheck = section(text, "##### Recheck previously exposed accounts")
+        denial_check = recheck.index("For a denial check before Detach")
+        contact_gate = recheck.index("<!-- privacy-gate: contact -->")
+        request = recheck.index("Request a fresh denial check from each verified account")
+        self.assertLess(denial_check, contact_gate)
+        self.assertLess(contact_gate, request)
+        scope = recheck[denial_check:contact_gate]
+        self.assertIn("exact unchanged Memory with the tag still attached", scope)
+        self.assertIn("Verify the saved visibility and Family Groups", scope)
+        self.assertIn("same verified account that remains excluded", scope)
+        self.assertIn("every file, association, name and other identifying detail the account could reach", scope)
+        self.assertIn("even if the association remains unsafe for ordinary sharing", scope)
+        self.assertIn("Keep Detach pending if any part of that reach or clearance is unknown", scope)
+        self.assertIn("including permission from each living person whose information could be seen", recheck[contact_gate:request])
+        self.assertIn("after that account’s latest demonstrated unwanted access", recheck[request:])
+
+    def test_familysearch_checks_withdrawal_of_previously_approved_access_before_detach(self):
+        recipe = "familysearch-practical-record-workflows.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        removal = section(text, "##### Remove a tag or profile link")
+        withdrawal = removal.index("When Detach relies on a restriction to protect the name")
+        detach = removal.index("use the offered **Detach this tag**")
+        before_detach = removal[withdrawal:detach]
+        self.assertIn("including Public access, previously selected Family Groups and overall access", before_detach)
+        self.assertIn("formerly approved access to the Memory when the living name was hidden", before_detach)
+        self.assertIn("under the verified restricted settings, with the tag still attached", before_detach)
+        self.assertIn("Keep Detach pending if a required withdrawal is unverified", before_detach)
+
+        recheck = section(text, "##### Recheck previously exposed accounts")
+        check_scope = recheck.index("For a withdrawal required before Detach")
+        gate = recheck.index("<!-- privacy-gate: contact -->")
+        action = "For each applicable withdrawal before Detach, request a denial check from a cleared former viewer"
+        request = recheck.index(action)
+        self.assertLess(check_scope, gate)
+        self.assertLess(gate, request)
+        self.assertIn("prior-access, same-account and viewer-isolation criteria", recheck[check_scope:gate])
+        self.assertIn("even when the restrictions are temporary", recheck[check_scope:gate])
+        self.assertIn("If a qualifying denial or its clearance is unavailable, keep Detach pending.", recheck[request:])
+        entry, = [entry for entry in INVENTORY if entry["recipe"] == recipe and entry["action"] == action]
+        check_entry(text, "contact", action, entry["checkpoint"])
+        marker = "**Privacy gate:** <!-- privacy-gate: contact --> " + entry["checkpoint"]
+        moved = text.replace(action, "", 1).replace(marker, action + "\n\n" + marker, 1)
+        with self.assertRaisesRegex(AssertionError, "checkpoint comes after the action"):
+            check_entry(moved, "contact", action, entry["checkpoint"])
+
+    def test_familysearch_detach_checks_every_former_account_after_a_group_denial(self):
+        recipe = "familysearch-practical-record-workflows.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        removal = section(text, "##### Remove a tag or profile link")
+        before_detach = removal.split("use the offered **Detach this tag**", 1)[0]
+        self.assertIn("every known former account that remains excluded", before_detach)
+        self.assertIn("whose prior access was authorized while the linked name was hidden", before_detach)
+        recheck = section(text, "##### Recheck previously exposed accounts")
+        action = "Before Detach, request a current denial from each verified former account that remains excluded"
+        self.assertIn(action, recheck)
+        detach_check = recheck.split(action, 1)[1].split("\n\n", 1)[0]
+        self.assertIn("Obtain separate clearance for each check", detach_check)
+        self.assertIn("with the tag still attached", detach_check)
+        self.assertIn("A denial from a different viewer only establishes that viewer’s result", detach_check)
+        self.assertIn("Keep Detach pending if any required account, clearance or denial is unverified", detach_check)
+        entry = next(row for row in INVENTORY if row["recipe"] == recipe and row["action"] == action)
+        check_entry(text, "contact", action, entry["checkpoint"])
+
+    def test_familysearch_rechecks_each_exposed_account_after_narrowing(self):
+        text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
+        verify = section(text, "##### Verify access after changing visibility")
+        self.assertIn("After any saved visibility or Family Group change, including a narrowing-only save", verify)
+        self.assertIn("every verified account that previously had unwanted access and remains excluded", verify)
+        self.assertIn("Require a denial under the latest saved scope from each of those accounts", verify)
+        self.assertIn("even if a different viewer has already verified a group withdrawal", verify)
+        self.assertIn("Keep actions that depend on the saved scope on hold until all required same-account checks succeed", verify)
+        recheck = section(text, "##### Recheck previously exposed accounts")
+        self.assertIn("including a change that only narrows access", recheck)
+        self.assertIn("A result from a different member of the same Family Group leaves the exposed account’s access unverified", recheck)
+
     def test_inventory_entries_are_well_formed(self):
         self.assertTrue(INVENTORY)
         for entry in INVENTORY:

@@ -1070,20 +1070,8 @@
  {
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "publish",
-  "action": "Upload the chosen PDF to Memories, explicitly select its visibility, and verify the saved setting",
-  "checkpoint": "Before adding a research report, choose who needs to read it and answer the privacy gate in `SKILL.md`"
- },
- {
-  "recipe": "familysearch-practical-record-workflows.md",
-  "kind": "publish",
   "action": "put a self-contained, shareable evidence summary and underlying citations in visible source/reason fields",
   "checkpoint": "Before adding a research report, choose who needs to read it and answer the privacy gate in `SKILL.md`"
- },
- {
-  "recipe": "familysearch-practical-record-workflows.md",
-  "kind": "upload",
-  "action": "check the intended image or complete story before using an available restore/upload",
-  "checkpoint": "A restored photo or story may show or name living"
  },
  {
   "recipe": "french-departmental-record-routing.md",
@@ -5712,18 +5700,6 @@
   "checkpoint": "A story’s title, text and images can name or depict living people"
  },
  {
-  "recipe": "familysearch-practical-record-workflows.md",
-  "kind": "link",
-  "action": "Use **Add Image** to attach up to 10 photos from your files or the Gallery",
-  "checkpoint": "A story’s title, text and images can name or depict living people"
- },
- {
-  "recipe": "familysearch-practical-record-workflows.md",
-  "kind": "publish",
-  "action": "choose the visibility approved for the story",
-  "checkpoint": "A story’s title, text and images can name or depict living people"
- },
- {
   "recipe": "filae-historical-record-search.md",
   "kind": "third-party-tool",
   "action": "Run a Filae person search",
@@ -8487,12 +8463,6 @@
   "recipe": "ai-for-documentary-records.md",
   "kind": "third-party-tool",
   "action": "For a first pass on a historical photograph",
-  "checkpoint": "The photograph and any follow-up names, family details, document excerpts or comparison photos go to OpenAI through ChatGPT."
- },
- {
-  "recipe": "ai-for-documentary-records.md",
-  "kind": "third-party-tool",
-  "action": "For the follow-up, clear the gate for the added material",
   "checkpoint": "The photograph and any follow-up names, family details, document excerpts or comparison photos go to OpenAI through ChatGPT."
  },
  {
@@ -19428,6 +19398,612 @@
   "checkpoint": "A full-text query sends the exact terms to the Deutsches Zeitungsportal."
  },
  {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "Upload the chosen PDF to Memories and explicitly select **Private** with no Family Groups before finishing",
+  "checkpoint": "Before adding a research report, choose who needs to read it and answer the privacy gate in `SKILL.md`"
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "select the exact PDF through Add New Memory Source",
+  "checkpoint": "Before adding a research report, choose who needs to read it and answer the privacy gate in `SKILL.md`"
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "choose **Make Private** and select **Save Visibility**",
+  "checkpoint": "A story’s title, text and images can name or depict living people"
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "Use **Add Image** to attach up to 10 photos from the approved files or verified Gallery items",
+  "checkpoint": "A story’s title, text and images can name or depict living people"
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "Set each new story photo to **Private** with no Family Groups selected",
+  "checkpoint": "Saving a new story photo can expose the file and its identifying details under that photo’s own visibility."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "select and attach only that copy",
+  "checkpoint": "The photograph and any follow-up names, family details, document excerpts or comparison photos go to OpenAI through ChatGPT."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "Send only the exact cleared follow-up prompt",
+  "checkpoint": "The photograph and any follow-up names, family details, document excerpts or comparison photos go to OpenAI through ChatGPT."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "upload",
+  "action": "Select or drop the approved files only",
+  "checkpoint": "A batch upload sends the files, their embedded metadata, and the details you enter to FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "Choose **Private** with no Family Groups selected for every item",
+  "checkpoint": "Batch visibility choices can expose the files and identifying details to anyone or to selected Family Groups."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "In the website Memory Viewer, open the photo and select the area to tag.",
+  "checkpoint": "Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "For a tag you created, use **Tagged People > gear > Move or Resize this Tag** to adjust the box",
+  "checkpoint": "Entering or adjusting a person tag sends identifying text and a profile or photo association to FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For an item approved and saved as Public, ask a cleared non-contributor without Family Group access",
+  "checkpoint": "A viewer-check request can disclose the Memory URL and family associations to the recipient. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each approved group in the saved audience, ask a cleared non-contributor whose access can come only through that group",
+  "checkpoint": "A viewer-check request can disclose the Memory URL and family associations to the recipient. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "Use the pencil beside **Visibility** to change a saved Memory",
+  "checkpoint": "Changing a saved Memory’s audience can expose the file, the people shown or named, and its displayed associations to additional FamilySearch viewers. Keep the narrower setting if the proposed audience’s reachable contents or associations cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "After changing an item to Public, ask a cleared non-contributor outside all previously and currently selected Family Groups",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association, and a failed restriction can expose the full Memory. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "After changing a Public Memory to Private, with or without Family Groups, ask a cleared non-contributor",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association, and a failed restriction can expose the full Memory. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each newly added or retained Family Group, ask a cleared non-contributor whose access can come only through that group",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association, and a failed restriction can expose the full Memory. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each removed group, ask a cleared non-contributor from that group",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association, and a failed restriction can expose the full Memory. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask that viewer to try the exact item",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association, and a failed restriction can expose the full Memory. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each applicable withdrawal before Detach, request a denial check from a cleared former viewer",
+  "checkpoint": "A same-account denial request can expose the Memory locator, full item and reachable associations to a previously exposed account or one whose access should now be withdrawn."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "Before Detach, request a current denial from each verified former account that remains excluded",
+  "checkpoint": "A same-account denial request can expose the Memory locator, full item and reachable associations to a previously exposed account or one whose access should now be withdrawn."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "Request a fresh denial check from each verified account that demonstrated unwanted access",
+  "checkpoint": "A same-account denial request can expose the Memory locator, full item and reachable associations to a previously exposed account or one whose access should now be withdrawn."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "choose **Actions > Move to My Memories**",
+  "checkpoint": "Before restoring a deleted Memory, clear the item and its associations for the FamilySearch audience that may regain access."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "restrict the affected item with the pencil beside **Visibility**",
+  "checkpoint": "Changing a saved Memory’s visibility changes who can see that item and its associations."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For an item approved and saved as Public, ask a cleared non-contributor outside the item’s Family Groups",
+  "checkpoint": "A saved Memory access check can disclose the exact item link, its contents and family associations. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each approved Family Group on the saved item, ask a cleared non-contributor",
+  "checkpoint": "A saved Memory access check can disclose the exact item link, its contents and family associations. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask each viewer to confirm they can read its text",
+  "checkpoint": "A saved Memory access check can disclose the exact item link, its contents and family associations. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "click **Add** for the verified Gallery selection",
+  "checkpoint": "An album name and its item associations can disclose"
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "click **Add** for the verified single Memory",
+  "checkpoint": "An album name and its item associations can disclose"
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "release when the album name changes color",
+  "checkpoint": "An album name and its item associations can disclose"
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "From a verified profile in that tree, open the Networks area",
+  "checkpoint": "The Network creation form asks for a name and optional description, and the saved Network is tied to one tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "Search the linked tree by the verified census name",
+  "checkpoint": "The linked tree’s person finder asks for a name."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "For an identified existing profile, save the person to the Network",
+  "checkpoint": "Selecting and saving an existing linked-tree profile adds that person to the Ancestry Network."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "publish",
+  "action": "For an identified neighbor with no matching profile, choose",
+  "checkpoint": "Creating a new participant stores their details in both the Network and its linked tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "use the record’s **Save** control for that profile.",
+  "checkpoint": "Saving the census to a profile attaches the record and may add facts to that profile in Ancestry."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "link",
+  "action": "use **Add selected sources** for the checked census entry",
+  "checkpoint": "The Network adds a source already saved to a participant, and that source in the linked tree follows the tree’s privacy settings."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "publish",
+  "action": "apply the authorized correction only to the exact saved item",
+  "checkpoint": "An audience correction can change who sees the Network, linked-tree profile or census source. Correcting a census attachment can also change the citation or facts saved in the linked tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "publish",
+  "action": "use **Remove from network** for that exact citation",
+  "checkpoint": "An audience correction can change who sees the Network, linked-tree profile or census source. Correcting a census attachment can also change the citation or facts saved in the linked tree."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "start the spoken Gemini Live session and turn on the camera only for the view you checked",
+  "checkpoint": "Gemini Live sends speech and, when the camera is on, the camera view to Google."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "Select only the exact final local copy you verified",
+  "checkpoint": "A still and the accompanying prompt go to Google when submitted in Gemini chat."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "Choose **add files** → **photos** only after confirming the required chat mode",
+  "checkpoint": "A still and the accompanying prompt go to Google when submitted in Gemini chat."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "Send only the exact cleared prompt",
+  "checkpoint": "A still and the accompanying prompt go to Google when submitted in Gemini chat."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "After clearing the gate where required, open a person's card in an unshared tree and choose **More options**",
+  "checkpoint": "A custom tree tag is saved against the selected profile in that Ancestry tree."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "third-party-tool",
+  "action": "use the tag controls above to create or apply a custom **Floating** tag",
+  "checkpoint": "A custom tree tag is saved against the selected profile in that Ancestry tree."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "Once the capture destination is cleared, take a sharp still",
+  "checkpoint": "An automatic photo backup can send the unredacted still to a cloud photo library before the Gemini check."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "export",
+  "action": "use **Invite link** → **Copy link**",
+  "checkpoint": "A copied invitation URL can reach other devices or a clipboard service."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "send its link only through a private channel you have verified belongs to that person",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the verified recipient to wait for your go-ahead before opening or accepting the copied invitation",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the recipient to reconfirm the active account in the exact browser profile or app session that opened the link",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "Give the go-ahead to accept the copied invitation",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "use the cleared route to ask the verified recipient to wait for your confirmation before opening or accepting the retry",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "choose **Reinvite** from the row’s **Tools**",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "publish",
+  "action": "choose **Remove from list** for that exact earlier row",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "send a new invitation using the verified Ancestry display name or email address",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "use the [cleared link route above](#send-an-invitation-link-to-one-recipient) for the same verified person",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the cleared recipient whether this exact invitation was already accepted and which account accepted it",
+  "checkpoint": "An unsafe invitation may already have granted access to the tree or to profiles of living people."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "publish",
+  "action": "choose **Remove from list** on the exact pending invitation row",
+  "checkpoint": "An unsafe invitation may already have granted access to the tree or to profiles of living people."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "publish",
+  "action": "choose **Remove** for the exact verified account and select **Save Changes**",
+  "checkpoint": "Removing a collaborator changes that account’s invited access to this tree."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the cleared account holder to report only whether the invited access remains",
+  "checkpoint": "Removing a collaborator changes that account’s invited access to this tree."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "publish",
+  "action": "Choose **Save Changes**, reopen **Invitations**",
+  "checkpoint": "Changing someone’s role or ability to see living people changes what that person can view or edit in the tree."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "publish",
+  "action": "apply the approved restriction and choose **Save Changes** for that account",
+  "checkpoint": "Restricting a collaborator changes what that account can see or do on the tree."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the cleared collaborator to open the exact approved tree from **Trees** in that same account",
+  "checkpoint": "A request to verify access can disclose the tree and family associations."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the collaborator to report the result of the living-profile access check separately",
+  "checkpoint": "A request to verify access can disclose the tree and family associations."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the cleared collaborator to report the result for that specific capability",
+  "checkpoint": "A request to verify access can disclose the tree and family associations."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "use the cleared route to confirm the approved account in the exact browser profile or app session that will accept this retry",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "Give the go-ahead for this pending retry",
+  "checkpoint": "A retry can expose the same tree to a new address, account or link recipient."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "have them confirm that they are signed in to the approved Ancestry account",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the recipient which account was signed in when they accepted this specific invitation",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "ask the verified recipient to wait before opening or accepting the direct invitation",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "choose **Send Invites**",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-tree-invitation-and-access-audit.md",
+  "kind": "contact",
+  "action": "Recheck the active account in that exact accepting session through the cleared channel before giving the go-ahead for this direct invitation",
+  "checkpoint": "An invitation may give the recipient access to tree details and living profiles permitted by the chosen role."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "upload",
+  "action": "Use **Choose files** for a single recording",
+  "checkpoint": "Choosing the file can send the recording to Ancestry."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "Enter the approved **Title** and **Description** where offered.",
+  "checkpoint": "Saving can make the recording and its title and description visible to the tree audience."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "select **Done** to save the recording",
+  "checkpoint": "Saving can make the recording and its title and description visible to the tree audience."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "restrict the exact unsafe recording using a supported control",
+  "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "remove the exact unsafe recording using the verified removal control",
+  "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "choose **Delete audio** and confirm **Delete**",
+  "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "follow the audit’s separately authorized narrower restriction",
+  "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "use the [full revocation for the exact account]",
+  "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "publish",
+  "action": "choose **Unlink Person** only if that control is offered",
+  "checkpoint": "Restricting access changes who can open the recording. Unlinking changes where it appears and can leave it available through the tree or other profiles."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "contact",
+  "action": "ask the verified viewer to check the exact recording using only the cleared route",
+  "checkpoint": "A viewer request can expose the exact recording locator and linked family associations."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "Open **Studio > Video Overview** in an authorized notebook",
+  "checkpoint": "Generating a Video Overview sends the selected source material and your steering prompt to Google."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "enter the exact cleared prompt",
+  "checkpoint": "Generating a Video Overview sends the selected source material and your steering prompt to Google."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "choose **Generate** only after confirming the match",
+  "checkpoint": "Generating a Video Overview sends the selected source material and your steering prompt to Google."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "upload",
+  "action": "Select only the fully verified replacement file",
+  "checkpoint": "A replacement photo, PDF or audio file can disclose living people’s details."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "publish",
+  "action": "Choose **Private** with no Family Groups for the replacement file",
+  "checkpoint": "The replacement file’s visibility and Family Groups determine who can see it and its identifying details."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask a cleared viewer to check the exact photograph",
+  "checkpoint": "A saved Memory access check can disclose the exact item link, its contents and family associations. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "export",
+  "action": "Strip GPS coordinates and other identifying metadata from a local delivery copy",
+  "checkpoint": "An editor can save a delivery copy or recovery file to a location under backup or sync."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "export",
+  "action": "export a fresh opaque still to the verified folder",
+  "checkpoint": "An editor can save a delivery copy or recovery file to a location under backup or sync."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "export",
+  "action": "export a fresh, flattened single-image file containing only the cleared pixels to the verified folder",
+  "checkpoint": "An editor can save a delivery copy or recovery file to a location under backup or sync."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "export",
+  "action": "Save a local copy of the final prompt before generating",
+  "checkpoint": "Saving the steering prompt can expose names and relationships through backup or sync."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "use **Tagged People > gear > Delete** for that exact tag",
+  "checkpoint": "Removing a Memory tag or profile link changes the saved association on FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "use the offered **Detach this tag** control and confirm **Detach**",
+  "checkpoint": "Removing a Memory tag or profile link changes the saved association on FamilySearch."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "choose **Actions > Remove From Album**",
+  "checkpoint": "Removing a Memory from an album changes its membership in that album."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "ask the verified former viewer to recheck the exact album along the recorded routes",
+  "checkpoint": "A correction check can expose the album locator, title, Memories and family associations to a former viewer."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "choose **Tag People** and type the cleared name",
+  "checkpoint": "Tagging a person in a story or audio file sends a name or profile association to FamilySearch and can expose it to Memory viewers."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "select that profile and click **Tag Selected**",
+  "checkpoint": "Tagging a person in a story or audio file sends a name or profile association to FamilySearch and can expose it to Memory viewers."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "choose **Add New > Tag Selected**",
+  "checkpoint": "Tagging a person in a story or audio file sends a name or profile association to FamilySearch and can expose it to Memory viewers."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "choose **Attach to Tree** for that tag",
+  "checkpoint": "Tagging a person in a story or audio file sends a name or profile association to FamilySearch and can expose it to Memory viewers."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "contact",
+  "action": "ask the separately cleared non-invited viewer to check the exact saved census citation",
+  "checkpoint": "A public census citation access check can disclose the exact linked-tree citation and family associations."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "contact",
+  "action": "ask the verified non-invited viewer to check the exact linked-tree profile’s public view",
+  "checkpoint": "A public profile access check can disclose the exact linked-tree profile and family associations."
+ },
+ {
   "recipe": "marks-and-brands-record-recovery.md",
   "kind": "third-party-tool",
   "action": "search by county through **Place**",
@@ -19450,5 +20026,23 @@
   "kind": "third-party-tool",
   "action": "search its collection by reel number",
   "checkpoint": "The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "contact",
+  "action": "ask that non-invited viewer to check the exact profile’s discoverability through the applicable Ancestry search result or hint",
+  "checkpoint": "A public profile access check can disclose the exact linked-tree profile and family associations."
+ },
+ {
+  "recipe": "ancestry-pro-tools-tree-worklists.md",
+  "kind": "contact",
+  "action": "ask that non-invited viewer to check the exact saved census citation’s discoverability through the applicable Ancestry search result or hint",
+  "checkpoint": "A public census citation access check can disclose the exact linked-tree citation and family associations."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
+  "kind": "third-party-tool",
+  "action": "add only the exact cleared source copies and titles to the dedicated notebook",
+  "checkpoint": "Adding source copies to a separate Gemini Notebook sends their titles and contents to Google through the destination notebook."
  }
 ]

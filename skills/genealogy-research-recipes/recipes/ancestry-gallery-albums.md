@@ -16,6 +16,8 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 # Organize existing media in Ancestry Gallery albums
 
+For a recording you want to add to a profile, use [the browser audio upload workflow](ancestry-browser-audio-upload.md).
+
 ## Create a working album in the intended tree
 
 In the browser, open **Memories** → **Gallery** and confirm the tree name at the upper left. The Gallery can open in the last tree you viewed. Use the tree-name menu if you need to switch and confirm the intended tree before working with its media. [S2 @2026-12-20]
