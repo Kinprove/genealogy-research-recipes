@@ -222,6 +222,13 @@ A place below the population threshold is outside the later list’s stated scop
 
 ## 4. Convert phonetic and translated forms back to the source language
 
+**A Galician place in a Portuguese record.** Keep the place as written and follow the
+*GenealogiaFB* lead to the Xunta’s [Nomenclátor de Galicia](https://abertos.xunta.gal/catalogo/territorio-vivienda-transporte/-/dataset/0270/nomenclator-galicia/)
+for Galicia, Spain. Search the official 2026 CSV locally in both the `NG2003` and `NG2025`
+columns. Record which column supplies the form and the listed province, municipality and
+parish. Compare nearby places named in the record and verify the locality and historical
+jurisdiction in a source from the event period [S501 @2026-12-19] [S502 @2026-12-19] [S503 @2026-12-19].
+
 - Map each syllable and regional term into the source language, for example Middle→Mittel and Lower Franconia→Unterfranken. Check the national gazetteer first (Meyers), then the alphabetical list in the regional (state-level) gazetteer, in this case Bavaria's [S12].
 - Compare the gazetteer district for each syllable match with the district as written. If the district itself looks phonetic, test that reading against its period spelling before accepting the locality [S12].
 - If only the end of a name is legible, use a reverse-alphabetical place index such as Minert's German place-name indexes [S23].
