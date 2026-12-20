@@ -16076,6 +16076,12 @@
  {
   "recipe": "research-documentation.md",
   "kind": "third-party-tool",
+  "action": "If the Goldie May Subway Map offers a family view",
+  "checkpoint": "Using the family view can give Goldie May access to tree data for the selected person and relatives"
+ },
+ {
+  "recipe": "research-documentation.md",
+  "kind": "third-party-tool",
   "action": "Mark a completed no-hit search with the negative result control",
   "checkpoint": "Project titles, identifying details, record extracts and analysis"
  },
