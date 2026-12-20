@@ -5690,7 +5690,7 @@
  {
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "publish",
-  "action": "open the album’s **Share** control and send the link",
+  "action": "send the verified album link for ordinary use",
   "checkpoint": "The album link can expose its title, photos and family associations"
  },
  {

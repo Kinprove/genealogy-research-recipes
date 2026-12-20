@@ -20,6 +20,8 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 Confirm the signed-in account has permission to edit the intended tree and profile. In the tree, inspect **More** → **Tree Settings** → **Privacy Settings**. Check whether the tree is public or private, whether a private tree is searchable, and which invitees can view the relevant details. Check any visibility controls offered for the recording. Keep the file local if you cannot establish the intended audience [S2 @2026-12-20].
 
+Before selecting the file, use the [outstanding-invitation check](ancestry-tree-invitation-and-access-audit.md#check-invitations-that-could-restore-withdrawn-access) for the exact tree and any earlier invitation that could grant access outside the approved recording or transcript audience. Include any former recipient excluded from that audience, even if they no longer appear on the collaborator roster. Require independent evidence for each identified outstanding attempt that it can no longer grant unapproved access. Keep the file local if an invitation still works or its grant or usability is unverified.
+
 Record the exact approved tree and profile identifiers locally before uploading. Keep the recording local if you cannot distinguish an approved profile from a namesake.
 
 Open the intended person’s **Profile** → **Gallery**. Choose **Add Media** → **Upload Audio** where offered in the browser [S1 @2026-12-20].
@@ -36,7 +38,7 @@ In the chooser, navigate to the folder containing the exact copy you inspected. 
 
 **Privacy gate:** <!-- privacy-gate: publish --> Saving can make the recording and its title and description visible to the tree audience. Apply the [privacy gate](../SKILL.md#privacy-gate) to the exact recording, metadata, profile, tree and audience before entering details and saving. Reuse an earlier gate record only if it covers this save. Clear any changed details or audience before continuing and check that any interview release covers the change. Reconfirm the authorized scope for transcription and the resulting text if the route, reachable audience or release changes before saving.
 
-Before entering details and immediately before saving, verify the exact tree, profile and approved audience again. If a check fails after selecting the audio file, keep further entry and saving on hold. Check whether the exact item is already in the Gallery and use the [correction checks](#correct-the-saved-recording) if it may already be accessible or may have been transcribed outside approval.
+Before entering details and immediately before saving, verify the exact tree, profile and approved audience again. Reconfirm that no known or outstanding invitation can grant access outside the approved recording or transcript audience, and resolve any new or unverified invitation before saving. If a check fails after selecting the audio file, keep further entry and saving on hold. Check whether the exact item is already in the Gallery and use the [correction checks](#correct-the-saved-recording) if it may already be accessible or may have been transcribed outside approval.
 
 Enter the approved **Title** and **Description** where offered. Use the description for an approved speaker credit or recording context. When the file, details and destination match the cleared scope, select **Done** to save the recording [S1 @2026-12-20].
 

@@ -925,6 +925,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("consent basis or release is unknown or the terms do not cover that use", before_choice)
         save = section(text, "## Save and verify the audio item")
         self.assertIn("check that any interview release covers the change", save[:save.index("select **Done**")])
+        invitation_check = "ancestry-tree-invitation-and-access-audit.md#check-invitations-that-could-restore-withdrawn-access"
+        self.assertIn(invitation_check, destination[:choose])
+        self.assertIn("even if they no longer appear on the collaborator roster", destination[:choose])
+        self.assertIn("Keep the file local if an invitation still works or its grant or usability is unverified", destination[:choose])
+        self.assertIn("Reconfirm that no known or outstanding invitation can grant access outside the approved recording or transcript audience",
+                      save[:save.index("select **Done**")])
 
     def test_ancestry_audio_checks_transcription_scope_before_file_selection(self):
         text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
@@ -1045,6 +1051,28 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("the independent check verifies that invited access ended", hold)
         self.assertIn("every outstanding invitation that could restore access is verified unable to do so", hold)
         self.assertIn(prerequisite, section(text, "## Restrict confirmed excess access"))
+
+    def test_ancestry_access_expansion_checks_interview_releases_before_grant(self):
+        text = (RECIPES / "ancestry-tree-invitation-and-access-audit.md").read_text(encoding="utf-8")
+        prerequisite = "(#verify-interview-releases-before-widening-tree-access)"
+        release = section(text, "### Verify interview releases before widening tree access")
+        self.assertIn("even if the narrator is deceased", release)
+        self.assertIn("without access to living profiles", release)
+        self.assertIn("that exact viewer’s access on this tree to the recording or excerpt and, separately, any reachable transcript", release)
+        self.assertIn("hold the invitation or widening", release)
+        actions = (
+            ("## Send an invitation link to one recipient", ("use **Invite link** → **Copy link**", "choose **Send Invites**")),
+            ("## Recover a missing invitation", ("choose **Reinvite** from the row’s **Tools**",)),
+            ("## Verify a saved access change", ("Choose **Save Changes**",)),
+        )
+        for heading, sends in actions:
+            block = section(text, heading)
+            for action in sends:
+                with self.subTest(action=action):
+                    self.assertLess(block.index(prerequisite), block.index(action))
+        accepting = section(text, "## Verify the accepting session before granting access")
+        self.assertIn("Before any step that can grant access through a pending invitation", accepting)
+        self.assertIn(prerequisite, accepting)
 
     def test_ancestry_retry_checks_wrong_address_even_when_current_row_is_correct(self):
         text = (RECIPES / "ancestry-tree-invitation-and-access-audit.md").read_text(encoding="utf-8")
@@ -1318,14 +1346,14 @@ class InventoryTests(unittest.TestCase):
         keep_pending = album.index("Hold further additions, routine viewer contact and sharing", readback)
         self.assertIn("[authorized album membership removal](#remove-a-memory-from-an-album-you-manage)", album[keep_pending:])
         self.assertIn("Do not retry an uncertain batch", album[keep_pending:])
-        share = album.index("open the album’s **Share** control and send the link")
+        share = album.index("send the verified album link for ordinary use")
         self.assertLess(keep_pending, share)
         self.assertIn("Once the membership comparison succeeds", album[keep_pending:share])
 
     def test_familysearch_album_sharing_requires_current_cleared_viewer_access(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
         album = section(text, "### Assemble a FamilySearch album")
-        share = album.index("open the album’s **Share** control and send the link")
+        share = album.index("send the verified album link for ordinary use")
         check = album.index("Once the membership comparison succeeds")
         self.assertLess(check, share)
         before_share = album[check:share]
@@ -1335,6 +1363,11 @@ class InventoryTests(unittest.TestCase):
                          "Clear the complete reachable album scope for that viewer before sending anything",
                          "current independent result", "Hold sharing if the required result is stale or unverified"):
             self.assertIn(required, before_share)
+        outgoing = before_share.split("Compare the outgoing URL with the exact locator tested for that recipient", 1)[1]
+        self.assertIn("If it differs, withhold ordinary sharing", outgoing)
+        self.assertIn("(#clear-reachable-interviews-for-a-viewer-check)", outgoing)
+        self.assertIn("fresh independent access result from that exact verified account using the outgoing URL", outgoing)
+        self.assertIn("Keep sharing on hold if the outgoing URL or required result cannot be verified", outgoing)
 
     def test_familysearch_rechecks_former_album_exposure_after_membership_removal(self):
         recipe = "familysearch-practical-record-workflows.md"
@@ -1357,7 +1390,7 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("demonstrated unwanted access by that account", recheck)
         self.assertIn("routine viewer contact and sharing until the applicable former-account checks are verified", recheck)
         album = section(text, "### Assemble a FamilySearch album")
-        before_share = album.split("open the album’s **Share** control and send the link", 1)[0]
+        before_share = album.split("send the verified album link for ordinary use", 1)[0]
         self.assertIn("(#verify-an-album-correction-from-a-formerly-exposed-account) before a dependent retry or release", before_share)
         self.assertIn("applicable former album viewer checks are current and verified", before_share)
 
