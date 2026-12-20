@@ -40,9 +40,23 @@ Check both barony and county charges in a printed presentment abstract arranged 
 
 ## Use the library catalogue and archive finding aids separately
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Spydus query sends the entered terms and selected location to the library catalogue. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting. Use public historical titles or place names and keep personal details in local notes.
+Choose the library or collection from the item description and the institution’s collection guide before running a search. For the main Local Studies collection at Tallaght, South Dublin’s guide names the South Dublin Libraries catalogue [S5 @2026-12-20].
 
-For a local publication, photograph or map, open Spydus from Fingal’s **What do we have?** section. Fingal’s guide says to select the **Fingal Local Studies & Archives** location to search much of its Local Studies collection [S1 @2026-12-20]. Search Spydus by a public title or historical place. Use [published book discovery](published-book-catalogue-and-full-text-discovery.md) to verify a book’s title and edition.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A library catalogue query sends the entered terms and any selected location to the chosen catalogue provider. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting. Use public historical titles or place names and keep personal details in local notes.
+
+For a Fingal Local Studies item, open Spydus from Fingal’s **What do we have?** section. Fingal’s guide says to select the **Fingal Local Studies & Archives** location to search much of its own Local Studies collection [S1 @2026-12-20]. The live Spydus form and returned holdings remain unverified.
+
+Search the chosen library catalogue by public title or historical place. If the form prevents submission, record the catalogue and item as **unsearched** and follow the [gated library inquiry](#confirm-a-library-item-with-the-local-studies-service). Use [published book discovery](published-book-catalogue-and-full-text-discovery.md) to verify a book’s title and edition.
+
+### Confirm a library item with the Local Studies service
+
+**Privacy gate:** <!-- privacy-gate: contact --> A Local Studies inquiry sends your name and contact details, the item description and any project details you include to the holding library’s Local Studies service. Draft the inquiry locally using a public title, creator, date, place or catalogue reference as available. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+For a publication, map or photograph with unresolved holdings or access, ask the holding library’s Local Studies service to check the item and confirm its reference and access arrangements. Keep its status open pending a reply.
+
+Fingal publishes contact details for its Local Studies service [S1 @2026-12-20]. For Tallaght’s Local Studies collection, use the County Library’s branch contact details [S9 @2026-12-20].
+
+### Read the public archive descriptions
 
 For a Fingal series, start with Fingal’s separate public archive descriptions [S1], [S2]. For a series held elsewhere, use its documented holder’s catalogue or finding aid. Record the finding aid you searched with its citation. If it identifies a volume, record the reference and mark the volume as located with its pages still uninspected. Once you inspect the relevant pages, record their range. A library catalogue miss leaves the archive lookup open.
 

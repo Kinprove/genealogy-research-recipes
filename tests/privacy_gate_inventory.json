@@ -18824,8 +18824,14 @@
  {
   "recipe": "irish-local-authority-and-library-records.md",
   "kind": "third-party-tool",
-  "action": "Search Spydus by a public title or historical place",
-  "checkpoint": "A Spydus query sends the entered terms and selected location to the library catalogue."
+  "action": "Search the chosen library catalogue by public title or historical place",
+  "checkpoint": "A library catalogue query sends the entered terms and any selected location to the chosen catalogue provider."
+ },
+ {
+  "recipe": "irish-local-authority-and-library-records.md",
+  "kind": "contact",
+  "action": "ask the holding library’s Local Studies service to check the item",
+  "checkpoint": "A Local Studies inquiry sends your name and contact details, the item description and any project details you include to the holding library’s Local Studies service."
  },
  {
   "recipe": "irish-local-authority-and-library-records.md",
