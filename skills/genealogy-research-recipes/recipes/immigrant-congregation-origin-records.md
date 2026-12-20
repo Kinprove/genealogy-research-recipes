@@ -56,6 +56,27 @@ Related recipes cover the surrounding steps:
    [S1]
 3. Keep this context in a list. In step 4 you will need it to recognise an entry that the index missed.
 
+Search for the series title in the FamilySearch Catalog and WorldCat. For holdings at the
+FamilySearch Library in Salt Lake City, follow **Browse the Library Catalog**. In WorldCat,
+follow a holding result to that library’s own listing. Match the volume and edition before
+planning a visit. If the catalogue gives only a regional title, verify the town and
+congregation in the contents for that edition. [S42 @2026-12-20] [S43 @2026-12-20]
+
+For Seymour’s Immanuel Lutheran Church, the publisher includes the congregation in the
+2021 *Indiana South Protestant* reprint, volume 1B, ISBN `978-1-62859-311-2`. IUCAT record
+`6432918` lists the 2005 *Indiana Protestant* volume 1 at IU South Bend’s Schurz Library,
+call number `E184.G3 G355 2005 v.1`. Use the matching volume label and call number or ISBN
+for the copy you intend to consult. Read the holder’s visitor or loan conditions for that copy.
+[S44 @2026-12-20] [S45 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: request --> An interlibrary loan request sends the book citation and any required borrower name, library-card number or contact details to the user’s local library. The lending library may also receive the citation. Answer the [privacy gate](../SKILL.md#privacy-gate) before the user sends the request. Keep it as an unsent draft until the gate is cleared.
+
+If the local library offers interlibrary loan for the matching volume, draft a request with
+the title, author or editor and exact volume. Give the ISBN or call number when needed and
+leave family details out. Check the local service rules and whether the holding copy lends.
+Monroe County Public Library in Indiana, for example, excludes books currently available for
+checkout from IU Bloomington libraries. [S43 @2026-12-20] [S46 @2026-12-20]
+
 ## 2. Build a candidate congregation table, not a nearest-church guess
 
 Identify congregations that served the family’s language community, even beyond the immediate neighbourhood. Allen suggested checking an Italian-speaking church three miles away after a search of a Polish church three houses from an Italian family’s home [S5], [S6]. The account does not report a register hit. The Archdiocese of New York explains that national parishes served immigrants from a particular country in their own language [S8].
@@ -125,6 +146,18 @@ Then inspect the original image for three things:
 - other entries for the same family [S1]
 
 Keep three locators separate and linked: the abstract page, the film, archive or Ancestry reference, and the image locator. For catalogue and film navigation, use [FamilySearch workflows](familysearch-practical-record-workflows.md) or [Ancestry search recovery](ancestry-record-search-recovery.md).
+
+A published abstract from Seymour’s Immanuel Lutheran Church gives *Lengerich, Tecklenburg,
+Westfalen*. Keep that wording as the abstract’s reading and check it against the original U.S.
+entry. Meyers volume 2, page 50, lists both Lengerich 3) Westf., a town, and Lengerich 4), a
+rural municipality, in Kreis Tecklenburg, Westfalen. Keep both as locality candidates and
+verify which parish served each on the event date. [S45] [S47] [S48]
+
+For an 1854 Protestant baptism in the Lengerich parish, the Westphalian church archive lists
+an alphabetical baptism index for 1832–1869, KB EKvW 4568, and a baptism book for 1854–1869,
+KB EKvW 4557. Use the index to find a candidate in the baptism book, then read the locality
+on the entry before choosing between the town and the rural municipality.
+[S49 @2026-12-20] [S50 @2026-12-20]
 
 ### Swedish-American membership entry to a Swedish parish search
 
