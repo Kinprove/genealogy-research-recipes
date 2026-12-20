@@ -33,7 +33,7 @@ It covers the choice of register, who holds the books, tombo.pt, the separate se
 - 2\. Find who holds the book before you search
 - 3\. Use tombo.pt as a list of books, not as an archive
 - 4\. Search the marriage-process file and other series separately
-- 5\. Expect only what each period recorded
+- 5\. Read the fields and extra details in each period
 - 6\. Build the name in Portuguese order
 - 7\. Find the parish of an emigrant
 - Close with a register packet
