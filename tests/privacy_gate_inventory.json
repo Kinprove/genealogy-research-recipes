@@ -18800,7 +18800,7 @@
  {
   "recipe": "irish-local-authority-and-library-records.md",
   "kind": "contact",
-  "action": "ask Fingal Local Studies & Archives to confirm the series",
-  "checkpoint": "An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to Fingal Local Studies & Archives."
+  "action": "ask the documented holding archive to confirm the series",
+  "checkpoint": "An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to the documented holding archive."
  }
 ]

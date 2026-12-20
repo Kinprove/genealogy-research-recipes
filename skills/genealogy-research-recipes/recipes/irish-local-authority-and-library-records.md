@@ -22,11 +22,13 @@ Use this recipe when a Dublin address, townland or public project gives you a pl
 
 For records of the former Dublin County Council, start with Fingal Local Studies & Archives. Fingal kept the former council’s surviving archival material when the authority was split into Fingal, South Dublin and Dún Laoghaire–Rathdown. Follow that route even if the historical place is now in one of the other two county areas [S1 @2026-12-20], [S2 @2026-12-20]. Use the record type to refine the route. Fingal’s holdings guide directs former Dublin County Council planning files to its Planning Department [S1 @2026-12-20].
 
-If the creator is uncertain, compare descriptions by series, creator and year. Dublin City’s voter-register guide describes the switch from Dublin Corporation to Fingal electoral registers for Howth. Check the responsible authority for the register year and use the street index for that year where available [S3]. Dún Laoghaire–Rathdown’s 2015–2019 guidelines describe its own Dún Laoghaire Council minutes and registers of electors, and distinguish material held by Fingal and Dublin’s Gilbert Library [S4]. South Dublin’s Local Studies guide points to its County Library at Tallaght for local publications, photographs and maps [S5]. Check the individual series before assigning custody from a guide.
+If the creator is uncertain, compare descriptions by series, creator and year. Dublin City’s voter-register guide describes the switch from Dublin Corporation to Fingal electoral registers for Howth. Check the responsible authority for the register year and use the street index for that year where available [S3]. Dún Laoghaire–Rathdown’s 2015–2019 guidelines describe its own Dún Laoghaire Council minutes and registers of electors, and distinguish material held by Fingal and Dublin’s Gilbert Library [S4]. Check the individual series before assigning custody from a guide.
+
+South Dublin’s Local Studies guide places the main collection at the County Library, Tallaght, for local publications, photographs and maps [S5 @2026-12-20].
 
 ## Identify the series and its coverage
 
-For the former Dublin County Council’s full council minutes, start with the Irish Archives Resource description `IE FCCA/DCC/1`, held by Fingal County Archives [S2 @2026-12-20]. Match the meeting date to the chronological series. The description reports gaps including May 1961–December 1967 and names a descriptive list and database for this series. Confirm the exact volume with the archive before planning a lookup [S2 @2026-12-20].
+For the former Dublin County Council’s full council minutes, start with the Irish Archives Resource description `IE FCCA/DCC/1`, held by Fingal County Archives [S2 @2026-12-20]. Match the meeting date to the chronological series. The description reports gaps including May 1961–December 1967 and names a descriptive list and database for this series [S2 @2026-12-20]. Record an exact volume reference if the finding aid gives one. If the reference remains unresolved, follow the [gated confirmation step](#confirm-an-archival-item-with-its-holder).
 
 For nineteenth-century County Dublin infrastructure decisions, start with Fingal’s **County of Dublin Grand Jury** collection. The archive describes minutes, baronial and grand jury presentments, and abstracts of presentments and proposals across north and south County Dublin. The 1818–1919 dates describe the collection as a whole [S1 @2026-12-20].
 
@@ -42,10 +44,14 @@ Check both barony and county charges in a printed presentment abstract arranged 
 
 For a local publication, photograph or map, open Spydus from Fingal’s **What do we have?** section. Fingal’s guide says to select the **Fingal Local Studies & Archives** location to search much of its Local Studies collection [S1 @2026-12-20]. Search Spydus by a public title or historical place. Use [published book discovery](published-book-catalogue-and-full-text-discovery.md) to verify a book’s title and edition.
 
-For archival records, start with Fingal’s separate public collection descriptions and note the creator, record type and date. The overview establishes a collection lead. Verify the series or volume through an archival description or inventory before recording it as searched. A library catalogue miss leaves the archive lookup open [S1], [S2].
+For a Fingal series, start with Fingal’s separate public archive descriptions [S1], [S2]. For a series held elsewhere, use its documented holder’s catalogue or finding aid. Record the finding aid you searched with its citation. If it identifies a volume, record the reference and mark the volume as located with its pages still uninspected. Once you inspect the relevant pages, record their range. A library catalogue miss leaves the archive lookup open.
 
-**Privacy gate:** <!-- privacy-gate: contact --> An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to Fingal Local Studies & Archives. Draft the request locally with public record details and apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+## Confirm an archival item with its holder
 
-If the public descriptions leave a target volume unidentified, ask Fingal Local Studies & Archives to confirm the series, surviving sitting date and volume reference. The archive’s visit guide says many collections are stored off site and usually asks researchers to arrange an appointment in advance [S1 @2026-12-20]. Keep the item and its access status open until the archive confirms them.
+**Privacy gate:** <!-- privacy-gate: contact --> An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to the documented holding archive. Draft the request locally with public record details and apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
+
+If the public descriptions leave a target volume or its access unresolved, ask the documented holding archive to confirm the series, surviving sitting date, volume reference and access arrangements. Use Fingal Local Studies & Archives for its own holdings [S1], [S2]. If the holder remains uncertain, return to the creator and custody check before sending. Keep the requested item’s access status open until the holder confirms it.
+
+Fingal’s visit guide says many of its collections are stored off site and that it usually asks researchers to arrange an appointment in advance [S1 @2026-12-20].
 
 Return the historical creator, locality or barony, record type, sitting or meeting date, holder and exact reference where verified. Record the pages inspected and any unverified years or volume gaps separately.
