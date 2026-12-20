@@ -58,6 +58,8 @@ From the authorized account, play the saved recording through to the end and com
 
 Check any offered transcript for uncleared details in the authorized view. Verify separately that its generation and availability fall within the approval for transcription, even when all of the text is accurate. If it reveals unapproved content or a transcript appears outside its approved scope, use the [correction checks](#correct-the-saved-recording) immediately. Use the same checks if the offered transcript cannot be verified and other viewers may already reach it. A missing transcript display alone leaves generation and availability unverified. If an interview release is narrowed or withdrawn, reassess permission to store the recording or transcript on Ancestry separately from permission for viewer access. Use the correction checks if either kind of permission is missing, insufficient or unverified.
 
+Before marking an existing interview verified, confirm from the current [interview release](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing) that continued storage on Ancestry covers the exact saved recording or excerpt and any transcript, even if the narrator is deceased and no release change is known. Verify continued storage permission separately from the approved viewer scope. If storage permission is missing, insufficient or unverified, hold sharing and follow the [correction checks](#correct-the-saved-recording).
+
 If the saved readback needs no correction, complete the [actual recording access check](#verify-actual-recording-access) before any dependent sharing for both a newly uploaded recording and an existing recording found in the tree.
 
 ### Correct the saved recording

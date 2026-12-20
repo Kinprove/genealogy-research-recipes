@@ -912,6 +912,12 @@ class InventoryTests(unittest.TestCase):
         self.assertLess(save.index(recheck), save.index("select **Done**"))
         gate = "(#verify-actual-recording-access)"
         self.assertIn(gate + " before any dependent sharing", verify)
+        storage = verify.split("Before marking an existing interview verified", 1)[1]
+        storage = storage.split(gate, 1)[0]
+        self.assertIn("continued storage on Ancestry covers the exact saved recording or excerpt and any transcript", storage)
+        self.assertIn("even if the narrator is deceased and no release change is known", storage)
+        self.assertIn("continued storage permission separately from the approved viewer scope", storage)
+        self.assertIn("hold sharing and follow the [correction checks](#correct-the-saved-recording)", storage)
         self.assertIn("for both a newly uploaded recording and an existing recording found in the tree", verify)
         destination = section(text, "## Confirm the destination")
         self.assertIn("(#verify-the-saved-recording) on that item, including the independent access check before dependent sharing", destination)
@@ -1607,6 +1613,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even when the saved membership matches approval", exposure)
         self.assertIn("same authorized account and exact URL", exposure)
         self.assertIn("Leave the exposure unresolved and dependent sharing pending until that check succeeds", exposure)
+        delivery = exposure.split("Before ordinary delivery, apply the [interview release rules]", 1)[1]
+        self.assertIn("each interview reachable through the outgoing album link", delivery)
+        self.assertIn("ordinary delivery over this exact route to the intended verified recipient or audience for the intended purpose", delivery)
+        self.assertIn("an existing album with no additions, a deceased narrator, or the same URL and recipient", delivery)
+        self.assertIn("Withhold the link if the delivery terms are unknown or insufficient", delivery)
         memory_checkpoint = "Checking the album through an affected Memory can disclose the item, album and reachable family associations."
         memory_action = "ask a separately cleared, independent Memory viewer to check the album from the exact affected Memory"
         self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
