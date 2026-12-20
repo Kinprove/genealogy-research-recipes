@@ -370,6 +370,53 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("using only explicitly approved fields", sidecar_build)
         self.assertIn("Omit a sidecar if you cannot rebuild or verify it", sidecar_build)
 
+    def test_photo_sidecars_have_one_verified_pair_in_loose_and_zipped_delivery(self):
+        text = (RECIPES / "family-photograph-attribution-and-dating.md").read_text(
+            encoding="utf-8"
+        )
+        pair = text.split("**Check sidecar pairs for the whole delivery.**", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("match it to its exact source image", pair)
+        self.assertIn("Before sending separate files or a ZIP", pair)
+        self.assertIn("check the actual final names across the whole delivery", pair)
+        self.assertIn("Each included sidecar must match exactly one image", pair)
+        self.assertIn("Omit a sidecar if its source pair or final match cannot be verified", pair)
+        self.assertIn("Apply the whole-delivery sidecar pairing check above before writing the ZIP", text)
+
+    def test_wikitree_paging_preserves_result_scope_and_ignored_ids_are_cleared(self):
+        text = (RECIPES / "wikitree-api-relationship-review.md").read_text(encoding="utf-8")
+        people = section(text, "## Check the coverage of an ancestor request")
+        for field in ("ancestors", "descendants", "nuclear", "siblings", "minGeneration",
+                      "fields", "bioFormat", "limit"):
+            self.assertIn(f"`{field}`", people)
+        self.assertIn("Keep the ordered keys, all expansion settings, fields, filters and page limit fixed and advance only `start`",
+                      people)
+        self.assertIn("or the previous settings cannot be verified", people)
+        self.assertIn("start a new cleared check at `start=0`", people)
+        connections = section(text, "## Read the reported links in a connection path")
+        request = connections.index("have the researcher request the full")
+        self.assertIn("including any ignored IDs", connections[:request])
+        self.assertIn("`ignoreIds`", connections[:request])
+
+    def test_texas_microfilm_lookup_clears_the_public_locator_for_each_catalog(self):
+        recipe = "marks-and-brands-record-recovery.md"
+        text = (RECIPES / recipe).read_text(encoding="utf-8")
+        checkpoint = "The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive."
+        gate = text[text.index(checkpoint):].split("\n\n", 1)[0]
+        self.assertIn("Use only the public county or reel locator", gate)
+        self.assertIn("Keep registrant names and other identifying details local", gate)
+        for action in (
+            "search by county through **Place**",
+            "search by reel through **Film/Fiche Number**",
+            "search the Texas Digital Archive by county",
+            "search its collection by reel number",
+        ):
+            with self.subTest(action=action):
+                self.assertIn({
+                    "recipe": recipe, "kind": "third-party-tool",
+                    "action": action, "checkpoint": checkpoint,
+                }, INVENTORY)
+                check_entry(text, "third-party-tool", action, checkpoint)
+
     def test_trove_keyword_fallback_checks_the_combined_query(self):
         recipe = "australia-nz-record-routing.md"
         text = (RECIPES / recipe).read_text(encoding="utf-8")

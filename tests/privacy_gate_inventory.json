@@ -19426,5 +19426,29 @@
   "kind": "third-party-tool",
   "action": "submit a cross-title full-text query using the cleared terms",
   "checkpoint": "A full-text query sends the exact terms to the Deutsches Zeitungsportal."
+ },
+ {
+  "recipe": "marks-and-brands-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search by county through **Place**",
+  "checkpoint": "The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive."
+ },
+ {
+  "recipe": "marks-and-brands-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search by reel through **Film/Fiche Number**",
+  "checkpoint": "The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive."
+ },
+ {
+  "recipe": "marks-and-brands-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search the Texas Digital Archive by county",
+  "checkpoint": "The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive."
+ },
+ {
+  "recipe": "marks-and-brands-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search its collection by reel number",
+  "checkpoint": "The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive."
  }
 ]

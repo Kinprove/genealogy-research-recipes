@@ -14,6 +14,10 @@
 
 - **S7:** WikiTree API documentation, [getConnections — path](https://github.com/wikitree/wikitree-api/blob/main/getConnections.md#path). Read 2026-12-20. The path fields distinguish numeric user Id and WikiTree Name. The first example shows that the path begins and ends with the two submitted endpoints in request order. The path fields also describe entry-level relationship labels and hidden intermediate profiles.
 
+- **S8:** WikiTree API documentation, [getPeople — Parameters](https://github.com/wikitree/wikitree-api/blob/main/getPeople.md#parameters). Parameters read 2026-12-20. The table lists the starting keys, fields, biography format, relatives and generation settings, and paging controls. The API overview separately documents the application identifier.
+
+- **S9:** WikiTree API documentation, [getConnections — Parameters](https://github.com/wikitree/wikitree-api/blob/main/getConnections.md#parameters). Parameters read 2026-12-20. The table documents endpoint keys, appId, fields, relation, ignoreIds and nopath. The ignoreIds subsection specifies numeric User IDs.
+
 ## Credits
 
-- WikiTree (S1–S7) — API documentation and terms paraphrased with source attribution. Reuse licence not verified (adapted)
+- WikiTree (S1–S9) — API documentation and terms paraphrased with source attribution. Reuse licence not verified (adapted)

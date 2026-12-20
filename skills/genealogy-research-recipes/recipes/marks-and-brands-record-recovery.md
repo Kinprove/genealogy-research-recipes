@@ -10,7 +10,7 @@ guardrails: [{"id": "MARKS-AND-BRANDS-RECORD-RECOVERY-01", "text": "Read the ind
 handoff: []
 checked: null
 checked_basis: null
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Land, tax, probate and directories", "order": 3760}
 ---
 
@@ -89,7 +89,9 @@ description. Compare the box/reel contents and actual volume/page coverage: a re
 overlapping volumes or repeated volume labels. A plausible reel title alone does not resolve
 the entry. Keep original-register, film/reel and viewer-image locators linked and distinct. [S1]
 
-**Check the county microfilm route after a Texas register miss.** Use the Texas State Library and Archives Commission’s *County Records on Microfilm* guide to identify the county, series and any reel number. In the FamilySearch Catalog, use **Place** for the county or **Film/Fiche Number** for the reel. The guide also provides Texas Digital Archive searches by county or reel. Verify the target series, volume, dates and printed page within the reel. If a FamilySearch image is restricted, check the item’s individual access conditions before planning an affiliate or center visit. [S31 @2026-12-20]
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive. Use only the public county or reel locator [S31 @2026-12-20]. Keep registrant names and other identifying details local. Answer the [privacy gate](../SKILL.md#privacy-gate) for the exact lookup and recipient before entering a value.
+
+**Check the county microfilm route after a Texas register miss.** Use the Texas State Library and Archives Commission’s *County Records on Microfilm* guide to identify the county, series and any reel number. In the FamilySearch Catalog, search by county through **Place** or search by reel through **Film/Fiche Number**. You can also search the Texas Digital Archive by county or search its collection by reel number. Verify the target series, volume, dates and printed page within the reel. If a FamilySearch image is restricted, check the item’s individual access conditions before planning an affiliate or center visit. [S31 @2026-12-20]
 
 For Shaftsbury, Vermont, look for the town’s earmark register [S19]. Start with the
 *Record of Marks* in volume 1 of *Births, marriages, deaths 1765–1893*, pp. 53–62, FamilySearch
