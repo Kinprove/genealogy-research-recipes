@@ -18685,6 +18685,12 @@
  },
  {
   "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "third-party-tool",
+  "action": "In Archives of Ontario Collection Search, select **Archival search**",
+  "checkpoint": "The county or district and search terms go to Archives of Ontario Collection Search."
+ },
+ {
+  "recipe": "canadian-historical-naturalization-records.md",
   "kind": "request",
   "action": "For a copy of the underlying record, check IRCC's current access instructions.",
   "checkpoint": "A file request may disclose the person's name, birthplace, naturalization date and certificate number"
