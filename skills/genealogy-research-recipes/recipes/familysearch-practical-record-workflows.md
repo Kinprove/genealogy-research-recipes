@@ -1348,7 +1348,7 @@ For a Memory you deleted, FamilySearch documents a 120-day window in **Memories 
 
 **Privacy gate:** <!-- privacy-gate: publish --> Before restoring a deleted Memory, clear the item and its associations for the FamilySearch audience that may regain access. Keep the item pending if you cannot establish that audience before restoring.
 
-After clearing the audience, open the deleted Memory you identified and choose **Actions > Move to My Memories**. Verify that it opens in the Gallery and check the saved visibility. For a shared Memory, repeat the authorized viewer check from each intended Family Group’s side. Record each group’s access separately and mark it unverified if you cannot confirm it. Check each affected person’s **Memories** tab separately from the viewer-access check. FamilySearch documents removal from attached profiles on deletion. Check which links are present after restoration before deciding whether to reattach. [S367 @2026-12-19] [S368 @2026-12-19] [S190 @2026-12-19] [S366 @2026-12-19]
+After clearing the audience, open the deleted Memory you identified and choose **Actions > Move to My Memories**. Verify that it opens in the Gallery and check the saved visibility. For a Memory cleared for the public, open the exact item from an authorized non-contributor’s perspective without Family Group access to it. Record public access as unverified if you cannot confirm that the item opens. For a group-shared Memory, repeat the authorized viewer check from each intended Family Group’s side. Record each group’s access separately and mark it unverified if you cannot confirm it. Check each affected person’s **Memories** tab and open each expected album separately from those audience checks. FamilySearch documents removal from attached profiles on deletion. Check which profile and album links are present after restoration before deciding whether to reattach. [S367 @2026-12-19] [S368 @2026-12-19] [S190 @2026-12-19] [S366 @2026-12-19] [S185 @2026-12-19]
 
 **Privacy gate:** <!-- privacy-gate: upload --> A restored photo or story may show or name living
 people. Answer the privacy gate in `SKILL.md` before re-uploading a separate copy.
@@ -1363,7 +1363,9 @@ dispatch; verify current available controls rather than assuming a restore tool,
 loss or lossless result.
 
 **Artifact:** A recovery record with the item/copy references, actual file/text inspected,
-profile associations, viewer access by intended group and unrecovered content.
+profile associations, each expected album association marked confirmed, missing or
+unverified, viewer access for the intended public or each intended group, and
+unrecovered content.
 
 ### 19. Record a supported relationship without inventing a parent
 
@@ -1488,7 +1490,7 @@ attributed claim. Never use facial resemblance as identity evidence.
 
 For a batch about different people, start from **Memories > Gallery > Add Memories > Upload**. For a batch about one identified deceased person, use **Memories > Add Memories > Upload** on that person’s page. Select or drop the approved files only. The website upload help describes both routes and says person tags are added separately when uploading multiple Memories. Check the linked profiles after saving. [S123 @2026-12-19]
 
-Move through the batch one item at a time and review the title, description, place and date. The FamilySearch Center Connect notes describe changing items with the navigation arrows and filling date or place from file metadata. Check any imported value against what the file depicts. Keep any unapproved information out of the selected files, including embedded location fields. If you cannot correct an unsupported value in the form, keep the item pending until you have a cleared copy. The notes describe autofill but leave open whether clearing an imported value persists after saving. Reopen each corrected Memory and verify its saved date and place before citing either field. [S123 @2026-12-19] [S364 @2026-12-19]
+Move through the batch one item at a time and review the title, description, place and date. The FamilySearch Center Connect notes describe changing items with the navigation arrows and filling date or place from file metadata. Check any imported value against what the file depicts. Keep any unapproved information out of the selected files, including embedded location fields. If you cannot correct an unsupported value in the form, keep the item pending until you have a cleared copy. The upload help does not describe a control for removing one file from a selected batch. Stop before finishing unless you can confirm the pending file is no longer selected. If you cannot exclude it, start a new selection with only cleared files. The notes describe autofill but leave open whether clearing an imported value persists after saving. Reopen each corrected Memory and verify its saved date and place before citing either field. [S123 @2026-12-19] [S364 @2026-12-19]
 
 **Privacy gate:** <!-- privacy-gate: publish --> Batch visibility choices can expose the files and identifying details to anyone or to selected Family Groups. Clear each item for its own audience before saving visibility, including any living person shown or named in a Memory about someone deceased.
 
@@ -1502,7 +1504,7 @@ Open each saved Memory and inspect **Information > Visibility**. An item can ope
 
 **Privacy gate:** <!-- privacy-gate: publish --> Changing a saved Memory’s audience can expose the file, the people shown or named, and its displayed associations to additional FamilySearch viewers. Clear the item for the specific audience before changing visibility or adding a Family Group.
 
-Use the pencil beside **Visibility** to change a saved Memory, then choose the cleared setting and confirm with **Continue**. For group sharing, set that item to **Private** and use **Choose Group** for the approved Family Groups. Check the selected groups before completing each item. Reopen the Memory and verify access again from the intended viewer’s side, using authorized access. The help does not specify where saved group names appear when reopened. Record each intended audience whose access you could not verify. [S190 @2026-12-19] [S366 @2026-12-19]
+Use the pencil beside **Visibility** to change a saved Memory, then choose the cleared setting and confirm with **Continue**. For group sharing, set that item to **Private** and use **Choose Group** for the approved Family Groups. Check the selected groups before completing each item. Reopen the Memory and check the saved restriction. The help does not specify where saved group names appear when reopened. Confirm which approved audiences can still open the exact item from their side, using authorized access. If you narrowed access, use authorized access to check that each removed audience can no longer open it. For a former group, use an authorized non-contributor view without access through a retained group. Record the restriction as failed if that view still opens the Memory. Where a check is unavailable or inconclusive, record that audience’s access or restriction as unverified. Keep checks for retained and removed audiences separate. [S190 @2026-12-19] [S366 @2026-12-19]
 
 ### Assemble a FamilySearch album
 

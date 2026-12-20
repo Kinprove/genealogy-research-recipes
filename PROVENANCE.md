@@ -2238,7 +2238,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `familysearch-practical-record-workflows#C-memory-change-saved-audience` | platform-ui | 2026-12-19 | 2027-06-17 | S190, S366 |
 | `familysearch-practical-record-workflows#C-memory-find-own-upload` | platform-ui | 2026-12-19 | 2027-06-17 | S363, S368 |
 | `familysearch-practical-record-workflows#C-memory-recently-deleted-lookup` | platform-ui | 2026-12-19 | 2027-06-17 | S367 |
-| `familysearch-practical-record-workflows#C-memory-restore-own-deleted-item` | platform-ui | 2026-12-19 | 2027-06-17 | S367, S368, S190, S366 |
+| `familysearch-practical-record-workflows#C-memory-restore-own-deleted-item` | platform-ui | 2026-12-19 | 2027-06-17 | S367, S368, S190, S366, S185 |
 | `familysearch-practical-record-workflows#C-memory-gallery-album-drag-selection` | platform-ui | 2026-12-19 | 2027-06-17 | S185 |
 | `familysearch-research-wiki-locality-routing#C-89e734312417` | platform-ui | 2026-11-21 | 2027-05-20 | S1, S2, S3 |
 | `familysearch-research-wiki-locality-routing#C-d21fb4482ac1` | platform-ui | 2026-11-21 | 2027-05-20 | S2, S3 |
