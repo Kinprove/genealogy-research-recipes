@@ -18790,5 +18790,23 @@
   "kind": "third-party-tool",
   "action": "Search the Museu da Imigração’s *Requerimentos SACOP*",
   "checkpoint": "The Museu da Imigração receives any applicant or traveller names and locality or date details entered to find a passage-expense request."
+ },
+ {
+  "recipe": "scottish-highland-tenant-and-emigration-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the NRS catalogue for the historical proprietor",
+  "checkpoint": "A catalogue query sends the entered historical estate, proprietor, place, dates and references to NRS, Discovery or FamilySearch."
+ },
+ {
+  "recipe": "scottish-highland-tenant-and-emigration-records.md",
+  "kind": "third-party-tool",
+  "action": "search the FamilySearch Catalog by the public place or estate keyword",
+  "checkpoint": "A catalogue query sends the entered historical estate, proprietor, place, dates and references to NRS, Discovery or FamilySearch."
+ },
+ {
+  "recipe": "scottish-highland-tenant-and-emigration-records.md",
+  "kind": "third-party-tool",
+  "action": "look for the proprietor or estate in the Discovery catalogue",
+  "checkpoint": "A catalogue query sends the entered historical estate, proprietor, place, dates and references to NRS, Discovery or FamilySearch."
  }
 ]
