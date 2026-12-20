@@ -35,7 +35,7 @@
 - **S20:** The Family History Guide, [United States Goal B6, Cemeteries](https://www.thefhguide.com/project-9-united-statesb6.html). Read the initial cemetery records choice and its collection links on 2026-12-19.
 - **S21:** The Family History Guide, [United States Goal E1, Military Records](https://www.thefhguide.com/project-9-united-statese1.html). Read the first military records choice on 2026-12-19.
 - **S22:** The Family History Guide, [England Goal 1, Research](https://www.thefhguide.com/project-9-england.html). Read the county links in the country-page header on 2026-12-19.
-- **S23:** The Family History Guide, [Canada Goal 1, Research and Records](https://www.thefhguide.com/project-9-canada.html). Read the province links and Choice A on 2026-12-19.
+- **S23:** The Family History Guide, [Canada Goal 1, Research and Records](https://www.thefhguide.com/project-9-canada.html). Read the province links and Choice A on 2026-12-19. On 2026-12-20, read Choice B’s Records and Sites subsection and its link to the Library and Archives Canada A–Z index.
 - **S24:** The Family History Guide, [Mexico Goal 1, Research](https://www.thefhguide.com/project-9-mexico.html). Read the country-page goal navigation on 2026-12-19.
 - **S25:** The Family History Guide, [Mexico Goal 2, Civil Registration](https://www.thefhguide.com/project-9-mexico02.html). Read the civil registration choices and links on 2026-12-19.
 - **S26:** The Family History Guide, [Mexico Goal 4, Church and Census Records](https://www.thefhguide.com/project-9-mexico04.html). Read the church-record choices and links on 2026-12-19.

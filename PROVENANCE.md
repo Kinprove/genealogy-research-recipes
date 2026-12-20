@@ -2006,7 +2006,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `family-history-guide-resource-routing#C-guide-topics-and-training-questions` | platform-ui | 2026-12-20 | 2027-06-18 | S39, S28 |
 | `family-history-guide-resource-routing#C-guide-main-choice-resource-dates` | platform-ui | 2026-12-19 | 2027-06-17 | S15 |
 | `family-history-guide-resource-routing#C-guide-migration-goal` | platform-ui | 2026-12-20 | 2027-06-18 | S40 |
-| `family-history-guide-resource-routing#C-guide-canada-records-and-sites` | platform-ui | 2026-12-19 | 2027-06-17 | S23 |
+| `family-history-guide-resource-routing#C-guide-canada-records-and-sites` | platform-ui | 2026-12-20 | 2027-06-18 | S23 |
 | `family-interviews-and-oral-tradition#C-photo-storyteller-upload` | platform-ui | 2026-11-20 | 2027-05-19 | S40 |
 | `family-interviews-and-oral-tradition#C-photo-storyteller-mobile` | platform-ui | 2026-11-20 | 2027-05-19 | S39, S40 |
 | `family-interviews-and-oral-tradition#C-reimagine-photo-story` | platform-ui | 2026-12-12 | 2027-06-10 | S47, S45, S46, S264 |
