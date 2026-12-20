@@ -18962,6 +18962,12 @@
  {
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "contact",
+  "action": "After changing a Public Memory to Private, with or without Family Groups, ask a cleared non-contributor",
+  "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
   "action": "For each newly added or retained Family Group, ask a cleared non-contributor whose access can come only through that group",
   "checkpoint": "A request to recheck access can disclose the Memory URL and a viewer’s former or current Family Group association."
  },
@@ -18976,6 +18982,18 @@
   "kind": "publish",
   "action": "After clearing the audience, open the deleted Memory",
   "checkpoint": "Before restoring a deleted Memory, clear the item and its associations for the FamilySearch audience that may regain access."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For a restored Memory cleared for Public, ask a cleared non-contributor without Family Group access",
+  "checkpoint": "A request to check restored access can disclose the Memory URL and family associations."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
+  "action": "For each intended Family Group on a restored Memory, ask a cleared non-contributor",
+  "checkpoint": "A request to check restored access can disclose the Memory URL and family associations."
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
