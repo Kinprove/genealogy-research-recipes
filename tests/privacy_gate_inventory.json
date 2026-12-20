@@ -18820,5 +18820,143 @@
   "kind": "third-party-tool",
   "action": "Search a Guimarães baptism by a relative",
   "checkpoint": "before submitting any relative’s name in a Guimarães catalogue query"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "find a local sheet of *Ekonomiska kartan*",
+  "checkpoint": "A Historiska kartor search sends the historical locality"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "look for the local survey in *Historiska kartor*",
+  "checkpoint": "A Historiska kartor search sends the historical locality"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search Regionarkivet’s *Ritningsregistret*",
+  "checkpoint": "A Ritningsregistret search sends the historic public site"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "To check ArkivDigital’s archive catalogue",
+  "checkpoint": "An ArkivDigital archive search sends the creator, county and district"
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request the cadastral file through Lantmäteriet’s customer centre",
+  "checkpoint": "A cadastral-file request sends the historical locality and survey locators, plus any required reply details, to Lantmäteriet’s customer centre. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Lantmäteriet’s customer centre."
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request parcel history through Lantmäteriet’s",
+  "checkpoint": "A parcel-history request sends the parcel locators, the fields needed and the requester’s reply email to Lantmäteriet. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Lantmäteriet."
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request the title act from Riksarkivet",
+  "checkpoint": "A title-act request to Riksarkivet sends parcel and act locators and the reply details the archive requires. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Riksarkivet."
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "request the title act from Lantmäteriet",
+  "checkpoint": "A title-act request to Lantmäteriet sends parcel and act locators and the requester’s reply email. Before sharing reply details, apply the [privacy gate](../SKILL.md#privacy-gate) and obtain explicit permission from the requester to send those details to Lantmäteriet."
+ },
+ {
+  "recipe": "swedish-land-title-record-recovery.md",
+  "kind": "request",
+  "action": "If a city archive is the confirmed recipient, ask the researcher to submit the title request to that archive",
+  "checkpoint": "A city-archive title request sends the parcel, act locators and any required reply details to the confirmed city archive."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "For a name-free context pass, enter the period terms only",
+  "checkpoint": "The historical name, place, year and keywords entered for Full Text Search go to Ancestry. A collection search also sends any entered terms to Ancestry."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "use its own search form",
+  "checkpoint": "The historical name, place, year and keywords entered for Full Text Search go to Ancestry. A collection search also sends any entered terms to Ancestry."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "In Google Books Advanced Book Search, combine",
+  "checkpoint": "The historical names, jurisdiction and case terms you enter go to Google Books."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "For an approved attachment, use the image’s **Save** control",
+  "checkpoint": "Typing a profile name gives that term to Ancestry, and saving links the book image to the selected tree and person."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "link",
+  "action": "For an approved attachment, use the image’s **Save** control",
+  "checkpoint": "Typing a profile name gives that term to Ancestry, and saving links the book image to the selected tree and person."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "Carry the title and imprint to the linked host or another catalogue",
+  "checkpoint": "The edition lookup sends the published title and imprint to the selected host or catalogue."
+ },
+ {
+  "recipe": "published-book-catalogue-and-full-text-discovery.md",
+  "kind": "third-party-tool",
+  "action": "Look up a missing *Svenska gods och gårdar* part in Libris or a local library",
+  "checkpoint": "The farm-volume search sends the title and any parish or region entered to Libris or the selected library catalogue."
+ },
+ {
+  "recipe": "ancestry-gallery-albums.md",
+  "kind": "publish",
+  "action": "After clearing the metadata, select **Done**",
+  "checkpoint": "Ancestry describes album visibility as following the tree’s privacy settings."
+ },
+ {
+  "recipe": "ancestry-gallery-albums.md",
+  "kind": "link",
+  "action": "Select the approved items already in the tree’s Gallery and choose **Add media**",
+  "checkpoint": "Adding existing items associates those items with the album"
+ },
+ {
+  "recipe": "ancestry-gallery-albums.md",
+  "kind": "publish",
+  "action": "prepare the cleared photos you want to ask them about",
+  "checkpoint": "Showing a photo on a visit discloses the image and any visible names"
+ },
+ {
+  "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the LAC naturalization index by name.",
+  "checkpoint": "A name or other identifying search field goes to Library and Archives Canada"
+ },
+ {
+  "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "third-party-tool",
+  "action": "In Archives of Ontario Collection Search, select **Archival search**",
+  "checkpoint": "The county or district and search terms go to Archives of Ontario Collection Search."
+ },
+ {
+  "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "request",
+  "action": "For a copy of the underlying record, check IRCC's current access instructions.",
+  "checkpoint": "A file request may disclose the person's name, birthplace, naturalization date and certificate number"
+ },
+ {
+  "recipe": "canadian-historical-naturalization-records.md",
+  "kind": "request",
+  "action": "For confirmation of naturalization information, use IRCC's",
+  "checkpoint": "The formal search application may disclose the subject's identifiers and consent"
  }
 ]

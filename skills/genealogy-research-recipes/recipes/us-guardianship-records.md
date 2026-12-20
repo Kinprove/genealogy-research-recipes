@@ -53,6 +53,10 @@ Start a guardianship row for each ward and each appointment. Record as separate 
 
 **"Orphan".** In *Stewart v. Morrison's* (Mississippi, 1860) the court gave the legal meaning of "orphan" as "a fatherless child", and held that a child whose father was living was not an orphan even if the mother had died [S10]. Baird describes the same older usage, in which the mother might be living [S8], and Legacy Tree warns against assuming that both parents were dead [S7]. Read the MyHeritage post's "orphaned" children [S1] in that sense. An orphan ward whose mother is not named may still have a living mother: search for her.
 
+**Parent named in an account.** Apply a parent clause only to the wards it covers. On each covered ward’s row, record the named parent and the guardian separately. In Miles’s abstract of the 14 March 1795 Prince George’s County account, the parent clause applies to both named wards. The next account on the same book page names a different ward and parent [S73]. Leave any parent the entry does not identify open.
+
+For the 1795 Prince George’s County entries Miles abstracts, the Maryland State Archives lists *Guardian Accounts*, 1789–1807, as C1220-2 (MdHR 18899). Check the item guide’s access restriction before arranging to compare the abstract with the original [S74 @2026-12-20].
+
 **Reason.** Copy the stated reason. Besides a parent’s death or incapacity [S1], a pending conveyance could require representation for minor heirs. If the appointment falls just before a sale, compare the shares and names in the deed with those in the guardianship [S6].
 
 **After a mother’s death.** If a mother died leaving minor children, search for guardianship proceedings after her death, following the advice from the available excerpt [S14], [S15]. Use her estate papers alongside the guardianship petition and accounts to trace which property interests passed to each child [S16].
@@ -80,6 +84,8 @@ Distinguish the relationship stated in the appointment from one established else
 **Siblings and other wards.** Test sibling relationships through the estate and each ward’s share. In Williams’s account, two of Ebenezer Alden’s children chose their mother’s brother while a third chose their father’s brother [S6]. Search each guardianship under its own parties. Shared or different guardianship appointments alone cannot settle sibling, half-sibling or step-sibling relationships.
 
 **A guardian with a namesake.** Compare the signature in a historical ward’s file with signatures in probate papers that identify each signer independently. Look for papers the candidate signed as executor of a same-named parent’s estate or as a petitioner for their own children [S53]. Compare signatures from originals or images of originals [S54] and corroborate any apparent match with other identifying evidence.
+
+**A possible nickname for the ward.** Keep each given name as written. Compare the account’s date and county with the candidate’s documented childhood and marriage localities. Look for an independent record tying the guardian to the candidate’s family, and check the estate papers of a parent named in the guardianship. Leave the identity provisional until the records support the connection [S75].
 
 ## 4. Turn a choice of guardian into an age bracket
 
@@ -119,7 +125,9 @@ When a historical order names only some siblings, retain other children whom sep
 
 Look up the rule for the court that appointed the guardian. For the 1868 Blair County case, Russell identifies the minor’s county of residence as the appointing jurisdiction and suggests searching nearby probate indexes for an accounting where the property lay [S5]. Search both counties if they differ. The MyHeritage article suggests using guardianships to pinpoint migration [S1]. Under the residence rule Russell describes [S5], enter the appointment date as evidence of where the ward lived. Date a move only from separate evidence of the change of residence.
 
-**Later notation in another state.** When a historical notation names both the ward and the guardian, search the family’s suspected earlier county for that pair in the guardianship records [S24], [S25]. If the notation describes a gift from the ward’s unnamed father, keep the donor’s identity provisional and check whether the earlier guardianship or the suspected donor’s will names him as the father [S24].
+**Later notation in another state.** When a historical notation names both the ward and the guardian, search the family’s suspected earlier county for that pair in the guardianship records [S24], [S25]. Copy any parentage the earlier entry states. Carter transcribes an order naming the guardian and the wards’ deceased father in the Westmoreland County order book for 1776–1786, p. 138, on 25 February 1783 [S58].
+
+**A bequest with no stated relationship.** When a later notation identifies the testator of a bequest to a ward and gives no relationship, record the testator separately from the grantor and guardian. Use the testator’s name to find the recorded will and copy any relationship it states. Use the will book’s own index if full-text searching misses it [S24]. In the published abstract of Greene County, Georgia, Deed Book E, p. 736, the parties include the former guardian and the bequest names a testator. Compare the recorded deed before drawing a conclusion from wording absent in the abstract [S76].
 
 Log a negative search with the court, series, index and years. Even a child with property could go without a formal guardian until a transaction required one [S2], [S6]. Extend the search to the sale or distribution of the property. For a child without an estate, also check household, apprenticeship and binding-out records [S7], [S1]. A failed guardianship search is not evidence that the child did not exist or that the father was alive.
 
@@ -146,6 +154,8 @@ A guardianship can be spread over several series. Search each series the court k
 **Virginia county court order books.** For a pre-1800 appointment missing from a separate guardianship series, follow the order-book lead from the available excerpt [S56]. Open the county court order book for the period and check its own index, if present, even after an unsuccessful database search. Check under the ward, the guardian and the heading “orphans” where the index uses it [S25].
 
 For Westmoreland County appointments in 1776–1786, use the indexed county court order book on Library of Virginia reel 61 [S57 @2026-12-12].
+
+**Prince Edward County, Virginia.** For an order from 1774–1781, start with the separate order-book index on reel 109. For later dates through 1791, use the indexes with Orders No. 7 on reel 22 and Nos. 8–9 on reel 23. When the index points to Orders No. 6 on reel 22, match the order date as well as the page because the volume has two pagination sequences. Also check the indexes filmed with *Guardian Accounts*, 1764–1797, on reel 42 for accounts involving the same parties [S77 @2026-12-20].
 
 **Brunswick County, Virginia.** Follow the index-to-account route from the available excerpt [S37 @2026-12-11]. Start with the *General Index to Guardians Accounts*, No. 1 (1732–1948), then take an entry for *Orphans’ Book No. 1* (1740–1781) to the cited page. The Library of Virginia lists the index on reel 53 and the book on reels 52 and 125 [S38 @2026-12-11]. For guardians’ accounts from 1780–1808, also check the separately paginated accounts in *Deed Book No. 4* on reel 3. The general index omits those accounts [S38 @2026-12-11].
 
