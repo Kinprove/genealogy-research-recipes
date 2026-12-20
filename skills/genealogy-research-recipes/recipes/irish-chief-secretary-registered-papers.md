@@ -46,4 +46,6 @@ Follow each later-paper number in the subsequent communication column until a re
 
 **Privacy gate:** <!-- privacy-gate: request --> The Reading Room order discloses the archival reference and uses the reader’s ticket. Clear the specific reference and use of the reader credential before placing an order. [S3 @2026-12-20]
 
-For an available onsite item, take the confirmed reference to the Reading Room. Submit the archive’s order docket with the reference and present the reader’s ticket for retrieval. In your notes keep the index or register locator, the archival paper reference and the contents of the paper distinct. If a paper is unavailable, record its access status and the evidence you did see. [S3 @2026-12-20]
+For an available onsite item, take the confirmed reference to the Reading Room. Submit the archive’s order docket with the reference and present the reader’s ticket for retrieval. [S3 @2026-12-20]
+
+In your notes keep the index or register locator, the archival paper reference and the contents of the paper distinct. If a paper is unavailable, record its access status and the evidence you did see.

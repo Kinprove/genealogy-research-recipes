@@ -4215,6 +4215,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `irish-chief-secretary-registered-papers#C-csorp-access-and-series` | portal-availability | 2026-12-20 | 2027-03-20 | S1 |
 | `irish-chief-secretary-registered-papers#C-csorp-outrage-access-exceptions` | portal-availability | 2026-12-20 | 2027-03-20 | S1 |
 | `irish-chief-secretary-registered-papers#C-csorp-1919-access-exception` | portal-availability | 2026-12-20 | 2027-03-20 | S1 |
+| `irish-chief-secretary-registered-papers#C-csorp-order-and-cite-originals` | custody | 2026-12-20 | 2027-06-18 | S3 |
 | `irish-chief-secretary-registered-papers#C-csorp-catalogue-query-scope` | platform-ui | 2026-12-20 | 2027-06-18 | S1 |
 | `irish-chief-secretary-registered-papers#C-csorp-catalogue-finding-aid` | platform-ui | 2026-12-20 | 2027-06-18 | S1 |
 | `irish-chief-secretary-registered-papers#C-csorp-order-docket-privacy` | platform-ui | 2026-12-20 | 2027-06-18 | S3 |
