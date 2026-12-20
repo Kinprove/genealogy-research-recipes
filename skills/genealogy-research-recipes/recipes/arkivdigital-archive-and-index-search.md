@@ -10,7 +10,7 @@ guardrails: [{"id": "ARKIVDIGITAL-ARCHIVE-AND-INDEX-SEARCH-01", "text": "An arch
 handoff: ["scandinavian-parish-record-recovery", "archival-image-coverage-verification"]
 checked: "2026-12-12"
 checked_basis: "Read 2026-12-12"
-capabilities: {"browse": ["public platform documentation"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
+capabilities: {"browse": ["public platform documentation", "historical map, aerial-photo series and proof images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 653}
 ---
 
@@ -24,9 +24,11 @@ An archive-volume search leaves the person indexes unsearched. In *Arkivsökning
 
 ## Find printed farm books and portrait volumes
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Opening a printed-volume page by AID sends its published historical image code to ArkivDigital. Use public bibliographic terms or the cited AID and keep identifying family details local. Answer the [privacy gate](../SKILL.md#privacy-gate) before the lookup.
+
 Kathy Meade’s ArkivDigital handout routes *Svenska Gods och Gårdar* through **Arkivsökning > Arkivtyp > Tryckt litteratur**. Choose the volume for the locality and edition. The Österlen society’s Onslunda literature list gives AIDs `v951579.b3740.s374` for 1937 and `v948974.b4920.s492` for 1944. Use the AIDs to find the respective pages and verify each page heading and volume title before citing them. [S10 @2026-12-20] [S11 @2026-12-20]
 
-For a regional portrait volume, start from its full title, county and year. For Onslunda, the local literature list gives AID `v1033612.b3540.s352` for *Porträttgalleri* (1931). The public transcription of *Porträttgalleri från Kristianstads län* includes Onslunda on printed p. 352. Check that the opened volume and image match the citation. [S11] [S12]
+For a regional portrait volume, start from its full title, county and year. For Onslunda, the local literature list gives AID `v1033612.b3540.s352` for *Porträttgalleri* (1931). The public transcription of *Porträttgalleri från Kristianstads län* includes Onslunda on printed p. 352. Open the portrait page by its AID and check the volume title and printed page against the citation. [S11] [S12]
 
 If the volume has a *Personregister*, look up the surname there and open the printed page number. For example, the 1937 *Porträttgalleri från Östergötland* has its *Personregister* on pp. 1337–1371. Cite the portrait or biographical entry from the destination page. [S13]
 
@@ -44,9 +46,9 @@ For a deceased person's workplace, according to the ArkivDigital Q&A, follow the
 
 ## Compare residences in the population indexes
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Searching by home locality or period property designation sends those details, and any identifying terms you enter, to ArkivDigital. Use historical locality terms and deceased subjects. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Population index searches send the historical locality and any entered identifying terms about a deceased resident to ArkivDigital. Use historical locality terms and deceased subjects. Answer the [privacy gate](../SKILL.md#privacy-gate) before submitting the query.
 
-For a historical home locality, choose the separate *Sveriges befolkning 1940* index and start with the period village or parish. ArkivDigital’s published guide lists home locality among the search options. The catalogue lists property, village or urban block under *Bostadsort* and gives a source-image link for each entry. Compare the old designation with the entry and image. If the terms do not yield a match, leave the household unresolved until another source identifies the residence. [S6 @2026-12-20] [S14 @2026-12-20]
+For a historical home locality, choose the separate *Sveriges befolkning 1940* index and start with the period village or parish. ArkivDigital’s published guide lists home locality among the search options. The catalogue lists property, village or urban block as details displayed under *Bostadsort* and gives a source-image link for each entry. Use the village or parish for the query and compare the full historical designation with the returned entry and image. Searching by the full designation remains unverified. If the locality search does not yield a match, leave the household unresolved until another source identifies the residence. [S6 @2026-12-20] [S14 @2026-12-20]
 
 Compare confirmed deceased residents in the separate *Sveriges befolkning 1950* and *1960* editions when you need the residential property designation. The combined index may omit search fields offered by the individual editions. Record each edition’s designation and residents separately. If the same residents appear under a different designation, treat the parcel link as a lead and follow the [Swedish property-book designation history](land-index-book-series-recovery.md#swedish-property-books-follow-rooms-and-changed-parcel-identifiers). [S15 @2026-12-20] [S16 @2026-12-20]
 

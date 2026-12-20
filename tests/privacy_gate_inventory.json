@@ -7040,6 +7040,18 @@
  {
   "recipe": "arkivdigital-archive-and-index-search.md",
   "kind": "third-party-tool",
+  "action": "Use the AIDs to find the respective pages",
+  "checkpoint": "Opening a printed-volume page by AID sends its published historical image code to ArkivDigital."
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
+  "action": "Open the portrait page by its AID",
+  "checkpoint": "Opening a printed-volume page by AID sends its published historical image code to ArkivDigital."
+ },
+ {
+  "recipe": "arkivdigital-archive-and-index-search.md",
+  "kind": "third-party-tool",
   "action": "Search for the family in",
   "checkpoint": "The subject’s name, birth details and parish terms"
  },
@@ -7053,13 +7065,13 @@
   "recipe": "arkivdigital-archive-and-index-search.md",
   "kind": "third-party-tool",
   "action": "For a historical home locality, choose the separate",
-  "checkpoint": "Searching by home locality or period property designation sends those details, and any identifying terms you enter, to ArkivDigital"
+  "checkpoint": "Population index searches send the historical locality and any entered identifying terms about a deceased resident to ArkivDigital"
  },
  {
   "recipe": "arkivdigital-archive-and-index-search.md",
   "kind": "third-party-tool",
   "action": "Compare confirmed deceased residents in the separate",
-  "checkpoint": "Searching by home locality or period property designation sends those details, and any identifying terms you enter, to ArkivDigital"
+  "checkpoint": "Population index searches send the historical locality and any entered identifying terms about a deceased resident to ArkivDigital"
  },
  {
   "recipe": "arkivdigital-archive-and-index-search.md",
