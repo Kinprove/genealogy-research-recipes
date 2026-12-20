@@ -426,6 +426,34 @@ Not verified:
 
 - **S218:** Reclaim The Records, [The Connecticut Genealogy Index](https://www.connecticutgenealogy.org/). The published death index coverage was read 2026-12-12. The site gives the death index span as mid-1897 through 31 December 2017.
 
+- **S219:** Social Security Administration, [Religious Record of Birth or Baptism, GN 00302.525](https://secure.ssa.gov/poms.nsf/lnx/0200302525). Read 2026-12-19. Sections A and C, especially development steps 2 and 4, distinguish the reported birth and ceremony dates from the date the religious record was established.
+
+- **S220:** Archives of Michigan, [Collections](https://www.michigan.gov/archivesofmichigan/collections). Read 2026-12-19. The Michiganology list under Online Collections gives Death Certificates, 1897–1952. The linked search did not return a readable page during this check.
+
+- **S221:** Library of Michigan, [Vital Records Research at the Library of Michigan](https://www.michigan.gov/libraryofmichigan/public/family-history/vital-records-research-at-the-library-of-michigan), 2020-05-21. Read 2026-12-19. Michigan Death Records distinguishes certificates through 1946 from indexing through 1952 at the time of publication.
+
+- **S222:** Northern Michigan University Archives, [Michigan primary sources](https://archives.nmu.edu/pslit/michigan). Read 2026-12-19. The Michiganology entry identifies Seeking Michigan as the earlier name.
+
+- **S223:** Archives of Michigan, [Services](https://www.michigan.gov/archivesofmichigan/for-the-public/services). Read 2026-12-19. The public service notice links the free death-record collection through Michiganology. Individual images were outside this check.
+
+- **S224:** Washington State Archives, [Department of Health, Death Certificates, July 1, 1907–2001](https://digitalarchives.wa.gov/Collections/TitleInfo/2597), collection 2597. Read 2026-12-19. The title and description give different end years. Scope and Content explains the intended endpoint and incomplete digitization and indexing. No query was submitted.
+
+- **S225:** Washington State Archives, [Department of Health, Death Index, 1907–1960 and 1965–2024](https://digitalarchives.wa.gov/Collections/TitleInfo/472), collection 472. Title and description rechecked 2026-12-20. The description ends the later span in 2017 and identifies the separate 1961–1964 index microfilm at the State Archives in Olympia. No query was submitted.
+
+- **S226:** Washington State Library, [How to Find Washington State Death Records](https://www2.sos.wa.gov/_assets/library/HOW%20TO%20...%20DEATH%20RECORDS.pdf#page=1), p. 1. Read 2026-12-19. The county and state date ranges distinguish pre-July 1907 county registration from statewide registration beginning 1 July 1907.
+
+- **S227:** MyHeritage, [MyHeritage Adds 308 Million Historical Records in June and July 2024](https://blog.myheritage.com/2024/08/myheritage-adds-308-million-historical-records-in-june-and-july-2024/), 2024-08-11. Read 2026-12-19. The release table and individual descriptions give the published Idaho, Mississippi, Johnston County and Virginia index spans and fields. Current search forms, results and access terms were outside this check.
+
+- **S228:** Idaho State Archives, [Guide to Adoption, Birth, Death, Marriage, and Divorce Records](https://history.idaho.gov/wp-content/uploads/2018/08/Guide-to-Adoption-Birth-Death-Marriage-Divorce-2013.pdf#page=1), p. 1, Death Records. Read 2026-12-19. The Death Records section distinguishes county death registers begun in 1907 from state registration begun in July 1911.
+
+- **S229:** Johnston County Register of Deeds, [Birth Records](https://www.johnstonnc.gov/rod/content.cfm?pageid=164). Read 2026-12-19. Other Methods to Obtain a Copy of a Birth Record identifies the county office as a holder for Johnston County births. The page supplies no historical start year for those holdings.
+
+- **S230:** Reclaim The Records, [Mississippi Death Index, 1912–1943](https://www.reclaimtherecords.org/records-request/25/). Read 2026-12-19. The early coverage discussion dates the earliest entries around November 1912 and describes uneven county participation in the first years.
+
+- **S231:** Mississippi Department of Archives and History, [Death Certificate Index, 1912–1943](https://finding.mdah.ms.gov/government-records/214-0), Series 2144. Read 2026-12-19. The description and roll list specify certificate-number lookup in separate fiche and Soundex for 1925–1926 and 1930–1943.
+
+- **S232:** Library of Virginia, [Death Records](https://lva-virginia.libguides.com/bmd/death). Read 2026-12-19. The 1853–1896 and 1897–1911 sections distinguish the earlier local registers from surviving records for individual localities during the later interval.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -487,3 +515,5 @@ Not verified:
 - Frédéric Thébault’s Geneanet account cited as S210 — Third-party article paraphrased with attribution (adapted)
 - Kinprove procedural synthesis using the National Center for Health Statistics guidance and standard-form comparison cited as S211 and S212 — FSL-1.1-MIT (kinprove-original)
 - Kinprove procedural synthesis using the Connecticut State Library and Department of Public Health guidance, the Open Data datasets and the Reclaim The Records coverage notes cited as S213 to S218 — FSL-1.1-MIT (kinprove-original)
+- MyHeritage, S227 — Public collection descriptions paraphrased with attribution (adapted)
+- Kinprove procedural synthesis using agency, archive, county and research-project sources S219 to S226 and S228 to S232 — FSL-1.1-MIT (kinprove-original)
