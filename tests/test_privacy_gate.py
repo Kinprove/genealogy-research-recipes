@@ -1430,6 +1430,11 @@ class InventoryTests(unittest.TestCase):
         before_attach = story[:story.index("choose **Attach to Tree**")]
         self.assertIn("establish independent access with the saved name-only tag in place before the second save", before_attach)
         self.assertIn("Keep the profile link pending if the updated check cannot be cleared or completed", before_attach)
+        linked = verify.split("After a profile attachment,", 1)[1]
+        self.assertIn("(#use-a-current-viewer-access-result)", linked)
+        self.assertIn("a separately authorized independent result from each affected audience after that save", linked)
+        self.assertIn("Record whether the Memory opens, whether the tag’s wording is visible and whether the profile association is visible as separate results", linked)
+        self.assertIn("Keep the identification and dependent sharing pending until each required result is current and verified", linked)
         removal = section(text, "##### Remove a tag or profile link")
         self.assertIn("Compare the complete tag set with the approved result", removal)
 
@@ -1666,15 +1671,19 @@ class InventoryTests(unittest.TestCase):
         before_share = album[check:share]
         for required in ("[local association check](#inspect-a-memory-before-widening-or-contacting-viewers)",
                          "[current viewer check and contact gate](#use-a-current-viewer-access-result)",
-                         "the verified locator and the intended viewer’s exact verified account",
+                         "for the outgoing URL and the intended viewer’s exact verified account",
                          "Clear the complete reachable album scope for that viewer before sending anything",
-                         "current independent result", "Hold sharing if the required result is stale or unverified"):
+                         "current independent result", "If there is no such result, withhold ordinary sharing"):
             self.assertIn(required, before_share)
-        outgoing = before_share.split("Compare the outgoing URL with the exact locator tested for that recipient", 1)[1]
-        self.assertIn("If it differs, withhold ordinary sharing", outgoing)
+        local_preview = "review the outgoing URL locally before any link test or ordinary delivery"
+        reuse_check = "Compare the outgoing URL with the locator in any prior access result for that recipient"
+        self.assertLess(before_share.index(local_preview), before_share.index(reuse_check))
+        outgoing = before_share.split(reuse_check, 1)[1]
+        self.assertIn("current independent result for this exact outgoing URL, verified intended account and unchanged reachable scope", outgoing)
+        self.assertIn("If no current independent result covers this exact URL and those checks pass", outgoing)
         self.assertIn("(#clear-reachable-interviews-for-a-viewer-check)", outgoing)
         action = "ask that exact verified account for a fresh read-only access check using the outgoing URL"
-        checkpoint = "Checking a different outgoing album URL can disclose the album and every Memory or association reachable through it."
+        checkpoint = "Checking a new or changed outgoing album URL can disclose the album and every Memory or association reachable through it."
         self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
                        "action": action, "checkpoint": checkpoint}, INVENTORY)
         check_entry(text, "contact", action, checkpoint)
