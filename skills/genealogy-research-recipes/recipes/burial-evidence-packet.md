@@ -42,6 +42,10 @@ for the ordinary log and source-citation for citation construction; this packet 
 identifiers. Transcription and translation belong to ai-for-documentary-records, and identity or
 conflicting-date conclusions belong to evidence-proof-judgment.
 
+For MyHeritage lookups, have the researcher work manually in their own account. Use
+permitted independent records and notes free of MyHeritage content for assistant analysis.
+See the [manual workflow](../SKILL.md#how-to-use).
+
 ## 1. Check coverage before changing the name
 
 Choose a database that covers the plausible cemetery or locality. In JOWBR, check the cemetery
@@ -1280,6 +1284,13 @@ directory to distinguish candidate grounds. In Bohoniki and Warsaw, check which 
 two listed grounds fits the burial. Look for an inscription or interment record at the
 identified site. [P383 @2026-12-11]
 
+For a burial in Hyattstown, Maryland, find *The Cemeteries of Hyattstown* in the Maryland
+State Archives’ Montgomery County bibliography. [S308] Confirm which edition you have before relying on its contents. Check whether its foreword
+identifies the grounds and whether its index locates the inscription. The Baltimore County
+Genealogical Society’s review describes a name index, lot maps and inscriptions arranged by lot
+for the larger grounds. If your copy has the relevant map, carry the hit to its lot and check
+the cemetery’s own record before assigning interment. [S309]
+
 For an Armenian burial, use **Pochowani na cmentarzach** in the Virtual Archive of Polish
 Armenians. Check the cemetery selector and retain the displayed section and grave location
 with any inscription. A family tomb’s inscription can differ from the indexed occupant’s
@@ -1317,6 +1328,20 @@ cemetery, and take the cemetery and plot from the cemetery's own record (Section
 description names no date range and no contributing firms or cemeteries, so a miss is not a
 negative.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Queensland burial lookup sends the deceased’s name and any entered dates and places to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
+
+For an additional Queensland index, have the researcher search *Australia, Queensland
+Burials*, collection `20817`, manually in their own MyHeritage account if available. The
+2024 release describes images, a death year and a burial date and place. Have the researcher
+open any supplied image in their account and record each field separately. [S304]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A FamilySearch Queensland cemetery lookup sends the deceased’s name and any entered dates and places to FamilySearch. Answer the privacy gate in `SKILL.md` before submitting those details.
+
+Open FamilySearch’s *Australia, Queensland, Cemetery Records, 1802–1990*, collection `1927198`,
+for its index and browseable images. Check whether a hit comes from a register, inscription
+transcript or another index. Some records are from outside Queensland, so verify the cemetery
+on the image. [S305 @2026-12-20]
+
 For Rockhampton, use MyHeritage’s *Australia, Queensland, Rockhampton Burials* from 1864 onward
 alongside the Regional Council’s cemetery indexes. Search North and South Rockhampton separately
 when the cemetery is uncertain. Record age and death date apart from interment date and cemetery.
@@ -1342,6 +1367,43 @@ St. Vital and Transcona. Retain the burial order number separately from the grav
 both are given. [P343 @2026-12-11] [P348 @2026-12-11] Use the City of Winnipeg’s burial search
 to check the location for those three municipal cemeteries. Leave other Winnipeg cemeteries
 in play after a miss. [P349 @2026-12-11]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An Auckland burial lookup sends the deceased’s name and any entered dates or places to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
+
+For Auckland, have the researcher search MyHeritage’s *New Zealand, Auckland Burials*,
+collection `20152`, manually in their own account if available. The catalogue credits
+Auckland Council. Have the researcher distinguish burial from cremation and keep any plot
+locator with the cemetery. [S297 @2026-12-20]
+
+For a Waikumete burial in 1886–1948, browse the burial records in FamilySearch collection
+`2365063`. Preserve *Waikomiti* when it appears as the cemetery name. A catalogue date span
+still leaves the coverage of an individual year or burial to the image check. [S298 @2026-12-20]
+
+For the Hebrew sections at Waikumete, use Auckland Chevra Kadisha’s map to distinguish the
+old Section A from Section B, dated from 28 November 1976. Check a claimed section against
+the interment record and keep the photograph’s inscription separate. [S299]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Hamilton cemetery lookup sends the deceased’s surname and any entered names and death years to Hamilton City Council. Answer the privacy gate in `SKILL.md` before submitting those details.
+
+For a Hamilton City burial, use the council’s **Search our cemeteries** by surname. Narrow
+by first or middle name or a death-year range if needed. The council lists Hamilton East,
+Hamilton West and Hamilton Park at Newstead, with records back to the 1860s. Keep other
+grounds in play after a miss. [S300 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A MyHeritage Hamilton City lookup sends the deceased’s name and any additional entered terms to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
+
+Have the researcher search *New Zealand, Hamilton City Burials*, collection `20174`,
+manually in their own MyHeritage account if available. MyHeritage’s 2022 release names
+the collection. Have the researcher check its supplier before treating agreement with a
+council hit as independent. [S301]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Scottish gravestone or memorial lookup sends the deceased’s name and any additional entered terms to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
+
+For a Scottish gravestone or memorial, have the researcher search MyHeritage’s
+*Scotland, Gravestones and Memorials*, collection `20200`, manually in their own account
+if available. The catalogue describes photographs and transcriptions. Have the researcher
+compare the transcription with any image in that account. Check an independent interment
+record before treating a commemorated person as buried there. [S302 @2026-12-20]
 
 For Christchurch, search MyHeritage’s *New Zealand, Canterbury, Christchurch Burials* from 1851.
 Its entries were made public by the Christchurch City Council, so agreement with a council
@@ -2323,6 +2385,15 @@ Check the approach to a rural cemetery before planning the visit. If it crosses 
 ask the landowner for permission before crossing, using an authorized contact route the user
 already has. Keep the visit pending while permission is unresolved. [P321] [P322]
 
+Before a cemetery visit, check the operator’s visitation hours for the planned day. At
+Fort Snelling National Cemetery, use **Visitation Hours** under **Hours** and check the
+season, the day of the week and any federal holiday. The office has separate hours.
+[S296 @2026-12-20]
+
+For Fuenteheridos in Huelva province, check Junta de Andalucía inventory entry `HU-FUE-005`,
+*Cementerio Municipal*. It identifies a rectangular enclosure west of the built-up area. Use
+the inventory to locate the ground and the interment record to check a burial. [S313]
+
 If navigation ends without a visible cemetery, check nearby access lanes from the public road
 and match a candidate entrance sign against an earlier photo. According to the supplied
 road-trip excerpt, that comparison located a rural entrance on an overgrown gravel lane.
@@ -2349,6 +2420,17 @@ For a Père Lachaise ossuary reference, use the name recorded at deposit to trac
 former concession and search that cemetery’s daily burial register. Section 1.2.2 of the 2014 Paris
 municipal audit identifies documentation of deposits from reclaimed concessions at Père Lachaise and
 at the cemetery of origin. Record the deposit and earlier burial separately. [P233], [P234], [P200]
+
+For a Gettysburg Union soldier missing from named burials, first look for evidence of death
+in connection with the battle or of an original burial there. If the outcome is unknown,
+check the [Civil War service records](us-civil-war-service-record-episodes.md#build-the-soldiers-card-timeline-before-writing-a-narrative)
+for capture, later service or death. Once death or an original burial is supported, check
+for evidence linking the temporary grave or a removal to reinterment. Weaver’s 19 March 1864 report
+describes state lots used when the name was unknown but the state could be identified.
+It also describes comparing coffin-book notes against the daily interment returns.
+[S306] The National Park Service places Douglas Fowler probably among the unknown burials
+and leaves his individual grave open. Keep evidence of death or burial separate from
+proof of the individual grave. [S307]
 
 To trace a U.S. service burial or transfer in the World War I era, look in RG 92,
 NM-81 entry 1942, *Burial Case Files*, 1915–1939 (National Archives ID 595318).
@@ -2500,6 +2582,22 @@ For example, the Orusco de Tajuña ordinance provides for transfer to the commun
 destination as separate locators. València’s concession register records interments, exhumations
 and transfers by burial unit. [P319 @2026-12-11]
 
+At Barcelona’s Poblenou Cemetery, use the Gispert pantheon entry for the monument locator
+(Department 1, outer Island 1, pantheon 2). The operator describes the monument completed
+in 1881 and the later transfer of Dorotea de Chopitea’s remains after her interment. If
+the question is where someone now rests, check the interment and any later removal. [S310]
+
+For an Almudena burial in Madrid, use the municipal description of the *legajos funerarios*
+to identify the deceased-person files and burial books. The city describes a marginal note
+about perpetual burial for the first two 1884 interments. Check the document that records
+the concession or burial terms for the individual grave. [S311]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Madrid cemetery query sends the deceased’s name and any entered dates or locality to FamilySearch. Answer the privacy gate in `SKILL.md` before submitting those details.
+
+Search FamilySearch’s *Spain, Madrid, Cemetery Records, 1884–2005*, collection `5000718`,
+for a burial in that period. Verify the cemetery named by the entry before using it as
+a lead to the Almudena files. [S312 @2026-12-20]
+
 Custodians may produce only what is asked for by name. Request each record type separately:
 interment register, plot purchase or deed, burial or grave-opening permit, transit permit,
 funeral-home case file, and any sexton notes or folders. Log each as requested, produced or
@@ -2597,7 +2695,7 @@ and make permission conditional on the manner of death. [P573†] Copy the preci
 the permission. Use a burial entry to establish where interment took place and separate evidence
 to establish whether a condition was met. [P455] [P574]
 
-**Privacy gate:** <!-- privacy-gate: contact --> A search request to a council, church, record office or Friends group names the deceased and the burial place and discloses the user's research interest; answer the privacy gate in `SKILL.md` before you send it.
+**Privacy gate:** <!-- privacy-gate: contact --> A search request to the confirmed register holder can name the deceased. This may be a private cemetery operator, council, church, record office or Friends group. Clear the actual recipient and the identifying details needed for the search, such as the name, date of death and cemetery, under the privacy gate in `SKILL.md` before sending.
 
 **Privacy gate:** <!-- privacy-gate: contact --> A former cemetery inquiry shares the historical site locator and the user's research interest with a local heritage group or a resident the user already knows. Use an authorized contact route and answer the privacy gate in `SKILL.md` before sending.
 
@@ -2625,6 +2723,23 @@ photographs described by Estes. Keep her suggested later churchyard separate fro
 pre-Expulsion burial ground in D’Entremont’s account. Leave the attribution of the remains
 open until evidence connects the find to one of the grounds. [S51] [S52]
 
+For Oak Hill Cemetery in Lebanon, Indiana, check the interment entry even if a marker gives
+a name and dates. Lebanon Public Library lists records for 1872–2008 and identifies
+1872–1883 as digitized under **Oak Hill Cemetery**. Use **View Records** for that span if
+available and check the two Oak Hill rolls under **Miscellaneous** in the Heritage Center’s
+microform inventory. Verify the actual year and entry before crediting a register detail.
+[S289 @2026-12-20] [S290 @2026-12-20]
+
+For a death before 1882 associated with Oak Hill, prioritize the interment record and check
+for earlier local death evidence for the year and place. Indiana’s archives date the local
+death-recording requirement to 1882 and suggest checking newspapers and religious records
+for earlier deaths. [S291]
+
+Indiana Department of Health state death records begin in 1900. For a death before 1900,
+check the local health department in the county where the death occurred. For deaths from
+1900 through 1917, identify the city or county of death to locate the state record. State birth
+records begin in October 1907. [S314 @2026-12-20]
+
 In England and Wales, the registers of a council-run cemetery are held by the council's
 bereavement service, often called Cemeteries and Crematoria ('Cems and Crems') or Bereavement
 Services; find it by searching either name with the town [P105 @2026-11-14],
@@ -2635,9 +2750,18 @@ Gloucestershire Archives list the cemetery records they hold [P126 @2026-11-14].
 published register first where one exists, such as Birmingham's, digitised to 2014
 [P125 @2026-11-14].
 
-Otherwise ask the council's bereavement service to search its registers for the grave number and
-section, giving the name, the date of death and the cemetery, as Leeds asks [P105 @2026-11-14],
-[P123 @2026-11-14]. Many councils charge for a search: on 2026-11-14 Leeds charged £47, with no
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Birmingham collection lookup sends the deceased’s name and any additional entered terms to MyHeritage. Before directing the researcher to submit those details, answer the [privacy gate](../SKILL.md#privacy-gate) in your reply or cite a valid earlier gate record. If any answer is unknown, keep the data local.
+
+For Birmingham, have the researcher search MyHeritage’s *England, Birmingham Burials*,
+collection `20169`, manually in their own account if available. Its catalogue describes
+burials and cremations from 1874. Have the researcher keep those events separate. Use the
+council route above independently to check the cemetery and date coverage. [S303 @2026-12-20]
+
+If no published register covers the relevant cemetery and period, confirm which cemetery,
+archive or council holds the relevant register. After clearing the inquiry, request a search from
+the confirmed register holder. Where the council still holds the register, ask its bereavement
+service for the grave number and section and send the cleared name, date of death and cemetery
+when required, as Leeds asks [P105 @2026-11-14], [P123 @2026-11-14]. Many councils charge for a search: on 2026-11-14 Leeds charged £47, with no
 charge when no location is found, and Wirral £64 [P123 @2026-11-14], [P124 @2026-11-14]. Leeds
 has no computerised records before June 1987, and many of its records are not indexed
 [P123 @2026-11-14], so a failed council search means not found, not no burial.
@@ -2700,12 +2824,16 @@ curator for a referral to local records or a research partner. [S277 @2026-12-12
 According to the supplied Elder excerpt, the researcher made a separate inquiry through
 the local museum about this burial possibility. [S275† @2026-12-12]
 
+**Privacy gate:** <!-- privacy-gate: contact --> A churchyard plan request shares the site and the requester’s research interest with the church or county record office. Give the period or section if needed to identify the plan. Apply the privacy gate in `SKILL.md` for each recipient and the details to be sent before asking.
+
 A churchyard burial is recorded in the parish register, which rarely says where in the ground the
 grave lies [P104], [P127]. Ask at the church and the county record office for a plan of the
 churchyard; at the record office, search the parish's deposited records, including its
 miscellaneous records [P104], [P127]. Then look for a survey or map by the family history
 society, a Friends group or the record office's volunteers; a society's may need membership
 [P104], [P127].
+
+**Privacy gate:** <!-- privacy-gate: contact --> A grave-location request to a Friends group shares the requester’s research interest and can give the cemetery, section, grave number and, if needed, the deceased’s name. Apply the privacy gate in `SKILL.md` before contacting the group, including when a council supplied the grave number.
 
 With a grave number, find the plan before a visit: on the cemetery's own website, the council's
 cemetery pages, which may sell plot maps, a Friends group's site, a local heritage group or the
@@ -2816,6 +2944,23 @@ If a memorial's family link appears to come from neighbouring markers or a share
 in one lot, check the actual grave sequence and adjacent inscriptions on an authorized
 visit or in a dated set of site photos. Keep the observed layout as a locator for the
 relationship search. Confirm kinship from the records for the people named. [P160]
+
+For a Swedish churchyard with farm allotments, compare the marker’s position and inscription
+with the farm name or number on the dated plan. Lundby’s museum survey places the rectory
+allotment immediately east of the church on the 1858 plan. [S292] On Övergran’s 1722 plan
+(`B89-1:1`), Segersta is lot 22 south of the church. Keep an individual match provisional
+until the marker, register or other evidence connects it to the allotment. [S293]
+
+Keep the earlier farm identifier and any current plot number with the date and source of
+each plan. At Övergran, Björklund found later markers consistent with the Segersta allotment.
+She also found later graves in the northwest corner that the 1722 plan set aside for the
+poor. Verify continuity for the particular location before connecting the identifiers. [S293]
+
+Follow the farm named on the plan into the parish’s household examination book for the
+relevant years. Record the volume and entry that places the person there as a resident. At
+Vi, Björklund found residents in the household book while the recorded tenant’s actual
+residence remained uncertain. Keep a person’s residence unresolved until the relevant
+[parish record](scandinavian-parish-record-recovery.md) supports it. [S293]
 
 Where paths and hedges divide a Walsrode-area cemetery, use those boundaries to locate the
 candidate family plot. Walsrode’s cemetery guide describes hedge-separated plots with space for
@@ -3045,6 +3190,13 @@ Compare the inscription, online transcription and available cemetery record. If 
 differs from a civil or Social Security entry, preserve both values with their sources. The
 gravestone webinar specifically recommends recording the discrepancy, because errors can occur
 in either the stone or a government database. [P1]
+
+When a later marker gives a conflicting death date, compare the civil death certificate
+with the death-date field of the church burial register. Record the burial-date field
+separately. [S294] Keep the date as carved. Before giving agreement extra weight, check who
+supplied the date in each record, when they reported it and whether one account drew from
+the other. Carry the conflicts and dependencies into [evidence proof](evidence-proof-judgment.md).
+[S295]
 
 If a restored inscription gives a death year that differs from the civil entry, check an
 earlier photograph or transcription for a possible recutting error. CompGen’s Melaten

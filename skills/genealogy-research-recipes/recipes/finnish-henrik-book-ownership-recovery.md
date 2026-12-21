@@ -32,4 +32,4 @@ An auction buyer and an estate holder are different roles. For an auction hit, u
 
 Record the town, date, title as written, role, and any source reference available from the linked result. Follow it to the auction protocol or estate inventory when the exact title or role matters [S3].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/finnish-henrik-book-ownership-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/finnish-henrik-book-ownership-recovery.md).

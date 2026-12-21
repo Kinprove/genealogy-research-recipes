@@ -70,6 +70,14 @@ For a grant year from 1923 through 1982, open the National Archives of Ireland�
 
 Add the Virtual Record Treasury of Ireland to a lost-record search. Its current search accepts keywords, people, places and reference numbers [S22 @2026-11-16]. Use Herbert Wood’s 1919 *Guide to the Records Deposited in the Public Record Office of Ireland* to identify the pre-fire series described by NAI [S23 @2026-11-16], then seek a surviving copy or surrogate. A guide’s entry describes a former holding, not current survival, and a Treasury miss does not exhaust copies elsewhere [S24 @2026-11-16].
 
+If the case needs census evidence to place a household, use the 1766 checks below.
+
+**Look for a surviving 1766 Religious Census return.** Use the National Archives guide’s link to the Virtual Record Treasury of Ireland’s *1766 Religious Census of Ireland Gold Seam*. Look up the historical parish and record whether a matching item is described as an original, copy or abstract. Establish what is readable for the target place and keep the parish return’s survival open after a collection miss [S36].
+
+<a id="compare-1766-transcripts"></a>
+
+**Match both parish and return number when comparing 1766 transcripts.** The Down and Connor table puts 1218 beside both Grey Abbey and Tullynakill. For Ahoghill 1170, it lists transcripts NAI M 2476 (i), NAI C 573 and NLI MS 4173. Record what you can read in each item with its own reference. Establish each transcript’s source before treating two readings as independent [S37].
+
 - **Know what burned in 1922.** The fire destroyed almost all original wills and administrations of the Principal Registry up to 1904 and of the district registries up to 1900 [S1]. NAI holds the later originals from 1904 for the registries in its collection [S1]. For Armagh, Belfast and Londonderry, PRONI holds the originals from 1900, Armagh from 1901 until that registry closed in September 1921 [S15], [S20].
 - **Search the district-registry will books for 1858–1900.** They hold copies of wills proved in the district registries in those years [S1].
 - **Expect almost nothing for the Principal Registry before 1904.** Its will books survive only for 1874, 1878, 1891 and 1896 [S1]. Outside those years, record the calendar entry as the surviving evidence and report the will itself as not found.

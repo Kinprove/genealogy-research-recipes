@@ -68,4 +68,4 @@ For a copy of the underlying record, check IRCC's current access instructions. P
 
 For confirmation of naturalization information, use IRCC's *Search of citizenship records* instructions. A match produces a result letter [S11 @2026-12-20]. For another person's record, use the paper application. Check the dated consent in section 4B for a living person, or the separate evidence requirements for a deceased person [S12 @2026-12-20].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/canadian-historical-naturalization-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/canadian-historical-naturalization-records.md).

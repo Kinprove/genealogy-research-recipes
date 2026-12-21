@@ -30,4 +30,4 @@ Choose the surname range in volumes I–IX of Stefan Stader’s *Sammelwerk dona
 
 For member access, look for the AKdFF’s *Donauschwäbische Genealogie-Datenbank* and identify the specific volume and source behind the result. Check the visible database coverage before treating a missed entry as a miss across the printed series [S1 @2026-12-12] [S4 @2026-12-12].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/luxembourg-banat-settler-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/luxembourg-banat-settler-records.md).

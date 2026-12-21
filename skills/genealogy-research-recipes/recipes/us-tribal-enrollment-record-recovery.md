@@ -63,9 +63,13 @@ Link out for the shared steps:
 
 **Record residence and citizenship separately.** For an Indian Territory household, use dated residence evidence to identify the nation where the household lived. Take each applicant’s nation of citizenship from the citizenship decision. A household living in the Chickasaw Nation could include Choctaw citizens [S45], [S46].
 
+**Read the instructions for that census year.** Before interpreting how a federal population return describes an American Indian person, check that year’s enumerator instructions. Check each year separately when the description changes between returns. Record the census wording and the instruction used to interpret it. Keep tribal affiliation open until the records support it. [S50]
+
 ## 2. Choose the roll by tribe, place and period
 
 Each roll was made for its own purpose, with its own eligibility test. A person who fits one may be absent from another.
+
+If a federal population census entry leaves tribal membership unidentified, use the known place and date to check the Indian Census Rolls, then Bureau of Indian Affairs records. Look for an entry that names the tribe and can be linked to the same person. A household match or race designation leaves a claimed tribal affiliation open while that evidence is missing. [S50]
 
 | Roll or series | Who could be on it | Period and conditions | What it was for |
 | --- | --- | --- | --- |

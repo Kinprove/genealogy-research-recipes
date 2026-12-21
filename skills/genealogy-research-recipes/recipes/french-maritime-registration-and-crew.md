@@ -38,4 +38,4 @@ Compare the French record’s occupation and release or disembarkation dates wit
 
 Return the district and registration number, ship and voyage locators, dated proof or uncertainty for the relevant leg, and the evidence joining the two identities. Use [French departmental routing](french-departmental-record-routing.md) for the recruitment register, [U.S. immigration search](usa-immigration-search-recovery.md) for arrival evidence and [evidence judgment](evidence-proof-judgment.md) to resolve conflicts.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/french-maritime-registration-and-crew.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/french-maritime-registration-and-crew.md).

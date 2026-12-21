@@ -595,6 +595,24 @@ If the user needs the log in Airtable, import a copy containing only the cleared
 Check the selected base, table and column mappings before finishing the import
 [B66 @2026-12-11] [B73 @2026-12-11].
 
+### Audit a Goldie May family timeline
+
+Use the user’s already authorized Goldie May extension and tree connection. Limit the audit to cleared historical profiles. If the family view is unavailable or you cannot clear its data scope, compare the events by person in a local timeline.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Using the family view can give Goldie May access to tree data for the selected person and relatives, including names, dates, places and relationships [B68 @2026-12-20]. Clear the gate in `SKILL.md` for the profiles and data that the view can expose before opening it. Keep automatic logging off unless separately cleared for the same scope.
+
+If the Goldie May Subway Map offers a family view, use it to compare the parent and child lines that the current view offers [B259 @2026-12-20] [B260 @2026-12-20].
+
+Before checking for outliers, set aside chart points that place a parent at the birth solely because the tree links the child to that parent. Miller described hiding those childbirth events in a 2022 Goldie May demonstration with a FamilySearch tree [B264]. If the chart leaves the points’ sources unclear, use a local timeline of independently sourced events. Keep gaps in the parent’s whereabouts unknown, following the [timeline dependency check](evidence-proof-judgment.md#using-working-hypotheses-without-inheriting-their-assumptions).
+
+Compare the child’s plotted birth with independent records of the parent’s dated events and the siblings’ births. Queue the original birth or baptism entries for any outliers, and look for records naming the parents before changing a relationship. Tanner’s March 2022 example identified two outlying child lines. His text gives one child’s year as 1855 and later groups both under 1755. Check each event’s entered date and original source before carrying either year into the working timeline [B260].
+
+For a gap on a spouse’s line, open **Details → Vitals** on their FamilySearch profile and check the **Birth** entry for a date and place. Follow sources tagged to birth where present. Record whether the entry is missing, a field is incomplete, or the chart omits a detail present in the profile [B262 @2026-12-20] [B265 @2026-12-20].
+
+When a chart’s place looks wrong for the event date, compare three values in the working log. Copy the original event record’s locality as written, the place entered in FamilySearch, and the selected place standard if shown. Keep the entered value when the standard differs. Check **Details → Latest Changes → Show All** for a dated edit to that event’s place and record any earlier value you can verify [B261 @2026-12-20] [B263 @2026-12-20].
+
+In Miller’s published demonstration, the FamilySearch event point showed the entered place and the chart’s place axis used the standardized place [B264]. If the chart labels differ, start with the record and profile comparison above. Use [the place-name workflow](historical-place-name-resolution.md#3-date-the-name-before-matching-it) to check the name and jurisdiction at the event date.
+
 ### Keep a workbook research log in Goodnotes
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Goodnotes sync and backups can send the workbook and handwritten names, relationships and research notes about testers, matches and relatives to Goodnotes Cloud, iCloud or the configured backup provider and its account or folder audience [B163 @2026-12-12] [B164 @2026-12-12] [B165 @2026-12-12] [B166 @2026-12-12]. Check sync, Auto Backup and device backup. Clear any transfer under the privacy gate in `SKILL.md` and the [DNA transfer rules](ai-for-dna-research.md#verification--privacy-discipline) before entering case details. If the destination cannot be cleared, use a local log outside sync and backup.
@@ -1558,4 +1576,4 @@ Original Kinprove reference, licensed FSL-1.1-MIT.
 
 ## Sources
 
-[Source notes and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/research-documentation.md).
+[Source notes and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/research-documentation.md).

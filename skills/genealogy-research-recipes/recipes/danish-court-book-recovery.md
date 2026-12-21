@@ -43,6 +43,12 @@ In Rigsarkivet's *Søg i Samlingerne*, search for the court as *arkivskaber* (cr
 
 Keep the published abstract, the court-book entry and any document quoted or summarized in it separate. Record the edition's locator and the sitting date before browsing images. Use the date and neighbouring entries to find the passage, then copy the archive, creator, series, volume dates, page or folio if visible, and image number. Use an abstract marker as a search aid until it agrees with the manuscript numbering. If you have only the published abstract, cite it and mark the original entry as unchecked.
 
+**Keep the original kind of pointer.** Follow an editor’s serial such as *Sml. lbnr.* in that edition, across subject headings if necessary. Record each target’s own sitting and manuscript locator. Follow a stated page or folio as such and match the parties and matter at both points. Attribute the relationship, procedural step or disposition to its own passage. A reference such as *Dom side 153b* supplies a search lead while the judgment’s terms remain open. [P16] [P17]
+
+**Track whether the cited exhibit was produced.** Record the paper’s designation, stated maker or issuing court, date and subject separately from the sitting that mentions it. Use the entry’s wording to distinguish a citation, an absent exhibit and a paper read or produced. Follow the identifiers to the issuing record and cite any unrecovered wording as a recital. Keep the local response and the earlier exhibit’s contents as separate findings. [S6] [P3] [P10] [P4]
+
+**Resolve each role in a repeated reference.** Read consecutive entries together when the abstract uses *samme*. In a double formula such as *samme stævner samme*, identify the summoning person and the person summoned individually. A repeated actor can start a different matter or name a new opponent. Keep an uncertain antecedent provisional until the uninterrupted original establishes the role. [P12]
+
 For Hids, start with [Hids Herredsfoged, Justitsprotokol](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/35/522202/20279974), item **1663–1665**. [S3 @2026-12-19]
 
 Nørgaard-Pedersen's Hids abstract puts the end-of-year formula for 1664 at (156) and starts the 10 January 1665 sitting at (157). Use those two landmarks to locate the turn of the year in the court book before assigning an undated passage to a year. [S4]
@@ -51,7 +57,13 @@ Nørgaard-Pedersen's Hids abstract puts the end-of-year formula for 1664 at (156
 
 Read the surrounding sittings and follow an adjournment by the parties, matter and cited dates. Rigsarkivet's guide describes the court books as chronological minutes that can refer to the same criminal case on several court days. It lists *Justitsdokumenter* and *Justitssager* separately for surviving written submissions. [S1]
 
+**Follow the next recorded procedural step.** For submission to arbitration, look for a matched award or settlement and record performance only where it is separately reported. For an order to examine accounts, copy the appointees, their remit, any missing evidence and the return deadline. Seek the returned calculation and the court’s ruling separately. A warning, a third sitting and a request or adjournment for judgment direct the next search. Read the ruling and any payment deadline in the entry that states them. [P4] [P11] [P12] [P13]
+
+**Check what the delay affected.** Compare the sitting note with the case entry to distinguish a court-wide interruption from the delay of a single matter. Record the stated reason and the named court day, interval or date for resumption. If nothing issued or no cue is given, preserve that limited result and search nearby sittings by parties and matter. Keep a later case-specific deadline separate, and record any discrepancy between a stated interval and the next heading. [S8] [S4]
+
 In the Randers abstract, the 16 December 1650 entry between (483) and (484) orders Peder Nielsen Worm to pay the contribution arrears and recites a town-court decision of 12 August and a *landsting* decision of 25 September. Treat 1650 as the working year for the earlier dates and verify their years from the separate decisions. Carry the cited regional decision to the appropriate *landsting*. Keep the payment order and evidence of any actual payment separate. [S6]
+
+**Identify the act that sends a matter elsewhere.** Distinguish an express referral from a deferred decision pending a competent judge and a party’s report of a summons. Record the speaker, exact wording, persons or issue affected, and stated ground. Use a named destination with the parties and matter to identify the receiving series. Keep an unnamed forum open until a matching entry or jurisdictional source identifies it. Track each neighboring claim separately and seek a ruling on the merits in the matching proceeding. [P14] [P15] [P1] [P6]
 
 For the December entry and the August town-court lead, open [Randers Byfoged, Justitsprotokol](https://arkivalieronline.rigsarkivet.dk/da/other/index-creator/35/522373/24316459), item **7 January–23 December 1650**. [S5 @2026-12-19]
 
@@ -95,6 +107,8 @@ reported annual payments separate from the obligation the current ruling imposes
 Smidstrup entry points to two Børglum birketing testimonies on different dates. Verify which
 claim each supports. [P6]
 
+**Link each credited payment to its evidence.** For an accounting dispute, keep the demand, admitted credits and adjudged balance under the exact obligation, with the original units. Distinguish payments shown on an instrument or its copy from amounts accepted on other evidence. Århus abstracts report a four-week adjournment on a 76-sletdaler demand and a separate judgment allowing an additional 27 mark lübsk on a ledger and receipt. Confirm the obligation before combining any figures. [P5]
+
 Keep a principal, representative and act on separate fields. In the Århus abstracts,
 Jørgen Nielsen conveyed three booths on Maren Clemendsdatter’s behalf under expressly stated
 authority. In the 25 August 1701 case, Peder Sørensen appeared for Rasmus Værn and had used
@@ -127,7 +141,13 @@ and the governed year as 1675. For Bogense, preserve the abstract’s 2 Septembe
 heading, the stated 6 September instrument date and the annual 10 September market date.
 Check the manuscript and proclamation before interpreting the apparent reversal. [P4]
 
+When a court entry expressly places an appointment after a predecessor’s death, use the appointment date if the instrument establishes it, or the date of the sitting that reports the appointment as a provisional latest date. The Tyrsting abstract places Søren Jensen’s appointment after Jens Ovesen’s death at the 7 October 1662 sitting. When a recital instead attributes the deceased wording to an explicitly dated earlier instrument, use that instrument’s date as the reported latest date. In the Kolding abstract after (87), the summons dated at Viborg on 5 November 1673 calls Anders Madsen deceased. Record the source of each bound and seek a separate record for the actual death date. [P8] [P9]
+
 When reporting a finding, identify who made each claim, who testified to it and what the court actually ordered. Keep an unresolved claim open when the surviving pages do not show the decision. For an unsuccessful search, state the series, dates and images examined and use the [image coverage route](archival-image-coverage-verification.md) for missing or unreadable pages.
+
+**Separate reported use from rights to the land.** Record the parcel and period each witness describes, the use and stated employer or permission, and any uncertainty about common or allotted rights. Preserve separately the landmarks or absence of a feature reported by inspectors. Match the ground and period before treating the accounts as conflicting. Check the geographic and temporal scope of any prohibition, title exhibit or ruling before using reported work as evidence of a right. [P12] [P6]
+
+**Check which text says a judgment is missing.** Copy the exact notation and establish whether it occurs in the manuscript or the edition. Separate the request, claims and evidence from any court decision. Search adjacent sittings, later references and enforcement by matching parties and matter. Keep the disposition and reason for the missing text open until a matching record supplies them. [P4]
 
 For a Danish case involving imprisonment, prison administration or a pardon, follow the [Danish prison and clemency leads](criminal-court-prison-record-recovery.md#denmark-follow-court-prison-and-clemency-leads).
 
@@ -136,6 +156,10 @@ For a Danish case involving imprisonment, prison administration or a pardon, fol
 Use Nørgaard-Pedersen’s alphabetic *Ordbog til tingbøgerne* to find candidate meanings for
 an unfamiliar term. Keep the form as written, the complete clause and the court-book locator.
 Check the candidate reading against the clause and the relevant sitting before indexing it. [S10]
+
+In a lower-court afkald, record separately who gives the release, who receives it and whose estate it concerns. In Nørgaard-Pedersen’s Hvetbo abstract (104), Jens Jensen receives the release from his stepson Mads Nielsen for inheritance after Niels Ibsen. Attach the step relationship to the recipient and the reported father wording to the estate named in the instrument, then check the original for the exact referents. [P10]
+
+For a release with several branches, record each beneficiary, any representative and the precise estate for that branch. Keep a foster relationship with the person named in its clause. Enter a recipient only when the release identifies one. If it says an inheritance might fall to the beneficiary, retain that condition and check accrued entitlement or receipt separately. When one release names different maternal estates, preserve a distinct parentage and share row for each group. [P1] [P6] [P12]
 
 Distinguish a summons (*citat* or *citation*) from an appearance (*komparere*). If the
 entry names proceedings by hearings (*høringsdele*), follow any sittings it identifies.
@@ -174,4 +198,4 @@ from the date as written. [S10]
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/danish-court-book-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/danish-court-book-recovery.md).

@@ -32,4 +32,4 @@ For an eighteenth-century petition, use the parties, parish and approximate deci
 
 Record the authorized relationship, the ruling and the actual wedding separately. Use the marriage register to verify the ceremony and identify both spouses. Test the stated relationship against each spouse’s own parentage records [S4].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/swedish-cousin-marriage-dispensation.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/swedish-cousin-marriage-dispensation.md).

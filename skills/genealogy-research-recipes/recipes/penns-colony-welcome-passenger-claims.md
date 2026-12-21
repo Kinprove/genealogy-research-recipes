@@ -22,6 +22,8 @@ Use this recipe when a family account names a passenger on the Welcome or places
 
 According to the Heritage Books presenter, start with Walter Lee Sheppard Jr.’s volume 1, *Passengers and Ships Prior to 1684*, if the ship is unknown or the claim names another early ship [S1†] [S2]. Search for the traveler and ship separately. Record the ship, arrival place and the source named by the contributing article. Check for corrections in the edition.
 
+**Use a New Sweden chronology as a lead to an earlier voyage.** In the Colonial Swedes chronology’s New Sweden Era section, record the voyager’s stated role, arrival year and any vessels named for the expedition. The 1643 entry lists Jonas Nilsson as a soldier and names *Fama* and *Swan* for the expedition. Search volume 1 for the person and each ship separately. Leave the individual vessel unresolved until a source places the person aboard it. [S5]
+
 ## Test a Welcome attribution
 
 According to the Heritage Books presenter, use McCracken’s volume 2, *The Welcome Claimants*, for a tradition that names the Welcome [S1†] [S2]. Use 1682 as the voyage year [S4]. Record the compiler’s wording, page and cited evidence when the entry gives a judgment. Compare the evidence with later research. If the records identify the person but leave the vessel unresolved, keep the voyage unresolved.

@@ -38,4 +38,4 @@ Compare the forms, wording and hands section by section. Test whether the book l
 
 A completed license with a blank return establishes issuance. Leave the ceremony unresolved. Allow for both an unperformed ceremony and a return that never reached the book. When the ceremony date, officiant or spelling differs, compare the entry with the signed loose return and record each reading under its writer. If an apparent January ceremony precedes a December issue date, test for a year carried over at New Year and keep the written dates in the log. [S1] [S2] [S3]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/texas-county-marriage-licenses-and-returns.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/texas-county-marriage-licenses-and-returns.md).

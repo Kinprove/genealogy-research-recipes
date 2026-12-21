@@ -18,6 +18,14 @@ router: {"section": "Records by type", "group": "Newspapers", "order": 3830}
 
 Use this recipe when the target town or title is known and you need to find an online copy of a particular issue. A listed year range is a lead to the host. Confirm the target issue in the host's own holdings.
 
+## Contents
+
+- Find titles by locality and year
+- Compare hosts and confirm the issue
+- Find holdings beyond Newspaper Finder
+- Distinguish a publication break from a holdings gap
+- Handoffs
+
 ## Find titles by locality and year
 
 Open Search in Newspaper Finder. Enter a start and end year and the publication country. Narrow by publication place or by title when known. Open the map pin for the locality and read the title, date range and database in each row. Inspect nearby towns' pins when they could have served the locality [S1 @2026-11-20] [S2 @2026-11-20] [S3 @2026-11-20].
@@ -50,6 +58,12 @@ To find German-language newspapers published in Pennsylvania, open **Advanced Se
 
 Use the coverage map from the available excerpt to find titles in the Library of Congress's free **Chronicling America** collection [S36 @2026-12-11] [S40 @2026-12-11]. In **Exploring Chronicling America Newspapers**, narrow the timeline to the target years and inspect the dots near the publication place [S41 @2026-12-11]. In **All Digitized Titles**, open the matching title's digitized issues and check for the exact date [S42 @2026-12-11].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Chronicling America text search sends the exact query to the Library of Congress. Start with public terms that, taken together, do not identify anyone living or possibly living. If a needed term or combination could identify such a person, clear the recipient and exact query under the [privacy gate](../SKILL.md#privacy-gate) before entering or repeating it. If you cannot clear it, browse accessible issue pages.
+
+**Reprocessed Chronicling America text.** After a text search misses, check the Library of Congress’s **Reprocessed Batches** list and follow the relevant batch link to check for the exact issue. For example, the table lists `dlc_mazda_ver02` for selected *New-York Tribune* issues in 1883, 1888 and 1893, reprocessed on 11 April 2025 [S73 @2026-12-20]. Rerun the text search using only the cleared terms if that issue is in a batch reprocessed after the first search. Verify any hit against the printed page. If you cannot match the issue to a batch, leave its reprocessing status open.
+
+**Title essays.** If the Chronicling America title has an essay, check it for changes in name, format or ownership and for relationships with other area papers [S74]. Use any named titles and dates as leads and confirm the exact issue against the title’s date list or library holdings. Keep a proposed merger or succession open unless the essay or another source documents it.
+
 To look for a smaller U.S. archive, follow the state links in The Ancestor Hunt's **Newspaper Links**. For Advantage Archives, also search **Community History Archives** by publication place or partner institution and open the local archive's title list. Check the institution's own holdings page if no online run turns up [S5 @2026-11-22] [S6 @2026-11-22] [S10 @2026-11-22] [S11 @2026-11-22] [S12 @2026-11-22].
 
 To find another host, browse Cyndi's List under **Newspapers → General Resources** [S52 @2026-12-12] [S53 @2026-12-12]. Follow leads for the publication place and confirm the target issue in the host's own holdings.
@@ -60,7 +74,15 @@ If Newspaper Finder does not surface a host, open **Projects** on Veridian's web
 
 For Japanese diaspora newspapers, use the title or publication-place browse links in Hoover's **Asia Collections** guide to reach the **Hoji Shinbun Digital Collection**. Check the matching title's issues for the target date [S24 @2026-11-23] [S25 @2026-11-23] [S26 @2026-11-23].
 
+Hoover’s [Digital Collections description](https://www.hoover.org/library-archives/collections/digital-collections) also lists **View Collection (Subscription May Be Required)** for Hoji Shinbun. It says publisher agreements restrict some content to Stanford University users [S72 @2026-12-20]. Check the title, exact issue date and scan separately. Record a listed issue with a blocked scan separately from a date you could not locate.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A Hoji Shinbun text search sends the exact query to the collection’s search service. Start with public topic terms that, taken together, do not identify anyone living or possibly living. If the needed name or combination could identify such a person, verify the recipient and clear the exact query under the [privacy gate](../SKILL.md#privacy-gate) before entering it. If you cannot clear it, browse accessible pages for the date.
+
+Hoover describes searchable OCR for Hoji Shinbun images where possible [S72 @2026-12-20]. If the target issue has searchable text, search using only the cleared terms to locate a candidate page and verify its printed wording on the scan. After a search miss or where OCR is unavailable, browse any accessible pages for the date. If an OCR hit points to a blocked scan, keep it as a lead and leave the wording unverified.
+
 When the country or title has sparse results in Newspaper Finder, check the country's own newspaper collections. For Dutch titles, look in **Delpher** and check the Dutch national library's newspaper catalogue for print holdings if the target issue is missing online [S5 @2026-11-22] [S13 @2026-11-22].
+
+**Brazilian official acts by publication date.** In the Hemeroteca Digital Brasileira, use the chronology reported in Pesquisar no Brasil to choose the first title to check. It lists Gazeta Official do Império do Brasil from 1 September 1846 to 1 July 1848, Correio Mercantil from 1 August to 23 October 1848, Diário do Rio de Janeiro from 24 October 1848 to 31 December 1854 and Jornal do Commercio from 1 January 1855 to 30 September 1862. The guide identifies the last three as private titles and gives no title for 2–31 July 1848. Check the issue inventory for those dates and verify the actual issue and act before citing it. [P1]
 
 For a Swedish daily, open **Om innehållet i Svenska tidningar** and check the linked newspaper list for the title's digitized date ranges and any listed gaps [S15 @2026-12-12] [S50 @2026-12-12]. Use **Alla titlar** to select the paper, leave the keyword field empty and filter by year to look for the target issue [S44 @2026-12-12].
 
@@ -70,7 +92,11 @@ For a Swedish title missing from **Svenska tidningar**, check the National Libra
 
 For historical Finnish-language material in the Swedish press, check *Haaparannanlehti*, *Pohjola* and *Pohjolan sanomia* under **Alla titlar** in **Svenska tidningar** [S14 @2026-12-12] [S43 @2026-12-12] [S45 @2026-12-12]. Narrow the title's issue list by year and open the scan for the target date [S44 @2026-12-12]. The archive offers free remote reading for digitized issues older than 100 years [S15 @2026-12-12].
 
-For a historical German title, use the **Deutsches Zeitungsportal** to search the digitized text or browse by publication place, title or calendar date. Use the **Zeitschriftendatenbank (ZDB)** to check publication dates, predecessor and successor titles, related editions and libraries reporting holdings. Follow an available full-text link. Check that the opened issue bears the target date. A miss in the digitized collection leaves the wider holdings search open [S29 @2026-12-09] [S30 @2026-12-09].
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A full-text query sends the exact terms to the Deutsches Zeitungsportal. Start with public topic terms that, taken together, do not identify anyone living or possibly living. Before entering an identifying term or combination, clear the recipient and exact query under the [privacy gate](../SKILL.md#privacy-gate). If you cannot clear it, browse by publication place, title or date.
+
+For a historical German title, use the **Deutsches Zeitungsportal** to search the digitized text with the cleared terms or browse by publication place, title or calendar date. Use the **Zeitschriftendatenbank (ZDB)** to check publication dates, predecessor and successor titles, related editions and libraries reporting holdings. Follow an available full-text link. Check that the opened issue bears the target date. A miss in the digitized collection leaves the wider holdings search open [S29 @2026-12-09] [S30 @2026-12-09].
+
+If the newspaper title is still unknown, submit a cross-title full-text query using the cleared terms across the Deutsches Zeitungsportal’s digitized issues and titles, a search described in its project documentation [S29 @2026-12-20]. If no candidate appears, use a known publication place or date to check for the issue, then check whether its text is searchable.
 
 ### Check Canadian newspaper issues
 
@@ -88,7 +114,7 @@ For a historical German title, use the **Deutsches Zeitungsportal** to search th
 
 **BAnQ numérique.** Start in *Revues et journaux québécois archivés* and open the title under the publication place and date you need. On a dated notice such as Montréal’s *La Presse* of 30 November 1999, use **Calendrier** to move between issue dates. Keep the dated notice separate from the newspaper’s publication span [S67 @2026-12-19] [S68 @2026-12-19].
 
-**Peel’s Prairie Provinces.** In the University of Alberta Library’s *Newspapers* list, search titles and places or filter by language, province or city. Compare the listed digitized issues with the publication span. Follow the title to its filtered Internet Archive issues, then narrow by year [S69 @2026-12-19]. The *Bassano News* title link leads to the 5 January 1910 issue, TBN_1910010501 [S69 @2026-12-19] [S70 @2026-12-19]. For a full-text search across the collection, use **Search text contents** and narrow by newspaper under **Subject** [S71 @2026-12-19].
+**Peel’s Prairie Provinces.** In the University of Alberta Library’s *Newspapers* list, search titles and places or filter by language, province or city. Compare the listed digitized issues with the publication span. Follow the title to its filtered Internet Archive issues, then narrow by year [S69 @2026-12-19]. The *Bassano News* title link leads to the 5 January 1910 issue, TBN_1910010501 [S69 @2026-12-19] [S70 @2026-12-19]. For a full-text search across the collection, use **Search text contents** with public terms that together do not identify anyone living or possibly living. Narrow by newspaper under **Subject** [S71 @2026-12-19].
 
 **Ottawa titles in Google News Archive.** In **All Newspapers**, check *Ottawa Citizen* and *The Ottawa Daily Citizen* as separate listings. Record the title used for the target date and verify that date in the issue list or on a scan before marking either host run as covering the issue [S27 @2026-12-19].
 

@@ -34,4 +34,4 @@ Where the papers are incomplete, use the historical issuing office to find the i
 
 For Duisburg, match the year and purpose in the Stadtarchiv’s Bestand 80 inventory. Use 80/275 for lists of passports and *Wanderbriefe* issued in 1837–1853 or 80/932 for the register covering issue of domestic passports, *Wanderbücher* and foreign passports in 1858–1872. To check a visa in 1858 or 1859, use 80/930. The 1848 journal, 80/276, lists a visa date and previous visa separately from prescribed and revised routes. Compare the entries by issue date, authority, trade and other identifying details. [S3 @2026-12-18]
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/prussian-artisan-travel-permit-reading.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/prussian-artisan-travel-permit-reading.md).

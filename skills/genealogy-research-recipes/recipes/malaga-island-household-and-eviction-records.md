@@ -30,4 +30,4 @@ Use the 9 March 1912 Bath Independent resident account quoted in the case study.
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/malaga-island-household-and-eviction-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/malaga-island-household-and-eviction-records.md).

@@ -16,6 +16,8 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 # Organize existing media in Ancestry Gallery albums
 
+Use [the browser audio upload workflow](ancestry-browser-audio-upload.md) for a new recording after establishing it is not already saved in the intended tree. If a recording may already be saved but is missing from one person’s Gallery, start with the [whole-tree Gallery and linked-profile check](#find-media-missing-from-a-persons-gallery). Keep a duplicate upload pending while the existing recording or its association is unresolved.
+
 ## Create a working album in the intended tree
 
 In the browser, open **Memories** → **Gallery** and confirm the tree name at the upper left. The Gallery can open in the last tree you viewed. Use the tree-name menu if you need to switch and confirm the intended tree before working with its media. [S2 @2026-12-20]
@@ -32,6 +34,8 @@ Open the saved album and choose **Add to album**. Select the approved items alre
 
 ## Find media missing from a person’s Gallery
 
+Before opening any candidate audio recording from the whole-tree Gallery, apply the [transcription scope check](ancestry-browser-audio-upload.md#clear-possible-transcription-for-a-recording-route) to opening that item, even if no upload is planned. Keep the player closed and leave the recording and its links unverified if the candidate or its transcription clearance cannot be established. Use a read-only route verified unable to generate or change a transcript for the lookup. If separately authorized transcription is needed, use the [saved recording workflow](ancestry-browser-audio-upload.md#verify-the-saved-recording) for processing and readback.
+
 If a known item is missing from a person’s **Gallery**, open **Memories** → **Gallery** for the whole tree and look for the item there. Open that copy and inspect **Linked to** for the intended profile. Record the tree and person Gallery results separately. The person’s Gallery lists media linked to that profile. [S2 @2026-12-20] [S3 @2026-12-20]
 
 ## Prepare a shortlist for a visit
@@ -42,4 +46,4 @@ Before a cemetery visit, gather available reference photos of the target graves 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/ancestry-gallery-albums.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/ancestry-gallery-albums.md).

@@ -34,4 +34,4 @@ According to the presenters, the licence and the ceremony had different dates in
 
 Record the event date and place, court or tribal authority, office or court seat, present holder, volume or film, page or entry, and the coverage checked on each miss.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/indian-territory-marriage-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/indian-territory-marriage-record-recovery.md).

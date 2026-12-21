@@ -234,4 +234,4 @@ If the memoir describes more moves than the parish books show, compare its seque
 
 Build a timeline with the observation date, the date of any reported event, the exact address level and the source. Use [historical place-name resolution](historical-place-name-resolution.md) to identify an estate or croft and [city-directory observation workflow](city-directory-observation-workflow.md) to compare editions.
 
-See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/finnish-parish-residence-and-moves.md).
+See [sources and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/finnish-parish-residence-and-moves.md).

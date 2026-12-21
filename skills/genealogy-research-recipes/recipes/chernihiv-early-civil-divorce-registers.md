@@ -38,4 +38,4 @@ According to the community guide, record the named child, intended placement and
 
 Record the fond, inventory, file, office, folio or image, entry number and continuation. List marriage and court references as leads and say which later records could test surname use or a placement.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/chernihiv-early-civil-divorce-registers.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/chernihiv-early-civil-divorce-registers.md).

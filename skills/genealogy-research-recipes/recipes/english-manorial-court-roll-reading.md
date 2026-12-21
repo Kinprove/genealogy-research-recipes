@@ -36,6 +36,10 @@ Read an essoin as an excuse for nonappearance or a payment in lieu of attendance
 
 Keep the death payment, admission and stated kinship in separate fields. A heriot marks a payment on a tenant's death. An entry fine marks a new customary tenant taking up land. Match the holding across both entries, and record a successor as an heir or specific relative only if the wording supplies that relationship. Use the subsequent rental to check how the holding was carried forward. [S1] [S2] [S3]
 
+**Follow a copyhold presentment into the admission.** Record the date of the act reported separately from the court session. If the entry records a proclamation, use the parties and holding to look for the admission. Follow explicit references to other sessions and check the surviving general and special sessions around the known entry. In the published Hethersett Cromwells transcription, the surrender by Charles and Rebecca Ayton on 27 June 1840 was presented on 17 February 1842, with a proclamation because Edward Blake had not appeared. The 25 April 1842 admission recital refers back to that proclamation. Check the manuscript before citing its wording [S5].
+
+**Match the parcel and each person’s role.** Compare the name, area and each stated boundary in the surrender and admission. In the Hethersett Cromwells transcription, the 22 November 1833 admission refers back to John Bailey’s surrender presented on 22 November 1832. Both describe the one-rood Purpresture at Lynch Green with some variation in the bounds. Richard Traxton was admitted. John Traxton and Benjamin Reeve appear as Bailey’s tenants. Keep the 1862 marginal reference separate from the 1833 admission until its own entry is checked [S5].
+
 ## Return packet
 
 Return the manor, court, session date, roll reference and membrane or page. For a succession, include the former and incoming tenants, the holding description and the wording supporting each relationship.

@@ -42,4 +42,4 @@ Read the accompanying-family field for who was sent with the prisoner [S2] [S3].
 
 Return the fond, inventory, file and folio, the identification fields, each dated decision, and the next locality or series to check.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/imperial-siberian-exile-list-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/imperial-siberian-exile-list-recovery.md).

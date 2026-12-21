@@ -267,6 +267,12 @@ Link out for the shared steps:
 | `simple` or `conditional` | For `conditional`, identify the uncertain event that triggers or ends the duty. Read `simple` as having neither such trigger nor such condition of termination [S460]. |
 | `single` or `penal` | In this pair, `single` means the undertaking carries no penalty clause. For `penal`, locate the clause that applies on failure to perform [S460]. |
 
+**Record what a customary clothing clause specifies.** In Geiser’s published register extract, the Hesselbach binding of 15 December 1784 promises customary freedom suits [S543]. Copy the wording. Leave the number, condition and due date open until the original agreement, an itemized term or a rule applicable to that agreement supplies them.
+
+**Separate substituted pay from assignment consideration.** Geiser’s extract of Anna Maria Stregel’s 10 November 1817 binding promises fifteen dollars per year in place of apparel and excludes a freedom suit. Her later assignment lists twenty dollars as its consideration [S544]. Record each amount with its purpose and stated timing. Leave payment or delivery open until a receipt, settlement or comparable evidence establishes it.
+
+**Read consideration and length of service as separate fields.** In Geiser’s extracts, the 5 November 1817 bindings list $66.30 for both Catharina Sterki and Hans Ulrich Kaser. The terms are three years for Sterki and eight years and three months for Kaser [S545]. Record the amount as consideration. Assign it to passage debt only when the agreement or a linked passage record identifies that purpose.
+
 ## 4. Infer only what the law actually required
 
 - **A young bride is not proof of an unlawful marriage.** Find the statute in force at the exact time and place. Where the common-law rule applied, a male at fourteen and a female at twelve could consent to marry, and a marriage below those ages was inchoate and voidable, not simply impossible [S14], [S48]. Do not assume which rule applied. The Ohio Supreme Court said in 1851 that the common-law rule prevailed in some states while others set the matter by statute, and Ohio's own ages were eighteen and fourteen [S83].

@@ -46,4 +46,4 @@ When a present-day table omits a locality, open Donnermeyer's *List of Extinct S
 
 For Carrington, the Ohio Amish Library's stated *Budget* span overlaps 1896–1902 [S11 @2026-12-20]. The library's listed *Diary* holdings start in 1969 [S8 @2026-12-20]. Check whether a surviving *Budget* issue actually contains a Carrington column before using the title as evidence of coverage.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/amish-settlement-and-district-records.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/amish-settlement-and-district-records.md).

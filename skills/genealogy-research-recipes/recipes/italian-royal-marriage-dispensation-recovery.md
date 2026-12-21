@@ -34,4 +34,4 @@ Under articles 79–81 the application went through the procuratore generale at 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/italian-royal-marriage-dispensation-recovery.md)
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/italian-royal-marriage-dispensation-recovery.md)

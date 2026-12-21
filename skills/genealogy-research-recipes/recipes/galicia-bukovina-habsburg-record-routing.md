@@ -128,6 +128,8 @@ Transcarpathia is not covered. Link out for the shared steps:
 - **Check survival before an exhaustive search for a Jewish town.** Open Gesher Galicia's record inventories (geshergalicia.org/inventory/, including its inventory of AGAD Fond 300) [S17], [S39]. Then search the Routes to Roots Foundation Archive Database (rtrfoundation.org/search.php), which lists by town the surviving Jewish and civil records of Eastern European archives, with years and holding archive; use its "Begins With" town search so district-level records also appear [S40].
 - **A book on no list is "not located", not lost.** Record each archive and catalogue you checked.
 
+**Match the exact Tarnopol register and year.** For a 1911 Jewish birth recorded under Tarnopol municipality and district, select AGAD fond 300, unit 2965, and retain the former shelfmarks 573 and 1007. The adjacent 1910 birth-register rows are separate copies, 2963 (*I egzemplarz*) and 2964 (*II egzemplarz*). Record the catalogue unit and copy before trying the linked gallery. If the gallery cannot be read, leave the book uninspected and the individual entry unverified. [S93]
+
 - **Follow the inventories with a search of *The Galitzianer*.** With member access, open the searchable back issues in the Gesher Galicia Members Portal from the [journal page](https://www.geshergalicia.org/the-galitzianer/) [S92 @2026-12-12]. Look for articles about the locality, as Lustig suggests from the available excerpt [S89 @2026-12-12].
 
 **Privacy gate:** <!-- privacy-gate: contact --> A JRI-Poland inquiry can disclose the researcher's contact details and a record subject's name or vital-event details to the town volunteer. Answer the privacy gate in `SKILL.md` before sending.

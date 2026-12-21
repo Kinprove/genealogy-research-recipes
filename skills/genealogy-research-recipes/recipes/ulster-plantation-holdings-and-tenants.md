@@ -22,6 +22,8 @@ Record the original grant, later tenure and actual residence as separate claims.
 
 For the surveyed plantation, use PRONI’s *Plantations in Ulster, 1600–41* to identify a document and its original reference. Start with document 5 for the surviving excerpt of Carew’s 1611 survey of Strabane. If your clue is to a tenant, use a rental or lease as a separate source. Document 29 illustrates the 1636 Balfour rental in County Fermanagh [S2].
 
+For land held by undertakers in Oneilland, County Armagh, check document 11 of PRONI’s *Plantations in Ulster, 1600–41*, pp. 38–39, for the holding in the 1624 inquiry. In its transcription of TNA SP 63/238, f. 142, Donell mcCan lives at Broghes as George Pinson’s servant, while other named residents rent a quarter from year to year. Record each person’s capacity from the entry and require explicit evidence before assigning an individual origin [S8].
+
 ## Read the townland return
 
 Use Séamus Pender’s *A Census of Ireland, circa 1659* and the British Library’s Add MS 72876 A–DD catalogue to choose the county and barony before interpreting a missing townland. For Fermanagh, the manuscript reference is Add MS 72876 E [S3 @2026-12-11] [S4 @2026-12-11].
@@ -38,4 +40,4 @@ When an estate changes hands between the earliest townland return and the first 
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/ulster-plantation-holdings-and-tenants.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/ulster-plantation-holdings-and-tenants.md).

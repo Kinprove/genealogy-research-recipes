@@ -259,6 +259,8 @@ Issue 341 reports an older note linking the same wife’s name and patronymic to
 
 Open a native-resolution passage with preceding words, the complete entry and any continuation line. Keep the full page for headings and context; a tight surname crop can conceal the given name or patronymic. Distinguish an entry's subject from an owner named inside an address, witness, institution or place.
 
+**Words split across lines.** If newspaper OCR joins a word across a line break, read both printed fragments and the line-end hyphen on the page image before normalizing the word. The NDNP format example keeps `ex-` and `perts` as printed and also records the whole word `experts` [S155]. Mark any unreadable letter or hyphen in the transcription and keep the resulting reading provisional.
+
 When a facsimile and a transcription reproduce the same document, align their overlapping text
 and mark where each copy has gaps. Check the scanned transcription for cut-off clauses,
 including any text beyond the facsimile [S96]. If neither copy shows the needed words,
@@ -393,4 +395,4 @@ Record which sides of loose documents an image copy shows; filming can miss a pa
 
 Deliver the literal passage and verified fields, the exact inspected locator, coverage actually achieved and remaining gaps. For OCR retrieval use [corpus-seeded-name-search.md](corpus-seeded-name-search.md); for household reconstruction use [jewishgen-search-family-reconstruction.md](jewishgen-search-family-reconstruction.md).
 
-Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).
+Sources and the distinction between provider facts and workflow synthesis: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/archival-image-coverage-verification.md).

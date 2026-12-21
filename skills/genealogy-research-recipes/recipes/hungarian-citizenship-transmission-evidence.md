@@ -28,4 +28,4 @@ From the available excerpt, treat a birthplace as a place to investigate and loo
 
 From the available excerpt, keep any Hungarian domestic registration of a foreign event distinct from the original foreign act [S1†]. In the relevant consulate’s verification checklist, match each needed birth, marriage, divorce or death to its Hungarian registration or the required foreign proof. For the New York consulate, compare the certificates against its detailed-copy and translation requirements, which depend on the document and language. Record missing links and keep the packet local for review [S2].
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/hungarian-citizenship-transmission-evidence.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/hungarian-citizenship-transmission-evidence.md).

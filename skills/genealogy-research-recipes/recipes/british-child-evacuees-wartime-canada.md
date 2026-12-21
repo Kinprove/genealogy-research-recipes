@@ -34,4 +34,4 @@ Test a reported return against British inward passenger lists. If the sailing is
 
 Report the voyage, host, school and return as dated observations. Browse public wartime sources by ship, place, date or institution. For someone who may be living, use the supplied evidence and the Living people rule before opening a person-specific lookup.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/british-child-evacuees-wartime-canada.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/british-child-evacuees-wartime-canada.md).

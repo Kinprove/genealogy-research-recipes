@@ -32,10 +32,12 @@ Use **My WikiTree → DNA Confirmation** to open the Ancestor Confirmation Aid a
 
 Enter the two permitted WikiTree IDs in Relationship Finder. Use **Explore more** to check other common ancestors where displayed. Use the **Advanced filter** to add a third person when checking the documented ancestry of a group. Keep that result as a tree path and evaluate DNA triangulation with the underlying comparison data. [S1 @2026-12-12] [S3 @2026-12-12]
 
+For a result from a WikiTree API application, use the [API response review](wikitree-api-relationship-review.md) to check page coverage or read the reported links.
+
 ## Read the confirmation status
 
 Treat the green DNA check mark on the Descendants page as a status attached to a relationship. Open the corresponding profile and inspect the cited evidence for the specific parent-child link before carrying the confirmation into a conclusion. [S1 @2026-12-12] [S3 @2026-12-12]
 
 ## Sources
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/wikitree-dna-relationship-review.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/wikitree-dna-relationship-review.md).

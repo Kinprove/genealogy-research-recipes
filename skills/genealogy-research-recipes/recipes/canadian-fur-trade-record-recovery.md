@@ -64,4 +64,4 @@ Reel H-1096, image 9, identifies the start of volume 110, part 1, with its own h
 
 Record the jurisdiction and date shown on the document. Read its wording to distinguish an application, a bond and an issued licence. The broader Héritage description includes submissions by applicants as well as schedules and reports of licences issued [S18]. Enter the dated application, obligation or authorization in the timeline and leave actual travel or trade open until a separate record supports it.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/canadian-fur-trade-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/canadian-fur-trade-record-recovery.md).

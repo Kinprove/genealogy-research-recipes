@@ -61,6 +61,19 @@ Use a newspaper hit to find other coverage of the same event by date and place. 
 across issues and titles, then check the contemporary parish register for another attested form
 to search [S73]. Keep each spelling tied to the source that printed or recorded it.
 
+Keep the editor’s additions in a separate field when you seed a local search from a probate
+abstract. In the Næstved abstracts, Brejl explains that names are standardized and square
+brackets mark information from elsewhere. Entry 1471 lists `Numsen (Nommesen)` and brackets
+`Øllegaard`. Keep both surname queries and check protocol folio 845 before recording the clerk’s
+spelling or attributing the bracketed name to the probate [S166].
+
+When two abstracts reverse which form is parenthetical, compare the named family, occupation
+and locality before linking the hits. Brejl’s Copenhagen entries 745 and 840 list
+`Villum Nord (Norring)` and `Villum Norring (Nord)`, respectively. Both name Agnethe Mikkelsdatter
+Bløcher as his wife and identify him as a baker. Use each spelling as a separate local query.
+Use cases 130 and 427, images 32 and 424, to check the original entries. Count the compiler’s
+bracketed cross-reference as a finding aid [S167].
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> An online nickname query sends the person's printed nickname and any place or date filters to the newspaper archive provider. If the terms identify anyone who may be living, answer the privacy gate in `SKILL.md` before submitting them.
 
 When a historical newspaper explicitly ties a nickname to a merchant, record the printed nickname
@@ -91,6 +104,18 @@ For the nineteenth-century owner of Jokioinen manor, search `Josef Bremer` [S156
 `Josef Brehmer` [S157] across the same date range. To investigate when the second spelling was
 adopted, start with the issue reported in the community excerpt, *Åbo Underrättelser* of
 16 July 1850 [S155†]. Keep both spellings in play across that date.
+
+Larsen’s family history lists Carl Bratli’s marriage at Garnisons Kirke in entry 759 and reports
+a change from Jensen to Bratli on 25 February 1901. Use that date to look for the case and keep
+both names in the query inventory. Check the underlying marriage entry and the name-change
+case before treating the change or its date as established [S168].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> This catalogue lookup sends the creator, series and any period filter to Rigsarkivet. Keep the personal names in your local notes for use when reading the register images. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting identifying terms.
+
+For Danish royal name-change grants from 1848 to 1903, find **Justitsministeriet 1.
+Ekspeditionskontor** in Rigsarkivet’s catalogue. Look under the old and new names in
+**Register til registrant**. Follow its folio reference to **Registrant**, then use the journal
+number from that entry to locate the case in **Journalsager** [S169 @2026-12-19].
 
 For historical newspaper contributors, seed queries with the full byline, attested short
 signatures and documented pen names. Test the colon, hyphen and spacing as printed in each
@@ -563,4 +588,4 @@ Keep the corpus/index version or access date, field, exact Unicode query, filter
 
 A successful search can still have incomplete coverage. A completed zero-hit query describes that query and scope; it does not exclude a person whose record or spelling has not been tested. When a newly attested form changes an earlier negative, rerun the affected searches and amend that specific conclusion. Do not infer kinship from the rescued name hit.
 
-For checking the source images and unreadable gaps, use [archival-image-coverage-verification.md](archival-image-coverage-verification.md). Sources and synthesis limits: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/corpus-seeded-name-search.md).
+For checking the source images and unreadable gaps, use [archival-image-coverage-verification.md](archival-image-coverage-verification.md). Sources and synthesis limits: [source notes](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/corpus-seeded-name-search.md).

@@ -38,4 +38,4 @@ and includes a separate account of deaths since 1734. [S3] [S4]
 Return the departure locator, the recorded origin, the transport or receiving record, and the
 evidence linking the people. Leave an unsupported destination or birthplace open.
 
-[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/24c2364237fb46cc81dee9105050b75a67e1d25b/skills/genealogy-research-recipes/sources/salzburg-emigration-record-recovery.md).
+[Source bibliography and credits](https://github.com/Kinprove/genealogy-research-recipes/blob/1032dead0161990dfe4d9f177f2296873efda44e/skills/genealogy-research-recipes/sources/salzburg-emigration-record-recovery.md).
