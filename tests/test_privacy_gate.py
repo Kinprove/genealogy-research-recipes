@@ -1370,6 +1370,13 @@ class InventoryTests(unittest.TestCase):
         action = "Select or drop the approved files only"
         check_entry(batch, "upload", action, checkpoint)
         gate = batch[batch.index(checkpoint):batch.index(action)].split("\n\n", 1)[0]
+        single = batch.split("Recheck the upload route after excluding or deferring any file", 1)[1]
+        single = single.split(action, 1)[0]
+        self.assertIn("If only one file remains and the intended entry point is a person’s page", single)
+        self.assertIn("(#17-reuse-one-documentary-source-across-the-people-it-names)", single)
+        self.assertIn("Before selecting the file, clear the profile association", single)
+        self.assertIn("After saving, verify the exact profile link in both directions", single)
+        self.assertIn("stop before committing it and complete the single Memory route before selecting again", batch)
         for required in ("Before selecting or dropping any files",
                          "family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing",
                          "each interview in the prospective batch, even if its narrator is deceased",
@@ -1417,6 +1424,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("(#verify-album-access-from-affected-memories)", album_routes)
         self.assertIn("(#verify-previously-distributed-album-links)", album_routes)
         self.assertIn("even if the album membership is unchanged and no new URL is being sent", album_routes)
+        photo_routes = verify.split("If an attached photo’s visibility or groups change who should be able to see it", 1)[1]
+        photo_routes = photo_routes.split("\n\n", 1)[0]
+        self.assertIn("identify each affected story", photo_routes)
+        self.assertIn("(#use-a-current-viewer-access-result) for each affected story audience that should no longer see that photo", photo_routes)
+        self.assertIn("even if a check on the photo’s own page already returned a denial", photo_routes)
+        self.assertIn("Keep the restriction and dependent sharing unverified", photo_routes)
         linked_tags = verify.split("After any visibility or Family Group change on a Memory with a profile-linked tag or a name-only tag", 1)[1]
         linked_tags = linked_tags.split("\n\n", 1)[0]
         self.assertIn("(#use-a-current-viewer-access-result)", linked_tags)
@@ -1780,13 +1793,14 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("clear the exact outgoing URL, verified intended account, private channel, message and everything reachable", clearance)
         self.assertIn("the intended recipient can open the exact outgoing URL, reach the intended album and see each Memory they are approved and expected to reach", outgoing)
         self.assertIn("Keep sharing on hold after a denial, incomplete access or an unverified result", outgoing)
-        exposure = outgoing.split("If any album link check shows unapproved access,", 1)[1]
+        exposure = section(album, "#### Correct unexpected album access")
+        self.assertIn("If any album link check shows unapproved access,", exposure)
         self.assertIn("alert the user immediately", exposure)
         self.assertIn("Record the verified account, exact URL and route", exposure)
         self.assertIn("even when the saved membership matches approval", exposure)
         self.assertIn("same authorized account and exact URL", exposure)
         self.assertIn("Leave the exposure unresolved and dependent sharing pending until that check succeeds", exposure)
-        delivery = exposure.split("Before ordinary delivery, apply the [interview release rules]", 1)[1]
+        delivery = outgoing.split("Before ordinary delivery, apply the [interview release rules]", 1)[1]
         self.assertIn("each interview reachable through the outgoing album link", delivery)
         self.assertIn("ordinary delivery over this exact route to the intended verified recipient or audience for the intended purpose", delivery)
         self.assertIn("an existing album with no additions, a deceased narrator, or the same URL and recipient", delivery)
@@ -1812,6 +1826,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even when no new link is being sent or no previous exposure was observed", previous)
         self.assertIn("from after the latest membership change", previous)
         self.assertIn("Hold dependent sharing if any applicable route, audience or result remains unverified", previous)
+        self.assertIn("End an album audit after recording the results and addressing any unexpected access", previous)
+        self.assertNotIn("open the album’s **Share** control", previous)
+        requested = section(album, "#### Prepare a requested album link delivery")
+        self.assertLess(requested.index("only if the user separately requested ordinary delivery"),
+                        requested.index("open the album’s **Share** control"))
+        self.assertIn("For a separately requested delivery, send the verified album link for ordinary use", requested)
+        self.assertNotIn("send the verified album link for ordinary use", exposure)
         contributor_checkpoint = "A corrective request to a Memory contributor can disclose the affected item, access incident and family associations."
         contributor_action = "ask that verified contributor to handle the authorized restriction and confirm the saved result"
         self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
