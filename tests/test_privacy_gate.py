@@ -1293,6 +1293,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("FamilySearch may continue storing the exact recording, excerpt or transcript", storage)
         self.assertIn("Check storage separately from permission to play the recording or let viewers read the text", storage)
         self.assertIn("seek separate authorization for removal of the exact item or affected material", storage)
+        saved_audience = saved.split("Before accepting a saved audience", 1)[1]
+        saved_audience = saved_audience.split("If the complete saved audience is verified", 1)[0]
+        self.assertIn("the current release for every interview already reachable from the Memory", saved_audience)
+        self.assertIn("everyone who can already hear or read it through the current settings and actual routes", saved_audience)
+        self.assertIn("even if the audience matches an earlier approval and no viewer contact or widening is planned", saved_audience)
+        self.assertIn("pause dependent use and alert the user", saved_audience)
+        self.assertIn("use the authorized restriction and readback below", saved_audience)
         self.assertIn(playback_gate, storage)
         restore_gate = recovery.split("Before restoring a deleted Memory,", 1)[1].split("\n\n", 1)[0]
         self.assertIn("For every interview that could become reachable", restore_gate)
@@ -1365,6 +1372,7 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("each added Family Group and any new Public audience", linked_tags)
         self.assertIn("Record access to the exact Memory, visibility of the displayed name and visibility of the profile link separately", linked_tags)
         self.assertIn("Keep the identification and dependent sharing pending until each required result is verified", linked_tags)
+        self.assertIn("(#verify-viewer-access-to-the-linked-tree-profile)", linked_tags)
 
     def test_familysearch_interview_tag_requires_permission_to_identify_the_narrator(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
@@ -1441,6 +1449,11 @@ class InventoryTests(unittest.TestCase):
         linked = verify.split("After a profile attachment,", 1)[1]
         self.assertIn("(#use-a-current-viewer-access-result)", linked)
         self.assertIn("a separately authorized independent result from each affected audience after that save", linked)
+        self.assertIn("(#verify-viewer-access-to-the-linked-tree-profile)", linked)
+        profile = section(text, "##### Verify viewer access to the linked Tree profile")
+        self.assertIn("verify each test account’s access to the exact Tree profile independently of its access to the Memory", profile)
+        self.assertIn("use separately cleared viewers for both cases", profile)
+        self.assertIn("Leave each untested case unverified", profile)
         self.assertIn("Record whether the Memory opens, whether the tag’s wording is visible and whether the profile association is visible as separate results", linked)
         self.assertIn("Keep the identification and dependent sharing pending until each required result is current and verified", linked)
         removal = section(text, "##### Remove a tag or profile link")
@@ -1816,6 +1829,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Record separately whether the verified collaborator account can read the visible summary and whether it can open the report PDF", readback)
         self.assertIn("can read the cleared summary and receives a denial for the exact PDF", readback)
         self.assertIn("Hold dependent sharing if either result differs from the intended access or remains unverified", readback)
+        add_document = text.index("Upload an identified photo or document")
+        single_gate = text[text.rindex("<!-- privacy-gate: upload, publish -->", 0, add_document):add_document]
+        self.assertIn("Before selecting a photo or document that contains interview material", single_gate)
+        self.assertIn("even if the narrator is deceased", single_gate)
+        self.assertIn("the exact excerpt or transcript, its initial deposit and contributor-only audience on FamilySearch", single_gate)
+        self.assertIn("Keep the file local if any of that scope is unknown or outside the release", single_gate)
         self.assertIn("obtain authorization for the applicable restriction or attachment correction", readback)
 
     def test_familysearch_requires_current_memory_access_before_album_additions(self):
