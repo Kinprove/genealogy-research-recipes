@@ -230,6 +230,8 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 
 - **S126:** Geoffrey May, [Marriage Laws and Decisions in the United States](https://www.russellsage.org/sites/default/files/Marriage-Laws-Decisions.pdf#page=46), Russell Sage Foundation, 1929, pp. 43–46. Arizona licensing and return passages read 2026-12-19. The digest points to Civil Code paragraphs 3833–3834 and 1922 Session Laws chapter 34 for licensing and to paragraph 3836 for the return, on p. 46. Use the original provisions and their amendments to determine the law in force on a particular date.
 
+- **S127:** State Historical Society of North Dakota, [Archives Frequently Asked Questions](https://www.history.nd.gov/archives/faq.html). Read 2026-12-20. The birth, death and marriage certificates answer identifies the pre-1925 county microfilm list, Williams County’s digital-only holdings and the county-of-marriage fallback. The FAQ does not specify complete county-by-year coverage.
+
 ## Credits
 
 - James Tanner, S122 — Published case paraphrased with attribution (adapted)
@@ -261,3 +263,4 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 - Melissa Barker, Loose Records: A Treasure Trove for Genealogists, MyHeritage Knowledge Base, cited as S32 — Third-party content, all rights reserved by the publisher; paraphrase with attribution (adapted)
 - Melissa Barker, Loose Marriage Records....What Are They?, A Genealogist in the Archives, cited as S33 — Third-party blog; no explicit licence; paraphrase with attribution (adapted)
 - Maureen A. Taylor, 12 Types of Marriage Records to Research, Family Tree Magazine, cited as S34 — Third-party content, all rights reserved by the publisher; paraphrase with attribution (adapted)
+- State Historical Society of North Dakota (S127) — County and format guidance paraphrased with source attribution (adapted)

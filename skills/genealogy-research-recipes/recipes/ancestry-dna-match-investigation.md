@@ -578,14 +578,18 @@ Treat a settler or diaspora Journey as a lead for a match search, not as evidenc
 
 **Use when:** you repeatedly inspect the same matches.
 
-**Privacy gate:** <!-- privacy-gate: publish --> A match note can name living matches and state a tentative relationship, and the people the test is shared with can read it (next paragraph). Before writing or revising a note about a person who may be living, list who can read the test's notes and answer the privacy gate in `SKILL.md`. Access to the matches, or a tester's permission to analyze them, is not permission to show a hypothesis to those readers. Without that permission, keep the hypothesis in a local file and leave the note unchanged. Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit. Answer the same gate for those labels and keep them local if the audience or permission is unresolved.
+**Privacy gate:** <!-- privacy-gate: publish --> A match note can name living matches and state a tentative relationship, and people with whom the test is shared can read it. [S72 @2026-12-20] Before writing or revising a note about a person who may be living, list who can read the test's notes and answer the privacy gate in `SKILL.md`. Access to the matches, or a tester's permission to analyze them, is not permission to show a hypothesis to those readers. Without that permission, keep the hypothesis in a local file and leave the note unchanged.
 
-Begin each note with the ancestral branch, followed by review date, basis and next question (Bartlett, 2024-07-19; 2025-01-01). Notes hold 500 characters. The owner and invitees can see them; collaborators and managers can edit them.
+Begin each note with the ancestral branch, followed by review date, basis and next question (Bartlett, 2024-07-19; 2025-01-01).
+
+Notes hold 500 characters. The owner and invitees can see them. Collaborators and managers can edit them. [S72 @2026-12-20]
 
 ```text
 M16 hypothesis | reviewed 2026-10-03 | basis: Ruth's tree and census
 | next: obtain J.K.'s parent birth record
 ```
+
+**Privacy gate:** <!-- privacy-gate: publish --> Before saving group tags, check who can see the living matches' provisional branch labels in the Ancestry account, including anyone with shared access to the kit. Answer the [privacy gate](../SKILL.md#privacy-gate) for those labels and keep them local if the audience or permission is unresolved.
 
 When reviewing a branch, read the notes displayed below match rows in the match list
 [S72 @2026-12-12]. Use the documented common ancestors in those notes to find matches
@@ -688,6 +692,8 @@ group to look for collateral lines that can establish the couple's identity [S44
 After clearing the group-tag privacy gate, save the working labels as separate colored
 Ancestry groups. Give the remainder its own color and retain the original group memberships
 [S44 @2026-12-11] [S28 @2026-12-11].
+
+When you have edit access and both the group-tag and match-note gates are cleared, work manually in the browser. Choose **Create group** above the DNA match list, enter a label for the documented ancestral couple, select its color and save with **Create group**. For each match with a documented path through the couple, open the match by name, choose **Add to group**, and select that group. Use **Add note** and **Save** for a new, cleared common-ancestor entry. Return to the match list and clear unrelated filters. Select that group under **Filter** and choose **Apply filters** to retrieve and check its saved roster. [S28 @2026-12-20] [S32 @2026-12-20] [S72 @2026-12-20]
 
 **To isolate one man's line, pair the tester with a match through his other wife.** When the
 tester descends from one wife of an ancestor and a documented match descends from another, their

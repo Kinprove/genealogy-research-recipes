@@ -201,6 +201,8 @@ Ask each county's clerk or archive for its loose marriage records as well as the
 
 For a 1930 Emmons County, North Dakota, marriage lead, request an image of the licence and return from the Clerk of Court’s *Marriage Record*, series 41399 (1888–1994) [S117 @2026-08-08]. Use the State Historical Society of North Dakota’s State Archives record request form [S118 @2026-08-08] and include the volume and page if known, following the locator from the available excerpt [S116 @2026-08-08]. The Emmons County Recorder handles certified copies [S119 @2026-08-08].
 
+**North Dakota marriages before 1925.** Match the county of marriage to the State Archives FAQ. Check the microfilmed series for a county on its list and the digital holdings for Williams County. For other counties, start with the county of marriage. Check the exact year and record type in the selected series before interpreting an index miss [S127 @2026-12-20].
+
 Following the advice from the available excerpt, inventory the licence, bond and banns even when a return survives, and weigh them alongside dated evidence that the couple lived as spouses when the return is missing [S67]. Look for witness affidavits about the relationship in records such as a widow’s pension file [S68]. Keep the ceremony date and place unresolved until the evidence establishes them.
 
 A licence does not show that banns were read: in English law a special licence could dispense with publication, so check the local rule before assuming banns for a licensed marriage [S28], [S31].

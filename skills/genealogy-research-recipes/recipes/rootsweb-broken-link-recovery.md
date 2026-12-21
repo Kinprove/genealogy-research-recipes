@@ -56,6 +56,8 @@ Before relying on a successor group for the old messages, confirm it carries pos
 
 Paste the old public RootsWeb URL into the Wayback Machine and compare captures near the date the researcher cited. Keep the original address and capture date in your citation. A missing web capture leaves the former page’s existence and contents open. [S1 @2026-11-21] [S2 @2026-11-21]
 
+After following a link in a Wayback replay, check the destination’s own replay timestamp. The Internet Archive says an incomplete replay can use the nearest available capture for a missing linked page [S2]. If the destination is readable at the selected timestamp, cite the passage you inspected with the destination’s own replay URL and timestamp. If it opens at a different timestamp, cite any readable evidence under that actual timestamp and leave the selected timestamp unresolved. If there is no readable replay or you cannot verify its timestamp, leave the destination’s contents at the selected timestamp unresolved.
+
 For a RootsWeb-hosted GenWeb manuscript, open each section you need and check its own capture date. Look up the original URL of a missing section directly in the Wayback Machine. Use a captured landing page as a locator and record which sections you recovered. [S2 @2026-12-11] [S7 @2026-12-11]
 
 ## Read surviving guidance in its publication context

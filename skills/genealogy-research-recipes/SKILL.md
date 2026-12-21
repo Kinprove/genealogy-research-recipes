@@ -354,10 +354,12 @@ shared with others. Refer to them by role, for example "a witness".
 
 - `recipes/ancestry-record-search-recovery.md` — Recover Ancestry records a search missed by checking collection scope and coverage before loosening dates, places or names.
 - `recipes/ancestry-accepted-hint-cleanup.md` — Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person.
-- `recipes/ancestry-pro-tools-tree-worklists.md` — Build place or tag worklists, audit Tree Checker flags, and review the scope of Ancestry Pro Tools maps and charts.
+- `recipes/ancestry-pro-tools-tree-worklists.md` — Build place or tag worklists, organize census neighbors and sources in Networks, audit Tree Checker flags, and verify Ancestry Pro Tools maps and charts.
 - `recipes/ancestry-gallery-albums.md` — Build a regional or visit album from existing tree media and recover items missing from a person’s Gallery.
+- `recipes/ancestry-browser-audio-upload.md` — Clear an audio file and its details for the intended tree and audience, then verify the saved Gallery item.
 - `recipes/ancestry-tree-navigation-and-scope.md` — Choose a pedigree, family or list view and inspect relationship visibility before interpreting missing people in an Ancestry tree.
 - `recipes/ancestry-duplicate-profile-reconciliation.md` — Confirm that two Ancestry profiles represent the same person, then reconcile their relationships and cited alternate facts through the web merge.
+- `recipes/ancestry-tree-invitation-and-access-audit.md` — Send a tree invitation through a verified route, recover a failed invitation, and recheck saved tree access.
 
 ### FamilySearch
 
@@ -390,6 +392,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-cemetery-category-audit.md` — Compare WikiTree+ cemetery reports, distinguish cemetery and memorial identifiers, and document verified cemetery links and category gaps.
 - `recipes/wikitree-cross-site-identifier-links.md` — Choose the correct Wikidata identifier or FamilySearch web-link field for a verified WikiTree match and check the saved destination.
 - `recipes/wikitree-extension-profile-evidence-audit.md` — Trace incoming links, compare family timelines and check profile citations using the WikiTree Browser Extension.
+- `recipes/wikitree-api-relationship-review.md` — Audit WikiTree API ancestor pages and compare the reported links in a connection path within the approved access.
+- `recipes/wikitree-sourcer-record-and-reference-search.md` — Search FamilySearch from a historical WikiTree profile or Ancestry record and audit an existing Sourcer citation batch.
 - `recipes/wikitree-fan-chart-sourcing-audit.md` — Use WikiTree Tree Apps to triage source and style flags across a historical pedigree and select the profiles whose sources need inspection.
 - `recipes/wikitree-one-name-study-worklists.md` — Find a WikiTree One Name Study, read its inclusion rules, and use its worklists to test how candidate families connect.
 - `recipes/wikitree-plus-profile-search.md` — Use WikiTree+ field searches and unconnected reports to build a historical profile worklist and check gaps in the indexed result.
@@ -473,7 +477,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/olpiny-village-court-record-recovery.md` — Use the Ołpiny court book, loose cases and estate correspondence to trace a holding or identify the people behind a dispute.
 - `recipes/polish-citizenship-transmission-evidence.md` — Trace Polish citizenship along the direct line and date foreign naturalization, military service and other events that may affect transmission.
 - `recipes/polish-repatriation-origin-document-chain.md` — Choose the generations and official records that can document Polish origin for a repatriation application and identify the applicable consular procedure.
-- `recipes/polish-wwii-army-ussr-record-recovery.md` — Distinguish the Anders and Berling formations and route a Polish wartime service lead to the relevant military, unit or refugee records.
+- `recipes/polish-wwii-army-ussr-record-recovery.md` — Distinguish the Anders and Berling formations and trace a possible change from Wehrmacht service to a Polish unit under British command.
 - `recipes/wieliczka-census-family-reconstruction.md` — Use the 1788 Wieliczka parish census to separate co-resident families and test competing baptism, marriage and burial links.
 - `recipes/zamoyski-estate-german-colonist-records.md` — Use the 1785 colonist inventory, estate contracts and parish records to connect a Zamoyski estate holding to a German colonist family.
 
@@ -763,11 +767,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/church-of-scotland-fasti-minister-recovery.md` — Use the Fasti Ecclesiae Scoticanae to identify a Church of Scotland minister and carry family details to original records.
 - `recipes/scottish-golf-and-curling-participant-recovery.md` — Find a Scottish golfer or curler in evidence of informal play, club competitions, or a dated Grand Match and identify the correct venue and team.
 - `recipes/scottish-high-court-precognitions-trial-papers.md` — Find a Scottish High Court of Justiciary criminal case in the precognitions, trial papers and minute books, and read what each record does and does not show.
+- `recipes/scottish-highland-tenant-and-emigration-records.md` — Identify the estate and proprietor, find rentals and tacks, and distinguish private estate papers from the Exchequer series for forfeited estates.
 - `recipes/scottish-railway-employment-record-recovery.md` — Trace a Scottish railway occupation to the company operating the line at the time and its surviving staff records.
 
 ### Ireland
 
-- `recipes/irish-civil-registration-jurisdiction-recovery.md` — Carry an Irish civil-registration index entry or townland lead to the matching certificate and its jurisdiction chain.
+- `recipes/irish-civil-registration-jurisdiction-recovery.md` — Trace Irish civil-registration certificates and jurisdictions from an index, a townland, or an Irish Constabulary service or pension lead.
 - `recipes/irish-catholic-parish-image-recovery.md` — Find an Irish Catholic baptism or marriage in the National Library of Ireland's parish-register images.
 - `recipes/irish-1901-1911-census-returns.md` — Search, retrieve and read the Irish 1901, 1911 and 1926 census returns.
 - `recipes/irish-emigrant-origin-locality.md` — Resolve an Irish place named by an emigrant's records or family tradition to a searchable locality.
@@ -776,6 +781,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-petty-sessions-and-dog-licences.md` — Find an Irish household locality in Petty Sessions Order Books and the separate registers of dog licences.
 - `recipes/irish-probate-and-deed-recovery.md` — Recover an Irish will, administration or deed after the 1922 losses through surviving calendars, will books and the Registry of Deeds.
 - `recipes/irish-huguenot-register-recovery.md` — Find the published register for a French Protestant congregation in Ireland and match its coverage to the event you need.
+- `recipes/irish-local-authority-and-library-records.md` — Route Dublin County Council files and grand jury volumes to Fingal and distinguish archive holdings from local studies catalogue results.
+- `recipes/irish-chief-secretary-registered-papers.md` — Find Irish Chief Secretary correspondence by index, annual register and linked papers, and check access by year and subseries.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
 - `recipes/ulster-freeholder-poll-records.md` — Use Ulster freeholder registers and poll books to distinguish voter eligibility, recorded votes and a property interest from land ownership.
@@ -1084,6 +1091,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/canadian-census-interpretation.md` — Read a historical Canadian census line as a de jure listing, and browse by geography when a name search misses.
 - `recipes/canadian-federal-voters-list-recovery.md` — Use election-year ridings and polling-station lists to recover Canadian voter entries and interpret missing returns.
 - `recipes/canadian-great-war-project-cross-border-enlistment.md` — Search for a possibly U.S.-born Canadian Expeditionary Force volunteer and confirm the candidate in the original service file.
+- `recipes/canadian-second-world-war-casualty-recovery.md` — Find a Canadian Second World War casualty’s service file and read dated rank and unit movements.
 - `recipes/canadian-war-of-1812-militia-roll-recovery.md` — Route a War of 1812 Canadian militia lead to the series and unindexed microfilm reel for the correct province and unit.
 - `recipes/french-canadian-register-recovery.md` — Recover French-Canadian ancestors from combined registers, French-post and Notre-Dame de Montréal entries and notarial acts.
 - `recipes/united-church-canada-congregation-records.md` — Route a predecessor congregation by affiliation, place and date, and use The Christian Guardian when a register search leaves a gap.
@@ -1234,7 +1242,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/family-archives-material-storage.md` — Choose protective enclosures for fragile family originals while preserving the evidence that links loose items to their original homes.
 - `recipes/family-interviews-and-oral-tradition.md` — Record a relative's interview, a supplied recording or an inherited story with its speaker, prompter and chain of transmission.
 - `recipes/family-papers-and-bible-register-dating.md` — Separate writing, mailing and event dates in letters, envelopes, address books, family Bible registers and inscribed books.
-- `recipes/family-photograph-attribution-and-dating.md` — Attribute and date an inherited family photograph from captions, provenance and the photographer's imprint.
+- `recipes/family-photograph-attribution-and-dating.md` — Attribute and date an inherited family photograph and recover the camera location from embedded GPS.
 - `recipes/heraldic-arms-bearer-attribution.md` — Trace a crest or coat of arms from an artifact to a recorded bearer and test whether that bearer belongs to the researched branch.
 - `recipes/heraldic-arms-bearer-recovery.md` — Trace arms on a gravestone or in a genealogy to a documented bearer, then test descent under the relevant heraldic authority.
 - `recipes/mylio-historical-photo-date-and-worklist.md` — Use Mylio Photos to keep uncertain original photo dates, review queues, event groups and a local backup for a scan project.
@@ -1245,7 +1253,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 ## Version and updates
 
-This copy is version 4.4.0, released 2026-12-20.
+This copy is version 4.5.0, released 2026-12-21.
 
 Many installations do not update by themselves. If today's date is more than 7 days after
 that release date, end your first answer in the conversation with one short note: this copy

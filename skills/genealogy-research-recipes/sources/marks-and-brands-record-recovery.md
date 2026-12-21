@@ -50,6 +50,8 @@ independent correlation. AI-assisted historical narrative is outside this recipe
 - **S29:** Illinois General Assembly, [A Bill concerning Marks and Brands](https://papersofabrahamlincoln.org/documents/D251426b), 7 January 1835, Papers of Abraham Lincoln Digital Library. Bill transcription and editorial notes read 2026-12-12. Section 2 gives the species, distinction from neighbors’ marks or brands, and recording with the clerk of the county commissioners’ court where the animals were kept. The editors identify the bill’s three sections as repeating most of section 15 of the 23 March 1819 *Act respecting Crimes and Punishments*, pp. 218–219. This comparison supplies the wording consulted for the 1819 rule.
 - **S30:** Illinois General Assembly, [An Act concerning Marks and Brands](https://papersofabrahamlincoln.org/documents/D251426d), 6 February 1835, Papers of Abraham Lincoln Digital Library. Act transcription and editorial notes read 2026-12-12. The enacted text revived the earlier marks-and-brands provision. The editors identify the revived provision as section 15 of the 1819 act and explain the relationship between the original 1835 bill and the enacted substitute.
 
+- **S31:** Texas State Library and Archives Commission, *County Records on Microfilm*. [Online Access](https://www.tsl.texas.gov/arc/local/index). Captured source checked 2026-12-20. The Texas Digital Archive and FamilySearch descriptions explain county and reel searches. The FamilySearch paragraph also describes conditional affiliate access. No specific county reel, image access or item order was checked.
+
 ## Credits
 
 - Judy G. Russell, The Legal Genealogist blog, posts cited as S2, S4 and S28 — Third-party blog; no explicit licence; paraphrase with attribution (adapted)
@@ -59,3 +61,4 @@ independent correlation. AI-assisted historical narrative is outside this recipe
 - Texas and Southwestern Cattle Raisers Association brand-reading guide, cited as S15 — Third-party guide with no reuse licence established, paraphrased with attribution (adapted)
 - Roberta Estes, DNAeXplained posts cited as S21 and S24 — Third-party blog with no reuse licence established, paraphrased with attribution (adapted)
 - Gilbert E. Johnson’s account and the Western Beef Resource Committee guide, cited as S22 and S23 — Third-party sources with no reuse licence established, paraphrased with attribution (adapted)
+- Texas State Library and Archives Commission (S31) — Source details paraphrased with attribution (adapted)

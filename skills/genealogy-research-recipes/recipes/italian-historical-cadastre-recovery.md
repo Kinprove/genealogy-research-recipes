@@ -28,7 +28,13 @@ For the Kingdom of Italy’s *Nuovo Catasto Terreni*, look for original survey s
 
 **Florence, Catasto of 1427.** For property declared by a Florence city household, start with the Online Catasto form. Search the recorded head or declarer, using given name and patronymic when a surname is absent. Request the volume and page in the results. Brown’s data cover city assessments from 1427–1429 and may give only the first of several household heads or declarers. [S9 @2026-12-19] [S10 @2026-12-19] [S11 @2026-12-19]
 
+When Brown gives a Florence `Location` code, compare the quarter and *gonfalone* together. Drago is code `14` in Santo Spirito and code `42` in San Giovanni [S10]. Keep both localities possible if the evidence names only Drago.
+
+For a widow in Brown’s data, the `Patronymic` field gives preference to her deceased husband's name over her father's [S10]. Read the relationship wording in the *Campioni* before assigning either relationship.
+
 Use the volume and page to read the corresponding entry in the *Campioni*, the official summaries. A test search for Strozzi returned volume 65, page 80, within the range on microfilm reel 122 for Santo Spirito, Nicchio. Match the name and place in the entry itself. For the household’s original declaration, look in the corresponding *Portate* and keep its reference separate. [S9] [S10] [S11] [S12]
+
+Carry any recto or verso designation in Brown’s `Page` with the volume and check the household on the cited side [S10]. If the result supplies only a number, leave the side unspecified until you inspect the register.
 
 For a place outside the city, identify its historical jurisdiction and search the appropriate *contado* or *distretto* series in the Florence archive. For example, the archive lists Fiesole in *contado* 165–166. A miss in the city search leaves the outlying locality open. [S9] [S13]
 

@@ -77,6 +77,8 @@ The roll-selection table, the order of steps and the finding row are authored sy
 
 - **S49:** Janine Cloud, FamilyTreeDNA Blog (community), [Documents and DNA: Telling the Story of Janine Cloud’s Paternal Line](https://blog.familytreedna.com/janine-clouds-paternal-line/), published 2024-05-09. Read 2026-12-12. Cloud leaves a possible marriage unresolved despite the woman appearing under the man’s surname on a Dawes family card.
 
+- **S50:** U.S. National Archives, *Census Records: Federal Population Censuses*. [census research guide](https://www.archives.gov/research/native-americans/census/research-decennial-census.html). Captured source checked 2026-12-20. The final paragraphs direct readers to each census year’s instructions and to the Indian Census Rolls followed by Bureau of Indian Affairs records when the federal population census leaves tribal membership unidentified. No individual return or tribal affiliation was checked.
+
 ## Credits
 
 - Kinprove original procedural synthesis drawing on Ancestry videos, BlackProGen LIVE episodes by Nicka Smith, Legacy Tree Genealogists, a 2013 text by Johni Cerny reposted by Price Genealogy, posts by Roberta Estes, Family Locket podcast posts, a Genealogy Gems video, a National Archives video and a Vita Brevis post by Mary Stevens Hunt (S1 to S13); rolls, eligibility rules, custody and counts checked against National Archives, Bureau of Indian Affairs, Cherokee Nation, Eastern Band of Cherokee Indians, United Keetoowah Band and Choctaw Nation pages and one secondary site (S14 to S24) — FSL-1.1-MIT (kinprove-original)
@@ -85,3 +87,4 @@ The roll-selection table, the order of steps and the finding row are authored sy
 - Kinprove original Dawes residence and citizenship workflow drawing on Diana Elder’s Family Locket article (S45), the National Archives Dawes guide (S14) and the ratified Choctaw–Chickasaw agreement (S46) — FSL-1.1-MIT (kinprove-original)
 - Kinprove original Freedmen census card workflow drawing on the Family History Fanatics excerpt (S47), the National Archives Dawes guide (S14) and the Oklahoma Historical Society guide (S48) — FSL-1.1-MIT (kinprove-original)
 - Kinprove original Dawes marriage evidence guidance drawing on Janine Cloud’s FamilyTreeDNA Blog post (S49) and the National Archives Dawes guide (S14) — FSL-1.1-MIT (kinprove-original)
+- U.S. National Archives (S50) — Source details paraphrased with attribution (adapted)

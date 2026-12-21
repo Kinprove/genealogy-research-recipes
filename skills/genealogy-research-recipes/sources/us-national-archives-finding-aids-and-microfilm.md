@@ -64,7 +64,7 @@
 
 - **S32:** National Archives, [Confederate Papers Relating to Citizens or Business Firms](https://www.fold3.com/pdf/M346.pdf). M346 descriptive pamphlet hosted by Fold3. Introduction on the scope and jacket arrangement, and appendix entries showing abbreviated names, read 2026-11-23.
 
-- **S33:** National Archives, [World War II Japanese Americans Incarceration: Search the Database](https://www.archives.gov/research/aapi/ww2/aad). AAD search guide. Database scope, name searches, locator fields and camp-birth exception read 2026-11-23. The linked AAD database returned HTTP 403 during this review.
+- **S33:** National Archives, [World War II Japanese Americans Incarceration: Search the Database](https://www.archives.gov/research/aapi/ww2/aad). AAD search guide. Database scope, name searches, locator fields and camp-birth exception read 2026-11-23. The linked AAD database returned HTTP 403 during this review. The guide’s captioned positive-result steps and worked example were read in archived page text on 2026-12-20. The example uses View Record and identifies birth year and camp as returned fields. A current AAD result was outside the later check. The camp-birth note above On This Page was read in the public guide capture on 2026-12-20. NARA says AAD generally omits people born in WRA camps and directs researchers to the case-file request form. No camp-birth record, current form submission or case-file match was inspected.
 
 - **S34:** National Archives, [World War II Japanese American Incarceration: Researching an Individual or Family](https://www.archives.gov/research/aapi/ww2/genealogy). Research guide. Family numbering, case-file series locator and access instructions read 2026-11-23.
 
@@ -90,9 +90,24 @@
 
 - **S45:** Hampton Public Library, [Virginiana & Genealogy](https://www.hampton.gov/1216/Virginiana-Genealogy). Virginiana Collection “Book” and “Non-Book” listings read 2026-12-19. Lists Hampton and Newport News city directories and local newspaper microfilm. Editions and individual issues were outside the check.
 
+- **S46:** National Archives, [Reference Report 412, Records of the Department of State Relating to Deaths of U.S. Citizens in Foreign Countries](https://www.archives.gov/files/research/naturalization/412-deaths-of-citizens-overseas.pdf#page=2). Read 2026-12-20. PDF p. 2, Death Reports, 1910–1962, gives the year blocks, the two decimal-file patterns keyed to the country of death and the 1910–1959 name-card scope. PDF p. 1 identifies Record Group 59. Availability of a 1960–1962 name-card or box locator was outside the check.
+
+- **S47:** National Archives, [Records of the Office of Strategic Services, 1940–1946, Records Relating to Personnel](https://www.archives.gov/iwg/declassified-records/rg-226-oss/personnel.html). The Record Group 226 Personnel description, A1-224 note, four named Folder list labels, UD-WX 1578 access note and page footer read in archived page text on 2026-12-20. The archived description bears a review date of 26 June 2017. Current access, folder-list contents and personal records were outside the check.
+
+- **S48:** National Archives, [Card Index for the Numerical and Minor Files of the Department of State, 1906–1910](https://text-message.blogs.archives.gov/wp-content/uploads/sites/5/2021/02/M1889-CARD-INDEX-FOR-THE-NUMERICAL-AND-MINOR-FILES.pdf#page=3). M1889 pamphlet introduction and card fields at PDF p. 3 and Roll Index Listings at PDF pp. 5–8 read 2026-12-20. The introduction gives the date range, upper-right locator and connection to M862. The roll table uses subject headings and sometimes correspondence direction and date. Individual cards and document matches were outside the check.
+
+- **S49:** National Archives, [Numerical and Minor Files of the Department of State, 1906–1910](https://text-message.blogs.archives.gov/wp-content/uploads/sites/5/2021/02/M862-Numerical-and-Minor-Files-of-the-Department-of-State-1906-1910.pdf#page=14). M862 pamphlet introduction at PDF pp. 1–2 and Contents at PDF p. 14 read 2026-12-20. The introduction distinguishes case and document numbers and describes the Minor File arrangement. The roll table prints `40/794 (pt.)` for both rolls 13 and 14. The reels and individual documents were outside the check.
+
+- **S50:** National Archives, [Genealogy Series presentation on Office of Strategic Services records](https://www.archives.gov/files/calendar/genealogy-series/2025-05-13-presentation-kamph.pdf#page=16). Personnel Files and Personnel Listing at PDF pp. 16–17 read 2026-12-20. Page 16 equates the entry and series NAID, distinguishes the associated index from a separate listing and identifies the award photograph as item NAID 595150, box 306. Page 17 cites the Virginia Hall file unit, box 306, NAID 2174818. The actual index coverage, file availability and exact relationship of the photograph to the file unit were outside the check.
+
+- **S51:** National Archives, [General William J. Donovan, Selected OSS Documents, 1941–1945](https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/directors-microfilm-roll-list.pdf#page=111). Microfilm Roll List and Index, RG 226, entry 180, cover and roll 80 at PDF p. 111, printed p. 108, read 2026-12-20. Lists files 210–246 under military strength reports. Access, actual dates and units, and the level of detail in the reports were outside the check.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and independent sources credited above — Source rights remain with their holders. Instructions and source details paraphrased with attribution (adapted)
 - National Archives (S42–S44) — U.S. federal finding aids paraphrased with attribution (adapted)
 - Hampton Public Library (S45) — Collection guidance paraphrased with attribution. Rights remain with the library (adapted)
+- U.S. National Archives (S46) — Decimal File arrangement and name-card coverage paraphrased with source attribution (adapted)
+- National Archives (S47) — Personnel finding-aid descriptions paraphrased with source attribution (adapted)
+- National Archives (S48–S51) — Microfilm and OSS finding-aid details paraphrased with source attribution (adapted)

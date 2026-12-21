@@ -108,6 +108,8 @@ Facts were checked on 2026-11-02 against two Polish statutes, archive pages and 
 - **S91:** JRI-Poland, [Sanok, Town Explorer](https://jri-poland.org/town/SANOK/). The public town card read 2026-12-12. It shows the Source Inventory and the **Contact Town Volunteer** button. No inquiry was sent.
 - **S92:** Gesher Galicia, [The Galitzianer](https://www.geshergalicia.org/the-galitzianer/). The publisher's public journal page read 2026-12-12. It identifies *The Galitzianer* as the society's research journal and links to the Members Portal for searching and downloading back issues. The member archive was not entered and individual articles were not checked.
 
+- **S93:** Archiwum Główne Akt Dawnych, *Inventory of fond 300*. [Tarnopol, units 2963–2965](https://www.agad.gov.pl/inwentarze/Mojz300x.xml). Captured source checked 2026-12-20. The consecutive inventory rows distinguish the two 1910 copies and identify 1911 unit 2965 with its former shelfmarks. The gallery for the 1911 book was not read.
+
 ## Credits
 
 - Kinprove original procedural synthesis; facts checked against two Polish statutes, Austrian State Archives pages and catalogue records, AGAD and TsDIAL publications, a Romanian archive catalogue record, Ukrainian and Polish state-archive catalogues and guides, a Ukrainian registration regulation, CompGen pages, the Internet Encyclopedia of Ukraine, FamilySearch and Geneteka pages, scholarly articles and genealogy sites cited as S2 to S50, a JewishGen database page cited as S52, and the Gesher Galicia locality table cited as S54 — FSL-1.1-MIT (kinprove-original)
@@ -123,3 +125,4 @@ Facts were checked on 2026-11-02 against two Polish statutes, archive pages and 
 - Kinprove original procedural synthesis of the naming-patent checks against S86–S88 — FSL-1.1-MIT (kinprove-original)
 - Roger Lustig, Center for Jewish History video cited as S89 — Third-party recording paraphrased from the supplied transcript excerpts (adapted)
 - Kinprove original procedural synthesis of the town volunteer and journal routes, checked against S90–S92 — FSL-1.1-MIT (kinprove-original)
+- Archiwum Główne Akt Dawnych (S93) — Source details paraphrased with attribution (adapted)

@@ -117,6 +117,16 @@ If the taxpayer is missing, check whether the roll uses the payer’s or estate 
 
 ### Colony, state and province routes
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> An S 42 lookup sends the name or legal land description to the Provincial Archives of Saskatchewan. If the query could identify anyone who may be living, clear the [privacy gate](../SKILL.md#privacy-gate) before submitting it.
+
+**Saskatchewan homestead files.** Use the Provincial Archives of Saskatchewan’s search for the Pre-1930 Homestead File Series (S 42). After a name miss, try the legal land description if you know it [S291 @2026-12-20]. The index can name applicants, patentees, legal or personal representatives, scrip recipients or purchasers, people who abandoned or cancelled an entry, and people who inherited homestead land. Read the available file pages to verify the parcel, person and stated role. Check the archive’s reproduction option if the file pages you need are unavailable online [S291 @2026-12-20].
+
+**Privacy gate:** <!-- privacy-gate: request --> A lookup request sends the proposed homesteader’s name, legal land description, any known locator and requester contact details to the Provincial Archives of Saskatchewan. Apply the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending. Keep the request local until cleared.
+
+The Post-1930 Homestead File Series (S 43) is indexed by name and legal land description for archival staff. Access restrictions apply [S291 @2026-12-20]. If the evidence points to provincial continuation, ask the Provincial Archives to check S 43 using the name and parcel after clearing the request gate. Keep a staff-search miss separate from a located file that cannot be consulted.
+
+For a late-1920s federal homestead whose requirements appear to have been incomplete at the 1930 transfer, include S 43 in the staff lookup even when S 42 yields no match. The archive describes federal files carried into provincial Lands Branch records for homesteaders completing requirements at or after the transfer [S291]. Use any staff result or file description to check the parcel and link to the federal file before recording a continuation.
+
 **Arkansas state dispositions.** Search the Arkansas State Archives' State Land Records by applicant when the tract points to a state donation, swamp-land grant or forfeiture [S163 @2026-11-22]. Carry the applicant, document type, issue date and tract from a lead in MyHeritage's *Arkansas, State Land Registries* into the archive search [S162 @2026-11-22]. Look for the application, patent, proof, forfeited deed or relinquishment separately, and keep the action each document records distinct [S163 @2026-11-22].
 
 **Indiana land-office purchases.** Start with the Indiana Archives' *Indiana Public Lands* index and use the purchaser and tract to find the underlying tract-book or register-of-receipts entry [S165 @2026-11-22]. If starting with a *Land Office Purchases* result from MyHeritage, preserve the stated residence and date as separate fields from the purchased tract [S164 @2026-11-22].
@@ -168,6 +178,16 @@ For Rensselaerswyck, the New York State Library holds the manor's leases, indexe
 For later Ontario transfers, use the books of the county's Land Registry Office, not a courthouse, and find the lot and concession first [S75], [S78]. The Abstract Indexes list the instruments for a township by lot and concession; the Alphabetical Indexes list them by the parties' names; the copybooks hold the registered instruments, with wills before 1865; and the General Registers, from 1865, hold copies of wills, not deeds [S78]. Take the instrument number from the abstract entry to the copybook [S79].
 
 W. Wesley Johnston's instructions say that FamilySearch has images of the abstract and the instrument books, while ServiceOntario's OnLand shows the abstract (parcel register) books under Historical Books for each Land Registry Office but not the instrument books [S79 @2026-11-14].
+
+**Use the British Columbia pre-emption register to find the certificate.** Choose the GR-0112 register for the historical locality. Copy the record number, date and name, along with any lot number, acreage, Certificate of Improvement reference, Crown grant number, correspondence number and remarks. For a claim recorded before 1927, look for a separate Certificate of Pre-emption in GR-0112. Check the district volume’s dates. Most record books end in December 1913, with some Vancouver and Victoria district exceptions. Try the /12 suffix for correspondence on a claim recorded in 1912–1917 if the register omits it [S288 @2026-12-20].
+
+**Choose an alternate series after a GR-0112 miss.** For Similkameen District land records from 1900 to 1912, check GR-1067. For pre-emption cancellations in Barkerville Assessment District from 1911 to 1923, check GR-1142. The final section of the GR-0112 finding aid lists possible pre-emption items in the Herald Street collection, GR-1069. Check each resulting file’s district, dates and record type [S288 @2026-12-20].
+
+**Keep grant issuance open after an empty Historic Crown Grant Search.** It covers only part of the grants issued from 1860 to 1930 [S289 @2026-12-20]. For a grant lead, check the more complete GR-3096 indexes and use the volume and grant number to locate the instrument. The indexes give no reel numbers. The guide lists Crown grant records in GR-3097 for 1869–1930 and GR-3139 for 1851–1878. For a pre-emption claim, check GR-0112 separately. An unfinished claim may have no corresponding grant [S288 @2026-12-20].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Okanagan Historical Society index receives the public place term entered. Use only that public term. Apply the privacy gate in `SKILL.md` before submitting identifying details.
+
+**Search the Okanagan Historical Society annual reports index by historical place.** If the sale record remains unlocated, enter the public historical locality name or a fragment of it. Follow the returned volume and page references into the reports. Use any named holder or date to look for the actual transfer instrument [S290 @2026-12-20].
 
 ## 1. Identify how this index actually works
 

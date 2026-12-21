@@ -597,6 +597,12 @@ The two Tanner talks give conflicting extents and family relationships for the s
 
 - **S324:** [Erik Brejl, Private personarkiver S](https://www.brejl.dk/privatS.html). Read 2026-12-19. Entry 2123 item 1 lists Niels Christian Støttrup’s 13 February 1832 release to Mads Sørensen and reports that the abstractor used S 2121 for contents. S 2121 lists the 1816 probate as item 1 and Josef Vater Støttrup’s separate 13 February 1832 release to Mads Sørensen as item 2. The individual papers were outside this check.
 
+- **S325:** University of New Brunswick Libraries, [Louisbourg Papers: Expedition of 1745, 1744–1758](https://loyalist.lib.unb.ca/record/louisbourg-papers-expedition-1745-1744-1758). The Call Number, Material Description, Originals and Archival Ref. No. fields read in the archived catalogue text on 2026-12-20. The catalogue specifies one microfilm and cross-references the original records at the Massachusetts Historical Society. The target reel contents and the society's catalogue entry were outside the check.
+
+- **S326:** Paula Peixoto, [Relação nominal dos soldados portugueses mortos na 1.ª Guerra Mundial](https://genealogiafb.blogspot.com/2014/08/relacao-nominal-dos-soldados.html). Frozen published text read 2026-12-20. 23 August 2014, Assunto and the published item 293771 lead. The article distinguishes individual case numbers and the Pensões series. Access to the linked notebook and individual files was outside the check.
+
+- **S327:** Erik Brejl, [Private personarkiver S](https://www.brejl.dk/privatS.html). Frozen published text read 2026-12-20. Part 2 of 2, no. 2058, items 2–3. The appointment is dated 2 April 1812 and the separately numbered clergy-list copy is described as undated. The originals and hymnbook were outside the check.
+
 ## Credits
 
 - Shari Rabin, the Center for Jewish History, the University of Georgia Libraries, the Southern Jewish Historical Society and the Routledge editors (S314–S318) — Rights unreviewed, with attributed paraphrases of the transcript excerpt and source descriptions (adapted)
@@ -690,3 +696,6 @@ The two Tanner talks give conflicting extents and family relationships for the s
 - U.S. National Archives at Riverside (S140) — Rights not reviewed, with a paraphrase of the guide (adapted)
 - Erik Brejl, S319–S320 — Published archive descriptions and cross-references paraphrased with attribution (adapted)
 - Erik Brejl, S321–S324 — Private-archive descriptions, dated references and editorial notes paraphrased with attribution (adapted)
+- University of New Brunswick Libraries (S325) — Microfilm and originals catalogue details paraphrased with source attribution (adapted)
+- Paula Peixoto (S326) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- Erik Brejl (S327) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)

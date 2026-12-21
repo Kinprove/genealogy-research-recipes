@@ -281,6 +281,8 @@
 
 - **S252:** [tombo.pt, Rio de Moinhos (Sátão), Registos mistos](https://tombo.pt/f/sat06). Read 2026-12-19. The Misto row lists PT/ADVIS/PRQ/PSAT06/004/0001 and 2 January 1686–17 June 1736. The row supplies the book locator. The opening leaves still require inspection.
 
+- **S253:** GenealogiaFB, [Câmara Eclesiástica de Évora](https://genealogiafb.blogspot.com/2015/04/camara-eclesiastica-de-evora.html). Frozen published text read 2026-12-20. Diligências de Estilo de Vida e Costumes, inquirições de vita et moribus paragraph. The original cases were outside the check.
+
 ## Credits
 
 - CompGen News-Redaktion, Diözesanarchiv Rottenburg, Matricula Online and Bistum Passau, cited as S232–S234 and S236–S239 — Holdings guidance paraphrased with attribution and rights retained by the respective rights holders where applicable (adapted)
@@ -334,3 +336,4 @@
 - Andrew Koch's Family Tree Magazine article, the Council of Trent decree, the Opera del Duomo holdings guide, *Sacrosanctum Concilium*, the Diocese of St. Augustine guide and the West Yorkshire Archive Service glossary, cited as S64–S69 — Source facts and guidance paraphrased with attribution, with rights retained by the respective rights holders where applicable (adapted)
 - Kinprove original procedural synthesis drawing on talks S1–S13, forum threads S14–S15 and the paraphrased research accounts S16 and S24, with Swiss and Latgale routing cited to the official pages S17–S23 and dispensation-degree counting cited to the reference and archive pages S25–S28, and the Latgale revision and Białystok diocesan-copy leads cited to the reference, journal, catalogue, archive and episcopal pages S29–S35; earlier checks against provider, archive and diocesan pages and the Code of Canon Law do not verify S16's archival or eligibility claims — FSL-1.1-MIT (kinprove-original)
 - Manuel Abranches de Soveral, Ana Sandra Meneses and tombo.pt (S246–S252) — Historical witnesses and archival locators paraphrased with attribution, rights where applicable retained by their holders (adapted)
+- GenealogiaFB (S253) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)

@@ -18,11 +18,42 @@ router: {"section": "United States", "group": "Land, courts, law and government"
 
 Use this workflow when a record-group, finding-aid or film reference gives you only part of the locator for the original record.
 
+## Contents
+
+- Identify the record series
+- Find the publication and roll
+- Verify image access
+- Find copies for an on-site visit
+- Handoffs
+- Sources
+
 ## Identify the record series
 
 According to the presenter, carry the record group, inventory title or edition, and entry number together when following up a series [S2† @2026-11-21]. A finding aid’s entry number describes a series. Retain the finding aid and record group with it. Open the group’s Guide to Federal Records entry and check its finding aids and its predecessor and successor references for the dates when the function changed hands. [S3 @2026-11-21]
 
 According to Lisa Louise Cooke, start the National Archives Catalog search with the record type or collection [S8† @2026-11-22]. Start in **All Records** so you can see descriptions without images. Once you have the series, search within it. Use **Available to access online** when you specifically need digitized material. [S9 @2026-11-22]
+
+### Locate a U.S. consular death report, 1910–1962
+
+Choose the death-year block in the State Department’s Decimal File (RG 59), then use the number for the country of death in the file locator. Use `3**.113` for 1910–1929, 1930–1939, 1940–1944 or 1945–1949, and `2**.113` for 1950–1954, 1955–1959 or 1960–1962. For 1910–1959, read the name cards for the same block to find the report’s decimal file number. For 1960–1962, retain the year block and decimal file number and verify the segment’s finding aid and access before using a name card or box locator [S46 @2026-12-20].
+
+### Follow a Numerical or Minor File index card
+
+For the State Department’s 1906–1910 Numerical or Minor Files (RG 59), use M1889’s roll listings to choose an index roll by heading and, where given, correspondence direction and date. Read the upper right of the matching card for the Numerical File case number or the **Minor File** designation. Preserve any individual document number with the case number as written. Use the resulting locator to choose the appropriate file roll in M862 [S48].
+
+In M862, the slash separates the Numerical File case number from its document number. When the roll list marks a locator in parts, check each listed roll. The contents list `40/794 (pt.)` on both rolls 13 and 14 [S49]. Record any unavailable part as uninspected, even when another roll yields a document. For a Minor File card, use the relevant name, diplomatic country or consular city to choose the alphabetical section [S49].
+
+### Follow an Office of Strategic Services posting
+
+Start an OSS personnel-file search with *Personnel Files of the Office of Strategic Services, 1942–ca. 1962*, RG 226, entry A1 224, series NAID 1593270. When the associated index is available, use a matching entry as a lead to the person’s file unit. The NARA presentation also describes a separate OSS personnel listing. Record which finding aid you checked and verify the individual file description and access separately [S50].
+
+For a named file, record its title, box and file-unit NAID. NARA cites “Hall, Virginia” in box 306 as file-unit NAID 2174818. It identifies the award photograph in the same box as item NAID 595150 [S50]. Use the target individual’s own file-unit identifier to locate their papers.
+
+If an Office of Strategic Services 201 personnel-file search in RG 226 entry A1-224 misses, match the known posting and dates to a **Folder list** in NARA’s personnel description. Use UD-WX 1569 for the Office of Personnel, 1942–1946, UD-WX 1567 for Headquarters and Headquarters Detachment, 1941–1947, UD-WX 1583 for the Communication Branch, 1941–1946, or UD-WX 1584 for Personnel Procurement, 1941–1946. Verify any match in the underlying records [S47].
+
+For an OSS unit-strength question with a known unit and approximate date, check *Selected OSS Documents, 1941–1945*, RG 226, entry 180. The roll list labels roll 80, files 210–246 as military strength reports [S51]. Verify the unit and dates in the reports. Record aggregate figures as unit context and leave the person’s assignment open unless a named entry can be matched independently.
+
+In its archived description bearing a review date of 26 June 2017, NARA reports that the CIA destroyed selected personnel-file pages before transfer and describes the separate medical files as closed to general research [S47]. Check current published access guidance for the series you need.
 
 ### Route a Fort Monroe clue
 
@@ -40,17 +71,23 @@ If an older finding aid names the National Archives at New York City, recheck wh
 
 ### Search electronic records by field
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A subject’s name, place or date entered as identifying search data goes to NARA through its Access to Archival Databases service.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A subject’s name, place or date entered as identifying search data goes to NARA through its Access to Archival Databases service. Apply the [privacy gate](../SKILL.md#privacy-gate) to the exact terms and destination before submitting identifying details. Use public series names until that check is cleared.
 
 For a structured electronic series, check the Catalog description’s **Online Resource(s)** for an Access to Archival Databases (AAD) link [S10 @2026-11-22]. Open the relevant file and use its available fields. According to Cooke, look for fields such as person, place or date [S8† @2026-11-22]. Read the file’s data layout and open the full record for any promising hit. A zero result applies to the file and fields searched. [S11 @2026-11-22]
 
 According to the presenter, AAD is a starting point for selected electronic records [S36† @2026-11-23]. If you have a record type and no Catalog locator, open AAD from NARA’s [Online Research Tools and Aids](https://www.archives.gov/research/start/online-tools) and browse for a matching series. Check what the series covers before choosing a file. [S37 @2026-11-23]
 
-According to Cooke, look in AAD for World War II incarceration records [S8† @2026-11-23]. In **Records About Japanese Americans Removed During World War II**, search the names used at the War Relocation Authority (WRA) camp, including Japanese and English names when applicable. From the full hit, record the name as indexed, birth year, camp and individual number. Use the numeric part of the individual number to look for other possible family members. For a birth in camp, check the WRA case-file guide even if AAD returns no hit. [S33 @2026-11-23] [S34 @2026-11-23]
+According to Cooke, look in AAD for World War II incarceration records [S8† @2026-11-23]. In **Records About Japanese Americans Removed During World War II**, search the names used at the War Relocation Authority (WRA) camp, including Japanese and English names when applicable. [S33 @2026-11-23]
+
+In the archived example in NARA’s guide, **View Record** opens a result with birth year and WRA camp. When the result and those fields are available, compare both with independently known details before treating the hit as a case-file lead. Leave that check unresolved if the result or fields are unavailable. [S33 @2026-12-20]
+
+Record the full hit’s name as indexed, birth year, camp and individual number. Use the numeric part of the individual number to look for other possible family members. [S33 @2026-11-23] [S34 @2026-11-23]
+
+For an independently established birth in a War Relocation Authority camp, NARA directs researchers to its case-file request form. The AAD database generally omits people born in those camps [S33 @2026-12-20]. Follow the request route below after clearing its privacy gate.
 
 **Privacy gate:** <!-- privacy-gate: request --> The requester’s contact details, the subject’s names, date of birth and camp, the head of family’s name and date of birth when applicable, and required access documentation go to Archives 1 reference staff. Keep the request as an unsent draft until the gate is cleared.
 
-Use the WRA case-file request form for the underlying *Evacuee Case Files* (RG 210, entry PI-77 22, NAID 891305). Carry the subject’s names and camp from the hit and verify the full birth date for the form. If the subject was another family member, include the head of family’s name and birth date. Check the form’s DOJ-361 requirements for a living subject or its proof-of-death requirement for a deceased subject. [S34 @2026-11-23] [S35 @2026-11-23]
+Use the WRA case-file request form for the underlying *Evacuee Case Files* (RG 210, entry PI-77 22, NAID 891305). Carry the subject’s verified names and camp to the form. Use independent evidence for a known camp birth when there is no AAD hit, and verify the full birth date before requesting. If the subject was another family member, include the head of family’s name and birth date. Check the form’s DOJ-361 requirements for a living subject or its proof-of-death requirement for a deceased subject. [S34 @2026-11-23] [S35 @2026-11-23]
 
 ### Recover a missing series locator
 

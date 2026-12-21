@@ -256,6 +256,8 @@ The index-scope rules in steps 4 and 6 are authored retrieval synthesis from the
 
 - **S234:** [Archives départementales de l’Isère, Répertoire numérique détaillé de la sous-série 5 K, Conseil de préfecture](https://archives.isere.fr/sites/isere-archives-fr/files/inline-files/5K_Conseil%20de%20pr%C3%A9fecture.pdf#page=70). Reviewed 2026-12-19, catalogue, access read. Read the cover, introduction and 5 K 204 listing including Montbonnot’s 1906 tax-dispute entry on 2026-12-19. The case papers were not inspected.
 
+- **S235:** Musée historique de Villèle, *Les indispensables*. [Affranchissement, PDF p. 37](https://www.musee-villele.re/files/les-indispensables_ac573e624ec0edbc241042fde7a3cd2c.pdf#page=37). Captured source checked 2026-12-20. The caption gives the 1812–1815 table’s May 1846 bulletin issue and pages, the departmental cote 8 K 32 and the Conseil privé decision date. The booklet’s abbreviations identify ADR as the Archives départementales de La Réunion. The full bulletin and council deliberations were not inspected.
+
 ## Credits
 
 - Archives départementales de l’Isère finding aid (S234) — Rights reserved by the holder, paraphrased with attribution (adapted)
@@ -298,3 +300,4 @@ The index-scope rules in steps 4 and 6 are authored retrieval synthesis from the
 - Kinprove original Poitou notarial routing instructions, using Estes’s account S220, historical research S221 and S222, and the society index and finding list S223 and S224 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original Brest tribunal routing and judgment-reading instructions, using Estes’s account S225 and the transcription, bibliography and archival descriptions S226 to S229 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original medieval Provençal notarial routing instructions, using Thébault’s account S230, the departmental finding aid S231 and the archival research S232 and S233 — FSL-1.1-MIT (kinprove-original)
+- Musée historique de Villèle (S235) — Source details paraphrased with attribution (adapted)

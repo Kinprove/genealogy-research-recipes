@@ -125,6 +125,16 @@ To test the proposed identification, compare the household members in the origin
 
 **Trace same-surname lines forward across neighbouring villages.** When early registers leave the lines unconnected, follow each historical line through the village family books (*Ortsfamilienbücher*), using family numbers where supplied [S70]. On a map kept on the user's device, plot the villages and mark later moves and marriages, including marriages into families also found in another candidate village [S69]. Keep the place of a wedding separate from where either spouse lived. Use the dated events to choose the next parish registers to search. Keep the earlier route and relationship open until evidence links the earlier generations.
 
+### Chilean surname distributions
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The explorer may request a file derived from the entered surname from GitHub Pages or GitHub’s raw-content host [S87 @2026-12-19]. Clear the [privacy gate](../SKILL.md#privacy-gate) before entering a surname. Keep the lookup local if you cannot verify the recipients and fields in advance. Skip the separate emailed report.
+
+Open the explorer linked on [Mapa de apellidos de Chile](https://www.apellidos.cl/mapa-de-apellidos). If it loads, enter only the surname spelling and choose **Comuna**, **Provincia** or **Región**. Compare values at one geographic level [S86 @2026-12-19] [S87 @2026-12-19].
+
+**Read each share against the people represented in the area.** Cofré describes the map’s basis as SERVEL data from 2010. The calculation counts a person once when the surname occurs in either or both surname positions and divides by all people represented at that geographic level. Cofré reports 7.05% for Cornejo in Marchigüe commune. Label the share with the dataset and area. Keep the highest area and neighbouring areas where the share stays elevated in the queue for older records [S85].
+
+**Keep the raw share and the study’s index in separate columns.** In Cofré’s analysis of the 2017 electoral roll for Chiloé, the index weights the squared surname share by the number of surnames represented by more than seven people. Table 4 ranks Mansilla highest by that index in Puqueldón, although Curaco de Vélez has the higher raw share. Keep both communes in the search queue and use earlier records to test origin or a family connection [S88].
+
 ### Polish metrical index locality leads
 
 **Use local families' origin accounts to add a birthplace candidate.** When following up a birthplace reported in a historical death act, add a nearby village to the search queue if present-day local families with the person's recorded birth surname name it as their place of origin in accounts already on hand [S83]. Keep the place named in the act in the queue and date the accounts separately from the reported birth. Check which parish served each village at the reported birth date [S84]. Give the alternate village more weight when parish or land records near that date place bearers of the surname there [S83].

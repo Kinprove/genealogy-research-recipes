@@ -894,6 +894,12 @@ Maintenance note, 2026-11-16: comparing a unit's collective residences and dated
 
 657. *DeQueen Bee*, James William Johnson obituary (1934-05-24), transcribed in *Sevier County, Ar. Obituaries: J*, ARGenWeb — <https://www.argenweb.net/sevier/obitJ.html> — contributed obituary transcription’s locality wording and survivor list read 2026-12-12 UTC. It places the death at a daughter’s home in De Queen and associates the deceased with the West Line community. The submitter identifies parenthetical expansions as their own additions. The newspaper image was not inspected. Rights: cited reference, not reproduced. <!-- markdownlint-disable-line MD029 -->
 
+658. Graham Coop, The Coop Lab, [How much of your genome do you inherit from a particular ancestor?](https://gcbias.org/2013/11/04/how-much-of-your-genome-do-you-inherit-from-a-particular-ancestor/). Read 2026-12-20. The model discussion around the nine-generation example describes possible zero autosomal inheritance without establishing an individual result or a fixed cutoff. <!-- markdownlint-disable-line MD029 -->
+
+659. Price Genealogy, [Valentine’s Day](https://www.pricegen.com/valentines-day/). Read 2026-12-20. Note 1 describes the object MCC-42865 as devotional. Its dating and the exact prayer placement on the original were outside the check. <!-- markdownlint-disable-line MD029 -->
+
+- **S1:** Manuel Abranches de Soveral, [Boto](https://www.soveral.info/mas/Boto.htm). Frozen published text read 2026-12-20. Afonso Anes Boto paragraph, the 2 July 1456 pardon and proposed identification with the forest officer. The original pardon and office records were outside the check.
+
 ## Credits
 
 - Diana Elder and Roberta Estes, cited as sources 172, 634, 636 and 638 — Community articles, paraphrased with attribution (adapted)
@@ -1042,3 +1048,6 @@ Maintenance note, 2026-11-16: comparing a unit's collective residences and dated
 - Frédéric Thébault and Ana Beckwith and coauthors, cited as sources 653 and 654 — Community article and published case study, paraphrased with attribution (adapted)
 - Nicole Elder Dyer, Diana Elder, Michelle Mickelson and Family Locket Genealogists, cited as sources 430, 431, 655 and 656 — Community article, case report, supplied excerpt and publisher’s transcript, paraphrased with attribution (adapted)
 - DeQueen Bee and ARGenWeb, cited as source 657 — Historical obituary transcription, paraphrased with attribution (adapted)
+- Graham Coop, The Coop Lab (N658) — source observations paraphrased (adapted)
+- Price Genealogy (N659) — source observations paraphrased (adapted)
+- Manuel Abranches de Soveral (S1) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)

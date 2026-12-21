@@ -259,6 +259,8 @@ Issue 341 reports an older note linking the same wife’s name and patronymic to
 
 Open a native-resolution passage with preceding words, the complete entry and any continuation line. Keep the full page for headings and context; a tight surname crop can conceal the given name or patronymic. Distinguish an entry's subject from an owner named inside an address, witness, institution or place.
 
+**Words split across lines.** If newspaper OCR joins a word across a line break, read both printed fragments and the line-end hyphen on the page image before normalizing the word. The NDNP format example keeps `ex-` and `perts` as printed and also records the whole word `experts` [S155]. Mark any unreadable letter or hyphen in the transcription and keep the resulting reading provisional.
+
 When a facsimile and a transcription reproduce the same document, align their overlapping text
 and mark where each copy has gaps. Check the scanned transcription for cut-off clauses,
 including any text beyond the facsimile [S96]. If neither copy shows the needed words,

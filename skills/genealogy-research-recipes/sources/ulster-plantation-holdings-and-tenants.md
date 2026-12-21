@@ -8,7 +8,10 @@
 - **S6:** Irish Archives Resource, [Belmore Papers](https://iar.ie/archive/belmore-papers/). Reviewed (catalogue, read). Collection description and series list read 2026-12-11. Identifies the D3007 estate papers and relevant subdivisions.
 - **S7:** Public Record Office of Northern Ireland, [Index to Significant Private Deposits](https://www.proni.gov.uk/index-significant-private-deposits). Reviewed (catalogue, read). Belmore Papers index entry read 2026-12-11. Confirms the eCatalogue reference D3007.
 
+- **S8:** Public Record Office of Northern Ireland, [Plantations in Ulster, 1600–41, document 11](https://www.proni.gov.uk/files/proni/2025-12/Plantations%20in%20Ulster.pdf#page=38). Document 11, pp. 38–39, read in archived PDF text on 2026-12-20. The introduction identifies the 1624 inquiry and Oneilland, County Armagh. The Broghes transcription on p. 39 gives the servant and rental evidence and the original reference SP 63/238, f. 142. The original folio was outside the check.
+
 ## Credits
 
 - Kinprove — FSL-1.1-MIT (kinprove-original)
 - Community and reference sources listed above — Guidance and source details paraphrased with attribution (adapted)
+- Public Record Office of Northern Ireland (S8) — Published document introduction and transcription paraphrased with source attribution (adapted)
