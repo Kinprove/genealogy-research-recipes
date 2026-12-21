@@ -1,0 +1,14 @@
+## Sources
+
+- **S1:** [National Archives, Asian American and Pacific Islander World War II genealogy resources](https://www.archives.gov/research/aapi/ww2/genealogy). Evacuee summary data cards section retrieved 2026-12-20. Describes early departures and the data-card route; live search results not checked.
+
+- **S2:** [National Archives, Final Accountability Rosters of Evacuees at Relocation Centers, 1944–46, M1865](https://www.archives.gov/files/research/microfilm/m1865.pdf#page=1). Introduction and roll contents retrieved 2026-12-20. Describes the typical fields, center rosters and departure categories; individual entries remain unexamined.
+
+- **S3:** [National Archives, 2024 Genealogy Series handout by Castillo, Chan and Seitz](https://www.archives.gov/files/calendar/genealogy-series/2024-06-25-handout-castillo-chan-seitz.pdf#page=1). Handout p. 1 retrieved 2026-12-20. Describes the World War II Japanese Internee Cards and Department of Justice alien enemy litigation case files. Individual coverage and access remain unexamined.
+
+## Credits
+
+- Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- National Archives, Asian American and Pacific Islander World War II genealogy resources (S1) — Source material paraphrased with attribution (adapted)
+- National Archives, Final Accountability Rosters of Evacuees at Relocation Centers, 1944–46, M1865 (S2) — Source material paraphrased with attribution (adapted)
+- National Archives, 2024 Genealogy Series handout by Castillo, Chan and Seitz (S3) — Source material paraphrased with attribution (adapted)

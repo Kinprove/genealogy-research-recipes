@@ -336,6 +336,20 @@ The spoken wording of [S25] and [S28] is known only from a community transcript 
 - **S318:** K. O. Chekan and D. R. Shaikhinurova, [Народная антропонимия Макарьевского района Костромской области](https://inslav.ru/sites/default/files/zhs-2023-3.pdf#page=19), *Живая старина* 3 (119), 2023, pp. 16–18. The journal PDF opened and its discussion of household bynames and personal nicknames was read 2026-12-12. The authors distinguish unofficial household names from formal surnames and document bynames spoken after an individual's given name.
 - **S319:** T. A. Listova, [Кумовья и кумовство в русской деревне](https://eo.iea.ras.ru/wp-content/uploads/1991/02/eoarchive_1991_2_037_listova.pdf#page=7), *Советская этнография* 2, 1991, pp. 42–43. The journal PDF opened and its passages on visits and help between godparents, godchildren and their families were read 2026-12-12. The study distinguishes baptismal sponsorship from descent. The grave-care example is specific to the account in S317.
 
+- **S320:** [Esther Shuman, Back-to-School Around the World with MyHeritage](https://blog.myheritage.com/2023/08/back-to-school-around-the-world-with-myheritage/). Gothenburg, Sweden, 1949 section read via indexed full text on 2026-12-21. A narrator reports class crowding and explains his own cohort label. Direct page access was not confirmed.
+
+- **S321:** [FamilySearch Help, Learn about Oral Genealogies](https://www.familysearch.org/en/help/helpcenter/article/does-familysearch-have-oral-genealogies). Sign-in, search menu, person form, result and More instructions read 2026-12-21. Account-specific retrieval remains untested.
+
+- **S322:** [FamilySearch, Genealogies](https://www.familysearch.org/en/search/genealogies/). Oral Genealogies card and person-search link read 2026-12-21. Live account-specific search remains untested.
+
+- **S323:** [FamilySearch, Oral Genealogies collection](https://www.familysearch.org/en/search/genealogies/collection/9). Collection description read 2026-12-21. Identifies oral recordings behind trees and the available identifying terms; an individual recording remains unexamined.
+
+- **S324:** [Huron County Museum, Oral History Guide](https://www.huroncountymuseum.ca/wp-content/uploads/2026/02/Huron-County-Museum-Oral-History-Guide-General-Use.pdf#page=64). Physical PDF page 64 retrieved 2026-12-20, collector prompts about a favorite artifact and a memory or anecdote.
+
+- **S325:** [Älvdalen Municipality, Bygga varsamt](https://www.alvdalen.se/download/18.36ce139b17a7613d6e98dba/1625643921614/Bygga_varsamt_2021-07-01_webb.pdf#page=43). Physical PDF page 43 read 2026-12-21. Describes oral information supplied by previous house owners or local heritage associations in the guide’s area.
+
+- **S326:** [National Park Service, Museum Handbook, Appendix J, Marking](https://www.nps.gov/subjects/museums/upload/MHII_AppJ_Marking.pdf#page=14). Physical PDF page 14 read 2026-12-21. Describes assigning a catalog number and distinct component designator to paired objects.
+
 ## Credits
 
 - MyHeritage / Daniel Horowitz, Recording Memories on the MyHeritage Mobile App, YouTube, 2022-07-20 — Standard YouTube License (all rights reserved); short attributed adaptation (adapted)
@@ -422,3 +436,10 @@ The spoken wording of [S25] and [S28] is known only from a community transcript 
 - Kinprove original guidance on comparing a local account with an earlier telling from S313–S314 — FSL-1.1-MIT for the synthesis, sources paraphrased with attribution (kinprove-original)
 - Kinprove original guidance on recording the nicknames and middle initials of same-named relatives from S315–S316 — FSL-1.1-MIT for the synthesis, sources paraphrased with attribution (kinprove-original)
 - Kinprove original guidance on recording household bynames and godparent ties in family recollections from S317–S319 — FSL-1.1-MIT for the synthesis, sources paraphrased with attribution (kinprove-original)
+- Esther Shuman, Back-to-School Around the World with MyHeritage (S320) — Source material paraphrased with attribution (adapted)
+- FamilySearch Help, Learn about Oral Genealogies (S321) — Source material paraphrased with attribution (adapted)
+- FamilySearch, Genealogies (S322) — Source material paraphrased with attribution (adapted)
+- FamilySearch, Oral Genealogies collection (S323) — Source material paraphrased with attribution (adapted)
+- Huron County Museum, Oral History Guide (S324) — Source material paraphrased with attribution (adapted)
+- Älvdalen Municipality, Bygga varsamt (S325) — Source material paraphrased with attribution (adapted)
+- National Park Service, Museum Handbook, Appendix J, Marking (S326) — Source material paraphrased with attribution (adapted)

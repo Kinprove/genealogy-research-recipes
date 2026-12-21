@@ -71,6 +71,8 @@ When a family gathering would be too tiring or difficult for the narrator, use a
 
 For a new recording, use a bounded prompt such as a photograph, object, recipe or experienced event. With a photograph, ask about the vehicles, buildings, place and season before asking who the people are, and never supply a desired identity [S2]. After an important question, stay silent and let the participant remember [S3], [S11]. Respect a decision not to discuss the topic. Relatives raised in one household can have experienced the same events differently: record each relative's version as that person's own account [S2].
 
+In an agreed interview with a collector, ask which artifact is their favorite and why. Also invite a memory or anecdote about an artifact they encountered. Record the item and its relationship to the recollection separately; a favorite story may describe a different artifact. [S324]
+
 When the goal is to establish who belonged to a family, list the branch and the relationships you need to clarify on the interview plan, according to the advice in the Dzen excerpt [S222†]. If the narrator digresses, let them finish the recollection, then return to the plan with an open question about who belonged to that family [S225].
 
 When a possible cousin in an interview already under way does not recognize the deceased person's surname, ask which aunts and uncles they remember and where the family lived before offering names or places [S295]. Compare the relatives and places they supply with the branch reconstructed from records, as in the case reported in the *Heir Hunters* excerpt [S294†]. Keep the relationship provisional until the records support the links.
@@ -134,6 +136,10 @@ At a family gathering already under way, use a home movie to prompt recollection
 **Privacy gate:** <!-- privacy-gate: contact --> An interview invitation sends the user's identity and a question about the ancestral house to the neighbor or longtime resident. Answer the privacy gate in `SKILL.md` before making contact.
 
 For a question about an ancestral house, consider neighbors and longtime residents who remember the property, as Elder suggests [S155]. With the user's authorization and after clearing the contact gate, invite a known neighbor or longtime resident through a route allowed by the Living people rule. Ask what they remember about former occupants or changes to the house [S156]. Record the period they knew the property and attribute each recollection to its teller.
+
+**Privacy gate:** <!-- privacy-gate: contact --> A house-history inquiry can send property details and requester information to the approved former owner or heritage association. Confirm the recipient and clear the [privacy gate](../SKILL.md#privacy-gate) before asking; keep unapproved living-person details local.
+
+For a historical house in the guide’s area, ask the user whether a former owner known to them or a local heritage association could supply an account. Follow the [privacy gate](../SKILL.md#privacy-gate) and Living people rule before contacting anyone. Avoid current residents’ identifying details. Ask for the historical property period and attribute each relayed account to its original teller when identified. [S325]
 
 During the house interview, if the maker of a carved window surround is in question, ask the resident who made that particular surround, according to the advice in the Dzen excerpt [S235†]. Record any name as the resident's attribution to that surround [S236]. Leave the maker unresolved if the resident only names carpenters who worked locally.
 
@@ -291,6 +297,12 @@ For a possible Angel Island arrival, look for the immigrant's own account in the
 
 Before arranging a new interview for an inherited oral genealogy, ask FamilySearch for earlier collected accounts of the relevant family, clan or village. A February 2019 project report describes collection in Tonga, Samoa, Fiji and Tahiti from the 1960s, Indonesia and Malaysia from the 1980s, and work in Africa at the time of the report. It documents historical collecting, not present coverage or access. If an item is found, distinguish the recording from a later transcript or pedigree and assess its teller, date and transmission chain [S32], [S33].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The FamilySearch Oral Genealogies search sends the entered names, places or other identifiers to FamilySearch. Clear the [privacy gate](../SKILL.md#privacy-gate) before submitting details of anyone who may be living.
+
+FamilySearch’s documented Oral Genealogies procedure starts with sign-in and **Search → Genealogies**. In the **Oral Genealogies** collection card, choose **Search for a Person** if available and confirm the resulting collection. After clearing the checkpoint where applicable, submit the approved historical search terms. If a candidate matches, use the result’s Oral Genealogies section and select **More** where offered. Record what you actually accessed and leave unexpanded content unexamined. [S321 @2026-12-21] [S322 @2026-12-21]
+
+Compare a candidate’s interviewee names, first ancestors, locations and clan names when supplied. FamilySearch describes its oral genealogy trees as derived from recordings. Cite the pedigree or collection entry you actually read. Find and cite the matching recorded interview separately if authorized access permits; otherwise leave the audio unexamined. Keep similar submissions distinct until a reliable identification is made. [S323]
+
 For an inherited account from a known Swiss village, use the village and topic to look for earlier tellings in family chronicles and in local museum or historical society catalogues [S43]. For Bovernier or Finhaut in Valais, start with the entries for those communes in CREPA's *Archives sonores* project list [S48]. Record whether the result retells the family account or supplies background about the village.
 
 When an inherited account places a familiar tale at a local site, compare its protagonist and sequence of events with an earlier dated version. In the Pori account Kyläkoski quotes, compare Genoveva and the episode in which she takes refuge with the earlier Brabant tale, and note the change of setting [S313], [S314]. Keep a local retelling open even if the narrator credits relatives with witnessing the event. Leave the event and the route of transmission unresolved until each has its own support.
@@ -385,6 +397,8 @@ When a family account from India with no firm date describes hunger, land loss, 
 
 Retain the speaker, recording date and context when known, prompt or item reference and actual audio or video file. Distinguish spoken testimony from your transcript, paraphrase and later interpretation. Use recording offsets for quoted or uncertain passages so they can be replayed. Preserve the original alongside edited extracts; mark uncertain readings rather than polishing them into definite names or quotations.
 
+In a published recollection of school in Gothenburg in 1949, the narrator remembers crowded classes and explains their label as “war children.” Record the label, the remembered observation and the narrator’s demographic explanation separately. From the available excerpt, treat the explanation as the narrator’s account; use dated school or district records before treating it as established. [S320]
+
 When using automated transcription, try a short representative audio or video excerpt with a tool that runs entirely on the user's device [S125], [S131]. Check how the draft handles speaker changes, names and dates before processing the rest of the session. Review the full draft against the recording before using it and mark passages that remain unclear [S130], [S131].
 
 When the telling jumps between people, subjects or periods, give each relevant passage a short label and record its start and stop offsets. Group those entries in a separate index and keep the transcript in the order spoken [S125], [S122]. Use the index to find the original passage and its context before quoting it.
@@ -456,6 +470,8 @@ Before preserving a dictated MyStories answer as a transcript, check the kinship
 When the user authorizes removing both versions of a dictated MyStories passage, clear the text upload gate before making changes. Use the clip's trash icon to delete the audio [S152 @2026-12-11], [S153 @2026-12-11]. The transcript stays in the story after the clip is deleted [S152 @2026-12-11], [S153 @2026-12-11]. Remove the corresponding passage in the story editor and save the edit [S152 @2026-12-11], [S153 @2026-12-11]. Check the clip list and the saved story separately.
 
 Connect the recording to its photo or object and session notes through stable references. Keep those links in a portable register or sidecar if the application does not export them. After the requested export, open a sample audio file and its associated item and verify that speaker/context, required notes and links survived. Never assume a single image download carries the memory: in a 2022 demonstration of one app, downloading a photograph did not bring its attached audio, and comments did not travel when a photo was shared [S1]. If the interface or account is not available to you, say so, and do not describe download or export controls you have not seen.
+
+For heirlooms remembered as a pair, give the pair a common reference in the session notes and each piece a distinct component identifier. Record a joint sighting under the pair reference, and assign later whereabouts to an individual piece only when an account or record supports that identification. Leave the piece unresolved if the memory could describe either one. [S326]
 
 ## Hand over a packet, not tree facts
 

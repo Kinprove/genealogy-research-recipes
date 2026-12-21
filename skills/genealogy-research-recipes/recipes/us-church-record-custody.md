@@ -139,6 +139,8 @@ Sources for the list:
 
 - **Berks County Lutherans.** Use the illustrated congregation sketches in *Lutherans in Berks County: Two Centuries of Continuous Organized Church Life, 1723–1923* to identify a church by its period name and township [S91], [S92]. For the Corner Church near Robesonia, check the St. Daniel’s sketch [S92]. Carry the congregation and its relevant years into the register search.
 
+- Use the numbered map index in the 1923 *Lutherans in Berks County* history to identify candidate church locations. The key has separate Bethany entries for Stony Creek Mills and West Reading. Match the candidate to its dated congregation sketch or directory before assigning the church building used in the event year. [S204]
+
 For each candidate, record: name, branch, place name as it changed, dates active, parish or mission status, and expected record types.
 
 ## Work the officiant
