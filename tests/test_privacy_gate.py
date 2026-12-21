@@ -638,6 +638,10 @@ class InventoryTests(unittest.TestCase):
         ):
             self.assertIn(required, readback)
         self.assertIn("for every approved destination profile before attaching a census", attachment[:attachment.index(action)])
+        self.assertIn("clear what each proposed audience can see through the citation", selection)
+        self.assertIn("the underlying index, transcription and schedule image reachable from it", selection)
+        self.assertIn("Check details of unselected people, including living or possibly living relatives", selection)
+        self.assertIn("Keep the citation local if any reachable material is outside approval or its disclosure cannot be established and cleared", selection)
         self.assertIn("Open the Network source selector only after the [linked-tree citation and access checks]", selector)
 
     def test_ancestry_network_separates_tree_visibility_and_collection_entitlement(self):
@@ -1315,6 +1319,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("before entering any of that text, even if the narrator is deceased", story_gate)
         self.assertIn("the exact excerpt or transcript and its initial deposit on FamilySearch with the approved contributor-only setting", story_gate)
         self.assertIn("Keep the text local and the story pending", story_gate)
+        before_image = story[:story.index("Use **Add Image**")]
+        self.assertIn("Before selecting a story image that contains interview material", before_image)
+        self.assertIn("even if the narrator is deceased and the story has no typed interview text", before_image)
+        self.assertIn("its deposit on FamilySearch for a new file, and the exact story association and audience", before_image)
+        self.assertIn("Keep the image local or leave it unattached if any applicable terms are unknown or insufficient", before_image)
 
     def test_familysearch_clears_each_interview_before_selecting_a_memory_batch(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(
@@ -1367,11 +1376,11 @@ class InventoryTests(unittest.TestCase):
         self.assertLess(change.index(gate) + len(gate), change.index("confirm with **Continue**"))
         self.assertLess(change.index(gate) + len(gate), change.index("use **Choose Group** for the approved Family Groups"))
         verify = section(change, "##### Verify access after changing visibility")
-        linked_tags = verify.split("If a visibility change admits a new audience to a Memory with any profile-linked tag", 1)[1]
+        linked_tags = verify.split("After any visibility or Family Group change on a Memory with a profile-linked tag", 1)[1]
         linked_tags = linked_tags.split("\n\n", 1)[0]
         self.assertIn("(#use-a-current-viewer-access-result)", linked_tags)
-        self.assertIn("each newly admitted audience’s separately authorized check after saving", linked_tags)
-        self.assertIn("each added Family Group and any new Public audience", linked_tags)
+        self.assertIn("each newly admitted or retained audience’s separately authorized check after saving", linked_tags)
+        self.assertIn("each added or retained Family Group and each applicable Public audience", linked_tags)
         self.assertIn("Record access to the exact Memory, visibility of the displayed name and visibility of the profile link separately", linked_tags)
         self.assertIn("Keep the identification and dependent sharing pending until each required result is verified", linked_tags)
         self.assertIn("(#verify-viewer-access-to-the-linked-tree-profile)", linked_tags)
