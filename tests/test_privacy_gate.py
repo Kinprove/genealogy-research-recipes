@@ -670,6 +670,8 @@ class InventoryTests(unittest.TestCase):
         before_save = attachment[:attachment.index("use the record’s **Save** control for that profile")]
         baseline = before_save.index("record the relevant existing relationships alongside the prior sources and facts")
         self.assertIn("For every profile the multi-person save could affect", before_save[:baseline])
+        self.assertIn("Before every initial or replacement save to a single profile, record that profile’s relevant saved sources, facts and relationships", before_save[:baseline])
+        self.assertIn("If you cannot verify the prior sources or facts needed for readback, keep the citation local", before_save[baseline:])
         self.assertIn("both exact profile references, its relationship type and direction where applicable, or the verified absence of that link", before_save[baseline:])
         self.assertIn("If you cannot establish the relevant relationship baseline for the proposed save, keep the citation local", before_save[baseline:])
         self.assertIn("Compare each affected profile’s relevant saved relationships with the recorded baseline and the approved changes", saved)
@@ -1373,6 +1375,7 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Record access to the exact Memory, visibility of the displayed name and visibility of the profile link separately", linked_tags)
         self.assertIn("Keep the identification and dependent sharing pending until each required result is verified", linked_tags)
         self.assertIn("(#verify-viewer-access-to-the-linked-tree-profile)", linked_tags)
+        self.assertIn("(#contain-unexpected-tag-visibility)", linked_tags)
 
     def test_familysearch_interview_tag_requires_permission_to_identify_the_narrator(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
@@ -1456,6 +1459,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Leave each untested case unverified", profile)
         self.assertIn("Record whether the Memory opens, whether the tag’s wording is visible and whether the profile association is visible as separate results", linked)
         self.assertIn("Keep the identification and dependent sharing pending until each required result is current and verified", linked)
+        self.assertIn("(#contain-unexpected-tag-visibility)", linked)
+        exposure = section(text, "##### Contain unexpected tag visibility")
+        self.assertIn("pause dependent sharing and alert the user", exposure)
+        self.assertIn("even when the viewer may open the Memory and the saved wording, profile and placement match approval", exposure)
+        self.assertIn("Obtain separate authorization to restrict access or correct the exact saved association", exposure)
+        self.assertIn("(#check-a-removed-tag-from-previously-exposed-accounts) under the final saved settings", exposure)
+        self.assertIn("until the same verified account can no longer see the unapproved name or link", exposure)
         removal = section(text, "##### Remove a tag or profile link")
         self.assertIn("Compare the complete tag set with the approved result", removal)
 
@@ -1835,6 +1845,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even if the narrator is deceased", single_gate)
         self.assertIn("the exact excerpt or transcript, its initial deposit and contributor-only audience on FamilySearch", single_gate)
         self.assertIn("Keep the file local if any of that scope is unknown or outside the release", single_gate)
+        additional = text[text.index("Before each additional subject’s tag", add_document):
+                          text.index("Tag the same Memory for each additional identified subject", add_document)]
+        self.assertIn("For a document or photo that contains or gives access to interview material", additional)
+        self.assertIn("even if the narrator is deceased", additional)
+        self.assertIn("that exact additional profile association, route and audience", additional)
+        self.assertIn("Hold the tag if its reach or any required release term is unverified or outside approval", additional)
         self.assertIn("obtain authorization for the applicable restriction or attachment correction", readback)
 
     def test_familysearch_requires_current_memory_access_before_album_additions(self):
