@@ -20170,5 +20170,11 @@
   "kind": "request",
   "action": "If the original is unavailable in public copies, verify its holder and the published request route. Request the identified letter, plan or pre-emption record through that route using only the approved public locator and necessary reply details.",
   "checkpoint": "An archival request for the Shorts Creek evidence sends public record references and the requester’s necessary reply details to the verified holder."
+ },
+ {
+  "recipe": "us-national-archives-finding-aids-and-microfilm.md",
+  "kind": "contact",
+  "action": "ask NARA research-room staff for approval to image the specific records",
+  "checkpoint": "An imaging-approval request identifies the specific pulled records and any required locator to NARA research-room staff."
  }
 ]

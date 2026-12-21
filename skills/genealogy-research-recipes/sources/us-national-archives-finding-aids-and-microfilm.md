@@ -108,7 +108,7 @@
 
 - **S54:** National Archives, [Search in AAD, 2015 Virtual Genealogy Fair handout 6 of 7](https://www.archives.gov/files/calendar/genealogy-fair/2015/handouts/session-7-legloahec-handout-6of7.pdf#page=7). John LeGloahec’s session 7 handout, Display Full Records field table, PDF p. 7, read in the public capture on 2026-12-20. The worked example shows the separate Assembly Center and Last Permanent Address fields. The address in the example is at city level. Current interface behavior and any target case remain to be checked separately.
 
-- **S55:** National Archives, [Research Room Rules](https://www.archives.gov/research/research-room-rules). Research Rooms – Copying/Reproduction/Equipment, approval paragraph and DC-area authorization-slip sentence, read in the public capture on 2026-12-20. The rules distinguish prior imaging approval from the DC-area visible authorization slip. Item-level permission, equipment terms and copy completeness remain to be checked.
+- **S55:** National Archives, [Research Room Rules](https://www.archives.gov/research/research-room-rules). Research Rooms – Copying/Reproduction/Equipment, approval paragraph and DC-area authorization-slip sentence, read in the public capture on 2026-12-20. The rules distinguish prior imaging approval from the DC-area visible authorization slip. Item-level permission, equipment terms and copy completeness remain to be checked. Research room copying approval and DC-area visible authorization slip, rule 61, rechecked on 2026-12-21.
 
 ## Credits
 

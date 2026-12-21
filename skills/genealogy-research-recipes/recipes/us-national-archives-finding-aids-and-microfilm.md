@@ -145,7 +145,9 @@ According to the presenter, search WorldCat for the full microfilm publication t
 
 For Archives 1 in Washington, DC, use the Microfilm Reading Room for the facility’s self-service film. For originals, arrange an advance consultation with Archives 1 Reference and confirm whether an advance pull is available. If arriving without an advance pull, ask the consultation desk how to complete the pull slip and when the records can be ready. [S27 @2026-11-22] [S28 @2026-11-22] [S29 @2026-11-22]
 
-After originals are pulled, obtain separate research-room approval for the specific records before imaging. NARA’s published rules describe the approval as a check for any required declassification tag and for safe copying. At DC-area facilities, keep the scanning or photographing authorization slip visible throughout the work [S55 @2026-12-20]. Confirm site and item conditions before starting. Keep the pages unimaged if approval is pending or denied, and clear the consultation privacy gate above before sending any follow-up details.
+**Privacy gate:** <!-- privacy-gate: contact --> An imaging-approval request identifies the specific pulled records and any required locator to NARA research-room staff. Apply the [privacy gate](../SKILL.md#privacy-gate) to the exact details before asking; keep unrelated family notes and unapproved identifying details local. Recheck the scope before sending additional details.
+
+After originals are pulled, clear the imaging-approval checkpoint and ask NARA research-room staff for approval to image the specific records. NARA’s published rules describe the approval as a check for any required declassification tag and for safe copying. At DC-area facilities, keep the scanning or photographing authorization slip visible throughout the work [S55 @2026-12-21]. Confirm site and item conditions before starting. Keep the pages unimaged if approval is pending or denied.
 
 If you need subscription access to a partner copy, open Ancestry or Fold3 through the National Archives’ **Online Databases** links on a facility workstation. According to Cooke, on-site access is free of charge [S8† @2026-11-22]. [S30 @2026-11-22]
 
