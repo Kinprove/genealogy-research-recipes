@@ -1041,6 +1041,9 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("listening to the exact recording or excerpt for the intended purpose by each exact listener or granted audience", rule)
         self.assertIn("verify this playback permission in the current release even if the narrator is deceased", rule)
         self.assertIn("keep the player closed if playback permission is missing or unclear", rule)
+        self.assertIn("whether it can show an existing transcript and whether that exact reader or audience may read the reachable text for the intended purpose", rule)
+        self.assertIn("verify this permission in the current release even when opening the route cannot generate a new transcript", rule)
+        self.assertIn("Hold the route if it could reveal text outside approval or its existing transcript access cannot be cleared", rule)
         self.assertIn("the transcript’s reachable audience for that route", rule)
         self.assertIn("separately from playback", rule)
         self.assertIn("For an interview, also verify that the current release covers that generation and possible audience", rule)
@@ -1297,10 +1300,18 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Before opening a deleted interview candidate for audio comparison", deleted)
         self.assertIn(playback_gate, deleted)
         self.assertIn("Keep the player closed and recovery pending", deleted)
+        reading_gate = "(#clear-reading-for-an-interview-check)"
+        self.assertIn(reading_gate, deleted)
+        self.assertIn("Before opening a deleted story, scan or PDF containing interview material", deleted)
+        self.assertIn("Keep the comparison pending if the reader, inspection purpose or applicable release cannot be cleared", deleted)
         replacement = recovery.split("Use the replacement steps only", 1)[1].split("Compare its complete image", 1)[0]
         self.assertIn(playback_gate, replacement)
         self.assertIn("that exact recording, listener and comparison purpose", replacement)
         self.assertIn("Keep the replacement pending if playback clearance is missing or unclear", replacement)
+        self.assertIn(reading_gate + " before opening either version to compare interview text", replacement)
+        reading = section(text, "#### Clear reading for an interview check")
+        self.assertIn("that the exact reader may inspect the exact excerpt, transcript or scanned text for that purpose", reading)
+        self.assertIn("Keep reading and the dependent content check pending", reading)
         playback = section(text, "#### Clear playback for an interview check")
         self.assertIn("the exact listener to hear the exact recording or excerpt for the intended inspection purpose on that route", playback)
         self.assertIn("Hold playback and leave the item unverified", playback)
@@ -1329,6 +1340,10 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("(#verify-viewer-access-to-the-linked-tree-profile) to the separately cleared viewers", tags)
         self.assertIn("whether the Memory opens, whether the name is visible and whether the profile link is visible as separate results", tags)
         self.assertIn("Keep reliance on the identification and dependent sharing pending", tags)
+        album = recovery.split("If restoration returns a Memory to an album", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("(#verify-album-access-from-affected-memories) from the restored item and from each affected existing item", album)
+        self.assertIn("even when no addition or album-link delivery is planned", album)
+        self.assertIn("Hold dependent sharing until the applicable results are verified and any unapproved access is resolved", album)
         story = section(text, "### Write a story with photos")
         story_gate = story.split("<!-- privacy-gate: upload, link, publish -->", 1)[1].split("\n\n", 1)[0]
         self.assertIn("For a new or recreated story containing interview text", story_gate)
@@ -1999,6 +2014,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("Include recovered or restored stories", photo_check)
         self.assertIn("a separately cleared viewer who can open the exact story and lacks access to that photo", photo_check)
         self.assertIn("Keep the photo restriction and dependent sharing unverified if the check cannot be made safely", photo_check)
+        photo_action = "ask that story reader whether the exact photograph is visible through the story"
+        photo_checkpoint = ("A saved Memory access check can disclose the exact item link, its contents and family associations. "
+                            "Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared.")
+        check_entry(story_access, "contact", photo_action, photo_checkpoint)
+        self.assertIn("seek separate authorization to restrict the exact story itself or to remove that exact photo from the story", photo_check)
+        self.assertIn("confirm the saved restriction or photo removal", photo_check)
+        self.assertIn("Recheck the same story route from that verified account under the final saved settings", photo_check)
         routine = section(text, "##### Use a current viewer access result")
         routine_gate = routine.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
         self.assertIn(release_anchor + " before contact, including for a Memory already in Gallery with no visibility change", routine_gate)

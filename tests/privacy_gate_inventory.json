@@ -19964,6 +19964,12 @@
  {
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "contact",
+  "action": "ask that story reader whether the exact photograph is visible through the story",
+  "checkpoint": "A saved Memory access check can disclose the exact item link, its contents and family associations. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
   "action": "ask a cleared viewer to check the exact photograph",
   "checkpoint": "A saved Memory access check can disclose the exact item link, its contents and family associations. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared."
  },
