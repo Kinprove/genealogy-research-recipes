@@ -16,6 +16,12 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 # Add an authorized audio recording to an Ancestry profile in a browser
 
+## Contents
+
+- Confirm the destination
+- Save and verify the audio item
+- Sources
+
 ## Confirm the destination
 
 Confirm the signed-in account has permission to edit the intended tree and profile. In the tree, inspect **More** → **Tree Settings** → **Privacy Settings**. Check whether the tree is public or private, whether a private tree is searchable, and which invitees can view the relevant details. Check any visibility controls offered for the recording. Keep the file local if you cannot establish the intended audience [S2 @2026-12-20].

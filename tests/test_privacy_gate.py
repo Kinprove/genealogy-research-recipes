@@ -981,6 +981,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("for a new recording after establishing it is not already saved in the intended tree", route)
         self.assertIn("[whole-tree Gallery and linked-profile check](#find-media-missing-from-a-persons-gallery)", route)
         self.assertIn("Keep a duplicate upload pending while the existing recording or its association is unresolved", route)
+        gallery = section(text, "## Find media missing from a person’s Gallery")
+        before_open = gallery[:gallery.index("Open that copy and inspect **Linked to**")]
+        self.assertIn("Before opening any candidate audio recording from the whole-tree Gallery", before_open)
+        self.assertIn("ancestry-browser-audio-upload.md#clear-possible-transcription-for-a-recording-route", before_open)
+        self.assertIn("even if no upload is planned", before_open)
+        self.assertIn("Keep the player closed and leave the recording and its links unverified", before_open)
         upload = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
         destination = section(upload, "## Confirm the destination")
         before_selection = destination[:destination.index("Use **Choose files**")]
