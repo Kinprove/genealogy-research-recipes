@@ -715,6 +715,10 @@ class InventoryTests(unittest.TestCase):
                          "each applicable independent access result"):
             self.assertIn(required, saved)
         self.assertIn("source audience or applicable independent access exceeds approval or remains unverified", saved)
+        self.assertIn("For every saved citation, including one already attached when you started", saved)
+        self.assertIn("ancestry-tree-invitation-and-access-audit.md#check-invitations-that-could-restore-withdrawn-access", saved)
+        self.assertIn("Require independent evidence tied to each identified invitation", saved)
+        self.assertIn("Keep the selector closed and dependent sharing on hold while any relevant invitation", saved)
         self.assertIn("alert the user immediately and use the [shared correction checks]", saved)
         self.assertIn("even if the row and facts are correct, no Network source exists or you plan no Network operation", saved)
         self.assertIn("Keep the selector closed", saved)
@@ -912,6 +916,12 @@ class InventoryTests(unittest.TestCase):
         self.assertLess(save.index(recheck), save.index("select **Done**"))
         gate = "(#verify-actual-recording-access)"
         self.assertIn(gate + " before any dependent sharing", verify)
+        metadata = verify.split("Before marking an existing recording verified", 1)[1]
+        metadata = metadata.split("Before marking an existing interview verified", 1)[0]
+        self.assertIn("embedded tags, comments, artwork and other metadata", metadata)
+        self.assertIn("evidence tied to the exact saved copy", metadata)
+        self.assertIn("Matching playback, duration, name and Gallery details leave embedded metadata unverified", metadata)
+        self.assertIn("keep verification and dependent sharing pending", metadata)
         storage = verify.split("Before marking an existing interview verified", 1)[1]
         storage = storage.split(gate, 1)[0]
         self.assertIn("continued storage on Ancestry covers the exact saved recording or excerpt and any transcript", storage)
@@ -1743,6 +1753,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("each exact excerpt or transcript in the chosen PDF and its initial deposit on FamilySearch", before_upload)
         self.assertIn("even if the narrator is deceased", before_upload)
         self.assertIn("Keep the report local if the terms cannot be verified or do not cover the deposit", before_upload)
+        readback = text[text.index("Reopen the exact saved attachment on each approved profile", text.index(action)):]
+        readback = readback.split("**Privacy gate:**", 1)[0]
+        self.assertIn("compare the saved association, visible citation and reason fields with the precise values cleared for their audience", readback)
+        self.assertIn("only approved identifying details are visible", readback)
+        self.assertIn("Hold dependent sharing if the association or any saved field differs from approval or cannot be verified", readback)
+        self.assertIn("Obtain separate authorization to correct each affected attachment or field", readback)
 
     def test_familysearch_requires_current_memory_access_before_album_additions(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")

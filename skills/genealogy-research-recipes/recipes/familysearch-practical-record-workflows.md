@@ -1305,7 +1305,7 @@ the attachment and the person’s role.
 
 3. If the PDF stays private, put a self-contained, shareable evidence summary and underlying citations in visible source/reason fields so collaborators can assess the correction without opening the PDF.
 
-4. Reopen each profile's source and confirm the right person and documentary role. Check access from the intended audience's perspective, with authorized access, and record whether that audience can read the PDF or the evidence summary.
+4. Reopen the exact saved attachment on each approved profile. Confirm the right person and documentary role, and compare the saved association, visible citation and reason fields with the precise values cleared for their audience. Verify that only approved identifying details are visible, even when the PDF stays contributor-only. Hold dependent sharing if the association or any saved field differs from approval or cannot be verified. Obtain separate authorization to correct each affected attachment or field. With authorized access, check and record whether the intended audience can read the PDF or the evidence summary.
 
 **Privacy gate:** <!-- privacy-gate: link --> An incidental attachment sends the record reference, any source notes and the deceased subject’s profile association to FamilySearch and the shared Tree’s audience. The record may identify living people. Answer the privacy gate in `SKILL.md` before attaching it.
 
