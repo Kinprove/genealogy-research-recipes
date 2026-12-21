@@ -1662,6 +1662,11 @@ class InventoryTests(unittest.TestCase):
             "Keep the copy local if you cannot verify the saved pixels, previews, metadata or attachment name",
         ):
             self.assertIn(required, photo[prep:first])
+        public_check = photo[photo.index("Before entering any first-pass or follow-up prompt"):first]
+        self.assertIn("[public-post rule](#verification--privacy-discipline)", public_check)
+        self.assertIn("including temporary chat", public_check)
+        self.assertIn("each photo and filename, any verified observations and any retained context individually and in combination", public_check)
+        self.assertIn("Keep the inputs local if any part or their combination fails that rule", public_check)
         self.assertIn("Apply the saved-file checks above to the exact first photo", photo[first:follow_up])
         self.assertLess(photo.index("clearing both inputs and verifying the required conversation mode"),
                         photo.index("attach the exact cleared copy"))
@@ -1814,6 +1819,14 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("both newly added Memories and retained Memories whose viewers could find a changed album", linked_route)
         self.assertIn("starting from each affected Memory separately from an album-link result", linked_route)
         self.assertIn("Hold sharing if any required route remains unverified", linked_route)
+        partial = album.split("If you have verified the entire saved album and the only remaining difference is a missing approved addition", 1)[1]
+        partial = partial.split("#### Verify album access from affected Memories", 1)[0]
+        self.assertIn("keep routine viewer contact and ordinary sharing on hold", partial)
+        self.assertIn("separately clear and complete the applicable [access checks from affected Memories]", partial)
+        self.assertIn("(#verify-previously-distributed-album-links)", partial)
+        self.assertIn("Use current results for the actual saved membership", partial)
+        self.assertLess(partial.index("hold the retry if a required result remains unverified"),
+                        partial.index("Obtain approval for a separate attempt"))
         previous = section(album, "#### Verify previously distributed album links")
         previous_action = "ask the verified earlier recipient to check the previously distributed album URL"
         previous_gate = "Checking a previously distributed album link may expose changed membership and family associations to the recipient."
