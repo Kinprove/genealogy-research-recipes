@@ -934,6 +934,10 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even if the narrator is deceased and no release change is known", storage)
         self.assertIn("continued storage permission separately from the approved viewer scope", storage)
         self.assertIn("hold sharing and follow the [correction checks](#correct-the-saved-recording)", storage)
+        self.assertIn("compare the current release with everyone who can already hear the recording or read its transcript", storage)
+        self.assertIn("Verify ordinary playback and transcript access for those audiences separately from storage", storage)
+        self.assertIn("even when no release change is known", storage)
+        self.assertIn("alert the user and follow the [authorized restriction and readback](#correct-the-saved-recording)", storage)
         self.assertIn("for both a newly uploaded recording and an existing recording found in the tree", verify)
         destination = section(text, "## Confirm the destination")
         self.assertIn("(#verify-the-saved-recording) on that item, including the independent access check before dependent sharing", destination)
@@ -1320,6 +1324,11 @@ class InventoryTests(unittest.TestCase):
                       restore_gate)
         self.assertIn("its use on FamilySearch through the returning route, and everyone who may regain access", restore_gate)
         self.assertIn("For a native FamilySearch story, follow the [Write a Story workflow and its privacy gate]", recovery)
+        tags = recovery.split("For each tag that returns on a restored Memory", 1)[1].split("\n\n", 1)[0]
+        self.assertIn("(#use-a-current-viewer-access-result) for each affected audience after the restoration", tags)
+        self.assertIn("(#verify-viewer-access-to-the-linked-tree-profile) to the separately cleared viewers", tags)
+        self.assertIn("whether the Memory opens, whether the name is visible and whether the profile link is visible as separate results", tags)
+        self.assertIn("Keep reliance on the identification and dependent sharing pending", tags)
         story = section(text, "### Write a story with photos")
         story_gate = story.split("<!-- privacy-gate: upload, link, publish -->", 1)[1].split("\n\n", 1)[0]
         self.assertIn("For a new or recreated story containing interview text", story_gate)
@@ -1984,6 +1993,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("exact recording or excerpt on FamilySearch for that viewer and this use", release)
         self.assertIn("even for an expected denial and even if the narrator is deceased", release)
         self.assertIn("withhold the locator and leave access unverified", release)
+        story_access = section(text, "##### Use a current viewer access result")
+        photo_check = story_access.split("For a public or group-shared story with a photo that has a narrower approved audience", 1)[1]
+        self.assertIn("from the story itself that the photo stays hidden", photo_check)
+        self.assertIn("Include recovered or restored stories", photo_check)
+        self.assertIn("a separately cleared viewer who can open the exact story and lacks access to that photo", photo_check)
+        self.assertIn("Keep the photo restriction and dependent sharing unverified if the check cannot be made safely", photo_check)
         routine = section(text, "##### Use a current viewer access result")
         routine_gate = routine.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]
         self.assertIn(release_anchor + " before contact, including for a Memory already in Gallery with no visibility change", routine_gate)

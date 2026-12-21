@@ -70,6 +70,8 @@ Before marking an existing recording verified, check its embedded tags, comments
 
 Before marking an existing interview verified, confirm from the current [interview release](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing) that continued storage on Ancestry covers the exact saved recording or excerpt and any transcript, even if the narrator is deceased and no release change is known. Verify continued storage permission separately from the approved viewer scope. If storage permission is missing, insufficient or unverified, hold sharing and follow the [correction checks](#correct-the-saved-recording).
 
+Before marking any saved interview verified, compare the current release with everyone who can already hear the recording or read its transcript. Include current invitees, any Public audience and audiences reached through linked locations and applicable browser or app routes. Verify ordinary playback and transcript access for those audiences separately from storage and the listener’s permission to perform a check. Apply this review even when no release change is known. If that reach exceeds the current release or cannot be cleared, pause dependent sharing, alert the user and follow the [authorized restriction and readback](#correct-the-saved-recording). Keep verification pending until the affected access is resolved.
+
 If the saved readback needs no correction, complete the [actual recording access check](#verify-actual-recording-access) before any dependent sharing for both a newly uploaded recording and an existing recording found in the tree.
 
 ### Correct the saved recording
