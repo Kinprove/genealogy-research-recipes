@@ -1357,6 +1357,14 @@ class InventoryTests(unittest.TestCase):
             self.assertIn(required, gate)
         self.assertLess(change.index(gate) + len(gate), change.index("confirm with **Continue**"))
         self.assertLess(change.index(gate) + len(gate), change.index("use **Choose Group** for the approved Family Groups"))
+        verify = section(change, "##### Verify access after changing visibility")
+        linked_tags = verify.split("If a visibility change admits a new audience to a Memory with any profile-linked tag", 1)[1]
+        linked_tags = linked_tags.split("\n\n", 1)[0]
+        self.assertIn("(#use-a-current-viewer-access-result)", linked_tags)
+        self.assertIn("each newly admitted audience’s separately authorized check after saving", linked_tags)
+        self.assertIn("each added Family Group and any new Public audience", linked_tags)
+        self.assertIn("Record access to the exact Memory, visibility of the displayed name and visibility of the profile link separately", linked_tags)
+        self.assertIn("Keep the identification and dependent sharing pending until each required result is verified", linked_tags)
 
     def test_familysearch_interview_tag_requires_permission_to_identify_the_narrator(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
@@ -1784,6 +1792,9 @@ class InventoryTests(unittest.TestCase):
         before_attach = text[text.index(checkpoint):text.index(action)]
         self.assertIn("exact verified PDF, destination profile, association, visible source and reason fields and the audience", before_attach)
         self.assertIn("even when the PDF stays contributor-only", before_attach)
+        self.assertIn("each current release covers reaching the exact excerpt or transcript through the proposed profile association for that audience", before_attach)
+        self.assertIn("even when the citation is anonymous or links a profile other than the narrator’s", before_attach)
+        self.assertIn("Hold the attachment if the release terms for that profile route cannot be verified or do not cover it", before_attach)
         self.assertIn("any interview text in the visible citation or reason fields for their own purpose and audience", before_attach)
         self.assertIn("identifying the narrator from the proposed profile association or visible metadata", before_attach)
         self.assertIn("even if the fields contain no quoted text or the narrator is deceased", before_attach)
