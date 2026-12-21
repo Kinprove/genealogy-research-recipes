@@ -34,7 +34,7 @@ Open the saved album and choose **Add to album**. Select the approved items alre
 
 ## Find media missing from a person’s Gallery
 
-Before opening any candidate audio recording from the whole-tree Gallery, apply the [transcription scope check](ancestry-browser-audio-upload.md#clear-possible-transcription-for-a-recording-route) to opening that item, even if no upload is planned. Keep the player closed and leave the recording and its links unverified if the candidate or its transcription clearance cannot be established.
+Before opening any candidate audio recording from the whole-tree Gallery, apply the [transcription scope check](ancestry-browser-audio-upload.md#clear-possible-transcription-for-a-recording-route) to opening that item, even if no upload is planned. Keep the player closed and leave the recording and its links unverified if the candidate or its transcription clearance cannot be established. Use a read-only route verified unable to generate or change a transcript for the lookup. If separately authorized transcription is needed, use the [saved recording workflow](ancestry-browser-audio-upload.md#verify-the-saved-recording) for processing and readback.
 
 If a known item is missing from a person’s **Gallery**, open **Memories** → **Gallery** for the whole tree and look for the item there. Open that copy and inspect **Linked to** for the intended profile. Record the tree and person Gallery results separately. The person’s Gallery lists media linked to that profile. [S2 @2026-12-20] [S3 @2026-12-20]
 

@@ -1055,7 +1055,16 @@ class InventoryTests(unittest.TestCase):
         before_request = actual[:actual.index("ask the verified viewer to check the exact recording")]
         self.assertIn("Before asking an independent viewer to check any recording", before_request)
         self.assertIn(route_check + " to their exact route", before_request)
-        self.assertIn("Hold the request and dependent sharing if that scope cannot be established", before_request)
+        self.assertIn("Use a route verified unable to generate or change a transcript for the independent read-only check", before_request)
+        self.assertIn("If generation is possible or unverified, hold the request and dependent sharing", before_request)
+        self.assertIn("(#verify-the-saved-recording), then recheck the saved transcript and its audience", before_request)
+        self.assertIn("Resume independent verification only through a verified read-only route after that readback", before_request)
+        checkpoint = "Opening or playing saved audio through some routes may result in Ancestry processing the recording for transcription."
+        action = "Reopen the item from the intended profile’s Gallery"
+        self.assertIn({"recipe": "ancestry-browser-audio-upload.md", "kind": "third-party-tool",
+                       "action": action, "checkpoint": checkpoint}, INVENTORY)
+        check_entry(saved, "third-party-tool", action, checkpoint)
+        self.assertIn('"third-party-tool"', text.split("\n---\n", 1)[0])
         self.assertIn("generation and availability fall within the approval for transcription, even when all of the text is accurate", saved)
         self.assertIn("a transcript appears outside its approved scope, use the [correction checks]", saved)
         self.assertIn("reassess permission to store the recording or transcript on Ancestry separately from permission for viewer access", saved)
@@ -2092,6 +2101,11 @@ class InventoryTests(unittest.TestCase):
         check_entry(story_access, "contact", photo_action, photo_checkpoint)
         self.assertIn("seek separate authorization to restrict the exact story itself or to remove that exact photo from the story", photo_check)
         self.assertIn("confirm the saved restriction or photo removal", photo_check)
+        removal = "use the verified control to remove only that photo from the story"
+        removal_gate = "Removing a photo from a story changes the saved attachment and what its readers can reach."
+        self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "link",
+                       "action": removal, "checkpoint": removal_gate}, INVENTORY)
+        check_entry(story_access, "link", removal, removal_gate)
         self.assertIn("Recheck the same story route from that verified account under the final saved settings", photo_check)
         routine = section(text, "##### Use a current viewer access result")
         routine_gate = routine.split("<!-- privacy-gate: contact -->", 1)[1].split("\n\n", 1)[0]

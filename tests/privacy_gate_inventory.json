@@ -19879,6 +19879,12 @@
  },
  {
   "recipe": "ancestry-browser-audio-upload.md",
+  "kind": "third-party-tool",
+  "action": "Reopen the item from the intended profile’s Gallery",
+  "checkpoint": "Opening or playing saved audio through some routes may result in Ancestry processing the recording for transcription."
+ },
+ {
+  "recipe": "ancestry-browser-audio-upload.md",
   "kind": "publish",
   "action": "Enter the approved **Title** and **Description** where offered.",
   "checkpoint": "Saving can make the recording and its title and description visible to the tree audience."
@@ -19966,6 +19972,12 @@
   "kind": "publish",
   "action": "Choose **Private** with no Family Groups for the replacement file",
   "checkpoint": "The replacement file’s visibility and Family Groups determine who can see it and its identifying details."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "link",
+  "action": "use the verified control to remove only that photo from the story",
+  "checkpoint": "Removing a photo from a story changes the saved attachment and what its readers can reach."
  },
  {
   "recipe": "familysearch-practical-record-workflows.md",
