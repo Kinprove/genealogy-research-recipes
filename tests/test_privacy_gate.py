@@ -1878,6 +1878,12 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("(#use-a-current-viewer-access-result)", readback)
         self.assertIn("Record separately whether the verified collaborator account can read the visible summary and whether it can open the report PDF", readback)
         self.assertIn("can read the cleared summary and receives a denial for the exact PDF", readback)
+        before_check = readback[:readback.index("For the exact attachment, use the [current viewer check and contact gate]")]
+        self.assertIn("For a report approved for wider access, first verify the complete saved PDF and its details", before_check)
+        self.assertIn("Apply and verify that separately approved audience through the [saved visibility change and access checks]", before_check)
+        self.assertIn("(#change-saved-memory-visibility) before testing collaborator access", before_check)
+        self.assertIn("Keep the report contributor-only when that is the approved final audience", before_check)
+        self.assertIn("require the expected access to the exact report through the approved attachment route under its verified final settings", readback)
         self.assertIn("Hold dependent sharing if either result differs from the intended access or remains unverified", readback)
         add_document = text.index("Upload an identified photo or document")
         single_gate = text[text.rindex("<!-- privacy-gate: upload, publish -->", 0, add_document):add_document]
@@ -2009,8 +2015,10 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even for an expected denial and even if the narrator is deceased", release)
         self.assertIn("withhold the locator and leave access unverified", release)
         story_access = section(text, "##### Use a current viewer access result")
-        photo_check = story_access.split("For a public or group-shared story with a photo that has a narrower approved audience", 1)[1]
-        self.assertIn("from the story itself that the photo stays hidden", photo_check)
+        photo_check = story_access.split("For a public or group-shared story", 1)[1]
+        self.assertIn("from the story itself that each attached photo stays hidden from every applicable story audience without approved photo access", photo_check)
+        self.assertIn("whenever the audiences overlap only partly", photo_check)
+        self.assertIn("Verify the viewer’s effective access through relevant group memberships and other grants independently for the story and photo", photo_check)
         self.assertIn("Include recovered or restored stories", photo_check)
         self.assertIn("a separately cleared viewer who can open the exact story and lacks access to that photo", photo_check)
         self.assertIn("Keep the photo restriction and dependent sharing unverified if the check cannot be made safely", photo_check)
