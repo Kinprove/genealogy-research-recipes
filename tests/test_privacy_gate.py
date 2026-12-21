@@ -945,6 +945,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even when you expect denial", actual)
         self.assertIn("each required retained viewer can open the item and play the cleared recording", actual)
         self.assertIn("each affected excluded account or route", actual)
+        outstanding = actual.split("For any retained recording, including one you found already saved", 1)[1]
+        outstanding = outstanding.split("**Privacy gate:**", 1)[0]
+        self.assertIn("ancestry-tree-invitation-and-access-audit.md#check-invitations-that-could-restore-withdrawn-access", outstanding)
+        self.assertIn("including a first grant to someone who has never had access", outstanding)
+        self.assertIn("Require independent evidence tied to each exact attempt", outstanding)
+        self.assertIn("Keep verification and dependent sharing pending until each relevant invitation is resolved", outstanding)
+        self.assertIn("each applicable outstanding invitation is verified unable to grant access outside approval", actual)
         self.assertIn("For a permanent removal, verify denial along each affected former route", actual)
         self.assertIn("Keep dependent sharing on hold if any required check fails or cannot be verified", actual)
 
@@ -1854,6 +1861,13 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even if the narrator is deceased", single_gate)
         self.assertIn("the exact excerpt or transcript, its initial deposit and contributor-only audience on FamilySearch", single_gate)
         self.assertIn("Keep the file local if any of that scope is unknown or outside the release", single_gate)
+        original = text[text.index("Before treating the initial upload as complete", add_document):
+                        text.index("Before each additional subject’s tag", add_document)]
+        self.assertIn("verify the original profile association in both directions", original)
+        self.assertIn("match the person ID with the intended profile", original)
+        self.assertIn("its Memories tab shows the same exact saved item", original)
+        self.assertIn("even if the Memory stays contributor-only and no additional tag is planned", original)
+        self.assertIn("Keep the upload and dependent work pending", original)
         additional = text[text.index("Before each additional subject’s tag", add_document):
                           text.index("Tag the same Memory for each additional identified subject", add_document)]
         self.assertIn("For a document or photo that contains or gives access to interview material", additional)
