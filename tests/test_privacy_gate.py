@@ -1356,6 +1356,10 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("even if the narrator is deceased and the story has no typed interview text", before_image)
         self.assertIn("its deposit on FamilySearch for a new file, and the exact story association and audience", before_image)
         self.assertIn("Keep the image local or leave it unattached if any applicable terms are unknown or insufficient", before_image)
+        self.assertIn("check how pairing each proposed photo with the story could identify an interview narrator", before_image)
+        self.assertIn("Include Gallery photos and check their captions, profile tags and other reachable associations together with the story excerpt", before_image)
+        self.assertIn("verify that the release permits that identification for the intended audience and use", before_image)
+        self.assertIn("Leave the photo unattached if the permission or reachable information cannot be established", before_image)
 
     def test_familysearch_clears_each_interview_before_selecting_a_memory_batch(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(
@@ -1408,11 +1412,18 @@ class InventoryTests(unittest.TestCase):
         self.assertLess(change.index(gate) + len(gate), change.index("confirm with **Continue**"))
         self.assertLess(change.index(gate) + len(gate), change.index("use **Choose Group** for the approved Family Groups"))
         verify = section(change, "##### Verify access after changing visibility")
-        linked_tags = verify.split("After any visibility or Family Group change on a Memory with a profile-linked tag", 1)[1]
+        album_routes = verify.split("When a visibility or Family Group change alters what someone could reach through an associated album", 1)[1]
+        album_routes = album_routes.split("\n\n", 1)[0]
+        self.assertIn("(#verify-album-access-from-affected-memories)", album_routes)
+        self.assertIn("(#verify-previously-distributed-album-links)", album_routes)
+        self.assertIn("even if the album membership is unchanged and no new URL is being sent", album_routes)
+        linked_tags = verify.split("After any visibility or Family Group change on a Memory with a profile-linked tag or a name-only tag", 1)[1]
         linked_tags = linked_tags.split("\n\n", 1)[0]
         self.assertIn("(#use-a-current-viewer-access-result)", linked_tags)
         self.assertIn("each newly admitted or retained audience’s separately authorized check after saving", linked_tags)
         self.assertIn("each added or retained Family Group and each applicable Public audience", linked_tags)
+        self.assertIn("For a name-only tag, verify the exact displayed wording and absence of a linked profile", linked_tags)
+        self.assertIn("including a name left by Detach", linked_tags)
         self.assertIn("Record access to the exact Memory, visibility of the displayed name and visibility of the profile link separately", linked_tags)
         self.assertIn("Keep the identification and dependent sharing pending until each required result is verified", linked_tags)
         self.assertIn("(#verify-viewer-access-to-the-linked-tree-profile)", linked_tags)
@@ -1796,6 +1807,8 @@ class InventoryTests(unittest.TestCase):
                        "action": previous_action, "checkpoint": previous_gate}, INVENTORY)
         check_entry(previous, "contact", previous_action, previous_gate)
         self.assertIn("including restoration or removal", previous)
+        self.assertIn("a change to an item’s visibility or associations that changes what is reachable", previous)
+        self.assertIn("any later change to what is reachable", previous)
         self.assertIn("even when no new link is being sent or no previous exposure was observed", previous)
         self.assertIn("from after the latest membership change", previous)
         self.assertIn("Hold dependent sharing if any applicable route, audience or result remains unverified", previous)
