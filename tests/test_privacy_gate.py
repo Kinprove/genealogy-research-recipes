@@ -1008,6 +1008,8 @@ class InventoryTests(unittest.TestCase):
         destination = section(text, "## Confirm the destination")
         before_choice = destination.split("Use **Choose files** for a single recording", 1)[0]
         self.assertIn("automatic transcription in its app audio guide", before_choice)
+        before_local_playback = before_choice[:before_choice.index("Listen to the full recording locally")]
+        self.assertIn("the current release covers the exact local recording, listener and purpose of the initial inspection before playing it", before_local_playback)
         self.assertIn("leave transcription for that upload route unverified", before_choice)
         self.assertIn("Before selecting or otherwise submitting the file", before_choice)
         self.assertIn("If transcription is possible or unverified", before_choice)
@@ -1019,6 +1021,9 @@ class InventoryTests(unittest.TestCase):
         rule = section(text, "### Clear possible transcription for a recording route")
         self.assertIn("Before opening the player, playing a recording or granting access to it", rule)
         self.assertIn("If transcription is possible or unverified", rule)
+        self.assertIn("listening to the exact recording or excerpt for the intended purpose by each exact listener or granted audience", rule)
+        self.assertIn("verify this playback permission in the current release even if the narrator is deceased", rule)
+        self.assertIn("keep the player closed if playback permission is missing or unclear", rule)
         self.assertIn("the transcript’s reachable audience for that route", rule)
         self.assertIn("separately from playback", rule)
         self.assertIn("For an interview, also verify that the current release covers that generation and possible audience", rule)
@@ -1049,6 +1054,9 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("preserve the prior authorization, the observed or unverified transcription and reach", correction)
         self.assertIn("Keep that evidence through restriction or removal", correction)
         self.assertIn("including accurate text from an interview cleared only for playback", correction)
+        self.assertIn("Apply the same separately authorized restriction and actual access verification when embedded metadata is outside approval or cannot be verified", correction)
+        self.assertIn("through the recording, a download or a displayed detail", correction)
+        self.assertIn("the affected viewer can reach any file or displayed fields that may expose the uncleared metadata", actual)
 
     def test_ancestry_audio_public_access_excludes_owner_and_invited_routes(self):
         text = (RECIPES / "ancestry-browser-audio-upload.md").read_text(encoding="utf-8")
@@ -1759,6 +1767,11 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("only approved identifying details are visible", readback)
         self.assertIn("Hold dependent sharing if the association or any saved field differs from approval or cannot be verified", readback)
         self.assertIn("Obtain separate authorization to correct each affected attachment or field", readback)
+        self.assertIn("(#use-a-current-viewer-access-result)", readback)
+        self.assertIn("Record separately whether the verified collaborator account can read the visible summary and whether it can open the report PDF", readback)
+        self.assertIn("can read the cleared summary and receives a denial for the exact PDF", readback)
+        self.assertIn("Hold dependent sharing if either result differs from the intended access or remains unverified", readback)
+        self.assertIn("obtain authorization for the applicable restriction or attachment correction", readback)
 
     def test_familysearch_requires_current_memory_access_before_album_additions(self):
         text = (RECIPES / "familysearch-practical-record-workflows.md").read_text(encoding="utf-8")
