@@ -956,6 +956,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-historical-passport-application-recovery.md` — Find U.S. passport applications through March 1925 and separate recorded identity, companions and planned travel from the journey itself.
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
 - `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
+- `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
 - `recipes/historical-us-death-certificate-codes.md` — Choose the U.S. mortality classification revision by death year and code system before interpreting an annotation.
 - `recipes/latter-day-saint-genealogical-survey-returns.md` — Find the 1924–1929 survey series and identify the complete family return and informant evidence.
@@ -1204,7 +1205,6 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/foreign-official-gazette-issue-recovery.md` — Use the Law Library of Congress gazette guide to locate a foreign official issue and distinguish catalogue holdings from digitized coverage.
 - `recipes/published-diary-authenticity.md` — Check a printed diary’s preface, author roles and reception before using it as a historical person’s testimony.
 - `recipes/guild-one-name-study-recovery.md` — Find a surname study’s stated variants and scope, and follow its document references to underlying genealogical records.
-- `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
 
 ### Places and maps
 

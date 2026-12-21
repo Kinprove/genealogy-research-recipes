@@ -20,7 +20,7 @@ Use a deceased person’s name or a survey citation as a starting clue.
 
 ## Locate the return
 
-The research outline lists *Genealogical Surveys of LDS Members: Autobiographies and Ancestors*, 34 volumes from 1924–1929, FHL book 289.3 G286g and films 1059454–63. Use these as catalogue identifiers and match the actual volume and return. Verify the available access for that volume. [S1]
+The research outline lists *Genealogical Surveys of LDS Members: Autobiographies and Ancestors*, 34 volumes from 1924–1929, FHL book 289.3 G286g and films 1059454–63. Use these as catalogue identifiers and match the actual volume and return. For a name-only lead, follow the [Early Church Information File lookup](early-latter-day-saint-membership-recovery.md) to obtain the cited survey reference before locating the volume. Verify the available access for that volume. [S1]
 
 The outline describes genealogical surveys as two- or four-page forms requesting information about the respondent and relatives. Locate the start and end of the actual return and read all surviving pages. Record any stated information supplier and the date of the account separately from the family events. Leave the informant unidentified when the return does not name one. [S1]
 

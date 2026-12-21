@@ -28,9 +28,9 @@ The Rowley profile describes worldwide aims, work concentrated in the United Sta
 
 ## Search the study website
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The study search sends the entered name or variant to the external study website. Before entering identifying details of anyone who may be living, follow the [privacy gate](../SKILL.md#privacy-gate). Keep unapproved details local.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The study search sends the entered name or variant to the external study website. Before entering identifying details, clear the [privacy gate](../SKILL.md#privacy-gate) for the exact terms and destination. Keep unapproved details local and verify permission when a person may be living.
 
-In the Rowley profile’s described website procedure, **TO SEARCH** opens a document searcher. If that entry point still exists, use the authorized historical name and variants and open promising documents. Record the actual document and locator; if the search or website is unavailable, leave the result open. [S1 @2026-12-20]
+In the Rowley profile’s described website procedure, **TO SEARCH** opens a document searcher. If that entry point still exists, after clearing the checkpoint use the authorized historical name and variants and open promising documents. Record the actual document and locator; if the search or website is unavailable, leave the result open. [S1 @2026-12-20]
 
 ## Follow each reference
 
@@ -38,9 +38,9 @@ Check a census schedule or pension file cited by a study document when the under
 
 ## Search Guild indexes
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A surname query goes to the Guild’s search service. Apply the [privacy gate](../SKILL.md#privacy-gate) if the chosen query can identify anyone who may be living, before supplying it.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A surname query goes to the Guild’s search service. Apply the [privacy gate](../SKILL.md#privacy-gate) for the exact query and destination before supplying it. Verify any living-person permission. Clear the terms and destination again before a separate Marriage Locator query.
 
-For a historical surname and the record type you seek, use the Guild’s documented **Surname Search** after clearing the checkpoint where applicable. The guide identifies Global Marriages, Inscriptions and Modern Newspaper indexes as public and reserves other index access for members. Check an applicable hit against the underlying record. When an England and Wales GRO marriage reference has a volume and page but the public marriage index misses, try the Guild’s Marriage Locator and check any proposed church against the marriage record. Record each examined index’s actual coverage and leave unlocated items open. [S3 @2026-12-20]
+For a historical surname and the record type you seek, use the Guild’s documented **Surname Search** after clearing the checkpoint. The guide identifies Global Marriages, Inscriptions and Modern Newspaper indexes as public and reserves other index access for members. Check an applicable hit against the underlying record. When an England and Wales GRO marriage reference has a volume and page but the public marriage index misses, clear the separate locator query and try the Guild’s Marriage Locator, then check any proposed church against the marriage record. Record each examined index’s actual coverage and leave unlocated items open. [S3 @2026-12-20]
 
 ## Sources
 

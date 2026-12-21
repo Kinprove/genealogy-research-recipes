@@ -20180,26 +20180,26 @@
  {
   "recipe": "guild-one-name-study-recovery.md",
   "kind": "third-party-tool",
-  "action": "In the Rowley profile’s described website procedure, **TO SEARCH** opens a document searcher.",
+  "action": "after clearing the checkpoint use the authorized historical name and variants",
   "checkpoint": "The study search sends the entered name or variant to the external study website."
  },
  {
   "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
   "kind": "third-party-tool",
-  "action": "After clearing the checkpoint where applicable, search the named data-card collection in AAD",
+  "action": "After clearing the checkpoint, search the named data-card collection in AAD",
   "checkpoint": "A name or other entered identifier goes to NARA’s AAD or catalogue search."
  },
  {
   "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
   "kind": "third-party-tool",
-  "action": "After clearing the search checkpoint where applicable, use the name in the series search",
+  "action": "After clearing the search checkpoint, submit the approved name in the series search",
   "checkpoint": "The DOJ internee-card search sends the entered name to NARA’s catalogue."
  },
  {
   "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
   "kind": "request",
-  "action": "then after clearing the request gate, request the identified case file",
-  "checkpoint": "A case-file request may disclose the internee’s identity, detention locator and requester contact details."
+  "action": "After clearing the request gate, ask staff to locate the file if the individual locator is still unknown",
+  "checkpoint": "A case-file lookup or copy request may disclose the internee’s names and birth date, detention or case-file locator and requester contact details."
  },
  {
   "recipe": "south-carolina-huguenot-lineage-eligibility.md",
@@ -20210,19 +20210,31 @@
  {
   "recipe": "family-interviews-and-oral-tradition.md",
   "kind": "third-party-tool",
-  "action": "After clearing the checkpoint where applicable, submit the approved historical search terms",
+  "action": "After clearing the checkpoint, submit the approved historical search terms",
   "checkpoint": "The FamilySearch Oral Genealogies search sends the entered names, places or other identifiers to FamilySearch."
  },
  {
   "recipe": "guild-one-name-study-recovery.md",
   "kind": "third-party-tool",
-  "action": "use the Guild’s documented **Surname Search** after clearing the checkpoint where applicable",
+  "action": "use the Guild’s documented **Surname Search** after clearing the checkpoint",
   "checkpoint": "A surname query goes to the Guild’s search service."
  },
  {
   "recipe": "family-interviews-and-oral-tradition.md",
   "kind": "contact",
-  "action": "Follow the [privacy gate](../SKILL.md#privacy-gate) and Living people rule before contacting anyone.",
+  "action": "Ask for the historical property period",
   "checkpoint": "A house-history inquiry can send property details and requester information to the approved former owner or heritage association."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "request",
+  "action": "for a verified file, request the specific copy under the cleared requirements",
+  "checkpoint": "A case-file lookup or copy request may disclose the internee’s names and birth date, detention or case-file locator and requester contact details."
+ },
+ {
+  "recipe": "guild-one-name-study-recovery.md",
+  "kind": "third-party-tool",
+  "action": "clear the separate locator query and try the Guild’s Marriage Locator",
+  "checkpoint": "A surname query goes to the Guild’s search service."
  }
 ]

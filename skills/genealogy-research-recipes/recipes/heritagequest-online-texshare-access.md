@@ -11,7 +11,7 @@ handoff: ["published-book-catalogue-and-full-text-discovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by type", "group": "Books, periodicals and manuscripts", "order": 3894}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2722}
 ---
 
 # Check HeritageQuest Online access through a Texas library
