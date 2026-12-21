@@ -719,6 +719,10 @@
 - **S360:** Colonial Williamsburg Foundation, John D. Rockefeller Jr. Library, [The Virginia Gazette, No. 1236, 15 April 1775](https://cwfjdrlsc.omeka.net/items/show/1300). Read the editor’s transcription of printed p. 4, col. 1, George Davey’s advertisement on 2026-12-20. The opening and debt clause supply two distinct search phrases. The transcribed notice is a private advertiser’s account and warning.
 - **S361:** Carl Robert Keyes, The Adverts 250 Project, [New-Hampshire Gazette, 2 September 1768, Sarah Wiggin’s appeal](https://adverts250project.org/2018/09/02/september-2-3/). Read both columns of the reproduced To the Public advertisement and its issue caption on 2026-12-20. Wiggin queries the implication of elopement and states that she left with her husband’s consent. The surrounding discussion identifies the earlier advertisement and the intervening printers’ notice. No independent conclusion about the couple’s conduct follows.
 
+- **S362:** National Park Service, [The Underground Railroad](https://www.nps.gov/liho/learn/historyculture/underground-railroad.htm), Lincoln Home National Historic Site. “Uncovering Underground Railroad History” read 2026-12-20. The guide moves from identifying a freedom seeker in an escape advertisement or enslaver’s letter to checking newspaper accounts, diaries and first-person narratives. It describes the difficulty of documenting a journey, especially its intermediate stops. No individual case was verified.
+
+- **S363:** Nottinghamshire County Council, [Nottingham – Holy Trinity Church (demolished)](https://rollofhonour.nottinghamshire.gov.uk/Memorial/Details?id=498). Roll of Honour entry 498, opening description and reproduced *Nottingham Evening Post* report read 2026-12-20. The entry dates the unveiling to 12 September 1920 and cites *Trinity Church Memorials* from the 13 September 1920 issue. The newspaper image, its page and column, the original committee’s actions and the installation date were outside the check.
+
 ## Credits
 
 - Community advice and independent sources in S1–S78, except S43 and S62 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -785,3 +789,4 @@
 - LAGIS Hessen, Klaus Gerlach and the Berlin-Brandenburgische Akademie der Wissenschaften (S357–S359) — Collection guidance, year index and project descriptions paraphrased with attribution (adapted)
 - Colonial Williamsburg Foundation and Carl Robert Keyes (S360–S361) — Published historical notices and their source context paraphrased with attribution (adapted)
 - George Davey’s 1775 notice, transcribed by the Colonial Williamsburg Foundation (S360) — Two search phrases, “bed and board” and “debts of her contracting,” reproduced with attribution (quoted)
+- National Park Service and Nottinghamshire County Council (S362–S363) — Research guidance and memorial inventory paraphrased with source attribution (adapted)

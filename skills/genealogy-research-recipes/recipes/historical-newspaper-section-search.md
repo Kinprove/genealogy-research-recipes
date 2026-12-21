@@ -357,9 +357,13 @@ When a historical U.S. arrival search comes up empty, browse the local news in t
 
 For an enslaved person, browse sale and escape advertisements, newspaper court reports and abolitionist newspapers for names, descriptions and places. If the person’s name is missing, search by the named enslaver, estate or locality. [S21], [S22], [S23] When a report identifies a freedom suit, use the parties and court to look for the underlying petition. Keep details from the report and the petition attributed to their respective sources. [S21], [S23], [S24]
 
+When an escape advertisement or an enslaver’s letter identifies a freedom seeker, carry the identifying details into a separate search of newspaper accounts, diaries and first-person narratives of enslavement. Check that each account identifies the same person. If the records establish only the departure and destination, leave intervening stops open. Require case-specific evidence before naming a helper or claiming Underground Railroad participation. [S362]
+
 ## Find notices outside the newspaper
 
 For a historical Alabama marriage, death or legal notice, search Pauline Jones Gandrud’s *Marriage, Death, and Legal Notices from Early Alabama Newspapers, 1819–1893*, as in the search reported in the available *Research Like a Pro* video excerpt. [S336†], [S337], [S339], [S340] Use the newspaper title and issue date from an abstract to locate the original. If the compilation yields no entry, keep searching the papers that served the relevant locality. [S340]
+
+When a memorial inventory reproduces a dedication report, follow its citation to the issue and check the printed wording and date before interpreting relative dates. Nottinghamshire’s Roll of Honour entry 498 cites *Trinity Church Memorials* in the *Nottingham Evening Post*, 13 September 1920. The inventory dates the unveiling to 12 September and reproduces a report that Martin Linton Smith dedicated two windows, one commemorating his father, James Alan Smith. Cite the inventory until the issue is inspected. Record the reported date as the dedication date and leave installation undated until a record dates that work. [S363]
 
 If a historical Finnish auction or magistrate’s notice is missing from the paper, check whether the local title was publishing at the time. Search retrospective articles by town, notice type and terms such as *rumpali* (drummer) or *kuulutus* (proclamation) for accounts of street-corner announcements. Look for wording preserved in the later account. Date the notice separately from the account and record who drummed and who read the notice when the account distinguishes them. A 1919 recollection describes Kuopio auctions announced by a drummer and recalls that city notices did not appear in *Tapio*. [S65]
 

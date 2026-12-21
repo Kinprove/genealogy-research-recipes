@@ -189,6 +189,8 @@ Keep "not searched" and "unavailable" visibly separate from "no hit."
 
 Check that a hit is the right couple before accepting it, then follow it to the bond, licence, return or register itself. Do not stop at an index miss. Ancestry tends to hold indexes, while FamilySearch holds more original images, many of them unindexed [S12], [S13]. Browse the FamilySearch images for the county and years before recording "no hit."
 
+**Union County, Ohio, marriage-record fields after 1 January 1899.** The Probate Court records inventory describes marriage-record volumes for 1820–1987 arranged by licence issuance. It lists a father’s name and mother’s maiden name for each applicant in records after 1 January 1899. Confirm which entry you have and copy each parent field under the applicant it describes. Leave blanks and unreadable values open, inspect earlier records or separate applications for their own fields, and corroborate any parentage inference independently [S131].
+
 When a marriage transcription leaves the date blank, check the original for a date, a ditto mark or a shared date heading that applies to the entry [S96]. If the date remains blank, use the closest dated entry on each side as a provisional search window only if the original confirms that the transcription preserves a run ordered by those dates [S96], [S98]. Check what the dates refer to. A range of bond or filing dates leaves the ceremony date unresolved [S56].
 
 When entries in two jurisdictions give the same couple and date, compare both, using the fuller entry to recover details missing from a damaged one, as illustrated by the comparison from the available excerpt [S57]. Identify each record’s type and read the officiant’s return for the ceremony location [S58]. If the location is still unclear, use the officiant and date to check the church register and keep the venue unresolved.
@@ -201,7 +203,23 @@ Ask each county's clerk or archive for its loose marriage records as well as the
 
 For a 1930 Emmons County, North Dakota, marriage lead, request an image of the licence and return from the Clerk of Court’s *Marriage Record*, series 41399 (1888–1994) [S117 @2026-08-08]. Use the State Historical Society of North Dakota’s State Archives record request form [S118 @2026-08-08] and include the volume and page if known, following the locator from the available excerpt [S116 @2026-08-08]. The Emmons County Recorder handles certified copies [S119 @2026-08-08].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The North Dakota marriage-index query sends the entered names, date criteria and licence county to the State Historical Society of North Dakota. Prepare the query locally. Clear the full [privacy gate](../SKILL.md#privacy-gate) for the exact details and destination before entering identifying data. Keep the draft unsent if approval or required permission is unresolved.
+
+**Plan the North Dakota marriage-index query.** In your local draft, distinguish each spouse’s first and last names using the form’s **Spouse 1** and **Spouse 2** fields. Use **License County** when the licensing county is known. When only a residence or ceremony county is known, leave the licensing county open with **Any**. The form requires JavaScript. After clearing the query, submit the approved North Dakota marriage-index query with **Apply**. Log an unsent draft or a blocked form as **not searched** [S128 @2026-12-20].
+
 **North Dakota marriages before 1925.** Match the county of marriage to the State Archives FAQ. Check the microfilmed series for a county on its list and the digital holdings for Williams County. For other counties, start with the county of marriage. Check the exact year and record type in the selected series before interpreting an index miss [S127 @2026-12-20].
+
+The State Archives warns that the index omits some pre-1925 marriages across counties [S129 @2026-12-21]. After a miss, check the selected underlying county or archive series by year and record type. Keep the unindexed-record possibility open.
+
+**Follow a pre-1925 North Dakota index hit to the record.** Save the index locator separately from the marriage record it points to. Use the reported county, year and any volume or page to identify the relevant State Archives or county series. Verify the couple and county on the record itself [S129].
+
+The State Archives describes its pre-1925 holdings and directs certified-copy enquiries to the county of marriage [S129 @2026-12-21]. North Dakota Health and Human Services directs certified-copy requests to the county where the licence was purchased and filed [S119 @2026-12-21]. If ceremony and filing counties differ, or if the filing county is unknown, establish the filing county and responsible office before sending a request.
+
+**Privacy gate:** <!-- privacy-gate: request --> A North Dakota marriage copy request can send the couple’s names, marriage date, county and record locator, along with requester contact or eligibility details. Clear the full [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) for the exact item, requested copy and receiving office. Clear a reproduction and a certified copy separately, naming the exact receiving office in each approval. Send only the details the chosen office requires and keep an uncleared request local.
+
+If certification is needed, request the North Dakota certified copy from the confirmed filing county under that office’s verified requirements after clearing the request gate [S119 @2026-12-21] [S129 @2026-12-21].
+
+**Check the fee for an indexed North Dakota item.** For an exact indexed marriage item, use the State Archives’ specific-item reproduction service only after confirming eligibility and clearing the request gate. The Archives’ fee page lists $5 per genealogical search for specific indexed items, including marriages [S130 @2026-12-20]. Verify the current charge, what it covers and what the office can supply before submitting a request. Record any resulting reproduction separately from the index entry and from a county certified copy.
 
 Following the advice from the available excerpt, inventory the licence, bond and banns even when a return survives, and weigh them alongside dated evidence that the couple lived as spouses when the return is missing [S67]. Look for witness affidavits about the relationship in records such as a widow’s pension file [S68]. Keep the ceremony date and place unresolved until the evidence establishes them.
 

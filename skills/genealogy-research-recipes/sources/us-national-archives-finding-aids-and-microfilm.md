@@ -102,6 +102,14 @@
 
 - **S51:** National Archives, [General William J. Donovan, Selected OSS Documents, 1941–1945](https://www.archives.gov/files/iwg/declassified-records/rg-226-oss/directors-microfilm-roll-list.pdf#page=111). Microfilm Roll List and Index, RG 226, entry 180, cover and roll 80 at PDF p. 111, printed p. 108, read 2026-12-20. Lists files 210–246 under military strength reports. Access, actual dates and units, and the level of detail in the reports were outside the check.
 
+- **S52:** National Archives, [Inventory 15, Part I, General Records of the Department of State](https://www.archives.gov/files/research/foreign-policy/state-dept/finding-aids/inventory15-part1.pdf#page=16). Consular Despatches entries 80–82 and 85 at PDF pp. 15–16 read in the public capture on 2026-12-20. The entries distinguish the post key, early and later registers, and despatches and enclosures. The specific post, original despatch, enclosure, event and access remain to be verified.
+
+- **S53:** National Archives, [Oath of Office for Julia McWilliams](https://www.archives.gov/college-park/highlights/julia-child-oath). College Park highlight opening paragraph and object caption read in the public capture on 2026-12-20. The highlight identifies Julia McWilliams’s OSS oath and gives the date and item NAID. The underlying image and a separately identified personnel file remain to be checked.
+
+- **S54:** National Archives, [Search in AAD, 2015 Virtual Genealogy Fair handout 6 of 7](https://www.archives.gov/files/calendar/genealogy-fair/2015/handouts/session-7-legloahec-handout-6of7.pdf#page=7). John LeGloahec’s session 7 handout, Display Full Records field table, PDF p. 7, read in the public capture on 2026-12-20. The worked example shows the separate Assembly Center and Last Permanent Address fields. The address in the example is at city level. Current interface behavior and any target case remain to be checked separately.
+
+- **S55:** National Archives, [Research Room Rules](https://www.archives.gov/research/research-room-rules). Research Rooms – Copying/Reproduction/Equipment, approval paragraph and DC-area authorization-slip sentence, read in the public capture on 2026-12-20. The rules distinguish prior imaging approval from the DC-area visible authorization slip. Item-level permission, equipment terms and copy completeness remain to be checked. Research room copying approval and DC-area visible authorization slip, rule 61, rechecked on 2026-12-21.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -111,3 +119,4 @@
 - U.S. National Archives (S46) — Decimal File arrangement and name-card coverage paraphrased with source attribution (adapted)
 - National Archives (S47) — Personnel finding-aid descriptions paraphrased with source attribution (adapted)
 - National Archives (S48–S51) — Microfilm and OSS finding-aid details paraphrased with source attribution (adapted)
+- National Archives and John LeGloahec (S52–S55) — Finding-aid entries, historical worked example, item caption and research-room instructions paraphrased with source attribution (adapted)

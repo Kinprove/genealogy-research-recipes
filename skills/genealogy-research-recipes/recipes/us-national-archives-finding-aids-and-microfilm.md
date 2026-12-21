@@ -33,6 +33,10 @@ According to the presenter, carry the record group, inventory title or edition, 
 
 According to Lisa Louise Cooke, start the National Archives Catalog search with the record type or collection [S8† @2026-11-22]. Start in **All Records** so you can see descriptions without images. Once you have the series, search within it. Use **Available to access online** when you specifically need digitized material. [S9 @2026-11-22]
 
+### Trace a consular despatch, 1828–1906
+
+For a lead to a U.S. consular despatch concerning a death, start with the consular post and likely date of writing. In RG 59, use *Inventory 15, Part I*. Entry 80 keys posts to register volumes and pages for 1829–1870. Entry 81 covers 1828–1870, so look there directly for 1828. Entry 82 covers 1870–1906 by country and consulate. Check both register sequences for an 1870 lead. Record the writing date, receipt date, post and abstract where stated. Use the post and writing date to check for the original despatch and any enclosures in entry 85. Determine whether the document actually reports the death and keep its access and contents open until checked [S52].
+
 ### Locate a U.S. consular death report, 1910–1962
 
 Choose the death-year block in the State Department’s Decimal File (RG 59), then use the number for the country of death in the file locator. Use `3**.113` for 1910–1929, 1930–1939, 1940–1944 or 1945–1949, and `2**.113` for 1950–1954, 1955–1959 or 1960–1962. For 1910–1959, read the name cards for the same block to find the report’s decimal file number. For 1960–1962, retain the year block and decimal file number and verify the segment’s finding aid and access before using a name card or box locator [S46 @2026-12-20].
@@ -48,6 +52,8 @@ In M862, the slash separates the Numerical File case number from its document nu
 Start an OSS personnel-file search with *Personnel Files of the Office of Strategic Services, 1942–ca. 1962*, RG 226, entry A1 224, series NAID 1593270. When the associated index is available, use a matching entry as a lead to the person’s file unit. The NARA presentation also describes a separate OSS personnel listing. Record which finding aid you checked and verify the individual file description and access separately [S50].
 
 For a named file, record its title, box and file-unit NAID. NARA cites “Hall, Virginia” in box 306 as file-unit NAID 2174818. It identifies the award photograph in the same box as item NAID 595150 [S50]. Use the target individual’s own file-unit identifier to locate their papers.
+
+Add the name form recorded in a service-entry oath to the local list of candidates for the 201-file lookup. NARA’s College Park highlight identifies Julia McWilliams’s OSS oath as item NAID 121635413, dated 18 November 1942 [S53]. Cite the highlight for those details and inspect the oath itself before quoting its wording. Match any separately located personnel file to the person’s known service and verify its file-unit reference and access independently.
 
 If an Office of Strategic Services 201 personnel-file search in RG 226 entry A1-224 misses, match the known posting and dates to a **Folder list** in NARA’s personnel description. Use UD-WX 1569 for the Office of Personnel, 1942–1946, UD-WX 1567 for Headquarters and Headquarters Detachment, 1941–1947, UD-WX 1583 for the Communication Branch, 1941–1946, or UD-WX 1584 for Personnel Procurement, 1941–1946. Verify any match in the underlying records [S47].
 
@@ -80,6 +86,8 @@ According to the presenter, AAD is a starting point for selected electronic reco
 According to Cooke, look in AAD for World War II incarceration records [S8† @2026-11-23]. In **Records About Japanese Americans Removed During World War II**, search the names used at the War Relocation Authority (WRA) camp, including Japanese and English names when applicable. [S33 @2026-11-23]
 
 In the archived example in NARA’s guide, **View Record** opens a result with birth year and WRA camp. When the result and those fields are available, compare both with independently known details before treating the hit as a case-file lead. Leave that check unresolved if the result or fields are unavailable. [S33 @2026-12-20]
+
+In the full record, keep **Last Permanent Address** and **Assembly Center** in separate fields. In the 2015 NARA handout’s worked example, **Assembly Center** gives Santa Anita and **Last Permanent Address** gives Los Angeles [S54]. Use the address only at the geographic precision shown. Verify a street address or residence date with a dated independent source before assigning it.
 
 Record the full hit’s name as indexed, birth year, camp and individual number. Use the numeric part of the individual number to look for other possible family members. [S33 @2026-11-23] [S34 @2026-11-23]
 
@@ -136,6 +144,10 @@ According to the presenter, search WorldCat for the full microfilm publication t
 **Privacy gate:** <!-- privacy-gate: contact --> The researcher’s contact details, proposed visit dates and series locator go to Archives 1 reference staff for the consultation.
 
 For Archives 1 in Washington, DC, use the Microfilm Reading Room for the facility’s self-service film. For originals, arrange an advance consultation with Archives 1 Reference and confirm whether an advance pull is available. If arriving without an advance pull, ask the consultation desk how to complete the pull slip and when the records can be ready. [S27 @2026-11-22] [S28 @2026-11-22] [S29 @2026-11-22]
+
+**Privacy gate:** <!-- privacy-gate: contact --> An imaging-approval request identifies the specific pulled records and any required locator to NARA research-room staff. Apply the [privacy gate](../SKILL.md#privacy-gate) to the exact details before asking; keep unrelated family notes and unapproved identifying details local. Recheck the scope before sending additional details.
+
+After originals are pulled, clear the imaging-approval checkpoint and ask NARA research-room staff for approval to image the specific records. NARA’s published rules describe the approval as a check for any required declassification tag and for safe copying. At DC-area facilities, keep the scanning or photographing authorization slip visible throughout the work [S55 @2026-12-21]. Confirm site and item conditions before starting. Keep the pages unimaged if approval is pending or denied.
 
 If you need subscription access to a partner copy, open Ancestry or Fold3 through the National Archives’ **Online Databases** links on a facility workstation. According to Cooke, on-site access is free of charge [S8† @2026-11-22]. [S30 @2026-11-22]
 
