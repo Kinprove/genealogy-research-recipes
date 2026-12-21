@@ -48,6 +48,8 @@ If a news clipping came out of a Bible, photograph or note where it lay before m
 
 Protect weak original recipe cards and loose recipe clippings in sleeves when they still need handling, according to the episode’s advice. [S21†] Choose preservation-quality polyester. [S22]
 
+Before digitizing papers, set aside any original that is sticky, adhered to another surface or has loose or flaking writing or image media. Leave any needed stabilization to a trained conservator and keep the original out of the scan batch until it can be handled and captured safely. [S64]
+
 When a family recipe is still used, keep the housed original outside the kitchen and cook from a scan or photo kept on the user's device or a printout made at home, according to the episode’s advice. [S21†], [S22], [S23]
 
 Record the order of loose papers and photos before removing fasteners. Keep historic or binding fasteners in place. Remove loose clips and rubber bands from photos if they lift freely. On paper, remove office fasteners only if they cause damage or obstruct unique information. Use folders to keep the group together. [S38], [S39], [S25]
@@ -62,7 +64,11 @@ According to the presenter, choose boxes that fit the prints or film and preserv
 
 Use sleeves or folders that pass the Photographic Activity Test for prints. Choose a box that supports the size and format, and use archival pages in albums. Identify a film negative’s base before choosing a sleeve, and use suitable paper enclosures for nitrate, acetate or glass plate negatives. Preserve labels when moving slides or negatives into new housing. [S3], [S5]
 
+For materials that will touch an original photograph, check the exact product’s specifications for the physical and chemical requirements of ISO 18902 and a Photographic Activity Test pass under ISO 18916 [S65]. Keep the other ISO 18902 requirements unverified when the supplier reports only a test pass.
+
 If using card stock as a protective cover for prints, choose acid-free, lignin-free stock that passes the Photographic Activity Test. [S10], [S12]
+
+When housing or matting an original photographic print, keep adhesive and pressure-sensitive tape off the print wherever possible [S65]. For prints already adhered, use the [handling guidance](#handle-and-display-photographs-and-albums).
 
 When a loose print could slip out of a mixed paper folder, separate it from direct contact with the papers, according to the organizing talk’s advice. [S24†] Give it its own photo enclosure and keep it with the associated papers if the enclosure fits safely. If it must move, record where it lay and leave the new locator with the papers. [S25]
 

@@ -347,6 +347,10 @@ The local register sources below extend the earlier bibliography to Alexandria C
 - **S303:** Freedmen’s Bureau, [Letters Received by the Commissioner, Register 13, T290–T397, July–December 1868](https://transcription.si.edu/projects/nmaahc/45544/NMAAHC-007675337_00036/view), Smithsonian Transcription Center, page 27. The page transcription read 2026-12-12. The Tennessee correspondence names S. A. Bierfield and Lawrence Bowman and identifies when the investigation report on their deaths was forwarded. S304 supplies Bierfield’s Jewish identity.
 - **S304:** Goldring/Woldenberg Institute of Southern Jewish Life, [Encyclopedia of Southern Jewish Communities: Nashville, Tennessee](https://www.isjl.org/tennessee-nashville-encyclopedia.html). The Civil War and Reconstruction section read 2026-12-12. It identifies S. A. Bierfeld, the merchant killed with Lawrence Bowman in Franklin in 1868, as Jewish. The surname differs by one letter from the Bureau transcription in S303.
 
+- **S305:** National Park Service, [Fort Monroe and the “Contrabands of War”](https://www.nps.gov/articles/fort-monroe-and-the-contrabands-of-war.htm). The account of Butler’s refusal and the following First Confiscation Act discussion read 2026-12-20. The account distinguishes the later designation from the wording of the refusal and says emancipation was not mentioned in the refusal. No original decision text or individual status record was examined.
+- **S306:** National Park Service, [The Underground Railroad](https://www.nps.gov/liho/learn/historyculture/underground-railroad.htm). The definition, geography, commemoration and source examples read 2026-12-20. The Lincoln Home National Historic Site page describes the wartime extent of escapes, geographic routes and period records used to check commemorated events. No individual route or commemoration was verified.
+- **S307:** National Park Service, [Explore Network to Freedom Listings](https://www.nps.gov/subjects/undergroundrailroad/ntf-listings.htm). The search and table instructions immediately above the listings read 2026-12-20. The page describes sorting, filtering and searching by listing name, state or town. No query, particular listing or inventory coverage was checked.
+
 ## Credits
 
 - Judy G. Russell, The Legal Genealogist blog, posts cited as S49 — Third-party blog; no explicit licence; paraphrase with attribution (adapted)
@@ -444,3 +448,4 @@ The local register sources below extend the earlier bibliography to Alexandria C
 - Gemma Romain and Mary L. Kwas, S300–S301 — Rights retained by the rights holders, historical will provisions summarized with attribution (adapted)
 - National Archives and Smithsonian Transcription Center, S302–S303 — Federal record descriptions and historical correspondence summarized with attribution (adapted)
 - Goldring/Woldenberg Institute of Southern Jewish Life, S304 — Rights retained by the rights holder, historical account summarized with attribution (adapted)
+- National Park Service (S305–S307) — Historical discussion and public finding-aid instructions paraphrased with source attribution (adapted)

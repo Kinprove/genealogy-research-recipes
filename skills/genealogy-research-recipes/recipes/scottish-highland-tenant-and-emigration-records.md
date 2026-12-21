@@ -36,6 +36,14 @@ For someone who rented or worked the land, check the estate’s rentals, tacks a
 
 A rental entry naming a household head can leave other family members unlisted. Use the tack, factor’s correspondence and parish or statutory records to test who else belonged to the household. Keep any relationship the document explicitly states with its wording and source [S1].
 
+## Check the 1883 Napier Commission returns
+
+Before interpreting a name miss, check coverage for the actual parish or estate. The ScotlandsPeople guide reports gaps in parish coverage in Argyll, Inverness and Ross and Cromarty. It records visits to Orkney and Shetland and says NRS holds no returns for those counties [S9 @2026-12-20]. Record where coverage could be confirmed and leave the person’s status open if the return or entry remains unlocated.
+
+After a name-index miss, or when the parish or estate is already known, follow **Virtual Volumes** from the Napier Commission search page. The page describes browsing as free and without a name index [S10 @2026-12-20]. The guide directs readers to **Volume search** and describes name indexing for `AF50/7` and `AF50/8` [S9 @2026-12-20]. Check whether the exact volume and pages are visible and record what you actually inspected. Leave any unverified sign-in requirements or paid access open for the individual item.
+
+Read the volume heading and actual return before assigning a role or comparing rent, labour obligations and holdings. The ScotlandsPeople caption identifies `AF50/7/10`, p. 119 as a cottar return for the Gairloch estate. The guide separately describes `AF50/8` as proprietors’ or factors’ returns about cottars, with fields such as rent and whether they lived on a croft [S9]. Keep the caption as a locator until you inspect the page and its heading. Assign a status only when the entry gives it for that person.
+
 ## Check the Exchequer records for a forfeited estate
 
 For an estate documented as forfeited after the 1715 or 1745 Jacobite rising, check the Scottish Exchequer forfeited-estate papers in NRS, `E600–E687` and `E701–E788`, with a stated range of 1716–1824. The guide identifies rentals, accounts and plans among the holdings. Verify the estate and date in the individual series before counting a year as covered [S5 @2026-12-20].

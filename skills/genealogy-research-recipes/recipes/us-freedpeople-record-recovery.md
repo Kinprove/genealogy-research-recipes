@@ -92,6 +92,8 @@ Use the 1870 federal population schedule to anchor a named household after emanc
 
 **Texas emancipation dates.** According to Judy Russell’s account, distinguish the federal proclamation from its announcement in Galveston [S196†]. Use 1 January 1863 for the Emancipation Proclamation, which covered Texas [S197]. Use 19 June 1865 for General Order No. 3 in Galveston [S198]. Use dated local records to determine the status of the person under study.
 
+**Record a Fort Monroe designation at its date.** The National Park Service reports that Benjamin Butler refused to return three freedom seekers at Fort Monroe. Its account places use of the phrase “contraband of war” after the decision and says the decision did not mention emancipation [S305]. For the person under study, record who applied the designation and when. Use separately dated evidence to determine the person’s legal status or emancipation date.
+
 **Emancipation directed by a will.** According to Genealogy Just Ask, record the clause as the testator’s intention [S211†]. For each person named, follow the executor’s actions in estate accounts and court petitions, orders and later proceedings. Use the record that establishes the outcome to date any change in status. In *Bennehan’s Executor v. Norwood*, the account from the available excerpt describes a grant of freedom to the mother and a refusal for her two children under the same will [S212].
 
 **Manumission in deed and order books.** For a possible antebellum manumission in Virginia, check the locality’s deed books and court orders, following the advice reported in the transcript excerpt [S289†]. Browse the estimated years if there is no index. In the deed and its court record, distinguish the date freedom was to begin from the date the clerk recorded or certified the instrument [S290], [S292].
@@ -121,6 +123,8 @@ According to Just Genealogy, Heinegg’s *List of Free African Americans in the 
 According to Lindsay Fulton, the 10 Million Names census map can help compare the distribution of free and enslaved populations [S115† @2026-11-21], [S121 @2026-11-21]. Use it to compare candidate localities. Determine individual status from records about the person.
 
 **Date residence and freedom separately.** According to Genealogy Just Ask, compare the evidence for the move with the evidence for the person’s status [S251†]. When a Black person born in North Carolina appears later in Indiana or Ohio, bracket the move with dated residences. Keep migration by a person born free, migration after manumission or emancipation, and escape from enslavement open until records distinguish them [S255]. Leave the circumstances of the move open when the evidence establishes only birthplace and later residence.
+
+**Keep the wartime years in a possible escape search.** The National Park Service’s definition of the Underground Railroad includes escape through the end of the Civil War [S306]. If the person’s dated residence and status evidence still allows a wartime departure, include the relevant wartime years. Leave the date and circumstances open until a record ties the departure to the person.
 
 **A child’s birthplace before emancipation.** Use the child’s own reported birthplace and age in the 1880 census to estimate a birth window [S295]. According to the speaker, the birth can place the mother in the state if the birth details and maternity hold up [S289†]. Seek separate evidence for the father’s presence. If the birth window precedes local emancipation, keep movement while enslaved and movement after an earlier grant of freedom open. Test the timing with dated records [S232].
 
@@ -266,6 +270,8 @@ According to Shamele Jordon, Enslaved.org can help trace people sold by James Mo
 For someone who escaped enslavement, search contemporary newspaper reward advertisements placed by enslavers, including issues from before 1850. Use terms such as “ran away” and “reward” with the person’s name or the place [S87], [S88].
 
 A flight advertisement records an enslaver seeking someone; it does not establish where that person went. Include southern towns, wilderness refuges and Native communities among routes to test rather than assuming every escape went north. Surviving reports often reflect discovery or suppression, so an undiscovered refuge can leave little official documentation; preserve the destination as unknown unless evidence identifies it. [S75], [S76], [S77]
+
+**Reconstruct a possible escape route from its starting point.** Start with the documented place of enslavement in the period of the possible escape. Treat that location as a candidate departure point until a record puts the person there at departure. Leave the starting point open if the person’s location in that period is uncertain. The National Park Service describes escape routes following waterways, coastal routes, ferries, roads and trails, with ports and boundaries shaping some choices [S306]. For each proposed leg, check period maps and local records for usable crossings or routes at the relevant date. Keep any station and means of travel as possibilities until a record connects the person to that leg.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Historical names of the person under study and candidate enslavers go to Ancestry’s Articles of Enslavement search. Keep living people’s details out of the query.
 
@@ -461,6 +467,12 @@ Keep a coverage log of every series checked.
 - **DNA.** DNA matches to descendants of a proposed sibling test one hypothesis [S15]. A Y-DNA surname mismatch is another. Neither proves who the enslaver or the father was. Route them to [Y-DNA interpretation](ydna-mtdna-interpretation.md) and [evidence/proof judgment](evidence-proof-judgment.md).
 
 **Published accounts of escape.** Renate Yarborough Sanders suggests looking for published firsthand accounts when testing an Underground Railroad lead [S18]. Read the narrator’s own account for named people and places tied to the escape, as in Henry Box Brown’s 1851 narrative. Attribute the lead to the narrator and seek a record connecting the person under study to it [S273].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A public listing name, state or town entered in Network to Freedom goes to the National Park Service’s listing search. Clear the [privacy gate](../SKILL.md#privacy-gate) for the actual terms and destination before submitting a query. Keep family details and unpublished case notes local.
+
+**Locate a reported Underground Railroad site.** Search the National Park Service’s **Network to Freedom** table by public listing name, state or town. The listings page describes a search bar and headings that sort and filter the table [S307 @2026-12-20]. Use any description or reference it supplies to identify historical records for the reported site and event. A miss leaves site coverage open.
+
+**Trace a commemorated escape to period evidence.** Record the event, people and places named by the site or commemoration. Check for letters, court testimony or newspaper reports about that specific episode, sources the National Park Service identifies for verifying local Underground Railroad history [S306]. Record what each period source establishes. Keep the commemoration as a lead if no underlying evidence can be read.
 
 **Assigned birthdays.** When a compiled family history derives an exact birth date from a childhood nickname, record the assigned day with its stated basis and leave the actual day open unless separate evidence establishes it. In Rainer Dörry’s example, record 14 February as Frederick Douglass’s chosen birthday [S248], [S249] and February 1818 as the birth month and year listed in Aaron Anthony’s ledger [S250].
 

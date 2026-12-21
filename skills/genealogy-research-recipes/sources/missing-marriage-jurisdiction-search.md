@@ -232,6 +232,14 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 
 - **S127:** State Historical Society of North Dakota, [Archives Frequently Asked Questions](https://www.history.nd.gov/archives/faq.html). Read 2026-12-20. The birth, death and marriage certificates answer identifies the pre-1925 county microfilm list, Williams County’s digital-only holdings and the county-of-marriage fallback. The FAQ does not specify complete county-by-year coverage.
 
+- **S128:** State Historical Society of North Dakota, [Marriage Records index](https://statemuseum.nd.gov/marriages/). Captured public form labels and JavaScript warning read 2026-12-20. The form exposes separate first and last names for each spouse, a License County selector with Any and an Apply control. No search was submitted, and the behavior of the filters and individual results were outside the check.
+
+- **S129:** State Historical Society of North Dakota, [Online databases and indexes available for archival research](https://blog.statemuseum.nd.gov/blog/online-databases-and-indexes-available-archival-research). Vital Records, North Dakota Marriage Records Index entry, read 2026-12-20. The Archives distinguishes its pre-1925 records from later information supplied by Vital Records, notes incomplete early indexing and uses “county in which the marriage occurred” in its certified-copy referral. The Health and Human Services filing-county instruction is cited separately in S119. No individual index entry, record, custody confirmation or certification was checked.
+
+- **S130:** State Historical Society of North Dakota, [State Archives fees](https://www.history.nd.gov/archives/rsfees.html). Genealogical Material Reproduction Fee read 2026-12-20. The posted charge is $5 per search for specific indexed materials, including marriage records. The entry does not establish a per-copy price, an individual item’s availability or certification.
+
+- **S131:** Union County, Ohio, [Probate Court Records](https://www.unioncountyohio.gov/Probate-Court-Records/). Marriage Records (1820–1987) series description read 2026-12-20. The inventory describes arrangement by licence issuance and lists both applicants’ parent fields in entries after 1 January 1899. No individual entry or separate application was inspected.
+
 ## Credits
 
 - James Tanner, S122 — Published case paraphrased with attribution (adapted)
@@ -264,3 +272,4 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 - Melissa Barker, Loose Marriage Records....What Are They?, A Genealogist in the Archives, cited as S33 — Third-party blog; no explicit licence; paraphrase with attribution (adapted)
 - Maureen A. Taylor, 12 Types of Marriage Records to Research, Family Tree Magazine, cited as S34 — Third-party content, all rights reserved by the publisher; paraphrase with attribution (adapted)
 - State Historical Society of North Dakota (S127) — County and format guidance paraphrased with source attribution (adapted)
+- State Historical Society of North Dakota (S128–S130) and Union County, Ohio (S131) — Public search and archival guidance paraphrased with source attribution (adapted)

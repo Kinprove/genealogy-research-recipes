@@ -126,7 +126,13 @@
 
 - **S63:** [Birmingham Museum of Art, Protecting Our Material Assets](https://www.artsbma.org/protecting-our-material-assets/). Reviewed 2026-12-12, web-page, access read. Read 2026-12-12. The museum uses flat storage for painted textiles at risk of paint separation, and describes acid-free tubes, tissue interleaving, and cabinet suspension by an internal dowel for suitable rolls.
 
+- **S64:** [Library of Congress, Preservation Guidelines for Digitizing Library Materials](https://wwws.loc.gov/preservation/care/scan.html). “Preservation Stabilizing Treatment” and “Materials that May Be Excluded from the Digitization Process” read 2026-12-20. The guidance names sticky or adhered paper and loose or flaking media as conditions to assess before digitization and assigns stabilization to trained conservators. No individual paper item was assessed.
+
+- **S65:** Library of Congress, [Preserving Photographs: Storage and Display](https://guides.loc.gov/preserving-photographs/storage-display). Types of Housing or Enclosures for Photographs read in the public capture on 2026-12-20. The Sleeves, Folders and Mats passage identifies the physical and chemical requirements in ISO 18902, including the Photographic Activity Test under ISO 18916. The matting paragraph advises keeping adhesives and pressure-sensitive tape off photographs wherever possible. No product, print or existing tape attachment was examined.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- Library of Congress (S64) — Conservation triage guidance paraphrased with source attribution (adapted)
+- Library of Congress (S65) — Housing requirements and handling guidance paraphrased with source attribution (adapted)

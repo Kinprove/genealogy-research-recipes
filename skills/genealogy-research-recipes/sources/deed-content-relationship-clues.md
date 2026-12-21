@@ -344,6 +344,8 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 
 - **S311:** Kirstin Nørgaard-Pedersen, [Skanderborg rytterdistrikts adkomster](https://www.brejl.dk/Bjarne/skanadk.html), Sjelle, nos. 72–73, items 1–2 in each. Read both adjacent submissions and the archival lead in the introduction on 2026-12-19. The compiler points to Rigsarkivet, Renteskriverkontorerne 1679–1771, Diverse 2247.24–25, Skanderborg commission papers, 1767. The full copies and original deeds were outside the check.
 
+- **S312:** Manuel Abranches de Soveral, [Quinta do Maravedi. Subsídios para a sua História](https://www.soveral.info/mas/Maravedi.htm), revised online text of the 1994 study. Note 5 and the 27 June 1748 deed abstract with note 15 read 2026-12-20 from the snapshot retrieved 2026-12-19. Note 5 names sublessees and gives the 1742–1748 run. It cites Arquivo Distrital do Porto (ADP), PO5, first series, books 183, 186, 188, 189, 190, 191, 193, 197, 204, 214, 219, 253, 257, 263 and 358 after describing that run and a later one, without assigning a book and leaf to each instrument. The dowry abstract identifies the intended spouses, donor relationships and succession designations in the separately named Maravedi and Tapada do Bom Jardim holdings. It gives the *prazo de vidas* wording for Maravedi. Note 15 cites ADP, PO5, first series, book 191, p. 133. The underlying instruments and any later succession evidence were outside the check.
+
 ## Credits
 
 - Nicole Elder Dyer and Diana Elder, Merriam-Webster, and the Smithsonian Transcription Center (S250–S252) — Episode transcript, dictionary entry and transcription guidance paraphrased with attribution, rights retained by their respective holders (adapted)
@@ -453,3 +455,4 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 - Supreme Court of North Carolina (S301), Library of Virginia (S304), Virginia General Assembly (S305) and James H. Smith (S306) — Historical sources and research guidance paraphrased with attribution, rights where applicable retained by their respective holders (adapted)
 - Cristián Cofré León (S307) — Published genealogy’s marriage contributions and payments paraphrased with attribution. Rights remain with the author (adapted)
 - Kirstin Nørgaard-Pedersen and Bjarne Nørgaard-Pedersen (S308–S311) — Edited title and court extracts paraphrased with attribution. Rights remain with their holders (adapted)
+- Manuel Abranches de Soveral (S312) — Published deed abstracts and archive references paraphrased with attribution. Rights remain with their holders (adapted)

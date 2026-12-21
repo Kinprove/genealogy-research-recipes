@@ -571,6 +571,10 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 
 - **S510:** Kirstin Nørgaard-Pedersen, hosted by Erik Brejl, [Fjerde Rytterregiments kop-, kvæg- og rentepengeskat 1678](https://www.brejl.dk/Bjarne/bkopskat.rtf). Frozen published text read 2026-12-20. 2001 edited transcription, editorial place-name note in the opening. The fourth edition of Trap Danmark, 1929 map sheets and original locality lines were outside the check.
 
+- **S511:** BC Geographical Names Office, [Shorts Creek](https://apps.gov.bc.ca/pub/bcgnws/names/19447.html). Relative Location and Origin Notes and History read in the public capture on 2026-12-20. The page cites a July 1930 letter, file N.3.26, for the reported 1883 pre-emption of Lot 686 near the creek’s mouth. It keeps Shorts Point separate and attributes different creek names to the 1827 McDonald sketch and 1867 Anderson map. The original letter, maps, parcel plan and pre-emption record were outside this check.
+
+- **S512:** Nova Scotia Archives, [Halifax Explosion: A List of those that Died, Henry Thomas Cope](https://archives.novascotia.ca/remembrance/list/?ID=308). Address and adjacent fields read in the public capture on 2026-12-20. The page at URL ID=308 labels the entry fatality no. 1881, lists Windsor Junction, Nova Scotia, in Address and gives a separate burial field. There is no explicit place-of-death field in this entry. The embedded death registration image and other event or residence records were outside this check.
+
 ## Credits
 
 - GenealogiaFB / Paulo César Martins and Xunta de Galicia, Nomenclátor lookup (S501–S503) — Reuse licences not verified. Resource guidance, file fields and documented geographic scope paraphrased with attribution (adapted)
@@ -725,3 +729,5 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 - Zürich State Archives (S504) — Public place-name project guidance paraphrased with attribution (adapted)
 - GeoNames, Tasmanian Legislation Online, the Australian National Herbarium and Susan Prior (S505–S509) — Gazetteer guidance, historical notes and reproduced accounts paraphrased with attribution (adapted)
 - Kirstin Nørgaard-Pedersen, hosted by Erik Brejl (S510) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- BC Geographical Names Office (S511) — Place-name notes, recorded map labels and archival leads paraphrased with attribution (adapted)
+- Nova Scotia Archives (S512) — Fatality-list field labels and item identifiers paraphrased with attribution (adapted)

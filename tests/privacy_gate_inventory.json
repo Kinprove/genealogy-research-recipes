@@ -20128,5 +20128,47 @@
   "kind": "publish",
   "action": "Use the supported relationship control for the authorized correction",
   "checkpoint": "An audience correction can change who sees the Network, linked-tree profile or census source. Correcting a census attachment can also change the citation or facts saved in the linked tree."
+ },
+ {
+  "recipe": "missing-marriage-jurisdiction-search.md",
+  "kind": "third-party-tool",
+  "action": "submit the approved North Dakota marriage-index query with **Apply**",
+  "checkpoint": "The North Dakota marriage-index query sends the entered names, date criteria and licence county to the State Historical Society of North Dakota."
+ },
+ {
+  "recipe": "missing-marriage-jurisdiction-search.md",
+  "kind": "request",
+  "action": "request the North Dakota certified copy from the confirmed filing county",
+  "checkpoint": "A North Dakota marriage copy request can send the couple’s names, marriage date, county and record locator, along with requester contact or eligibility details."
+ },
+ {
+  "recipe": "missing-marriage-jurisdiction-search.md",
+  "kind": "request",
+  "action": "use the State Archives’ specific-item reproduction service",
+  "checkpoint": "A North Dakota marriage copy request can send the couple’s names, marriage date, county and record locator, along with requester contact or eligibility details."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the Historic Crown Grants form",
+  "checkpoint": "The Historic Crown Grants form sends the selected names and any other entered search criteria to the Province of British Columbia."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search GATOR by public legal description",
+  "checkpoint": "The GATOR Legal Description query sends the entered parcel description to the Province of British Columbia."
+ },
+ {
+  "recipe": "us-freedpeople-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Search the National Park Service’s **Network to Freedom** table by public listing name, state or town",
+  "checkpoint": "A public listing name, state or town entered in Network to Freedom goes to the National Park Service’s listing search."
+ },
+ {
+  "recipe": "historical-place-name-resolution.md",
+  "kind": "request",
+  "action": "If the original is unavailable in public copies, verify its holder and the published request route. Request the identified letter, plan or pre-emption record through that route using only the approved public locator and necessary reply details.",
+  "checkpoint": "An archival request for the Shorts Creek evidence sends public record references and the requester’s necessary reply details to the verified holder."
  }
 ]

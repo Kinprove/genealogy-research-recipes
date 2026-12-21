@@ -314,7 +314,7 @@ Not verified:
 
 - **S162:** FamilySearch, [Texas, Deaths, 1890–1977](https://www.familysearch.org/en/search/collection/1983324). Collection description and record arrangement read 2026-12-12. The description identifies the Austin bureau as the source of the state certificate images and documents annual numbering from 1911 through at least 1976. The description explains image browsing. Individual certificate images were not inspected.
 
-- **S163:** Texas State Library and Archives Commission, [Texas Vital Statistics Indexes](https://www.tsl.texas.gov/arc/vitalfaq). Index holdings and death-series guidance read 2026-12-12. The library holds state death indexes, including the annual index for 1972, and directs requests for state certificates to the Texas Department of State Health Services. Birth and delayed-birth index guidance read 2026-12-12. State birth registration began in 1903, recording was inconsistent into the 1930s and state delayed registration began in 1939.
+- **S163:** Texas State Library and Archives Commission, [Texas Vital Statistics Indexes](https://www.tsl.texas.gov/arc/vitalfaq). Index holdings and death-series guidance read 2026-12-12. The library holds state death indexes, including the annual index for 1972, and directs requests for state certificates to the Texas Department of State Health Services. Birth and delayed-birth index guidance read 2026-12-12. State birth registration began in 1903, recording was inconsistent into the 1930s and state delayed registration began in 1939. Births 1903 and Later read 2026-12-20. The guide distinguishes the 1903–1909 cumulative index from the annual indexes beginning in 1910. Individual entries, later endpoints and certificate access were outside this check.
 
 - **S164:** Judy G. Russell, The Legal Genealogist, [Milestones 2026](https://www.legalgenealogist.com/2026/01/11/milestones-2026/), 2026-01-11. Looking forward section and its source note read 2026-12-12. Russell reports a Texas birth in 1926 for which no birth certificate was filed. The review covers the author’s account and the citation printed in the post.
 
@@ -334,7 +334,7 @@ Not verified:
 
 - **S172:** Rhode Island General Assembly, [R.I. Gen. Laws § 23-3-5.1, Transfer of public historical documents](https://webserver.rilegislature.gov/Statutes/TITLE23/23-3/23-3-5.1.htm). Annual transfer provision read 2026-12-12. The law provides for year-end transfer to the State Archives and sets age thresholds for the transferred records.
 
-- **S173:** Rhode Island State Archives, [Rhode Island State Vital Records](https://www.sos.ri.gov/divisions/state-archives/VitalRecords). Holdings and access instructions read 2026-12-12. The Archives lists certified state death records from 1853 through 1975 and links its Digital Archive and certified-record request form. The review did not establish image availability for individual 1955 records.
+- **S173:** Rhode Island State Archives, [Rhode Island State Vital Records](https://www.sos.ri.gov/divisions/state-archives/VitalRecords). Holdings and access instructions read 2026-12-12. The Archives lists certified state death records from 1853 through 1975 and links its Digital Archive and certified-record request form. The review did not establish image availability for individual 1955 records. Opening description of transferred holdings read 2026-12-20. The page describes holdings as transferred births and marriages more than 101 years old and deaths more than 51 years old. This was the archive’s stated holdings description. Exact custody at an age boundary, certificate eligibility and image availability were outside this check.
 
 - **S174:** Michael M. Wood, [The Family Bible of John2 Wood of Middletown, Rhode Island: Its History and Contents](https://www.americanancestors.org/sites/default/files/2025-11/3-NEHGR-Fall25-Wood%20Bible-Free%20Article.pdf#page=7), *The New England Historical and Genealogical Register* 179 (Fall 2025), 350–358. Birth-record citation and field abstract on p. 356, note 50, read 2026-12-12. Wood cites an image from the Ancestry collection and gives the mother’s name as recorded in the entry.
 
@@ -457,6 +457,8 @@ Not verified:
 - **S233:** FamilySearch, [FamilySearch Indexing user guide](https://broadcast.lds.org/elearning/FHD/Local_Support/FamilySearchIndexing/EN/fsi_user_guide.pdf#page=52), May 2014. Frozen p. 52, Copying from a Previous Field and Record, read 2026-12-20. The guide describes reading repetition marks from the same field on the preceding row and gives a place field as an example. No specific Ohio entry was checked.
 - **S234:** Rhode Island Department of State, State Archives, [Vital Records, 100-RICR-40-00-1](https://rules.sos.ri.gov/Regulations/Part/100-40-00-1). Frozen 100-RICR-40-00-1 § 1.3(A)(6), (9) and (10) read 2026-12-20. The definitions date the state filings to 1853 and distinguish municipal originals from the digital copies the Department of Health sent to local registrars. Town-specific holdings were outside this review.
 
+- **S235:** Rhode Island State Archives, [Discover Your Family Story](https://www.sos.ri.gov/divisions/state-archives/discover-your-family-story). Step 2, What is Available, vital records referral read 2026-12-20. Refers births and marriages under 100 years old and deaths under 50 years old to the Department of Health’s Office of Vital Records. The page supplies a referral. Exact custody, eligibility and individual entries were outside this check.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -521,3 +523,4 @@ Not verified:
 - MyHeritage, S227 — Public collection descriptions paraphrased with attribution (adapted)
 - Kinprove procedural synthesis using agency, archive, county and research-project sources S219 to S226 and S228 to S232 — FSL-1.1-MIT (kinprove-original)
 - FamilySearch and Rhode Island Department of State, State Archives (S233–S234) — Indexing instructions and record definitions paraphrased with attribution (adapted)
+- Rhode Island State Archives (S235) — Family-history referral paraphrased with source attribution (adapted)
