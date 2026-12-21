@@ -354,10 +354,12 @@ shared with others. Refer to them by role, for example "a witness".
 
 - `recipes/ancestry-record-search-recovery.md` — Recover Ancestry records a search missed by checking collection scope and coverage before loosening dates, places or names.
 - `recipes/ancestry-accepted-hint-cleanup.md` — Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person.
-- `recipes/ancestry-pro-tools-tree-worklists.md` — Build place or tag worklists, audit Tree Checker flags, and review the scope of Ancestry Pro Tools maps and charts.
+- `recipes/ancestry-pro-tools-tree-worklists.md` — Build place or tag worklists, organize census neighbors and sources in Networks, audit Tree Checker flags, and verify Ancestry Pro Tools maps and charts.
 - `recipes/ancestry-gallery-albums.md` — Build a regional or visit album from existing tree media and recover items missing from a person’s Gallery.
+- `recipes/ancestry-browser-audio-upload.md` — Clear an audio file and its details for the intended tree and audience, then verify the saved Gallery item.
 - `recipes/ancestry-tree-navigation-and-scope.md` — Choose a pedigree, family or list view and inspect relationship visibility before interpreting missing people in an Ancestry tree.
 - `recipes/ancestry-duplicate-profile-reconciliation.md` — Confirm that two Ancestry profiles represent the same person, then reconcile their relationships and cited alternate facts through the web merge.
+- `recipes/ancestry-tree-invitation-and-access-audit.md` — Send a tree invitation through a verified route, recover a failed invitation, and recheck saved tree access.
 
 ### FamilySearch
 
