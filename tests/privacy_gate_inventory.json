@@ -8491,6 +8491,12 @@
  },
  {
   "recipe": "ai-for-documentary-records.md",
+  "kind": "export",
+  "action": "build the delivery copy",
+  "checkpoint": "Preparing a ChatGPT photo attachment can write a delivery copy, autosave or recovery file containing identifying image data."
+ },
+ {
+  "recipe": "ai-for-documentary-records.md",
   "kind": "third-party-tool",
   "action": "For a first pass on a historical photograph",
   "checkpoint": "The photograph and any follow-up names, family details, document excerpts or comparison photos go to OpenAI through ChatGPT."

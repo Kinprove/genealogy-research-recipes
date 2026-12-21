@@ -1275,6 +1275,25 @@ class InventoryTests(unittest.TestCase):
                                  "on FamilySearch", "if the consent basis is unknown", audience, pending):
                     self.assertIn(required, gate)
                 self.assertIn("verifying any required interview release", before_action)
+        playback_gate = "(#clear-playback-for-an-interview-check)"
+        deleted = recovery[:recovery.index("compare its actual image, complete story or audio")]
+        self.assertIn("Before opening a deleted interview candidate for audio comparison", deleted)
+        self.assertIn(playback_gate, deleted)
+        self.assertIn("Keep the player closed and recovery pending", deleted)
+        replacement = recovery.split("Use the replacement steps only", 1)[1].split("Compare its complete image", 1)[0]
+        self.assertIn(playback_gate, replacement)
+        self.assertIn("that exact recording, listener and comparison purpose", replacement)
+        self.assertIn("Keep the replacement pending if playback clearance is missing or unclear", replacement)
+        playback = section(text, "#### Clear playback for an interview check")
+        self.assertIn("the exact listener to hear the exact recording or excerpt for the intended inspection purpose on that route", playback)
+        self.assertIn("Hold playback and leave the item unverified", playback)
+        saved = section(text, "#### Check a saved Memory before contacting viewers")
+        storage = saved[:saved.index("first inspect **Information > Visibility**")]
+        self.assertIn("including an original found in Gallery or My Archive", storage)
+        self.assertIn("FamilySearch may continue storing the exact recording, excerpt or transcript", storage)
+        self.assertIn("Check storage separately from permission to play the recording or let viewers read the text", storage)
+        self.assertIn("seek separate authorization for removal of the exact item or affected material", storage)
+        self.assertIn(playback_gate, storage)
         restore_gate = recovery.split("Before restoring a deleted Memory,", 1)[1].split("\n\n", 1)[0]
         self.assertIn("For every interview that could become reachable", restore_gate)
         self.assertIn("interviews reachable through returning profile, tag or album associations, including after a photo restoration",
@@ -1516,7 +1535,13 @@ class InventoryTests(unittest.TestCase):
         photo = text.split("The photograph and any follow-up names, family details", 1)[1].split(
             "Before starting Live on Android", 1
         )[0]
+        checkpoint = "Preparing a ChatGPT photo attachment can write a delivery copy, autosave or recovery file containing identifying image data."
+        action = "build the delivery copy"
+        self.assertIn({"recipe": "ai-for-documentary-records.md", "kind": "export",
+                       "action": action, "checkpoint": checkpoint}, INVENTORY)
+        check_entry(text, "export", action, checkpoint)
         prep = photo.index("Before the first ChatGPT attachment or any follow-up with a photo")
+        self.assertIn("the actual local working, export and recovery destinations, including their sync and backup settings", photo[photo.index(checkpoint):prep])
         first = photo.index("For a first pass on a historical photograph")
         follow_up = photo.index("For the follow-up, prepare the evidence and prompt locally")
         for required in (
