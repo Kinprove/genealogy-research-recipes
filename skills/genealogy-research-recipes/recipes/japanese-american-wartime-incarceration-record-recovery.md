@@ -26,7 +26,7 @@ For a person independently known to have been born in a WRA camp, go directly to
 
 NARA identifies Evacuee Summary Data Cards as useful for people who left the centers before the final rosters, including early departure for work or service. [S1]
 
-NARA’s guide directs researchers to AAD for the data cards. After clearing the checkpoint, search the named data-card collection in AAD and compare any found entry with independently known particulars. Record the intake entry and locator; a roster miss does not establish a departure date or reason. [S4 @2026-12-21]
+NARA’s guide directs researchers to AAD for the data cards. After clearing the checkpoint, search Records About Japanese Americans Removed During World War II in AAD and compare any found entry with independently known particulars. Record the intake entry and locator; a roster miss does not establish a departure date or reason. [S4 @2026-12-21]
 
 Use NARA microfilm M1865, RG 210, to choose the center’s final accountability roster and applicable roll or volume. The roll list gives volumes I and II for Heart Mountain on roll 5 and Tule Lake on roll 10; check both where applicable. Compare a matching line’s name and other identifying details, including family number or birth date if given. Record separately the stated departure category, date and destination. Treat a named transfer destination as a lead to another center’s roster, and seek separate evidence for a reported death. Record blank or unreadable fields and leave the reason for an unlocated departure open. [S2]
 

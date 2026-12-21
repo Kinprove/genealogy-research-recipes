@@ -20186,7 +20186,7 @@
  {
   "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
   "kind": "third-party-tool",
-  "action": "After clearing the checkpoint, search the named data-card collection in AAD",
+  "action": "After clearing the checkpoint, search Records About Japanese Americans Removed During World War II in AAD",
   "checkpoint": "A name or other entered identifier goes to NARA’s AAD or catalogue search."
  },
  {
@@ -20234,7 +20234,13 @@
  {
   "recipe": "guild-one-name-study-recovery.md",
   "kind": "third-party-tool",
-  "action": "clear the separate locator query and try the Guild’s Marriage Locator",
-  "checkpoint": "A surname query goes to the Guild’s search service."
+  "action": "after clearing the locator checkpoint enter its year, quarter, volume and page in the Guild’s Marriage Locator",
+  "checkpoint": "The Marriage Locator receives the GRO index reference."
+ },
+ {
+  "recipe": "south-carolina-huguenot-lineage-eligibility.md",
+  "kind": "third-party-tool",
+  "checkpoint": "A surname entered in the Society’s ancestor search may disclose a family research lead.",
+  "action": "after clearing the checkpoint enter the approved surname in the search field"
  }
 ]

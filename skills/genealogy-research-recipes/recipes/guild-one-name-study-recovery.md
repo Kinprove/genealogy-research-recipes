@@ -38,9 +38,13 @@ Check a census schedule or pension file cited by a study document when the under
 
 ## Search Guild indexes
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> A surname query goes to the Guild’s search service. Apply the [privacy gate](../SKILL.md#privacy-gate) for the exact query and destination before supplying it. Verify any living-person permission. Clear the terms and destination again before a separate Marriage Locator query.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A surname query goes to the Guild’s search service. Apply the [privacy gate](../SKILL.md#privacy-gate) for the exact query and destination before supplying it. Verify any living-person permission.
 
-For a historical surname and the record type you seek, use the Guild’s documented **Surname Search** after clearing the checkpoint. The guide identifies Global Marriages, Inscriptions and Modern Newspaper indexes as public and reserves other index access for members. Check an applicable hit against the underlying record. When an England and Wales GRO marriage reference has a volume and page but the public marriage index misses, clear the separate locator query and try the Guild’s Marriage Locator, then check any proposed church against the marriage record. Record each examined index’s actual coverage and leave unlocated items open. [S3 @2026-12-20]
+For a historical surname and the record type you seek, use the Guild’s documented **Surname Search** after clearing the checkpoint. The guide identifies Global Marriages, Inscriptions and Modern Newspaper indexes as public and reserves other index access for members. Check an applicable hit against the underlying record. [S3 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Marriage Locator receives the GRO index reference. Clear the exact year, quarter, volume and page and their destination through the [privacy gate](../SKILL.md#privacy-gate) before entering them.
+
+When an England and Wales GRO marriage reference is available and the public marriage index misses, after clearing the locator checkpoint enter its year, quarter, volume and page in the Guild’s Marriage Locator. Check any suggested church against the marriage record. Record each examined index’s actual coverage and leave unlocated items open. [S4 @2026-12-21]
 
 ## Sources
 
