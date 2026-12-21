@@ -1343,6 +1343,7 @@ class InventoryTests(unittest.TestCase):
         album = recovery.split("If restoration returns a Memory to an album", 1)[1].split("\n\n", 1)[0]
         self.assertIn("(#verify-album-access-from-affected-memories) from the restored item and from each affected existing item", album)
         self.assertIn("even when no addition or album-link delivery is planned", album)
+        self.assertIn("(#verify-previously-distributed-album-links)", album)
         self.assertIn("Hold dependent sharing until the applicable results are verified and any unapproved access is resolved", album)
         story = section(text, "### Write a story with photos")
         story_gate = story.split("<!-- privacy-gate: upload, link, publish -->", 1)[1].split("\n\n", 1)[0]
@@ -1489,6 +1490,12 @@ class InventoryTests(unittest.TestCase):
         before_attach = story[:story.index("choose **Attach to Tree**")]
         self.assertIn("establish independent access with the saved name-only tag in place before the second save", before_attach)
         self.assertIn("Keep the profile link pending if the updated check cannot be cleared or completed", before_attach)
+        name_only = verify.split("After a name-only save on a shared Memory", 1)[1]
+        name_only = name_only.split("After a profile attachment,", 1)[0]
+        self.assertIn("including when the name alone is the approved final tag", name_only)
+        self.assertIn("(#use-a-current-viewer-access-result) for each affected audience", name_only)
+        self.assertIn("a separately cleared viewer and a current result from after that save", name_only)
+        self.assertIn("Verify the exact displayed wording and absence of a linked profile from the viewer’s account separately from whether the Memory opens", name_only)
         linked = verify.split("After a profile attachment,", 1)[1]
         self.assertIn("(#use-a-current-viewer-access-result)", linked)
         self.assertIn("a separately authorized independent result from each affected audience after that save", linked)
@@ -1782,6 +1789,16 @@ class InventoryTests(unittest.TestCase):
         self.assertIn("both newly added Memories and retained Memories whose viewers could find a changed album", linked_route)
         self.assertIn("starting from each affected Memory separately from an album-link result", linked_route)
         self.assertIn("Hold sharing if any required route remains unverified", linked_route)
+        previous = section(album, "#### Verify previously distributed album links")
+        previous_action = "ask the verified earlier recipient to check the previously distributed album URL"
+        previous_gate = "Checking a previously distributed album link may expose changed membership and family associations to the recipient."
+        self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",
+                       "action": previous_action, "checkpoint": previous_gate}, INVENTORY)
+        check_entry(previous, "contact", previous_action, previous_gate)
+        self.assertIn("including restoration or removal", previous)
+        self.assertIn("even when no new link is being sent or no previous exposure was observed", previous)
+        self.assertIn("from after the latest membership change", previous)
+        self.assertIn("Hold dependent sharing if any applicable route, audience or result remains unverified", previous)
         contributor_checkpoint = "A corrective request to a Memory contributor can disclose the affected item, access incident and family associations."
         contributor_action = "ask that verified contributor to handle the authorized restriction and confirm the saved result"
         self.assertIn({"recipe": "familysearch-practical-record-workflows.md", "kind": "contact",

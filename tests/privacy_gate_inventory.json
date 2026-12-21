@@ -5714,6 +5714,12 @@
  {
   "recipe": "familysearch-practical-record-workflows.md",
   "kind": "contact",
+  "action": "ask the verified earlier recipient to check the previously distributed album URL",
+  "checkpoint": "Checking a previously distributed album link may expose changed membership and family associations to the recipient."
+ },
+ {
+  "recipe": "familysearch-practical-record-workflows.md",
+  "kind": "contact",
   "action": "ask a separately cleared, independent Memory viewer to check the album from the exact affected Memory",
   "checkpoint": "Checking the album through an affected Memory can disclose the item, album and reachable family associations."
  },
