@@ -4,13 +4,13 @@ title: "Find and interpret records of Jewish hometown societies"
 summary: "Document roles in Jewish hometown societies and trace Yizkor book production records, including Luboml photographs and committee circulars."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "JEWISH-LANDSMANSHAFT-RECORD-RECOVERY-01", "text": "Keep birthplace, formal membership and participation as separate findings."}]
 handoff: ["burial-evidence-packet", "immigrant-congregation-origin-records", "evidence-proof-judgment", "published-book-catalogue-and-full-text-discovery"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["historical society catalogues and records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["historical society catalogues and records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
 router: {"section": "Central and Eastern Europe", "group": "Jewish records", "order": 1226}
 ---
 
@@ -25,6 +25,10 @@ To read a cited Yizkor page, use the [NYPL and Yiddish Book Center lookup](publi
 According to the presenter, read **landsmanshaft** as a hometown association in this setting [S1†]. Search by the society’s name and the town named in it. According to the presenter, after a miss check parallel societies for the town, including a religious society, a young men’s society, a Workmen’s Circle branch and any group tied to a particular New York neighborhood [S1†]. The collection guides distinguish these organizations and their archival records [S2] [S3] [S7].
 
 Use the Center for Jewish History guide to check YIVO’s RG 123 by society and folder and to check separately catalogued collections. Copy the full title, record group and folder or other locator. Use the Jewish Genealogical Society index to match alternate organization names to their own locators before merging search results [S2 @2026-12-12] [S7 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: contact --> Confirm the Center for Jewish History Research Inquiries recipient and access, and limit the reply scope to collection or folder guidance. Clear the exact society name, book title, edition, page, sender’s name and reply address for that recipient before sending. Keep all private family information and photographs local and obtain any required living-person permission. Keep the draft local if any condition remains unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If you cannot locate the relevant collection or folder, draft an inquiry limited to the public society name, book title, edition and page. Ask for the collection or folder reference. The Center for Jewish History lists a separate Research Inquiries channel on its Contact Us page and advises specific questions for its reference team. After obtaining the user’s approval for the exact message and clearing the checkpoint, send the inquiry to the verified Research Inquiries address. Keep any referral as a lead until you can inspect the referenced material. [S12 @2026-12-22] [S13 @2026-12-22]
 
 ## Read admission, participation and office separately
 
@@ -47,6 +51,8 @@ According to the presenter, check annual-ball and anniversary souvenir journals 
 For a hard-to-read photograph in the 1997 English edition of *Luboml: The Memorial Book of a Vanished Shtetl*, record the page and caption. Start with Series 3 (Photographic prints) of the Aaron Ziegelman Foundation collection, AFC 2003/002, at the Library of Congress’s American Folklife Center. The finding aid lists the book manuscript, original photographs and copies at collection level. Compare any candidate print with the book image and caption, and record its item reference and whether the description identifies it as an original or a copy. Until then, leave the link to the published photograph open. [S9 @2026-12-19]
 
 If a society issued a circular for a proposed Yizkor book, record whom it addressed, when and what it requested. For Krzepice, the committee’s circular on pp. 3–5 of the prospectus is dated Nisan 5723 (March/April 1963). It appeals to people from Krzepice around the world for recollections, photographs and documents. Use those requests to identify what the committee was collecting. Look for separate evidence that the materials were received or published. [S10]
+
+Check whether the specific appeal led to a published edition before looking for contributor credits. The Center for Jewish Art catalogue reports that the book proposed in the Krzepice committee’s 1963 appeal remained unpublished. For that appeal, look for a dated receipt, letter or committee record showing that a specific item reached the committee. [S11]
 
 ## Sources
 

@@ -10,7 +10,7 @@ guardrails: [{"id": "CITY-DIRECTORY-OBSERVATION-WORKFLOW-01", "text": "A gap in 
 handoff: ["land-index-book-series-recovery"]
 checked: "2026-10-07"
 checked_basis: "checked 7 October 2026"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Land, tax, probate and directories", "order": 3730}
 ---
 
@@ -263,6 +263,8 @@ For a German name in 1854 Paris, follow CompGen's lead to the *Adressbuch der De
    or post office rather than another given name; retain the correction and the original index value.
    Check the source image for ditto marks before splitting an indexed name. One index combined two people whose names the directory printed separately [S11]. Create one observation per printed person, expand the ditto only from its referenced line and retain the original index row for comparison.
 
+Based on the available excerpt, a San Antonio preservation handout illustrates `r` as renter and `rear` as an accessory dwelling or multifamily address. Preserve `rear` in the printed address when it distinguishes a dwelling at the same house number. Check the edition’s own key before expanding `r` and record any confirmed renter status separately. This guidance is based on the available excerpt. [S270]
+
    If a county taxpayer list gives a post office after the name, label it as a post office and leave the residence address unknown unless the entry supplies it separately [S3].
 
    In a 1913 trade listing for a Kremenchug hotel, readers interpreted «Александровск., д. Соловья» as a street and a house owner, although the first reader had taken it for a town and village [S15]. Transcribe the address literally, check the edition’s key for «д.» and keep the proposed owner separate from the hotel operator until the expansion is verified.
@@ -283,6 +285,8 @@ from the printed name.
 When a CompGen address-book project supplies a place match in the *Geschichtliches Ortsverzeichnis* (GOV), check it against the directory section and the GOV names and jurisdictions for that period [S134], [S135]. Keep the printed locality and the checked GOV identifier in separate fields. Leave the identifier unresolved when several places fit.
 
 Compare historical German office and occupation titles from CompGen address-book entries against a local copy of OhdAB [S134], [S136]. Keep the printed title separate from the OhdAB term and identifier. Assign only the most specific category the printed wording supports, and leave the classification open if none fits.
+
+Transcribe *Bäckergeselle* as printed and record “journeyman baker” as a separate gloss. Retain the journeyman rank when comparing occupations across editions. Leave rank open when the entry gives only *Bäcker*. [S271]
 
 For an unclear dealer's title in a historical Manchester-area directory, test *fent dealer* as a possible reading, following the suggestion from the available excerpt [S233†]. Check the lettering against any matching entry for the person or firm in the trade or street list. Worrall's Bury listings use *fent dealer* [S234], and a period Cheshire glossary defines *fents* as cloth remnants [S235]. Keep the literal transcription and record the cloth-remnant gloss separately when the full title is confirmed.
 
@@ -330,6 +334,12 @@ When people with the same or similar names could be confused, search for the sub
 When same-name directory listings differ in occupation, compare each listing's residential street and house number with the addresses in the subject's children's birth records, following Emily Garber's comparison from the available excerpt [S257†], [S258]. Check the named parents and what the address field describes before treating it as their residence [S259]. Use a matching residence to support the listing for the corresponding period. Leave an earlier same-name listing at a different address unassigned until evidence connects it to the same person.
 
 When two immigrants' directory entries share an initial or abbreviated given name, compare the printed forms in edition order with the given names spelled out in a passenger list, as in the case from the available excerpt [S167†], [S168]. Compare each candidate's documented birth year with the interval implied by the census age on its reference date [S171]. Keep the literal names on their dated rows and leave the census link open if the names and ages still fit both candidates.
+
+If a plausible directory entry has an extra given-name initial and the death may have been registered in Hamburg, identify the historical registry office and year before choosing a death index. Use the office-specific index for the formerly Prussian areas from 1874 through 1937. Use the *Generalregister* for old Hamburg from 1876 and for the formerly Prussian areas from 1938. When you have the relevant index, look up the surname locally and compare the indexed given names with the directory initial. [S272]
+
+**Privacy gate:** <!-- privacy-gate: request --> Verify the Hamburg archive’s request channel, access and return scope for a copy of one death entry. Before sending the order reference, register year, entry number and any required requester name and return address to the archive, clear all identifying data and obtain permission from each living person whose details would be sent. Keep the work local if any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Use the registry office, register year and entry number to locate the volume’s order reference in the Hamburg State Archives’ death-register finding aid for fonds 332-5. If the archive confirms the single-entry copy route and access, obtain the user’s approval for the exact request and clear the checkpoint before you request a copy of that death entry from the Hamburg State Archives using the order reference, register year and entry number. Compare the entry with the known evidence and leave the directory listing unassigned if several people still fit. [S272 @2026-12-20]
 
 For a historical U.S. passenger manifest, use the stated final destination to choose the city directory [S242]. Browse the earliest available editions whose coverage could include the passenger after arrival, then the successive editions [S241]. Copy the passenger's listed address, occupation and any boarding status with each edition [S243]. Treat the manifest destination and any contact address as leads to residence.
 
@@ -388,6 +398,8 @@ provisional until the records support that person's identity.
 For a supported same-block or building question, retain each literal building and unit number,
 including fractional addresses. Compare dated street/reverse entries and stable-neighbor
 context before choosing between a move, unit conversion, renumbering or error. At 530 and 530½ W. Sycamore, a researcher reported a former two-unit house later restored to a single residence [S23]. Keep both literal numbers and record the evidence for any proposed correspondence.
+
+For suspected Chicago renumbering, choose the guide by location: start with the separate 1911 table inside the Loop and the 1909 conversion guide outside it. Find the street and check both column groups for the old house number and its listed equivalent. If the number is absent, check the street-name changes guide. On north–south streets south of Roosevelt Road and east of the Chicago River, account for numbers retained from the 1880 adjustment. Verify a proposed match with a dated directory or map. If the site may have been vacant in 1909, use a pre-1909 directory or map to look for cross streets. If the evidence places only the block, leave the building, unit and any move unresolved. [S273]
 
 Before treating the present building at that address as the historical dwelling, compare its
 construction date with the record date and retain the construction-date source. An unverified

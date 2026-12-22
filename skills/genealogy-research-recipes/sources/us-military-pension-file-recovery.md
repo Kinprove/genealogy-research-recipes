@@ -363,7 +363,7 @@ The linked routing, request-receipt and image/timeline schemas are original synt
 
 - **S149:** Ancestry, [Revolutionary Pensioners of 1818](https://www.ancestry.com/search/collections/48144). Public collection search and browse page read 2026-11-22 for the title under which to find the report. Individual entries and signed-in access were not checked.
 
-- **S150:** Trevor K. Plante, National Archives, [The National Home for Disabled Volunteer Soldiers](https://www.archives.gov/publications/prologue/2004/spring/soldiers-home.html). Historical Registers section read 2026-11-22 for branch admission and discharge dates, pension rate and certificate notes.
+- **S150:** Trevor K. Plante, National Archives, [The National Home for Disabled Volunteer Soldiers](https://www.archives.gov/publications/prologue/2004/spring/soldiers-home.html). Historical Registers section read 2026-11-22 for branch admission and discharge dates, pension rate and certificate notes. Retrieved 2026-12-20 UTC. Genealogical Research, paragraphs on branch registers, M1749 and missing registers Retrieved 2026-12-20 UTC. Genealogical Research, paragraphs on the assigned Home number, Military History and General Remarks.
 
 - **S151:** U.S. Comptroller General, [A-56259, 14 Comp. Gen. 115](https://www.gao.gov/products/56259-0). Decision read 2026-11-22 for a case in which pension payments were routed through the facility and reduced during a hospital stay. The decision does not decode any other veteran's medical notation.
 
@@ -551,6 +551,10 @@ The linked routing, request-receipt and image/timeline schemas are original synt
 
 - **S243:** U.S. Bureau of Pensions, [Card Records in Use in the Bureau of Pensions, 1916](https://upload.wikimedia.org/wikipedia/commons/9/9c/Card_records_in_use_in_the_Bureau_of_pensions%2C_1916_%28IA_cardrecordsinuse00unitrich%29.pdf#page=60), U.S. Government Printing Office, 1916. The numerical-record description and certificate-series descriptions were read 2026-12-12 for the structure of the numerical cards, the scope of the Old War class and its distinction from the War of 1812 service-pension class.
 
+- **S244:** [www.archives.gov — M848 pamphlet, printed p. 2 / PDF p. 4, detached-warrant stubs paragraph and warrant paragraph item](https://www.archives.gov/files/research/military/army/dc/m848.pdf#page=4). Retrieved 2026-12-20 UTC. M848 pamphlet, printed p. 2 / PDF p. 4, detached-warrant stubs paragraph and warrant paragraph item (5).
+
+- **S245:** [revwarapps.org — s37998](https://revwarapps.org/s37998.pdf#page=1). Retrieved 2026-12-20 UTC. C. Leon Harris transcription of John Harris pension file S37998, page 1, Tyler County Court declaration of 14 September 1818, first paragraph.
+
 ## Credits
 
 - Judy G. Russell, The Legal Genealogist blog, posts cited as S20, S189, S195, S197 and S209 — Third-party blog with no explicit licence. Paraphrased with attribution (adapted)
@@ -618,3 +622,5 @@ The linked routing, request-receipt and image/timeline schemas are original synt
 - Nicole Elder Dyer, Family Locket post cited as S241 — Third-party article. Paraphrased with attribution (adapted)
 - Fold3, announcement reprinted by the Arkansas Genealogical Society, cited as S242 — Third-party publication. Paraphrased with attribution (adapted)
 - U.S. Bureau of Pensions, manual cited as S243 — U.S. government publication. Paraphrased with attribution (adapted)
+- `www.archives.gov` — M848 pamphlet, printed p. 2 / PDF p. 4, detached-warrant stubs paragraph and warrant paragraph item  (S244) — Source material paraphrased with attribution (adapted)
+- revwarapps.org — s37998 (S245) — Source material paraphrased with attribution (adapted)

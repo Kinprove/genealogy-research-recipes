@@ -105,6 +105,8 @@ citations and certification rubrics are not reproduced. Checked 2026-10-07.
 
 - **S23:** Elizabeth Shown Mills, [Skillbuilding: Analyzing and Reviewing Published Sources](https://bcgcertification.org/skillbuilding-analyzing-and-reviewing-published-sources), Board for Certification of Genealogists, *OnBoard* 3 (May 1997), 16. Compiled histories and genealogies guidance read 2026-12-12. Mills checks the preface for the compiler’s methods and checks individual statements for specific source citations. A general list of sources leaves the origins of particular statements unclear.
 
+- **S24:** [genealogysstar.blogspot.com — rootstech connect 2022 goldiemaycom](https://genealogysstar.blogspot.com/2022/03/rootstech-connect-2022-goldiemaycom.html). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - George Franklin McNeil (S22) — Community example paraphrased with attribution (adapted)
@@ -129,3 +131,4 @@ citations and certification rubrics are not reproduced. Checked 2026-10-07.
 - James Tanner, BYU Family History Library (S2) — Teaching example paraphrased with attribution (adapted)
 - James Tanner, BYU Family History Library (S1) — Teaching example paraphrased with attribution (adapted)
 - Kinprove — original genealogy standards audit synthesis — FSL-1.1-MIT (kinprove-original)
+- genealogysstar.blogspot.com — rootstech connect 2022 goldiemaycom (S24) — Source material paraphrased with attribution (adapted)
