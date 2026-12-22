@@ -620,7 +620,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
 - `recipes/elbe-portuguese-jewish-register-recovery.md` — Find Altona and Glückstadt records by congregation, event and date, and follow supported leads to Amsterdam.
 - `recipes/german-church-register-date-reading.md` — Resolve dates written by feast or named Sunday and verify the calendar a parish register used.
-- `recipes/german-nobility-handbook-recovery.md` — Find the right series, volume and family branch, then follow earlier entries and verify the relationships you recover.
+- `recipes/german-nobility-handbook-recovery.md` — Trace a German noble family through Gotha, GHdA and GGH, then verify the branch and relationships in independent records.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
 - `recipes/berleburg-marriage-contract-recovery.md` — Find a Berleburg Weinkaufsbrief through the groom’s register and use the written terms to establish obligations affecting either family.
 - `recipes/berlin-postwar-family-document-recovery.md` — Look for contributed first-hand documents from postwar Berlin and use the collection’s separate review and publication steps when contributing a record.

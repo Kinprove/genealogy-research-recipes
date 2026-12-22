@@ -1,7 +1,7 @@
 ---
 id: "german-nobility-handbook-recovery"
 title: "Find German Noble Families in the Gotha Handbooks"
-summary: "Find the right series, volume and family branch, then follow earlier entries and verify the relationships you recover."
+summary: "Trace a German noble family through Gotha, GHdA and GGH, then verify the branch and relationships in independent records."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "none"

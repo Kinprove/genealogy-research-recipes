@@ -28,7 +28,7 @@ Identify the parish’s diocese in 1766 and use the National Archives of Ireland
 
 Record each count with its geographic level, denomination and unit as given. The published study describes Richard Stewart’s Louth parish return as counting Protestant and Catholic households by townland. Where an item gives only a parish total, keep it at parish level. [S2]
 
-Where the return names a head of family, copy the name and the religious label as written, with the return locator. Read the headings to distinguish family totals from counts of people within a household, which may include servants. If the counting unit is unclear, preserve the heading and leave the unit open. Record any diocesan summary separately and keep its figures at parish level. [S4]
+Where the return names a head of family, copy the name and the religious label as written, with the return locator. Read the headings to distinguish family totals from counts of people within a household, which may include servants. If the counting unit is unclear, preserve the heading and leave the unit open. Record any diocesan summary separately from the parish return. Keep each figure at the level it reports: record a parish count only where the summary gives that parish, and keep a diocese total with the diocese. [S4]
 
 A teaching worksheet describes the Newchapel item as counting sons above and below 14. Check the item’s own headings and preserve its wording. Leave the classification of a child aged exactly 14 open until the return supports it. [S3]
 

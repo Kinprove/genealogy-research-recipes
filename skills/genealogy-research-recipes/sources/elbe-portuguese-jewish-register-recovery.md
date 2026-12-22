@@ -10,7 +10,7 @@
 
 - **S5:** [projetos.dhlab.fcsh.unl.pt — 55898](https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/55898). Retrieved 2026-12-22 UTC. Reference 1252, Creator / accumulator and Scope and content, files 1 and 2, lines 56–57 and 71–75; and the File 3 paragraph under Scope and content
 
-- **S6:** [zentralarchiv-juden.de — beschreibung dokumentationsprojekte](https://zentralarchiv-juden.de/sammlungen/friedhofsdokumentation/laenderuebergreifende-projekte/beschreibung-dokumentationsprojekte/). Retrieved 2026-12-20 UTC. CASSUTO, first two paragraphs, lines 228–230. The Glückstadt coverage is explicit in the Begräbniswesen paragraph of the Hamburg fonds description
+- **S6:** [zentralarchiv-juden.de — beschreibung dokumentationsprojekte](https://zentralarchiv-juden.de/sammlungen/friedhofsdokumentation/laenderuebergreifende-projekte/beschreibung-dokumentationsprojekte/). Retrieved 2026-12-22 UTC. CASSUTO section, first two paragraphs, which name the Glückstadt cemetery, manuscript 996e and the revised Emden and Glückstadt edition
 
 - **S7:** [beta.archief.amsterdam — joodse genealogie](https://beta.archief.amsterdam/handleiding/joodse-genealogie). Retrieved 2026-12-20 UTC. Sefardiem (voor 1811), Relevante archieven, first bullet, line 46
 
