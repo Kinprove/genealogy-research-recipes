@@ -8,7 +8,7 @@
 
 - **S4:** [projetos.dhlab.fcsh.unl.pt — 53575](https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/53575). Retrieved 2026-12-20 UTC. Bürgerbuch der Stadt Glückstadt, Mc.1, Scope and content, line 73, and System of arrangement, line 100. Retrieved 2026-12-20 UTC. Mc.1, Scope and content and System of arrangement, lines 72–73 and 99–100
 
-- **S5:** [projetos.dhlab.fcsh.unl.pt — 55898](https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/55898). Retrieved 2026-12-20 UTC. Reference 1252, Creator / accumulator and Scope and content, files 1 and 2, lines 56–57 and 71–75
+- **S5:** [projetos.dhlab.fcsh.unl.pt — 55898](https://projetos.dhlab.fcsh.unl.pt/s/wsdroadmap/item/55898). Retrieved 2026-12-22 UTC. Reference 1252, Creator / accumulator and Scope and content, files 1 and 2, lines 56–57 and 71–75; and the File 3 paragraph under Scope and content
 
 - **S6:** [zentralarchiv-juden.de — beschreibung dokumentationsprojekte](https://zentralarchiv-juden.de/sammlungen/friedhofsdokumentation/laenderuebergreifende-projekte/beschreibung-dokumentationsprojekte/). Retrieved 2026-12-20 UTC. CASSUTO, first two paragraphs, lines 228–230. The Glückstadt coverage is explicit in the Begräbniswesen paragraph of the Hamburg fonds description
 

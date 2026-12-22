@@ -303,7 +303,7 @@ S41 to S102 were read on 2026-11-14; the community posts were read both in a sav
 
 - **S203:** [www.blunham.com — index](https://www.blunham.com/big/eng/YKS/WRY/Birstall/index.html). Retrieved 2026-12-20 UTC. The Ancient Parish of BIRSTALL, introductory description and supplementary-place list, followed by Maps and Church Records
 
-- **S204:** [www.nottingham.ac.uk — admittance](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/deedsindepth/copyhold/admittance.aspx). Retrieved 2026-12-20 UTC. Ne D 5296, Manor of Reigate, 11 October 1699, Nottingham’s translation of the admittance, lines 15–17.
+- **S204:** [www.nottingham.ac.uk — admittance](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/deedsindepth/copyhold/admittance.aspx). Retrieved 2026-12-22 UTC. Ne D 5296, Manor of Reigate, 11 October 1699, Nottingham’s translation of the admittance, lines 15–17; and the transcription of Pl E12/6/20/20/6, Mansfield Woodhouse surrender and admittance, 18 April 1826
 
 - **S205:** [www.york.ac.uk — 5tuitions](https://www.york.ac.uk/media/borthwick/documents/5tuitions.pdf). Retrieved 2026-12-20 UTC. Borthwick’s guide to the York Probate Act Books, p. 1 under Tuitions and Curations, pp. 1–2 for the transcribed Liddell and Cooper examples, and p. 3 for recovering a repeated grant date.
 

@@ -6,7 +6,7 @@ kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
 gates: ["privacy-transfer"]
-guardrails: [{"id": "ELBE-PORTUGUESE-JEWISH-REGISTER-RECOVERY-01", "text": "Check actual coverage before interpreting a register miss."}]
+guardrails: [{"id": "ELBE-PORTUGUESE-JEWISH-REGISTER-RECOVERY-01", "text": "Check actual coverage before interpreting a register miss."}, {"id": "ELBE-PORTUGUESE-JEWISH-REGISTER-RECOVERY-02", "text": "A surname or naming pattern alone cannot establish Sephardic origin."}]
 handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
@@ -16,7 +16,7 @@ router: {"section": "Western Europe", "group": "Germany", "order": 1307}
 
 # Recover Portuguese-Jewish records along the Elbe
 
-Start with the town, likely congregation, event and target date. Vital registers, congregational minutes, citizen books and cemetery records answer different questions. Check actual coverage before interpreting a register miss.
+Start with the town, likely congregation, event and target date. Vital registers, congregational minutes, citizen books and cemetery records answer different questions. Check actual coverage before interpreting a register miss. A surname or naming pattern alone cannot establish Sephardic origin.
 
 ## Choose the Altona record series
 
