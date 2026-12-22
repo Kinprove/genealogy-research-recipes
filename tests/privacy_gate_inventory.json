@@ -20395,13 +20395,13 @@
  },
  {
   "action": "Use **Upload a source** in a new notebook or **Add sources** in an existing notebook to upload those files.",
-  "checkpoint": "Before uploading, verify rights for each whole file and confirm the receiving Gemini Notebook, its resulting source set and everyone with access. Clear all identifying data in the exact files and titles together with the notebook’s existing sources, notes and available chat history for that destination and audience. Obtain separate permission for any living person whose information is included, including associates.",
+  "checkpoint": "Before uploading, verify rights for each whole file and confirm the receiving Gemini Notebook, its resulting source set and everyone with access. Clear all identifying data in the exact files and titles together with the notebook’s existing sources, notes and available chat history for that destination and audience. Obtain separate permission for any living person whose information is included, including associates. Where the [consumer-chat rule](ai-for-documentary-records.md#verification--privacy-discipline) applies, evaluate the combined material, filenames and all accessible notebook context for public suitability. If the rule requires a fresh temporary chat, verify that the actual notebook or conversation provides that mode and isolation. Keep the whole upload or question local if public suitability, required mode, isolation or clearance cannot be verified.",
   "kind": "upload",
   "recipe": "notebooklm-fan-club-source-audit.md"
  },
  {
   "action": "Submit the question in that notebook’s Chat.",
-  "checkpoint": "Before sending, verify the destination Gemini Notebook Chat, its return scope and audience. Clear all identifying data in the exact question, selected records and notes, and available chat history together for that destination and audience. Obtain separate permission for any living person whose information is included.",
+  "checkpoint": "Before sending, verify the destination Gemini Notebook Chat, its return scope and audience. Clear all identifying data in the exact question, selected records and notes, and available chat history together for that destination and audience. Obtain separate permission for any living person whose information is included. Where the [consumer-chat rule](ai-for-documentary-records.md#verification--privacy-discipline) applies, evaluate the combined material, filenames and all accessible notebook context for public suitability. If the rule requires a fresh temporary chat, verify that the actual notebook or conversation provides that mode and isolation. Keep the whole upload or question local if public suitability, required mode, isolation or clearance cannot be verified.",
   "kind": "third-party-tool",
   "recipe": "notebooklm-fan-club-source-audit.md"
  },
@@ -20437,7 +20437,7 @@
  },
  {
   "action": "Submit the exact-match CDX lookup with the full address as the `url` value",
-  "checkpoint": "Before sending the full result URL and all its query values to the Internet Archive’s Wayback CDX endpoint (`/cdx/search/cdx`), clear every identifying detail for that destination and obtain permission from each living person identified.",
+  "checkpoint": "Before sending the full result URL and all its query values to the Internet Archive’s Wayback CDX endpoint (`/cdx/search/cdx`), clear every identifying detail for that destination and obtain permission from each living person identified. Verify a server-side filter on the literal original address, including its query values, that restricts the returned rows before submission. An exact CDX key can group different literal originals, and fl restricts fields rather than rows. Keep the lookup local if this literal return scope cannot be verified.",
   "kind": "third-party-tool",
   "recipe": "wayback-genealogy-site-recovery.md"
  },

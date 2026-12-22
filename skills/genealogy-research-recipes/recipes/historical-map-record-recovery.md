@@ -317,7 +317,7 @@ The undated Chicago street-name compilation places former Agnes Avenue within 41
 
 For north–south streets south of Roosevelt Road and east of the Chicago River, the Chicago History Museum guide gives 1880 in its numbering lookup and 1879 in its exceptions section. Leave the transition date open for an affected address until a dated record resolves it. [S102]
 
-On the 1910 U.S. census schedule, column 1 gives the dwelling’s order of visitation and was meant to be entered once per dwelling, even when several families shared it. Use the separately recorded street address for the conversion. If the schedule places the household at the matched dwelling, record presence at the census date and leave the arrival date open until a dated record establishes it. [S755]
+On the 1910 U.S. census schedule, column 1 gives the dwelling’s order of visitation and was meant to be entered once per dwelling, even when several families shared it. Use the separately recorded street address for the conversion. If the schedule places the household at the matched dwelling, record the reported residence as of April 15, 1910. Leave physical presence and the arrival date open until independent dated evidence establishes them. [S755]
 
 **Vacant site at an expected house number.** Compare a distinctive adjoining building’s footprint on the historical plan with the later layout to test the position of the target lot [S262], [S263], [S264]. Keep both rebuilding and renumbering open until dated maps and property records establish which lot the number referred to and what stood there [S262].
 

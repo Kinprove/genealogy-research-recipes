@@ -643,7 +643,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `ancestry-record-search-recovery#C-702bf2294574eb` | custody | 2026-12-20 | 2027-06-18 | S123 |
 | `ancestry-record-search-recovery#C-29195ca918e00d` | platform-ui | 2026-12-20 | 2027-06-18 | S124 |
 | `ancestry-record-search-recovery#C-36765ef38f8cb8` | platform-ui | 2026-12-20 | 2027-06-18 | S124 |
-| `ancestry-record-search-recovery#C-421f89985fdcd4` | custody | 2026-12-20 | 2027-06-18 | S41 |
+| `ancestry-record-search-recovery#C-421f89985fdcd4` | portal-availability | 2026-12-20 | 2027-03-20 | S41 |
 | `ancestry-tree-invitation-and-access-audit#C-ancestry-tree-invitation-audit-roster` | platform-ui | 2026-12-20 | 2027-06-18 | S1, S2 |
 | `ancestry-tree-invitation-and-access-audit#C-ancestry-tree-invitation-independent-visibility` | platform-ui | 2026-12-20 | 2027-06-18 | S1, S3 |
 | `ancestry-tree-invitation-and-access-audit#C-ancestry-tree-invitation-link-privacy` | platform-ui | 2026-12-20 | 2027-06-18 | S1, S2 |
@@ -6376,7 +6376,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `rootsfinder-ancestrees-hint-coverage#C-a2d7e5f0cd01be` | platform-ui | 2026-12-20 | 2027-06-18 | S5, S4 |
 | `rootsfinder-ancestrees-hint-coverage#C-4833d40ac375dc` | portal-availability | 2026-12-20 | 2027-03-20 | S6, S4 |
 | `rootsfinder-ancestrees-hint-coverage#C-dbaa6b588419af` | platform-ui | 2026-12-20 | 2027-06-18 | S4, S3 |
-| `rootsfinder-ancestrees-hint-coverage#C-736982cccea780` | custody | 2026-12-20 | 2027-06-18 | S5 |
+| `rootsfinder-ancestrees-hint-coverage#C-736982cccea780` | portal-availability | 2026-12-20 | 2027-03-20 | S5 |
 | `rootsfinder-ancestrees-hint-coverage#C-91f4559ad062a8` | custody | 2026-12-20 | 2027-06-18 | S5 |
 | `rootsfinder-ancestrees-hint-coverage#C-91b33bcd2ac950` | platform-ui | 2026-12-20 | 2027-06-18 | S5 |
 | `rootsfinder-ancestrees-hint-coverage#C-e430498a9e77ea` | platform-ui | 2026-12-20 | 2027-06-18 | S5 |
