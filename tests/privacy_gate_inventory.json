@@ -20364,8 +20364,8 @@
   "recipe": "probate-case-document-inventory.md"
  },
  {
-  "action": "search the MyHeritage collection by spouse name",
-  "checkpoint": "Verify access to the MyHeritage collection search and exactly what its results return. Limit the query to the spouses’ names and clear all identifying data before submission. Obtain any required living-person permission separately. Keep the work local if any check remains unresolved.",
+  "action": "have the researcher manually search the MyHeritage collection by spouse name",
+  "checkpoint": "Verify access to the MyHeritage collection search and exactly what its results return. Limit the query to the spouses’ names and clear all identifying data before submission. Obtain any required living-person permission separately. Keep the work local if any check remains unresolved. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
   "kind": "third-party-tool",
   "recipe": "texas-county-marriage-licenses-and-returns.md"
  },

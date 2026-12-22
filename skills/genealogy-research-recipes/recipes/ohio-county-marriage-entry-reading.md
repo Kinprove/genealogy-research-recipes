@@ -6,7 +6,7 @@ kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "none"
 gates: []
-guardrails: [{"id": "OHIO-COUNTY-MARRIAGE-ENTRY-READING-01", "text": "Keep the oath, ceremony and filing dates separate even when they coincide."}]
+guardrails: [{"id": "OHIO-COUNTY-MARRIAGE-ENTRY-READING-01", "text": "Keep the oath, ceremony, filing and recording dates separate even when they coincide."}]
 handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
@@ -20,7 +20,7 @@ Use this procedure when an Ohio county marriage entry includes a sworn applicati
 
 ## Match the parties and label each date
 
-Match the parties across the application and the certificate or return. Copy the oath date from the sworn clause, the ceremony date from the officiant’s certification and the filing date from the filing or recording line. Keep the oath, ceremony and filing dates separate even when they coincide. If a section is missing or unreadable, leave its date open and check the full entry. [S1]
+Match the parties across the application and the certificate or return. Copy the oath date from the sworn clause, the ceremony date from the officiant’s certification and the filing date from an explicit filing line and the recording date from an explicit recording line. Keep the oath, ceremony, filing and recording dates separate even when they coincide. Leave a filing date open if the line establishes only recording. If a section is missing or unreadable, leave its date open and check the full entry. [S1]
 
 In the published transcription of Trumbull County marriage entry no. 12523, the oath and ceremony are both dated 15 February 1926. The filing and recording line is dated 23 July 1926. Check the transcription against the county record before citing the original. [S1]
 
