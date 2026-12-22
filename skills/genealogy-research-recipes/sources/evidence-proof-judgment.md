@@ -476,7 +476,7 @@ Maintenance note, 2026-11-16: comparing a unit's collective residences and dated
 
 382. Paul D. McDermott and Ronald E. Grim, *Gustavus Sohon’s Cartographic and Artistic Works: An Annotated Bibliography*, Library of Congress (2002), pp. 4–6 — <https://wwws.loc.gov/rr/geogmap/pdf/plp/occasional/OccPaper4.pdf#page=11> — inventory methods and examples read 2026-12-11. The compilers mark undated material and bracket any probable dating they supply. Rights: cited reference, not reproduced. <!-- markdownlint-disable-line MD029 -->
 
-383. Nicole Elder Dyer and Diana Elder, *RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones*, Family Locket (2026-11-30) — <https://familylocket.com/rlp-438-review-of-mastering-genealogical-proof-2nd-edition-by-tom-jones/> — published community transcript’s guardianship and will discussion read 2026-12-11. Elder describes checking the wards against the children named in candidate wills and using explicit in-law and cousin relationships to distinguish same-named men within one will. The underlying records were not independently inspected and Elder describes the correlation as ongoing. Rights: cited reference, not reproduced. <!-- markdownlint-disable-line MD029 -->
+383. Nicole Elder Dyer and Diana Elder, *RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones*, Family Locket (2026-11-30) — <https://familylocket.com/rlp-438-review-of-mastering-genealogical-proof-2nd-edition-by-tom-jones/> — published community transcript’s guardianship and will discussion read 2026-12-11. Elder describes checking the wards against the children named in candidate wills and using explicit in-law and cousin relationships to distinguish same-named men within one will. The underlying records were not independently inspected and Elder describes the correlation as ongoing. Rights: cited reference, not reproduced. <!-- markdownlint-disable-line MD029 --> Retrieved 2026-12-20 UTC. Public source passage
 
 384. FamilySearch, *Maryland, Probate Estate and Guardianship Files, 1796–1940*, collection guide — <https://www.familysearch.org/en/search/collection/1542664> — probate and guardianship record descriptions read 2026-12-11. The guide identifies names and roles that may appear and cautions that some wills omit family members. It does not discuss the Virginia case. Rights: cited reference, not reproduced. <!-- markdownlint-disable-line MD029 -->
 
@@ -900,6 +900,42 @@ Maintenance note, 2026-11-16: comparing a unit's collective residences and dated
 
 - **S1:** Manuel Abranches de Soveral, [Boto](https://www.soveral.info/mas/Boto.htm). Frozen published text read 2026-12-20. Afonso Anes Boto paragraph, the 2 July 1456 pardon and proposed identification with the forest officer. The original pardon and office records were outside the check.
 
+- **S2:** [www.healthychildren.org — How Your Newborn Looks](https://www.healthychildren.org/English/ages-stages/baby/Pages/How-Your-Newborn-Looks.aspx). Retrieved 2026-12-20 UTC. Eyes, first paragraph, first sentence (line 57).
+
+- **S3:** [medlineplus.gov — eyecolor](https://medlineplus.gov/genetics/understanding/traits/eyecolor/). Retrieved 2026-12-20 UTC. Article body, seventh prose paragraph, final sentence (line 54). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S4:** [How to Run a Research Case in a Claude Doc](https://ancestoraudit.substack.com/p/how-to-run-a-research-case-in-a-claude). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S5:** [blogs.loc.gov — using photographs from the liljenquist family collection to learn more about civil war soldiers](https://blogs.loc.gov/teachers/2022/11/using-photographs-from-the-liljenquist-family-collection-to-learn-more-about-civil-war-soldiers/). Retrieved 2026-12-20 UTC. Ronis von Helms’s quoted answer, followed by the paragraph on census and tax records.
+
+- **S6:** [www.evidenceexplained.com — quicklesson 11 identity problems fan principle](https://www.evidenceexplained.com/content/quicklesson-11-identity-problems-fan-principle). Retrieved 2026-12-20 UTC. QuickLesson 11, “Finding Mary,” note 15
+
+- **S7:** [www.scotlandspeople.gov.uk — statutory register births](https://www.scotlandspeople.gov.uk/help-and-support/guides/statutory-register-births). Retrieved 2026-12-21 UTC. Public source text
+
+- **S8:** [www.scotlandspeople.gov.uk — census returns](https://www.scotlandspeople.gov.uk/guides/census-returns). Retrieved 2026-12-21 UTC. Public source text
+
+- **S9:** [The Paper Genealogy Versus the DNA One](https://genealogytipoftheday.com/index.php/2022/12/17/the-paper-genealogy-versus-the-dna-one/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S10:** [www.stat.berkeley.edu — kevin donnelly](https://www.stat.berkeley.edu/~aldous/Real_World/kevin_donnelly.pdf#page=25). Retrieved 2026-12-20 UTC. Donnelly (1983), printed p. 58, PDF p. 25, Table I, Half-sib column at k = 13, using the descent-path definition on printed pp. 48–49.
+
+- **S11:** [njpostalhistory.org — PhilGenbook 2019 03 17 PROT](https://njpostalhistory.org/media/pdf/PhilatelicGenealogy_by_Jim_Miller/PhilGenbook_2019-03-17-PROT.pdf#page=20). Retrieved 2026-12-20 UTC. Philatelic Genealogy, p. 20, “Begin by searching for the recipient and sender in an indexed genealogical source” and “Three key pieces of information,” item 1.
+
+- **S12:** [libguides.mnhs.org — Public source passage](https://libguides.mnhs.org/directories/city). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S13:** [cms-z-assets.familysearch.org — which date is right ladd syllabus](https://cms-z-assets.familysearch.org/3b/cd/bc28562a89124cf36f5f20ad4e9d/which-date-is-right-ladd-syllabus.pdf#page=2). Retrieved 2026-12-20 UTC. Carolyn Ladd, Which Date is Right?, PDF page 2, first bullet and the paragraphs on correlation and conflicting evidence.
+
+- **S14:** [ftp.cdc.gov — hb fun](https://ftp.cdc.gov/pub/Health_statistics/NCHS/Publications/DVD/DVD_3/Misc/hb_fun.pdf#page=28). Retrieved 2026-12-22 UTC. CDC funeral directors handbook PDF p.28, personal facts supplied by informant. Identify same spouse/informant only from actual record.
+
+- **S15:** [Finding Cecilia Nevarez’s Parents in Doña Ana County, New Mexico](https://www.pricegen.com/finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S16:** [www.gov.uk — discover your family history accessible version](https://www.gov.uk/government/publications/discover-your-family-history/discover-your-family-history-accessible-version#death-certificate-help-sheet). Retrieved 2026-12-20 UTC. Death certificate help sheet, item 7. The guide says the informant’s relationship was given after 1875.
+
+- **S17:** [archives.utah.gov — courts](https://archives.utah.gov/research/guides/courts/). Retrieved 2026-12-22 UTC. Utah Division of Archives and Records Service Court Records, Court Case and Document Types, register of actions or docket book. Restrict example to Utah court records and comparable verified record types.
+
+- **S18:** [cms-z-assets.familysearch.org — tamingsamenameresearch syllabus jennyhansen](https://cms-z-assets.familysearch.org/56/f0/462e9d51b7abc35a5179778d878f/tamingsamenameresearch-syllabus-jennyhansen.pdf#page=2). Retrieved 2026-12-20 UTC. Jenny Hansen, Taming Same-Name Research, PDF page 2, Methodology step 2, final paragraph, and step 3 on geography.
+
+- **S19:** [familyrecords.awh.durham.ac.uk — NEI inventory](https://familyrecords.awh.durham.ac.uk/nei/NEI_inventory.pdf#page=11). Retrieved 2026-12-22 UTC. North East Inheritance inventory PDF p.11, specific widow alias on bond and inventory. Follow dates and exact text, no general equivalence.
+
 ## Credits
 
 - Diana Elder and Roberta Estes, cited as sources 172, 634, 636 and 638 — Community articles, paraphrased with attribution (adapted)
@@ -1051,3 +1087,21 @@ Maintenance note, 2026-11-16: comparing a unit's collective residences and dated
 - Graham Coop, The Coop Lab (N658) — source observations paraphrased (adapted)
 - Price Genealogy (N659) — source observations paraphrased (adapted)
 - Manuel Abranches de Soveral (S1) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- `www.healthychildren.org` — How Your Newborn Looks (S2) — Source material paraphrased with attribution (adapted)
+- medlineplus.gov — eyecolor (S3) — Source material paraphrased with attribution (adapted)
+- How to Run a Research Case in a Claude Doc (S4) — Source material paraphrased with attribution (adapted)
+- blogs.loc.gov — using photographs from the liljenquist family collection to learn more about civil war soldiers (S5) — Source material paraphrased with attribution (adapted)
+- `www.evidenceexplained.com` — quicklesson 11 identity problems fan principle (S6) — Source material paraphrased with attribution (adapted)
+- `www.scotlandspeople.gov.uk` — statutory register births (S7) — Source material paraphrased with attribution (adapted)
+- `www.scotlandspeople.gov.uk` — census returns (S8) — Source material paraphrased with attribution (adapted)
+- The Paper Genealogy Versus the DNA One (S9) — Source material paraphrased with attribution (adapted)
+- `www.stat.berkeley.edu` — kevin donnelly (S10) — Source material paraphrased with attribution (adapted)
+- njpostalhistory.org — PhilGenbook 2019 03 17 PROT (S11) — Source material paraphrased with attribution (adapted)
+- libguides.mnhs.org — Public source passage (S12) — Source material paraphrased with attribution (adapted)
+- cms-z-assets.familysearch.org — which date is right ladd syllabus (S13) — Source material paraphrased with attribution (adapted)
+- ftp.cdc.gov — hb fun (S14) — Source material paraphrased with attribution (adapted)
+- Finding Cecilia Nevarez’s Parents in Doña Ana County, New Mexico (S15) — Source material paraphrased with attribution (adapted)
+- `www.gov.uk` — discover your family history accessible version (S16) — Source material paraphrased with attribution (adapted)
+- archives.utah.gov — courts (S17) — Source material paraphrased with attribution (adapted)
+- cms-z-assets.familysearch.org — tamingsamenameresearch syllabus jennyhansen (S18) — Source material paraphrased with attribution (adapted)
+- familyrecords.awh.durham.ac.uk — NEI inventory (S19) — Source material paraphrased with attribution (adapted)

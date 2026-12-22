@@ -278,6 +278,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/source-citation.md` — Write citations that let a reader retrieve the source and see which evidence each citation supports.
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
+- `recipes/fan-club-record-audit.md` — Use the records of friends, associates and neighbors to distinguish people with the same name and test proposed connections.
 
 ### AI and long projects
 
@@ -302,6 +303,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/genealogical-numbering-systems.md` — Decode Ahnentafel, Henry, Register and NGSQ numbers when extracting people and relationships from a pedigree chart, descendancy list or compiled genealogy.
 - `recipes/icapgen-four-generation-project-screening.md` — Screen candidate pedigrees for ICAPGen’s regional, date and linkage requirements before choosing a line for original research.
 - `recipes/pedigree-graph-generation-layout.md` — Build a pedigree graph from parent–child pairs, audit conflicting generation ranks and reduce line crossings without changing the links.
+- `recipes/bcg-kinship-determination-project-scope.md` — Plan a three-generation descending narrative lineage and check that its required kinship proofs cover two generations.
 
 ## Recipes: DNA
 
@@ -960,6 +962,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
 - `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
+- `recipes/lumbee-historical-name-and-recognition-records.md` — Use historical names to find records and read recognition and service provisions as of the date in question.
+- `recipes/us-consular-death-report-recovery.md` — Locate reports of U.S. citizens’ deaths abroad by reporting post, filing period and archival series.
 - `recipes/new-paltz-reformed-church-register-recovery.md` — Locate baptism, marriage and membership entries in the specific digitized registers and their finding aid.
 - `recipes/us-civil-aviation-accident-person-recovery.md` — Match an accident report and its supporting records, then establish a documented person's boarding or outcome separately.
 - `recipes/historical-us-death-certificate-codes.md` — Choose the U.S. mortality classification revision by death year and code system before interpreting an annotation.
@@ -1013,6 +1017,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/virginia-parish-processioning-records.md` — Pair colonial Virginia vestry orders with processioners’ returns to identify adjoining tracts and test a change in landholding.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
 - `recipes/black-revolutionary-war-service-evidence.md` — Test a Black ancestor’s Revolutionary War service on either side and verify individual evidence behind a Black Regiment lead.
+- `recipes/deerfield-1704-household-loss-and-captivity.md` — Read captive entries and identify corrections in the printed table of losses.
+- `recipes/philadelphia-redemptioner-and-indenture-records.md` — Follow a passage debt through payment, binding, assignment and discharge records.
+- `recipes/upland-court-delaware-settler-records.md` — Identify a settler’s role in a dated court entry and look for related proceedings in colonial New York records.
 - `recipes/colonial-north-carolina-land-grant-recovery.md` — Identify the granting authority and distinguish land entries, surveys, headright lists and issued grants.
 - `recipes/south-carolina-huguenot-lineage-eligibility.md` — Check a candidate ancestor against the Society’s documented qualifying categories and trace the required descent links.
 - `recipes/wyoming-valley-susquehanna-company-claims.md` — Distinguish Wyoming Valley company share ownership, settlement and Pennsylvania title by following the relevant lists and tract papers.
@@ -1057,6 +1064,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/texas-ranger-company-service-episodes.md` — Use early Texas Ranger musters, company diaries and county accounts to distinguish enrollment, officer elections, scheduled scouts and recorded service.
 - `recipes/us-korean-war-missing-personnel-recovery.md` — Separate a Korean War casualty finding, memorial inscription and burial, then route a family reference sample through the service casualty office.
 - `recipes/us-war-babes-military-record-request.md` — Check the War Babes request route for a child fathered during overseas U.S. military service and compare candidates’ documented postings.
+- `recipes/us-oss-personnel-file-recovery.md` — Search the OSS personnel series, check the scope of available copies, and trace documented assignments through unit records.
+- `recipes/us-world-war-ii-draft-card-reading.md` — Pair the card images, record what each side says and verify any service lead.
 
 ### Land, courts, law and government
 
@@ -1269,6 +1278,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/repository-photograph-collection-search.md` — Search repository photograph collections for an ancestor, home, shop or community by place and subject.
 - `recipes/historical-photo-xmp-portability.md` — Test embedded face regions and XMP sidecars on local photo copies before migrating genealogy tags between desktop photo managers.
 - `recipes/historical-photo-photoshop-repair-check.md` — Inspect a layered historic photo repair with visibility toggles and aligned Difference previews before accepting repaired regions.
+- `recipes/historical-postcard-issue-and-copy.md` — Match a postcard to a catalogue entry and distinguish original production, mailing and later custody.
+- `recipes/historical-valentine-evidence.md` — Use wording, inscriptions and corroborating records to identify people, objects and occasions in family papers.
 
 <!-- recipe-catalog:end -->
 

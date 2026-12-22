@@ -352,6 +352,8 @@ Check the relationship label against a record that identifies the same people in
 
 When a stepparent or foster relationship is unresolved, read the work, childhood and funeral passages as well as the family lists [S210], [S213], [S214]. If the work passage calls the employer a stepparent, record the work and the stated relationship separately [S210], [S213]. Keep wording about who raised the deceased as a lead and check whether the notice expressly identifies a foster relationship [S210], [S214].
 
+When the evidence shows the deceased left no surviving spouse or children, read funeral coverage for a named chief mourner and newspaper estate coverage for reported heirs. In the private notice table, record each person’s reported role, any stated kinship and any reported residence in separate fields. Use stated relationships as leads to collateral relatives and leave kinship open when the article gives only a role. [S255] [S256]
+
 When a proposed family naming pattern depends on a middle initial, check the person's obituary for the full middle name, including in the body when the headline gives only the initial. Compare the parent named in the notice with independently documented parentage to identify the subject before weighing the expanded name against the pattern [S147], [S148].
 
 When a father's middle initial has competing readings, compare how his name is printed in each child's obituary, following the comparison reported in the video excerpt [S200†]. Use a recurring letter as a lead and check whether the notices are reprints or draw on the same informant before giving the repetition extra weight [S202].
@@ -359,6 +361,8 @@ When a father's middle initial has competing readings, compare how his name is p
 A missing spouse, child, sibling, employer or military service is not evidence that none existed. When a notice mentions two marriages but gives no outcome for the first, search for both a death and a divorce before assigning an end date [S10]. Record the omission with the printed wording. Space, cost and the informant's knowledge can affect what the family includes [S1], [S10].
 
 When a notice gives a count of marriages or mentions children, parents or siblings without naming them, record each reported count and relationship label in the private notice table [S70], [S235]. Compare the reported counts with the marriages and relatives already documented. Leave each unnamed person's identity and any child's link to a particular marriage open until the notice or another record establishes them.
+
+When a reported sibling count remains unexplained, align the census household and available family obituaries in a private table. Use one row per identified sibling and keep each name as printed in its source. Count each identified sibling once, flag tentative name matches, and leave any gap in the tally open. Verify individual parentage separately even when the totals agree. [S257]
 
 Use the survivors list for the children reported as living. Read any separate predeceased passage and check a known omitted child's own death or burial evidence before recording that the child died before the parent [S203]. A daughter missing from her mother's survivors list had died before her, as reported in the podcast transcript [S211†], [S212].
 
