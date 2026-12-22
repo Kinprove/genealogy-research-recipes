@@ -34,9 +34,11 @@ Confirm that the actual database, search history and run history destinations ar
 
 Also check which index the open search window uses. A window connected through **Tools → Connect to ETP server** sends your search text to that server. Before typing an identifying term, confirm that the window searches the local index. If you cannot, stop or switch to a verified local window. [S9 @2026-12-22]
 
-The preview pane and thumbnail view can read a result before you open it. Keep the default detailed list and keep **View → Preview** off while results are unverified. Turn either on only after you have verified the files shown and the program that previews them under the file and program checks below. [S5 @2026-12-22]
+The preview pane and thumbnail view can read a result before you open it. Keep the default detailed list and keep **View → Preview** off for every search and retry, since a new file can enter the results at any time. Open verified candidates one at a time in a verified local viewer. [S5 @2026-12-22]
 
 ## Check which folders are indexed
+
+Everything 1.5 can index file content or properties in the background, which reads files as soon as you add their folder. Before adding a folder, confirm that this indexing is off or excludes the folder. Otherwise, verify that the folder’s files and the filters that read them pass the local-only checks under **Search inside files**.
 
 In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
 
@@ -58,7 +60,7 @@ Before opening any candidate, verify its full path is inside the approved local-
 
 ## Search inside files
 
-Before any `content:` query, verify that the entire candidate scope, including every matching descendant of the selected folder, is local and excludes synced folders, shortcuts and redirected entries. Use filename searches alone if that scope cannot be verified. Also verify that the installed filter for each file type extracts text on this device. A third-party filter reads document content during the search, so it must not send that content elsewhere. Apply the same check before turning on content indexing. If you cannot confirm local extraction, search by filename only. Unless the entire index is verified as local-only, keep the full verified local folder path with its trailing backslash in every query, including retries. Broaden the extension or choose another independently verified local folder if the first restriction may have excluded the file. [S2]
+Before any `content:` query, verify that the entire candidate scope, including every matching descendant of the selected folder, is local and excludes synced folders, shortcuts and redirected entries. Use filename searches alone if that scope cannot be verified. Repeat this check before each content query, since new files can appear. Also verify that the installed filter for each file type extracts text on this device. A third-party filter reads document content during the search, so it must not send that content elsewhere. Apply the same check before turning on content indexing. If you cannot confirm local extraction, search by filename only. Unless the entire index is verified as local-only, keep the full verified local folder path with its trailing backslash in every query, including retries. Broaden the extension or choose another independently verified local folder if the first restriction may have excluded the file. [S2]
 
 After that check, use `content:` to look for text inside files. For example, `"C:\LocalArchive\Downloads\" ext:pdf content:invoice` looks for invoice inside PDFs in that exact verified folder and its subfolders. Everything searches standard text files directly. For formats such as Word and PDF, it uses an installed IFilter to extract searchable text and falls back to reading the file as text if the filter is unavailable. [S2 @2026-12-20]
 
