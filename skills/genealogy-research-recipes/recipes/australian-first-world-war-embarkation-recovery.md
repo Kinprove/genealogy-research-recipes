@@ -24,6 +24,8 @@ Find the soldier on the Australian War Memorial’s unit embarkation roll. Open 
 
 Copy the date and its column label. For a unit-joining date, verify initial enlistment through the attestation or service dossier. Use the embarkation port for the voyage, and the address on enlistment as its own clue to residence. Record next of kin as nominated and copy any stated relationship. Verify kinship separately when the roll gives only a name or address [S1] [S2] [S3].
 
+Read the printed attestation heading and any endorsement together. If a heading for service abroad also bears **HOME SERVICE CERTIFIED**, transcribe both. Record the service named in the commanding officer’s appointment certificate separately from the medical fitness finding. Verify any service abroad from dated service and embarkation records. [S14] [S15]
+
 According to the supplied video excerpt, **POB** stands for place of birth and **POE** for place of enlistment in the First World War Army service-file search result the presenter discusses [S8†]. Record the port of embarkation separately.
 
 ## Follow later service and death
@@ -33,6 +35,8 @@ According to the supplied video excerpt, **POB** stands for place of birth and *
 Find the digitised personnel dossier in the National Archives of Australia’s RecordSearch. Start with the service member’s surname in NameSearch and narrow by service number if needed. Open the matched dossier from its catalogue entry [S3 @2026-12-11] [S12 @2026-12-11].
 
 Read beyond the attestation. Use the service and casualty form (B103) to check embarkation, unit transfers and hospital admissions [S3] [S12]. Look through the dossier for medical examination papers, conduct sheets, correspondence with next of kin and discharge papers where present [S3] [S11] [S12] [S13].
+
+Record each dated period of service separately from the attestation certification. If the dossier shows Home Service followed by AIF service, assign each discharge date to the period identified in the entry. Leave the pairing open if the entry gives a date without enough information to identify the period. [S16]
 
 Carry the service number into the nominal roll. Compare the embarkation unit with the unit attached to a later casualty or discharge, and record the date of each change. Open the Roll of Honour and any accompanying circular for a recorded death [S3 @2026-11-22].
 

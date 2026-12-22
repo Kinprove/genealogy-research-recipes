@@ -15,8 +15,17 @@
 - **S12:** [National Archives of Australia, Army – First World War: 1914–18](https://www.naa.gov.au/explore-collection/defence-and-war-service-records/army-first-world-war-1914-18). The archive documents online access through RecordSearch NameSearch and describes attestation papers, Form B103 and military correspondence. Read the archive’s guide on 2026-12-11 UTC. Its NameSearch shortcut returned a session-expired page during the check.
 - **S13:** [National Archives of Australia, B2455, Quidley Ernest Joseph](https://media.api.aucklandmuseum.com/id/media/public/75e52a4a-ab31-41a5-ac69-ae5f8250cd57/original.pdf#page=15). Auckland War Memorial Museum’s copy of the digitised dossier provides examples of an enlistment medical examination certificate and a conduct sheet. Opened the PDF and read the rendered text for dossier pages 3 and 14 on 2026-12-11 UTC.
 
+- **S14:** [digitize-vwma.s3.amazonaws.com — NAA ItemNumber3076384](https://digitize-vwma.s3.amazonaws.com/I/documents/8352/file/NAA_ItemNumber3076384.pdf#page=6). Retrieved 2026-12-21 UTC. B2455, barcode 3076384, PDF page 6, transcribed attestation heading and red endorsement.
+
+- **S15:** [digitize-vwma.s3.amazonaws.com — NAA ItemNumber3076384](https://digitize-vwma.s3.amazonaws.com/I/documents/8352/file/NAA_ItemNumber3076384.pdf#page=8). Retrieved 2026-12-21 UTC. B2455, barcode 3076384, PDF page 8, transcribed medical examination and commanding officer certificates.
+
+- **S16:** [digitize-vwma.s3.amazonaws.com — NAA ItemNumber3076384](https://digitize-vwma.s3.amazonaws.com/I/documents/8352/file/NAA_ItemNumber3076384.pdf#page=14). Retrieved 2026-12-21 UTC. Physical PDF p.14, printed page 13, particulars of service dated 1928, home and AIF service intervals. Original image read directly.
+
 ## Credits
 
 - Community methods and reference descriptions are paraphrased and attributed above — rights remain with their respective holders (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Australian Defence Records, S8 — Supplied transcript excerpt paraphrased with attribution (adapted)
+- digitize-vwma.s3.amazonaws.com — NAA ItemNumber3076384 (S14) — Source material paraphrased with attribution (adapted)
+- digitize-vwma.s3.amazonaws.com — NAA ItemNumber3076384 (S15) — Source material paraphrased with attribution (adapted)
+- digitize-vwma.s3.amazonaws.com — NAA ItemNumber3076384 (S16) — Source material paraphrased with attribution (adapted)
