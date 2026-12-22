@@ -278,6 +278,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/source-citation.md` — Write citations that let a reader retrieve the source and see which evidence each citation supports.
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
+- `recipes/eye-color-genealogical-evidence.md` — Date eye-color observations and assess what they can contribute to a parentage question.
+- `recipes/kinship-terms-and-pedigree-claims.md` — Evaluate nursing ties, attributed fatherhood and waka connections in family-history sources.
 
 ### AI and long projects
 
@@ -1264,6 +1266,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/repository-photograph-collection-search.md` — Search repository photograph collections for an ancestor, home, shop or community by place and subject.
 - `recipes/historical-photo-xmp-portability.md` — Test embedded face regions and XMP sidecars on local photo copies before migrating genealogy tags between desktop photo managers.
 - `recipes/historical-photo-photoshop-repair-check.md` — Inspect a layered historic photo repair with visibility toggles and aligned Difference previews before accepting repaired regions.
+- `recipes/heraldic-blazon-reading.md` — Interpret a written description of a coat of arms and compare it with an illustration for the same entry.
 
 <!-- recipe-catalog:end -->
 

@@ -939,6 +939,8 @@ to return that theory to pending. When a card has several theories, record statu
 own view. A card can show confirmed when only one theory is confirmed
 [S11 @2026-11-20], [S50 @2026-11-20].
 
+After a rejection already made under the preceding checkpoint and cleared for the exact account, kit, match and theory, the next existing theory moves into view by default. Open its full paths and compare their joins with the private ledger. Carry evidence of a contradiction forward only for the same join. Preserve the remaining theories and review each one separately. A conflicting source calls for further review unless the evidence establishes the contradiction. Check alternative paths before reaching a decision on the theory. [S185 @2026-12-21]
+
 **Check the family group behind each connection, not only the join.** Test the family the
 underlying tree shows against your records and against plausibility. Kessler found two near-namesakes born in 1796 and 1848 recorded as brothers in a theory. The 52-year gap suggested that the younger man might instead be a grandson [S23 @2026-11-14]. Mark the unsupported link `contradicted` or `unresolved`, consider where a generation may have been missed,
 and keep the connections your records support. Two siblings with
@@ -995,6 +997,8 @@ missing from the linked tree. List them for the deceased-only extension above [S
 
 **Use when:** a useful match has no accessible pedigree or its pedigree leaves the connection open.
 
+When either linked pedigree is too sparse to trace the connection, check for a visible Theory of Family Relativity within the exact account, kit and match you are authorized to review. A theory can suggest a candidate common ancestor through other family trees and historical records. Audit the visible paths in workflow 6 and verify the underlying sources and both lines of descent. If no theory is visible, log that for the selected kit and continue with accessible pedigrees and shared matches. [S186]
+
 1. Record whether the tree is absent, private, or inaccessible with the present account. Keep
    those states separate; do not invent ancestors from a surname or ethnicity display.
 2. Use the match-review features available to the kit: ancestral surnames/places and useful
@@ -1036,6 +1040,8 @@ For a birthplace question, record `not_observed` when the match has no accessibl
 birthplace is unshown. Keep the **Locations** country as a residence observation
 [B3 @2026-12-11], [S52 @2026-12-11].
 
+When a match lives in an unexpected region, compare the accessible pedigrees for ancestors there. Use dated records from the relevant generations to test an older migration and a move by the match or their parents as separate possibilities. Consider adoption or a wartime relationship where the place and period fit. Keep the explanation provisional until records support the event and the connecting relationships. [S187]
+
 In **Pedigree View**, look for a woman under her birth surname. If the question turns on a
 married surname, inspect the accessible profile or fuller tree and leave the name unresolved
 if the pedigree is all you have [B3 @2026-12-11], [S114 @2026-12-11].
@@ -1063,6 +1069,8 @@ For a geography question, compare the tester's and match's **Genetic Groups** on
 Match** if that panel is visible. Use a shared group to choose a place to investigate and check it
 against the pedigrees. Keep the branch unassigned until you have evidence for it
 [S43 @2026-11-20], [S45 @2026-11-20].
+
+If a Genetic Group lead brings you to two communities that the pedigrees place near each other in the same period, look for a marriage connecting them on a plausible shared line. Verify the communities’ proximity at the time and the spouses’ identities from historical evidence. Trace both lines of descent to the proposed common ancestor before assigning the branch. [S187]
 
 When **Review DNA Match** shows **Shared Ancestral Places**, compare the localities with the
 documented ancestral places on each side of the tester's tree [S128 @2026-12-11],

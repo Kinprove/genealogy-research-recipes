@@ -28,6 +28,8 @@ Capture both faces locally. Match the manufacturer or advertiser, printed team, 
 
 Keep the card’s issue date separate from its acquisition date. For a card from an identified published issue, use the issue date as a lower bound for acquisition. Record the box label and the issue span, then look for dated inventories, photographs or accounts that identify who acquired, inherited or added particular cards. A late issue bounds when that card could have joined the box. Earlier cards can have arrived in later batches. [S1], [S3]
 
+In your local notes, tie a family interview about ownership to the card or batch the interviewee identifies. Check the reported transfer against any dated evidence for that card or batch. Keep the interview date separate from the transfer date and leave the latter open if the account gives none. With prior consent to record locally, open the recording with both names and the interview date, time and place. Capture the interviewee’s spoken consent. Treat permission to share as a separate decision. [S4]
+
 ## Return packet
 
 Return the issue and the marks that identify it, the earliest and latest issue dates represented in a mixed box, and the evidence for each owner or transfer.

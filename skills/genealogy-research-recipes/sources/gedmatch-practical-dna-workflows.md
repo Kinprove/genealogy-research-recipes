@@ -209,7 +209,7 @@ positions one kit did not test, so the recipe adopts neither.
 ### Kit upload and baseline sources
 
 - **H20:** GEDmatch, [Ancestry DNA | Dive into Your Results](https://www.gedmatch.com/education/ancestry/). Reviewed public help page, opened 2026-09-27. Used for: uploading an existing AncestryDNA raw data file to compare with kits from other testing services. The signed-in upload interface was not tested.
-- **H21:** GEDmatch, [You Look Like Me](https://www.gedmatch.com/you-look-like-me/). Reviewed public web page, opened 2026-09-27. Public page reread 2026-12-18. Used for: the offer of free upload for existing AncestryDNA results. The podcast promotion and profile count are outside the recipe's scope.
+- **H21:** GEDmatch, [You Look Like Me](https://www.gedmatch.com/you-look-like-me/). Reviewed public web page, opened 2026-09-27. Public page reread 2026-12-18. Used for: the offer of free upload for existing AncestryDNA results. The podcast promotion and profile count are outside the recipe's scope. Retrieved 2026-12-20 UTC. “Welcome, You Look Like Me Listeners!,” first paragraph
 - **S31:** [How to Get the Most Out of DNA Matches Without Breaking the Bank](https://www.youtube.com/watch?v=_2rDmfgV4m4), dated 2024-11-17 in the supplied extraction. Reviewed as a community video excerpt only. Tried to open the video page 2026-09-27, but the page could not be retrieved. The supplied transcript excerpt advises reusing an Ancestry autosomal test for free upload and matching through GEDmatch. H3, H20 and H21 independently support the scoped platform statements.
 - **H23:** GEDmatch / Andy Lee, [Are Your Parents Related?](https://www.gedmatch.com/education/are-your-parents-related/). Public tutorial transcript read 2026-12-11. The Genesis demonstration describes a one-kit chromosome view with separate length and marker-count thresholds, 7 cM and 200 consecutive SNPs in the demonstration. One-kit comparison in the public transcript re-read 2026-12-12. Lee explains that the tool compares the tester's maternal and paternal copies. The signed-in interface and current thresholds were not tested.
 - **S32:** Roberta Estes, DNAeXplained, [DNA: In Search of…Signs of Endogamy](https://dna-explained.com/2022/08/11/dna-in-search-ofsigns-of-endogamy/), published 2022-08-11. Community post read 2026-12-11. Estes cautions that short homozygous stretches can occur by chance and suggests inspecting their length and distribution as a lead to distant or recent shared ancestry. Her example shows scattered stretches alongside a summary that did not flag recent relatedness. The prose gives 200 cM and suggests 500 SNPs, but her description of the display and H23 give 200 consecutive SNPs and 7 cM for the historical tool; use each report's own thresholds.
@@ -303,6 +303,10 @@ positions one kit did not test, so the recipe adopts neither.
 - **S91:** Nicole Elder Dyer, Family Locket, [The Chromosome Browser: A Tool for Visualizing Segment Data](https://familylocket.com/the-chromosome-browser-a-tool-for-visualizing-segment-data/), published 2019-08-04. GEDmatch chromosome browser sections read 2026-12-12. The legacy 2D example uses color for segment size. The 3D example describes a red indicator for sharing, while H7 describes a 3D view that uses color for size.
 - **S92:** Blaine Bettinger, The Genetic Genealogist, [An In-Depth Analysis of the Use of Small Segments as Genealogical Evidence](https://thegeneticgenealogist.com/2022/08/07/an-in-depth-analysis-of-the-use-of-small-segments-as-genealogical-evidence/), published 2022-08-07. Small-segment analysis and caveats read 2026-12-12. Bettinger discusses false small-segment calls and the limits of triangulation and a shared pedigree for establishing a segment's validity and source.
 
+- **S93:** [help.familytreedna.com — 12692882238863 Autosomal DNA Transfer FAQ](https://help.familytreedna.com/hc/en-us/articles/12692882238863-Autosomal-DNA-Transfer-FAQ). Retrieved 2026-12-22 UTC. Current FTDNA Autosomal DNA Transfer FAQ, Why can’t I download my raw data? Transferred data may be partial; obtain original testing company file. Current upload eligibility must be verified independently.
+
+- **S94:** [www.gedmatch.com — about](https://www.gedmatch.com/about/). Retrieved 2026-12-20 UTC. About GEDmatch, “What Makes Us Unique,” paragraph listing FTDNA
+
 ## Credits
 
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
@@ -392,3 +396,5 @@ positions one kit did not test, so the recipe adopts neither.
 - Stephen Ullrich presentation cited as S90 — Third-party screenshots described with attribution (adapted)
 - Nicole Elder Dyer, Family Locket post cited as S91 — Third-party tutorial paraphrased with attribution (adapted)
 - Blaine Bettinger post cited as S92 — Third-party analysis paraphrased with attribution (adapted)
+- help.familytreedna.com — 12692882238863 Autosomal DNA Transfer FAQ (S93) — Source material paraphrased with attribution (adapted)
+- `www.gedmatch.com` — about (S94) — Source material paraphrased with attribution (adapted)

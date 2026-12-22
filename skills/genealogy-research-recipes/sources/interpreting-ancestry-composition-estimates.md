@@ -200,6 +200,12 @@ This recipe's own contribution is the estimate table, the level-and-status readi
 
 The parentage cases rest on their published accounts (S9 and S10). The underlying test reports were not inspected.
 
+- **S194:** [www.ancestrycdn.com — ancestraljourneyswhitepaper2024](https://www.ancestrycdn.com/support/us/2024/09/ancestraljourneyswhitepaper2024.pdf). Retrieved 2026-12-20 UTC. Section 6, paragraph immediately before Figure 6.3, PDF pages 21–22. Section 5.3, PDF page 17, explains the product polygons.
+
+- **S195:** [Being Norwegian: Traditions and Genealogy](https://blog.myheritage.com/2025/08/being-norwegian-traditions-and-genealogy/). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S196:** [www.genome.gov — DNA tests stand on shaky ground to define Native American identity](https://www.genome.gov/news/news-release/DNA-tests-stand-on-shaky-ground-to-define-Native-American-identity). Retrieved 2026-12-20 UTC. What it really means to be Native American, paragraph beginning “Sovereign tribal nations”
+
 ## Credits
 
 - Kinprove original procedural synthesis; company, method-paper and community findings are paraphrased with attribution and cited as S1 to S10 — FSL-1.1-MIT (kinprove-original)
@@ -298,3 +304,6 @@ The parentage cases rest on their published accounts (S9 and S10). The underlyin
 - Your DNA Guide and Living DNA Support Center, cited as S188 and S189 — Community advice and provider guidance paraphrased with attribution (adapted)
 - FamilyTreeDNA Blog and myOrigins white paper authors, cited as S190 to S192 — Provider advice and methods paraphrased with attribution (adapted)
 - Kitty Cooper, cited as S193 — Community discussion paraphrased with attribution (adapted)
+- `www.ancestrycdn.com` — ancestraljourneyswhitepaper2024 (S194) — Source material paraphrased with attribution (adapted)
+- Being Norwegian: Traditions and Genealogy (S195) — Source material paraphrased with attribution (adapted)
+- `www.genome.gov` — DNA tests stand on shaky ground to define Native American identity (S196) — Source material paraphrased with attribution (adapted)
