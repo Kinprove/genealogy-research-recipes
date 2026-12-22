@@ -90,7 +90,7 @@ If the public descriptions leave a target volume or its access unresolved, ask t
 
 **Privacy gate:** <!-- privacy-gate: contact --> Verify the published Fingal Local Studies & Archives email address and limit the requested reply to survival and access for the specified item. Before sending, clear your name, reply address, public locality, record type, target date, volume reference and any other identifying data for disclosure to Fingal Local Studies & Archives. Obtain permission from every living person identified as an additional condition. Keep the draft local if the destination, reply scope or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Fingal Local Studies & Archives accepts enquiries by email. For a holdings enquiry, draft the public locality, record type, target date and any known volume reference in your notes. Email Fingal Local Studies & Archives to ask whether the item survives and how it can be consulted. [S1 @2026-12-21]
+Fingal Local Studies & Archives accepts enquiries by email. Only if Fingal is the confirmed holder and the earlier holdings enquiry remains open, use email as the way to make that same enquiry. Draft the public locality, record type, target date and any known volume reference in your notes. After clearing the checkpoint, email Fingal Local Studies & Archives to ask whether the item survives and how it can be consulted. [S1 @2026-12-21]
 
 Fingal’s visit guide says many of its collections are stored off site and that it usually asks researchers to arrange an appointment in advance [S1 @2026-12-20].
 

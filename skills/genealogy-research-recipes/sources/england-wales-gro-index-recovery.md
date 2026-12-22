@@ -136,7 +136,7 @@ ordering prices" above.
 
 - **S78:** [2023: MyHeritage Year in Review](https://blog.myheritage.com/2024/01/2023-myheritage-year-in-review/). Retrieved 2026-12-20 UTC. Public source passage
 
-- **S79:** [www.gro.gov.uk — Marriage Cert PDF](https://www.gro.gov.uk/gro/content/certificates/images/Marriage%20Cert%20PDF.pdf#page=2). Retrieved 2026-12-20 UTC. GRO Guide to Marriage certificates, page 2, field 3, “Age.” The Undercover Policing Inquiry notice, page 1, footnote 1, confirms the age of majority changed from 21 to 18 on 1 January 1970.
+- **S79:** [www.gro.gov.uk — Marriage Cert PDF](https://www.gro.gov.uk/gro/content/certificates/images/Marriage%20Cert%20PDF.pdf#page=2). Retrieved 2026-12-20 UTC. GRO Guide to Marriage certificates, page 2, field 3, “Age.”
 
 ## Credits
 

@@ -4712,7 +4712,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `limerick-local-authority-and-library-records#C-453894800d011f` | portal-availability | 2026-12-21 | 2027-03-21 | S3, S2 |
 | `limerick-local-authority-and-library-records#C-9dff5737b61794` | platform-ui | 2026-12-21 | 2027-06-19 | S3 |
 | `limerick-local-authority-and-library-records#C-41d0b6475b8787` | platform-ui | 2026-12-21 | 2027-06-19 | S3, S4 |
-| `limerick-local-authority-and-library-records#C-5df91546999d17` | custody | 2026-12-21 | 2027-06-19 | S3 |
+| `limerick-local-authority-and-library-records#C-5df91546999d17` | portal-availability | 2026-12-21 | 2027-03-21 | S3 |
 | `limerick-local-authority-and-library-records#C-4d7686aa738de1` | custody | 2026-12-21 | 2027-06-19 | S5 |
 | `limerick-local-authority-and-library-records#C-16eb244f7921c4` | custody | 2026-12-21 | 2027-06-19 | S5 |
 | `limerick-local-authority-and-library-records#C-be8a38ab0fd245` | custody | 2026-12-21 | 2027-06-19 | S5 |

@@ -6,7 +6,7 @@
 
 - **S3:** [www.explorethepast.co.uk — QuarterSessionsBackground](https://www.explorethepast.co.uk/wp-content/uploads/2019/03/QuarterSessionsBackground.pdf#page=1). Retrieved 2026-12-21 UTC. Archive PDF background describes index from 1591 through Easter 1850; distinguish other index files covering later years.
 
-- **S4:** [www.legislation.gov.uk — ukpga 18650121 en](https://www.legislation.gov.uk/ukpga/Vict/28-29/121/pdfs/ukpga_18650121_en.pdf#page=3). Retrieved 2026-12-22 UTC. Official statute 28 & 29 Vict c121 §16, physical PDF p.3, alternate official URL. Search result reproduces entire provision, partial source. Match appointment notice to person; no current legal claim.
+- **S4:** [www.legislation.gov.uk — ukpga 18650121 en](https://www.legislation.gov.uk/ukpga/Vict/28-29/121/pdfs/ukpga_18650121_en.pdf#page=3). Retrieved 2026-12-22 UTC. Official statute 28 & 29 Vict c121 §16, physical PDF p.3, alternate official URL. Only a search-result snippet was inspected; the PDF was not read. Match appointment notice to person; no current legal claim.
 
 - **S5:** [www.explorethepast.co.uk — QuarterSessionsIndex](https://www.explorethepast.co.uk/wp-content/uploads/2019/03/QuarterSessionsIndex.pdf#page=32). Retrieved 2026-12-21 UTC. Index PDF physical p.32 line 3366, 1852 Epiphany packet 788 item 589, institutional affiliation only.
 

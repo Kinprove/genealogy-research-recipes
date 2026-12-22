@@ -32,7 +32,7 @@ The archive’s 2011 description identifies the county Session Rolls as ref. 110
 
 ## Read administrative entries
 
-If an order explicitly appoints a conservator under the Salmon Fishery Act 1865, copy the name and any district or duties stated. Section 16 describes a notice giving appointees’ names and addresses. Match any notice to the same appointment before recording its address. An appearance on a board list leaves the basis of membership open. The source description is based on the available excerpt. [S4]
+If an order explicitly appoints a conservator under the Salmon Fishery Act 1865, copy the name and any district or duties stated. A search-result snippet of section 16 describes a notice giving appointees’ names and addresses [S4†]. Match any notice to the same appointment before recording its address. An appearance on a board list leaves the basis of membership open. Verify the provision against the statute before using it.
 
 Copy a place phrase with the relationship the entry actually states. The Epiphany 1852 committee-report index entry (packet 788, item 589 GP) describes a person as ‘of the Morningside Asylum, Edinburgh’. Record that as an institutional affiliation and check the original paper for any separately stated residence or place of business. [S5]
 
