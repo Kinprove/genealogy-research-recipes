@@ -270,6 +270,12 @@ the WGS upgrade page (edited 18 October 2026) says the raw-file header shows the
 and that earlier kits are not reprocessed. Videos B16, B17, B19 and B20 and practitioner posts
 B18 and B21 support methods or attributed observations and were not rechecked.
 
+- **S185:** [www.myheritage.com — 12879497 how can i confirm or reject a theory of family relativity](https://www.myheritage.com/help/en/articles/12879497-how-can-i-confirm-or-reject-a-theory-of-family-relativity). Retrieved 2026-12-21 UTC. Public source text
+
+- **S186:** [magazine.myheritage.com — theory of family relativity update over 91 million additional theories](https://magazine.myheritage.com/dna/theory-of-family-relativity-update-over-91-million-additional-theories/). Retrieved 2026-12-20 UTC. Introduction, paragraph beginning “Theory of Family Relativity™ does much of that detective work for you,” second sentence
+
+- **S187:** [Why Do I Have Matches from Unexpected Regions or Ethnic Groups?](https://blog.myheritage.com/2025/05/why-do-i-have-matches-from-unexpected-regions-or-ethnic-groups/). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Roberta Estes, DNAeXplained blog, posts cited as S14, S16 and S18 — All rights reserved; short attributed adaptation (adapted)
@@ -375,3 +381,6 @@ B18 and B21 support methods or attributed observations and were not rechecked.
 - MyHeritage Help Center, chromosome browser display guide cited as S183 — Short attributed factual paraphrase (adapted)
 - Thad Thomas, Journal of Genetic Genealogy, triangulation methodology cited as S184 — CC BY-NC-SA 4.0, short attributed adaptation (adapted)
 - Kinprove original procedural synthesis; platform facts attributed to the MyHeritage Knowledge Base, Help Center and blog pages listed in Sources — FSL-1.1-MIT (kinprove-original)
+- `www.myheritage.com` — 12879497 how can i confirm or reject a theory of family relativity (S185) — Source material paraphrased with attribution (adapted)
+- magazine.myheritage.com — theory of family relativity update over 91 million additional theories (S186) — Source material paraphrased with attribution (adapted)
+- Why Do I Have Matches from Unexpected Regions or Ethnic Groups? (S187) — Source material paraphrased with attribution (adapted)

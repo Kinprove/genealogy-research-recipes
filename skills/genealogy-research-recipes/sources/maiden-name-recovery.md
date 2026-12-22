@@ -225,6 +225,8 @@ This recipe's own contribution is the naming-custom check, the marriage-chain an
 - **S213:** Dorothea Scherle, [Transcription of the Emmendingen Jewish civil registers, with introductory notes](https://www.landesarchiv-bw.de/media/full/70338#page=1), transcribed in spring 2020, introductory notes and selected birth, marriage and death transcriptions read 2026-12-12. The introduction distinguishes patronymics from fixed family names and suggests that informants’ pronunciations contributed to variation. The transcribed entries illustrate how wives and mothers are named. Scherle distinguishes the forms in the entries from names she expands using other evidence.
 - **S214:** Roger Lustig, JewishGen, [The GerSIG Name Adoption List Index (NALDEX)](https://www.jewishgen.org/databases/germany/naldex.htm), introduction read 2026-12-12. The compiler documents patronymic use, earlier hereditary surnames in some families, and the varying adoption dates and contents of the underlying local lists. This supports checking when a reported family name was in use.
 
+- **S215:** [assets.publishing.service.gov.uk — Marriage certificates leaflet Web Oct 25](https://assets.publishing.service.gov.uk/media/69987717339ee33f3ad0ba03/Marriage_certificates_leaflet_Web_Oct_25.pdf#page=2). Retrieved 2026-12-20 UTC. GRO Guide to Marriage certificates, PDF p. 2, field 4 “Condition.” Field 2 identifies the surname given at marriage.
+
 ## Credits
 
 - Kinprove original procedural synthesis: the naming-custom check, the marriage-chain and child tables, the in-law reading, the privacy checkpoints and the return packet — FSL-1.1-MIT (kinprove-original)
@@ -296,3 +298,4 @@ This recipe's own contribution is the naming-custom check, the marriage-chain an
 - MyHeritage Blog and MyHeritage Wiki (S207, S208) and FamilySearch (S209) — Rights retained by the respective rights holders. Index and record descriptions paraphrased with attribution (adapted)
 - Emily Garber, Center for Jewish History (S210), and Nicole Elder Dyer, Family Locket (S211) — Rights retained by the respective rights holders. Research observations paraphrased with attribution (adapted)
 - Alex Calzareth, Center for Jewish History (S212), Dorothea Scherle (S213), and Roger Lustig, JewishGen (S214) — Rights retained by the respective rights holders. Research methods and record findings paraphrased with attribution (adapted)
+- assets.publishing.service.gov.uk — Marriage certificates leaflet Web Oct 25 (S215) — Source material paraphrased with attribution (adapted)

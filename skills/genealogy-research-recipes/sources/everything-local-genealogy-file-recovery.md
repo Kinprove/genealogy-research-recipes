@@ -8,7 +8,7 @@
 
 - **S4:** [www.voidtools.com — search functions](https://www.voidtools.com/support/everything/search_functions/). Retrieved 2026-12-20 UTC. Search Functions → All functions → ext:. The same guide’s Operators → space entry shows how to combine conditions.
 
-- **S5:** [www.voidtools.com — using everything](https://www.voidtools.com/support/everything/using_everything/). Retrieved 2026-12-20 UTC. Using Everything → Parts of Everything → Result list
+- **S5:** [www.voidtools.com — using everything](https://www.voidtools.com/support/everything/using_everything/). Retrieved 2026-12-20 UTC. Using Everything → Parts of Everything → Result list Retrieved 2026-12-22 UTC. Preview and Thumbnails sections.
 
 - **S6:** [www.voidtools.com — search history](https://www.voidtools.com/support/everything/search_history/). Retrieved 2026-12-22 UTC. Search History → enabling and save location.
 

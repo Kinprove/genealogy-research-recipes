@@ -254,6 +254,8 @@ These additions extend existing routes; they do not add a new section. The milCo
 - **S193:** National Archives, [Returns from U.S. Military Posts, 1800–1916](https://www.archives.gov/files/research/microfilm/m617.pdf#page=28). M617 descriptive pamphlet, PDF pp. 1–2 and 28, read 2026-12-19. Identifies rolls 797 and 798 for the main post and roll 802 for the Artillery School, with month bounds for each. Individual returns were outside the check.
 - **S194:** National Archives, [Records of the Chiefs of Arms](https://www.archives.gov/research/guide-fed-records/groups/177.html). Guide to Federal Records, RG 177 section 177.2.2, read 2026-12-19. Gives dates for monthly returns of staff and students and for the school’s special orders. Individual records were outside the check.
 
+- **S195:** [www.birls.org — The BIRLS Database, opening description and search link, lines 19–28](https://www.birls.org/). Retrieved 2026-12-20 UTC. The BIRLS Database, opening description and search link, lines 19–28
+
 ## Credits
 
 - National Cemetery Administration, Nationwide Gravesite Locator (S68) — Federal agency coverage guidance, paraphrased with attribution (adapted)
@@ -315,3 +317,4 @@ These additions extend existing routes; they do not add a new section. The milCo
 - Cassia County, Idaho (S191) — Exhibit listing paraphrased with attribution. Rights remain with their holders (adapted)
 - National Park Service (S192) — Nomination history paraphrased with attribution (adapted)
 - National Archives (S193–S194) — U.S. federal finding aids paraphrased with attribution (adapted)
+- `www.birls.org` — The BIRLS Database, opening description and search link, lines 19–28 (S195) — Source material paraphrased with attribution (adapted)

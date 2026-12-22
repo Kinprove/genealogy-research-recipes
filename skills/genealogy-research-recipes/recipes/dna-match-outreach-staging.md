@@ -150,6 +150,12 @@ To message a cleared 23andMe match, open their entry in **DNA Relatives** and us
 
 If **Email** is already visible on a FamilyTreeDNA **Match Profile Card** [S100 @2026-12-12], use the address the match provided only after clearing the recipient and email channel [S115 @2026-12-12]. For a managed kit, establish who receives the email before sending.
 
+Genera’s **Busca Parentes** is optional and compares DNA segments among testers who opt in. Before checking an existing match in an authorized view, confirm with the tester that the feature is available for their kit and that they already participate. Leave the check pending if availability, participation or access is unclear. Apply steps 1 and 2 separately to any outreach. [S166 @2026-12-22]
+
+**Privacy gate:** <!-- privacy-gate: contact --> Before sending, clear the sender and recipient email addresses, subject and every identifying detail in the body, including any kit labels, shared DNA values and family details, for the verified Genera match at that address and both email providers. Clear the subject for anyone who may see it in a notification preview. Apply the sender limits in step 2, require the tester’s written consent for the sender, recipient and disclosure under step 1, and separately obtain any required permission from living people whose identifying details would be shared. Require the user’s specific approval of the exact message before sending; a helper must not send a sensitive-tier first message. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+A Genera match may make a contact email available. Verify in the authorized view that the intended match supplied the exact address. Keep the draft local if the address, recipient, email channel or permissions are unclear. After completing steps 1 and 2, the approved sender may send the cleared message to the verified address only with the user’s specific approval of the exact message. [S167 @2026-12-22]
+
 For a cleared Family Finder email, send from the address the recipient can see for the sending kit only if the sender controls that mailbox and the address is cleared for this message [S144 @2026-12-12] [S145 @2026-12-12]. If those conditions are unmet, use another cleared route. Give the cleared kit pair so the recipient can check the match.
 
 If a cleared Family Finder match's tree is missing or gives no lead for a shared surname, use the surname to frame the first message's one question. If you have a candidate ancestor, give their cleared name, place and period and ask if the match recognizes that person [S151]. If the surname is all you have, ask which ancestor of theirs bore it [S151].
@@ -265,6 +271,8 @@ Before asking the relative to commit to testing, ask separately whether they wan
 
 Use the sample informed-consent questions reproduced by American Ancestors to prepare a form for this test [S125]. In the same conversation, walk through possible results with the relative and write down each use they authorize. Keep the signed form in the local case file [S124].
 
+If the relative expressly declines after discussing the pros and cons of testing, log the decline locally and close the invitation. Leave any reopening to the relative. Record silence as a dated no-response entry under step 5. [S53]
+
 **Privacy gate:** <!-- privacy-gate: contact --> An ancient-ancestry invitation shares the sender's identity and the tester's family question with the relative through the cleared channel. Answer the privacy gate in `SKILL.md` before sending.
 
 If a hesitant relative is interested in ancient ancestry and open to discussing testing, lead the invitation with that interest [S109]. State the family question the proposed test could also help answer. Leave the choice to the relative.
@@ -328,6 +336,8 @@ When testing a distant parentage hypothesis, start with documented descendants w
 Compare another company's tools and tester pool against the branch question before proposing a change. If it fits the question better, propose testing both the focal tester and the relative in that database [S60] [S62]. If both agree, have each tester submit their own sample after the privacy gate is cleared.
 
 Address privacy in the initial invitation draft with a short, plain-language note [S32].
+
+If the relative raises a specific privacy concern, address it factually in plain language in the private draft and leave the testing choice with them. For a question about sample storage, check the storage options and current terms for the proposed test. Describe only what you can verify. [S168] [S169]
 
 Before a relative decides whether to take an autosomal DNA test, explain in the invitation draft that matching can uncover previously unknown children or unexpected biological parentage [S52] [S53]. According to the community tip, the warning should cover the person testing and other relatives, including siblings, aunts and uncles [S51†].
 

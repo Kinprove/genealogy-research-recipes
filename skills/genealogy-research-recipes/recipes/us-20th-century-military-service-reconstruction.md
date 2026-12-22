@@ -130,6 +130,10 @@ as written. A broad category or a blank field leaves Quaker membership unresolve
 - **VA Master Index card (1917–1940):** NARA St. Louis holds the index, and FamilySearch offers a free searchable collection [H10 @2026-11-19]. Log the card separately from a VA claim file [S20 @2026-11-19].
 - **BIRLS entry:** BIRLS (Beneficiary Identification Records Locator Subsystem) is a VA index of veterans and beneficiaries who claimed benefits, built from the 1980s on. Death does not create a BIRLS record. The public release covers only veterans the VA has confirmed as deceased ([H8 @2026-11-19]; [S17 @2026-11-19]). A BIRLS hit tells you a claim file may exist. Log it as its own product.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify access to Reclaim The Records’ BIRLS search and the exact identifying fields it can return within the public release. Limit the query to the confirmed-deceased veteran’s name and clear all identifying data in the query and return scope before submission. Obtain any required living-person permission separately. Keep the work local if any check remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+- As of December 20, 2026, Reclaim The Records described its BIRLS index as freely searchable, with entries for the Women’s Army Corps and Army Air Corps. For a veteran already confirmed deceased, search Reclaim The Records’ BIRLS index by the veteran’s name. Compare any hit with independent identity evidence. For an entry involving an associated nonmilitary agency such as NOAA, verify military service separately. Keep the separate VA claim-file search open after a miss. [S195 @2026-12-20]
+
 - **Compensation file:** take the custodian and series from the file’s heading or citation. Extract company, battalion or division and any dated engagements it actually lists [S17].
 - **State bonus file:** many states paid their own WWI bonus or compensation. The application files are state records with a state custodian, separate from the OMPF. Search the archives of the veteran's home state [S29]:
 

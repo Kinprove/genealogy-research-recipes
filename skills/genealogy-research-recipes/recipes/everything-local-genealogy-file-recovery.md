@@ -32,6 +32,10 @@ Before adding genealogy folders, confirm that this instance is not served to any
 
 Confirm that the actual database, search history and run history destinations are local-only and outside synced folders, or that the history is disabled. Stop if you cannot confirm it.
 
+Also check which index the open search window uses. A window connected through **Tools → Connect to ETP server** sends your search text to that server. Before typing an identifying term, confirm that the window searches the local index. If you cannot, stop or switch to a verified local window. [S9 @2026-12-22]
+
+The preview pane and thumbnail view can read a result before you open it. Keep the default detailed list and keep **View → Preview** off while results are unverified. Turn either on only after you have verified the files shown and the program that previews them under the file and program checks below. [S5 @2026-12-22]
+
 ## Check which folders are indexed
 
 In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
