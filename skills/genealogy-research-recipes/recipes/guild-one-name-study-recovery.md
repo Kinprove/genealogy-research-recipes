@@ -7,7 +7,7 @@ scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "GUILD-ONE-NAME-STUDY-RECOVERY-01", "text": "A surname study entry is a lead to evidence, and each underlying record needs its own locator."}]
-handoff: ["published-book-catalogue-and-full-text-discovery", "source-citation"]
+handoff: ["published-book-catalogue-and-full-text-discovery", "source-citation", "manuscript-collection-recovery"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
@@ -21,6 +21,8 @@ Start with a historical surname and known spellings.
 ## Find the matching study
 
 Open **Surnames A-Z** and choose the initial letter for each independently documented spelling. The Guild describes a light-grey link as a result that includes a study profile. Follow matching entries and record whether a profile was available. A missing spelling leaves other variants and research routes open. [S2 @2026-12-20]
+
+If no active study or profile is found, follow the [Legacy Studies lookup](manuscript-collection-recovery.md#trace-the-hit-to-the-repositorys-own-finding-aid) to check where a former study's materials survive.
 
 Read the Guild profile for the study’s scope, name variants and website. The Rowley profile describes a study of numerous spelling variants, descendant charts, document collections and a bibliography. Record the names and places it actually covers; locate the applicable source rather than assuming every bearer belongs to one family. [S1]
 

@@ -1052,12 +1052,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/texas-ranger-company-service-episodes.md` — Use early Texas Ranger musters, company diaries and county accounts to distinguish enrollment, officer elections, scheduled scouts and recorded service.
 - `recipes/us-korean-war-missing-personnel-recovery.md` — Separate a Korean War casualty finding, memorial inscription and burial, then route a family reference sample through the service casualty office.
 - `recipes/us-war-babes-military-record-request.md` — Check the War Babes request route for a child fathered during overseas U.S. military service and compare candidates’ documented postings.
-- `recipes/japanese-american-wartime-incarceration-record-recovery.md` — Distinguish WRA intake and departure rosters from DOJ enemy-alien internee cards and case-file references.
 
 ### Land, courts, law and government
 
 - `recipes/state-archives-county-records-guides.md` — Read a state archives' county-records guide to see which series it holds for a U.S. county, as originals or microfilm, and choose how to retrieve each.
 - `recipes/us-national-archives-finding-aids-and-microfilm.md` — Resolve a U.S. National Archives series or film reference into an exact entry, roll and access route.
+- `recipes/japanese-american-wartime-incarceration-record-recovery.md` — Distinguish WRA intake and departure rosters from DOJ enemy-alien internee cards and case-file references.
 - `recipes/court-case-file-recovery.md` — Recover a U.S. state or local civil, divorce, criminal or incapacity case file through the records that point to it.
 - `recipes/colonial-and-state-military-bounty-land.md` — Distinguish a colonial or state military land award from a federal warrant and trace the soldier, heir, assignee and tract separately.
 - `recipes/criminal-court-prison-record-recovery.md` — Trace U.S., English, Welsh, Swedish, Finnish and Danish arrest, court, prison and clemency leads and remember that a state or local court's case file belongs to court case-file recovery.

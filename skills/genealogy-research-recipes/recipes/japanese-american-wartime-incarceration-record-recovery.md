@@ -11,7 +11,7 @@ handoff: ["us-national-archives-finding-aids-and-microfilm", "us-20th-century-mi
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": ["contact"]}
-router: {"section": "United States", "group": "Military and maritime service", "order": 3164}
+router: {"section": "United States", "group": "Land, courts, law and government", "order": 3181}
 ---
 
 # Trace Japanese American wartime incarceration and related internment records

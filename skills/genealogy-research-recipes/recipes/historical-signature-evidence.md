@@ -50,7 +50,7 @@ From the available excerpt, gather dated known autographs from records where the
 
 Before using an apparent autograph on a printed image or card as a specimen, determine whether the signature was written by hand or reproduced as part of the print. Record the status and the evidence for it. If the signer’s identity is given only by a collector or cataloguer, record that attribution with its authority and leave the identification provisional. [S13]
 
-For a comparable writing specimen of established authorship, select passages with matching format, style and letter or word combinations when available. Compare these with the disputed writing and note limitations where wording, style or specimen quantity differ. A visual comparison provides leads; seek qualified evaluation when an identification depends on disputed authorship. [S14]
+For a comparable writing specimen of established authorship, select passages with matching format, style and letter or word combinations when available. Compare these with the disputed writing and note limitations where wording, style or specimen quantity differ. A visual comparison provides leads. Recommend that the researcher obtain a qualified evaluation when an identification depends on disputed authorship. Keep all specimens local until the researcher chooses and authorizes any disclosure. [S14]
 
 From the available excerpt, compare the emigrant’s own signature with the clerk’s rendering in the same act when both survive [S1†]. Use the signature to record how the emigrant wrote the name on that occasion and to propose a spelling for origin records.
 
