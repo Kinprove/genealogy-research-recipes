@@ -24,6 +24,8 @@ Prepare a local worksheet with event type, location and intended placemark title
 
 **Privacy gate:** <!-- privacy-gate: publish --> Verify the exact map, account, layer title, audience, edit rights and effective recipients. Clear every identifying detail in the title for that audience and obtain any required living-person permission. Require specific approval for the new layer. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
+Before adding layers or importing, count the places, lines and shapes already on the map and the planned placemarks. A layer holds up to 2,000 and a map up to 10,000 in total. Include what an existing layer already holds. Split the dataset across maps or layers if it exceeds the remaining capacity. [S6 @2026-12-22]
+
 On a computer, open the verified map within the authorized account. After clearing the checkpoint and obtaining the user’s specific approval, choose **Add layer** and name the layer. For independent visibility, add a layer for each type that needs its own control. Count existing layers toward the ten-layer limit and keep each import file to 2,000 rows or fewer. [S4 @2026-12-20] [S2 @2026-12-20]
 
 ## Import and check placemarks
