@@ -757,7 +757,7 @@ In **Relationships**, open the match count where shown and expand collapsed desc
 before scanning their cM [S31 @2026-12-11]. Use **List** to scan the matches by family line
 [S33 @2026-12-11].
 
-In one December 2026 ThruLines chart with 29 matches, expanding two crowded branches moved previously visible matches off screen. If branches shift during your review, bring them back into view and record their displayed cM before ranking the matches. [S31]
+In one December 2026 ThruLines chart with 29 matches, expanding two crowded branches moved previously visible matches off screen. If branches shift during your review, bring them back into view and rank the matches by their displayed cM within the authorized view, without copying names or amounts into a worksheet. [S31]
 
 For a kit with matching on, a linked public tree and family-history membership, choose
 **DNA → Matches → Filter → Common ancestors → Apply filters** to shortlist matches with
@@ -1080,7 +1080,7 @@ tree-derived path separately, even for a one-generation difference [S185 @2026-1
 [S33 @2026-12-12]. Mark any shared-match-informed prediction accordingly [S107 @2026-12-12].
 Keep both hypotheses open while checking the cM alternatives and the disputed descent links.
 
-Before relying on a ThruLines parental-side label, compare it with the label for the same match in the same kit's DNA match list. If they differ, record each label with its view and date. Check the documented descent and leave the side unresolved if the records cannot settle it. [S31 @2026-12-20]
+Before relying on a ThruLines parental-side label, compare it with the label for the same match in the same kit's DNA match list. If they differ, compare them within the authorized views without copying the labels out, and treat the side as unconfirmed. Check the documented descent and leave the side unresolved if the records cannot settle it. [S31 @2026-12-20]
 
 If the shared cM leaves second cousin and first cousin twice removed in play, check the
 match's own Ancestry member profile for a self-reported **Age Group** [S140 @2026-12-12].

@@ -20382,8 +20382,8 @@
   "recipe": "wikitree-plus-profile-search.md"
  },
  {
-  "action": "Send those parameters to the WikiTree API’s `api.php` endpoint once the checkpoint is clear.",
-  "checkpoint": "The WikiTree API receives the `getCategories` action and the exact `key`, including the profile ID or Free-Space Profile name. Before each submission, including a rerun, verify the endpoint, access and full response scope, including the profile name, category titles, status and any other returned data. Clear all identifying data in the request and response. Use only approved public material, with any person identified in the request or response limited to a deceased person. Obtain any required living-person permissions separately. Keep the draft local if the destination, access, exact response scope or permissions cannot be verified.",
+  "action": "Once the checkpoint is clear, have the researcher’s authorised application send those parameters to the WikiTree API’s `api.php` endpoint with its `appId` and the cleared access mode.",
+  "checkpoint": "The WikiTree API receives the `getCategories` action and the exact `key`, including the profile ID or Free-Space Profile name. Before each submission, including a rerun, verify the endpoint, access and full response scope, including the profile name, category titles, status and any other returned data. Clear all identifying data in the request and response. Use only approved public material, with any person identified in the request or response limited to a deceased person. Obtain any required living-person permissions separately. Keep the draft local if the destination, access, exact response scope or permissions cannot be verified. Use an application the researcher has authorised, with its own `appId` and the access mode cleared for this request and response.",
   "kind": "third-party-tool",
   "recipe": "wikitree-plus-profile-search.md"
  },
