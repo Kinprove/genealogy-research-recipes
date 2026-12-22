@@ -110,6 +110,8 @@ If the Catalog returns an item description without a scan, log its item NAID as 
 
 **Resolve prison nicknames before routing.** Read the report for the formal institution and place, and keep the nickname with the clipping. In the August 1934 *Lewiston Morning Tribune* arrival report, record “American ‘Devil’s Island’” as the press wording and use U.S. Penitentiary Alcatraz in the routing row [S116], [S117].
 
+**Follow a reported prison transfer.** Record the inmate and sending prison as named, with the issue date separate from any reported transfer date. A published excerpt of the September 5, 1934, *Brownsville Herald* names George “Machine Gun Kelly” among prisoners sent from Leavenworth. Use the Alcatraz register-number and inmate-record route above to check a named inmate. If the report identifies only a group, use the sending prison and reporting period to narrow the transfer or admission records. Leave the arrival date and any inferred group membership open until records establish them. [S116]
+
 **Read “mittimus” as a jail commitment order in Revolutionary New York records.** Record the issuing authority separately from the jail. Leave actual admission open when the source gives only the order [S125]. Use the jail named in the commitment wording for the prison routing row. In the account reported in *Finding Your Roots*, Charlotte County justices ordered the arrest and the commitment statement names Albany jail [S123†], [S124].
 
 **Date the bail forfeiture from the entry.** Record the court and the date or term of the forfeiture [S148], [S149]. If the entry gives no offence, leave the charge unidentified until a charging record tied to the same case names it [S149].
@@ -117,6 +119,8 @@ If the Catalog returns an item description without a scan, log its item NAID as 
 **Read “no bill” as the grand jury’s refusal to indict on that bill.** A grand jury could return a true bill on one count or defendant and ignore another [S28]. A history counts 1811 Monaghan no-bills as acquittals despite the absence of a trial verdict [S29]. Read the finding for each charge and defendant. The notation alone gives no reason for it, including whether witnesses were unwilling to testify [S27].
 
 **Distinguish an execution order from evidence it was carried out.** Search the newspapers following the order, then read the issue date on the page or masthead [S26]. The account of Sarah Kirk’s 1787 Delaware case cites the *Delaware Gazette* of 19 December, indexed as 9 December [S25]. Record the issue date separately from the date reported for the event.
+
+**Keep a reported means of escape tentative.** Log June 12, 1962, as the issue date of the *St. Joseph News Press* excerpt and record raft or driftwood as the paper’s tentative account of how the prisoners left Alcatraz. Leave each prisoner’s fate open until independent evidence identifies that person alive after the escape or establishes their death. [S116]
 
 ## Route the request and log it
 

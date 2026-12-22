@@ -6,6 +6,9 @@
 - **S4:** Wisconsin Historical Society, [Draper Manuscript Collection holdings](https://www.wisconsinhistory.org/pdfs/la/DraperPDFs/DraperHoldings.pdf#page=2). Read 2026-12-12. The Wisconsin Historical Society’s inventory of the King’s Mountain Papers.
 - **S5:** Lyman C. Draper, digitized by the University of Illinois, [King’s Mountain and Its Heroes (1881)](https://libsysdigi.library.illinois.edu/OCA/Books2012-06/kingsmountainits00drap/kingsmountainits00drap.pdf). Read 2026-12-12. The account of the verbal message on printed page 169. The PDF was read at the passage via the text search.
 
+- **S6:** [I Come From an Unbroken Line of Men Who Helped Establish and Defend America](https://blog.myheritage.com/2026/06/i-come-from-an-unbroken-line-of-men-who-helped-establish-and-defend-america/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Recipe text and workflow synthesis — MIT license (kinprove-original)
+- I Come From an Unbroken Line of Men Who Helped Establish and Defend America (S6) — Source material paraphrased with attribution (adapted)
