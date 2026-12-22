@@ -20,6 +20,8 @@ Use Brown’s Online Catasto to locate a Florence tax household and follow its v
 
 ## Choose the coverage and search name
 
+Before you submit a name search or a variant query, select both Volume and Page as output fields. You need them to find the account in the Campioni.
+
 Brown’s Online Catasto covers Florence city assessments for 1427–29 and adds family variables to the city printout data described by Brown. For a place outside the city, use Brown’s reference to the University of Wisconsin’s Florentine Domains data file as a lead. Verify the file’s availability and coverage of the specific locality before counting it as searched. [S1 @2026-12-20]
 
 If the person you seek is missing from the index, prepare the household head’s name as a search lead. Brown codes only the first of several heads or declarers. For a household registered under “heir,” prepare the oldest heir’s first name. For a widow, the deceased husband’s given name may appear in Patronymic. Relation_to_head code 1 means the declarer was the head. Code 0 usually points to the oldest heir, so check the manuscript before assigning that role. [S2] [S3]

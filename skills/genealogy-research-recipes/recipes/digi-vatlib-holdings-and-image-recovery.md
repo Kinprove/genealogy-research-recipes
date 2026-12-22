@@ -24,7 +24,7 @@ Use this recipe to locate a Vatican Library manuscript, incunabulum, archival un
 
 Search DigiVatLib with the known keyword or shelfmark, or browse Manuscripts, Incunabula, Archives or Inventories under Digital Collections. For an archival unit, use the fonds and unit reference to match the exact entry. Follow the description to the digital object and check its heading. If the object is an inventory, record the inventory locator and look separately for images of the unit it describes. [S1 @2026-12-20]
 
-After an image miss, establish the material type from the shelfmark and holding description. For a manuscript, continue to the Manuscripts catalogue checkpoint below. For an incunabulum, archival unit or inventory, leave the holding unresolved.
+After an image miss, establish the material type from the shelfmark and holding description. For a manuscript, continue to the Manuscripts catalogue checkpoint below. For an incunabulum, archival unit or inventory, keep any matching holdings description and record the image access separately. Leave the holding unresolved only if the description cannot establish a match.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Review the exact shelfmark the BAV Online Catalogue’s Manuscripts search will receive. Verify access and the scope of the returned holdings descriptions. Clear all identifying data before submission and obtain separate permission from any living person identified. Keep the query local if the destination, response scope, access or permissions are unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
