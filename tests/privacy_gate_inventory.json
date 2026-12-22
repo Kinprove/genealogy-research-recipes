@@ -20300,7 +20300,25 @@
  {
   "recipe": "colonial-north-carolina-land-grant-recovery.md",
   "kind": "third-party-tool",
-  "action": "search by the approved grantee’s or buyer’s name in the described State Archives indexes.",
-  "checkpoint": "An online land-index query sends the entered name and any parcel, locality or date criteria to the selected state archive’s index described below or NC Land Grants. Verify the destination, exact return scope and access. Clear all identifying details for that particular query before submission and obtain any required living-person permission. Keep the query local if these conditions are unresolved."
+  "action": "search the county’s child records using the approved name or file number",
+  "checkpoint": "A query in North Carolina’s official Discover Online Catalog sends the entered name, file number or other search criteria to that catalog. Verify the destination, exact return scope and access. Clear each submitted name, parcel, locality, date or other identifying field for that particular query and obtain any required living-person permission. Keep the query local if these conditions are unresolved."
+ },
+ {
+  "recipe": "us-civil-aviation-accident-person-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search the Aviation Accident Database by the approved carrier, flight number and date or locality",
+  "checkpoint": "Verify the official NTSB Aviation Accident Database destination, access and exact return scope, including the report links and people or identifiers that may be returned. Clear the exact carrier, flight number, date, place and all identifying details for this search and obtain any required living-person permission. Leave the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "us-civil-aviation-accident-person-recovery.md",
+  "kind": "third-party-tool",
+  "action": "enter the approved accident number in the Accident Dockets search",
+  "checkpoint": "Verify the official NTSB Accident Dockets destination, authorized access and the exact set of case results and supporting records that may return. Clear the accident identifier and any other identifying fields in the request for this destination and obtain any required living-person permission. Keep the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "colonial-north-carolina-land-grant-recovery.md",
+  "kind": "third-party-tool",
+  "action": "select the cleared person in the Index of Names or submit the cleared criteria through Comprehensive Query",
+  "checkpoint": "Verify the NC Land Grants destination, access and exact return scope, including all grant and document details that may return. Clear the selected name or query terms, including any county, place, date, parcel or other identifying details, for this separate destination before either name selection or query submission. Obtain any required living-person permission and keep the query local if any condition remains unresolved."
  }
 ]

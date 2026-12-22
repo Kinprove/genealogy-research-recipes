@@ -1948,7 +1948,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [us-army-quartermaster-record-recovery](skills/genealogy-research-recipes/recipes/us-army-quartermaster-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [us-census-practical-workflows](skills/genealogy-research-recipes/recipes/us-census-practical-workflows.md) | record catalogues and original images | — | — | export, publish, third-party-tool, request | — | required |
 | [us-church-record-custody](skills/genealogy-research-recipes/recipes/us-church-record-custody.md) | record catalogues and original images | — | — | request | contact | required |
-| [us-civil-aviation-accident-person-recovery](skills/genealogy-research-recipes/recipes/us-civil-aviation-accident-person-recovery.md) | public source guides and historical records | — | — | — | — | — |
+| [us-civil-aviation-accident-person-recovery](skills/genealogy-research-recipes/recipes/us-civil-aviation-accident-person-recovery.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [us-civil-war-presidential-amnesty-record-recovery](skills/genealogy-research-recipes/recipes/us-civil-war-presidential-amnesty-record-recovery.md) | federal archival guides and historical pardon indexes | — | — | — | — | — |
 | [us-civil-war-prisoner-record-recovery](skills/genealogy-research-recipes/recipes/us-civil-war-prisoner-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [us-civil-war-service-record-episodes](skills/genealogy-research-recipes/recipes/us-civil-war-service-record-episodes.md) | record catalogues and original images | — | — | third-party-tool | — | required |

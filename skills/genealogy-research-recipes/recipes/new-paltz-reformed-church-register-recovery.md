@@ -20,7 +20,9 @@ Start with a New Paltz locality lead, event type and approximate year.
 
 ## Choose the register and page range
 
-Open the Box and Folder List in the finding aid and follow the item link, or locate the collection in New York Heritage. For volume 1, MSS.065.000.001, browse digital pp. 2–21 for early baptisms and the other listed events. Digital p. 9 includes two baptisms of 6 July 1718 identified as Dutch. [S1]
+Open the Box and Folder List in the finding aid and follow the item link, or locate the collection in New York Heritage. [S1 @2026-12-20]
+
+For volume 1, MSS.065.000.001, browse digital pp. 2–21 for early baptisms and the other listed events. Digital p. 9 includes two baptisms of 6 July 1718 identified as Dutch. [S1]
 
 Volume 2, MSS.065.000.002, lists membership in 1733–1764 on digital pp. 9–13, marriages in 1733–1742 and 1745–1765 on pp. 21–22 and 29–30, and baptisms with sponsors in 1729–1765 on pp. 31–58. Digital p. 27 also has listed baptisms from 1846. [S1]
 

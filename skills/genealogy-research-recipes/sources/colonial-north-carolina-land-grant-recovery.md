@@ -10,6 +10,8 @@
 
 - **S5:** [NC Land Grants, Getting Started](https://info.nclandgrants.com/start/). Retrieved 2026-12-20. Getting Started, Step 1, “Finding a Land Grant File,” and Step 2, “Viewing Document Images,” first and third paragraphs.
 
+- **S6:** [State Archives of North Carolina, DOC Search Guides](https://archives.ncdcr.gov/documents/doc-search-guides). Retrieved 2026-12-22. Land grants by county, Record ID version, steps 1–8, and introductory statement that DOC does not contain images.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -18,3 +20,4 @@
 - North Carolina Department of Natural and Cultural Resources, Granville Grant L-13 (S3) — Source material paraphrased with attribution (adapted)
 - State Archives of North Carolina, Secretary of State Land Office Land Grant Records, 1693–1959 (S4) — Source material paraphrased with attribution (adapted)
 - NC Land Grants, Getting Started (S5) — Source material paraphrased with attribution (adapted)
+- State Archives of North Carolina, DOC Search Guides (S6) — Source material paraphrased with attribution (adapted)

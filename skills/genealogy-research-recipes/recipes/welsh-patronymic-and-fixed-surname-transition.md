@@ -24,7 +24,7 @@ For an explicit ap or ab connector, read the given name following it as the prop
 
 Ferch or verch indicates daughter of; record the following name as the proposed parent. If the text is missing or illegible leave the parent's name open. Seek a matching dated family record. [S2]
 
-When the son-of connector repeats, interpret the first name after it as the proposed father and the next as the proposed grandfather. Check the father's own named record and patronymic where available. Corroborate each link independently. [S3]
+Read a chain of patronymics from left to right, applying each explicit connector to the immediately preceding person. For example, in the constructed name Mair ferch Dafydd ap Rhys ap Gruffudd, Dafydd is Mair’s proposed father, Rhys her proposed grandfather and Gruffudd her proposed great-grandfather. Check the father’s own named record and patronymic where available. Corroborate each link independently. [S2] [S3]
 
 ## Test the change to a fixed surname
 

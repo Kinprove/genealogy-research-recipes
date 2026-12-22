@@ -4,13 +4,13 @@ title: "Recover a person's connection to a U.S. civil aviation accident"
 summary: "Match an accident report and its supporting records, then establish a documented person's boarding or outcome separately."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id": "US-CIVIL-AVIATION-ACCIDENT-PERSON-RECOVERY-01", "text": "A team photo or planned travel list leaves boarding on the particular flight unresolved."}]
 handoff: ["evidence-proof-judgment", "source-citation"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "United States", "group": "People, vital and church records", "order": 2736}
 ---
 
@@ -20,11 +20,19 @@ Start with a historical person and an independently supported aircraft, carrier,
 
 ## Find the report and its supporting files
 
-Search by the known carrier, flight number and date or locality. For the 14 November 1970 Marshall accident, use Southern Airways Flight 932. Match the report synopsis to the event before assigning it to the person. Follow available factual and probable-cause report links. [S1 @2026-12-20] [S2 @2026-12-20]
+For an accident from 1967 onward, start with the investigating safety board’s reports. The NTSB began investigations in 1967 following the transfer of accident investigation responsibility under the 1966 Department of Transportation Act. For events near the transition, verify the responsible agency from the actual report. [S9] [S10]
 
-Copy the NTSB accident number from the result and use it in the Accident Dockets search. Open the corresponding accident docket and compare its content with the event. For accidents before 1 June 2009, a missing online docket leaves availability unresolved because automatic online posting did not extend to those earlier dockets. Check the report links independently. [S2 @2026-12-20]
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the official NTSB Aviation Accident Database destination, access and exact return scope, including the report links and people or identifiers that may be returned. Clear the exact carrier, flight number, date, place and all identifying details for this search and obtain any required living-person permission. Leave the query local if any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
 
-For CAA reports from 1938–1940 and CAB reports from 1940–1978, use the Office of the Secretary minutes, MLR A1 E-34A, boxes 1–511. CAA minutes are arranged by year and CAB minutes by year and month. Use each month's index to identify the minutes page. If it points to board actions, follow the exhibit reference, and record the actual exhibit and box. Reports could be submitted up to eighteen months after the accident, so when the accident month misses, work through the later months in that interval. Confirm the accident date and aircraft on the report. [S3 @2026-12-20]
+After clearing the checkpoint, search the Aviation Accident Database by the approved carrier, flight number and date or locality. Match the report synopsis to the event before assigning it to the person. Follow available factual and probable-cause report links. [S2 @2026-12-20]
+
+For the 14 November 1970 Marshall accident, use Southern Airways Flight 932. Start with the NTSB’s published investigation report NTSB-AAR-72-11 cited below. [S1] [S4]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the official NTSB Accident Dockets destination, authorized access and the exact set of case results and supporting records that may return. Clear the accident identifier and any other identifying fields in the request for this destination and obtain any required living-person permission. Keep the query local if any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
+
+Copy the NTSB accident number from the verified result. After clearing the separate docket checkpoint, enter the approved accident number in the Accident Dockets search. Open the corresponding docket only within the cleared return scope and compare its content with the event. For accidents before 1 June 2009, a missing online docket leaves availability unresolved because automatic online posting did not extend to those earlier dockets. Check the report links independently. [S2 @2026-12-20]
+
+For an earlier accident investigated by the CAA or CAB, check the reports in the Office of the Secretary minutes, MLR A1 E-34A, boxes 1–511. The National Archives lists CAA minutes for 1938–1940 and CAB minutes for 1940–1978. These are the date ranges of the minutes. For an accident within the earlier investigation remit, use the CAA yearly or CAB monthly index to find the minutes page. If it points to board actions, follow the exhibit reference, and record the actual exhibit and box. Reports could reach the board up to eighteen months after the accident, so check the later months in that interval when appropriate. For later accidents keep the minutes as a separate archival lead. Confirm the accident date and aircraft on any report found. [S3 @2026-12-20]
 
 ## Read the causal finding and the evidence about the person
 

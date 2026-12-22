@@ -16,6 +16,10 @@
 
 - **S8:** [Herald-Advertiser, 15 November 1970, p. 1](https://www.marshall.edu/wp-content/uploads/sites/799/2024/11/H-A-11-15-1970.pdf#page=1). Retrieved 2026-12-21. Read the first-page travel-list heading and opening sentence in the original newspaper image; this is a game-trip list.
 
+- **S9:** [National Archives, Records of the Civil Aeronautics Board](https://www.archives.gov/research/guide-fed-records/groups/197.html). Retrieved 2026-12-22. Section 197.1, transfer of accident investigation responsibility under the Department of Transportation Act of 1966.
+
+- **S10:** [NTSB, History of the National Transportation Safety Board](https://www.ntsb.gov/about/history/Pages/default.aspx). Retrieved 2026-12-22. Establishment in 1967 and responsibility for aviation investigations since that year.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -27,3 +31,5 @@
 - Marshall University, Plane Crash Memorial roster (S6) — Source material paraphrased with attribution (adapted)
 - Marshall Digital Scholar, Plane Crash Memorial gallery (S7) — Source material paraphrased with attribution (adapted)
 - Herald-Advertiser, 15 November 1970, p. 1 (S8) — Source material paraphrased with attribution (adapted)
+- National Archives, Records of the Civil Aeronautics Board (S9) — Source material paraphrased with attribution (adapted)
+- NTSB, History of the National Transportation Safety Board (S10) — Source material paraphrased with attribution (adapted)
