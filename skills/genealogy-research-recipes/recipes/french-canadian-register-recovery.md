@@ -28,6 +28,8 @@ and FamilySearch Catalog/film navigation to [FamilySearch workflows](familysearc
 ## Contents
 
 - Do not call the person absent until the name forms are exhausted
+- MyHeritage Québec Catholic marriages
+- Généalogie Québec through Réseau BIBLIO CQLM
 - Join variants through documented ties, starting with the sacramental entries
 - Read a combined register as one chronological book
 - Use the second copy when the parish copy fails
@@ -42,11 +44,11 @@ search with these forms and log every form and its result. Run them in every ind
 including Généalogie Québec and the PRDH database, which the presenter lists among the Québec
 resources. [S1]
 
-BAnQ lists on-site-only access to Généalogie Québec. Confirm the local access conditions before travelling. [S86 @2026-12-20]
+BAnQ lists on-site-only access to Généalogie Québec. Confirm the local access conditions before travelling. [S89 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a Genealogy Quebec Basic search sends the exact names, birth year or range and selected filters to the search service. Verify authorized access, the receiving service and any institutional proxy, and the precise search and results scope. Clear all identifying values for each destination and obtain required permission from anyone who may be living. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
 
-For a deceased person, use the provider’s documented Basic search if it is available. After clearing the checkpoint, submit the approved name and approximate birth year through Basic search. The provider says the year should be the birth year, even when looking for a marriage or burial. Select the permitted search breadth and read each candidate record for the person’s actual role. Record the coverage and leave an identity unresolved until the record supports it. [S87 @2026-12-20]
+For a deceased person, use the provider’s documented Basic search if it is available. After clearing the checkpoint, submit the approved name and approximate birth year through Basic search. The provider says the year should be the birth year, even when looking for a marriage or burial. Select the permitted search breadth and read each candidate record for the person’s actual role. Record the coverage and leave an identity unresolved until the record supports it. [S90 @2026-12-20]
 
 - **Baptismal prefix.** Search each given name alone and in combination. A person indexed as Cécile might be baptized Marie Cécile, and Pierre might also occur as Jean-Baptiste Pierre. Try a hyphen, a space, an initial or the omission of the first name. Brady’s worked example pairs M. Louise with Marie Louise [S1]. Check parents or spouse on the register image before accepting a match.
 - **Dit names.** For Briault dite Lamarche, search Briault and Lamarche separately, both surname orders, and the forms dit and dite. Brady described M. Louise under each surname and the name sequence reversed in the records she consulted [S1]. Keep a separate citation for each form you find. Establish any connection to a place or earlier generation from records naming that place or relative.
@@ -56,6 +58,14 @@ For a deceased person, use the provider’s documented Basic search if it is ava
 
 A hit under a variant only makes that record a candidate. Do not merge candidates because a dit
 name or given name matches.
+
+## MyHeritage Québec Catholic marriages
+
+Based on the available excerpt, in 2022 MyHeritage announced *Canada, Quebec, Catholic Parish Marriages* and described searching the new collections as free at launch. [S86]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before each search, verify the MyHeritage Québec Catholic parish marriage collection as the destination and check access and the exact return scope, including any related people or images. Clear every identifying given name, surname and variant for the submission, and also obtain any required living-person permission. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Verify the current collection listing, parish and year coverage, and access to results or images. Have the researcher manually search the MyHeritage collection using the spouses’ documented name variants. The researcher uses a candidate hit to locate the parish entry and manually checks the names and relationships there. Continue in the relevant parish registers if the index misses. The source description is based on the available excerpt. [S86]
 
 - **Translated surname.** For a family crossing from a French-speaking to an English-speaking area, search a documented English equivalent as well. Greater Sudbury Archives lists Leblanc/White [S11]; compare connecting relatives or residences before joining the hits. Only a transcript excerpt was inspected for the video’s search suggestion [S12].
 
@@ -90,6 +100,18 @@ Opening a record, individual, family or union file uses a paid hit. [S15 @2026-1
 If you have access to both PRDH-IGD and Genealogy Quebec, follow the link on a PRDH-IGD act
 extract to the register image on Genealogy Quebec. Use the register image for the wording and
 locator. [S21 @2026-11-22] [S24 @2026-11-22]
+
+## Généalogie Québec through Réseau BIBLIO CQLM
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the authentication destination reached from Réseau BIBLIO CQLM’s official Généalogie Québec listing, including any proxy, and confirm the required fields, account access and response scope. Clear the subscriber card number, PIN and all identifying data for that destination before submission. The living subscriber must give permission by entering their own credentials. Keep the work local if any condition remains unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the recipient of the acceptance on the licence screen for Réseau BIBLIO CQLM’s Généalogie Québec service, along with access and the response scope. Clear the acceptance and any associated subscriber or session identifiers before submitting, and also obtain any required living-person permission. Keep the work local if any condition remains unverified. The account holder makes the licence acceptance decision. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the account holder has Réseau BIBLIO CQLM subscriber credentials, open its Généalogie Québec listing and select **Se connecter**. After clearing the checkpoint, have the subscriber enter their own card number and PIN in the verified sign-in form. The network’s support page lists **Réinitialisation du NIP oublié** for a lost PIN. Have the subscriber review the licence and, if they approve the exact terms, accept it themselves after clearing that separate checkpoint. [S87 @2026-12-21] [S88 @2026-12-21]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before each query, verify the Généalogie Québec LAFRANCE destination and any library proxy, access, the exact input fields and the expected return scope, including any related people or images. Clear all identifying data for that submission, including the individual’s given name and surname, both partners’ names, or the locality if it identifies a person. Also obtain any required living-person permission. Keep the search local if any condition remains unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Start in **LAFRANCE**, the default tool for baptisms, marriages and burials. Search LAFRANCE by individual, couple or place. For other collections, open **Outils** and read the coverage notes at the bottom of the selected tool’s page before interpreting a miss. [S87 @2026-12-21]
 
 For Mi’kmaq marriages in the Port-Royal St. Jean-Baptiste register, browse Fran Wilcox’s
 extraction at the Acadian Ancestral Home. Scan for French given names and compare the named

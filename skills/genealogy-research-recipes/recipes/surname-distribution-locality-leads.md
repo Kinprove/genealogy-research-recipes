@@ -69,6 +69,8 @@ Enter the surname alone in CompGen's [Namensverbreitungskarte](https://nvk.genea
 
 Rank localities for register searches using the layer nearest the target generation. Compare where the surname clusters and keep casualty-list counts separate from directory counts.
 
+For a completed Geogen lookup that returns no match, log the queried spelling and the result against the telephone-directory data dated 31 December 2002. The provider warns that fewer than 100 hits usually give an unreliable statistical result and many people were unlisted, so keep the historical spelling and candidate locality open for register checks. If the map failed to load, log an incomplete lookup. [S58]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The research subject's surname alone goes to ZEITmagazin's surname search. Clear the gate first if the subject may be living.
 
 If the search is available, enter only the surname in [ZEITmagazin's surname search](https://www.zeit.de/zeit-magazin/2026-01/nachnamen-verbreitung-erster-weltkrieg-migration/). Use the map legend from the available section of the article to label “Um 1890” as soldiers' recorded birthplaces from the German First World War casualty lists and “2005” as telephone-directory locations [S68 @2026-12-12]. Interpret about 1890 as the mean birth year of the soldiers represented and the 2005 locations as directory-listed places of residence [S67 @2026-12-12].

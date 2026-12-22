@@ -57,6 +57,8 @@ According to Alex Calzareth’s advice in the available excerpt, practice on an 
 
 For an unexpected spelling, check how the same scribe doubles consonants, dots *i* and crosses *t* in words you can read. Look for another occurrence of the place name in that hand before replacing it with a familiar spelling. [S2], [S13]
 
+If a word in a historical German-language letter has no dictionary match, transcribe the written form and test *t* for *d*, *d* for *t*, or *f* for *v*. Check the writer’s repeated letterforms and consider an English word when the sentence supports it. In one German-language letter written in America, Schober read the occupation *Varmer* as English *farmer*. Record the proposed meaning beside the transcription and leave the reading open if the evidence cannot distinguish the candidates. [S49]
+
 For an unfamiliar parish, skim later historical registers or indexes written in Latin script for local surnames and place names. Treat those spellings as candidates and test them against the older entry’s strokes. [S5]
 
 If you know the entry’s language and the beginning of a word is hard to read, work backward from its last legible letters. Use the ending to propose possible readings and check their opening strokes against the scribe’s other words. [S5]
@@ -102,6 +104,10 @@ Mark doubtful words or letters in the transcription. If comparison with the scri
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The candidate text goes to the Schrift-Generator. Apply the [privacy gate](../SKILL.md#privacy-gate) and substitute a non-identifying sample with the same letter sequence when the original contains personal details.
 
 Enter a short candidate word in the Schrift-Generator and choose the matching script or comparison view. Compare the joining strokes and the disputed letters with the original. Treat the generated word as a comparison sample and record any remaining uncertainty in the transcription. [S1 @2026-11-18], [S3 @2026-11-18]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The input to FamGEN’s Personenerfassung Text field is the invented letter sequence. Verify authorized access and what entry, preview and Übernehmen send, return or retain. Clear all identifying data before any submission and also obtain permission from each living person identified. Use only the invented sample and keep the comparison local if the destination, exact return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a letterform comparison, prepare an invented word with the same disputed letter sequence and keep the actual name and surrounding text on your device. Once the tool’s text handling and exact return scope are verified, enter the invented word in the **Text** field of FamGEN’s **Personenerfassung**. [S50 @2026-12-20]
 
 Before browsing a register for a known name, render the name in the Schrift-Generator after the privacy gate clears the text. Use the comparison view to pick out initial letters and joins to look for as you scan. Confirm any candidate name against the scribe’s repeated letterforms. [S3 @2026-12-12], [S33 @2026-12-12]
 
