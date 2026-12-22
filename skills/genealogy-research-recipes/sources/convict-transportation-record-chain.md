@@ -72,13 +72,13 @@ The Queensland index supplies the court, sentence and ship reference. The trial 
 
 - **S39:** Edith M. Ziegler, [opening passage of “Servants and Masters”](https://www.jstor.org/stable/jj.30346724), in *Harlots, Hussies, and Poor Unfortunate Women: Crime, Transportation, and the Servitude of Female Convicts, 1718–1783*, University of Alabama Press, 2014. Displayed chapter excerpt read 2026-12-12. In the excerpt, Ziegler places the start of transported women's service at Maryland arrival.
 
-- **S40:** [www.nationalarchives.ie](https://nationalarchives.ie/topics/transportation/Ireland_Australia_transportation.pdf#page=14). Retrieved 2026-12-22 UTC. National Archives of Ireland transportation guide, PDF p.14, local prison, convict depot and prison registers, Department of Justice Prison Registers series.
+- **S40:** [www.nationalarchives.ie](https://nationalarchives.ie/topics/transportation/Ireland_Australia_transportation.pdf#page=14). Retrieved 2026-12-22 UTC. National Archives of Ireland transportation guide, PDF p.14, local prison, convict depot and prison registers, Department of Justice Prison Registers series. Partial read.
 
 - **S41:** [www.mynewsdesk.com — history of carrickfergus gaol revealed in new exhibition 3155718](https://www.mynewsdesk.com/uk/meabc/pressreleases/history-of-carrickfergus-gaol-revealed-in-new-exhibition-3155718). Retrieved 2026-12-20 UTC. Mid & East Antrim Borough Council announcement, 17 January 2022, third body paragraph, beginning ‘Carrickfergus Gaol’.
 
-- **S42:** [www.nationalarchives.ie — Great Famine](https://www.nationalarchives.ie/topics/famine/Great_Famine.pdf#page=9). Retrieved 2026-12-22 UTC. National Archives of Ireland Great Famine guide, PDF p.9, specifically female convicts Grangegorman Depot, Prisons 1/9/7, 11 July 1840–22 December 1853. Restrict arrival entry procedure to this register.
+- **S42:** [www.nationalarchives.ie — Great Famine](https://www.nationalarchives.ie/topics/famine/Great_Famine.pdf#page=9). Retrieved 2026-12-22 UTC. National Archives of Ireland Great Famine guide, PDF p.9, specifically female convicts Grangegorman Depot, Prisons 1/9/7, 11 July 1840–22 December 1853. Restrict arrival entry procedure to this register. Partial read.
 
-- **S43:** [www.nationalarchives.ie — Ireland Australia transportation](https://www.nationalarchives.ie/topics/transportation/Ireland_Australia_transportation.pdf#page=14). Retrieved 2026-12-22 UTC. National Archives of Ireland transportation guide, p.14, specifically Grangegorman female convict register Prisons 1/9/7; corroborating Great Famine guide p.9 describes fields. Copy fields only where present.
+- **S43:** [www.nationalarchives.ie — Ireland Australia transportation](https://www.nationalarchives.ie/topics/transportation/Ireland_Australia_transportation.pdf#page=14). Retrieved 2026-12-22 UTC. National Archives of Ireland transportation guide, p.14, specifically Grangegorman female convict register Prisons 1/9/7; corroborating Great Famine guide p.9 describes fields. Copy fields only where present. Partial read.
 
 ## Credits
 

@@ -4,7 +4,7 @@
 
 - **S2:** [www.greatwar.ie — Blue Cap 23 2](https://www.greatwar.ie/wp-content/uploads/2021/02/Blue-Cap-23-2.pdf#page=17). Retrieved 2026-12-20 UTC. Philip Lecane, The Blue Cap, printed/PDF p.17, opening paragraph Retrieved 2026-12-20 UTC. Philip Lecane, p. 17, paragraph beginning “Amazed that so little was known”
 
-- **S3:** [www.rmsleinster.com — people](https://www.rmsleinster.com/people/_people.htm). Retrieved 2026-12-20 UTC. People on board, opening paragraph, four-group casualty and survivor table, listing legend, and the two Michael Joyce rows
+- **S3:** [www.rmsleinster.com — people](https://www.rmsleinster.com/people/_people.htm). Retrieved 2026-12-20 UTC. People on board, opening paragraph, four-group casualty and survivor table, listing legend, the two Michael Joyce rows, and the John Alexander, Robert Jocelyn Alexander and E. Andorsech rows
 
 - **S4:** [www.rmsleinster.com — passengerResearch](https://www.rmsleinster.com/people/_passengerResearch.htm). Retrieved 2026-12-20 UTC. Passenger Research, first three paragraphs on the 10 October 1918 sailing Retrieved 2026-12-20 UTC. Public source passage
 

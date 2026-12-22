@@ -2,9 +2,9 @@
 
 - **S1:** [www.nottingham.ac.uk — admittance](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/deedsindepth/copyhold/admittance.aspx). Retrieved 2026-12-20 UTC. Ne D 5296, Manor of Reigate, 11 October 1699, Nottingham’s translation of the admittance, lines 1–4 and 14–16. Retrieved 2026-12-20 UTC. University of Nottingham, Ne D 5296, Manor of Reigate Court Baron, 11 October 1699, published transcription and translation lines 15–18. Quotation from translation line 17.
 
-- **S2:** [www.nottingham.ac.uk — skills](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/deeds/skills.aspx). Retrieved 2026-12-20 UTC. Skills Required to Interpret Deeds, Habendum, line 92. For the historical distinction, Blackstone, book II, chapter VIII, §I, pp. 120–121, and chapter IX, §§I–III, especially p. 143.
+- **S2:** [www.nottingham.ac.uk — skills](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/deeds/skills.aspx). Retrieved 2026-12-20 UTC. Skills Required to Interpret Deeds, Habendum, line 92.
 
-- **S3:** [lonang.com — bla 209](https://lonang.com/library/reference/blackstone-commentaries-law-england/bla-209/). Retrieved 2026-12-20 UTC. Blackstone, book II, chapter IX, §I, line 98 of the transcription, corresponding to printed p. 143, the lease limited by a named life or tenure of a benefice. Retrieved 2026-12-20 UTC. Blackstone, book II, chapter IX, §I, lines 83 and 96–97 of the transcription, corresponding to printed pp. 140 and 143.
+- **S3:** [lonang.com — bla 209](https://lonang.com/library/reference/blackstone-commentaries-law-england/bla-209/). Retrieved 2026-12-20 UTC. Blackstone, book II, chapter IX, §I, line 98 of the transcription, corresponding to printed p. 143, the lease limited by a named life or tenure of a benefice. Retrieved 2026-12-20 UTC. Blackstone, book II, chapter IX, §I, lines 83 and 96–97 of the transcription, corresponding to printed pp. 140 and 143. Also the paragraph immediately following those lease examples, on an estate for life pur auter vie being freehold.
 
 - **S4:** [www.nottingham.ac.uk — enfranchisement](https://www.nottingham.ac.uk/manuscriptsandspecialcollections/researchguidance/deedsindepth/copyhold/enfranchisement.aspx). Retrieved 2026-12-22 UTC. Public source text
 
