@@ -18,6 +18,12 @@ router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 298}
 
 Keep the parental side unresolved when the only evidence is a missing shared-match row.
 
+## Prepare for Family Matching
+
+Within the authorized account and test only, check the Family Matching settings and public profile fields. Living DNA’s policy lists the tester’s name or alias, country of residence, ethnicity breakdown when available, shared DNA segments and information marked public as fields matches can see. Leave these settings unchanged; only the tester opts in or changes visibility. Tell the tester that either step can disclose identifying and genetic data to matches, and that each other living person’s permission is needed for any of their data that would be disclosed. Keep the work local if visibility or permission remains unclear. If the tester declines, leave the settings as they are and work from what is already visible. [S5 @2026-12-20]
+
+If you are evaluating a Family Finder transfer, locate the original autosomal Build 37 export and verify that it is unmodified. Keep the file local while Living DNA’s acceptance of that specific export remains unconfirmed. [S6 @2026-12-21]
+
 ## Start with a known relative
 
 Open Ancestry → Family Matching and select View Profile beside a known relative. Open Shared Matches and look for people whose ancestry you have already established. Read the displayed cM values for the candidates you compare. Use those values to rank them when row order gives no reliable indication of closeness [S1 @2026-12-11], [S2 @2026-12-11].

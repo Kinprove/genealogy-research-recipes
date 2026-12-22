@@ -152,6 +152,10 @@
 
 - **S76:** Baltimore County Genealogical Society, [Genealogy Relationship Chart](https://www.baltimoregenealogysociety.org/BCGS_Cousin_Chart.html). Reviewed 2026-12-12, web-page, access read. Read the chart and its instructions on 2026-12-12. Used the intersection for two seventh-great-grandchildren to check the eighth-cousin classification.
 
+- **S77:** [Your Cousin](https://genealogytipoftheday.com/index.php/2023/01/04/your-cousin/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S78:** [I'm My Own Grandpa: Thoughts on the Limitations of Genealogical Research](https://genealogysstar.blogspot.com/2022/04/im-my-own-grandpa-thoughts-on.html). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Community advice and independent sources in S1–S6 and S8 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -183,3 +187,5 @@
 - Diana Elder's advice in S72 and Blaine T. Bettinger's project report in S73 — Source rights remain with their respective holders. Search guidance and reference data paraphrased with attribution (adapted)
 - Dzen community post in S74, Russian affix dictionary in S75 and Baltimore County Genealogical Society chart in S76 — Source rights remain with their respective holders. Kinship terminology and cross-language classification adapted with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- Your Cousin (S77) — Source material paraphrased with attribution (adapted)
+- I'm My Own Grandpa: Thoughts on the Limitations of Genealogical Research (S78) — Source material paraphrased with attribution (adapted)

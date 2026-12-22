@@ -35,6 +35,8 @@ Use this recipe when the family uses a broad kinship term, a tree shows several 
 
 When a wedding card is signed “your cousin,” record the wording as a kinship clue, following Michael John Neill’s advice as reported in [S26†]. Keep more distant or removed cousins [S27] and nonbiological ties [S28] in play. Leave cousin degree, removal and biological kinship open until you document a shared line.
 
+If both documented lines show that the wedding-card signer was the recipient’s grandfather’s first cousin, record the signer as the recipient’s first cousin twice removed. If the signer was the grandfather’s half-first cousin, record half-first cousin twice removed. The source description is based on the available excerpt. [S77]
+
 When a historical Southern newspaper or family account calls an older person “Aunt” or “Uncle,” preserve the wording and note who used it [S39]. Consider whether the title expresses affection for a more distant relative [S39] or familiarity with a longtime family friend [S40]. Record an aunt or uncle relationship only when the documented family links support it.
 
 Before using the cousin chart, check whether one person can be reached from the other by following documented parent links straight up. Record such a path as direct descent [S55], [S56]. If the path goes up to a shared ancestor and down a different branch, record the specific collateral relationship, even when the source uses “indirect ancestor” [S55], [S56].
@@ -102,6 +104,8 @@ In the pedigree of a child whose parents share ancestors, mark every position oc
 When a repeated ancestor appears at different depths on the child's local pedigree, label the path through each parent with the ancestor's relationship to the child, following the charting suggestion reported in [S50†]. Count parent-child steps from the child along each path. With three steps through one parent and four through the other, record the same person as a great-grandparent on one branch and a great-great-grandparent on the other [S51].
 
 When first cousins share both sets of grandparents through two sibling pairs, record both lines as double first cousins. If the connecting siblings share only one parent, record the half relationship on that line. Follow each partner and their children separately, keeping step-relationships as research leads distinct from common descent. [S1]
+
+In the song *I’m My Own Grandpa*, a series of marriages makes a man stepfather to his own stepmother. On a pedigree with that pattern, verify the marriages and parent-child links and retain both *step-* labels so the chart preserves the relationships through marriage. [S78]
 
 When two people are documented first cousins through full siblings, check whether they share the same parent on the other side, as in the comparison reported in the transcript excerpt [S53†]. If they do, record both the half-sibling and the first-cousin paths and label the combined relationship three-quarter siblings [S54].
 

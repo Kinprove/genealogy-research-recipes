@@ -115,6 +115,8 @@ When an expected relative is missing, keep their opt-in status open even if thei
 test is confirmed. DNA Relatives compares only profiles that opt in.
 [S43 @2026-12-11] [O33 @2026-12-11]
 
+Record the other provider’s missing match as a coverage gap if authorized information confirms that the sought relative has no eligible profile in the other provider’s matching pool. Check 23andMe DNA Relatives participation independently to establish whether a comparison there is possible. Check any already authorized 23andMe list, keep the tester’s details private, and leave the proposed relationship open. [S77]
+
 For a managed profile with matching off, check **Family Tree** separately. After opt-out,
 the tree can retain directly connected or manually entered relatives. Record those
 placements independently of the DNA Relatives list.
@@ -131,11 +133,15 @@ any already authorized 23andMe DNA Relatives list even if another database yield
 distant matches. A person who tested for 23andMe's health reports can also opt in to DNA
 Relatives. [S49 @2026-12-11] [O39 @2026-12-11]
 
+For a search for a particular person, Turi King suggests considering a 23andMe test if Ancestry yielded no useful matches, the tester has no 23andMe results and the cost is affordable. A useful match may still be absent. Recommend that the tester consider this choice. Testing requires the tester’s permission, and any DNA Relatives opt-in requires the privacy gate above. If the tester declines, stop there and keep working with the evidence already held. [S77]
+
 Treat a missing autosomal match as **no match reported** and keep the relationship open.
 Use the 7 cM figure cited by Family Locket [S40 @2026-12-11] to check individual segments.
 23andMe's published detection criterion calls for at least one continuous matching segment
 longer than 7 cM with at least 700 matching SNPs [O33 @2026-12-11]. A sum of shorter
 segments can exceed 7 cM while leaving that criterion unmet.
+
+For participating testers, 23andMe’s detection table, read on 21 December 2026, gives about 90% for third cousins, 45% for fourth cousins, 15% for fifth cousins and under 5% for sixth cousins and beyond. Check participation, list coverage and whether the table applies to the comparison before weighing an absence. Under these estimates, a missing third-cousin match carries more weight than a missing fifth-cousin match. Use the rates as group estimates and leave the individual pedigree open. [O33 @2026-12-21]
 
 For a requested visibility pause, check matching participation, existing Connections and the
 actual ancestry/health sharing scope for each managed profile separately. Record the states
@@ -713,12 +719,16 @@ if the owner has granted viewer access. For a tree you manage, review the audien
 **Invite viewers** if the control is available.
 [S56 @2026-12-11] [O29 @2026-12-11]
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before selecting either circle, verify the exact authorized 23andMe account, family tree profile and circle identifier, all details that selection sends, and the precise return scope of the highlighted path and preview, including every person whose data may appear. Clear all identifying details for that account and scope and obtain any required permission from the tester and other living people. Keep the inspection local if the destination, exact return scope or permission remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before selection.
+
+After clearing the separate circle-view checkpoint, select the approved ancestor circle. If the view shows a highlighted path and relative preview, verify each displayed link against the documented pedigree before entering a name. Leave the identity open if left or right position is the only clue. Continue to the separate tree-edit checkpoint before entering or saving any name. [S78 @2026-12-21]
+
 **Privacy gate:** <!-- privacy-gate: upload --> Entering relatives' names sends those names
 and their Family Tree positions to 23andMe. Check visibility to DNA Relatives, connections
-and authorized tree viewers, and answer the privacy gate in `SKILL.md` before saving.
+and authorized tree viewers, and answer the privacy gate in `SKILL.md` before entering or saving a name.
 
-Label documented ancestors from the parents upward. Select a known, non-genotyped
-ancestor's circle, choose **Add basic info**, and enter the verified name. Leave
+Label documented ancestors from the parents upward. For an already inspected, verified non-genotyped
+ancestor's circle, choose **Add basic info** and enter the cleared verified name. Leave
 unidentified circles unnamed. [S57 @2026-12-11] [O30 @2026-12-11]
 
 A large age gap can occur within one generation, according to the podcast excerpt. [S33†]

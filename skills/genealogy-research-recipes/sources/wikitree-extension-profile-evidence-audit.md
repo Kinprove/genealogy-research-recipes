@@ -10,7 +10,13 @@
 
 - **S5:** [WikiTree Apps Project, Shareable Sources feature source](https://github.com/wikitree/wikitree-browser-extension/blob/development/src/features/shareable_sources/shareable_sources.js). Read on 2026-12-09 for how the family selector relates to the source display. Development source was examined without running the extension.
 
+- **S6:** [www.wikitree.com — Help:Connection Checkers](https://www.wikitree.com/wiki/Help:Connection_Checkers#How_to_verify_steps_on_a_path). Retrieved 2026-12-21 UTC. Public Connection Checkers guidance supports source check of each link; retain existing strict display/return scope.
+
+- **S7:** [support.google.com — 9308856](https://support.google.com/meet/answer/9308856?hl=en). Retrieved 2026-12-20 UTC. Present during a video meeting, opening paragraph and Present now procedure, steps 2–3.
+
 ## Credits
 
 - WikiTree Apps Project and community feature documentation (S1–S5) — facts and guidance paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- `www.wikitree.com` — Help:Connection Checkers (S6) — Source material paraphrased with attribution (adapted)
+- support.google.com — 9308856 (S7) — Source material paraphrased with attribution (adapted)
