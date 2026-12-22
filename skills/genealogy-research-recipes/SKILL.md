@@ -971,7 +971,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
 - `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
 - `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
+- `recipes/pennsylvania-bituminous-coal-mine-records.md` — Identify possible mine workings on WPA maps and locate inspection reports by year and district.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
+- `recipes/industrial-removal-office-record-recovery.md` — Use town reports and surveys to research Jewish communities in the United States.
+- `recipes/fords-theatre-cast-and-crew-recovery.md` — Use playbills, backstage accounts, and orchestra research to document a person’s connection to the performance.
 - `recipes/lumbee-historical-name-and-recognition-records.md` — Use historical names to find records and read recognition and service provisions as of the date in question.
 - `recipes/us-consular-death-report-recovery.md` — Locate reports of U.S. citizens’ deaths abroad by reporting post, filing period and archival series.
 - `recipes/new-paltz-reformed-church-register-recovery.md` — Locate baptism, marriage and membership entries in the specific digitized registers and their finding aid.
@@ -1027,6 +1030,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/virginia-parish-processioning-records.md` — Pair colonial Virginia vestry orders with processioners’ returns to identify adjoining tracts and test a change in landholding.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
 - `recipes/black-revolutionary-war-service-evidence.md` — Test a Black ancestor’s Revolutionary War service on either side and verify individual evidence behind a Black Regiment lead.
+- `recipes/new-netherland-settler-record-recovery.md` — Find passenger, church, and land records by matching the person, event, and date to the right source.
+- `recipes/new-jersey-revolutionary-service-card-recovery.md` — Trace a soldier from compiled records to the returns, receipts, and accounts behind them.
+- `recipes/colonial-new-england-christmas-observance-evidence.md` — Use dispute accounts and almanacs to trace specific Christmas conduct and editorial decisions.
 - `recipes/deerfield-1704-household-loss-and-captivity.md` — Read captive entries and identify corrections in the printed table of losses.
 - `recipes/philadelphia-redemptioner-and-indenture-records.md` — Follow a passage debt through payment, binding, assignment and discharge records.
 - `recipes/upland-court-delaware-settler-records.md` — Identify a settler’s role in a dated court entry and look for related proceedings in colonial New York records.
@@ -1076,6 +1082,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-war-babes-military-record-request.md` — Check the War Babes request route for a child fathered during overseas U.S. military service and compare candidates’ documented postings.
 - `recipes/us-oss-personnel-file-recovery.md` — Search the OSS personnel series, check the scope of available copies, and trace documented assignments through unit records.
 - `recipes/us-world-war-ii-draft-card-reading.md` — Pair the card images, record what each side says and verify any service lead.
+- `recipes/us-world-war-ii-missing-personnel-recovery.md` — Compare loss, burial, recovery, and identification records for a missing service member.
 
 ### Land, courts, law and government
 
@@ -1097,6 +1104,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-period-law-record-reading.md` — Read a U.S. record's legal terms, courts, bonds, age and inheritance rules under the law of its place and date.
 - `recipes/us-postal-mail-contract-recovery.md` — Find a nineteenth-century U.S. mail contractor’s dated award and itinerary through route registers, bid notices and postal reports.
 - `recipes/us-postmaster-appointments-and-office-sites.md` — Find a U.S. postmaster by office and date, distinguish appointment from confirmation, and locate the office in site reports.
+- `recipes/minnesota-1918-fire-record-recovery.md` — Use photographs, a claims ledger lead and state relief files to trace the fire’s effects on a family.
 - `recipes/wpa-county-records-inventories.md` — Use a Historical Records Survey county inventory to establish which records were then observed and trace the series to its present holding office.
 - `recipes/california-gold-rush-record-recovery.md` — Find a Gold Rush resident in local mining claims, county assessments, newspapers and the California state census.
 - `recipes/cass-bartow-county-record-recovery.md` — Find surviving Cass County deeds, probate and court records under Bartow County and assess each series before attributing a gap to the fire.
@@ -1266,6 +1274,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/enslavement-record-disclosure.md` — Make privately held records of enslaved people discoverable through source-cited extracts, archival deposits and documented tree links.
 - `recipes/slavery-convention-territorial-record-recovery.md` — Find the records a jurisdiction created while accepting, excluding or implementing obligations under the 1926 Slavery Convention.
 - `recipes/slavevoyages-person-and-voyage-linkage.md` — Choose the named-person dataset that fits the route, then trace the candidate through the underlying record and voyage.
+- `recipes/underground-railroad-route-and-participant-recovery.md` — Reconstruct a freedom seeker’s journey from firsthand accounts, shipping records, and evidence of local assistance.
 
 ### Wars, persecution and displacement
 
