@@ -34,7 +34,7 @@ In a personal library, a chain on the attachment icon marks a link to a file at 
 
 ## Repair a linked attachment
 
-With sync off, if Zotero reports **File Not Found**, compare its expected path with the file’s actual location. Check whether a missing target was moved or deleted. If you find the intended copy and choose to restore its original location, move it back. If you are keeping it where it is, confirm you may use that copy on the device, then choose **Locate** in the dialog and select the file. Reopen the attachment and check the passage or edition against the citation. [S6 @2026-12-20]
+With sync off, if Zotero reports **File Not Found**, compare its expected path with the file’s actual location. Check whether a missing target was moved or deleted. If you find the intended copy and choose to restore its original location, move it back only if that folder is verified private and outside every synced, shared or watched location. Otherwise, and for any downloaded record copy, keep the file in its private location. If you are keeping it where it is, confirm you may use that copy on the device, then choose **Locate** in the dialog and select the file. Reopen the attachment and check the passage or edition against the citation. [S6 @2026-12-20]
 
 With sync off on both computers, if both already have authorized local copies, open **Advanced → Files and Folders** and set **Linked Attachment Base Directory** to the containing folder on each computer. Check that the file has the same relative path under both roots. If the receiving computer still shows an absolute path from the other computer, correct the root on the computer named by that path. Zotero can convert references for targets under the corrected root to relative paths. The setting leaves the files in place. Check the attachment on both computers once the corrected reference is available there. [S7 @2026-12-20] [S6 @2026-12-20]
 
@@ -73,6 +73,8 @@ With **Download files** set to **As needed**, opening a stored attachment can fe
 **Privacy gate:** <!-- privacy-gate: upload --> Verify the affected library, desktop, account, storage endpoint, and group access. Confirm the full recheck and follow-up sync scope, including every attachment that could be uploaded or downloaded and any other data exchanged. Verify rights, clear all identifying data for each destination, and obtain any required living-person permission before resetting. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
 If upload still fails on the source desktop, or download still fails on the receiving desktop after upload is confirmed, Zotero’s troubleshooting procedure can recheck every attachment in the affected library. On the desktop where the failure remains, choose **Reset File Sync History** under **Sync → Reset** for that library. [S3 @2026-12-20]
+
+A reset does not confirm the transfer. Repeat the applicable manual sync above with its permission checks, check for errors, and verify that the file opens on the receiving device. [S3 @2026-12-20]
 
 ## Save and check a source copy
 

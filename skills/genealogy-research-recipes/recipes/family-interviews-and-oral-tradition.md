@@ -509,7 +509,7 @@ The researcher performs every MyStories account step manually, including preview
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before adding a question, verify the MyStories project and who can see or receive its prompts. Clear the exact question, including every name, relationship, date and other identifying detail it contains, for that project and its audience. Obtain any required living-person permission separately. Keep the draft local if the project, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-To collect stories about one period or topic, use **Add questions** in the authorized MyStories project to add a suggested prompt, or use **Add your own question** to enter a focused one. Confirm the question appears in the intended list. Answered questions become chapter titles in the printed book. [S154 @2026-12-20]
+To collect stories about one period or topic, use **Add questions** in the authorized MyStories project to add a suggested prompt, or use **Add your own question** to enter a focused one. Confirm the question appears in the intended list. Answered questions become chapter titles in the printed book. [S154 @2026-12-22]
 
 The available launch-announcement excerpt describes a **Done** control for finishing question selection. Verify the current control and the approved question list before confirming any recorded changes. The source description is based on the available excerpt. [S331]
 

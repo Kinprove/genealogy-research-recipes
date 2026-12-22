@@ -32,7 +32,7 @@ For a Difference preview, use two aligned before-and-after composites of the sam
 
 ## Test local repairs
 
-Inspect the same intact detail and stained area in each red, green and blue channel of the working scan. The channel that shows foxing most clearly may preserve less fine detail. For a monochrome test, start with the channel that best preserves detail and compare the result with the scan. The source description is based on the available excerpt. [S3]
+If the working scan is an RGB capture, inspect the same intact detail and stained area in each red, green and blue channel. The channel that shows foxing most clearly may preserve less fine detail. For a monochrome test, start with the channel that best preserves detail and compare the result with the scan. A grayscale scan has a single channel, so compare the affected area and nearby intact detail directly against the untouched scan. The source description is based on the available excerpt. [S3]
 
 For a small repair, sample from the visible scan below a blank repair layer and make a short trial stroke on that layer. For a forehead crack crossing visible pores, try sampling nearby intact skin with matching pore texture. Compare the stroke with the unretouched area and keep it only if the visible detail stays sharp. If the scan resolves no pores, leave their preservation unassessed. The source description is based on the available excerpt. [S3]
 
