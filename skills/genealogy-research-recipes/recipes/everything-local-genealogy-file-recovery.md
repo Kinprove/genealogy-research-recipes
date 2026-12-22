@@ -18,6 +18,14 @@ router: {"section": "Research method", "group": "Evidence and proof", "order": 4
 
 Use Everything on Windows to search your local index. Start with the drive or folder where the record may be and a clue you remember from its filename or a page. Keep file indexing and search within verified local storage. A filename or text-search miss leaves the file’s existence unresolved.
 
+## Check where Everything saves its data
+
+Before adding a folder or typing an identifying term, check where Everything writes. It saves its index database to disk, by default under `%LOCALAPPDATA%\Everything`. If **Store settings and data in %APPDATA%\Everything** is disabled, the database is stored beside `Everything.exe`, and 1.5 also allows a custom **Database location**. [S1 @2026-12-22]
+
+Search history is disabled by default. When enabled, it is saved to `%APPDATA%\Everything\Search History.csv`, or beside `Everything.exe` if that setting is disabled. [S6 @2026-12-22]
+
+Confirm that the actual database and history destinations are local-only and outside synced folders. Stop if you cannot confirm it.
+
 ## Check which folders are indexed
 
 In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
@@ -26,7 +34,9 @@ To search within a specific indexed folder, enter its full path with a trailing 
 
 ## Search by filename
 
-For a literal search within filenames, turn off **Match Path** and **Regular Expressions** in the **Search** menu. If the active filter excludes files you need, double-click it on the right side of the status bar to disable it. If capitalization is uncertain and **Match Case** is on, clear it in the **Search** menu or double-click its active status-bar indicator, then rerun the same query. [S2 @2026-12-20]
+For a literal search within filenames, turn off **Match Path**, **Match Whole Words** and **Regular Expressions** in the **Search** menu. If the active filter excludes files you need, double-click it on the right side of the status bar to disable it. If capitalization is uncertain and **Match Case** is on, clear it in the **Search** menu or double-click its active status-bar indicator, then rerun the same query. [S2 @2026-12-20]
+
+Everything treats a leading `!` as exclusion, so `!Smith` hides the files you want. Put quotes around a literal fragment, as in `"!Smith"`. Keep separate unquoted terms when you mean to search for several. [S3 @2026-12-20]
 
 Search for a remembered filename fragment and scan the matches. If you remember a date from the filename, enter it in the same form to search it as text. Treat a filename miss as limited to the query, indexed locations and active settings. Keep plausible documents and scans in play when the clue may appear only on a page. [S2]
 
@@ -38,9 +48,11 @@ Before opening any candidate, verify its full path is inside the approved local-
 
 ## Search inside files
 
-Before any `content:` query, verify that the entire candidate scope, including every matching descendant of the selected folder, is local and excludes synced folders, shortcuts and redirected entries. Use filename searches alone if that scope cannot be verified. Use `content:` to look for text inside files only after this check. Unless the entire index is verified as local-only, keep the full verified local folder path with its trailing backslash in every query, including retries. For example, `"C:\LocalArchive\Downloads\" ext:pdf content:invoice` looks for invoice inside PDFs in that exact verified folder and its subfolders. Broaden the extension or choose another independently verified local folder if the first restriction may have excluded the file. [S2]
+Before any `content:` query, verify that the entire candidate scope, including every matching descendant of the selected folder, is local and excludes synced folders, shortcuts and redirected entries. Use filename searches alone if that scope cannot be verified. Unless the entire index is verified as local-only, keep the full verified local folder path with its trailing backslash in every query, including retries. Broaden the extension or choose another independently verified local folder if the first restriction may have excluded the file. [S2]
 
-Everything searches standard text files directly. For formats such as Word and PDF, it uses an installed IFilter to extract searchable text and falls back to reading the file as text if the filter is unavailable. Before relying on a miss, locate a representative file of the same type by filename or folder to confirm it is in scope. Search for a word you can see in that file. If you cannot retrieve visible text from a representative scan, keep the plausible scans and inspect their pages locally. [S2]
+After that check, use `content:` to look for text inside files. For example, `"C:\LocalArchive\Downloads\" ext:pdf content:invoice` looks for invoice inside PDFs in that exact verified folder and its subfolders. Everything searches standard text files directly. For formats such as Word and PDF, it uses an installed IFilter to extract searchable text and falls back to reading the file as text if the filter is unavailable. [S2 @2026-12-20]
+
+Before relying on a miss, locate a representative file of the same type by filename or folder to confirm it is in scope. Search for a word you can see in that file. If you cannot retrieve visible text from a representative scan, keep the plausible scans and inspect their pages locally.
 
 ## Sources
 
