@@ -25,8 +25,11 @@ router: {"section": "Records by type", "group": "Places and maps", "order": 3930
 - Trace local trades from recorded occupations
 - Link separately studied places
 - Compare purchaser and residents
+- Check Swedish registration against occupancy records
 - Test a retrospective property history
+- Find a historical Swedish croft inventory
 - Reconstruct dwellings and household goods
+- Verify Stockholm street addresses and apartments
 - Compare the land map with documented connections
 - Read a voter entry as an elector observation
 - Sources
@@ -91,6 +94,10 @@ When choosing which neighbor to index next in a Russian estate study, tally reco
 
 According to the presenter, compare the named purchaser with the household shown at the address in the next census [S1†]. Historic England’s house-history guide uses title deeds to trace owners and describes census records for occupants [S5]. Record ownership and occupancy in separate timelines. Give the purchase date, household head, other residents and census date in their own fields. Leave the reason for the purchase open if the census supplies only household evidence.
 
+## Check Swedish registration against occupancy records
+
+Check which statutory version governed the dated Swedish roll. For a roll governed by §§ 38–39 of the 1967 *Folkbokföringslag*, record the named property or parish as a registration observation. Keep the roll year separate from its reference date, 1 November of the preceding year. Copy *på församlingen skrivna* or *utan känt hemvist* verbatim when present. To test occupancy, check which years the parish’s household examination rolls (*husförhörslängder*) and in- and out-migration registers (*in- och utflyttningslängder*) cover. Add an occupancy observation only when a dated entry places the household at the property. An entry that identifies only the parish leaves the dwelling open. [S125] [S126]
+
 When the documented owner is absent from the property’s historical census return, check the property and the owner’s other recorded address in the same census [S76]. Record who occupied each dwelling and copy the tenure entry for each household. In the 1940 U.S. census, “R” could include households that paid no rent. Leave the landlord and any lease terms open without separate evidence [S77].
 
 When a historical Pori address calendar gives a street address other than the one for the lot the person owns [S100], compare both properties in the same year’s *henkikirja*. Use the period district and lot or block to find each entry [S90]. If the roll shows the owner renting elsewhere, enter the rented address in the occupancy timeline and the owned lot in the ownership timeline, following the comparison reported in Kyläkoski’s blog archive [S98†], [S99].
@@ -125,6 +132,12 @@ For Viipuri, use section 9 of Sven Hirn’s *Gustaf Gustafsson kävelyllä Wiipu
 
 **House books in GenWiki.** According to CompGen’s report, GenWiki includes house books [S107† @2026-12-12], [S108 @2026-12-12]. For a historical property, check the locality article’s *Literatur* section for a house book or chronicle [S112 @2026-12-12]. For Bavaria, also browse the portal’s archive of new articles for *Häuserbuch* and *Häuserchronik* entries [S111 @2026-12-12]. Check the linked book’s locality and period before using a house entry. Keep the search open after a miss in the wiki.
 
+## Find a historical Swedish croft inventory
+
+**Privacy gate:** <!-- privacy-gate: contact --> Verify the exact parish heritage society for the historical croft, its contact route and access, and limit the reply to whether an inventory covers the croft and period and its reference. Before sending, clear all identifying data for that recipient, including the croft name, parish, study dates and any required sender name or reply address. Omit living-person research details and obtain any required living-person permission separately. Keep the inquiry as a local draft if any verification or clearance is incomplete. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+After clearing the contact checkpoint and obtaining the user’s approval of the exact request, ask the society whether an inventory covers the croft and period and, if so, for its reference. Use a matching inventory entry as a lead for dated occupancy records. [S127]
+
 **Ellerstadt house book.** Look for Ernst Merk’s *Häuserbuch* under B.01, *Nachlässe und Familienarchive*, at Landesarchiv Speyer [S114 @2026-12-12]. Use the fonds reference reported in the community post, *V 19, Nachlaß von Ernst Merk, Oberpostinspektor*, as a finding lead. Use the house and plan numbers to match the property before extracting the ownership sequence [S113 @2026-12-12]. If a reading in the translated Ratstraße 9 excerpt is in dispute, compare the same line in Günter Lauer’s 2010 transcription and then in Merk’s manuscript. Record which version first gives the disputed reading [S113 @2026-12-12].
 
 For the western part of the property later addressed as Ratstraße 9, the translated house-book excerpt points to entry 35 for 1723 [S113]. Search for the register as *Ellerstatter Renovationsprotokoll* or *Lagerbuch* [S116]. Check the entry for ownership and stated residential use. Keep the western part and the adjoining house separate in the property timeline.
@@ -144,6 +157,12 @@ For a historical Demmin address, keep the date, old house number, district and n
 ## Reconstruct dwellings and household goods
 
 For a historical U.S. mining-camp household, compare the shack number recorded as the child’s residence on a death certificate with the census house number, as in the comparison reported by Estes [S94], [S95]. Match the locality and household as well as the number. Read the house-number field in the census and leave the match open if the number only records the order of visitation [S96], [S97]. Record a match at the two record dates and leave continuous occupancy open.
+
+## Verify Stockholm street addresses and apartments
+
+Based on the available excerpt from the city archive’s guide, when a Stockholm *Rotemansarkivet* property booklet leaves several possible street addresses, check the *mantalsregister* for the same period. Match the household and property before recording the street address. Leave the apartment open until a dated record identifies the unit. This guidance is based on the available excerpt. [S128]
+
+In Stockholmskällan’s description of the 1901 Kronkvarnen 32 list, Wicander is the listed apartment holder. Keep the rent and room count with that listing and record the note that places her registration at Stallgatan 4 and marks the listed apartment unused. Check the original list and look for a tenant in the corresponding *mantalsuppgift*. Leave the occupant and exact unit open until dated evidence identifies them. [S129]
 
 For a historical house alteration, look for surviving building permits and zoning case files using the period address or parcel identifier [S37], [S38], [S39]. Record the date and scope of proposed or approved work. Before entering the alteration as completed, look for a final inspection or other dated evidence that the work was done [S39].
 

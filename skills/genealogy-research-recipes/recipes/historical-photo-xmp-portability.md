@@ -28,6 +28,12 @@ On a supported local copy in digiKam, enable writing **Face Tags (including face
 
 If faces or edits appear in Mylio and vanish in another viewer, compare the image and its matching XMP sidecar with the Mylio view before changing any tags. Check whether digiKam is set to read the sidecar or the embedded metadata, and test whether it understands the fields in question. Log differences separately for person labels, region rectangles and rendered edits [S1 @2026-12-11] [S3 @2026-12-11] [S4 @2026-12-11] [S5 @2026-12-11].
 
+When moving a local working image whose metadata is stored in XMP, based on the available excerpt, keep its same-named `.xmp` alongside it in the local working copy. If fields disappear, check the destination for the sidecar. If it was left behind, copy it beside the image and repeat the viewer comparison with the file format and app versions in use. This guidance is based on the available excerpt. [S6]
+
+In the local Mylio Photos library with external sync disabled, select the image and open **Info → Storage**. Check **Associated Files** to see whether the XMP is on the current device. Use **Original File Locations** to see which devices hold an original-quality copy. [S7 @2026-12-20]
+
+Based on the available excerpt and Mylio’s help, for visual adjustments stored in XMP, keep a separate image-only working copy as the unedited reference and compare it with the image opened with its sidecar. On the paired working copy, test whether each sidecar-backed adjustment or metadata change can be undone in the installed Mylio version. Test embedded changes separately. This guidance is based on the available excerpt. [S6, S4]
+
 ## Screen generated images
 
 Check the source folder and original locator for unexpected small copies. Mylio documents generated thumbnails and optimized images in **Generated Images** on Windows or **GeneratedImages.bundle** on macOS. Exclude that generated folder from a new import. Treat dimensions alone as a clue to check, including the 256 × 256 copies Kessler suspected were thumbnails [S1 @2026-12-11] [S5 @2026-12-11].
