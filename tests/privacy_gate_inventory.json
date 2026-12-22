@@ -20478,8 +20478,8 @@
   "recipe": "gedcom-research-export.md"
  },
  {
-  "action": "Open the cleared FamilySearch profile in Goldie May using the verified sequence.",
-  "checkpoint": "Verify the exact Goldie May extension and app destination, their access and retention, and every person and field they can read or return from FamilySearch. Clear the exact profile URL and ID, names, event dates and places, notes, family links and all other accessible identifying data for Goldie May. Obtain any required living-person permission as an additional condition and exclude all living-person details from the map’s scope. Keep the audit local if any destination, data scope, access or permission remains unverified.",
+  "action": "open the cleared FamilySearch profile in Goldie May using the verified sequence.",
+  "checkpoint": "Verify the exact Goldie May extension and app destination, their access and retention, and every person and field they can read or return from FamilySearch. Clear the exact profile URL and ID, names, event dates and places, notes, family links and all other accessible identifying data for Goldie May. Obtain any required living-person permission as an additional condition and exclude all living-person details from the map’s scope. Keep the audit local if any destination, data scope, access or permission remains unverified. Before opening the first profile or any other research page, verify that automatic logging is off unless the exact browsing session has already been separately cleared for the cloud project. If the logging state cannot be verified or restricted, keep the audit local.",
   "kind": "third-party-tool",
   "recipe": "goldie-may-subway-map-audit.md"
  },
