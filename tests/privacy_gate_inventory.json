@@ -20514,6 +20514,12 @@
   "recipe": "wikitree-christmas-tree-profile-audit.md"
  },
  {
+  "action": "Have the account holder complete a verified sign-in only when separately authorized.",
+  "checkpoint": "Verify the WikiTree apps-server destination, selected population, exact request and complete return scope before any load or sign-in. Clear all identifiers involved and exclude living/private profile information. Confirm separately the account holder’s authorized login and exact permissions; keep the population local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "wikitree-christmas-tree-profile-audit.md"
+ },
+ {
   "action": "Click the match’s name in the authorized FamilyTreeDNA match list to open the **Match Profile Card**.",
   "checkpoint": "Verify which match identifiers and signed-in account identifiers the card request sends to FamilyTreeDNA, including any name or kit ID. Clear all identifying data for submission to FamilyTreeDNA, confirm authorized access to the card, and verify the exact identity, profile and genetic fields it returns. Separately obtain explicit permission from each living person whose identifying or genetic data is sent or returned. Keep the review local if any field, access right, return scope or permission is unresolved.",
   "kind": "third-party-tool",

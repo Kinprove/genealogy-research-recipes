@@ -51,7 +51,7 @@ checks the visibility choice. The cited tutorials date from 2014–2026; confirm
 labels when running a workflow. The artifact columns and checks below are the durable procedure. Tree changes require
 an established identity or correction basis; unresolved candidates stay in the working packet.
 
-Based on the available excerpt, before editing a shared Family Tree profile, check whether it is marked read-only and whether the intended edit is available to you. If contributor editing is blocked, keep the proposed correction, the supporting evidence and the intended person ID in your local worklist. This guidance is based on the available excerpt. [S378]
+Based on the available excerpt, before editing a shared Family Tree profile, check whether it is marked read-only and whether the intended edit is available to you. If contributor editing is blocked, keep the proposed correction, the supporting evidence and the intended person ID in your local worklist. This guidance is based on the available excerpt. [S378], [S208]
 
 FamilySearch's Terms of Use (updated 2023-09-01) forbid using software to bulk-download, scrape or
 harvest the site's content without prior written permission, and separately forbid circumventing

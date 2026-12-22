@@ -59,7 +59,7 @@ Gather these before writing:
 
 Treat structural validity and sharing readiness as separate findings. For an online destination, identify living or possibly living people and keep the upload conditional on each one's explicit permission for that destination or on leaving that person out completely (section 8). Pointing only to the privacy gate or the destination's privacy settings is not a sharing assessment.
 
-If the location of a supplied GEDCOM is unknown, use GEDCOM File Finder to list candidate files on the user’s computer. Compare their provenance and inspect the intended file’s header for its declared version and any character-set declaration. Leave the input unresolved if several copies still fit. [S163]
+If the location of a supplied GEDCOM is unknown, ask the user to select the file, or to approve specific folders to search. Use GEDCOM File Finder only if it can be restricted to those folders, keep its list of candidates local, and inspect only the file the user confirms: check its header for the declared version and any character-set declaration. Leave the input unresolved if the search cannot be restricted or several copies still fit. [S163]
 
 ## 1. Choose the destination and the version
 

@@ -460,11 +460,11 @@ locality-guide search only; its wording is not reproduced.
 
 - **S375:** [famgen.eu — loc ge](https://famgen.eu/loc_ge.html). Retrieved 2026-12-22 UTC. Public source text
 
-- **S376:** [Getting Started with Genealogy](https://familytreemagazine.com/general-genealogy/getting-started-with-genealogy/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+- **S376:** [Getting Started with Genealogy](https://familytreemagazine.com/general-genealogy/getting-started-with-genealogy/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input. Only an excerpt was inspected, not the full article: the passages on joining quoted terms with `AND` in a Full Text query and on comparing a subscription-site record with the FamilySearch collection listing.
 
-- **S377:** [About Creating a No-source zone on the FamilySearch.org Family Tree](https://genealogysstar.blogspot.com/2023/11/about-creating-no-source-zone-on.html). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+- **S377:** [About Creating a No-source zone on the FamilySearch.org Family Tree](https://genealogysstar.blogspot.com/2023/11/about-creating-no-source-zone-on.html). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input. Only an excerpt was inspected, not the full post: the passage on a Family Tree notice about missing source attachments.
 
-- **S378:** [Real Genealogy Threatened by Illiteracy](https://genealogysstar.blogspot.com/2026/07/real-genealogy-threatened-by-illiteracy.html). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+- **S378:** [Real Genealogy Threatened by Illiteracy](https://genealogysstar.blogspot.com/2026/07/real-genealogy-threatened-by-illiteracy.html). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input. Only an excerpt was inspected, not the full post: the passage on a shared profile marked read-only that blocked an addition.
 
 - **S379:** [How do I add or edit the title of a photo, story, document, or audio file?](https://articles.familysearch.org/hc/en-us/articles/41075725130011-How-do-I-add-or-edit-the-title-of-a-photo-story-document-or-audio-file). Retrieved 2026-12-22 UTC. Current FamilySearch Help Center, title edit guide updated 30 October 2026. Only a contributor can edit their own item title.
 

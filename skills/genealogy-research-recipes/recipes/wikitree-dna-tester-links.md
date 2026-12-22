@@ -112,6 +112,8 @@ answer the privacy gate in `SKILL.md` for that provider and the link's audience 
 GEDmatch kit ID on WikiTree links the living tester's kit to their WikiTree tree and pedigree;
 answer the privacy gate in `SKILL.md` first.
 
+In the FamilyTreeDNA row below, a match's Profile Card never serves as the view to select from. Use the card only to compare the displayed WikiTree ID, and check the destination only through a separately authorized route.
+
 | Provider | Connection route | Destination check |
 | --- | --- | --- |
 | FamilyTreeDNA | In the intended kit's Account Settings → Genealogy → Family Tree area, enter the tester's WikiTree ID in the WikiTree field and save. This can coexist with a connected MyHeritage or archived FamilyTreeDNA tree. [S1] | Reopen the setting. Where an authorized match/profile view offers the tree, select WikiTree and verify the tester's ID and expected immediate family. |
