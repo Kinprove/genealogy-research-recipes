@@ -1,7 +1,7 @@
 ---
 id: "ancestry-accepted-hint-cleanup"
 title: "Repair an incorrectly accepted Ancestry hint"
-summary: "Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person."
+summary: "Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person, or consolidate duplicate marriage facts added by a valid hint."
 kind: "platform"
 scope: {"platforms": ["Ancestry"], "tasks": ["wrong accepted hint", "separate gallery copy"]}
 privacy: "living-person"

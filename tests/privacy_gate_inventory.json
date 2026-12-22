@@ -20490,7 +20490,7 @@
   "recipe": "goldie-may-subway-map-audit.md"
  },
  {
-  "action": "Save the supported correction on the verified FamilySearch Family Tree profile.",
+  "action": "Save the supported correction on the verified FamilySearch Family Tree profile",
   "checkpoint": "Obtain the user’s specific authorization for the verified shared FamilySearch Family Tree profile and its audience. Clear the exact profile ID, corrected names, dates, places or relationships, and all identifying data in the citations and edit explanation. Also obtain explicit permission from anyone living or possibly living whom the edit identifies, and keep living-person details out of the shared correction. Keep the correction local if the destination, visibility, access or permissions remain unverified.",
   "kind": "publish",
   "recipe": "goldie-may-subway-map-audit.md"

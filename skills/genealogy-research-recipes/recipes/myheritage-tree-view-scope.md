@@ -20,6 +20,8 @@ Use this on the desktop family site when someone, a relationship or a photo seem
 
 ## Check display settings in the mobile tree
 
+Have the researcher carry out these MyHeritage steps manually, as described in the [provider rules](../SKILL.md#how-to-use).
+
 In the MyHeritage mobile tree you’re authorized to view, tap the upper-right **Settings** gear described in the March 2025 app update. Enable **Show icons for confirmed matches** to retain each match-type icon after all matches of that type are confirmed. Enable **Show black ribbons for deceased people** to see who the tree records as deceased. If an add-parent card is missing, enable **Show cards for adding parents** and check the profile before treating the parent link as absent. [S4 @2026-12-20]
 
 Turn on **Use color coding in Family view** to trace direct ancestors by branch. Branch colors are also available in mobile **Pedigree view**. Verify relationships from profiles and their sources. [S4 @2026-12-20]
