@@ -756,6 +756,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/english-chancery-equity-suit-recovery.md` — Find an English Court of Chancery dispute by party, then retrieve its pleadings, depositions, orders and decrees as separate records.
 - `recipes/english-nonregister-record-recovery.md` — Take an English or Welsh question past the parish register to poor-law, apprenticeship, church-court probate, dissenter and Catholic records.
 - `recipes/jersey-occupation-registration-card-recovery.md` — Trace a Jersey resident or child through German Occupation registration cards and household entries.
+- `recipes/england-wales-tithe-apportionment-recovery.md` — Pair a tithe map with its apportionment and trace the people, land and rent-charge recorded for a plot.
+- `recipes/guernsey-priaulx-newspaper-issue-recovery.md` — Use a dated extract to recover the newspaper title, issue date and item heading.
+- `recipes/london-apothecary-and-pharmacy-records.md` — Use occupation, place and date to find apprenticeship, licensing, career and pharmacy premises records.
+- `recipes/london-fire-insurance-policy-recovery.md` — Choose a finding aid by insurer and year, then trace the policy register and any endorsements.
+- `recipes/london-lives-hospital-and-settlement-records.md` — Use archive inventories, admissions registers, out-letter books and settlement examinations to check a dated London lead.
+- `recipes/worcestershire-quarter-sessions-order-book-recovery.md` — Find the right court and sitting, then use Order Books and session papers to establish what the court did.
 - `recipes/london-blitz-bomb-census-map.md` — Test a historical London address against the appropriate Bomb Sight layer and follow a plausible incident to the Bomb Census records.
 - `recipes/barts-hospital-benefactor-inscriptions.md` — Use the Barts benefaction boards and financial records to check a donor, and distinguish the charter window from the founding instrument.
 - `recipes/early-modern-english-letterforms.md` — Test ambiguous i, j, u, v, long s and thorn in early English records, and retain the original form beside any expansion.
@@ -795,6 +801,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-coastguard-service-record-recovery.md` — Follow an Irish Coastguard posting through establishment books and district ship records, then use the station dates to guide family event searches.
 - `recipes/irish-foreign-birth-registration-document-chain.md` — Choose the Irish Foreign Birth Registration route and assemble the civil certificates and identity evidence that establish it.
 - `recipes/ulster-plantation-holdings-and-tenants.md` — Use Ulster plantation surveys, the circa 1659 returns and estate papers to distinguish an original grantee from later owners, tenants and residents.
+- `recipes/irish-army-census-and-barracks-handover.md` — Locate a National Army census return by military post and look for separate evidence of the barracks transfer.
+- `recipes/irish-defence-forces-personnel-file-recovery.md` — Identify the applicable access route and prepare the service details and proof required by Military Archives.
+- `recipes/irish-revolutionary-pension-and-medal-file-recovery.md` — Find service, dependant and medal claims, then trace the evidence and decisions in the associated files.
+- `recipes/limerick-local-authority-and-library-records.md` — Use the place, date and record type to find Limerick newspaper cuttings, directories and local government records.
 
 ### Shared British and Irish records
 
