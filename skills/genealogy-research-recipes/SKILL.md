@@ -468,7 +468,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/bialystok-cholera-committee-record-recovery.md` — Find a named household in Białystok county's 1831 cholera reports, tally and orphan records, then reconcile the dated statements.
 - `recipes/cmolas-estate-inventory-recovery.md` — Find the Cmolas estate inventory and compare its numbered entries, kinship terms and child counts with dated parish records.
 - `recipes/polish-district-commission-questionnaires.md` — Find postwar Polish district-commission questionnaires by locality and distinguish reported arrests, forced labour, returns and later fate.
-- `recipes/polish-second-world-war-service-transition.md` — Locate a deceased serviceperson’s record and use unit orders to check individual postings.
+- `recipes/polish-second-world-war-service-transition.md` — Locate a deceased serviceperson’s record under British command and use unit orders to check individual postings.
 - `recipes/warsaw-jdc-relief-records.md` — Locate food parcel recipient lists in the JDC Archives finding aid and verify a recipient against independent records.
 - `recipes/radom-peasant-land-record-recovery.md` — Find peasant land records for Russian-partition Radom Governorate by village division, office and file type.
 - `recipes/bialystok-1910-railway-police-households.md` — Use the police enumeration along the railway near Białystok to recover household members and separate the original listing from later changes.

@@ -1,7 +1,7 @@
 ---
 id: "polish-second-world-war-service-transition"
 title: "Trace Polish Second World War service under British command"
-summary: "Locate a deceased serviceperson’s record and use unit orders to check individual postings."
+summary: "Locate a deceased serviceperson’s record under British command and use unit orders to check individual postings."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
