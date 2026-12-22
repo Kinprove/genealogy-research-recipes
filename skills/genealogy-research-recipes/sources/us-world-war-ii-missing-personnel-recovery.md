@@ -4,7 +4,7 @@
 
 - **S2:** [dpaa-mil.sites.crmforce.mil — Projects WWII Tarawa InfoSheet](https://dpaa-mil.sites.crmforce.mil/Projects_WWII_Tarawa_InfoSheet). Retrieved 2026-12-20 UTC. Historical Investigations & Losses, paragraph beginning “The work of building a base on Betio”.
 
-- **S3:** [missingmarines.com — cemetery27](https://missingmarines.com/the-tarawa-cemeteries/cemetery27/). Retrieved 2026-12-20 UTC. Roecker, printed p. 67, Cemetery 27 excavation paragraph and note 88, quoting Eisensmith pp. 8–9. Retrieved 2026-12-20 UTC. Recovery Operations: 1946 → Diary Excerpts, 604th Quartermaster Graves Registration Company, 1 May 1946, “Work Ends”.
+- **S3:** [missingmarines.com — cemetery27](https://missingmarines.com/the-tarawa-cemeteries/cemetery27/). Retrieved 2026-12-20 UTC. Recovery Operations: 1946, website narrative and excerpts attributed to Lt. Isadore Eisensmith, followed by Diary Excerpts, 604th Quartermaster Graves Registration Company, 1 May 1946, “Work Ends”. The consulted source is the website; the underlying report and company diary were consulted here through its excerpts.
 
 - **S4:** [dpaa-mil.sites.crmforce.mil — Tarawa InvasionCasualties](https://dpaa-mil.sites.crmforce.mil/Tarawa_InvasionCasualties). Retrieved 2026-12-20 UTC. Accounting Milestones → Recovery Activity on Tarawa, bullet beginning “In June 2015 and March 2016.”
 
