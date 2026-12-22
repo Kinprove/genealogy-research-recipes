@@ -10,7 +10,7 @@ guardrails: [{"id": "ROOTSFINDER-ANCESTREES-HINT-COVERAGE-01", "text": "Keep the
 handoff: ["research-documentation", "evidence-proof-judgment", "gedcom-research-export"]
 checked: "2026-12-20"
 checked_basis: "Retrieved 2026-12-20"
-capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["upload", "third-party-tool", "request", "link"], "contact": []}
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["upload", "third-party-tool", "request", "link", "publish"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 648}
 ---
 
@@ -36,7 +36,7 @@ After clearing the checkpoint, choose the reviewed GEDCOM and supply the intende
 
 ## Check who can receive hints
 
-For a blank hint list, open **Hint Settings** near the bottom of the tree’s left menu. Check the selected group (**Direct ancestors only**, **People without parents**, or **Everyone in your tree**) and whether the provider is absent, listed and unselected, or selected. In American AncesTREES, find the provider list under **WHERE DO YOU WANT HINTS FROM?**. Check the relationships as recorded in that tree. A sibling can fall outside the direct-ancestor group, and a profile with a recorded parent can fall outside the group for people without parents. Check whether the profile is tracked individually before attributing the blank list to the group setting. The guides leave actual processing counts and selection rules within **Everyone in your tree** unspecified. [S3 @2026-12-20] [S4 @2026-12-20] [S5 @2026-12-20]
+For a blank hint list, open **Hint Settings** near the bottom of the tree’s left menu. Check the selected group (**Direct ancestors only**, **People without parents**, or **Everyone in your tree**) and whether the provider is absent, listed and unselected, or selected. In RootsFinder, only read these settings and leave them unchanged in this workflow. In American AncesTREES, find the provider list under **WHERE DO YOU WANT HINTS FROM?**. Check the relationships as recorded in that tree. A sibling can fall outside the direct-ancestor group, and a profile with a recorded parent can fall outside the group for people without parents. Check whether the profile is tracked individually before attributing the blank list to the group setting. The guides leave actual processing counts and selection rules within **Everyone in your tree** unspecified. [S3 @2026-12-20] [S4 @2026-12-20] [S5 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> For other American AncesTREES hint changes, verify the tree, settings, and exact profile fields and values the change would send to American AncesTREES or each receiving provider. Verify the scope and visibility of returned hints, clear all identifying data for each destination, and obtain permission from each living person whose data would be sent. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
@@ -84,11 +84,11 @@ When a provider charges for a specific record and you lack its subscription, Ame
 
 FamilySearch hints in American AncesTREES require agreement to share the tree with FamilySearch Genealogies. The guide describes view-only access to deceased people for FamilySearch users. Before agreeing, verify separately whether living people can be identified through profiles, relationships, or notes. [S5 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: link --> Verify the intended American AncesTREES tree and FamilySearch account, the exact profiles, relationships, notes, and other fields that would go to FamilySearch Genealogies, and who could view them. Clear all identifying data for that archive and audience, and obtain permission from each living person whose data would be shared. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+**Privacy gate:** <!-- privacy-gate: publish --> Verify the intended American AncesTREES tree and FamilySearch account, the exact profiles, relationships, notes, and other fields that would go to FamilySearch Genealogies, and who could view them. Clear all identifying data for that archive and audience, and obtain permission from each living person whose data would be shared. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
 Review **FamilySearch** in American AncesTREES **Hint Settings**. Leave it unselected if you decline to share. Select **FamilySearch** and its second, sharing checkbox, then click **SAVE**. If a save prompt returns you to the sharing checkbox, review the sharing terms again. [S5 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify that the prompt goes to FamilySearch’s sign-in or registration page for the intended account. Verify the exact account details that page receives, the exact fields the intended American AncesTREES tree would send to FamilySearch Genealogies, their audience, and what confirmation the sync returns. Clear all identifying data for each destination and obtain permission from each living person whose data would be shared. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+**Privacy gate:** <!-- privacy-gate: third-party-tool, publish --> Verify that the prompt goes to FamilySearch’s sign-in or registration page for the intended account. Verify the exact account details that page receives, the exact fields the intended American AncesTREES tree would send to FamilySearch Genealogies, their audience, and what confirmation the sync returns. Clear all identifying data for each destination and obtain permission from each living person whose data would be shared. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
 Use the verified prompt to sign in to the authorized FamilySearch account and sync the specifically approved tree. If an account is needed, have its intended owner create it. Confirm that setup completed for the intended tree and account. The American AncesTREES guide describes this setup as a one-time step. [S5 @2026-12-20]
 

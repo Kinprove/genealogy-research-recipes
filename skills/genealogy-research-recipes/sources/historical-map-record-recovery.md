@@ -789,7 +789,7 @@ These parts are authored synthesis: the error list, the rule to record both base
 
 - **S753:** [englishancestors.blog — englishancestors](https://englishancestors.blog/author/englishancestors/). Retrieved 2026-12-20 UTC. 26 March 2026 entry, In search of Shackleton’s Fold (and other lost places), map credits, Side by Side Map caption.
 
-- **S754:** [chicagocop.com — Plan of Re Numbering City of Chicago Streets Outside the Loop 1909 August](https://chicagocop.com/wp-content/uploads/Plan-of-Re-Numbering-City-of-Chicago-Streets-Outside-the-Loop-1909-August.pdf#page=3). Retrieved 2026-12-20 UTC. August 1909 Plan of Re-Numbering, PDF p. 6, Explanatory, and PDF p. 7, New and Old House Numbers, opening instructions Retrieved 2026-12-20 UTC. August 1909 Plan of Re-Numbering, PDF p. 7, New and Old House Numbers, paragraph immediately above the table
+- **S754:** [chicagocop.com — Plan of Re Numbering City of Chicago Streets Outside the Loop 1909 August](https://chicagocop.com/wp-content/uploads/Plan-of-Re-Numbering-City-of-Chicago-Streets-Outside-the-Loop-1909-August.pdf#page=7). Retrieved 2026-12-20 UTC. August 1909 Plan of Re-Numbering, PDF p. 7, New and Old House Numbers, paragraph immediately above the table
 
 - **S755:** [www.census.gov — 1910 instructions](https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1910/1910-instructions.html). Retrieved 2026-12-20 UTC. Public source passage
 

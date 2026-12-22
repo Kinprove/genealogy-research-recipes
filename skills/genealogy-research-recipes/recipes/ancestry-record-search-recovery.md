@@ -403,12 +403,6 @@ and [Web Records guide](https://help.ancestry.com/hc/en-us/articles/539333318681
 
 Search other catalogues for the exact collection or publication title, place and year [B22], [S11]. Record each host, edition and search attempted. Compare the cited original page, memorial identifier or source of the index before counting independent evidence. A shared 1880 census index or two Find a Grave indexes pointing to the same memorial can return the same observation twice [S12], [S13].
 
-## Check U.S. Public Records Index addresses
-
-In the already authorized results for a confirmed deceased person, log each displayed address on its own row in your local notes, with the result locator and the date as displayed. Mark an address with no date as undated. If dates overlap, keep both leads open and leave the timing of any move unresolved. Check each address citation. If it does not identify the underlying record, keep the index locator and mark the source unknown. [S118]
-
-For a confirmed deceased person, within the authorized historical-record scope, compare an indexed address with an accessible historical voter record for the same jurisdiction and period. The California State Archives’ guide describes voter affidavits that can include names and addresses, with fields that vary over time. Check survival and access for the particular record. Compare the name, address and date actually shown. If the voter record supplied the index entry, count them as one observation. If provenance or residence remains uncertain, leave the address unresolved and check another dated source, such as a city directory. [S119] [S118]
-
 **Privacy gate:** <!-- privacy-gate: request --> A personnel-file inquiry sends the person's birth
 and religious names to a religious community's archive, and the person or relatives named in the
 file may be living; answer the privacy gate in `SKILL.md` before you send it.
@@ -463,6 +457,12 @@ If you are working without a paid membership, open **Free Index Collections**. U
 If the older Ancestry VA index misses a known deceased veteran, check the newer **BIRLS Death File** at BIRLS.org and log the edition searched [S47 @2026-11-22] [S48 @2026-11-22]. The edition comparison from the available excerpt distinguishes the earlier Ancestry release from the newer VA release that covers more years [S46 @2026-11-22] [S47 @2026-11-22]. Treat a BIRLS hit as an index lead to a VA benefits file [S48 @2026-11-22].
 
 For early U.S. Navy service, compare the service period with the muster or pay-roll collection’s date coverage, using the check from the available excerpt of the 2022 USS Constitution search [S49 @2026-11-22]. If the period is outside the collection, use the National Archives’ muster-roll guide to look up the vessel or station and year. Check microfilm T829 for pre-1860 pay rolls [S50 @2026-11-22].
+
+## Check U.S. Public Records Index addresses
+
+In the already authorized results for a confirmed deceased person, log each displayed address on its own row in your local notes, with the result locator and the date as displayed. Mark an address with no date as undated. If dates overlap, keep both leads open and leave the timing of any move unresolved. Check each address citation. If it does not identify the underlying record, keep the index locator and mark the source unknown. [S118]
+
+For a confirmed deceased person, within the authorized historical-record scope, compare an indexed address with an accessible historical voter record for the same jurisdiction and period. The California State Archives’ guide describes voter affidavits that can include names and addresses, with fields that vary over time. Check survival and access for the particular record. Compare the name, address and date actually shown. If the voter record supplied the index entry, count them as one observation. If provenance or residence remains uncertain, leave the address unresolved and check another dated source, such as a city directory. [S119] [S118]
 
 ## Check the saved record on each intended person
 

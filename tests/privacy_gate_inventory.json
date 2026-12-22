@@ -20384,13 +20384,19 @@
  {
   "action": "Select **FamilySearch** and its second, sharing checkbox, then click **SAVE**.",
   "checkpoint": "Verify the intended American AncesTREES tree and FamilySearch account, the exact profiles, relationships, notes, and other fields that would go to FamilySearch Genealogies, and who could view them. Clear all identifying data for that archive and audience, and obtain permission from each living person whose data would be shared.",
-  "kind": "link",
+  "kind": "publish",
   "recipe": "rootsfinder-ancestrees-hint-coverage.md"
  },
  {
   "action": "sign in to the authorized FamilySearch account and sync the specifically approved tree",
   "checkpoint": "Verify that the prompt goes to FamilySearch’s sign-in or registration page for the intended account. Verify the exact account details that page receives, the exact fields the intended American AncesTREES tree would send to FamilySearch Genealogies, their audience, and what confirmation the sync returns. Clear all identifying data for each destination and obtain permission from each living person whose data would be shared.",
   "kind": "third-party-tool",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "sign in to the authorized FamilySearch account and sync the specifically approved tree",
+  "checkpoint": "Verify that the prompt goes to FamilySearch’s sign-in or registration page for the intended account. Verify the exact account details that page receives, the exact fields the intended American AncesTREES tree would send to FamilySearch Genealogies, their audience, and what confirmation the sync returns. Clear all identifying data for each destination and obtain permission from each living person whose data would be shared.",
+  "kind": "publish",
   "recipe": "rootsfinder-ancestrees-hint-coverage.md"
  },
  {
@@ -20419,7 +20425,7 @@
  },
  {
   "action": "Select **Convert** to add the note to **Sources**.",
-  "checkpoint": "Before conversion, verify the receiving Gemini Notebook’s **Sources** panel and who can access the new source or outputs that use it. Clear all identifying data in the whole note, its title and any citations together with the exact records, other notes and available chat history it can be used with, for that destination and audience. Obtain separate permission for any living person whose information is included.",
+  "checkpoint": "Before conversion, verify the receiving Gemini Notebook’s **Sources** panel and who can access the new source or outputs that use it. Clear all identifying data in the whole note, its title and any citations together with the exact records, other notes and available chat history it can be used with, for that destination and audience. Obtain separate permission for any living person whose information is included. Where the [consumer-chat rule](ai-for-documentary-records.md#verification--privacy-discipline) applies, evaluate the note and all accessible notebook context for public suitability, and verify any required temporary-chat mode and isolation. Keep the note out of **Sources** if public suitability, mode or isolation cannot be verified.",
   "kind": "third-party-tool",
   "recipe": "notebooklm-fan-club-source-audit.md"
  },

@@ -593,41 +593,6 @@ For other countries, use these historical map services. Link the maps rather tha
 - **Norway:** Kartverket's historical map archive (Historiske kart on kartverket.no) has thousands of scanned maps, among them amtskart and gradteigskart, free to download, with a map-based entry [S48 @2026-11-13].
 - **Sweden:** Lantmäteriet's Historiska kartor (historiskakartor.lantmateriet.se) shows maps and survey files from 1628. It shows the survey authorities' material only up to 1875; ask Lantmäteriet for later files [S47 @2026-11-13].
 
-## Find Swedish maps and survey files
-
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical parish name goes to Lantmäteriet’s Historiska kartor detailed search for that parish in Lantmäterimyndigheternas arkiv. Before submitting, verify access and that search scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the lookup local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The exact survey-file reference copied from the scanned register goes to Lantmäteriet’s Historiska kartor **akt** lookup for that file. Before submitting, verify access and the file lookup scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the reference local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-In *Historiska kartor*, open **Sök detaljerade kartor** and search by historical parish under **Socken/arkivserie** in *Lantmäterimyndigheternas arkiv*. If the metadata search misses, look near the top of the results for an undated **ALFxxx** alphabetical register or **KRON** chronological register. If a scanned entry gives a matching file reference, copy it, then select **akt** and search by that exact file reference. Open the matching file and check that it contains the material you need. [S749 @2026-12-20]
-
-For later overview maps in *Historiska kartor*, check *Rikets allmänna kartverks arkiv*, which includes maps into the 1970s. The 1875 cutoff applies to the online coverage of the survey authorities’ archive in Historiska kartor. Check the locality and edition on the overview sheet and confirm that it shows enough detail for the parcel question. [S750 @2026-12-20]
-
-**Privacy gate:** <!-- privacy-gate: request --> Lantmäteriet’s Ta del av allmän handling form receives the exact survey-file reference, the description of the specific sheet or record sought, and the reply email address. Before submission, verify that Lantmäteriet holds the file and can release the exact material sought. Clear all identifying data, including any names or property identifiers in the request, for submission to that form and obtain permission from any living person whose information would be sent. Keep the draft local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-Lantmäteriet names Kundcenter as the contact for access to survey-authority maps and files after 1875. Its public-records form directs enquiries about title and other land-registration documents registered before 1 June 2008 to Riksarkivet. For an identified Lantmäteriet survey file without an online image, draft the request locally using the form’s labels. Under **Akt/akter**, give the verified file reference in **Aktbeteckning** and specify the sheet or record needed in **Beskriv din begäran**. Once custody and the exact scope of release are verified, submit the request through Lantmäteriet’s **Ta del av allmän handling** form. [S750 @2026-12-20] [S751 @2026-12-20]
-
-**Copies of Swedish large-scale survey maps.** For a later survey, compare the landowner’s or
-village’s *sakägarkopia* with the county surveyor’s *konceptkarta* or the central office’s
-*renovation* where they survive. Keep each copy’s holder, type, survey date and item reference.
-This was the usual later distribution. The earliest maps bound in the *geometriska jordeböcker*
-were made in single copies. [S741]
-
-**Maps in Swedish farm archives.** For a missing party copy, inspect the inventory of the named
-farm or estate fonds. In Riksarkivet in Uppsala’s guide, maps and drawings in the private fonds
-usually have series signum `J`. Verify the signum in the actual fonds and the survey or copy
-mark on the map before assigning it to the landowner. [S742 @2026-12-20]
-
-**Kartrummet sheet indexes.** In Stockholm University Library’s *Kartrummet*, choose a listed
-county under **Ekonomiska kartor**, a north or south General Staff list under **Topografiska
-kartor**, or **Stockholmskartor** for the capital and its surroundings. [S743 @2026-12-20]
-The Uppsala county list gives 1860–1864. For *Stockholms stad med omnejd*, use the sheet diagram
-in the twelve-sheet index and keep the 1917–1924 preparation dates separate from the 1921–1927
-publication dates. Check the readable sheet for the exact date and coverage, and its rights
-statement before reuse. [S744 @2026-12-20] [S745 @2026-12-20]
-
-**Swedish farms on historical maps and aerials.** Follow the Kartbild comparison suggested by the presenters, as reported in ArkivDigital’s transcript excerpt [S603† @2026-12-12]. Find the public locality in Kartbild and compare the *Häradskartan* or *Ekonomiska kartan* layer with a historical aerial layer. Use the **årtal** layer at the site for the actual photograph year. A mosaic’s reference year can differ from the date of the frame [S604 @2026-12-12], [S605 @2026-12-12]. Compare the same landmarks with **Karta** or **Flygbild** in Lantmäteriet’s *Min karta* to check what survives [S606 @2026-12-12].
-
 To test an oral report of a farm burial ground, check dated county maps and atlases for a cemetery mark. Private cemeteries of the 1840s and 1870s were drawn on them [S23]. Then work out which county held the site at that date. Lehigh was formed from Northampton in 1812, and Berks lost territory to Schuylkill in 1811 and to Lebanon in 1865. Some churches and burial grounds have moved between these counties [S23]. Treat a plotted symbol as an approximate lead for a site visit [S24].
 
 **Rural school sites:** Search school-property sale and auction notices for the legal description or the distance and direction from named towns. Plot the clues on a dated map and seek the original advertisement or conveyance. Use records naming pupils to establish attendance [S67], [S68].
@@ -685,6 +650,41 @@ For the earlier Červená layout, start with the 1830 indication-sketch detail t
 **Soběšovice church and churchyard.** Use the 1836 indication-sketch detail reproduced by Lednická to orient the search for the old church and churchyard [S698 @2026-12-12]. To recover the full colour sketch, browse by public cadastral locality in the Land Survey Office’s **Archiv**, which the Silesian Land Archive in Opava lists for its 1836 sketches [S611 @2026-12-12]. Trace the church, churchyard boundary and nearby buildings as separate map features.
 
 **Approach roads to vanished churches.** If the modern map gives no church site, look for the former approach road on a land survey [S509], [S511]. Align the survey, a dated aerial frame and the modern map at surviving features such as river bends. Use the road to narrow the search and require separate evidence before identifying visible ruins as the church or placing the burial ground [S509], [S512].
+
+## Find Swedish maps and survey files
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical parish name goes to Lantmäteriet’s Historiska kartor detailed search for that parish in Lantmäterimyndigheternas arkiv. Before submitting, verify access and that search scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the lookup local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The exact survey-file reference copied from the scanned register goes to Lantmäteriet’s Historiska kartor **akt** lookup for that file. Before submitting, verify access and the file lookup scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the reference local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+In *Historiska kartor*, open **Sök detaljerade kartor** and search by historical parish under **Socken/arkivserie** in *Lantmäterimyndigheternas arkiv*. If the metadata search misses, look near the top of the results for an undated **ALFxxx** alphabetical register or **KRON** chronological register. If a scanned entry gives a matching file reference, copy it, then select **akt** and search by that exact file reference. Open the matching file and check that it contains the material you need. [S749 @2026-12-20]
+
+For later overview maps in *Historiska kartor*, check *Rikets allmänna kartverks arkiv*, which includes maps into the 1970s. The 1875 cutoff applies to the online coverage of the survey authorities’ archive in Historiska kartor. Check the locality and edition on the overview sheet and confirm that it shows enough detail for the parcel question. [S750 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: request --> Lantmäteriet’s Ta del av allmän handling form receives the exact survey-file reference, the description of the specific sheet or record sought, and the reply email address. Before submission, verify that Lantmäteriet holds the file and can release the exact material sought. Clear all identifying data, including any names or property identifiers in the request, for submission to that form and obtain permission from any living person whose information would be sent. Keep the draft local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Lantmäteriet names Kundcenter as the contact for access to survey-authority maps and files after 1875. Its public-records form directs enquiries about title and other land-registration documents registered before 1 June 2008 to Riksarkivet. For an identified Lantmäteriet survey file without an online image, draft the request locally using the form’s labels. Under **Akt/akter**, give the verified file reference in **Aktbeteckning** and specify the sheet or record needed in **Beskriv din begäran**. Once custody and the exact scope of release are verified, submit the request through Lantmäteriet’s **Ta del av allmän handling** form. [S750 @2026-12-20] [S751 @2026-12-20]
+
+**Copies of Swedish large-scale survey maps.** For a later survey, compare the landowner’s or
+village’s *sakägarkopia* with the county surveyor’s *konceptkarta* or the central office’s
+*renovation* where they survive. Keep each copy’s holder, type, survey date and item reference.
+This was the usual later distribution. The earliest maps bound in the *geometriska jordeböcker*
+were made in single copies. [S741]
+
+**Maps in Swedish farm archives.** For a missing party copy, inspect the inventory of the named
+farm or estate fonds. In Riksarkivet in Uppsala’s guide, maps and drawings in the private fonds
+usually have series signum `J`. Verify the signum in the actual fonds and the survey or copy
+mark on the map before assigning it to the landowner. [S742 @2026-12-20]
+
+**Kartrummet sheet indexes.** In Stockholm University Library’s *Kartrummet*, choose a listed
+county under **Ekonomiska kartor**, a north or south General Staff list under **Topografiska
+kartor**, or **Stockholmskartor** for the capital and its surroundings. [S743 @2026-12-20]
+The Uppsala county list gives 1860–1864. For *Stockholms stad med omnejd*, use the sheet diagram
+in the twelve-sheet index and keep the 1917–1924 preparation dates separate from the 1921–1927
+publication dates. Check the readable sheet for the exact date and coverage, and its rights
+statement before reuse. [S744 @2026-12-20] [S745 @2026-12-20]
+
+**Swedish farms on historical maps and aerials.** Follow the Kartbild comparison suggested by the presenters, as reported in ArkivDigital’s transcript excerpt [S603† @2026-12-12]. Find the public locality in Kartbild and compare the *Häradskartan* or *Ekonomiska kartan* layer with a historical aerial layer. Use the **årtal** layer at the site for the actual photograph year. A mosaic’s reference year can differ from the date of the frame [S604 @2026-12-12], [S605 @2026-12-12]. Compare the same landmarks with **Karta** or **Flygbild** in Lantmäteriet’s *Min karta* to check what survives [S606 @2026-12-12].
 
 ## Read landowner maps and overlays with limits
 
