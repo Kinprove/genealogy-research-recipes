@@ -24,6 +24,10 @@ Look for the corresponding surname in the other set, Sydney volumes or the UK Pu
 
 The documentation describes two sets compiled from the collected returns. Count matched copies of one census observation once. Preserve disagreements and leave uncertain pairs unmerged. For a consequential field, check the collected return when it survives, including where both sets agree. [S2]
 
+In the editors’ PRO-based edition, inspect the SRNSW field for a differing reading. Compare the corresponding entry in each original volume or microfilm before attributing a spelling to an indexer or original record. Allow for differences of order, duplicates and extra details. For a consequential difference, check the applicable household return or separate primary evidence such as the shipping list for an arrival date. [S4]
+
+In the editors’ 2008 CD edition, distinguish a Main Person hit from a Cross Reference Person hit. An employer or lodging association may occur without a principal entry. Record duplicate entries separately until matched; when a collected return is missing, label a reconstructed household as the editors’ reconstruction. Before assigning land or stock, check whether the field refers to the person, the employer or the landlord. [S4]
+
 ## Interpret the address field
 
 Copy the address and check the heading and any surviving return before assigning it. The documentation warns that an address may describe the worker, the employer or place of employment. Keep the stated role or record it as unresolved. An employer’s location does not establish the worker’s residence. [S3]

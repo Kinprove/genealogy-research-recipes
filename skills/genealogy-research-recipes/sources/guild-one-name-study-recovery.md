@@ -1,6 +1,6 @@
 ## Sources
 
-- **S1:** [Guild of One-Name Studies, Rowley study profile](https://one-name.org/name_profile/rowley/). Profile text retrieved on 2026-12-20. The profile describes its surname scope, independent study site, document search and bibliography; individual results and current site access remain unverified. Profile distribution and stated aim were also retrieved on 2026-12-20.
+- **S1:** [Guild of One-Name Studies, Rowley study profile](https://one-name.org/name_profile/rowley/). Profile text retrieved on 2026-12-20. The profile describes its surname scope, independent study site, document search and bibliography; individual results and current site access remain unverified. Profile distribution and stated aim were also retrieved on 2026-12-20. Retrieved 2026-12-20. Profile's own document search and description of Spencer Numbers on vital records, distinguishing people of the same name.
 
 - **S2:** [Guild of One-Name Studies, Surnames A-Z](https://one-name.org/surnames_a-z/). Register instructions and link legend retrieved 2026-12-20. The initial-letter list points to study search results; a grey background identifies links with a profile. Read the register and its surname selection forms on 2026-12-22. Selecting a surname submits it to the Guild’s Results service. No surname query was submitted.
 

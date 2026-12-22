@@ -20248,5 +20248,59 @@
   "kind": "third-party-tool",
   "checkpoint": "Selecting a surname button submits that surname to the Guild’s Results service.",
   "action": "After clearing the register checkpoint, select the authorized surname entry"
+ },
+ {
+  "recipe": "halifax-explosion-family-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After the query checkpoint is cleared, search the Remembrance Book",
+  "checkpoint": "The Remembrance Book query transmits the entered name or other criteria to Nova Scotia Archives."
+ },
+ {
+  "recipe": "odd-fellows-lodge-membership-recovery.md",
+  "kind": "contact",
+  "action": "After clearing the contact checkpoint and obtaining the user’s approval for the exact inquiry, ask the relevant office or receiving lodge",
+  "checkpoint": "The inquiry sends the person's historical identifiers, potential lodge affiliation and requester contact details to the selected Grand Lodge, Rebekah Assembly or receiving lodge."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After clearing the search checkpoint, submit the cleared parcel criteria",
+  "checkpoint": "A myLTSA query or order sends parcel and account or transaction details to the service, and a title can identify living people."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "request",
+  "action": "send an approved request only after clearing the WRA case-file checkpoint",
+  "checkpoint": "A WRA case-file request sends the subject's identifying data, camp information, family details where needed and requester contact information or identity/authority paperwork to NARA."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After clearing it, submit the approved Japanese or English name variant",
+  "checkpoint": "A name or other entered identifier goes to NARA’s AAD or catalogue search."
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "submit the approved parent name",
+  "checkpoint": "An electronic Texas birth-index lookup sends the entered parent name and search criteria to the selected index provider."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "after clearing the lookup checkpoint, search Pommerscher Greif's Greif-Index",
+  "checkpoint": "The Greif-Index query sends the entered name and any place or event criteria to Pommerscher Greif."
+ },
+ {
+  "recipe": "missing-marriage-jurisdiction-search.md",
+  "kind": "contact",
+  "action": "direct the approved data enquiry to the State Archives for SHSND data or Vital Records for NDDoH data",
+  "checkpoint": "A data enquiry can send both spouses' names, event locator and requester contact details to the office identified by the record source."
+ },
+ {
+  "recipe": "colonial-north-carolina-land-grant-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search by the approved grantee’s or buyer’s name in the described State Archives indexes.",
+  "checkpoint": "An online land-index query sends the entered name and any parcel, locality or date criteria to the selected state archive’s index described below or NC Land Grants. Verify the destination, exact return scope and access. Clear all identifying details for that particular query before submission and obtain any required living-person permission. Keep the query local if these conditions are unresolved."
  }
 ]

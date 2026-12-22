@@ -371,6 +371,10 @@ especially for a third-class passenger [S31].
 Germany, Passenger Lists, 1869–1901*. Check the port's own years before searching. The
 dates in the collection title combine coverage from both ports [S32 @2026-11-22].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The Greif-Index query sends the entered name and any place or event criteria to Pommerscher Greif. Clear the [privacy gate](../SKILL.md#privacy-gate) for the exact query and destination before submitting any identifying details. Verify permission for living-person information.
+
+For a deceased relative with a Pomeranian lead, after clearing the lookup checkpoint, search Pommerscher Greif's Greif-Index with the authorized name. Inspect the event coverage of the relevant parish or civil office and record which years were checked. On a hit, read Remarks for a possible image locator and follow Quellenübersicht to the source listing for the underlying register. Confirm its record before connecting the migrant to the place. [S131 @2026-12-20]
+
 ### Find a Bremen departure list or extract
 
 For a Bremen departure in March or April 1907, or in January, April, October or November 1908,
@@ -513,6 +517,8 @@ corresponding entries for siblings, cousins or documented associates for a clear
 rendering [S68]. If a common name makes the emigrant hard to trace, start with a documented
 associate whose name is distinctive. Keep the associate’s hometown as a lead until a
 record links the emigrant to the place [S68].
+
+Where independent evidence suggests German origin and an English occupational surname stalls the search, try possible translations such as Schmidt for Smith, Weber for Weaver or Zimmermann for Carpenter. Look for records identifying the same family under both forms before assigning a German surname. [S130]
 
 If the court and date of admission to citizenship are known, read the court’s admissions
 for that date for possible associates [S68], [S74]. Use the admission date, separate from

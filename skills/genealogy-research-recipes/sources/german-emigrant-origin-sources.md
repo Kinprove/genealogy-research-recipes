@@ -257,6 +257,10 @@ Corrections to the lectures rest on outside authorities.
 
 - **S129:** Landschaftsverband Westfalen-Lippe, [Die politische Gliederung Westfalens](https://www.lwl.org/steinmobil/pdf/baustein1/m110_provinz-westfalen.pdf#page=1), M 1.10. Section on the Prussian province and its three district seats read 2026-12-20. Identifies Münster, Arnsberg and Minden as distinct divisions of the nineteenth-century province.
 
+- **S130:** [Edda Gentry, German, Dictionary of American Family Names, p. lii](https://api.pageplace.de/preview/DT0400.9780199771691_A35477433/preview-9780199771691_A35477433.pdf#page=53). Retrieved 2026-12-21. Physical p. 53, occupational-name examples read directly; source documents translation possibilities, not identification of a particular family.
+
+- **S131:** [Pommerscher Greif, GreifX Users Guide, PDF p. 5](https://www.pommerscher-greif.de/wp-content/uploads/2023/06/GreifX-Users-Guide.pdf#page=5). Retrieved 2026-12-20. Saved original public PDF, record-details paragraph; Remarks may carry image locators and Quellenübersicht links to sources by civil office or parish.
+
 ## Credits
 
 - BYU Family History Library / Larry Jensen, Understanding German Records and Jurisdictions, lecture 2022-10-20 — All rights reserved; short attributed quotation (quoted)
@@ -281,3 +285,5 @@ Corrections to the lectures rest on outside authorities.
 - Kinprove original guidance for following the Oberalben card-scan lead, drawing on Junkers’s post and the VLS notices in S102–S105 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original guidance for archive inquiries, reading emigration files and declarations, narrowing Meyers results and tracing Bremen departure lists, drawing on the sources reopened or introduced for those steps — FSL-1.1-MIT (kinprove-original)
 - Kinprove original guidance for the scoped index list and the school-census and marriage-record fallback, drawing on the bibliography and public guides S119–S129 — FSL-1.1-MIT (kinprove-original)
+- Edda Gentry, German, Dictionary of American Family Names, p. lii (S130) — Source material paraphrased with attribution (adapted)
+- Pommerscher Greif, GreifX Users Guide, PDF p. 5 (S131) — Source material paraphrased with attribution (adapted)
