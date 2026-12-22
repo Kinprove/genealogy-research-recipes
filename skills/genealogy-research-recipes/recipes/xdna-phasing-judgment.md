@@ -148,6 +148,8 @@ copy regardless of additional parental relationships. Keep transmission, observe
 matching and attribution separate, and correlate consequential findings with the
 autosomal evidence. See the comparison-controls primary sources H4, H6 and P1.
 
+**Compare with a daughter of one candidate.** When independent evidence limits a woman’s possible biological fathers to brothers, verify that the candidates share both biological parents and that the comparison woman is the biological daughter of one candidate. The cited investigation compared a candidate’s daughter with the woman whose paternity was unresolved. Use authorized results already held locally to evaluate two pedigrees. For the paternal half-sister hypothesis, compare usable non-PAR X evidence using the transmission rule above. The women would be paternal half-sisters if that candidate fathered both and first cousins if another brother was the father. Keep the candidates open if the comparison is unavailable or fits both pedigrees. Support for first cousins can still leave several brothers in play. [S1]
+
 **Keep atypical X calls from deciding parentage.** If the raw file has no heterozygous calls across the usable non-PAR X, check marker coverage and call quality. Consider duplication of a single X by monosomy rescue as one hypothesis [N55] [N56]. Require independent copy-number and parent-of-origin evidence before assigning two copies to one parent [N56]. Leave any parentage exclusion that assumes ordinary non-PAR transmission unresolved in the meantime.
 
 **Restrict the X transmission path once maternal origin is established.** When both copies descend from a single maternal X, trace inherited non-PAR X segments through the tester’s mother [N55]. Assess autosomal relationships separately.

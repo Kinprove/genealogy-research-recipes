@@ -42,6 +42,10 @@ Add supported profiles or events to the chosen tree only after clearing the gate
 
 Treat each Cousin Finder relationship as a hypothesis based on the two trees. Under View relationship, identify which nodes the other tree supplied by their dashed borders and tree icons. Open those nodes and check each parent-child link across the proposed path, including a possible closer path. A Smart Match compares profiles. Use the separate DNA Match label to find an available genetic comparison and follow [DNA match investigation](myheritage-dna-match-investigation.md) for what it can support. [S1 @2026-11-22], [S2 @2026-11-22]
 
+**Privacy gate:** <!-- privacy-gate: export --> Clear the tester’s and match’s shared DNA amount, its unit and any identifying data that ties the amount to either person before copying it from MyHeritage to the approved worksheet on the user’s device, with no external synchronization. Also obtain each living person’s explicit permission for the local copy of their data. If clearance or permission is unresolved, leave the amount in the authorized comparison. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the authorized Cousin Finder card offers **DNA Match**, verify the account, exact match and the scope of data the comparison can display. Open the comparison only when access and the tester’s permission cover that scope. If it is available, record the displayed shared amount and its unit in the local worksheet under that genetic comparison after clearing the export checkpoint. Audit the proposed ancestral path separately. If the comparison is unavailable, retain the card as a tree lead and leave the person’s testing status open. [S6 @2026-12-20]
+
 When screening a lead for a lineage test, trace the candidate’s descent from the target ancestor in the relationship diagram. For Y-DNA, require an unbroken father-to-son path. For mtDNA, require a mother-to-child link at every step. Either a son or a daughter can be the mtDNA tester at the end of that path. [S2 @2026-12-11], [S10 @2026-12-11], [S11 @2026-12-11]
 
 Open More details on the card and follow the pending or confirmed match count to the relevant match list. Check the underlying evidence with [profile Hint extraction](myheritage-profile-hint-extraction.md). Reject matches only where the evidence supports rejection and the user authorized that change, then use Recalculate and compare the path before and after. [S1 @2026-11-22], [S2 @2026-11-22]
@@ -49,6 +53,8 @@ Open More details on the card and follow the pending or confirmed match count to
 ## Filter the existing leads
 
 Filter to the target family branch and read each card’s shared ancestors and both relationships. Include spouses of cousins when weighing relatives by marriage as possible leads. Clear Show members of your site when the worklist should exclude people already on it. [S1 @2026-11-22], [S2 @2026-11-22]
+
+If a Cousin Finder lead’s audited descent makes a DNA comparison relevant to an unresolved link, list the person locally as a prospective tester and note which link the comparison could help evaluate. Leave participation and results open. Apply the existing contact gate and staged outreach before any invitation. The source description is based on the available excerpt. [S14] [S15]
 
 On the filtered Cousin Finder page, use the browser’s Find command to look for the ancestral surname and the surnames of the ancestor’s daughters’ spouses. Check which common ancestor each matching card names before assigning a surname hit to the target branch. [S2 @2026-12-11], [S6 @2026-12-11], [S7 @2026-12-11]
 

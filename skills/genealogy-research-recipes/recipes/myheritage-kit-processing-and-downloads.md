@@ -26,6 +26,7 @@ Have the researcher carry out MyHeritage website and account steps manually. Use
 - Inspect the kit locally
 - Interpret low-pass coverage, phasing and imputation
 - Choose the file that answers the question
+- Check access under the EU GDPR
 - Check which results the kit can provide
 - Check options for a legacy kit or outside test
 
@@ -40,6 +41,8 @@ Before mailing a standard MyHeritage DNA kit, follow the enclosed instructions t
 If the results are pending, open **DNA → Manage DNA kits** on the website. From the intended kit’s three-dot menu, select **Track kit** and follow the lab stages through extraction to results. [S30 @2026-12-11], [S33 @2026-12-11] Use the tracker’s **Received at the lab** stage as the lab check-in marker. [S34 @2026-12-11]
 
 For a standard MyHeritage DNA kit, allow about 3–4 weeks from the tracker’s **Received at the lab** status. [S48 @2026-12-12], [S49 @2026-12-12] Count shipping time separately and keep the match search pending while the kit is processing. [S49 @2026-12-12]
+
+Count transit from the mailing date. MyHeritage estimates 1–2 weeks from the United States and usually within a month from the EU or elsewhere, depending on the postal service. If the carrier shows delivery first, allow a few extra days for the lab to scan the kit and the tracker to show **Received at the lab**. [S34 @2026-12-20]
 
 ## Inspect the kit locally
 
@@ -63,6 +66,8 @@ If the research requires inspecting genotype rows in desktop Excel, extract the 
 
 For the 2× low-pass implementation described by MyHeritage, read 2× as mean depth across positions. Individual sites can differ from that average. Treat an imputed genotype as a statistical estimate and distinguish it from a directly observed read when documenting your evidence. [S1]
 
+MyHeritage reports about 700,000 assayed markers for its older GSA chip and describes a genomic span of about 3 billion base pairs for low-pass WGS. Once the file header identifies the processing method, check whether the GSA assay targeted the marker or use the local CRAM check below to verify WGS read depth at the locus on the matching reference build. The assay-wide figures leave the export row count and depth at any particular site unresolved. [S4]
+
 Use phasing to group variants inherited together. [S9] Assign a phased group to the mother or father only when separate evidence establishes the parental side. [S12] Leave parental origin unresolved when the only clue is the order of alleles in a MyHeritage raw file. [S10]
 
 ## Choose the file that answers the question
@@ -77,11 +82,19 @@ For matches from a MyHeritage file, rule out AncestryDNA and 23andMe because eac
 
 Choose the regular raw autosomal file when the task expects a genotype file. Choose the **Specialized Genomic CRAM File** for compressed, reference-aligned sequence reads from a MyHeritage kit processed with WGS. [S42 @2026-12-11], [S1 @2026-12-11], [S2 @2026-12-11] Budget disk space for a roughly 2 GB CRAM from a standard kit. [S2 @2026-12-11] Download the CRAM locally only when the research question requires it.
 
+MyHeritage includes Y-chromosome data in the regular raw download for kits that have those data. For a specific Y-chromosome marker, start with the tester’s local copy cleared under the export privacy gate. Use the same-build marker check below to verify the chromosome and position and distinguish a missing row from an explicit no-call. [S2 @2026-12-20]
+
 If local CRAM decoding requires an external reference, use a local FASTA with the sequence that matches the MD5 checksum in the CRAM’s `@SQ` header. Populate a private lookup directory with `seq_cache_populate.pl -root=/path/to/local/ref-cache -subdirs 2 /path/to/verified-reference.fa`. The tool creates checksum-named sequence files for HTSlib. For a CRAM that decodes with an embedded reference or without a reference, use an empty local lookup directory [S43].
 
 **Check the required interval in a local CRAM.** Have the tester inspect a copy on their own device. Confirm that the target Y-chromosome or mitochondrial interval uses the same reference assembly as the CRAM alignment, then match the sequence name in the alignment header. Samtools regions use one-based, inclusive coordinates [S58]. For a nonempty BED interval `[start, end)`, use `start + 1` through `end`. For example, `[100, 101)` becomes `101-101` [S57] [S58]. Leave coverage unknown if you cannot reconcile the reference assembly or interval coordinates. Check for a matching local `.crai` index, or run `samtools index kit.cram` on a coordinate-sorted local copy [S56]. For local-only reference lookup, run `REF_PATH='/path/to/local/ref-cache/%2s/%2s/%s' REF_CACHE='/path/to/local/ref-cache/%2s/%2s/%s' samtools coverage -r '<reference>:<start>-<end>' kit.cram` with the actual local paths, reference name and interval coordinates [S43]. Check that the output row matches that interval, then record the filters, covered bases and mean depth. Leave coverage unknown if the interval lookup fails [S55].
 
 **Compare one marker with the export.** For a single-base marker, repeat the local coverage check with `-r '<reference>:<position>-<position>'` for the one-based site. Check the output coordinates and record that site’s depth after the same filters [S55] [S58]. In the tester’s local export on the same reference build, have the tester look up the marker by rsID when supplied and verify the chromosome and position. If the identifier is absent or yields no row, check that chromosome and position before recording a missing row. Reconcile any alternate identifier and allele coding and leave an ambiguous match unresolved [S10]. Record a missing row, an explicit no-call, or the reported genotype separately from read depth. The export may include an imputed call even when the site has no reads [S1].
+
+## Check access under the EU GDPR
+
+**Privacy gate:** <!-- privacy-gate: request --> Confirm that the EU GDPR applies and verify MyHeritage’s exact access-request recipient, required fields and the tester’s access to that procedure. Verify that the private reply to the tester can be limited to confirmation about the specified locus for that kit and a copy of the tester’s personal data at that locus if processed. Before sending, clear all identifying information for that recipient, including any tester name, reply address, kit identifier, locus description and required identity verification details. Require the tester’s explicit authorization and any applicable permission from other living people whose details would be disclosed in addition to that clearance. Keep the draft local if the recipient, return scope, access or permissions remain unverified. Keep the existing genetic files on the tester’s device. Require the tester’s explicit written authorization and specific approval for the exact request. Keep the requested reply private, on the tester’s own device. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If a needed Y-chromosome or mitochondrial marker or interval is missing from the available WGS downloads, record MyHeritage’s holdings for that kit as unresolved. Where the EU GDPR applies, Article 15 provides for a copy of personal data undergoing processing, subject to the rights and freedoms of others. After obtaining the tester’s explicit written authorization and the user’s specific approval of the exact request, have the tester ask MyHeritage through its verified access-request channel whether it processes the specified data for the kit and request a copy of those personal data if it does. Keep any copy on the tester’s own device and record the format received. [S59 @2026-12-20]
 
 ## Check which results the kit can provide
 
