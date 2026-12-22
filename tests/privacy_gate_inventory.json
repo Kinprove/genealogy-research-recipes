@@ -20532,6 +20532,60 @@
   "recipe": "wikitree-dna-tester-links.md"
  },
  {
+  "action": "Search the Military Archives website’s global search by unit name, date range or record type.",
+  "checkpoint": "Use only public unit titles, dates or record types in the Military Archives global search. Check its current scope, and clear the exact terms and destination through the [privacy gate](../SKILL.md#privacy-gate) if any identifying details would be sent. Keep uncleared terms local. If the user declines, do not run this search; open the likely collection’s catalogue without it.",
+  "kind": "third-party-tool",
+  "recipe": "irish-military-archives-service-evidence.md"
+ },
+ {
+  "action": "Search the Military Archives Army Census index by forename, surname or both.",
+  "checkpoint": "Clear the exact name terms, destination and current Army Census index scope under the [privacy gate](../SKILL.md#privacy-gate) before entry. Verify any living-person permission and keep uncleared information local. If the user declines, do not search the index.",
+  "kind": "third-party-tool",
+  "recipe": "irish-military-archives-service-evidence.md"
+ },
+ {
+  "action": "run a county-only search in the same index.",
+  "checkpoint": "For a fresh county-only query, clear the precise county and destination and any identifying data under the [privacy gate](../SKILL.md#privacy-gate) before entry. Keep uncleared data local. If the user declines, do not run the county search.",
+  "kind": "third-party-tool",
+  "recipe": "irish-military-archives-service-evidence.md"
+ },
+ {
+  "action": "Search for the name in JewishGen’s Germany Database.",
+  "checkpoint": "Before entering a name, clear the exact query and JewishGen Germany Database destination through the [privacy gate](../SKILL.md#privacy-gate). Verify the scope and access of the specific index, and any living-person permission. Keep uncleared identifying details local. If the user declines, skip this search.",
+  "kind": "third-party-tool",
+  "recipe": "elbe-portuguese-jewish-register-recovery.md"
+ },
+ {
+  "action": "enter only the resolved Hebrew day, month and full year in Day, Month and Year",
+  "checkpoint": "Hebcal receives the entered date. Verify the destination and current lookup, keep names and images local, and clear the exact identifying data in the date and any required living-person permission through the [privacy gate](../SKILL.md#privacy-gate) before entry. If the user declines, or the access or disclosure scope cannot be verified, do not enter the date; use a local calendar reference.",
+  "kind": "third-party-tool",
+  "recipe": "hebrew-gravestone-inscription-reading.md"
+ },
+ {
+  "action": "enter the civil year in *Jahr*, select *Alter Stil (julianisch)* or *Neuer Stil (gregorianisch)* to match the register, and choose *Kalender anzeigen*.",
+  "checkpoint": "The Ad fontes lookup receives the year and calendar-style choice. Before entering them, verify the destination and scope and clear those exact values under the [privacy gate](../SKILL.md#privacy-gate) if they convey identifying information. Keep the person's name, register reference and image local. If the user declines, skip the lookup and leave the date open unless a local table resolves it.",
+  "kind": "third-party-tool",
+  "recipe": "german-church-register-date-reading.md"
+ },
+ {
+  "action": "submit the approved petition and evidence",
+  "checkpoint": "Before any court filing, verify the competent court, actual filing process and access to the papers, including authority to submit. Clear the complete exact petition, witness details, exhibits, subject identifiers and requester details through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary living-person permissions. Keep the entire packet local until clearance is complete. If the user declines, do not file.",
+  "kind": "request",
+  "recipe": "brazilian-parish-civil-registry-recovery.md"
+ },
+ {
+  "action": "ask History & Genealogy whether the library holds the exact title",
+  "checkpoint": "Clear the exact title, receiving St. Louis County Library History & Genealogy department, and any required sender name and reply address through the [privacy gate](../SKILL.md#privacy-gate) before a holdings inquiry. Verify its current route and any living-person permission. Keep uncleared inquiries local. If the user declines, do not send the inquiry.",
+  "kind": "contact",
+  "recipe": "german-ortsfamilienbuch-coverage-audit.md"
+ },
+ {
+  "action": "ask History & Genealogy for a copy of the specified passage",
+  "checkpoint": "Clear the exact title, index entry or citation, selected passage, destination St. Louis County Library History & Genealogy department, and any requester details through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending. Verify copying terms and any living-person permission. Keep uncleared requests local. If the user declines, do not send the request.",
+  "kind": "request",
+  "recipe": "german-ortsfamilienbuch-coverage-audit.md"
+ },
+ {
   "action": "Search DigiVatLib with the known keyword or shelfmark",
   "checkpoint": "Review the exact keyword or shelfmark DigiVatLib will receive. Verify access to its search and the scope of the catalogue results and linked objects. Clear all identifying data in the query before submission and obtain separate permission from any living person it identifies. Keep the query local while any of these checks is unresolved.",
   "kind": "third-party-tool",

@@ -199,12 +199,12 @@ rule, look under both its present-day country and the state that held it at the 
 - **[DNA](#dna)** [DNA reasoning](#dna-reasoning) (10) · [DNA testing sites and tools](#dna-testing-sites-and-tools) (20) · [Ethnicity, admixture and match outreach](#ethnicity-admixture-and-match-outreach) (4)
 - **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (8) · [FamilySearch](#familysearch) (6) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (15) · [Other websites and tree software](#other-websites-and-tree-software) (32)
 - **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (13) · [Poland](#poland) (19) · [Czech lands](#czech-lands) (10) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (22)
-- **[Western Europe](#western-europe)** [Germany](#germany) (62) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (13) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
-- **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (26) · [Scotland](#scotland) (8) · [Ireland](#ireland) (23) · [Shared British and Irish records](#shared-british-and-irish-records) (16)
+- **[Western Europe](#western-europe)** [Germany](#germany) (65) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (14) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
+- **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (26) · [Scotland](#scotland) (8) · [Ireland](#ireland) (26) · [Shared British and Irish records](#shared-british-and-irish-records) (17)
 - **[Nordic countries](#nordic-countries)** [Denmark, Norway, Sweden and Iceland](#denmark-norway-sweden-and-iceland) (39) · [Finland: archives, parishes and population](#finland-archives-parishes-and-population) (23) · [Finland: courts, prisons, honours and observances](#finland-courts-prisons-honours-and-observances) (14) · [Finland: farms, property and trades](#finland-farms-property-and-trades) (14) · [Finland: newspapers, letters and folklore](#finland-newspapers-letters-and-folklore) (15)
 - **[United States](#united-states)** [People, vital and church records](#people-vital-and-church-records) (61) · [Colonial and Revolutionary era](#colonial-and-revolutionary-era) (48) · [Military and maritime service](#military-and-maritime-service) (26) · [Land, courts, law and government](#land-courts-law-and-government) (30)
 - **[Canada, Latin America, the Caribbean, Asia, Africa and Oceania](#canada-latin-america-the-caribbean-asia-africa-and-oceania)** [Canada](#canada) (26) · [Latin America and the Caribbean](#latin-america-and-the-caribbean) (9) · [Australia and New Zealand](#australia-and-new-zealand) (11) · [Asia, Africa and the Pacific Islands](#asia-africa-and-the-pacific-islands) (18)
-- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (11) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (8) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (6) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (6) · [Places and maps](#places-and-maps) (7) · [Ships and the sea](#ships-and-the-sea) (4) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (5) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (5) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (14)
+- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (11) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (9) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (6) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (6) · [Places and maps](#places-and-maps) (7) · [Ships and the sea](#ships-and-the-sea) (4) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (5) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (5) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (14)
 
 ### Research method
 
@@ -565,6 +565,9 @@ rule, look under both its present-day country and the state that held it at the 
 - [Route a German soldier to the military series that survive for his period, army and rank](skills/genealogy-research-recipes/recipes/german-military-record-period-routing.md)
 - [Read German official-gazette personnel, expulsion and expatriation notices as dated administrative notices](skills/genealogy-research-recipes/recipes/german-official-gazette-notice-search.md)
 - [Find and read a Nazi-era ancestry proof as a certified copy of register entries](skills/genealogy-research-recipes/recipes/nazi-era-ancestry-proof-records.md)
+- [Read dates in German church registers](skills/genealogy-research-recipes/recipes/german-church-register-date-reading.md)
+- [Find German Noble Families in the Gotha Handbooks](skills/genealogy-research-recipes/recipes/german-nobility-handbook-recovery.md)
+- [Recover Portuguese-Jewish records along the Elbe](skills/genealogy-research-recipes/recipes/elbe-portuguese-jewish-register-recovery.md)
 - [Find and read a German Lutheran confirmation register](skills/genealogy-research-recipes/recipes/german-lutheran-confirmation-register-recovery.md)
 - [Find a resolution in Hamburg’s Portuguese-Jewish congregation minutes](skills/genealogy-research-recipes/recipes/hamburg-portuguese-jewish-minutes-recovery.md)
 - [Test a reading of an old German handwritten word](skills/genealogy-research-recipes/recipes/old-german-handwriting-comparison.md)
@@ -676,6 +679,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Read widow status in an Italian war-pension claim](skills/genealogy-research-recipes/recipes/italian-war-pension-widow-status.md)
 - [Find Vatican Library holdings and verify folio access](skills/genealogy-research-recipes/recipes/digi-vatlib-holdings-and-image-recovery.md)
 - [Recover a Florentine household from the Catasto](skills/genealogy-research-recipes/recipes/florentine-catasto-household-recovery.md)
+- [Read households in Italian parish stati delle anime](skills/genealogy-research-recipes/recipes/italian-status-animarum-household-reading.md)
 
 #### Spain, Portugal and Andorra
 
@@ -745,8 +749,11 @@ rule, look under both its present-day country and the state that held it at the 
 - [Read Irish valuation, tithe and estate-rental lists as dated occupancy series](skills/genealogy-research-recipes/recipes/irish-land-valuation-occupancy-series.md)
 - [Find a household locality in Irish Petty Sessions and dog licence registers](skills/genealogy-research-recipes/recipes/irish-petty-sessions-and-dog-licences.md)
 - [Recover an Irish will, grant or deed after the 1922 losses](skills/genealogy-research-recipes/recipes/irish-probate-and-deed-recovery.md)
+- [Trace a household in Ireland’s 1766 religious census](skills/genealogy-research-recipes/recipes/irish-1766-religious-census-recovery.md)
+- [Research Irish military service at the Military Archives](skills/genealogy-research-recipes/recipes/irish-military-archives-service-evidence.md)
 - [Recover an Irish Huguenot church register](skills/genealogy-research-recipes/recipes/irish-huguenot-register-recovery.md)
 - [Find Dublin local authority records and local studies material](skills/genealogy-research-recipes/recipes/irish-local-authority-and-library-records.md)
+- [Find Royal Irish Constabulary service records](skills/genealogy-research-recipes/recipes/royal-irish-constabulary-family-record-recovery.md)
 - [Trace Ireland’s Chief Secretary’s Office Registered Papers](skills/genealogy-research-recipes/recipes/irish-chief-secretary-registered-papers.md)
 - [Find a family or locality in the Irish Schools’ Folklore Collection](skills/genealogy-research-recipes/recipes/irish-schools-folklore-informant-recovery.md)
 - [Trace a family across Irish and English surname forms](skills/genealogy-research-recipes/recipes/irish-surname-rendering-recovery.md)
@@ -779,6 +786,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace a British Post Office employee from appointment index to minute](skills/genealogy-research-recipes/recipes/british-post-office-appointment-recovery.md)
 - [Find a First World War entry in the British Jewry Book of Honour](skills/genealogy-research-recipes/recipes/british-jewry-book-of-honour-recovery.md)
 - [Follow a British wartime casualty identification lead](skills/genealogy-research-recipes/recipes/british-wartime-casualty-identification.md)
+- [Read the British and Irish Returns of Owners of Land](skills/genealogy-research-recipes/recipes/british-and-irish-return-of-owners-of-land.md)
 
 ### Nordic countries
 
@@ -1185,6 +1193,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Recover a Vienna death inspection record](skills/genealogy-research-recipes/recipes/vienna-death-inspection-record-recovery.md)
 - [Trace church memorials and their dedications](skills/genealogy-research-recipes/recipes/church-memorial-dedication-recovery.md)
 - [Interpret a funeral guest register](skills/genealogy-research-recipes/recipes/funeral-guest-register-evidence.md)
+- [Read Hebrew Gravestone Inscriptions](skills/genealogy-research-recipes/recipes/hebrew-gravestone-inscription-reading.md)
 
 #### Land, tax, probate and directories
 
@@ -1363,6 +1372,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [brazilian-parish-civil-registry-recovery](skills/genealogy-research-recipes/recipes/brazilian-parish-civil-registry-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [bremen-postwar-emigrant-card-recovery](skills/genealogy-research-recipes/recipes/bremen-postwar-emigrant-card-recovery.md) | historical emigrant card finding aids and transport records | — | — | third-party-tool | — | required |
 | [bremen-testament-book-recovery](skills/genealogy-research-recipes/recipes/bremen-testament-book-recovery.md) | public catalogues and documentation | — | — | third-party-tool, export | — | required |
+| [british-and-irish-return-of-owners-of-land](skills/genealogy-research-recipes/recipes/british-and-irish-return-of-owners-of-land.md) | public source guides and historical records | — | — | — | — | — |
 | [british-army-first-world-war-service-records](skills/genealogy-research-recipes/recipes/british-army-first-world-war-service-records.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [british-army-list-officer-recovery](skills/genealogy-research-recipes/recipes/british-army-list-officer-recovery.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [british-army-wwii-casualty-lists](skills/genealogy-research-recipes/recipes/british-army-wwii-casualty-lists.md) | War Office casualty-list guides and images | — | — | third-party-tool | — | required |
@@ -1500,6 +1510,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [east-prussian-beekeeping-dues](skills/genealogy-research-recipes/recipes/east-prussian-beekeeping-dues.md) | public source guides and the relevant material | — | — | — | — | — |
 | [eastern-european-historical-directory-recovery](skills/genealogy-research-recipes/recipes/eastern-european-historical-directory-recovery.md) | public finding aids, catalogues and historical record images | — | — | — | — | — |
 | [eggsa-baptism-register-recovery](skills/genealogy-research-recipes/recipes/eggsa-baptism-register-recovery.md) | public source guides and historical records | — | — | third-party-tool | — | required |
+| [elbe-portuguese-jewish-register-recovery](skills/genealogy-research-recipes/recipes/elbe-portuguese-jewish-register-recovery.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [elberfeld-family-cards-and-property-transfers](skills/genealogy-research-recipes/recipes/elberfeld-family-cards-and-property-transfers.md) | historical family cards and court-register images | — | — | — | — | — |
 | [elephind-historical-newspaper-search](skills/genealogy-research-recipes/recipes/elephind-historical-newspaper-search.md) | catalogues and historical records | — | — | — | — | — |
 | [elib-ukrainian-archive-reference-books](skills/genealogy-research-recipes/recipes/elib-ukrainian-archive-reference-books.md) | elib.nlu.org.ua | — | — | — | — | — |
@@ -1644,6 +1655,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [gephi-dna-shared-match-graphs](skills/genealogy-research-recipes/recipes/gephi-dna-shared-match-graphs.md) | Gephi Desktop documentation | — | — | third-party-tool | — | required |
 | [german-adoption-birth-register-access](skills/genealogy-research-recipes/recipes/german-adoption-birth-register-access.md) | Federal German legislation, BAFzA public guidance | — | — | request | — | required |
 | [german-allgemeiner-polizei-anzeiger-recovery](skills/genealogy-research-recipes/recipes/german-allgemeiner-polizei-anzeiger-recovery.md) | historical police notices and their finding aids | — | — | third-party-tool | — | required |
+| [german-church-register-date-reading](skills/genealogy-research-recipes/recipes/german-church-register-date-reading.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [german-citizenship-restitution-evidence](skills/genealogy-research-recipes/recipes/german-citizenship-restitution-evidence.md) | public finding aids and source documents | — | — | — | — | — |
 | [german-commercial-and-association-registers](skills/genealogy-research-recipes/recipes/german-commercial-and-association-registers.md) | German register guidance and public historical register extracts | — | — | third-party-tool | — | required |
 | [german-compensation-file-recovery](skills/genealogy-research-recipes/recipes/german-compensation-file-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | contact | required |
@@ -1656,8 +1668,9 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [german-lutheran-confirmation-register-recovery](skills/genealogy-research-recipes/recipes/german-lutheran-confirmation-register-recovery.md) | public source guides and historical records | — | — | — | — | — |
 | [german-military-record-period-routing](skills/genealogy-research-recipes/recipes/german-military-record-period-routing.md) | record catalogues and original images | filter the downloaded CompGen casualty-list data | — | request, third-party-tool | — | required |
 | [german-nazi-forced-labour-site-recovery](skills/genealogy-research-recipes/recipes/german-nazi-forced-labour-site-recovery.md) | forced-labour site maps and public archival finding aids | — | — | — | — | — |
+| [german-nobility-handbook-recovery](skills/genealogy-research-recipes/recipes/german-nobility-handbook-recovery.md) | public source guides and historical records | — | — | — | — | — |
 | [german-official-gazette-notice-search](skills/genealogy-research-recipes/recipes/german-official-gazette-notice-search.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
-| [german-ortsfamilienbuch-coverage-audit](skills/genealogy-research-recipes/recipes/german-ortsfamilienbuch-coverage-audit.md) | public catalogues, guides and historical records | — | — | — | — | — |
+| [german-ortsfamilienbuch-coverage-audit](skills/genealogy-research-recipes/recipes/german-ortsfamilienbuch-coverage-audit.md) | public catalogues, guides and historical records | — | — | request | contact | required |
 | [german-postwar-family-tracing-records](skills/genealogy-research-recipes/recipes/german-postwar-family-tracing-records.md) | DRK tracing collection descriptions, Bundesarchiv finding aids and access instructions, historical newspaper finding aids | — | — | request | — | required |
 | [german-printed-marriage-register-indexes](skills/genealogy-research-recipes/recipes/german-printed-marriage-register-indexes.md) | DoGaJA Generalregister, German bibliographic catalogues | — | — | — | — | — |
 | [german-register-image-recovery](skills/genealogy-research-recipes/recipes/german-register-image-recovery.md) | record catalogues and original images | — | — | request, third-party-tool, export | contact | required |
@@ -1680,6 +1693,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [hamburg-portuguese-jewish-minutes-recovery](skills/genealogy-research-recipes/recipes/hamburg-portuguese-jewish-minutes-recovery.md) | public source guides and historical records | — | — | — | — | — |
 | [hamm-charter-and-protection-record-recovery](skills/genealogy-research-recipes/recipes/hamm-charter-and-protection-record-recovery.md) | HammWiki and public historical archive catalogues | — | — | — | — | — |
 | [hapi-dna-parent-side-detection](skills/genealogy-research-recipes/recipes/hapi-dna-parent-side-detection.md) | public source guides and historical records | — | — | third-party-tool | — | required |
+| [hebrew-gravestone-inscription-reading](skills/genealogy-research-recipes/recipes/hebrew-gravestone-inscription-reading.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [hebrewbooks-search-recovery](skills/genealogy-research-recipes/recipes/hebrewbooks-search-recovery.md) | hebrewbooks | curl for a public page PDF | — | — | — | — |
 | [helsinki-bicycle-register-recovery](skills/genealogy-research-recipes/recipes/helsinki-bicycle-register-recovery.md) | National Archives of Finland finding aids and Helsinki statistical yearbooks | — | — | — | — | — |
 | [helsinki-historical-population-counts](skills/genealogy-research-recipes/recipes/helsinki-historical-population-counts.md) | historical city yearbooks, census reports and statistical metadata | — | — | — | — | — |
@@ -1728,6 +1742,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [institutional-patient-record-recovery](skills/genealogy-research-recipes/recipes/institutional-patient-record-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [intercountry-adoption-record-discrepancies](skills/genealogy-research-recipes/recipes/intercountry-adoption-record-discrepancies.md) | source guides, catalogues and the relevant record or session | — | — | request, upload | contact | required |
 | [interpreting-ancestry-composition-estimates](skills/genealogy-research-recipes/recipes/interpreting-ancestry-composition-estimates.md) | ethnicity-estimate help pages and published method papers, the tester's own estimate and match list | — | — | upload, third-party-tool | contact | required |
+| [irish-1766-religious-census-recovery](skills/genealogy-research-recipes/recipes/irish-1766-religious-census-recovery.md) | public source guides and historical records | — | — | — | — | — |
 | [irish-1901-1911-census-returns](skills/genealogy-research-recipes/recipes/irish-1901-1911-census-returns.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [irish-army-census-and-barracks-handover](skills/genealogy-research-recipes/recipes/irish-army-census-and-barracks-handover.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [irish-catholic-parish-image-recovery](skills/genealogy-research-recipes/recipes/irish-catholic-parish-image-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
@@ -1741,6 +1756,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [irish-huguenot-register-recovery](skills/genealogy-research-recipes/recipes/irish-huguenot-register-recovery.md) | published register catalogues, archive finding aids and digitized editions | — | — | — | — | — |
 | [irish-land-valuation-occupancy-series](skills/genealogy-research-recipes/recipes/irish-land-valuation-occupancy-series.md) | record catalogues and original images | — | — | — | — | — |
 | [irish-local-authority-and-library-records](skills/genealogy-research-recipes/recipes/irish-local-authority-and-library-records.md) | local authority archival descriptions, library catalogues and historical editions | — | — | third-party-tool | contact | required |
+| [irish-military-archives-service-evidence](skills/genealogy-research-recipes/recipes/irish-military-archives-service-evidence.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [irish-petty-sessions-and-dog-licences](skills/genealogy-research-recipes/recipes/irish-petty-sessions-and-dog-licences.md) | historical record catalogues and images | — | — | — | — | — |
 | [irish-probate-and-deed-recovery](skills/genealogy-research-recipes/recipes/irish-probate-and-deed-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [irish-revolutionary-pension-and-medal-file-recovery](skills/genealogy-research-recipes/recipes/irish-revolutionary-pension-and-medal-file-recovery.md) | public source guides and historical records | — | — | third-party-tool, request | — | required |
@@ -1758,6 +1774,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [italian-royal-marriage-dispensation-recovery](skills/genealogy-research-recipes/recipes/italian-royal-marriage-dispensation-recovery.md) | historical marriage acts, attachments and finding aids | — | — | — | — | — |
 | [italian-second-world-war-captivity-records](skills/genealogy-research-recipes/recipes/italian-second-world-war-captivity-records.md) | record catalogues and original images | — | — | third-party-tool, request | — | required |
 | [italian-stato-civile-parish-record-recovery](skills/genealogy-research-recipes/recipes/italian-stato-civile-parish-record-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
+| [italian-status-animarum-household-reading](skills/genealogy-research-recipes/recipes/italian-status-animarum-household-reading.md) | public source guides and historical records | — | — | — | — | — |
 | [italian-war-pension-widow-status](skills/genealogy-research-recipes/recipes/italian-war-pension-widow-status.md) | Italian historical legislation and civil registers | — | — | — | — | — |
 | [jamaican-parish-civil-record-recovery](skills/genealogy-research-recipes/recipes/jamaican-parish-civil-record-recovery.md) | record catalogues and original images | — | — | request | — | required |
 | [japanese-american-wartime-incarceration-record-recovery](skills/genealogy-research-recipes/recipes/japanese-american-wartime-incarceration-record-recovery.md) | public source guides and historical records | — | — | third-party-tool, request | contact | required |
@@ -1962,6 +1979,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [rootsmagic-tree-reconciliation-workflow](skills/genealogy-research-recipes/recipes/rootsmagic-tree-reconciliation-workflow.md) | rootsmagic, ancestry, familysearch | — | — | export, link, upload | — | required |
 | [rootstech-on-demand-session-recovery](skills/genealogy-research-recipes/recipes/rootstech-on-demand-session-recovery.md) | source guides, catalogues and the relevant record or session | — | — | — | contact | required |
 | [rootsweb-broken-link-recovery](skills/genealogy-research-recipes/recipes/rootsweb-broken-link-recovery.md) | source guides, catalogues and the relevant record or session | — | — | third-party-tool | — | required |
+| [royal-irish-constabulary-family-record-recovery](skills/genealogy-research-recipes/recipes/royal-irish-constabulary-family-record-recovery.md) | public source guides and historical records | — | — | — | — | — |
 | [royal-navy-rating-service-and-ship-logs](skills/genealogy-research-recipes/recipes/royal-navy-rating-service-and-ship-logs.md) | Royal Navy ratings’ registers and ships’ logs, First World War Lives at Sea | — | — | third-party-tool | — | required |
 | [rsfsr-prisoner-return-questionnaire-recovery](skills/genealogy-research-recipes/recipes/rsfsr-prisoner-return-questionnaire-recovery.md) | archival guides and historical prisoner records | — | — | — | — | — |
 | [russian-diaspora-obituary-index](skills/genealogy-research-recipes/recipes/russian-diaspora-obituary-index.md) | Russian State Library obituary index and historical publications | — | — | third-party-tool | — | required |
