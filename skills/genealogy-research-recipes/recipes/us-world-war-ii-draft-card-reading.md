@@ -30,7 +30,7 @@ Keep one local summary for the identified registrant. Include the registration d
 
 ## Verify a service remark
 
-Copy a service-related remark with its field label. Match the Classification History (SSS Form 102) to the draft card by name and, where available, birth date. Compare the remark with any entries for active duty or civilian work in lieu of induction, including entry and separation. Record only the status, dates and branch the matched evidence supports. If Form 102 is unavailable or inconclusive, check a matched service record. In the summary, identify the record that verifies the episode or the evidence still needed. [S4]
+Copy a service-related remark with its field label. Match the Classification History (SSS Form 102) to the draft card by name and a corroborating distinguishing identifier, such as the birth date or the local board and serial number when recorded on both documents. If no distinguishing identifier is available, leave the match unresolved. Compare the remark with any entries for active duty or civilian work in lieu of induction, including entry and separation. Record only the status, dates and branch the matched evidence supports. If Form 102 is unavailable or inconclusive, check a matched service record. In the summary, identify the record that verifies the episode or the evidence still needed. [S4]
 
 **Privacy gate:** <!-- privacy-gate: request --> Clear the exact subject identifiers, requested forms, destination NARA St. Louis, requester contact details, supporting authority and any required living-person consent through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending.
 
