@@ -20508,6 +20508,12 @@
   "recipe": "family-interviews-and-oral-tradition.md"
  },
  {
+  "action": "**Preview book** opens a PDF of the book interior",
+  "checkpoint": "Before the researcher selects **Preview book**, verify the expected book contents, the device and how its browser handles PDFs, since a browser may save them to a download folder automatically. Clear the complete expected contents, including every identifying detail, for that device and folder, and obtain any required living-person permission separately. The folder must be private local storage outside synchronization or backup. If any of this cannot be verified, do not open the preview. Obtain the user’s specific approval before it opens. The researcher performs the preview themselves, and external AI assistance uses only permitted independent notes free of site content.",
+  "kind": "export",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
   "action": "have the researcher manually download the approved PDF to their own device and open the saved file to check it.",
   "checkpoint": "Before downloading, verify that the PDF contains the intended book interior. Clear its complete contents, including the story text, photos, captions and every identifying detail, for storage on the user’s device. Confirm authorized access to the saved copy and obtain any required living-person permission separately. Leave the PDF in the authorized account if its contents, destination, access or permissions cannot be verified. Verify the destination is private local storage outside synchronization or backup. Obtain the user’s specific approval of the exact whole-file export. The researcher performs the preview, download and local inspection themselves. External AI assistance uses only permitted independent notes free of site content.",
   "kind": "export",
