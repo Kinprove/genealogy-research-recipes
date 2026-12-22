@@ -10,7 +10,7 @@ guardrails: [{"id": "JAPANESE-DIASPORA-NEWSPAPER-AND-COMMUNITY-RECORDS-01", "tex
 handoff: ["archival-image-coverage-verification", "source-citation"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
 router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Asia, Africa and the Pacific Islands", "order": 3626}
 ---
 
@@ -36,7 +36,7 @@ In December 2026, the Japanese American National Museum (JANM) described its dig
 
 JANM’s caption for letters from Sohei Hohri to Harold Landon gives the reference 2019.13 and credits the Harold Landon family’s gift separately. Record the sender, recipient and donor in their stated roles. [S6]
 
-**Privacy gate:** <!-- privacy-gate: request --> Before emailing JANM’s collections-access contact, verify the museum’s published address for those inquiries, the access rules and the exact scope of the reply. Clear all identifying data that could be sent or returned, including the identities the accession reference or access question reveals and the sender’s name and reply address. Also obtain permission from each living person whose identifying data could be sent or returned. Keep the inquiry local if the destination, access, return scope or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+**Privacy gate:** <!-- privacy-gate: contact --> Before emailing JANM’s collections-access contact, verify the museum’s published address for those inquiries, the access rules and the exact scope of the reply. Clear all identifying data that could be sent or returned, including the identities the accession reference or access question reveals and the sender’s name and reply address. Also obtain permission from each living person whose identifying data could be sent or returned. Keep the inquiry local if the destination, access, return scope or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
 If the digital description is all you have, note which access details you need to confirm. After obtaining the user’s approval of the exact request and clearing the checkpoint, email JANM’s collections-access contact with the accession reference to ask about research access to that item. [S6 @2026-12-22]
 

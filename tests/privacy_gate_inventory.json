@@ -20366,7 +20366,7 @@
  {
   "action": "email JANM’s collections-access contact with the accession reference to ask about research access to that item.",
   "checkpoint": "Before emailing JANM’s collections-access contact, verify the museum’s published address for those inquiries, the access rules and the exact scope of the reply. Clear all identifying data that could be sent or returned, including the identities the accession reference or access question reveals and the sender’s name and reply address. Also obtain permission from each living person whose identifying data could be sent or returned. Keep the inquiry local if the destination, access, return scope or permissions cannot be verified.",
-  "kind": "request",
+  "kind": "contact",
   "recipe": "japanese-diaspora-newspaper-and-community-records.md"
  },
  {

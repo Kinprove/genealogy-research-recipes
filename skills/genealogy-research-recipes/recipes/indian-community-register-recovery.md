@@ -20,7 +20,7 @@ Use the target year, locality and any village identifier to narrow the search. R
 
 ## Read family entries and log gaps
 
-Based on the available excerpt of FamilySearch’s indexed description, women are mentioned only through indirect references to their deaths in the registers it describes for collection 1867930. In a located entry, record the exact wording, any date and the image locator. If the family entry eludes you, log the image range searched and any access gaps. A missing name leaves identity, relationship and death open. Test any unresolved relationship against an independent record. This guidance is based on the available excerpt. [S1]
+Based on the available excerpt of FamilySearch’s indexed description, women may be mentioned only indirectly, in death accounts, in the registers it describes for collection 1867930. In a located entry, record the exact wording, any date and the image locator. If the family entry eludes you, log the image range searched and any access gaps. A missing name leaves identity, relationship and death open. Test any unresolved relationship against an independent record. This guidance is based on the available excerpt. [S1]
 
 ## Match the village and read the land pedigree
 

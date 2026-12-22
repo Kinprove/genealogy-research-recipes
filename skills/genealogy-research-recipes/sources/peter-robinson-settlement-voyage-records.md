@@ -10,7 +10,7 @@
 
 - **S5:** [www.archives.gov.on.ca — How to Use the Ontario Land Records Index 1](https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/How_to_Use_the_Ontario_Land_Records_Index-1.pdf#page=1). Retrieved 2026-12-20 UTC. How to Use the Ontario Land Records Index, p. 1, What is the Ontario Land Records Index?, the two alphabetical arrangements.
 
-- **S6:** [www.archives.gov.on.ca — How to Use the Ontario Land Records Index 1](https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/How_to_Use_the_Ontario_Land_Records_Index-1.pdf#page=3). Retrieved 2026-12-20 UTC. How to Use the Ontario Land Records Index, p. 3, Table 1, Date Identity Code, rows 1 and 3. The quotation is from row 3.
+- **S6:** [www.archives.gov.on.ca — How to Use the Ontario Land Records Index 1](https://www.archives.gov.on.ca/ao-content/media/uploads/2025/08/How_to_Use_the_Ontario_Land_Records_Index-1.pdf#page=3). Retrieved 2026-12-20 UTC. How to Use the Ontario Land Records Index, p. 3, Table 1, Date Identity Code, rows 1, 2 and 3. The quotation is from row 3.
 
 ## Credits
 
