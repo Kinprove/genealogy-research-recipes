@@ -629,6 +629,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-military-record-period-routing.md` — Route a German soldier to the surviving series for his period, army and rank, including hospital books.
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
+- `recipes/german-church-register-date-reading.md` — Resolve dates written by feast or named Sunday and verify the calendar a parish register used.
+- `recipes/german-nobility-handbook-recovery.md` — Trace a German noble family through Gotha, GHdA and GGH, then verify the branch and relationships in independent records.
+- `recipes/elbe-portuguese-jewish-register-recovery.md` — Find Altona and Glückstadt records by congregation, event and date, and follow supported leads to Amsterdam.
 - `recipes/german-lutheran-confirmation-register-recovery.md` — Find the confirmation years in mixed parish books and verify the language and fields on the folio.
 - `recipes/hamburg-portuguese-jewish-minutes-recovery.md` — Locate the protocol book by date and match any translated passage to the original folio.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
@@ -740,6 +743,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/italian-war-pension-widow-status.md` — Read Italian Second World War pension papers for a marriage proxy, banns or evidence of an intended marriage interrupted by death.
 - `recipes/digi-vatlib-holdings-and-image-recovery.md` — Locate Vatican Library material by shelfmark, verify the required images, and check terms for comparison or reuse.
 - `recipes/florentine-catasto-household-recovery.md` — Find a Florence household in the 1427–29 Catasto and check the archival account for names, roles and later changes.
+- `recipes/italian-status-animarum-household-reading.md` — Transcribe household boundaries, numbering and stated relationships in Italian parish household lists.
 
 ### Spain, Portugal and Andorra
 
@@ -809,8 +813,11 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-land-valuation-occupancy-series.md` — Read Griffith's Valuation, tithe books, valuation revisions and estate rentals as dated occupancy series.
 - `recipes/irish-petty-sessions-and-dog-licences.md` — Find an Irish household locality in Petty Sessions Order Books and the separate registers of dog licences.
 - `recipes/irish-probate-and-deed-recovery.md` — Recover an Irish will, administration or deed after the 1922 losses through surviving calendars, will books and the Registry of Deeds.
+- `recipes/irish-1766-religious-census-recovery.md` — Find surviving parish material and distinguish named householders from counts.
+- `recipes/irish-military-archives-service-evidence.md` — Choose a collection for the force and period, then use Army Census returns and revolutionary-era records to test service and family leads.
 - `recipes/irish-huguenot-register-recovery.md` — Find the published register for a French Protestant congregation in Ireland and match its coverage to the event you need.
 - `recipes/irish-local-authority-and-library-records.md` — Route Dublin County Council files and grand jury volumes to Fingal and distinguish archive holdings from local studies catalogue results.
+- `recipes/royal-irish-constabulary-family-record-recovery.md` — Use the HO 184 indexes to locate a service entry and check whose record it is.
 - `recipes/irish-chief-secretary-registered-papers.md` — Find Irish Chief Secretary correspondence by index, annual register and linked papers, and check access by year and subseries.
 - `recipes/irish-schools-folklore-informant-recovery.md` — Find a person, school or local tradition in the Schools’ Collection and identify who supplied the account, who recorded it and where.
 - `recipes/irish-surname-rendering-recovery.md` — Use documented Irish surname renderings to search parish and land records and test whether a family appears under more than one name.
@@ -843,6 +850,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
 - `recipes/british-jewry-book-of-honour-recovery.md` — Find a British or Commonwealth service member in the British Jewry Book of Honour and read the named entry, plates and roll context.
 - `recipes/british-wartime-casualty-identification.md` — Assess evidence about recovered British service remains or a specific unknown war grave and identify the responsible agency.
+- `recipes/british-and-irish-return-of-owners-of-land.md` — Choose the return by where the land lay, then check what its dates, acreage and rental figures describe.
 
 ## Recipes: Nordic countries
 
@@ -1249,6 +1257,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/vienna-death-inspection-record-recovery.md` — Find a historical Vienna death in municipal lists or indexes and follow it to the original inspection record.
 - `recipes/church-memorial-dedication-recovery.md` — Use church histories, newspapers and archive finding aids to trace a memorial’s gift, dedication, installation and later whereabouts.
 - `recipes/funeral-guest-register-evidence.md` — Read sign-ins and tribute credits in context, and assess what a missing name can establish.
+- `recipes/hebrew-gravestone-inscription-reading.md` — Transcribe names, blessings and dates, then check calendar conversions against the wording on the stone.
 
 ### Land, tax, probate and directories
 

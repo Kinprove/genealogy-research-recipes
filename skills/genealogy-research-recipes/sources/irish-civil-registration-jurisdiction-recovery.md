@@ -69,6 +69,10 @@ The rule to pair marriage-index entries by their locators instead of trusting a 
 
 - **S57:** Robert E. Matheson, [Varieties and Synonymes of Surnames and Christian Names in Ireland, preface](https://www.libraryireland.com/matheson/varieties/preface.php). The 1901 preface, opening paragraph, compilation discussion and dated signature, read in archived edition text on 2026-12-20. The preface gives the purpose of both spelling and interchangeable-name entries for Irish civil index searches. Individual name pairings and register matches were outside the check.
 
+- **S58:** [MyHeritage Adds 56 Million Historical Records in September 2024](https://blog.myheritage.com/2024/10/myheritage-adds-56-million-historical-records-in-september-2024/). Retrieved 2026-12-22 UTC. Publisher search result reproduces the Ireland Deaths section of the September 2024 release, typical age, year and place fields.
+
+- **S59:** [MyHeritage Adds 84 Million Historical Records in August 2024](https://blog.myheritage.com/2024/09/myheritage-adds-84-million-historical-records-in-august-2024/). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Representative Church Body Library, Irish Statute Book and Department of Culture, Communications and Sport (S24–S26) — Register descriptions, historic effective date and image coverage paraphrased (adapted)
@@ -92,3 +96,5 @@ The rule to pair marriage-index entries by their locators instead of trusting a 
 - Irish Genealogy, the video presenter and FamilySearch (S17, S50–S51) — Rights retained by the respective holders. Register fields and extraction advice paraphrased with attribution (adapted)
 - The National Archives (UK), Police Service of Northern Ireland and W. Read, cited as S52–S56 — Archive guidance, published research and a reproduced historical record paraphrased with attribution (adapted)
 - Robert E. Matheson (S57) — Historical index-search guidance paraphrased with source attribution (adapted)
+- MyHeritage Adds 56 Million Historical Records in September 2024 (S58) — Source material paraphrased with attribution (adapted)
+- MyHeritage Adds 84 Million Historical Records in August 2024 (S59) — Source material paraphrased with attribution (adapted)
