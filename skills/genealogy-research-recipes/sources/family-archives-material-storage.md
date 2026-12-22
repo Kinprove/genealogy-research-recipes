@@ -22,7 +22,7 @@
 
 - **S11:** [Library of Congress, Care, Handling and Storage of Photographs](https://www.loc.gov/preservation/care/photo.html). Reviewed 2026-11-20, web-page, access read. Read 2026-11-20. Preservation staff guidance on cool, relatively dry, stable conditions, lower temperatures for color photographs and film negatives, and handling by the edges.
 
-- **S12:** [U.S. National Archives, Family Archives: General Guidance](https://www.archives.gov/preservation/holdings-maintenance/general-guidance.html). Reviewed 2026-11-20, web-page, access read. Read 2026-11-20. Preservation staff recommend interior closets above ground and specify acid-free, lignin-free paper and the Photographic Activity Test for materials used to house photographs.
+- **S12:** [U.S. National Archives, Family Archives: General Guidance](https://www.archives.gov/preservation/holdings-maintenance/general-guidance.html). Reviewed 2026-11-20, web-page, access read. Read 2026-11-20. Preservation staff recommend interior closets above ground and specify acid-free, lignin-free paper and the Photographic Activity Test for materials used to house photographs. Retrieved 2026-12-20 UTC. Public source passage Retrieved 2026-12-20 UTC. Family Archives: General Guidance, photo digitization FAQ, first paragraph
 
 - **S13:** [Family Tree Magazine, 5 Genealogy “Crimes” You Should Forgive Yourself For (Plus Some You Shouldn’t)](https://familytreemagazine.com/strategies/genealogy-crimes/). Reviewed 2026-11-20, web-page, access snippet-only. The publisher returned HTTP 403 on 2026-11-20. The search extract showed the interior-room and off-floor advice. The supplied excerpt is the basis for attributing the advice to move papers before scanning.
 
@@ -130,9 +130,21 @@
 
 - **S65:** Library of Congress, [Preserving Photographs: Storage and Display](https://guides.loc.gov/preserving-photographs/storage-display). Types of Housing or Enclosures for Photographs read in the public capture on 2026-12-20. The Sleeves, Folders and Mats passage identifies the physical and chemical requirements in ISO 18902, including the Photographic Activity Test under ISO 18916. The matting paragraph advises keeping adhesives and pressure-sensitive tape off photographs wherever possible. No product, print or existing tape attachment was examined.
 
+- **S66:** [cdn.nationalarchives.gov.uk — managing mixed collections guidance](https://cdn.nationalarchives.gov.uk/documents/archives/managing-mixed-collections-guidance.pdf#page=50). Retrieved 2026-12-20 UTC. Page 50, section 5.1, Storage and Packaging for mixed collections, Principles
+
+- **S67:** [discovernikkei.org — preservation](https://discovernikkei.org/en/howto/preservation/). Retrieved 2026-12-20 UTC. Photographs, Storage, bullet beginning “Remember that a large part of the value of photos is dependent on identification” Retrieved 2026-12-20 UTC. Documents and other Archival Materials, Handling, bullet on taking notes
+
+- **S68:** [www.archives.gov — digitizing](https://www.archives.gov/preservation/family-archives/digitizing). Retrieved 2026-12-20 UTC. A few considerations in digitizing, books bullet and caption under the book-cradle photograph
+
+- **S69:** [wwws.loc.gov — paper](https://wwws.loc.gov/preservation/care/paper.html). Retrieved 2026-12-20 UTC. Public source passage Retrieved 2026-12-20 UTC. Proper Care and Handling of Works on Paper, fifth bullet
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
 - Library of Congress (S64) — Conservation triage guidance paraphrased with source attribution (adapted)
 - Library of Congress (S65) — Housing requirements and handling guidance paraphrased with source attribution (adapted)
+- cdn.nationalarchives.gov.uk — managing mixed collections guidance (S66) — Source material paraphrased with attribution (adapted)
+- discovernikkei.org — preservation (S67) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — digitizing (S68) — Source material paraphrased with attribution (adapted)
+- wwws.loc.gov — paper (S69) — Source material paraphrased with attribution (adapted)

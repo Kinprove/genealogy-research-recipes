@@ -11,7 +11,7 @@ handoff: ["texas-county-marriage-licenses-and-returns"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
-router: {"section": "United States", "group": "People, vital and church records", "order": 2734}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2726}
 ---
 
 # Use the Texas marriage index and choose a verification or license
