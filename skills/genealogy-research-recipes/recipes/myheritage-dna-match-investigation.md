@@ -933,13 +933,15 @@ matches that triangulate with the tester and other members of their cluster on m
 segments [S163]. Give clusters dominated by a known or suspected pile-up lower priority, and
 keep unusually long segments in those regions on the follow-up list [S163].
 
-Use **Confirm** or **Reject** above the full theory path and check the resulting status on the
+**Privacy gate:** <!-- privacy-gate: link --> Before any theory decision or undo, verify the exact authorized MyHeritage account, kit, match, theory, decision and audience, including what identifying and genetic details and status changes will be sent or become visible. Obtain the user’s specific authorization for the exact decision, separately obtain any required permission from living people, and clear the whole transfer under the privacy gate. The researcher performs the account edit and inspection manually. External AI assistance uses only permitted independent records and notes free of MyHeritage content. Keep the decision local while any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before saving or undoing.
+
+Have the researcher manually use **Confirm** or **Reject** above the full theory path and check the resulting status on the
 DNA Match card. If new evidence reopens the question, select **View theory** and undo the decision
 to return that theory to pending. When a card has several theories, record status in each theory's
 own view. A card can show confirmed when only one theory is confirmed
 [S11 @2026-11-20], [S50 @2026-11-20].
 
-After a rejection already made under the preceding checkpoint and cleared for the exact account, kit, match and theory, the next existing theory moves into view by default. Open its full paths and compare their joins with the private ledger. Carry evidence of a contradiction forward only for the same join. Preserve the remaining theories and review each one separately. A conflicting source calls for further review unless the evidence establishes the contradiction. Check alternative paths before reaching a decision on the theory. [S185 @2026-12-21]
+After a rejection made manually by the researcher under the theory-decision checkpoint and cleared for the exact account, kit, match and theory, the next existing theory moves into view by default. The researcher manually opens its full paths and compares their joins with the private ledger. Carry evidence of a contradiction forward only for the same join. Preserve the remaining theories and review each one separately. A conflicting source calls for further review unless the evidence establishes the contradiction. Check alternative paths before reaching a decision on the theory. [S185 @2026-12-21]
 
 **Check the family group behind each connection, not only the join.** Test the family the
 underlying tree shows against your records and against plausibility. Kessler found two near-namesakes born in 1796 and 1848 recorded as brothers in a theory. The 52-year gap suggested that the younger man might instead be a grandson [S23 @2026-11-14]. Mark the unsupported link `contradicted` or `unresolved`, consider where a generation may have been missed,
@@ -1040,7 +1042,7 @@ For a birthplace question, record `not_observed` when the match has no accessibl
 birthplace is unshown. Keep the **Locations** country as a residence observation
 [B3 @2026-12-11], [S52 @2026-12-11].
 
-When a match lives in an unexpected region, compare the accessible pedigrees for ancestors there. Use dated records from the relevant generations to test an older migration and a move by the match or their parents as separate possibilities. Consider adoption or a wartime relationship where the place and period fit. Keep the explanation provisional until records support the event and the connecting relationships. [S187]
+When a match lives in an unexpected region, compare the accessible pedigrees for ancestors there. Use dated records for deceased ancestors to test older migration. For a living or possibly living match or parent, use only relevant material the user supplied and leave their move unresolved if that material is insufficient. Consider adoption or a wartime relationship where the place and period fit. Keep the explanation provisional until records support the event and the connecting relationships. [S187]
 
 In **Pedigree View**, look for a woman under her birth surname. If the question turns on a
 married surname, inspect the accessible profile or fuller tree and leave the name unresolved

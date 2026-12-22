@@ -20376,13 +20376,13 @@
   "recipe": "source-citation.md"
  },
  {
-  "action": "Add the supported occupation fact to that profile.",
+  "action": "add the supported occupation fact.",
   "checkpoint": "Clear the father’s name, occupation and any date or place to be entered, plus all other identifying data the fact would disclose, for the verified Ancestry profile and its tree audience. Obtain explicit user approval for the fact and permission from each person who may be living whose information would be disclosed.",
   "kind": "publish",
   "recipe": "source-citation.md"
  },
  {
-  "action": "Open the saved citation for editing or enter a new citation if needed, select the occupation fact and save the association.",
+  "action": "Open the saved citation for editing or enter a new citation if needed, select that fact and save the association.",
   "checkpoint": "Before entering or changing the citation, clear its complete contents and its link to the father’s occupation for the verified Ancestry profile and tree audience. Include all identifying data, such as the father’s and child’s names, occupation, dates, places, certificate locators and excerpts. Obtain explicit user approval for the link and permission from each person who may be living whose information would be disclosed.",
   "kind": "link",
   "recipe": "source-citation.md"
@@ -20392,5 +20392,17 @@
   "checkpoint": "Verify the intended Ancestry profile, the exact event fields and the tree audience. Clear all identifying data in the label and event details, including any names, dates, places and details identifying the couple, their parents or the certificate copy holder. Obtain explicit user approval for the entry and permission from each person who may be living whose information would be disclosed.",
   "kind": "publish",
   "recipe": "source-citation.md"
+ },
+ {
+  "recipe": "myheritage-dna-match-investigation.md",
+  "kind": "link",
+  "action": "Have the researcher manually use **Confirm** or **Reject** above the full theory path",
+  "checkpoint": "Before any theory decision or undo, verify the exact authorized MyHeritage account, kit, match, theory, decision and audience, including what identifying and genetic details and status changes will be sent or become visible. Obtain the user’s specific authorization for the exact decision, separately obtain any required permission from living people, and clear the whole transfer under the privacy gate. The researcher performs the account edit and inspection manually. External AI assistance uses only permitted independent records and notes free of MyHeritage content. Keep the decision local while any condition remains unresolved."
+ },
+ {
+  "recipe": "myheritage-dna-match-investigation.md",
+  "kind": "link",
+  "action": "select **View theory** and undo the decision",
+  "checkpoint": "Before any theory decision or undo, verify the exact authorized MyHeritage account, kit, match, theory, decision and audience, including what identifying and genetic details and status changes will be sent or become visible. Obtain the user’s specific authorization for the exact decision, separately obtain any required permission from living people, and clear the whole transfer under the privacy gate. The researcher performs the account edit and inspection manually. External AI assistance uses only permitted independent records and notes free of MyHeritage content. Keep the decision local while any condition remains unresolved."
  }
 ]
