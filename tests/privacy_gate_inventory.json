@@ -20436,7 +20436,7 @@
   "recipe": "wayback-genealogy-site-recovery.md"
  },
  {
-  "action": "Submit the exact-match CDX lookup with the full address as the `url` value",
+  "action": "Submit the exact-match CDX lookup with the entire original address URL-encoded as the single `url` value",
   "checkpoint": "Before sending the full result URL and all its query values to the Internet Archive’s Wayback CDX endpoint (`/cdx/search/cdx`), clear every identifying detail for that destination and obtain permission from each living person identified. Verify a server-side filter on the literal original address, including its query values, that restricts the returned rows before submission. An exact CDX key can group different literal originals, and fl restricts fields rather than rows. Keep the lookup local if this literal return scope cannot be verified.",
   "kind": "third-party-tool",
   "recipe": "wayback-genealogy-site-recovery.md"
