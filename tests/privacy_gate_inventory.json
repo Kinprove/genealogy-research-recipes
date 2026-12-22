@@ -20265,7 +20265,7 @@
   "recipe": "land-index-book-series-recovery.md",
   "kind": "third-party-tool",
   "action": "After clearing the search checkpoint, submit the cleared parcel criteria",
-  "checkpoint": "A myLTSA query or order sends parcel and account or transaction details to the service, and a title can identify living people."
+  "checkpoint": "A myLTSA parcel query sends the entered parcel and account details to the service, and a title can identify living people. Verify access, the exact authorized account and return scope, clear the precise query criteria for that destination, and obtain any required living-person permission. Keep the query local if any condition remains unresolved."
  },
  {
   "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
@@ -20332,5 +20332,11 @@
   "kind": "request",
   "action": "send the approved birth-certificate copy request to the verified holder",
   "checkpoint": "A birth-certificate copy request is a separate transfer to the verified Texas DSHS or applicable county holder. Verify the holder, eligibility, access and exact recipient and return scope. Clear the complete application for that destination, including the child’s and parents’ identifying details, the index locator, requester identity, proof of relationship or eligibility, and any payment or contact details required. Obtain any required living-person permission and the user’s explicit authorization for the exact request. Keep the application local if any condition remains unresolved."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "request",
+  "action": "use **Title and From Title Documents** to order the cleared instrument",
+  "checkpoint": "A myLTSA document order sends the selected title and document identifiers and any necessary requester, account, contact or payment details to the service. Verify the authorized account, eligibility, exact recipient and return scope, including any title or document that could identify living people. Clear the complete order for that destination, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact order. Keep the order local if any condition remains unresolved."
  }
 ]
