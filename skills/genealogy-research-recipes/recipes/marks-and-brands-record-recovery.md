@@ -10,7 +10,7 @@ guardrails: [{"id": "MARKS-AND-BRANDS-RECORD-RECOVERY-01", "text": "Read the ind
 handoff: []
 checked: null
 checked_basis: null
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "export"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Land, tax, probate and directories", "order": 3760}
 ---
 
@@ -89,6 +89,8 @@ description. Compare the box/reel contents and actual volume/page coverage: a re
 overlapping volumes or repeated volume labels. A plausible reel title alone does not resolve
 the entry. Keep original-register, film/reel and viewer-image locators linked and distinct. [S1]
 
+Record the date of an unsuccessful retrieval alongside the repository, register volume and outcome. Attribute any explanation to the repository and leave the cause open if it supplies none. [S32]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The county name or reel number goes to the FamilySearch Catalog or the Texas Digital Archive. Use only the public county or reel locator [S31 @2026-12-20]. Keep registrant names and other identifying details local. Answer the [privacy gate](../SKILL.md#privacy-gate) for the exact lookup and recipient before entering a value.
 
 **Check the county microfilm route after a Texas register miss.** Use the Texas State Library and Archives Commission’s *County Records on Microfilm* guide to identify the county, series and any reel number. In the FamilySearch Catalog, search by county through **Place** or search by reel through **Film/Fiche Number**. You can also search the Texas Digital Archive by county or search its collection by reel number. Verify the target series, volume, dates and printed page within the reel. If a FamilySearch image is restricted, check the item’s individual access conditions before planning an affiliate or center visit. [S31 @2026-12-20]
@@ -101,9 +103,15 @@ section. The title’s span describes the town book.
 For early Milam County pages, check the genealogy collection at the Lucy Hill Patterson
 Memorial Library in Rockdale [S13 @2026-12-11] [S9 @2026-12-11].
 
+If a Texas county office cannot supply the register, browse published holdings descriptions from public libraries and historical societies serving the county. Compare the county, series title, volume and date range. A general genealogy collection listing leaves the specific copy open until you match its volume and printed page. [S31]
+
 Use the historical film locator *Milam County Marks and Brands (Cattle)*, barcode T 52767.
 For Volume 1 pages 73–307, use the run labelled 001–307 and verify the printed page on the
 image [S9] [S1].
+
+**Privacy gate:** <!-- privacy-gate: export --> Verify that the library permits the copy and that PerfectView will save only the checked register-page image to the selected folder on the authorized local USB drive, with no external synchronization. Clear all identifying data visible on the page or present in the filename and folder path for that destination. Obtain permission from any living person identified in those data before exporting. Keep the work local if the permitted copy, destination or scope is uncertain. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the library permits USB copying from the reel and its reader supports PerfectView USB export, open the **USB** tab and check only the verified register-page image. Set the drive, image path and image type. Select **Start** to save the checked image to your USB drive. If the drive is unrecognized or export is unavailable, keep the page locator and make a local transcription if permitted. [S33 @2026-12-20]
 
 Check the earliest dated pages of Milam County’s Volume 1 before counting it as coverage for
 the years before the 1874 courthouse fire, which destroyed county records [S14]. A blank search

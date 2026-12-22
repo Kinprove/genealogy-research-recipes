@@ -24,6 +24,7 @@ router: {"section": "United States", "group": "Military and maritime service", "
 - 2\. Preserve the complete index-card locator
 - 3\. Obtain the intended file product and record its limits
 - 4\. Inventory the pages and reconstruct the claim's sequence
+- Trace a National Home admission
 - 5\. Read the claim against the act it was filed under
 - Prompt pattern
 
@@ -241,6 +242,8 @@ War of 1812 pension files by the veteran's name [S207 @2026-12-11], [S133 @2026-
 the certificate's service details with the jacket and the service verification inside. Keep the
 warrant number separate from the pension identifiers and take the pension decision from its own
 papers [S74 @2026-12-11].
+
+From a War of 1812 bounty-land warrant or detached stub, copy the warrant number, authorizing act, acreage and any veteran’s name, rank, regiment, location date and page reference shown. For an early War of 1812 warrant, follow the cited M848 abstract and verify the warrant match before recording the parcel. If the citation is missing or the entry cannot be matched, follow the act-specific [federal land-entry route](us-federal-land-entry-file-recovery.md), including M313 and the application files for awards under the 1850, 1852 or 1855 acts. Leave the parcel unresolved until the matching instrument establishes it. If a marker supplied the lead, verify that it commemorates the same veteran before associating the entry in your notes. Establish the veteran’s residence from separate evidence. [S244]
 
 For a Revolutionary War claim, M804 holds only federal applications, approved or rejected;
 pensions that a state granted and paid are not in it [S26], [S34]. Under the resolution of 26 August 1776 the states examined, granted and paid
@@ -728,6 +731,8 @@ recollection made decades later, following the caution from the available excerp
 dates and sequence with service records and the dates each supporting witness actually
 attests to [S66].
 
+For a soldier linked to the defense of Manhattan, record each engagement he names with the declaration date and page. The first page of the transcription of John Harris’s 14 September 1818 declaration names Harlem Heights and several later battles. Check the wording against the original image and leave his presence at Kip’s Bay open until evidence places him there. [S245]
+
 To trace a Revolutionary War battlefield death, check the M804 file of a relative who served
 with the soldier. Read the relative's service testimony, including any declaration filed with
 his widow's claim [S195], [S196]. Record the casualty's name, stated kinship, engagement and any
@@ -908,6 +913,12 @@ If a Continental soldier or officer is linked to a corps of invalids under the 2
 **Check:** An early rejection may be followed by further submissions or a later decision.
 Read the received sequence before describing the outcome; never turn missing pages into an inferred
 final disposition.
+
+## Trace a National Home admission
+
+If a Civil War veteran’s death record names a National Home for Disabled Volunteer Soldiers hospital, use the hospital name and locality to identify the branch. Check National Archives Record Group 15 for a branch *Historical Register* covering the relevant years. Leave admission unresolved if the register is unavailable. [S150 @2026-12-20]
+
+Compare the register entry’s military and domestic details with the veteran’s other records. If it matches, cite the branch and page, copy the Military History details and record any legible pension certificate number in General Remarks. Keep the Home admission number in its own field. If the certificate is mentioned without a readable number, record the reference and keep the veteran’s name and service details as pension search leads. Check admission, discharge and readmission dates before placing the veteran at the Home at death. Leave admission unresolved if the entry cannot be matched. [S150]
 
 ## 5. Read the claim against the act it was filed under
 

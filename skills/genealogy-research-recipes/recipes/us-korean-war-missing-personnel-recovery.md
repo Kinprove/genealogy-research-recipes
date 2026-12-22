@@ -36,6 +36,8 @@ When an accounting report describes commingled Korean War remains, preserve the 
 
 For a mitochondrial reference, trace both people to the same maternal line through mother-to-child links. A male relative at the end of the line can be a donor. For a Y-chromosome comparison, trace the candidate male and the service member through father-to-son links to their shared paternal line. Give the office the documented relationship path only under the contact checkpoint below. Use the office’s eligibility decision for the case [S1] [S2] [S7].
 
+Start tracing maternal collateral branches while a disinterment is pending. If the service member had no sisters or aunts, follow the maternal line farther back and trace other branches through mother-to-child links. Paulson describes a third cousin once removed as a possible maternal reference. Document the relationship path locally and leave eligibility to the service casualty office for the case. [S8]
+
 For an autosomal comparison, list close relatives and the documented relationships first. If a family member was previously declined, retain the earlier decision with its date and check eligibility through the service casualty office before excluding that relative. Estes reports that the office accepted a more distant relative in her case. Leave eligibility for each other candidate to the office [S1] [S2] [S7].
 
 ## Use the service casualty office and the approved kit
