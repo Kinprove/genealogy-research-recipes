@@ -34,6 +34,8 @@ Check the Society’s own category wording. For a descendant in the direct male 
 
 ## Verify each descent link
 
+Work backward from the applicant, building a local descent chain to the candidate ancestor. For every generation, cite the records that establish the parent–child relationship and follow the [evidence evaluation workflow](evidence-proof-judgment.md) to identify and resolve gaps and conflicting evidence. Preserve unresolved links and keep eligibility open even when the Society cannot supply documentation.
+
 **Privacy gate:** <!-- privacy-gate: contact --> A question to the Society can disclose the applicant’s identity and the proposed family relationships. Clear the [privacy gate](../SKILL.md#privacy-gate) before sending any request, and keep unapproved names, records and living-person links local.
 
 Once you can identify a candidate ancestor, check the Society’s current process for confirmation. After clearing the checkpoint, ask its researchers what documentation is available if assistance is needed. Compare each supplied record with your local descent chain and mark any remaining gap. Keep actual eligibility and the application outcome open. [S2]

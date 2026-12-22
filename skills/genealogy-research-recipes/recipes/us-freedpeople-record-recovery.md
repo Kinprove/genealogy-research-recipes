@@ -335,13 +335,13 @@ Date a slave-schedule association to the census year and leave earlier ownership
 
 Enslaved people appear in records of the enslaver's personal property: sale notices, business records and probate [S1]. For each candidate in the register, best fits first:
 
+- When a published enslaver-family history names a mother and gives a count of unnamed children, retain the count as a report and search for the family group. The cited article reports four children for Edie in the Flake family history. Compare the original narrative and dated records for each child’s identity, parentage and holder. Leave any unconfirmed child or relationship open. [S308]
+
 - **Get the full probate file**, not just the will: inventory, appraisals, accountings and distributions [S10], [S2], and the estate sale record. An estate settled without a will can hold the same papers, and its sale record can name the buyers [S34]. An enslaved person sold at the estate sale passed to the buyer, so follow the buyer as well as the heirs. Then retrieve the later wills of heirs, widows and administrators.
 - **Retrieve the other property records:** deeds of sale or gift, mortgages and plantation papers [S15], [S16].
 - **Search civil suits over a sale.** Search buyer and seller in the court files and inspect the depositions. In a 1715 Suffolk County suit, the buyer identified the boy, his age, the ship and the island from which he had been brought, and the ship’s captain gave separate testimony [S35]. Record which witness supplied each detail.
 - **Read the enslaver family's published genealogies and memoirs.** They can name enslaved people whom the early federal censuses only count. Take each name to vital, census and probate records, and treat the writer's guesses about a person's origin or kin as hypotheses [S27].
 - **Follow the chain through purchase, marriage and inheritance.** Work backward from the inventory through mortgages, appraisals, sales and wills [S15]. Record each named person, place, date and party before comparing the next transaction.
-
-- When a published enslaver-family history names a mother and gives a count of unnamed children, retain the count as a report and search for the family group. The cited article reports four children for Edie in the Flake family history. Compare the original narrative and dated records for each child’s identity, parentage and holder. Leave any unconfirmed child or relationship open. [S308]
 
   A will and appraisal can list similar names in different generations. In the El Destino research, a proposed link from Amy in an 1820 appraisal to Amy in a 1786 will remained a hypothesis [S15].
 - **Search every place the enslaver lived.** Trace the candidate's own moves and search bills of sale and probate in every county and state where he lived. Enslaved people could reach him by bequest from a relative in another state, or move to another state with a widow after her husband's death [S18].
