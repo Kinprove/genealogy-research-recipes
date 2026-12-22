@@ -11,7 +11,16 @@
 - **S9:** Library of Congress, American Folklife Center, [Aaron Ziegelman Foundation collection, AFC 2003/002](https://hdl.loc.gov/loc.afc/eadafc.af014007), finding aid. Scope and Content Note and Arrangement read 2026-12-19. The description names the 1997 manuscript, original and copied photographs, and Series 3 (Photographic prints). The container list was unavailable in this check. Individual images and duplication permissions remain unverified.
 - **S10:** Committee for the Memorial Book, [Krzepice booklet, committee letter, pp. 3–5](https://www.czestochowajews.org/wp-content/uploads/Krzepice-1963-Booklet-Committee-Letter-pp-3-5.pdf#page=1), published online by the World Society of Częstochowa Jews. English translation of booklet pp. 3–5 read 2026-12-19. The committee’s circular dates to Nisan 5723 and identifies its audience and requested materials. Publication of the proposed volume remains unverified.
 
+- **S11:** [cja.huji.ac.il — browser.php](https://cja.huji.ac.il/browser.php?id=52806&mode=set). Retrieved 2026-12-22 UTC. Center for Jewish Art object 52806, History/Provenance, Lital Spivak 2024. The Krzepice organization’s 1963 appeal did not result in a memorial book according to the catalogue.
+
+- **S12:** [Center for Jewish History — Contact Us](https://www.cjh.org/about/contact-us). Retrieved 2026-12-22 UTC. Research Inquiries listing, official site
+
+- **S13:** [Get the Most Out of Your Reference Email](https://libguides.cjh.org/CJHArchivalResearch/reference). Retrieved 2026-12-22 UTC. CJH Guide, General Tips, specific topics and questions for reference team
+
 ## Credits
 
 - Kinprove procedural text — FSL-1.1-MIT (kinprove-original)
 - Community and independent sources cited above — Paraphrased with attribution (adapted)
+- cja.huji.ac.il — browser.php (S11) — Source material paraphrased with attribution (adapted)
+- Center for Jewish History — Contact Us (S12) — Source material paraphrased with attribution (adapted)
+- Get the Most Out of Your Reference Email (S13) — Source material paraphrased with attribution (adapted)

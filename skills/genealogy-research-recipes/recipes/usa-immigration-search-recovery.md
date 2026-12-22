@@ -527,6 +527,8 @@ post-arrival surname adoption open. Use dated U.S. records linked to the
 same immigrant to establish when the later surname was already in use.
 Leave the adoption date open unless a record establishes it. [N292] [N296]
 
+If a child’s historical birth entry already in hand names the immigrant as a parent, copy the parent’s surname as written. Seattle’s 1890–1891 register entries include both parents’ names. Check the form for the child’s jurisdiction and year. Compare the surname with the embarkation entry and any dated naturalization papers for the same person. If registration was delayed, use the date the surname was recorded to test how early the document attests to that spelling. Leave the time and place of adoption open. [S1]
+
 If the manifest and later U.S. records give different surnames, check dated
 U.S. records from the first five years after arrival for the later form.
 Widen the search beyond that window if it yields no dated match. [N301] [N302]
@@ -1191,6 +1193,8 @@ naturalization database has no result.
    proceedings unresolved. The [final-order example](https://familylocket.com/back-to-the-basics-with-naturalization-records-part-3/)
    motivates this check without adopting its inconsistent dates or ultimate status narrative.
 
+Based on the available excerpt, when a declaration of intention and a naturalization entry give few identifying details, test whether the two filings concern the same person and whether either filing identifies the person you seek. Keep each link tentative until its own evidence supports it. This guidance is based on the available excerpt. [S2]
+
 Fill gaps between census years in the court table with dated residences from
 city directories and newspaper notices. Match each address to the courts that
 served it in the filing period. For an early- or mid-twentieth-century filing
@@ -1631,11 +1635,15 @@ A-number with the card if available. Preserve the literal numbers and account
 for leading zeros on the application before flagging a mismatch.
 [N209] [N213] [N214]
 
+Use the completed N-400’s own question labels to find any answers about participation in a military or police unit and about crimes or offenses. Attribute each answer to the applicant. Use separate records to establish service or a court disposition. [N209]
+
 For an N-400 filed on the basis of marriage to a U.S. citizen, check the
 attachments for the marriage certificate, its certified English translation
 where applicable, and records ending any prior marriages of either spouse.
 Check this packet even if the couple supplied the papers at the permanent
 residence stage. [N209] [N213] [N214]
+
+With both filed exhibit sets in hand, compare the marriage certificate translation and any divorce papers document by document. Record each confirmed match with a locator in each packet. Leave a match open if either copy is unavailable. [N209]
 
 Use the N-400 employment, school and travel tables to extend the residence
 and journey timelines. For the 20 January 2025 edition, check the filing

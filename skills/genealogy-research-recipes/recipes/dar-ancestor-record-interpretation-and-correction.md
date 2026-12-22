@@ -121,6 +121,8 @@ Do not look up or contact living members admitted on a flagged paper. The questi
 
 If a relative's verified DAR application covers part of the same line, identify the most recent shared ancestor on that paper. Document the new applicant's descent to that person generation by generation. Cite the verified paper for the shared segment back to the patriot once the notice check and the paper support its use (§§2–3). Find evidence for any gaps or corrections the shared paper leaves open. [S20 @2026-11-20], [S10 @2026-11-20]
 
+Use DAR’s membership guidance to review the proposed line of descent to the patriot: an application needs proof documentation [S12], and a red notice that explicitly requires new evidence states what a later applicant on that patriot must prove [S2]. Based on the available excerpt, list each generational link that still needs evidence [S37].
+
 DAR requires its own application with supporting documentation and excludes applications from other hereditary societies [S12 @2026-11-18]. For a line accepted by the Sons of the American Revolution (SAR), follow the livestream advice reported in the excerpts and check each relationship against DAR's proof requirements using the underlying evidence [S7† @2026-11-18].
 
 DAR reviews new information about established patriots and prefers to make changes within a newly submitted application or supplemental [S2 @2026-11-16]. When the user has found service that the record lacks, or proof that answers a red notice, plan for it to reach the record on the next application or supplemental on this patriot that cites it.
