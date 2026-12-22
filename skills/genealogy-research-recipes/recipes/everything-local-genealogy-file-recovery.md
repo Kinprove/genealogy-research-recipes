@@ -50,7 +50,7 @@ With ordinary substring matching, try the remembered surname and given name join
 
 A plain `jpg` query can match folder names and filenames with other extensions, and can miss `.jpeg` files. Check which hits are files and inspect their extensions. Use `ext:jpg` to require the whole `.jpg` extension or `ext:jpg;jpeg` to include both extensions. To require both an extension match and a filename fragment, add the fragment after an unquoted space. [S2 @2026-12-20] [S4 @2026-12-20]
 
-Before opening any candidate, verify its full path is inside the approved local-only folder and that the file is stored locally. Skip shortcuts, symbolic links and other entries that could redirect to an unverified target. If the location or storage status is uncertain, keep it unopened. Double-click a verified local document in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
+Before opening any candidate, verify its full path is inside the approved local-only folder and that the file is stored locally. Skip shortcuts, symbolic links and other entries that could redirect to an unverified target. If the location or storage status is uncertain, keep it unopened. Also check the program that opens this file type. It must not load external content or sync the document, since an HTML report can request a remote image. If you cannot confirm that, keep it unopened. Double-click a verified local document in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
 
 ## Search inside files
 
@@ -58,7 +58,7 @@ Before any `content:` query, verify that the entire candidate scope, including e
 
 After that check, use `content:` to look for text inside files. For example, `"C:\LocalArchive\Downloads\" ext:pdf content:invoice` looks for invoice inside PDFs in that exact verified folder and its subfolders. Everything searches standard text files directly. For formats such as Word and PDF, it uses an installed IFilter to extract searchable text and falls back to reading the file as text if the filter is unavailable. [S2 @2026-12-20]
 
-Before relying on a miss, locate a representative file of the same type by filename or folder to confirm it is in scope. Search for a word you can see in that file. If you cannot retrieve visible text from a representative scan, keep the plausible scans and inspect their pages locally.
+Before relying on a miss, locate a representative file of the same type by filename or folder to confirm it is in scope. Open it only under the same file and program checks, and search for a word you can see in it. If you cannot retrieve visible text from a representative scan, keep the plausible scans and inspect their pages locally under the same checks.
 
 ## Sources
 

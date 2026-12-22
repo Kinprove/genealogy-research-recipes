@@ -20346,13 +20346,13 @@
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  },
  {
-  "action": "Search the confirmed MyHeritage directory by the deceased person’s name.",
+  "action": "search the confirmed MyHeritage directory by the deceased person’s name.",
   "checkpoint": "Verify the selected MyHeritage country directory, edition, return scope and account access. Clear the exact deceased subject’s search terms and destination before entry through the [privacy gate](../SKILL.md#privacy-gate). Keep unapproved details local and use this route only for historical residence.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search the burial index by the deceased person’s name.",
+  "action": "search the burial index by the deceased person’s name.",
   "checkpoint": "Verify the Cheshire burial index’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
@@ -20364,7 +20364,7 @@
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search the index by the spouses’ names.",
+  "action": "search the index by the spouses’ names.",
   "checkpoint": "Verify the French Protestant marriage index’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
@@ -20382,31 +20382,31 @@
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search the collection’s OCR by the person’s name for news reports, vital notices or obituaries.",
+  "action": "search the collection’s OCR by the person’s name for news reports, vital notices or obituaries.",
   "checkpoint": "Verify the Spanish newspaper collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search the collection by name.",
+  "action": "search the collection by name.",
   "checkpoint": "Verify the Swedish census collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search **Australia, Names & Stories in Newspapers from OldNews.com** by the person’s name for family mentions.",
+  "action": "search **Australia, Names & Stories in Newspapers from OldNews.com** by the person’s name for family mentions.",
   "checkpoint": "Verify the Australian Names & Stories collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Run a separate name search in **Australia Gazettes from OldNews.com** for gazette notices.",
+  "action": "run a separate name search in **Australia Gazettes from OldNews.com** for gazette notices.",
   "checkpoint": "Verify the Australian gazette collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search MyHeritage’s **Spain, Names & Stories in Newspapers** by name.",
+  "action": "search MyHeritage’s **Spain, Names & Stories in Newspapers** by name.",
   "checkpoint": "Verify this structured Spanish newspaper collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"

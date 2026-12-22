@@ -85,7 +85,7 @@ For Jewish research, try Jewish-related descriptions alongside the relevant town
 religious or national record groups. A neutral collection title may contain relevant material.
 Neither a keyword match nor its absence establishes complete coverage of a community. [S4]
 
-Use MyHeritage’s February 2022 list of 28 Jewish historical record collections to identify datasets in the first JewishGen release. Check the exact dataset, locality and years in both the MyHeritage and JewishGen catalogues before interpreting a name-search miss. Leave coverage unresolved wherever you cannot confirm the match. [S29]
+Use MyHeritage’s February 2022 list of 28 Jewish historical record collections to identify datasets in the first JewishGen release. Have the researcher manually check the exact dataset, locality and years in the MyHeritage catalogue. Check the JewishGen catalogue too before interpreting a name-search miss. Leave coverage unresolved wherever you cannot confirm the match. [S29]
 
 Run separate Collection Catalog keyword searches for `Jew`, `Israel` and `Holocaust`
 [S262 @2026-12-12] [S55 @2026-12-12]. Then clear the keyword and search by locality and record
@@ -171,7 +171,7 @@ locate that edition. Check the edition for the target locality before interpreti
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the selected MyHeritage country directory, edition, return scope and account access. Clear the exact deceased subject’s search terms and destination before entry through the [privacy gate](../SKILL.md#privacy-gate). Keep unapproved details local and use this route only for historical residence.
 
-For historical residence of a confirmed deceased person, MyHeritage’s 2024 releases listed telephone directory editions for Italy (2001, 2003, 2005, 2008, 2010 and 2011), Luxembourg (1997 and 2001–2003), the Netherlands (1997, 2001–2003, 2005 and 2011) and Spain (1999 and 2001–2015). Confirm the target locality in the relevant edition and check access. Search the confirmed MyHeritage directory by the deceased person’s name. Record each listed place with its edition year. For a gap such as Italy in 2002, Luxembourg or Spain in 2000, or the Netherlands in 2004, look for an edition in another holding and leave residence in the gap year open. Verify any suggested historical relatives in the Dutch index against independent evidence. Keep incidental living-person information local. [S330] [S177]
+For historical residence of a confirmed deceased person, MyHeritage’s 2024 releases listed telephone directory editions for Italy (2001, 2003, 2005, 2008, 2010 and 2011), Luxembourg (1997 and 2001–2003), the Netherlands (1997, 2001–2003, 2005 and 2011) and Spain (1999 and 2001–2015). Confirm the target locality in the relevant edition and check access. Have the researcher manually search the confirmed MyHeritage directory by the deceased person’s name. Record each listed place with its edition year. For a gap such as Italy in 2002, Luxembourg or Spain in 2000, or the Netherlands in 2004, look for an edition in another holding and leave residence in the gap year open. Verify any suggested historical relatives in the Dutch index against independent evidence. Keep incidental living-person information local. [S330] [S177]
 
 For a Jewish birth, marriage or death on Corfu, search **Greece, Corfu Vital Records,
 1841–1932** and open the certificate image when available. The island’s civil collection
@@ -306,7 +306,7 @@ you examined and check the parish holdings through Cheshire Archives [S106 @2026
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Cheshire burial index’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-For a Cheshire burial, MyHeritage’s 2024 release listed **England, Cheshire Bishop’s Transcripts Burials, 1569–1933**. Confirm the parish, year and access. Search the burial index by the deceased person’s name. If the parish register is missing or illegible, use the hit to locate the transcript for that parish and year. Check the residence, age at death, burial date and place, and any named parents or spouse against the entry. Record which copy you examined. [S331]
+For a Cheshire burial, MyHeritage’s 2024 release listed **England, Cheshire Bishop’s Transcripts Burials, 1569–1933**. Confirm the parish, year and access. Have the researcher manually search the burial index by the deceased person’s name. If the parish register is missing or illegible, use the hit to locate the transcript for that parish and year. Check the residence, age at death, burial date and place, and any named parents or spouse against the entry. Record which copy you examined. [S331]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Rochester baptism collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
@@ -318,7 +318,7 @@ the marriage act. Check departmental coverage and turn to the local registers af
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the French Protestant marriage index’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-MyHeritage’s 2022 release described **France, Protestant Church Marriages** as an index with images from selected parishes spanning 1561–1894. Confirm the parish, year and access. Search the index by the spouses’ names. Verify the spouses, marriage date and place, and any named parents on the image. Keep the index hit provisional if the image is inaccessible, and leave coverage unresolved after a miss if the parish or year was unconfirmed. [S185]
+MyHeritage’s 2022 release described **France, Protestant Church Marriages** as an index with images from selected parishes spanning 1561–1894. Confirm the parish, year and access. Have the researcher manually search the index by the spouses’ names. Verify the spouses, marriage date and place, and any named parents on the image. Keep the index hit provisional if the image is inaccessible, and leave coverage unresolved after a miss if the parish or year was unconfirmed. [S185]
 
 For a French vital-record search, choose **France, Church Baptisms and Civil Births**,
 **France, Church Marriages and Civil Marriages**, or **France, Church Burials and Civil Deaths**
@@ -913,11 +913,11 @@ and years before treating a search in the group as coverage of that title [S86 @
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify this structured Spanish newspaper collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-Search MyHeritage’s **Spain, Names & Stories in Newspapers** by name. Compare extracted relationships, places, occupations and institutions to distinguish candidates. Use the snippet, AI summary and article OCR to locate the passage. All three come from the same article. Keep the newspaper title, publication place and issue date together, with the event date recorded separately. [S334 @2026-12-20]
+Have the researcher manually search MyHeritage’s **Spain, Names & Stories in Newspapers** by name. Compare extracted relationships, places, occupations and institutions to distinguish candidates. Use the snippet, AI summary and article OCR to locate the passage. All three come from the same article. Keep the newspaper title, publication place and issue date together, with the event date recorded separately. [S334 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: link --> Verify the OldNews page and authorized account, the exact record or person identifiers and other values sent by the link or any redirect, and every returned field or image. Clear all identifying details for each destination and obtain any required permission from living people. Keep the link unopened if the destination, exact return scope, access or permissions remain unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before opening.
 
-Check access to the OldNews scan separately from access to the MyHeritage record. After clearing this separate link checkpoint, open the verified OldNews link from the record when it points to the matching page and the account can open it. Verify the wording on the scan before quoting it. If access is blocked, use the visible issue details to look for the page elsewhere and keep the extract provisional. [S334 @2026-12-20]
+Check access to the OldNews scan separately from access to the MyHeritage record. After clearing this separate link checkpoint, have the researcher manually open the verified OldNews link from the record when it points to the matching page and the account can open it. Verify the wording on the scan before quoting it. If access is blocked, use the visible issue details to look for the page elsewhere and keep the extract provisional. [S334 @2026-12-20]
 
 After a **Names & Stories** miss in the event’s state, repeat the name search in other
 publication groups, including distant states. Choose the group by the paper’s publication locality.
@@ -982,7 +982,7 @@ attendant as a separate text or **Keywords** query where available [S93 @2026-11
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Australian gazette collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-For an Australian event missing from the civil records you checked, verify title and date coverage and access for the two MyHeritage collections. Search **Australia, Names & Stories in Newspapers from OldNews.com** by the person’s name for family mentions. Run a separate name search in **Australia Gazettes from OldNews.com** for gazette notices. Read the published item on a hit. For a known issue that is unavailable, use its title and date to look for it in another holding. [S333]
+For an Australian event missing from the civil records you checked, verify title and date coverage and access for the two MyHeritage collections. Have the researcher manually search **Australia, Names & Stories in Newspapers from OldNews.com** by the person’s name for family mentions. Have them run a separate name search in **Australia Gazettes from OldNews.com** for gazette notices. Read the published item on a hit. For a known issue that is unavailable, use its title and date to look for it in another holding. [S333]
 
 For a known Australian title, check **Australia Newspapers** alongside the OldNews indexes.
 The scans for that OCR collection come from the National Library of Australia’s Trove. Use the
@@ -995,7 +995,7 @@ look for the paper under the country that now contains the town or in another ho
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Spanish newspaper collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-MyHeritage’s 2025 release described **Spain Newspapers from OldNews.com** as OCR of Spanish newspapers and gazettes, focused mainly on the late 1600s to the early 2000s. Check the exact title and issue coverage and confirm access. Search the collection’s OCR by the person’s name for news reports, vital notices or obituaries. Read the printed page for what it says about the event. After an OCR miss, browse the likely issue if it is available. [S174]
+MyHeritage’s 2025 release described **Spain Newspapers from OldNews.com** as OCR of Spanish newspapers and gazettes, focused mainly on the late 1600s to the early 2000s. Check the exact title and issue coverage and confirm access. Have the researcher manually search the collection’s OCR by the person’s name for news reports, vital notices or obituaries. Read the printed page for what it says about the event. After an OCR miss, browse the likely issue if it is available. [S174]
 
 For a **Names & Stories** wedding search, try the documented marriage date in the event field.
 The index can resolve relative wording using the issue date. For a wife named by given name only,
@@ -1100,7 +1100,7 @@ Copy a father’s initial as written and leave his full name open [S320 @2026-12
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Swedish census collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-For a Swedish household in 1940, confirm the search fields and access for MyHeritage’s **1940 Sweden Census**. Search the collection by name. Compare the indexed birth date, birthplace, residence and any household relatives, keeping competing hits open when those details fail to distinguish them. Read the associated image if accessible, compare it with the index and record any additional legible details with the image reference. If the image is blocked or unreadable, keep the index entry provisional. [S174]
+For a Swedish household in 1940, confirm the search fields and access for MyHeritage’s **1940 Sweden Census**. Have the researcher manually search the collection by name. Compare the indexed birth date, birthplace, residence and any household relatives, keeping competing hits open when those details fail to distinguish them. Read the associated image if accessible, compare it with the index and record any additional legible details with the image reference. If the image is blocked or unreadable, keep the index entry provisional. [S174]
 
 Use **United States Consolidated Federal Censuses, 1790–1950** to find candidate appearances
 across census years. An entry can represent one census or several [S114 @2026-11-22] [S115 @2026-11-22]. Open **See
