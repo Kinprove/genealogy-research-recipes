@@ -54,7 +54,7 @@ Open More details on the card and follow the pending or confirmed match count to
 
 Filter to the target family branch and read each card’s shared ancestors and both relationships. Include spouses of cousins when weighing relatives by marriage as possible leads. Clear Show members of your site when the worklist should exclude people already on it. [S1 @2026-11-22], [S2 @2026-11-22]
 
-If a Cousin Finder lead’s audited descent makes a DNA comparison relevant to an unresolved link, list the person locally as a prospective tester and note which link the comparison could help evaluate. Leave participation and results open. Apply the existing contact gate and staged outreach before any invitation. The source description is based on the available excerpt. [S14] [S15]
+If a Cousin Finder lead’s audited descent makes a DNA comparison relevant to an unresolved link, use only the person and relationship information already held in authorized local notes to list the person as a prospective tester and record which link the comparison could help evaluate. Leave the local list unchanged if the information is available only in Cousin Finder. Leave participation and results open. Apply the existing contact gate and staged outreach before any invitation. The source description is based on the available excerpt. [S14] [S15]
 
 On the filtered Cousin Finder page, use the browser’s Find command to look for the ancestral surname and the surnames of the ancestor’s daughters’ spouses. Check which common ancestor each matching card names before assigning a surname hit to the target branch. [S2 @2026-12-11], [S6 @2026-12-11], [S7 @2026-12-11]
 
