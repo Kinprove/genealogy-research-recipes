@@ -20346,6 +20346,108 @@
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  },
  {
+  "action": "Have the researcher manually search the MyHeritage collection with the spouses’ historical names.",
+  "checkpoint": "Before submitting the spouses’ given names and surnames to MyHeritage’s Coutances and Avranches Catholic parish marriage collection, verify the destination, access and exact return scope, including any linked images and relatives’ details. Clear all identifying data for this submission and also obtain any required permission from living people. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
+  "kind": "third-party-tool",
+  "recipe": "catholic-parish-diocesan-record-recovery.md"
+ },
+ {
+  "action": "ask the Archdiocese of Denver Archives which St. Leo’s confirmation volumes cover the target year, giving only the parish, city, sacrament and year.",
+  "checkpoint": "Verify the Archdiocese of Denver Archives’ official enquiry destination and access rules before sending St. Leo’s parish name, Denver, the sacrament of confirmation and the target year. Verify that the reply can be limited to volume survival and dates. Clear any identifying data before submission and also obtain any required living-person permission. Keep the enquiry local if any condition remains unverified.",
+  "kind": "request",
+  "recipe": "catholic-parish-diocesan-record-recovery.md"
+ },
+ {
+  "action": "Look up the building in the Church Heritage Record using the public church name and locality.",
+  "checkpoint": "Before submitting the public church name and locality to the Church of England’s Church Heritage Record, verify the destination, access and exact return scope. Clear all identifying data for the submission and also obtain any required living-person permission. Keep the lookup local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "church-memorial-dedication-recovery.md"
+ },
+ {
+  "action": "Submit the historical first name, surname or both with the selected town setting and role for each pass.",
+  "checkpoint": "For each pass, verify the eGGSA Baptism Registers search destination and access. Check exactly which registers, result rows and identifying fields the selected town or All setting and the selected role can return, including details of associated people. Before submitting the first name, surname, town setting and role, clear every identifying value and the resulting disclosure, and also obtain any required living-person permission. Repeat this check for each changed name, town setting or role. Keep the work local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "eggsa-baptism-register-recovery.md"
+ },
+ {
+  "action": "Have the researcher manually search the MyHeritage collection using the spouses’ documented name variants.",
+  "checkpoint": "Before each search, verify the MyHeritage Québec Catholic parish marriage collection as the destination and check access and the exact return scope, including any related people or images. Clear every identifying given name, surname and variant for the submission, and also obtain any required living-person permission. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "have the subscriber enter their own card number and PIN in the verified sign-in form.",
+  "checkpoint": "Verify the authentication destination reached from Réseau BIBLIO CQLM’s official Généalogie Québec listing, including any proxy, and confirm the required fields, account access and response scope. Clear the subscriber card number, PIN and all identifying data for that destination before submission. The living subscriber must give permission by entering their own credentials. Keep the work local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "accept it themselves after clearing that separate checkpoint.",
+  "checkpoint": "Verify the recipient of the acceptance on the licence screen for Réseau BIBLIO CQLM’s Généalogie Québec service, along with access and the response scope. Clear the acceptance and any associated subscriber or session identifiers before submitting, and also obtain any required living-person permission. Keep the work local if any condition remains unverified. The account holder makes the licence acceptance decision.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "Search LAFRANCE by individual, couple or place.",
+  "checkpoint": "Before each query, verify the Généalogie Québec LAFRANCE destination and any library proxy, access, the exact input fields and the expected return scope, including any related people or images. Clear all identifying data for that submission, including the individual’s given name and surname, both partners’ names, or the locality if it identifies a person. Also obtain any required living-person permission. Keep the search local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "send the inquiry to the verified Research Inquiries address.",
+  "checkpoint": "Confirm the Center for Jewish History Research Inquiries recipient and access, and limit the reply scope to collection or folder guidance. Clear the exact society name, book title, edition, page, sender’s name and reply address for that recipient before sending. Keep all private family information and photographs local and obtain any required living-person permission. Keep the draft local if any condition remains unverified.",
+  "kind": "contact",
+  "recipe": "jewish-landsmanshaft-record-recovery.md"
+ },
+ {
+  "action": "use **Ask Us** to request a lookup in the 1990–2008 index or a specific dated entry from those years.",
+  "checkpoint": "Identify what the request will send through Ask Us to the Church History Library: your name and reply address if required, the deceased person’s name or historical subject, and the entry date and page if known. Verify the destination, access terms, request permissions, and full possible response scope. Before sending, clear all identifying data for that destination and obtain any living person’s permission in addition. Keep the request in your local notes if any check is unresolved.",
+  "kind": "request",
+  "recipe": "latter-day-saint-journal-history-recovery.md"
+ },
+ {
+  "action": "Search BYU’s *Mormon Missionary Collections* by mission name, mission date, or the name of a known deceased missionary.",
+  "checkpoint": "Before entering a mission name, mission date, or the exact name of a deceased missionary in BYU’s Mormon Missionary Collections search, verify the destination, access, permissions, and full possible return scope. Clear all identifying data for this destination and obtain any living person’s permission in addition before submitting. Keep the lookup local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "latter-day-saint-pioneer-journey-recovery.md"
+ },
+ {
+  "action": "select the verified **Activate Ancestor View** control.",
+  "checkpoint": "Verify the official Church History Biographical Database app, FamilySearch connection, authentication destination, consent and all granted operations. Clear the exact account identifiers, tree/profile data, names and relationships that may be exchanged and every possible returned field before activation. Limit research results and transferred family data to approved public profiles of deceased people, exclude living-person details, and obtain any required permission for separately identifying account data. Require the user’s specific approval of the connection and leave it off if any condition is unresolved.",
+  "kind": "link",
+  "recipe": "latter-day-saint-pioneer-journey-recovery.md"
+ },
+ {
+  "action": "search Google for the town name and *Heimatmuseum*",
+  "checkpoint": "Clear all identifying data before submitting the public town name and the word *Heimatmuseum* to Google Search for public museum listings. Obtain permission from any living person whose identifying data would be sent as an additional condition. Keep personal names and private research details local.",
+  "kind": "third-party-tool",
+  "recipe": "local-repository-uncatalogued-holdings.md"
+ },
+ {
+  "action": "ask its staff which materials cover the town and period or which repository to check next",
+  "checkpoint": "Before contacting the museum, clear all identifying data in the inquiry. Send only the sender’s authorised name and reply address, the historical town and the period to the museum’s staff through its verified public research inquiry channel. Limit the reply sought to collection descriptions or repository referrals. Obtain permission from every living person identified in the inquiry as an additional condition and apply the record-request rules if the inquiry concerns anyone who may be living. Keep the inquiry local if the destination, reply scope, access or permissions remain unclear.",
+  "kind": "contact",
+  "recipe": "local-repository-uncatalogued-holdings.md"
+ },
+ {
+  "action": "ask the local historical society for a referral to a custodian who may hold it",
+  "checkpoint": "Clear all identifying data before sending the sender’s authorised name and reply address, the funeral home’s name if known, the locality, the target month and year, and the public sources checked to the local historical society’s staff through its verified inquiry channel. Ask only for a referral and keep family details local. Obtain permission from every living person identified in the inquiry as an additional condition. Keep the inquiry local if the destination, reply scope, access or permissions remain unclear.",
+  "kind": "contact",
+  "recipe": "local-repository-uncatalogued-holdings.md"
+ },
+ {
+  "action": "search the Church History Catalog for alternate spellings of the writer’s name, then run separate searches for the historical locality and mission, such as *Tooele* and *Australian Mission*",
+  "checkpoint": "Before submitting, clear all identifying data in the writer’s name and spelling variants and in the historical locality or mission names sent to the Church History Catalog. Obtain permission from every living person whose identifying details would be sent as an additional condition. Keep the queries local if the destination, result scope, access or permissions remain unclear.",
+  "kind": "third-party-tool",
+  "recipe": "manuscript-collection-recovery.md"
+ },
+ {
+  "recipe": "latter-day-saint-pioneer-journey-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Have the account holder complete the cleared FamilySearch sign-in themselves.",
+  "checkpoint": "Before sign-in, verify the official FamilySearch authentication destination from the approved app, the exact account identifiers, credentials or one-time confirmation the account holder must supply, consent scope and authenticated return. Have the account holder enter their own authentication details directly in the verified destination. Clear that exact transfer and do not proceed if destination, consent, returned data or permissions are unresolved."
+ },
+ {
   "action": "rerun the search using only the surname.",
   "checkpoint": "The query sends the subject’s surname to FamilySearch’s California State Census, 1852 collection search. Verify access and that the form returns results from that collection. Before submitting, clear all identifying data and obtain permission from any living person whose information would be sent. Keep the lookup local if any condition remains unresolved. Verify the broader surname-only return scope and the exact fields returned before submitting.",
   "kind": "third-party-tool",

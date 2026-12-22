@@ -30,4 +30,6 @@ From the available excerpt, use the family blessing route in the Church account 
 
 From the available excerpt, extract the birth date and named parents when the historical copy supplies them [S1†]. Transcribe the names in the identifying heading and record who supplied them when the copy says. Use a named father to plan a search for independent parentage evidence. Keep a declared religious lineage out of the pedigree. Keep the copy private and follow the library’s restrictions on electronic sharing [S2] [S3].
 
+Record the stated birth date and birthplace separately from the blessing’s date, place, and officiant. Based on the available excerpt, the reproduced heading for James Madison Flake gives his birth as 22 June 1815 in Anson County, North Carolina, and records that Hyrum Smith gave the blessing on 12 June 1844 in the City of Joseph. If a field is missing, compare another copy or transcription of the same blessing and cite the version that supplies each detail. This guidance is based on the available excerpt. [S5]
+
 [Source bibliography and credits](../sources/latter-day-saint-patriarchal-blessing-recovery.md).

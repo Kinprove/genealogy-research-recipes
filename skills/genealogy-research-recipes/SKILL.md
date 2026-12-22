@@ -1199,6 +1199,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/japanese-diaspora-newspaper-and-community-records.md` — Follow leads through newspaper issues, volunteer profiles and museum collections.
 - `recipes/malaysian-name-and-title-reading.md` — Preserve the recorded name order and verify which elements identify a parent, surname or given name.
 - `recipes/taiwan-colonial-name-change-recovery.md` — Read a family name-change announcement and determine which household transcript you can obtain.
+- `recipes/eggsa-baptism-register-recovery.md` — Check register coverage, search the eGGSA baptism transcripts by town and role, and follow a candidate transcription to the underlying register.
 
 ## Recipes: Records by type
 
@@ -1213,6 +1214,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/lakonia-village-church-book-recovery.md` — Search indexed Lakonia village church entries and check the event type and village coverage before drawing conclusions from a miss.
 - `recipes/latter-day-saint-patriarchal-blessing-recovery.md` — Use the Church History Library’s family blessing process and distinguish a blessing’s historical identifiers from its religious lineage and counsel.
 - `recipes/amish-settlement-and-district-records.md` — Distinguish a settlement from its districts, and use dated directories and settlement correspondence to corroborate a historical household.
+- `recipes/latter-day-saint-journal-history-recovery.md` — Use the index to find a filing date, check access to the dated entry, and identify the source behind it.
+- `recipes/latter-day-saint-missionary-service-recovery.md` — Trace a deceased missionary’s service through profile citations, setting-apart registers, and mission-call correspondence.
 
 ### Deaths, burials and memorials
 
@@ -1222,6 +1225,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/memorial-card-and-coffin-plate-evidence.md` — Read a memorial, mourning or funeral card or a coffin plate from a family collection as evidence of a death and route its leads to the death's records.
 - `recipes/cemetery-monument-symbol-evidence.md` — Use a historical gravestone’s carving, emblem and form to guide a search for age, membership, occupation or the date of the monument.
 - `recipes/vienna-death-inspection-record-recovery.md` — Find a historical Vienna death in municipal lists or indexes and follow it to the original inspection record.
+- `recipes/church-memorial-dedication-recovery.md` — Use church histories, newspapers and archive finding aids to trace a memorial’s gift, dedication, installation and later whereabouts.
+- `recipes/funeral-guest-register-evidence.md` — Read sign-ins and tribute credits in context, and assess what a missing name can establish.
 
 ### Land, tax, probate and directories
 

@@ -126,6 +126,8 @@ routes; neither a later surname nor a foster placement establishes their occurre
 - **S110:** Manuel Abranches de Soveral, [Ferreira Pinto Brandão, de Paços de Ferreira, Cête e Mouriz](https://www.soveral.info/mas/FerreiraPintoBrandao.pdf#page=12). Read 2026-12-19, p. 12, quotation from the 13 January 1597 Sobretâmega marriage of Jerónimo Rangel and Maria Teixeira. The quotation qualifies the father’s name and shows a blank for the mother’s name, followed by her description as unmarried. The original marriage book and folio remain to be identified and checked.
 - **S111:** Cristián Cofré, [Los Porras](https://www.cristiancofre.cl/post/los-porras). Read 2026-12-19, section III, Juan Fernández de Porras, entries 1 and 2, Juan and Pedro de Porras. Their descriptions expressly qualify the absence of descent. The source points to the study by Juan Guillermo Muñoz and María Inés Abarzúa. Follow that study’s citations to the original records before assessing the asserted absence or linking any additional child.
 
+- **S112:** [bibliotecadigital.udea.edu.co — content](https://bibliotecadigital.udea.edu.co/server/api/core/bitstreams/18ad1209-963f-41dd-85ca-164be4e8c4b5/content#page=29). Retrieved 2026-12-20 UTC. Amelia Sánchez Durango, Las mujeres, p. 28 n. 40 for the Aguirre guardianship and paternity claim, and p. 29 n. 41 for the Jaramillo will transcription.
+
 ## Credits
 
 - MyHeritage Education, The Definitive Guide to Adoptee Genealogical Research, 2026-07-07, cited as S19 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -168,3 +170,4 @@ routes; neither a later surname nor a foster placement establishes their occurre
 - Kirstin Nørgaard-Pedersen, Niels Sørensen, Manuel Abranches de Soveral and Cristián Cofré (S105–S106, S108–S111) — Published historical extracts and compilations paraphrased or translated with attribution. Rights remain with their holders (adapted)
 - Manuel Abranches de Soveral (S110) — Brief quotation from the published Sobretâmega marriage extract. Rights remain with their holders (quoted)
 - Cristián Cofré (S111) — Two brief quotations from the compiled filiation. Rights remain with their holders (quoted)
+- bibliotecadigital.udea.edu.co — content (S112) — Source material paraphrased with attribution (adapted)
