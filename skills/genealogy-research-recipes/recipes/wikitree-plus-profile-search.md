@@ -44,11 +44,11 @@ Record the Connect-a-Thon tally separately from any count of profiles that joine
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The prepared link sends WikiTree+ the public challenge cohort token and missing-parent filter. Keep names and profile identifiers for people in the case out of the query.
 
-According to the kick-off presenter, the prepared no-parents query gives participants a starting point [S10† @2026-12-12]. If the active challenge’s free-space page offers the query under **Resources**, open the prepared challenge query once the checkpoint is clear. Keep the challenge’s profile list and `noparents` together to limit the worklist to profiles in that cohort with neither parent linked in the index [S9 @2026-12-12]. Choose a deceased candidate for parentage research and confirm the missing links on the live profile.
+According to the kick-off presenter, the prepared no-parents query gives participants a starting point [S10† @2026-12-12]. If the active challenge’s free-space page offers the query under **Resources**, open the prepared challenge query once the checkpoint is clear. Keep the challenge’s profile list and `noparents` together to limit the worklist to profiles in that cohort with neither parent linked in the index [S9 @2026-12-12].
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The search sends the exact prepared query to WikiTree+. Verify access, all query terms and the exact return scope before running it. Every possible returned profile must be an approved public profile of a deceased person. Clear all identifying data before submission. Keep the work local if the destination, access or exact permitted scope cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-If a prepared WikiTree+ search is open, confirm that its exact query matches the approved scope. Once the checkpoint is clear, select **Get profiles** in the left pane to run the prepared search. [S12 @2026-12-21]
+If a prepared WikiTree+ search is open, confirm that its exact query matches the approved scope. Once the checkpoint is clear, select **Get profiles** in the left pane to run the prepared search. Choose a deceased candidate for parentage research from the results and confirm the missing links on the live profile. [S12 @2026-12-21]
 
 ## Identify the unconnected group to investigate
 
