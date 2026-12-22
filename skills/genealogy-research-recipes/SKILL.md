@@ -760,6 +760,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/english-lease-and-release-deed-recovery.md` — Recognize a lease and release pair in English deeds and look beyond enrolled bargains and sales for the freehold transfer.
 - `recipes/english-manorial-court-roll-reading.md` — Distinguish court baron and court leet proceedings and trace a copyhold succession through the roll.
 - `recipes/guernsey-occupation-and-evacuee-records.md` — Choose Guernsey’s Occupation registration forms or evacuee return records, and distinguish residence, a change of address and intended return.
+- `recipes/english-inquisitions-post-mortem-heir-recovery.md` — Read dated heir findings, holdings, tenures and cross-references across the calendared inquisitions.
+- `recipes/welsh-patronymic-and-fixed-surname-transition.md` — Read explicit parent-name connectors, and use dated family records to test a transition to hereditary surnames.
 
 ### Scotland
 
@@ -958,6 +960,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
 - `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
+- `recipes/new-paltz-reformed-church-register-recovery.md` — Locate baptism, marriage and membership entries in the specific digitized registers and their finding aid.
+- `recipes/us-civil-aviation-accident-person-recovery.md` — Match an accident report and its supporting records, then establish a documented person's boarding or outcome separately.
 - `recipes/historical-us-death-certificate-codes.md` — Choose the U.S. mortality classification revision by death year and code system before interpreting an annotation.
 - `recipes/latter-day-saint-genealogical-survey-returns.md` — Find the 1924–1929 survey series and identify the complete family return and informant evidence.
 - `recipes/nauvoo-proxy-baptism-records.md` — Locate 1840–1845 Nauvoo proxy baptism references and preserve the proxy, beneficiary, stated relationship and ordinance date separately.
@@ -1009,6 +1013,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/virginia-parish-processioning-records.md` — Pair colonial Virginia vestry orders with processioners’ returns to identify adjoining tracts and test a change in landholding.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
 - `recipes/black-revolutionary-war-service-evidence.md` — Test a Black ancestor’s Revolutionary War service on either side and verify individual evidence behind a Black Regiment lead.
+- `recipes/colonial-north-carolina-land-grant-recovery.md` — Identify the granting authority and distinguish land entries, surveys, headright lists and issued grants.
 - `recipes/south-carolina-huguenot-lineage-eligibility.md` — Check a candidate ancestor against the Society’s documented qualifying categories and trace the required descent links.
 - `recipes/wyoming-valley-susquehanna-company-claims.md` — Distinguish Wyoming Valley company share ownership, settlement and Pennsylvania title by following the relevant lists and tract papers.
 - `recipes/colonial-and-revolutionary-lineage-service-eligibility.md` — Compare documented colonial office or Revolutionary military service with the two societies’ distinct ancestor rules.
@@ -1100,6 +1105,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/canadian-second-world-war-casualty-recovery.md` — Find a Canadian Second World War casualty’s service file and read dated rank and unit movements.
 - `recipes/canadian-war-of-1812-militia-roll-recovery.md` — Route a War of 1812 Canadian militia lead to the series and unindexed microfilm reel for the correct province and unit.
 - `recipes/french-canadian-register-recovery.md` — Recover French-Canadian ancestors from combined registers, French-post and Notre-Dame de Montréal entries and notarial acts.
+- `recipes/halifax-explosion-family-record-recovery.md` — Trace fatality entries, maps, damage photographs and relief records to their underlying evidence.
 - `recipes/united-church-canada-congregation-records.md` — Route a predecessor congregation by affiliation, place and date, and use The Christian Guardian when a register search leaves a gap.
 - `recipes/acadia-1708-indigenous-and-french-census.md` — Search Indigenous and French lists in the 1708 census of Acadia and read each locality’s household, wigwam or fighting-men coverage.
 - `recipes/beaubassin-1696-raid-record-recovery.md` — Compare Church’s account and Villebon’s report to assess a Beaubassin household’s role, reported losses and possible oath during the 1696 raid.
@@ -1243,6 +1249,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/olympic-participation-records.md` — Check Olympic results and trials, then route Olympic publications and archival files to the right finding aid.
 - `recipes/labor-union-archive-recovery.md` — Use labor archives directories and repository finding aids to trace a historical union local and choose a series that could name a member.
 - `recipes/baseball-card-issue-and-ownership.md` — Identify an inherited baseball card by its issue marks and determine when the particular card or box entered the family.
+- `recipes/odd-fellows-lodge-membership-recovery.md` — Identify the lodge and jurisdiction, trace surviving membership records, and distinguish membership from participation.
 
 ### Family papers, photographs, oral history and heraldry
 

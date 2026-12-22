@@ -6,9 +6,12 @@
 
 - **S3:** [Biographical Database of Australia, 1828 Census documentation, addresses](https://bda-online.org.au/files/MC1828_Muster.pdf#page=33). Physical PDF page 33 retrieved 2026-12-20. Warns that an entry may give the subject’s abode, employer’s abode or workplace.
 
+- **S4:** [Biographical Database of Australia, About 1828 New South Wales Census (TNA Copy)](https://bda-online.org.au/files/MC1828_Muster.pdf). Retrieved 2026-12-20. Editors' collation discussion and fields for SRNSW differences, duplicated entries, main and cross-reference people, and household return reconstruction read from the public PDF.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Biographical Database of Australia, 1828 Census documentation, comparison of copies (S1) — Source material paraphrased with attribution (adapted)
 - Biographical Database of Australia, 1828 Census documentation, source compilation (S2) — Source material paraphrased with attribution (adapted)
 - Biographical Database of Australia, 1828 Census documentation, addresses (S3) — Source material paraphrased with attribution (adapted)
+- Biographical Database of Australia, About 1828 New South Wales Census (TNA Copy) (S4) — Source material paraphrased with attribution (adapted)

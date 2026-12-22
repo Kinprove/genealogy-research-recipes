@@ -10,7 +10,7 @@ guardrails: [{"id": "MISSING-MARRIAGE-JURISDICTION-SEARCH-01", "text": "A verifi
 handoff: []
 checked: "2026-11-07"
 checked_basis: "checked 2026-11-07"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": ["contact"]}
 router: {"section": "United States", "group": "People, vital and church records", "order": 2620}
 ---
 
@@ -212,6 +212,10 @@ For a 1930 Emmons County, North Dakota, marriage lead, request an image of the l
 The State Archives warns that the index omits some pre-1925 marriages across counties [S129 @2026-12-21]. After a miss, check the selected underlying county or archive series by year and record type. Keep the unindexed-record possibility open.
 
 **Follow a pre-1925 North Dakota index hit to the record.** Save the index locator separately from the marriage record it points to. Use the reported county, year and any volume or page to identify the relevant State Archives or county series. Verify the couple and county on the record itself [S129].
+
+**Privacy gate:** <!-- privacy-gate: contact --> A data enquiry can send both spouses' names, event locator and requester contact details to the office identified by the record source. Clear the [privacy gate](../SKILL.md#privacy-gate) for the exact office and message before sending, including any identifying details of living people.
+
+Read the source field in an accessible individual index detail view. The State Archives guide describes SHSND data before 1925 and NDDoH data from 1925 onward. Keep the precise source shown for the hit; when the detail cannot be read, leave its origin open. After clearing the contact checkpoint and obtaining the user’s approval for the exact inquiry, direct the approved data enquiry to the State Archives for SHSND data or Vital Records for NDDoH data. For certification, use the existing confirmed filing-county route. [S132 @2026-12-20] [S119 @2026-12-20]
 
 The State Archives describes its pre-1925 holdings and directs certified-copy enquiries to the county of marriage [S129 @2026-12-21]. North Dakota Health and Human Services directs certified-copy requests to the county where the licence was purchased and filed [S119 @2026-12-21]. If ceremony and filing counties differ, or if the filing county is unknown, establish the filing county and responsible office before sending a request.
 

@@ -214,7 +214,7 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 
 - **S118:** State Historical Society of North Dakota, [Contact the Archives](https://www.history.nd.gov/archives/rscontact.html). State Archives record request instructions read 2026-08-08. The office directs record requests to its form.
 
-- **S119:** North Dakota Health and Human Services, [Certified Copies of Marriage Records](https://www.hhs.nd.gov/vital/marriage). Certified-copy instructions and Emmons County listing read 2026-08-08. The department directs certified-copy requests to the county where the licence was purchased and filed and lists the Emmons County Recorder. Certified-copy referral and Emmons County Recorder listing rechecked on 2026-12-21.
+- **S119:** North Dakota Health and Human Services, [Certified Copies of Marriage Records](https://www.hhs.nd.gov/vital/marriage). Certified-copy instructions and Emmons County listing read 2026-08-08. The department directs certified-copy requests to the county where the licence was purchased and filed and lists the Emmons County Recorder. Certified-copy referral and Emmons County Recorder listing rechecked on 2026-12-21. Retrieved 2026-12-20. Certified copies must be issued by the county where the licence was purchased and filed.
 
 - **S120:** U.S. Bureau of the Census, [Fifteenth Census of the United States: Instructions to Enumerators](https://www2.census.gov/prod2/decennial/documents/1930InstructionstoEnumerators.pdf#page=10), p. 8, para. 51. Census-day instructions read 2026-08-08. The population schedule generally refers to 1 April 1930. The instructions except column 28, which is outside the surname comparison.
 
@@ -239,6 +239,8 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 - **S130:** State Historical Society of North Dakota, [State Archives fees](https://www.history.nd.gov/archives/rsfees.html). Genealogical Material Reproduction Fee read 2026-12-20. The posted charge is $5 per search for specific indexed materials, including marriage records. The entry does not establish a per-copy price, an individual item’s availability or certification.
 
 - **S131:** Union County, Ohio, [Probate Court Records](https://www.unioncountyohio.gov/Probate-Court-Records/). Marriage Records (1820–1987) series description read 2026-12-20. The inventory describes arrangement by licence issuance and lists both applicants’ parent fields in entries after 1 January 1899. No individual entry or separate application was inspected.
+
+- **S132:** [State Historical Society of North Dakota, Vital Records](https://www.history.nd.gov/archives/vitalrecords.html). Retrieved 2026-12-20. Marriage Records description distinguishes pre-1925 State Archives data from 1925 onward Department of Health data, with individual source named in the hit detail.
 
 ## Credits
 
@@ -273,3 +275,4 @@ The ranked list, its columns and outcome codes, the separate issuing and ceremon
 - Maureen A. Taylor, 12 Types of Marriage Records to Research, Family Tree Magazine, cited as S34 — Third-party content, all rights reserved by the publisher; paraphrase with attribution (adapted)
 - State Historical Society of North Dakota (S127) — County and format guidance paraphrased with source attribution (adapted)
 - State Historical Society of North Dakota (S128–S130) and Union County, Ohio (S131) — Public search and archival guidance paraphrased with source attribution (adapted)
+- State Historical Society of North Dakota, Vital Records (S132) — Source material paraphrased with attribution (adapted)

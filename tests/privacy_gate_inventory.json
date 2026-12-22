@@ -20248,5 +20248,101 @@
   "kind": "third-party-tool",
   "checkpoint": "Selecting a surname button submits that surname to the Guild’s Results service.",
   "action": "After clearing the register checkpoint, select the authorized surname entry"
+ },
+ {
+  "recipe": "halifax-explosion-family-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After the query checkpoint is cleared, search the Remembrance Book",
+  "checkpoint": "The Remembrance Book query transmits the entered name or other criteria to Nova Scotia Archives."
+ },
+ {
+  "recipe": "odd-fellows-lodge-membership-recovery.md",
+  "kind": "contact",
+  "action": "After clearing the contact checkpoint and obtaining the user’s approval for the exact inquiry, ask the relevant office or receiving lodge",
+  "checkpoint": "The inquiry sends the person's historical identifiers, potential lodge affiliation and requester contact details to the selected Grand Lodge, Rebekah Assembly or receiving lodge."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After clearing the search checkpoint, submit the cleared parcel criteria",
+  "checkpoint": "A myLTSA parcel query sends the entered parcel and account details to the service, and a title can identify living people. Verify access, the exact authorized account and return scope, clear the precise query criteria for that destination, and obtain any required living-person permission. Keep the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "request",
+  "action": "send an approved request only after clearing the WRA case-file checkpoint",
+  "checkpoint": "A WRA case-file request sends the subject's identifying data, camp information, family details where needed and requester contact information or identity/authority paperwork to NARA."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After clearing it, submit the approved Japanese or English name variant",
+  "checkpoint": "A name or other entered identifier goes to NARA’s AAD or catalogue search."
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "third-party-tool",
+  "action": "submit the approved parent name",
+  "checkpoint": "An electronic Texas birth-index lookup sends the entered parent name and search criteria to the selected index provider."
+ },
+ {
+  "recipe": "german-emigrant-origin-sources.md",
+  "kind": "third-party-tool",
+  "action": "after clearing the lookup checkpoint, search Pommerscher Greif's Greif-Index",
+  "checkpoint": "The Greif-Index query sends the entered name and any place or event criteria to Pommerscher Greif."
+ },
+ {
+  "recipe": "missing-marriage-jurisdiction-search.md",
+  "kind": "contact",
+  "action": "direct the approved data enquiry to the State Archives for SHSND data or Vital Records for NDDoH data",
+  "checkpoint": "A data enquiry can send both spouses' names, event locator and requester contact details to the office identified by the record source."
+ },
+ {
+  "recipe": "colonial-north-carolina-land-grant-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search the county’s child records using the approved name or file number",
+  "checkpoint": "A query in North Carolina’s official Discover Online Catalog sends the entered name, file number or other search criteria to that catalog. Verify the destination, exact return scope and access. Clear each submitted name, parcel, locality, date or other identifying field for that particular query and obtain any required living-person permission. Keep the query local if these conditions are unresolved."
+ },
+ {
+  "recipe": "us-civil-aviation-accident-person-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search the Aviation Accident Database using the approved event date range and any supported location or aircraft fields",
+  "checkpoint": "Verify the official NTSB Aviation Accident Database destination, access and exact return scope, including the report links and people or identifiers that may be returned. Clear the exact event date range, location, aircraft registration, make or model, operator, any narrative search terms and all identifying details for this search and obtain any required living-person permission. Leave the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "us-civil-aviation-accident-person-recovery.md",
+  "kind": "third-party-tool",
+  "action": "enter the approved accident number in the Accident Dockets search",
+  "checkpoint": "Verify the official NTSB Accident Dockets destination, authorized access and the exact set of case results and supporting records that may return. Clear the accident identifier and any other identifying fields in the request for this destination and obtain any required living-person permission. Keep the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "colonial-north-carolina-land-grant-recovery.md",
+  "kind": "third-party-tool",
+  "action": "select the cleared person in the Index of Names or submit the cleared criteria through Comprehensive Query",
+  "checkpoint": "Verify the NC Land Grants destination, access and exact return scope, including all grant and document details that may return. Clear the selected name or query terms, including any county, place, date, parcel or other identifying details, for this separate destination before either name selection or query submission. Obtain any required living-person permission and keep the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "halifax-explosion-family-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "submit the approved surname-only search",
+  "checkpoint": "A surname-only Remembrance Book query transmits the selected surname to Nova Scotia Archives and can return a broader set of people. Verify access, the exact returned fields and matching scope, clear the precise surname and any other identifying values for that destination, and obtain any required living-person permission. Keep the query local while any condition remains unresolved."
+ },
+ {
+  "recipe": "us-vital-registration-coverage.md",
+  "kind": "request",
+  "action": "send the approved birth-certificate copy request to the verified holder",
+  "checkpoint": "A birth-certificate copy request is a separate transfer to the verified Texas DSHS or applicable county holder. Verify the holder, eligibility, access and exact recipient and return scope. Clear the complete application for that destination, including the child’s and parents’ identifying details, the index locator, requester identity, proof of relationship or eligibility, and any payment or contact details required. Obtain any required living-person permission and the user’s explicit authorization for the exact request. Keep the application local if any condition remains unresolved."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "request",
+  "action": "use **Title and From Title Documents** to order the cleared instrument",
+  "checkpoint": "A myLTSA document order sends the selected title and document identifiers and any necessary requester, account, contact or payment details to the service. Verify the authorized account, eligibility, exact recipient and return scope, including any title or document that could identify living people. Clear the complete order for that destination, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact order. Keep the order local if any condition remains unresolved."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "request",
+  "action": "send the cleared reproduction request for the exact file part and pages",
+  "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  }
 ]

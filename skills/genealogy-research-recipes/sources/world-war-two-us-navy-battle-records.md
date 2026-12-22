@@ -58,7 +58,19 @@
 
 - **S29:** [U.S. Navy, Bureau of Naval Personnel Manual, 1942](https://upload.wikimedia.org/wikipedia/commons/2/20/Bureau_of_naval_personnel_manual_%28IA_bureauofnavalper00unit%29.pdf#page=69). Reviewed 2026-12-12, pdf, access read. Read 2026-12-12. Used Part D, Chapter 4, articles D-4007 and D-4008 for transfers as hospital patients and the purpose of the muster roll report of changes.
 
+- **S30:** [National Archives, Records for Veterans, Navy Muster Rolls and Personnel Diaries](https://www.archives.gov/files/calendar/know-your-records/dec8-veterans-presentation_0.pdf#page=24). Retrieved 2026-12-20. Records for Veterans, PDF page 24, printed page 21, Navy Muster Rolls and Personnel Diaries notes on the heading and body fields.
+
+- **S31:** [National Archives, Visualizing Pearl Harbor 75 Years Later](https://unwritten-record.blogs.archives.gov/2016/12/06/visualizing-pearl-harbor-75-years-later/). Retrieved 2026-12-20. National Archives Special Media Division, Visualizing Pearl Harbor 75 Years Later, paragraph immediately above the USS Arizona film.
+
+- **S32:** [National Archives, Reference Information Paper 70, Part III, Motion Pictures](https://www.archives.gov/publications/ref-info-papers/70/part-3.html). Retrieved 2026-12-20. National Archives Reference Information Paper 70, Part III, section 226.3, Motion Pictures, paragraph describing the 83-minute version of December 7th.
+
+- **S33:** [National Archives DocsTeach, Japanese Planes Bomb Pearl Harbor, USS Arizona Explodes and Sinks](https://docsteach.org/document/japanese-planes-bomb-pearl-harbor-uss-arizona-explodes-sinks/). Retrieved 2026-12-20. Item citation, RG 428 and National Archives Identifier 76168, and NARA rights and permissions terms read in the archived public source window.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- National Archives, Records for Veterans, Navy Muster Rolls and Personnel Diaries (S30) — Source material paraphrased with attribution (adapted)
+- National Archives, Visualizing Pearl Harbor 75 Years Later (S31) — Source material paraphrased with attribution (adapted)
+- National Archives, Reference Information Paper 70, Part III, Motion Pictures (S32) — Source material paraphrased with attribution (adapted)
+- National Archives DocsTeach, Japanese Planes Bomb Pearl Harbor, USS Arizona Explodes and Sinks (S33) — Source material paraphrased with attribution (adapted)

@@ -38,6 +38,8 @@ The Rowley profile describes worldwide aims, work concentrated in the United Sta
 
 In the Rowley profile’s described website procedure, **TO SEARCH** opens a document searcher. If that entry point still exists, after clearing the checkpoint use the authorized historical name and variants and open promising documents. Record the actual document and locator; if the search or website is unavailable, leave the result open. [S1 @2026-12-20]
 
+For a Rowley study vital record carrying a Spencer Number, copy the number with the entry and compare the corresponding branch chart and underlying records. Use it to distinguish same-named candidates within this study; leave matching identity open without adequate corroboration. [S1]
+
 ## Follow each reference
 
 Check a census schedule or pension file cited by a study document when the underlying item can be located. Record the underlying item independently and leave unread references as leads. A surname study entry is a lead to evidence, and each underlying record needs its own locator. [S1]

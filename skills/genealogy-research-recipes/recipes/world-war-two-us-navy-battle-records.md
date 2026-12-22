@@ -24,6 +24,8 @@ If a World War II draft card is the starting point, establish the branch from se
 
 For an enlisted sailor, find the vessel or station in the World War II muster rolls, including the records around and after the battle date. Read changes, transfers and absences before concluding the sailor was aboard. Start from the service record if the ship is unknown. [S1], [S2], [S4]
 
+On the quarterly muster image, record the date at the head of the roll and the sailor's service number from the row. Compare an indexed date with the roll heading and with the particular duty-reporting and enlistment dates. Leave the meaning of the index date unresolved when it cannot be tied to a field. [S30]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The sailor’s name goes to MyHeritage as the muster-roll search query.
 
 Search for the sailor by name in MyHeritage’s *United States, World War II Navy Muster Rolls, 1938-1949*. [S5 @2026-11-21], [S6 @2026-11-21] If the index returns no match, keep the assignment unresolved and use the National Archives’ muster-roll guide to locate rolls for a known vessel or station around the battle date. [S2 @2026-11-21]
@@ -51,6 +53,10 @@ For Pearl Harbor on 7 December 1941, use the *Pearl Harbor Muster Rolls* entry i
 Use the ship’s deck log and the command’s war diary or action report for the battle dates. Correlate the unit’s activity with the person’s assignment, then check named casualty or missing reports for a claim of injury, death or disappearance. Attribute an individual role in the action only when the records describe it. [S1], [S3], [S4]
 
 If the records leave a USS *Arizona* casualty’s actions at Pearl Harbor unclear, look for a survivor’s firsthand account. According to the supplied WikiTree discussion excerpt, the speed and confusion of the attack could leave individual actions unknown unless a survivor saw them and the story was passed on [S23†]. Check the witness statements enclosed with the ship’s action report [S24]. Use the National Park Service audio archive to locate survivor interviews, then consult the interview itself [S25]. Attribute each firsthand observation to its witness and flag details they learned from others. Record casualty or memorial entries separately [S26]. Leave the act unresolved unless the evidence identifies the person and describes what they did.
+
+Use a documented film clip to illustrate the setting or action in a survivor's account. The NARA DocsTeach citation identifies film 76168 in Record Group 428 for the USS Arizona and Pearl Harbor. Check the catalogue for that item or a research copy and compare the selected footage to the deck log or action report. Record the version and timecode of the actual copy viewed. Attribute an individual's participation only to evidence naming or identifying that person. Before reuse, check the item's rights and restrictions and obtain any required permission. [S31] [S33]
+
+A separate example in Record Group 226 is the 83-minute film *December 7th*, which the National Archives describes as combining actual and staged material. Check the evidence for the selected scene in the copy actually viewed and record its own timecode and version. Keep scene status open if only film-level documentation is available. [S32]
 
 When a service file names a Navy action, use the geographic area and the battle or campaign name to locate the folder in *World War II by battle or campaign*, a subseries of *World War II casualty lists and related records, 1941–52* in the Bureau of Naval Personnel records (RG 24). Look for the sailor in the folder’s casualty lists and compare any identifiers with the service file. If the battle folder is missing or yields no match, check the *Comprehensive list by operation* under the operation name or *World War II by ship* under the vessel name. Keep casualty status unresolved if the records do not identify the sailor. [S17], [S18]
 
