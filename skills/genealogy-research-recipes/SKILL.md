@@ -122,6 +122,10 @@ below calls for one question first, ask only that question.
    content, including when the user offers account access or a copy of the site's results.
    For GEDmatch, use [GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting) to keep
    permitted comparisons manual and stop prohibited collection.
+   For FreeCEN, [its terms](https://www.freecen.org.uk/terms-and-conditions) (checked 2026-12-20)
+   prohibit automated access, entry of search parameters through front-end programs or sites, and
+   reproduction of extracted data. The researcher searches and views pages by hand, and FreeCEN
+   transcriptions stay out of notes and outputs.
    For Geni, give the user the steps to carry out themselves and use independent records and
    notes free of Geni content, as
    [Geni, GENI-02](recipes/geni-practical-research-workflows.md#inputs-and-routing) describes.
@@ -476,6 +480,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/bialystok-cholera-committee-record-recovery.md` — Find a named household in Białystok county's 1831 cholera reports, tally and orphan records, then reconcile the dated statements.
 - `recipes/cmolas-estate-inventory-recovery.md` — Find the Cmolas estate inventory and compare its numbered entries, kinship terms and child counts with dated parish records.
 - `recipes/polish-district-commission-questionnaires.md` — Find postwar Polish district-commission questionnaires by locality and distinguish reported arrests, forced labour, returns and later fate.
+- `recipes/polish-second-world-war-service-transition.md` — Locate a deceased serviceperson’s record under British command and use unit orders to check individual postings.
+- `recipes/warsaw-jdc-relief-records.md` — Locate food parcel recipient lists in the JDC Archives finding aid and verify a recipient against independent records.
 - `recipes/radom-peasant-land-record-recovery.md` — Find peasant land records for Russian-partition Radom Governorate by village division, office and file type.
 - `recipes/bialystok-1910-railway-police-households.md` — Use the police enumeration along the railway near Białystok to recover household members and separate the original listing from later changes.
 - `recipes/brzesc-interwar-police-report-recovery.md` — Use the Brześć provincial police command’s files to locate a reported incident by its historical district and date.
@@ -500,6 +506,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/czech-parish-byname-recovery.md` — Use linked bynames, household roles and successive parish entries to distinguish personal bynames from inherited surnames.
 - `recipes/czech-protestant-funeral-notices.md` — Use a funeral letter in Evanjelický církevník to recover surviving family members and distinguish affiliation from attendance.
 - `recipes/moravian-land-survey-holding-recovery.md` — Find a Moravian holding in the Lánové rejstříky and trace its occupiers into rectification files and the Theresian cadastre.
+- `recipes/prague-police-residence-registers.md` — Read Prague police sheets to reconstruct households and trace changes of address.
 
 ### Romania
 
@@ -624,6 +631,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-military-record-period-routing.md` — Route a German soldier to the surviving series for his period, army and rank, including hospital books.
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
+- `recipes/german-lutheran-confirmation-register-recovery.md` — Find the confirmation years in mixed parish books and verify the language and fields on the folio.
+- `recipes/hamburg-portuguese-jewish-minutes-recovery.md` — Locate the protocol book by date and match any translated passage to the original folio.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
 - `recipes/berleburg-marriage-contract-recovery.md` — Find a Berleburg Weinkaufsbrief through the groom’s register and use the written terms to establish obligations affecting either family.
 - `recipes/berlin-postwar-family-document-recovery.md` — Look for contributed first-hand documents from postwar Berlin and use the collection’s separate review and publication steps when contributing a record.
@@ -731,6 +740,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/italian-nominative-census-household-recovery.md` — Find named Italian census households by census year and municipal inventory, then distinguish a missing sheet from a missing family.
 - `recipes/italian-royal-marriage-dispensation-recovery.md` — Trace an Italian civil marriage dispensation through the marriage act, supporting documents and the office that handled the application under the 1865 code.
 - `recipes/italian-war-pension-widow-status.md` — Read Italian Second World War pension papers for a marriage proxy, banns or evidence of an intended marriage interrupted by death.
+- `recipes/digi-vatlib-holdings-and-image-recovery.md` — Locate Vatican Library material by shelfmark, verify the required images, and check terms for comparison or reuse.
+- `recipes/florentine-catasto-household-recovery.md` — Find a Florence household in the 1427–29 Catasto and check the archival account for names, roles and later changes.
 
 ### Spain, Portugal and Andorra
 
@@ -760,6 +771,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/english-chancery-equity-suit-recovery.md` — Find an English Court of Chancery dispute by party, then retrieve its pleadings, depositions, orders and decrees as separate records.
 - `recipes/english-nonregister-record-recovery.md` — Take an English or Welsh question past the parish register to poor-law, apprenticeship, church-court probate, dissenter and Catholic records.
 - `recipes/jersey-occupation-registration-card-recovery.md` — Trace a Jersey resident or child through German Occupation registration cards and household entries.
+- `recipes/england-wales-historical-electoral-register-recovery.md` — Locate surviving registers for England and Wales and use their dates, headings and qualifications to assess evidence of residence.
+- `recipes/english-copyhold-and-leasehold-recovery.md` — Read the estate wording, match deeds to manorial records and trace changes in tenure for a specific holding.
 - `recipes/england-wales-tithe-apportionment-recovery.md` — Pair a tithe map with its apportionment and trace the people, land and rent-charge recorded for a plot.
 - `recipes/guernsey-priaulx-newspaper-issue-recovery.md` — Use a dated extract to recover the newspaper title, issue date and item heading.
 - `recipes/london-apothecary-and-pharmacy-records.md` — Use occupation, place and date to find apprenticeship, licensing, career and pharmacy premises records.
@@ -785,6 +798,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/scottish-high-court-precognitions-trial-papers.md` — Find a Scottish High Court of Justiciary criminal case in the precognitions, trial papers and minute books, and read what each record does and does not show.
 - `recipes/scottish-highland-tenant-and-emigration-records.md` — Identify the estate and proprietor, find rentals and tacks, and distinguish private estate papers from the Exchequer series for forfeited estates.
 - `recipes/scottish-railway-employment-record-recovery.md` — Trace a Scottish railway occupation to the company operating the line at the time and its surviving staff records.
+- `recipes/highland-and-island-emigration-society-records.md` — Find a Society passenger, identify the sailing and verify the arrival separately.
+- `recipes/scottish-emigrant-home-parish.md` — Use the Statistical Accounts to identify parish leads and check them against records naming the emigrant.
 
 ### Ireland
 
@@ -809,6 +824,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-defence-forces-personnel-file-recovery.md` — Identify the applicable access route and prepare the service details and proof required by Military Archives.
 - `recipes/irish-revolutionary-pension-and-medal-file-recovery.md` — Find service, dependant and medal claims, then trace the evidence and decisions in the associated files.
 - `recipes/limerick-local-authority-and-library-records.md` — Use the place, date and record type to find Limerick newspaper cuttings, directories and local government records.
+- `recipes/rms-leinster-casualty-and-survivor-recovery.md` — Identify the final voyage, check the reconstructed roster and test candidate matches against contemporary records.
+- `recipes/ulster-muster-roll-c1630.md` — Find a muster entry by county and estate, check what the return covers, and test leads in other records.
 
 ### Shared British and Irish records
 
@@ -827,6 +844,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
 - `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
 - `recipes/british-jewry-book-of-honour-recovery.md` — Find a British or Commonwealth service member in the British Jewry Book of Honour and read the named entry, plates and roll context.
+- `recipes/british-wartime-casualty-identification.md` — Assess evidence about recovered British service remains or a specific unknown war grave and identify the responsible agency.
 
 ## Recipes: Nordic countries
 

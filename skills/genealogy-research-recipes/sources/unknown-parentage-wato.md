@@ -169,6 +169,12 @@
 155. *Add-Ons & Upgrades* — FamilyTreeDNA Help Center, undated — <https://help.familytreedna.com/hc/en-us/articles/4402047942799-Add-Ons-Upgrades> — Reviewed help page, access read. The add-on and resampling sections were read on 2026-12-12 for autosomal testing on an existing kit, use of that tester's stored sample and the possibility that a new sample will be needed. No kit was accessed. Rights remain with their holders. <!-- markdownlint-disable-line MD029 -->
 156. *Purchasing Add Ons & Upgrades* — FamilyTreeDNA Help Center, undated — <https://help.familytreedna.com/hc/en-us/articles/11527206751759-Purchasing-Add-Ons-Upgrades> — Reviewed help page, access read. The introduction and dashboard guidance were read on 2026-12-12 for finding available add-ons on the existing kit and consulting support about the stored sample. No kit or sample was checked. Rights remain with their holders. <!-- markdownlint-disable-line MD029 -->
 
+- **S1:** [dna-explained.com — the golden state killer and dna](https://dna-explained.com/2018/04/30/the-golden-state-killer-and-dna/). Retrieved 2026-12-20 UTC. Adoptee and Parental Search Matching, blue first-cousin worked example, paragraph beginning “In our example above”
+
+- **S2:** [blog.myheritage.com — i found my birth mother the answers to all my questions thanks to the dnangels myheritage](https://blog.myheritage.com/2024/05/i-found-my-birth-mother-the-answers-to-all-my-questions-thanks-to-the-dnangels-myheritage/). Retrieved 2026-12-20 UTC. “I will never forget the words” section, paragraph beginning “As each day passed”
+
+- **S3:** [www.pbs.org — secret lives](https://www.pbs.org/video/secret-lives-/). Retrieved 2026-12-20 UTC. Finding Your Roots, Secret Lives, season 9 episode 3, transcript of the Creighton divorce excerpt and the subsequent DNA finding
+
 ## Credits
 
 - DNA Painter, GEDmatch and MyHeritage, N70–N72 — Provider methodology and upload requirements, paraphrased with attribution (adapted)
@@ -218,3 +224,6 @@
 - Your DNA Guide, N150, and Ancestry, N151–N152 — Match-list advice and provider guidance paraphrased with attribution, with rights retained by their holders (adapted)
 - Jennifer Wiebe, N62, and DNA Painter, N153 — WATO Plus workflow and example paraphrased with attribution, with rights retained by their holders (adapted)
 - Margaret O’Shea-Jordan, N154, and FamilyTreeDNA, N155–N156 — Tester-selection method and provider guidance paraphrased with attribution, with rights retained by their holders (adapted)
+- dna-explained.com — the golden state killer and dna (S1) — Source material paraphrased with attribution (adapted)
+- blog.myheritage.com — i found my birth mother the answers to all my questions thanks to the dnangels myheritage (S2) — Source material paraphrased with attribution (adapted)
+- `www.pbs.org` — secret lives (S3) — Source material paraphrased with attribution (adapted)

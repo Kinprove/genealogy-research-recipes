@@ -103,6 +103,8 @@ Transcarpathia is not covered. Link out for the shared steps:
 
 - **Keep the candidate when the expected German given name is absent.** The 1787 patent required German given names in Jewish vital entries from 1 January 1788 [S86]. Give the recorded name its own search lane, following Lustig's caution from the available excerpt [S85]. Later Galician sources can give a traditional Jewish name in a birth entry and a different given name in other records for the same person [S88]. Compare relatives, locality and dates across the entries before ruling out the match.
 
+- When a later record gives a different given name, transcribe the child’s registered name, birth date and mother’s name as written in the Jewish birth entry. Keep the birth date separate from any circumcision or naming date. Compare the birth date and mother’s name wherever the later record supplies them. If either is missing or unclear, compare other recorded relatives and the locality, and leave the match open if the evidence remains insufficient. AGAD describes blank father fields when the parents had married in a traditional rabbinic ceremony without registering the marriage with the authorities. If the field is blank, leave the father’s identity open. [S93]
+
 ## 4. Find who holds the books
 
 - **Check Archium for scans of a TsDIAL Roman Catholic book.** Match the parish, event type and year in [fond 618, opys 2](https://archium.tsdial.archives.gov.ua/inventories/1446/) [S83 @2026-12-12]. Open **Перегляд** (View) on the file page when it appears and inspect the register images [S77 @2026-12-12]. Keep a catalogue-only hit separate from an inspected register before planning an archive visit.
