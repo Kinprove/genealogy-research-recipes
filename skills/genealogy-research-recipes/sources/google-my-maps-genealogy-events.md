@@ -12,6 +12,8 @@
 
 - **S6:** [support.google.com — 3024925](https://support.google.com/mymaps/answer/3024925?hl=en-GB). Retrieved 2026-12-22 UTC. Layer and map feature limits.
 
+- **S7:** [support.google.com — 3433053](https://support.google.com/mymaps/answer/3433053?hl=en). Retrieved 2026-12-22 UTC. Data table cell limit.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -21,3 +23,4 @@
 - support.google.com — 3024933 (S4) — Source material paraphrased with attribution (adapted)
 - support.google.com — 3024933 (S5) — Source material paraphrased with attribution (adapted)
 - support.google.com — 3024925 (S6) — Source material paraphrased with attribution (adapted)
+- support.google.com — 3433053 (S7) — Source material paraphrased with attribution (adapted)

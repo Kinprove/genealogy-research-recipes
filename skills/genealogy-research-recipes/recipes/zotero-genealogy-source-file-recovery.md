@@ -28,6 +28,8 @@ For words inside an attachment, use **Everything** in Quick Search or **Attachme
 
 ## Find a usable local copy
 
+Converting, downloading, saving a snapshot and dragging in a file all write copies into the Zotero data directory. Find that folder under **Settings → Advanced → Files and Folders** before any of these steps. Turning Zotero sync off does not stop another service from copying it. Verify that it is private and outside every synced or shared location. If you cannot, keep the file in its verified private location and do not add a copy to Zotero.
+
 Record separately whether the citation is visible and whether the file opens. Turn automatic sync off and work offline for local inspection. Start on the computer where the stored copy was added or downloaded. Verify the attachment file is present on that device before opening the local copy. Check other devices that may already have the file if needed. If none can open it, leave the file’s whereabouts unresolved. [S3] [S4] [S5]
 
 In a personal library, a chain on the attachment icon marks a link to a file at its existing location. A stored attachment is a managed copy in the Zotero data directory. Deleting the stored attachment item removes that managed copy. On a computer with the file, right-click the attachment and choose **Show File** to reveal the linked target or the stored copy’s own subfolder. Open the local file and check that it is the cited copy. [S3 @2026-12-20] [S4 @2026-12-20]
@@ -82,7 +84,7 @@ A reset does not confirm the transfer. Repeat the applicable manual sync above w
 
 A Zotero snapshot preserves a local copy of a webpage as captured. Right-click the browser’s Zotero save button, or click and hold in Safari, and choose **Save to Zotero (Web Page with Snapshot)**. Zotero preferences control automatic snapshot capture. [S4 @2026-12-20]
 
-With sharing and sync off, confirm that you may keep the specific file and verify its destination in the local Zotero library. Drag the file from your file manager, or an existing standalone attachment from Zotero, onto the matching bibliographic item in the center pane. Confirm that the child attachment opens to the intended edition. Dropping a file onto a collection, between items, or in empty space creates a standalone attachment. [S4 @2026-12-20]
+With sharing and sync off and the data directory check above passed, confirm that you may keep the specific file and verify its destination in the local Zotero library. Drag the file from your file manager, or an existing standalone attachment from Zotero, onto the matching bibliographic item in the center pane. Confirm that the child attachment opens to the intended edition. Dropping a file onto a collection, between items, or in empty space creates a standalone attachment. [S4 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: request --> Verify the exact original site and page address, including any query parameters and redirects. Confirm what identifying data the address or browser session will send and the exact page or files that may return. Verify access, clear all identifying data in the request, and obtain any required living-person permission before visiting. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
