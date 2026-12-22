@@ -125,6 +125,12 @@ The order of steps (jurisdiction first, then whole-volume reading with a coverag
 
 - **S67:** LDS Genealogy, [Andover, Massachusetts, genealogy records](https://ldsgenealogy.com/MA/Andover.htm). The Andover marriage-record listings were read on 2026-12-12. The directory lists separate Ancestry browse entries for the combined register and *Marriages and Intentions, 1704–1850*. The linked Ancestry images did not open during this check.
 
+- **S68:** [dbnews.americanancestors.org — new sketches early vermont settlers to 1784](https://dbnews.americanancestors.org/2017/03/22/new-sketches-early-vermont-settlers-to-1784/). Retrieved 2026-12-20 UTC. March 22, 2017 post, opening paragraph and the five entries immediately below
+
+- **S69:** [www.americanancestors.org — migration story vermont 1850](https://www.americanancestors.org/migration-story-vermont-1850). Retrieved 2026-12-20 UTC. Paragraph beginning “After the war ended and peace across the borders was secured”
+
+- **S70:** [archive.org — cu31924098822103 djvu.txt](https://archive.org/stream/cu31924098822103/cu31924098822103_djvu.txt). Retrieved 2026-12-20 UTC. Arnold, Vital Record of Rhode Island, vol. 2, Introduction, printed pp. 3–4, “Condition of the Records,” paragraph on Edwin M. Snow’s 1879 index
+
 ## Credits
 
 - Torrey’s published front matter as transcribed at Mattocks Family Heritage Resources, Newberry Library, and Ohio Genealogical Society and American Ancestors (S23–S26) — Notation and bibliographic descriptions paraphrased (adapted)
@@ -141,3 +147,6 @@ The order of steps (jurisdiction first, then whole-volume reading with a coverag
 - Kinprove’s Massachusetts death-record and Concord register lookups draw on Morin’s case, the collection description, the town guide and the printed compilation (S53–S57) — FSL-1.1-MIT (kinprove-original)
 - Kinprove’s Hopkinton, christening and marriage lookups draw on Dyer’s community citations and the FamilySearch and Massachusetts Archives descriptions (S58–S63) — FSL-1.1-MIT (kinprove-original)
 - Kinprove’s Andover lookup draws on Dyer’s community article, Bell’s teaching packet, the printed marriage compilation and the Andover records directory (S64–S67) — FSL-1.1-MIT (kinprove-original)
+- dbnews.americanancestors.org — new sketches early vermont settlers to 1784 (S68) — Source material paraphrased with attribution (adapted)
+- `www.americanancestors.org` — migration story vermont 1850 (S69) — Source material paraphrased with attribution (adapted)
+- archive.org — cu31924098822103 djvu.txt (S70) — Source material paraphrased with attribution (adapted)

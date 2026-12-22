@@ -292,6 +292,12 @@ The presenters supply the examples and the failure modes.
 
 - **S143:** Rare Books and Manuscripts Section Bibliographic Standards Committee, [Introduction to Descriptive Cataloging of Rare Materials (RDA Edition)](https://bsc.rbms.info/DCRMR/introduction/). Integrity of the Copy section read 2026-12-12 for examining whether an individual copy differs from its condition as issued, including the possibility of replacement plates or leaves. Licensed CC BY-NC-SA 4.0.
 
+- **S144:** [www.piqualibrary.org — ms 154](https://www.piqualibrary.org/content/ms-154). Retrieved 2026-12-20 UTC. MS-154 finding aid, Introduction, paragraph beginning “The dating of post cards and greeting cards poses serious problems for the archivist,” lines 24–25. Retrieved 2026-12-20 UTC. MS-154 finding aid, Introduction, postcard-dating paragraph, lines 24–25, including the flood illustration and the fallback to internal evidence.
+
+- **S145:** [transcription.si.edu — smithsonian tc instructions printable](https://transcription.si.edu/sites/default/files/uploads/smithsonian_tc_instructions_printable_.pdf#page=1). Retrieved 2026-12-21 UTC. Smithsonian Transcription Center, General Instructions, PDF p. 1, Transcribe, “What’s that word?!” bullet.
+
+- **S146:** [southstreetseaportmuseum.org — missives from the past](https://southstreetseaportmuseum.org/missives-from-the-past/). Retrieved 2026-12-21 UTC. “Missives from the Past,” Brief History of the Postcard, caption for Fort Wadsworth, Staten Island, accession 1998.002.0447, line 104.
+
 ## Credits
 
 - Diana Elder, Effie Kelsey and BitterSweet: A Poem - Researching Material Culture, FamilyLocket blog, 2025-02-02 — All rights reserved; short attributed adaptation (adapted)
@@ -347,3 +353,6 @@ The presenters supply the examples and the failure modes.
 - Rare Books and Manuscripts Section Bibliographic Standards Committee, cited as S143 — CC BY-NC-SA 4.0. Short attributed paraphrase (adapted)
 - Kinprove original source annotations — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedural synthesis; presenter examples and guidance paraphrased with attribution and cited as S1-S28 — FSL-1.1-MIT (kinprove-original)
+- `www.piqualibrary.org` — ms 154 (S144) — Source material paraphrased with attribution (adapted)
+- transcription.si.edu — smithsonian tc instructions printable (S145) — Source material paraphrased with attribution (adapted)
+- southstreetseaportmuseum.org — missives from the past (S146) — Source material paraphrased with attribution (adapted)
