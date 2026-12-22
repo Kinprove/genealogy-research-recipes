@@ -20352,6 +20352,84 @@
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  },
  {
+  "action": "Search DigiVatLib with the known keyword or shelfmark",
+  "checkpoint": "Review the exact keyword or shelfmark DigiVatLib will receive. Verify access to its search and the scope of the catalogue results and linked objects. Clear all identifying data in the query before submission and obtain separate permission from any living person it identifies. Keep the query local while any of these checks is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "digi-vatlib-holdings-and-image-recovery.md"
+ },
+ {
+  "action": "search the Manuscripts section of the BAV Online Catalogue with the exact shelfmark",
+  "checkpoint": "Review the exact shelfmark the BAV Online Catalogue’s Manuscripts search will receive. Verify access and the scope of the returned holdings descriptions. Clear all identifying data before submission and obtain separate permission from any living person identified. Keep the query local if the destination, response scope, access or permissions are unverified.",
+  "kind": "third-party-tool",
+  "recipe": "digi-vatlib-holdings-and-image-recovery.md"
+ },
+ {
+  "action": "Load the external IIIF object alongside the Vatican item in DigiVatLib",
+  "checkpoint": "Verify the external IIIF provider, the exact manifest and item identifiers to give the DigiVatLib viewer, what data the viewer and provider receive, which pages or other data are returned, and who can see the comparison. Clear all identifying data in the manifest and inputs for those destinations before submission and obtain separate permission from any living person identified. Keep the comparison local if the input, destination, response scope, access or permissions are unverified.",
+  "kind": "link",
+  "recipe": "digi-vatlib-holdings-and-image-recovery.md"
+ },
+ {
+  "action": "have the account holder sign in to the verified Vatican Library Professional Use form",
+  "checkpoint": "Verify the Vatican Library Professional Use sign-in destination, account access and exact returned content. The account holder signs in through their own session after approving that specific access. Keep the work local if the destination, exact return scope, access or permissions are unverified.",
+  "kind": "third-party-tool",
+  "recipe": "digi-vatlib-holdings-and-image-recovery.md"
+ },
+ {
+  "action": "Submit a reproduction request through the Vatican Library’s Professional Use form",
+  "checkpoint": "Verify the Vatican Library’s Professional Use form, its coverage for the intended use, and what the Library will return. The requester must approve the exact shelfmark, folio, reproduction format, intended use, contact details and any project information the form will receive. Clear all identifying data before submission and obtain separate permission from any living person identified. Keep the request local if its destination, response scope, access or permissions are unverified.",
+  "kind": "request",
+  "recipe": "digi-vatlib-holdings-and-image-recovery.md"
+ },
+ {
+  "action": "Search Brown’s Online Catasto by the selected first name, patronymic or family name",
+  "checkpoint": "For each query, review the exact first name, patronymic or family name Brown’s Online Catasto will receive, including the first declarer’s, oldest heir’s or deceased husband’s name when used. Verify search access and the scope of the returned fields. Clear every identifying value, including names of deceased people, before that submission and obtain separate permission from any living person identified. Keep the query local while destination, response scope, access or permission is unverified.",
+  "kind": "third-party-tool",
+  "recipe": "florentine-catasto-household-recovery.md"
+ },
+ {
+  "action": "search Brown’s Online Catasto with the exact coded variant in capitals",
+  "checkpoint": "For each variant search, review the exact field and capitalized value Brown’s Online Catasto will receive, including each value in an OR query. Verify search access and the scope of the returned fields. Clear each identifying variant, including variants for deceased people, before submission and obtain separate permission from any living person identified. Keep the query local while destination, response scope, access or permission is unverified.",
+  "kind": "third-party-tool",
+  "recipe": "florentine-catasto-household-recovery.md"
+ },
+ {
+  "action": "search Légifrance by publication date or range",
+  "checkpoint": "Verify that Légifrance receives only the selected publication date or date range and returns public issue listings for those dates. Keep names and case details local. Clear any identifying data before submission and obtain separate permission from any living person identified. Keep the search local if the destination, response scope, access or permissions are unverified.",
+  "kind": "third-party-tool",
+  "recipe": "french-official-gazette-notice-recovery.md"
+ },
+ {
+  "action": "have the reader answer it through the verified Légifrance page",
+  "checkpoint": "Verify that the Légifrance form receives only the answer to its displayed access question and opens the selected public issue. Keep names and research details local. Clear any identifying data before submission and obtain separate permission from any living person identified. Leave the submission local if the destination, response scope, access or permissions are unverified.",
+  "kind": "third-party-tool",
+  "recipe": "french-official-gazette-notice-recovery.md"
+ },
+ {
+  "action": "Submit the application to the MOD through the GOV.UK application for a deceased person’s military record or by post using the address in the official guidance.",
+  "checkpoint": "The UK Ministry of Defence receives the serviceperson’s full name, date of birth, service number if known and any optional death certificate through its official application or verified postal address. Verify the destination, access and exact scope of records the chosen route can return. Before submitting, clear every identifying detail in the completed application and attachments, obtain the user’s consent to submit and obtain permission from each living person identified. Keep the application local while any of these checks remain unresolved.",
+  "kind": "request",
+  "recipe": "polish-second-world-war-service-transition.md"
+ },
+ {
+  "action": "have the researcher manually search MyHeritage’s *Brazil, São Paulo Immigration Cards* by the traveler’s name",
+  "checkpoint": "The name query sends the traveler’s name to MyHeritage’s *Brazil, São Paulo Immigration Cards* search. Verify current access and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while access, return scope or permissions remain unresolved. The researcher manually searches and compares these records. External AI follow-up uses only permitted independent records and notes free of MyHeritage content.",
+  "kind": "third-party-tool",
+  "recipe": "portuguese-emigration-to-brazil-record-chain.md"
+ },
+ {
+  "action": "enter the cleared surname prefix in **Příjmení začíná** on the Czech National Archives’ conscription search form.",
+  "checkpoint": "Verify the conscription search form’s official destination, access and exact return scope. Clear the complete prefix and any other identifying fields before submission, and obtain any required permission for living-person data. Keep the query local if any condition remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "prague-police-residence-registers.md"
+ },
+ {
+  "action": "Search the full text of «Газеты Российской империи» using only the documented pre-reform spelling of the locality.",
+  "checkpoint": "Before submitting the documented pre-reform locality spelling to «Газеты Российской империи», verify the destination, access and that results are limited to matches within its public newspaper collection. Clear all identifying data for submission to that destination and obtain any required living-person permission. Keep the query local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "russian-historical-newspaper-issue-recovery.md"
+ },
+ {
   "action": "Add a placeholder as a temporary spouse or child of an existing placeholder.",
   "checkpoint": "Verify that the temporary relationship can be removed while retaining the profile. Confirm authorization for creating and subsequently removing this temporary link. Before saving, clear all identifying data the two placeholder labels and the temporary spouse or child relationship would disclose to Ancestry. Obtain explicit permission for any disclosure involving a living person as an additional condition. Use the local working tree if removal, access, disclosure scope or permission is unresolved.",
   "kind": "link",
@@ -20938,5 +21016,11 @@
   "checkpoint": "Before submitting a correction packet to the Society's Silver Books Project, clear the precise contact, entry references, correction summary, citations, record images and written analysis, destination and audience through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary permissions for living people. Keep the packet local while any requirement is unresolved.",
   "kind": "request",
   "recipe": "mayflower-and-great-migration-genealogies.md"
+ },
+ {
+  "action": "Have the researcher manually search MyHeritage’s Teramo marriage collection by the spouses’ names.",
+  "checkpoint": "The name query sends the spouses’ names and any dates or places entered to MyHeritage’s *Italy, Teramo, Civil Registration of Marriages* search. Verify current access, the collection’s coverage and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while coverage, access, return scope or permissions remain unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "italian-stato-civile-parish-record-recovery.md"
  }
 ]

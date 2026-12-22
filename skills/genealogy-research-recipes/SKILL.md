@@ -476,6 +476,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/bialystok-cholera-committee-record-recovery.md` — Find a named household in Białystok county's 1831 cholera reports, tally and orphan records, then reconcile the dated statements.
 - `recipes/cmolas-estate-inventory-recovery.md` — Find the Cmolas estate inventory and compare its numbered entries, kinship terms and child counts with dated parish records.
 - `recipes/polish-district-commission-questionnaires.md` — Find postwar Polish district-commission questionnaires by locality and distinguish reported arrests, forced labour, returns and later fate.
+- `recipes/polish-second-world-war-service-transition.md` — Locate a deceased serviceperson’s record under British command and use unit orders to check individual postings.
+- `recipes/warsaw-jdc-relief-records.md` — Locate food parcel recipient lists in the JDC Archives finding aid and verify a recipient against independent records.
 - `recipes/radom-peasant-land-record-recovery.md` — Find peasant land records for Russian-partition Radom Governorate by village division, office and file type.
 - `recipes/bialystok-1910-railway-police-households.md` — Use the police enumeration along the railway near Białystok to recover household members and separate the original listing from later changes.
 - `recipes/brzesc-interwar-police-report-recovery.md` — Use the Brześć provincial police command’s files to locate a reported incident by its historical district and date.
@@ -500,6 +502,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/czech-parish-byname-recovery.md` — Use linked bynames, household roles and successive parish entries to distinguish personal bynames from inherited surnames.
 - `recipes/czech-protestant-funeral-notices.md` — Use a funeral letter in Evanjelický církevník to recover surviving family members and distinguish affiliation from attendance.
 - `recipes/moravian-land-survey-holding-recovery.md` — Find a Moravian holding in the Lánové rejstříky and trace its occupiers into rectification files and the Theresian cadastre.
+- `recipes/prague-police-residence-registers.md` — Read Prague police sheets to reconstruct households and trace changes of address.
 
 ### Romania
 
@@ -624,6 +627,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-military-record-period-routing.md` — Route a German soldier to the surviving series for his period, army and rank, including hospital books.
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
+- `recipes/german-lutheran-confirmation-register-recovery.md` — Find the confirmation years in mixed parish books and verify the language and fields on the folio.
+- `recipes/hamburg-portuguese-jewish-minutes-recovery.md` — Locate the protocol book by date and match any translated passage to the original folio.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
 - `recipes/berleburg-marriage-contract-recovery.md` — Find a Berleburg Weinkaufsbrief through the groom’s register and use the written terms to establish obligations affecting either family.
 - `recipes/berlin-postwar-family-document-recovery.md` — Look for contributed first-hand documents from postwar Berlin and use the collection’s separate review and publication steps when contributing a record.
@@ -731,6 +736,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/italian-nominative-census-household-recovery.md` — Find named Italian census households by census year and municipal inventory, then distinguish a missing sheet from a missing family.
 - `recipes/italian-royal-marriage-dispensation-recovery.md` — Trace an Italian civil marriage dispensation through the marriage act, supporting documents and the office that handled the application under the 1865 code.
 - `recipes/italian-war-pension-widow-status.md` — Read Italian Second World War pension papers for a marriage proxy, banns or evidence of an intended marriage interrupted by death.
+- `recipes/digi-vatlib-holdings-and-image-recovery.md` — Locate Vatican Library material by shelfmark, verify the required images, and check terms for comparison or reuse.
+- `recipes/florentine-catasto-household-recovery.md` — Find a Florence household in the 1427–29 Catasto and check the archival account for names, roles and later changes.
 
 ### Spain, Portugal and Andorra
 

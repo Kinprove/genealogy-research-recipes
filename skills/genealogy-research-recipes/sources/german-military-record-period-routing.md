@@ -246,6 +246,14 @@ The hospital-book request, extraction and episode-linking sequence is original p
 
 - **S128:** CompGen DES, [Freiwillige Jäger und Volontairs, project overview](https://des.genealogy.net/jaeger/list/overview). Public project overview read on 2026-12-12. The overview marks the project complete and links to the search form.
 
+- **S129:** [www.gda.bayern.de — Kl Katalog66 100 Jahre BHStA mU kl](https://www.gda.bayern.de/fileadmin/user_upload/PDFs_fuer_Publikationen/Kleine_Ausstellungen/Kl-Katalog66-100-Jahre-BHStA-mU-kl.pdf#page=147). Retrieved 2026-12-22 UTC. Official Bavarian exhibit catalogue physical p.147 printed 146, search result reproduces relevant description. Partial source, scope to described Kriegsstammrollen layout. Retrieved 2026-12-22 UTC. The same page explicitly names birthplace/date, residence and occupation in left-page fields. Partial source and verify actual headings.
+
+- **S130:** [pastprologue.wordpress.com — the service record](https://pastprologue.wordpress.com/2010/01/20/the-service-record/). Retrieved 2026-12-20 UTC. The Service Record for Josef Bergmeister, transcription of 11th Bavarian Infantry Regiment, vol. 1227, entry 462, column 8.
+
+- **S131:** [pastprologue.wordpress.com — bavarian military rosters](https://pastprologue.wordpress.com/2010/01/19/bavarian-military-rosters/). Retrieved 2026-12-20 UTC. The Kriegsstammrolle, German transcription of the child-count wording in column 7.
+
+- **S132:** [MyHeritage Adds 794 Million Historical Records in March 2025](https://blog.myheritage.com/2025/04/myheritage-adds-794-million-historical-records-in-march-2025/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - GStA PK, Bayerische Staatsbibliothek, SLUB Dresden, Universitätsbibliothek Mannheim, U.S. National Archives and Bundesarchiv (S31–S37) — Record and collection descriptions paraphrased with attribution (adapted)
@@ -301,3 +309,7 @@ The hospital-book request, extraction and episode-linking sequence is original p
 - CompGen, Hessisches Landesarchiv and Hessisches Institut für Landesgeschichte (S116–S118) — Catalogue and index guidance paraphrased with attribution, rights unassessed (adapted)
 - Judy G. Russell, Württembergische Landesbibliothek, LEO-BW, Duden and *Wongrowitzer Kreisblatt* (S119–S123) — Research method, catalogue descriptions and casualty terminology used with attribution, rights unassessed (adapted)
 - Nicole Werner for CompGen, AMF, AGoFF and CompGen DES (S124–S128) — Project guidance and bibliography paraphrased with attribution, search labels cited, rights unassessed (adapted)
+- `www.gda.bayern.de` — Kl Katalog66 100 Jahre BHStA mU kl (S129) — Source material paraphrased with attribution (adapted)
+- pastprologue.wordpress.com — the service record (S130) — Source material paraphrased with attribution (adapted)
+- pastprologue.wordpress.com — bavarian military rosters (S131) — Source material paraphrased with attribution (adapted)
+- MyHeritage Adds 794 Million Historical Records in March 2025 (S132) — Source material paraphrased with attribution (adapted)

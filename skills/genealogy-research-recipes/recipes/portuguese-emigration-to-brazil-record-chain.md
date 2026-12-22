@@ -40,6 +40,12 @@ Look in the application file for a *carta de chamada*. Record the relative who s
 
 Use the Brazilian National Archives’ immigration guide to choose the passenger series by arrival port and date. Find the dated arrival for each traveler, then check civil records in the stated destination for evidence of later residence. Keep the sponsor’s earlier residence and the relative’s later arrival as separate events [S1 @2026-12-11] [S5 @2026-12-11].
 
+MyHeritage’s 2022 announcement for *Brazil, São Paulo Immigration Cards* describes cards processed on arrival, chiefly at the Port of Santos. Most records in the announced collection date from 1888 to 1960. [S17]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The name query sends the traveler’s name to MyHeritage’s *Brazil, São Paulo Immigration Cards* search. Verify current access and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while access, return scope or permissions remain unresolved. The researcher manually searches and compares these records. External AI follow-up uses only permitted independent records and notes free of MyHeritage content. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the arrival port or date is still unknown and the researcher verifies current access to the collection announced in 2022, have the researcher manually search MyHeritage’s *Brazil, São Paulo Immigration Cards* by the traveler’s name. The researcher manually compares a candidate’s birth details or parents with independently supported evidence and uses any recorded arrival place and date to narrow the passenger-list search. After a miss, log the collection searched and leave the arrival open. [S17]
+
 ## Work around missing arrival records
 
 For early nineteenth-century Rio, start with the Arquivo Nacional’s *Polícia da Corte* fonds, BR RJANRIO 0E [S12 @2026-12-19]. For passport presentation Barbosa cites *Apresentação de Passaportes de Portugueses na Polícia*, códice 378, and the foreign passport series, códice 381, volumes 1–16 [S10 @2026-12-19]. Her Rio table includes Portuguese entries from códice 381, so check whether each applicable volume covers the target date and event before treating either search as exhaustive [S10 @2026-12-19]. Log the volume, dates and event searched.
