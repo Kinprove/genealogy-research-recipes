@@ -30,7 +30,7 @@ A shoulder title may point to a regiment. When artefacts leave the identity unre
 
 **Privacy gate:** <!-- privacy-gate: contact --> Before sending a general inquiry, verify the Joint Casualty and Compassionate Centre Commemorations team’s published email shown below and reply scope. Clear all identifying data in the exact message for disclosure to that team, including the sender’s reply address and any name or signature, and obtain permission from every living person identified. Keep the question local if access, destination, return scope or permission is uncertain. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Check **Contact us** on the MOD’s *Who we are* page for the Joint Casualty and Compassionate Centre Commemorations team’s published email. Keep casualty names, recovery locations, service records, family details and attachments local while case intake requirements are unverified. After clearing the checkpoint and obtaining the user’s specific approval of the exact inquiry, email `DBS-MODWarDetectives@mod.gov.uk` to ask for general recovered-remains intake instructions. [S2 @2026-12-22]
+Check **Contact us** on the MOD’s *Who we are* page for the Joint Casualty and Compassionate Centre Commemorations team’s published email. Keep casualty names, recovery locations, service records, family details and attachments local while case intake requirements are unverified. After clearing the checkpoint and obtaining the user’s specific approval of the exact inquiry, email `DBS-MODWarDetectives@mod.gov.uk` to ask for general recovered-remains intake instructions. If the user declines, send nothing and keep the draft local. [S2 @2026-12-22]
 
 ## An existing unknown grave
 

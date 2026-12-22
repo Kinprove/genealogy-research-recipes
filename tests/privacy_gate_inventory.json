@@ -20364,7 +20364,7 @@
   "recipe": "scottish-emigrant-home-parish.md"
  },
  {
-  "action": "Enter and submit each query in the ScotlandsPeople form.",
+  "action": "The researcher enters and submits each query in the ScotlandsPeople form.",
   "checkpoint": "Before each submission to the Scotland’s People Crofters and Cottars (Napier Commission) form, clear the exact surname, forename, gender, county, parish, estate, township or locality, and proprietor name or title that will be sent. Check every populated field for identifying data and obtain permission from each living person whose data would be sent as an additional condition. Keep any uncleared terms local. Verify the destination, exact return scope and access for each variant and keep the query local if any condition is unresolved.",
   "kind": "third-party-tool",
   "recipe": "scottish-highland-tenant-and-emigration-records.md"

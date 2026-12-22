@@ -26,7 +26,7 @@ Start with possible assisted voyages to Australia in 1852–1857. The guide list
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The passenger’s surname and forename, including variants, and any ship, arrival port, residence, estate, departure port or parish entered go to the Highland and Island Emigration Society passenger-list index on Scotland’s People. Verify the destination, access and exact result scope. Before each submission, clear all identifying data for that destination and also obtain permission from every living person whose identifying data would be sent. Keep the query local if any of these checks remain unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Search the Scotland’s People passenger-list index by surname or forename, using spelling variants and any known ship, arrival port, residence or estate as needed. Departure port and parish are available as filters after the initial search. [S1 @2026-12-20]
+Have the researcher search the Scotland’s People passenger-list index by surname or forename, using spelling variants and any known ship, arrival port, residence or estate as needed. Departure port and parish are available as filters after the initial search. [S1 @2026-12-20]
 
 The National Records of Scotland holds the Society passenger lists under reference HD4/5. Confirm the catalogue description and access conditions for the item you need. [S1 @2026-12-20]
 
