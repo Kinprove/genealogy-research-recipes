@@ -15,8 +15,23 @@
 
 - **S8:** [Family history research outline, Tracing LDS Families](https://files.lib.byu.edu/family-history-library/research-outlines/NonGeographic/TracingLDSFamilies.pdf#page=25). Physical PDF page 25 read 2026-12-21, right column, Genealogical Surveys. Lists the title, 1924–1929 survey series, book number, the Early Church Information File index, and two- or four-page forms.
 
+- **S9:** [www.archives.gov — “Best Practices for Transcription,” under “Type what you see” and “Formatting,” and the black- and b](https://www.archives.gov/citizen-archivist/transcribe/tips). Retrieved 2026-12-20 UTC. “Best Practices for Transcription,” under “Type what you see” and “Formatting,” and the black- and blue-ink example under “Tips for stamps and other unique features”
+
+- **S10:** [churchhistorylibrary.churchofjesuschrist.org — general church history](https://churchhistorylibrary.churchofjesuschrist.org/guides/general-church-history?lang=eng). Retrieved 2026-12-21 UTC. Public source text
+
+- **S11:** [www.familysearch.org — 2078505](https://www.familysearch.org/en/search/collection/2078505). Retrieved 2026-12-22 UTC. Public FamilySearch collection page shows named query fields. Exact identifying values and destination clearance before entry, including deceased person.
+
+- **S12:** [www.familysearch.org — whats new search records at home](https://www.familysearch.org/en/blog/whats-new-search-records-at-home). Retrieved 2026-12-22 UTC. FamilySearch official article states historical name search includes indexed records only. Use this to preserve uninspected alphabetical card images as an open route.
+
+- **S13:** [churchhistorylibrary.churchofjesuschrist.org — journal history of the church](https://churchhistorylibrary.churchofjesuschrist.org/accessing-our-records/frequently-used-collections/journal-history-of-the-church?lang=eng). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Sources S1–S5 — Third-party sources paraphrased with attribution (adapted)
 - BYU Family History Library (S6–S7) — Archival research guide paraphrased with attribution (adapted)
 - Family history research outline, Tracing LDS Families (S8) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — “Best Practices for Transcription,” under “Type what you see” and “Formatting,” and the black- and b (S9) — Source material paraphrased with attribution (adapted)
+- churchhistorylibrary.churchofjesuschrist.org — general church history (S10) — Source material paraphrased with attribution (adapted)
+- `www.familysearch.org` — 2078505 (S11) — Source material paraphrased with attribution (adapted)
+- `www.familysearch.org` — whats new search records at home (S12) — Source material paraphrased with attribution (adapted)
+- churchhistorylibrary.churchofjesuschrist.org — journal history of the church (S13) — Source material paraphrased with attribution (adapted)

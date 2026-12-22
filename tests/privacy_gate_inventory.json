@@ -20344,5 +20344,197 @@
   "kind": "request",
   "action": "send the cleared reproduction request for the exact file part and pages",
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
+ },
+ {
+  "action": "select **Upload GEDCOM file** and open the synthetic `.ged`",
+  "checkpoint": "Review the entire synthetic `.ged`, including its filename, metadata and record fields, before opening it in GEDminer’s signed-out browser analyzer. Include derived place fields and any Tree Health percentages, counts and fingerprint in the transfer review. Use invented data throughout. Before any identifying data is submitted, verify the exact service destination, recipients, access and return scope, clear all identifying data for those recipients, and separately obtain any required living-person permission. Keep real files local while any part of that check is unresolved. Include all normalized place text, the visible map area, connection information, fingerprint, rate-limit identifier and error reporting in the check.",
+  "kind": "third-party-tool",
+  "recipe": "gedminer-census-gap-audit.md"
+ },
+ {
+  "action": "save the parsed analysis to the approved account",
+  "checkpoint": "Before any account storage begins, review the entire GEDCOM and the complete parsed analysis, including every name, date, place, family relationship and associated metadata that would be sent. Verify the exact GEDminer account and managed storage destination, effective recipients and access, what the account can retrieve, and retention. Obtain the user’s authorization and clear all identifying data for that scope before submission, with any required living-person permission as an additional condition. Keep the analysis local if any part is unresolved. Clear shared gazetteer contributions, place memberships, all automatic metrics, map and error exchanges as well as account storage. Verify the registration flow before it starts and do not register or save while any permission or return scope remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "gedminer-census-gap-audit.md"
+ },
+ {
+  "action": "Export a fresh GEDCOM to a local file.",
+  "checkpoint": "Before exporting, confirm the exact records, names, dates, places, relationships, notes, sources and metadata included in the export and the destination file on the user’s device. Clear all identifying data for that local export and obtain any required living-person permission separately.",
+  "kind": "export",
+  "recipe": "gedminer-census-gap-audit.md"
+ },
+ {
+  "action": "open the fresh export in the signed-out GEDminer analyzer",
+  "checkpoint": "Clear each new analysis separately. Review the entire fresh `.ged`, its filename and metadata, any derived place fields, and Tree Health percentages, counts and fingerprint. Verify each transfer, the exact GEDminer service destination and signed-out access, the recipients, return scope and retention. Confirm the user authorizes the transfer and clear all identifying data before submission. Obtain any required living-person permission separately. Keep the export local while any part is unresolved. Include normalized place lookups, external map tiles, rate-limiting identifiers and error reporting; use a synthetic file while any actual transfer is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "gedminer-census-gap-audit.md"
+ },
+ {
+  "action": "choose **Add layer** and name the layer.",
+  "checkpoint": "Verify the exact map, account, layer title, audience, edit rights and effective recipients. Clear every identifying detail in the title for that audience and obtain any required living-person permission. Require specific approval for the new layer.",
+  "kind": "publish",
+  "recipe": "google-my-maps-genealogy-events.md"
+ },
+ {
+  "action": "For each cleared file, click **Import** in its intended layer, choose the spreadsheet and click **Select**.",
+  "checkpoint": "Before each upload to Google My Maps, verify the exact map, layer, Google account, access settings, audience and effective recipients. Review and clear the entire file and effective dataset, including filename, headers, every row and column, names, titles, dates, addresses, place names, coordinates and other identifying details. Confirm authorization for the whole upload and obtain any required living-person permission separately. Keep the file local if any content, destination, access or recipient remains unverified.",
+  "kind": "upload",
+  "recipe": "google-my-maps-genealogy-events.md"
+ },
+ {
+  "action": "Choose the location column to position the placemarks and the title column to label them.",
+  "checkpoint": "Before assigning the columns, verify the exact location and title fields and the row-by-row associations they will display in the intended Google My Maps layer and account. Clear all identifying data that the association exposes, including names, event details, addresses and any derived map positions, for everyone with access to that map. Obtain any required living-person permission separately. Keep the associations local if the fields, resulting display, destination or access cannot be verified.",
+  "kind": "link",
+  "recipe": "google-my-maps-genealogy-events.md"
+ },
+ {
+  "action": "open **Style** on the populated layer",
+  "checkpoint": "Verify the exact map, layer, account and audience. Clear the complete resulting display, including names, event types, labels and location associations, for all recipients, and obtain any required living-person permission. Require approval for the exact style edit.",
+  "kind": "publish",
+  "recipe": "google-my-maps-genealogy-events.md"
+ },
+ {
+  "action": "transfer the linked source file through the approved file-sync service to the expected folder on the second computer",
+  "checkpoint": "Verify the exact whole file, including its filename and embedded metadata, the file-sync account and shared-folder access, and the receiving computer and folder. Confirm the transfer scope in both directions and your right to copy the file. Clear all identifying data for those destinations and obtain any required living-person permission before transfer.",
+  "kind": "upload",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "Choose **Verify Server** to test the WebDAV connection.",
+  "checkpoint": "Confirm the exact WebDAV endpoint and account, which credentials and identifying data the test will send, and exactly what the server will return or change. Verify authorized access, clear all identifying data for that endpoint, and obtain any required living-person permission before testing.",
+  "kind": "request",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "Run a manual sync on the source device and check for errors.",
+  "checkpoint": "Before each attempt, verify every library the command can sync and the exact Zotero account, group audience, and Zotero File Storage or WebDAV destination. Confirm the full send and return scope for metadata, linked paths, notes, annotations, enabled full-text content, and whole attachments. Verify access and copying rights, clear all identifying data for every recipient, and obtain any required living-person permission before syncing.",
+  "kind": "upload",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "open the attachment in the Zotero web library to verify the upload",
+  "checkpoint": "Verify the exact Zotero web account, personal or group library, attachment record, and authorized receiving device. Confirm which sign-in and item data the request sends and the exact page and whole file it can return. Clear all identifying data in that exchange and obtain any required living-person permission before opening.",
+  "kind": "request",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "Check the WebDAV server folder for matching `.prop` and `.zip` files.",
+  "checkpoint": "Verify the exact WebDAV endpoint, account, and server folder. Confirm which credentials and folder identifiers the request sends and exactly which directory entries it returns to the authorized device. Clear all identifying data in that exchange and obtain any required living-person permission before accessing the server.",
+  "kind": "request",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "Run a manual sync on the receiving device and check for errors.",
+  "checkpoint": "Verify the receiving device, every library this command can sync, the exact Zotero account and group audience, and the file-storage endpoint. Confirm everything this device may send or receive, including metadata, linked paths, notes, annotations, enabled extracted text, and whole attachments. Clear all identifying data for every destination, verify access and copying rights, and obtain any required living-person permission before syncing.",
+  "kind": "upload",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "double-click the stored attachment itself",
+  "checkpoint": "Verify the exact attachment, Zotero account and library, Zotero File Storage or WebDAV endpoint, and receiving device. Confirm the account and attachment identifiers sent and the exact whole file returned. Verify access and download rights, clear all identifying data in the exchange, and obtain any required living-person permission before opening.",
+  "kind": "request",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "choose **Reset File Sync History** under **Sync → Reset** for that library",
+  "checkpoint": "Verify the affected library, desktop, account, storage endpoint, and group access. Confirm the full recheck and follow-up sync scope, including every attachment that could be uploaded or downloaded and any other data exchanged. Verify rights, clear all identifying data for each destination, and obtain any required living-person permission before resetting.",
+  "kind": "upload",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "Right-click the browser’s Zotero save button, or click and hold in Safari, and choose **Save to Zotero (Web Page with Snapshot)**.",
+  "checkpoint": "Verify Zotero Connector’s access to the exact page, the page address and metadata it handles, and the full contents it will capture and return. Confirm the exact local Zotero library and collection with sync off and verify that the capture stays local. Confirm copying rights, clear all identifying data in the capture, and obtain any required living-person permission before saving.",
+  "kind": "third-party-tool",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "click the **URL** label beside the address",
+  "checkpoint": "Verify the exact original site and page address, including any query parameters and redirects. Confirm what identifying data the address or browser session will send and the exact page or files that may return. Verify access, clear all identifying data in the request, and obtain any required living-person permission before visiting.",
+  "kind": "request",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "choose **File → Export PDF…** in the library view or **Save As…** in the PDF reader to save a separate copy with embedded annotations",
+  "checkpoint": "Verify the exact source PDF, the full contents and annotations to be exported, and the approved local, non-synced destination folder and filename. Confirm copying rights, preserve the original, clear all identifying data in the copy for that destination, and obtain any required living-person permission before exporting.",
+  "kind": "export",
+  "recipe": "zotero-genealogy-source-file-recovery.md"
+ },
+ {
+  "action": "enter the deceased person’s approved names in **First Names** and **Last Names** and select **Search**.",
+  "checkpoint": "Before entering anything, clear the exact given names and surnames, including all identifying data about the deceased person, for submission to FamilySearch’s Early Church Information File search. Verify the destination, collection scope of the returned results and authorized access. Obtain any required living-person permission separately. Keep the query local if any of these checks remain open.",
+  "kind": "third-party-tool",
+  "recipe": "early-latter-day-saint-membership-recovery.md"
+ },
+ {
+  "action": "send the relative a brief note that opens with how you are related.",
+  "checkpoint": "Before sending, verify the relative’s identity and the contact route under the Living people rule. Clear the exact invitation for that recipient, including the sender’s name, family relationship, proposed topic and every identifying detail. Leave out identifying details about other living people and obtain any required living-person permission separately. Keep the invitation local if the recipient, route or permissions cannot be verified. Obtain the user’s specific approval for the exact invitation before sending.",
+  "kind": "contact",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "use **Add questions** in the authorized MyStories project to add a suggested prompt, or use **Add your own question** to enter a focused one.",
+  "checkpoint": "Before adding a question, verify the MyStories project and who can see or receive its prompts. Clear the exact question, including every name, relationship, date and other identifying detail it contains, for that project and its audience. Obtain any required living-person permission separately. Keep the draft local if the project, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release.",
+  "kind": "third-party-tool",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "Open its three-dot menu, choose **Edit question** and enter the approved translation.",
+  "checkpoint": "Before changing the question, verify the exact MyStories project, question and prompt audience. Clear the translated text and all identifying details it conveys for MyStories and everyone who can see or receive it. Obtain any required living-person permission separately. Keep the translation local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release.",
+  "kind": "third-party-tool",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "send the approved addition as a reply to the same MyStories prompt email.",
+  "checkpoint": "Before replying, verify the MyStories reply address, intended story and who can read it, including any gift giver with account access. Clear the exact reply body, quoted thread and sender address, including every identifying detail in them, for that destination and audience. Leave out attachments and obtain any required living-person permission separately. Keep the reply local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release.",
+  "kind": "upload",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "Select **Edit story** and enter the approved revision.",
+  "checkpoint": "Before editing, verify the exact MyStories story and who can read it. Clear the revised text and all identifying details it would send or make visible in that story. Obtain any required living-person permission separately. Keep corrections local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release.",
+  "kind": "upload",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "select **Add photo** and choose the approved image from the device.",
+  "checkpoint": "Before selecting the file, verify the exact MyStories project and story and who can see its photos. Clear the image, filename and embedded metadata, including all faces and identifying details, for upload to that story and access by its audience. Obtain any required living-person permission separately. Keep the photo local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release.",
+  "kind": "upload",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "enter the approved caption there.",
+  "checkpoint": "Before entering the caption, verify the intended photo, story and audience. Clear the exact caption and all names, dates, places and other identifying details it contains for that MyStories story and audience. Obtain any required living-person permission separately. Keep the caption local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release.",
+  "kind": "upload",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "download the approved PDF to the user’s device and open the saved file to check it.",
+  "checkpoint": "Before downloading, verify that the PDF contains the intended book interior. Clear its complete contents, including the story text, photos, captions and every identifying detail, for storage on the user’s device. Confirm authorized access to the saved copy and obtain any required living-person permission separately. Leave the PDF in the authorized account if its contents, destination, access or permissions cannot be verified. Verify the destination is private local storage outside synchronization or backup. Obtain the user’s specific approval of the exact whole-file export.",
+  "kind": "export",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "use the individual story pages to select the approved recordings, then enable **Add recording QR codes** under **Recordings** at **Choose content**.",
+  "checkpoint": "Before selecting clips or enabling codes, clear the exact MyStories recordings, voices, testimony, story titles and all identifying details for access through the printed book’s QR codes. Verify which clips or recording list the codes can open and confirm the participants’ release covers everyone who could receive a book or a copy of a code, since playback can open without sign-in. Obtain any additional required permission for identifiable living people. Omit the codes and keep the recording references local if playback scope, access or permission is uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release.",
+  "kind": "publish",
+  "recipe": "family-interviews-and-oral-tradition.md"
+ },
+ {
+  "action": "search the New Orleans City Archives’ digitized collection of Parish Court emancipation petitions (1813–1843) by the name of the person for whom freedom was sought.",
+  "checkpoint": "Before submitting the historical name of the person for whom freedom was sought to the New Orleans City Archives’ digitized Parish Court emancipation-petition search, verify access and confirm the search returns matches from the 1813–1843 petition series. Clear all identifying data for that destination before submission. Also obtain permission from each living person whose identifying data would be sent. Keep the query local if the destination, exact result scope, access or permissions cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "us-freedpeople-record-recovery.md"
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "submit the approved name to the National Archives Catalog",
+  "checkpoint": "Verify the official NARA catalogue destination, authorized access and the exact return scope, including identifying fields and record links that may be returned. Clear the exact name and all identifying data sent with the query, and obtain any required living-person permission before submission. Keep the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "contact",
+  "action": "ask that office about access to the matched item using only the cleared details",
+  "checkpoint": "Verify the NARA office listed under Archived Copy for the matched item, the applicable access conditions and the exact scope of any reply or record release. Clear every identifying detail in the message for that office, including the item identifier, any subject name and your reply address. Obtain any required living-person permission before sending. Keep the inquiry local if any condition remains unresolved. Obtain the user’s specific approval of the exact inquiry before sending."
  }
 ]

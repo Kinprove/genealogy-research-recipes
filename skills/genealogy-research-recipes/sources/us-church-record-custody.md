@@ -314,7 +314,7 @@ The four-state negative ledger, the candidate register fields, the order of step
 
 - **S169:** DC History Center, [Dumbarton United Methodist Church collection (MS 0613)](https://dchistory.org/assets/uploads/ms0613.pdf#page=5). Membership series descriptions read 2026-12-12. The finding aid lists bound registers and directories separately and describes member names and addresses in the directories. Individual directory entries were not inspected.
 
-- **S170:** Nicole Elder Dyer, Family Locket, [Back to the Basics with Marriage Records Part 3: Church Marriage Records](https://familylocket.com/back-to-the-basics-with-marriage-records-part-3-church-marriage-records/), published 2023-06-10. Community article’s archive guidance and Cowley citation read 2026-12-12. Dyer suggests checking the Church History Library’s catalog for digitization and research access and uses Cowley’s book to illustrate the route. The linked catalog image did not open during review.
+- **S170:** Nicole Elder Dyer, Family Locket, [Back to the Basics with Marriage Records Part 3: Church Marriage Records](https://familylocket.com/back-to-the-basics-with-marriage-records-part-3-church-marriage-records/), published 2023-06-10. Community article’s archive guidance and Cowley citation read 2026-12-12. Dyer suggests checking the Church History Library’s catalog for digitization and research access and uses Cowley’s book to illustrate the route. The linked catalog image did not open during review. Retrieved 2026-12-20 UTC. Introduction, paragraph beginning “Civil marriage records often name”
 
 - **S171:** Church History Library, [Answers to Common Questions About the Church History Catalog](https://churchhistorylibrary.churchofjesuschrist.org/catalog/common-questions?lang=eng). Catalog search, collection description and access guidance read 2026-12-12. The library explains that searches match descriptions and that entries distinguish digital, limited digital access and non-digital material.
 
@@ -384,6 +384,12 @@ The four-state negative ledger, the candidate register fields, the order of step
 
 - **S204:** [Reading Conference, Lutherans in Berks County, index to map](https://upload.wikimedia.org/wikipedia/commons/d/d5/Lutherans_in_Berks_county%3Btwo_centuries_of_continuous_organized_church_life%2C_1723-1923._%28IA_lutheransinberks00evan%29.pdf#page=23). Printed p. 15, index to map, read in retrieved PDF text 2026-12-21. Distinguishes the Bethany locations. Building use in a target year not checked.
 
+- **S205:** [More Enslaved People Emerge in Story of James Madison Flake: “Break Off the Shackles”](https://genealogyjustask.substack.com/p/more-enslaved-people-emerge-in-story). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S206:** [static1.squarespace.com — VA250 Project Summary](https://static1.squarespace.com/static/5f6ac72e6d8e7d3a7603d719/t/68b848536c13fc4122c967f1/1756907603589/VA250_Project_Summary.pdf#page=6). Retrieved 2026-12-20 UTC. VA250 Project Summary, PDF p. 6, Broad Run Baptist Church dismissal paragraph. The 1774 example is in the numbered extracts, item 18.
+
+- **S207:** [familylocket.com — rlp 274 church marriage records](https://familylocket.com/rlp-274-church-marriage-records/). Retrieved 2026-12-20 UTC. Publisher’s transcript, Diana Elder at 13:25, discussing the 1835 Church of England marriage at Chorley
+
 ## Credits
 
 - Family History Fanatics, Genealogy Research: How to Research When Records Have Scanty information (2020-12-05) — Short quotation for attribution and commentary; source rights retained by the presenter (quoted)
@@ -421,3 +427,6 @@ The four-state negative ledger, the candidate register fields, the order of step
 - Diana Elder’s Family Locket video and Bowling Green State University’s county bibliography (S197–S198) — Research lead and catalogue guidance paraphrased with attribution, with applicable source rights retained (adapted)
 - Nicole Elder Dyer’s Family Locket article, the Family History Library research outlines, Julie Merrill’s handout and FamilySearch Library’s Special Collections guide (S199–S203) — Research advice, chronology and access guidance paraphrased with attribution, with applicable source rights retained (adapted)
 - Reading Conference, Lutherans in Berks County, index to map (S204) — Source material paraphrased with attribution (adapted)
+- More Enslaved People Emerge in Story of James Madison Flake: “Break Off the Shackles” (S205) — Source material paraphrased with attribution (adapted)
+- static1.squarespace.com — VA250 Project Summary (S206) — Source material paraphrased with attribution (adapted)
+- familylocket.com — rlp 274 church marriage records (S207) — Source material paraphrased with attribution (adapted)

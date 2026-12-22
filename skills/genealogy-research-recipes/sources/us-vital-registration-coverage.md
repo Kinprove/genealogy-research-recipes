@@ -461,6 +461,18 @@ Not verified:
 
 - **S236:** [Texas Department of State Health Services, Birth and Death Indexes](https://www.dshs.texas.gov/vital-statistics/death-records/birth-death-indexes). Available Digital Indexes description read 2026-12-21. Specifies event-year and alphabetic surname arrangement and fields, including any given name or initials. Retrieved 2026-12-20. The field list for birth and death index entries; edition layout and entries require their own inspection.
 
+- **S237:** [forms.sos.ri.gov — VitalRecordsOrderForm](https://forms.sos.ri.gov/VitalRecordsOrderForm). Retrieved 2026-12-20 UTC. Vital Records Order Form, Municipal Registrations entry at lines 20–21 and clerk certification direction at line 26.
+
+- **S238:** [www.familysearch.org — 1935519](https://www.familysearch.org/en/search/collection/1935519). Retrieved 2026-12-22 UTC. FamilySearch collection 1935519 Ohio Jefferson County Court Records 1797–1947. Birth and probate collection; confirm actual volume and year.
+
+- **S239:** [www.wcgsohio.org — e3db85 5360bc90942c4616af9da450154a83f5](https://www.wcgsohio.org/_files/ugd/e3db85_5360bc90942c4616af9da450154a83f5.pdf#page=1). Retrieved 2026-12-22 UTC. Warren County Genealogical Society Vital Records: Births, PDF p.1 dated 10 September 2025, Warren County early probate birth registers 1867–1908 span two pages. Retrieved 2026-12-22 UTC. Same Warren County guide p.1, lists child birthplace and parents’ residence as distinct fields that vary over time. Do not assign coverage to all Ohio registers.
+
+- **S240:** [www.freereg.org.uk — entering data from registers](https://www.freereg.org.uk/information-for-transcribers/entering-data-from-registers#dates). Retrieved 2026-12-20 UTC. General guidance, Dates, bullet beginning “if the year is missing”
+
+- **S241:** [www.freereg.org.uk — entering data from registers](https://www.freereg.org.uk/information-for-transcribers/entering-data-from-registers). Retrieved 2026-12-20 UTC. FreeREG, “General guidance,” subsections “Illegible or not clear?” and “Dates,” especially the bullet for a missing year.
+
+- **S242:** [nancysfamilyhistoryblog.blogspot.com — August 15, 2021 post, transcription of Jefferson County volume 3, page 104, viewer image 193, entry 828](https://nancysfamilyhistoryblog.blogspot.com/2021/08/). Retrieved 2026-12-20 UTC. August 15, 2021 post, transcription of Jefferson County volume 3, page 104, viewer image 193, entry 828, final field
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -527,3 +539,9 @@ Not verified:
 - FamilySearch and Rhode Island Department of State, State Archives (S233–S234) — Indexing instructions and record definitions paraphrased with attribution (adapted)
 - Rhode Island State Archives (S235) — Family-history referral paraphrased with source attribution (adapted)
 - Texas Department of State Health Services, Birth and Death Indexes (S236) — Source material paraphrased with attribution (adapted)
+- forms.sos.ri.gov — VitalRecordsOrderForm (S237) — Source material paraphrased with attribution (adapted)
+- `www.familysearch.org` — 1935519 (S238) — Source material paraphrased with attribution (adapted)
+- `www.wcgsohio.org` — e3db85 5360bc90942c4616af9da450154a83f5 (S239) — Source material paraphrased with attribution (adapted)
+- `www.freereg.org.uk` — entering data from registers (S240) — Source material paraphrased with attribution (adapted)
+- `www.freereg.org.uk` — entering data from registers (S241) — Source material paraphrased with attribution (adapted)
+- nancysfamilyhistoryblog.blogspot.com — August 15, 2021 post, transcription of Jefferson County volume 3, page 104, viewer image 193, entry  (S242) — Source material paraphrased with attribution (adapted)

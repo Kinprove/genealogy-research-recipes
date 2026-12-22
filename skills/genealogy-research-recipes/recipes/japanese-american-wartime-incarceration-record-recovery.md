@@ -18,6 +18,20 @@ router: {"section": "United States", "group": "Land, courts, law and government"
 
 Start with an independently supported person, a date or wartime locality clue, and any known center or internment category. Keep WRA relocation-center records and DOJ enemy-alien files as separate record series.
 
+## Find individual and family files
+
+Record the person’s birth date and place, pre-incarceration residence, household names and each known camp with its administering agency. Members of a WRA family usually share the same five digits in their individual numbers, with a letter indicating each person’s position in the family. Compare the numbers with names and other known details. For military service or federal employment, keep the service branch or employing agency as a lead to personnel records. [S1]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the official NARA catalogue destination, authorized access and the exact return scope, including identifying fields and record links that may be returned. Clear the exact name and all identifying data sent with the query, and obtain any required living-person permission before submission. Keep the query local if any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Some individual files are searchable by name in the National Archives Catalog. After independently clearing the catalogue-query checkpoint, submit the approved name to the National Archives Catalog. Compare any candidate entry with the birth, residence, family and camp details in your notes, and save the matched item’s identifier. [S1 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: contact --> Verify the NARA office listed under Archived Copy for the matched item, the applicable access conditions and the exact scope of any reply or record release. Clear every identifying detail in the message for that office, including the item identifier, any subject name and your reply address. Obtain any required living-person permission before sending. Keep the inquiry local if any condition remains unresolved. Obtain the user’s specific approval of the exact inquiry before sending. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a matched item, identify the NARA office listed under **Archived Copy**. After obtaining specific user approval for the exact inquiry and clearing the contact checkpoint, ask that office about access to the matched item using only the cleared details. [S1 @2026-12-20]
+
+For a stay at a temporary assembly center, check the family-file lead in NARA’s Western Defense Command and Wartime Civil Control Administration records, Record Group 499. A catalog miss leaves unexamined files and unresolved camp transfers open. [S1 @2026-12-20]
+
 ## WRA intake and departure evidence
 
 For a person independently known to have been born in a WRA camp, go directly to the [gated WRA case-file request procedure](us-national-archives-finding-aids-and-microfilm.md#search-electronic-records-by-field). NARA says the AAD database generally omits camp births. [S4 @2026-12-21]

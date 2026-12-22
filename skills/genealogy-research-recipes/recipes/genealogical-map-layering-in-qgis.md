@@ -30,6 +30,8 @@ Open the historical map in Georeferencer and pair reference points on the scan w
 
 Keep the historical features and the research locations on separate layers. Select and overlay the layers for a visual comparison. Use Intersection where you need to create a vector layer of the overlapping features for further comparison. Preserve the layer dates with the result. [S2 @2026-12-11] [S4 @2026-12-11]
 
+On the historical layer, transcribe a verified census road name as written and label it with the source date. Present offensive wording as a quotation from the record. Pair a dated historical name with a modern name only after evidence ties them to the same feature. If the census margin places households along a road, show that extent and leave individual dwelling locations and any unverified match to a modern road open. [S6]
+
 ## Export the map
 
 **Privacy gate:** <!-- privacy-gate: export --> A map can contain the plotted addresses and labels of people in the research table. The image or PDF goes to a file on the user's own device. Apply the privacy gate in the skill before exporting and keep the figure local.

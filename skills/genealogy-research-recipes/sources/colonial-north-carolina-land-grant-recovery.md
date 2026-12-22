@@ -1,6 +1,6 @@
 ## Sources
 
-- **S1:** [Family Tree Magazine, May/June 2021, Land in the Old North State](https://familytreemagazine.com/wp-content/uploads/woocommerce_uploads/2021/04/Family_Tree_Magazine_May-Jun-2021-k1dmag.pdf?x44808=#page=43). Retrieved 2026-12-21. Original PDF physical p. 43, printed p. 39, right column; colonial granting authorities, typical headright allowance, and printed headright name index.
+- **S1:** [Family Tree Magazine, May/June 2021, Land in the Old North State](https://familytreemagazine.com/wp-content/uploads/woocommerce_uploads/2021/04/Family_Tree_Magazine_May-Jun-2021-k1dmag.pdf?x44808=#page=43). Retrieved 2026-12-21. Original PDF physical p. 43, printed p. 39, right column; colonial granting authorities, typical headright allowance, and printed headright name index. Retrieved 2026-12-22 UTC. Physical PDF page 43
 
 - **S2:** [NCpedia, Granville Grant and District](https://www.ncpedia.org/granville-grant-and-district). Retrieved 2026-12-20. “Granville Grant and District,” penultimate body paragraph, immediately after the agent names.
 
@@ -16,6 +16,8 @@
 
 - **S8:** [NC Land Grants, Land Grant Card Catalog Images](https://nclandgrants.com/cards/). Retrieved 2026-12-22. Card catalog descriptions and No County Given alphabetical images. Individual card contents were not inspected.
 
+- **S9:** [familytreemagazine.com — north carolina genealogy research guide](https://familytreemagazine.com/us/north-carolina-genealogy-research-guide/). Retrieved 2026-12-22 UTC. Public source text
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -27,3 +29,4 @@
 - State Archives of North Carolina, DOC Search Guides (S6) — Source material paraphrased with attribution (adapted)
 - NC Land Grants, January 2022 missing-grants release (S7) — Source material paraphrased with attribution (adapted)
 - NC Land Grants, Land Grant Card Catalog Images (S8) — Source material paraphrased with attribution (adapted)
+- familytreemagazine.com — north carolina genealogy research guide (S9) — Source material paraphrased with attribution (adapted)
