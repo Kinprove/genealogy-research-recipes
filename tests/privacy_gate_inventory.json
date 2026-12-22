@@ -20448,6 +20448,12 @@
   "recipe": "wayback-genealogy-site-recovery.md"
  },
  {
+  "action": "open the replay from the CDX result and inspect it",
+  "checkpoint": "Before opening a replay from a CDX result, verify the exact replay address, its receiving host and any redirect, including a fallback to the live site. Clear every identifying path and query value for each destination and obtain permission from each living person identified. If the user declines or any check fails, leave the replay unopened.",
+  "kind": "link",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
   "action": "open the verified replay and inspect it",
   "checkpoint": "Before opening a Save Page Now success link or any other replay of the saved page, verify the exact replay address, its receiving host and any redirect, including a fallback to the live site. Clear every identifying path and query value for each destination and obtain permission from each living person identified.",
   "kind": "link",
