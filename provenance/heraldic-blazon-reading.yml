@@ -1,0 +1,6 @@
+schema: 1
+sources:
+  - {"id":"S1","kind":"pdf","urls":["https://www.gg.ca/sites/default/files/media/Heraldry/pdf/heraldry-kit-en.pdf#page=16"],"published":null,"retrieved":"2026-12-21","access":"read","rights":null,"basis":"Retrieved 2026-12-21 UTC. Physical PDF page 16","entry_sha256":"0874179ee29d47423cba2eb40e82baeec69904ca7df991cb3dbe8dbf9a32a142","claims":["C-7855b040b9ea35","C-ade6f591a28e4d"],"review":"reviewed"}
+claims:
+  - {"id":"C-7855b040b9ea35","kind":"method","anchor":"If a family or branch entry has no illustration at hand, look for a written blazon. Copy its wording and record the edition and page. Note the field, figures, colours and stated positions. Keep unclear terms as printed until you can check them. If you find an illustration for the same entry, compare it with your reading. A match between coats of arms leaves descent unresolved. Verify the links between generations in records. [S1]","sources":["S1"],"checked":null,"stated_as":"fact","review":"reviewed"}
+  - {"id":"C-ade6f591a28e4d","kind":"example","anchor":"`Argent a cross Sable` describes a black cross on a white or silver field. [S1]","sources":["S1"],"checked":null,"stated_as":"observation","review":"reviewed"}

@@ -122,6 +122,10 @@ below calls for one question first, ask only that question.
    content, including when the user offers account access or a copy of the site's results.
    For GEDmatch, use [GM-04](recipes/gedmatch-practical-dna-workflows.md#before-starting) to keep
    permitted comparisons manual and stop prohibited collection.
+   For FreeCEN, [its terms](https://www.freecen.org.uk/terms-and-conditions) (checked 2026-12-20)
+   prohibit automated access, entry of search parameters through front-end programs or sites, and
+   reproduction of extracted data. The researcher searches and views pages by hand, and FreeCEN
+   transcriptions stay out of notes and outputs.
    For Geni, give the user the steps to carry out themselves and use independent records and
    notes free of Geni content, as
    [Geni, GENI-02](recipes/geni-practical-research-workflows.md#inputs-and-routing) describes.
@@ -279,6 +283,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
 - `recipes/fan-club-record-audit.md` — Use the records of friends, associates and neighbors to distinguish people with the same name and test proposed connections.
+- `recipes/eye-color-genealogical-evidence.md` — Date eye-color observations and assess what they can contribute to a parentage question.
+- `recipes/kinship-terms-and-pedigree-claims.md` — Evaluate nursing ties, attributed fatherhood and waka connections in family-history sources.
 
 ### AI and long projects
 
@@ -754,6 +760,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/english-chancery-equity-suit-recovery.md` — Find an English Court of Chancery dispute by party, then retrieve its pleadings, depositions, orders and decrees as separate records.
 - `recipes/english-nonregister-record-recovery.md` — Take an English or Welsh question past the parish register to poor-law, apprenticeship, church-court probate, dissenter and Catholic records.
 - `recipes/jersey-occupation-registration-card-recovery.md` — Trace a Jersey resident or child through German Occupation registration cards and household entries.
+- `recipes/england-wales-historical-electoral-register-recovery.md` — Locate surviving registers for England and Wales and use their dates, headings and qualifications to assess evidence of residence.
+- `recipes/english-copyhold-and-leasehold-recovery.md` — Read the estate wording, match deeds to manorial records and trace changes in tenure for a specific holding.
 - `recipes/england-wales-tithe-apportionment-recovery.md` — Pair a tithe map with its apportionment and trace the people, land and rent-charge recorded for a plot.
 - `recipes/guernsey-priaulx-newspaper-issue-recovery.md` — Use a dated extract to recover the newspaper title, issue date and item heading.
 - `recipes/london-apothecary-and-pharmacy-records.md` — Use occupation, place and date to find apprenticeship, licensing, career and pharmacy premises records.
@@ -779,6 +787,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/scottish-high-court-precognitions-trial-papers.md` — Find a Scottish High Court of Justiciary criminal case in the precognitions, trial papers and minute books, and read what each record does and does not show.
 - `recipes/scottish-highland-tenant-and-emigration-records.md` — Identify the estate and proprietor, find rentals and tacks, and distinguish private estate papers from the Exchequer series for forfeited estates.
 - `recipes/scottish-railway-employment-record-recovery.md` — Trace a Scottish railway occupation to the company operating the line at the time and its surviving staff records.
+- `recipes/highland-and-island-emigration-society-records.md` — Find a Society passenger, identify the sailing and verify the arrival separately.
+- `recipes/scottish-emigrant-home-parish.md` — Use the Statistical Accounts to identify parish leads and check them against records naming the emigrant.
 
 ### Ireland
 
@@ -803,6 +813,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-defence-forces-personnel-file-recovery.md` — Identify the applicable access route and prepare the service details and proof required by Military Archives.
 - `recipes/irish-revolutionary-pension-and-medal-file-recovery.md` — Find service, dependant and medal claims, then trace the evidence and decisions in the associated files.
 - `recipes/limerick-local-authority-and-library-records.md` — Use the place, date and record type to find Limerick newspaper cuttings, directories and local government records.
+- `recipes/rms-leinster-casualty-and-survivor-recovery.md` — Identify the final voyage, check the reconstructed roster and test candidate matches against contemporary records.
+- `recipes/ulster-muster-roll-c1630.md` — Find a muster entry by county and estate, check what the return covers, and test leads in other records.
 
 ### Shared British and Irish records
 
@@ -821,6 +833,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
 - `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
 - `recipes/british-jewry-book-of-honour-recovery.md` — Find a British or Commonwealth service member in the British Jewry Book of Honour and read the named entry, plates and roll context.
+- `recipes/british-wartime-casualty-identification.md` — Assess evidence about recovered British service remains or a specific unknown war grave and identify the responsible agency.
 
 ## Recipes: Nordic countries
 
@@ -971,6 +984,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
 - `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
 - `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
+- `recipes/new-york-almshouse-admission-recovery.md` — Locate an admission card or ledger entry and use its residence, contact and age details to check census candidates.
+- `recipes/mount-vernon-enslaved-household-reconstruction.md` — Follow Fairfax court references, Custis estate divisions and Arlington land claims to trace individuals and families.
+- `recipes/cherokee-clan-claim-interpretation.md` — Use historical accounts and family records to interpret Cherokee kinship terms, clan labels and marriage claims.
+- `recipes/texas-state-marriage-index-and-verification.md` — Use the state index to locate a filing county and choose between a verification letter, an application photocopy and a certified license.
+- `recipes/rhode-island-vital-record-recovery.md` — Use Arnold’s entry conventions and book-and-page references to find the underlying town record.
+- `recipes/ohio-county-marriage-entry-reading.md` — Identify the oath, ceremony and filing dates from the clauses that record them.
 - `recipes/pennsylvania-bituminous-coal-mine-records.md` — Identify possible mine workings on WPA maps and locate inspection reports by year and district.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
 - `recipes/industrial-removal-office-record-recovery.md` — Use town reports and surveys to research Jewish communities in the United States.
@@ -1104,6 +1123,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-period-law-record-reading.md` — Read a U.S. record's legal terms, courts, bonds, age and inheritance rules under the law of its place and date.
 - `recipes/us-postal-mail-contract-recovery.md` — Find a nineteenth-century U.S. mail contractor’s dated award and itinerary through route registers, bid notices and postal reports.
 - `recipes/us-postmaster-appointments-and-office-sites.md` — Find a U.S. postmaster by office and date, distinguish appointment from confirmation, and locate the office in site reports.
+- `recipes/us-invention-patent-recovery.md` — Follow a name, keyword, patent number or Gazette entry to the U.S. document and verify the names and roles it records.
 - `recipes/minnesota-1918-fire-record-recovery.md` — Use photographs, a claims ledger lead and state relief files to trace the fire’s effects on a family.
 - `recipes/wpa-county-records-inventories.md` — Use a Historical Records Survey county inventory to establish which records were then observed and trace the series to its present holding office.
 - `recipes/california-gold-rush-record-recovery.md` — Find a Gold Rush resident in local mining claims, county assessments, newspapers and the California state census.
@@ -1192,6 +1212,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/japanese-diaspora-newspaper-and-community-records.md` — Follow leads through newspaper issues, volunteer profiles and museum collections.
 - `recipes/malaysian-name-and-title-reading.md` — Preserve the recorded name order and verify which elements identify a parent, surname or given name.
 - `recipes/taiwan-colonial-name-change-recovery.md` — Read a family name-change announcement and determine which household transcript you can obtain.
+- `recipes/eggsa-baptism-register-recovery.md` — Check register coverage, search the eGGSA baptism transcripts by town and role, and follow a candidate transcription to the underlying register.
 
 ## Recipes: Records by type
 
@@ -1206,6 +1227,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/lakonia-village-church-book-recovery.md` — Search indexed Lakonia village church entries and check the event type and village coverage before drawing conclusions from a miss.
 - `recipes/latter-day-saint-patriarchal-blessing-recovery.md` — Use the Church History Library’s family blessing process and distinguish a blessing’s historical identifiers from its religious lineage and counsel.
 - `recipes/amish-settlement-and-district-records.md` — Distinguish a settlement from its districts, and use dated directories and settlement correspondence to corroborate a historical household.
+- `recipes/latter-day-saint-journal-history-recovery.md` — Use the index to find a filing date, check access to the dated entry, and identify the source behind it.
+- `recipes/latter-day-saint-missionary-service-recovery.md` — Trace a deceased missionary’s service through profile citations, setting-apart registers, and mission-call correspondence.
 
 ### Deaths, burials and memorials
 
@@ -1215,6 +1238,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/memorial-card-and-coffin-plate-evidence.md` — Read a memorial, mourning or funeral card or a coffin plate from a family collection as evidence of a death and route its leads to the death's records.
 - `recipes/cemetery-monument-symbol-evidence.md` — Use a historical gravestone’s carving, emblem and form to guide a search for age, membership, occupation or the date of the monument.
 - `recipes/vienna-death-inspection-record-recovery.md` — Find a historical Vienna death in municipal lists or indexes and follow it to the original inspection record.
+- `recipes/church-memorial-dedication-recovery.md` — Use church histories, newspapers and archive finding aids to trace a memorial’s gift, dedication, installation and later whereabouts.
+- `recipes/funeral-guest-register-evidence.md` — Read sign-ins and tribute credits in context, and assess what a missing name can establish.
 
 ### Land, tax, probate and directories
 
@@ -1307,6 +1332,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/historical-photo-photoshop-repair-check.md` — Inspect a layered historic photo repair with visibility toggles and aligned Difference previews before accepting repaired regions.
 - `recipes/historical-postcard-issue-and-copy.md` — Match a postcard to a catalogue entry and distinguish original production, mailing and later custody.
 - `recipes/historical-valentine-evidence.md` — Use wording, inscriptions and corroborating records to identify people, objects and occasions in family papers.
+- `recipes/heraldic-blazon-reading.md` — Interpret a written description of a coat of arms and compare it with an illustration for the same entry.
 
 <!-- recipe-catalog:end -->
 

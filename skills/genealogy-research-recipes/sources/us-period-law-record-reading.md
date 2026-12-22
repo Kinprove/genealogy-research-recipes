@@ -594,6 +594,8 @@ The working order, the table of misreadings, the inference limits and the readin
 
 - **S545:** Karl Frederick Geiser, [Redemptioners and Indentured Servants in the Colony and Commonwealth of Pennsylvania](https://upload.wikimedia.org/wikipedia/commons/3/38/Redemptioners_and_indentured_servants_in_the_colony_and_commonwealth_of_Pennsylvania_%28IA_cu31924028830490%29.pdf#page=123). Frozen Appendix III, printed p. 115 (PDF p. 123), read 2026-12-20. The published Philadelphia Registry of Redemptioners extracts give the same consideration and different service terms for Catharina Sterki and Hans Ulrich Kaser, both bound on 5 November 1817. The underlying register, contracts and passage accounts were outside this review.
 
+- **S546:** [Devises, Bequests, and Heirs](https://genealogytipoftheday.com/index.php/2024/06/16/devises-bequests-and-heirs/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Diana Elder, Family Locket, S485 — Third-party rights retained, with the research lead paraphrased with attribution (adapted)
@@ -737,3 +739,4 @@ The working order, the table of misreadings, the inference limits and the readin
 - Bartholomew Sparrow and George Elliott Howard (S533, S535–S536) — Historical accounts and named record locators paraphrased with attribution. Reuse licence not verified (adapted)
 - Geiser (S543–S544) — Two published Philadelphia register extracts paraphrased with source attribution. Reuse licence not verified (adapted)
 - Geiser (S545) — Published Philadelphia register extracts paraphrased with attribution (adapted)
+- Devises, Bequests, and Heirs (S546) — Source material paraphrased with attribution (adapted)

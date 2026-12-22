@@ -89,6 +89,9 @@ Sources checked 2026-10-07. Practitioner cases supply examples and failure modes
 - **S83.** H. M. Alvares Correa, [The Alvares Correa Families of Curacao and Brazil: A Genealogical Study](https://www.academia.edu/49439425/Alvares_Correa_Curacao), The Hague, 1965, pp. 3–4, 8–9. Relevant genealogical study sections read 2026-12-12 UTC. The author compares a Curaçao settler's earlier marriage signatures with his later expanded surname and proposes a maternal source for the added component. The author leaves the mother's identity unresolved.
 - **S84.** Lea Gedalia, [Working by the Book in Sephardic Research: The Gedalia Family of Nis, Serbia](https://avotaynuonline.com/2020/03/working-by-the-book-in-sephardic-research-the-gedalia-family-of-nis-serbia/), *Avotaynu Online*, 2020-03-23. Relevant community case study sections read 2026-12-12 UTC. Gedalia compares given names across same-surname Sephardic branches, including branches researched in Amsterdam and Jamaica, to prioritize a possible ancestral connection. The article leaves several branches unconnected.
 
+- **S85:** [blog.familytreedna.com — r y2619 r m12205 ashkenazi levite](https://blog.familytreedna.com/r-y2619-r-m12205-ashkenazi-levite/). Retrieved 2026-12-20 UTC. R-Y2619 and R-M12205: The Famous Ashkenazi Levite Lineage, third paragraph. The opening paragraphs give the Tajik placement and date.
+
 ## Credits
 
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
+- blog.familytreedna.com — r y2619 r m12205 ashkenazi levite (S85) — Source material paraphrased with attribution (adapted)

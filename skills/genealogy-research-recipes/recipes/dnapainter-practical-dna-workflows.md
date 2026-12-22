@@ -308,6 +308,8 @@ that triangulates with such a match. Keep the remaining spans under both names a
 them as new matches appear. Trace matches sharing those spans for leads to the brick-wall
 ancestor's parents. [S50, H22]
 
+When one spouse’s parents are documented and the other spouse’s origins are unresolved, look in the available pedigrees for DNA matches who descend from those parents through a sibling of the known spouse. Check the same interval in authorized comparisons already on hand and look for other shared paths. Set aside from the other spouse’s search only the spans that triangulation and documented descent isolate to the known spouse’s line. Keep unresolved spans under both names. [S48]
+
 **Test a possible longer inherited segment.** If two separated intervals on one autosome
 point to families from the same locality, keep open the possibility of a longer tract on
 one parental copy even when the original matches share no DNA with one another. Search
@@ -955,6 +957,8 @@ proposed path in play and test other pedigree-compatible relationships [S90, S31
 Above the upper end of the displayed range, test for a closer relationship and
 check both pedigrees for an additional shared line [S90, S32].
 
+Use the Shared cM Project 4.0 chart locally to compare two illustrative totals with the first-cousin range of 396–1,397 cM. At 870 cM, the ranges also fit a great-grandparent and great-grandchild or a half-aunt or half-uncle and half-niece or half-nephew. At 1,800 cM, above the first-cousin range, the ranges fit a grandparent and grandchild, an aunt or uncle and niece or nephew, and full or half siblings. Use birth years and documented parent links to test each placement and establish who is in which generation. If the pedigree supports a first-cousin path at 1,800 cM, keep it open while checking the source total and any additional shared line. [H5]
+
 Keep a pedigree-supported grandparent–grandchild hypothesis open below the 984 cM
 lower limit displayed in Shared cM Project 4.0 [H5 @2026-12-12]. If the intervening
 parent has tested, use the available DNA comparisons to check both parent–child links
@@ -998,6 +1002,8 @@ For a proposed second cousin, compare the total to the Shared cM Project 4.0 ref
 range of 41–592 cM and check the overlapping ranges for removed cousins [H5 @2026-11-22].
 Verify both descent paths to the proposed common ancestors before settling on the
 second-cousin label [S41 @2026-11-22].
+
+At an illustrative 200 cM, the Shared cM Project 4.0 ranges fit second cousins, third cousins, half first cousins once removed, first cousins twice removed, and a great-great-aunt or great-great-uncle with a great-great-niece or great-great-nephew. Use the chart locally and trace the parent links each placement requires in both pedigrees. Keep other pedigree-supported placements open. [H5]
 
 When a fourth-cousin path competes with a half-sibling, half-niece or half-nephew,
 or half-great-niece or half-great-nephew path, compare the same sourced total with

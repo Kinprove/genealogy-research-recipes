@@ -326,7 +326,7 @@ class InventoryTests(unittest.TestCase):
         text = (RECIPES / recipe).read_text(encoding="utf-8")
         coverage = section(text, "## Check what the year covers before reading an absence")
         checkpoint = "A FreeCEN person search sends the entered terms to FreeCEN."
-        action = "run the cleared FreeCEN person search for the target year with **nearby places**"
+        action = "ask the researcher to run the cleared FreeCEN person search for the target year with **nearby places**"
         gate = coverage[coverage.index(checkpoint):].split("\n\n", 1)[0]
         self.assertIn("Before entering or repeating a person search", gate)
         self.assertIn("exact names, dates, places and other fields", gate)

@@ -87,6 +87,10 @@ When a Helsinki newspaper notice names a school, compare the notice date and ven
 
 For a historical Berlin first-day portrait, use the date on a *mein erster Schulgang* sign to choose the intake to check in admission records. The April 1915 example from the available excerpt points to the Easter intake [S105], [S106]. If the sign gives only a year, check the school’s own intake calendar. The Bornholmer Grundschule chronicle records Easter and Michaelmas (29 September) intakes at its site through 1922 [S107].
 
+Based on the available excerpt, on a U.S. university class ring, record the emblem and numerals and compare them with the institution’s design guide. Use the identified class year to narrow the records search. Establish ownership independently and verify the degree and conferral date in the institution’s records. This guidance is based on the available excerpt. [S461, S462]
+
+The Virginia Tech Class of 2009 brochure identifies *MMIX* on the class side as 2009 and shows *1872* on the university side. Check which side carries each numeral before using it as a date lead. [S462]
+
 For a historical Helsinki private school, check newspaper supplements for the prospectus and later issues for evidence of operation. For Mickwitz’s school, start with Kyläkoski’s lead to the supplement of *Finlands Allmänna Tidning* on 8 March 1852 [S344], [S345]. Record its opening date, curriculum, staffing and charges as proposed. When a later advertisement uses a founder’s name after her death, record it as the advertised school name and establish who ran the school separately. For Mickwitz, compare the term and continuation notices cited in *Helsingfors tidningar* of 25 July and 20 August 1853. [S344], [S346]
 
 When new school advertising repeats an earlier school’s curriculum, compare the closing and opening notices before carrying forward the school’s identity. For the Mickwitz and Allimann notices, use the 6 August 1855 issue of *Finlands Allmänna Tidning* cited by Kyläkoski [S344], [S345]. Follow the maiden surname Devienne from the opening notice back to the 18 May 1847 notice in the same paper and the later term notices in *Helsingfors tidningar*. Read the 1847 training statement as the proprietor’s own account and look for a separate record of training at Tartu. [S344], [S346]
@@ -477,6 +481,8 @@ For a University of Rostock student, search MyHeritage’s *Germany, University 
 
 For Indiana’s Central Normal College, search MyHeritage’s *Indiana, Central Normal College Students* index for 1877–1935. Take any indexed residence and graduation year as leads. In Hendricks County’s *Central Normal College Document Index*, check annual catalogs for student lists and commencement programs for the reported graduation year. Around the 1878 move, check the 1877–1878 Ladoga and 1878–1879 Danville catalogs. Continue past the MyHeritage cutoff in the county’s holdings, starting with the 1936–1937 student directory for those years. [S112 @2026-12-11], [S113 @2026-12-11], [S114 @2026-12-11], [S115 @2026-12-11]
 
+Based on the available excerpt and the library’s collection guide, when browsing the Danville college records after 1935, look under *Canterbury College* for the later years through 1951. Check both *Central Normal College* and *Canterbury College* around 1946–1947. Use the name printed in a dated catalogue or commencement program for the term you document, and verify which volumes survive before recording coverage. This guidance is based on the available excerpt. [S463, S464]
+
 ## 6. Read the full original list, not a filtered extract
 
 - In the published Kharkiv student lists, read the recorded confession alongside course, admission, estate, support and previous school. A confession-filtered extract excludes entries recorded under other confessions. Search the full roll under spelling variants and compare identifying details. A surname alone cannot establish the student’s confession [S5].
@@ -654,6 +660,8 @@ If the school's own holdings turn up no yearbook for the year you need, check th
 For a historical U.S. business that an ancestor owned or mentioned, follow Melissa Barker’s advice and select school yearbooks from the business’s locality and the years in question [S456]. Browse the advertising pages, starting at the back of each volume, even if the personal-name index gives no match [S457]. Record the advertised address, goods or services and intended customers when stated. Note photographs of the premises and any people identified in the ad. [S456]
 
 For digitized pages, look for the edition in MyHeritage’s *U.S. Yearbooks, 1890–1979*, the collection underlying its separate *U.S. Yearbooks Name Index* [S458 @2026-12-12].
+
+Based on the available excerpt, in the yearbook for the right school and year, browse class photographs, sports, clubs and academic honors. Look for writing credited to the pupil. Use named captions, lists and bylines to record each appearance, role or piece of writing with its page and edition year. This guidance is based on the available excerpt. [S461]
 
 For a high-school portrait from Janesville, Wisconsin, browse the school district’s *Our History in Yearbooks* by school and edition year. Around the 1967–1968 renaming, check both the Janesville and Craig headings. If the district listing misses the year, check the print holdings listed by Hedberg Public Library. [S428 @2026-12-12], [S429 @2026-12-12], [S430 @2026-12-12]
 

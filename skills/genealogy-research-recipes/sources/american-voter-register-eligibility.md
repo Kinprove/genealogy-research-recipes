@@ -69,6 +69,12 @@
 - **S67:** Texas State Library and Archives Commission, [Texas Secretary of State voter registration lists, 1867–1870](https://www.tsl.texas.gov/arc/votersreg.html). Reviewed catalogue, access read. Read 2026-12-12. The archives guide describes the county arrangement and lists Texas Digital Archive reel 3563 for Falls County. Review covers the guide and reel listing.
 - **S68:** Texas State Library and Archives Commission, [New Online: Recent Updates to Finding Aids and Digital Images](https://www.tsl.texas.gov/outofthestacks/2024/08/21/new-2024-08/). Reviewed web-page, access read. Read 2026-12-12. The archives' description of the Reconstruction registers identifies the date, residence and signature fields.
 
+- **S69:** [www.georgiaarchives.org — Documenting Reconstruction Website](https://www.georgiaarchives.org/assets/documents/Documenting_Reconstruction_Website.pdf#page=27). Retrieved 2026-12-22 UTC. Georgia Archives Documenting Reconstruction, physical PDF slide 27, visually inspected reproduced oath p.102, no.103, 15 July 1867, Sanford Page, Coweta. Retrieved 2026-12-22 UTC. Georgia Archives Documenting Reconstruction, slide 27 visually inspected. 691st Election Precinct of Coweta County and separate 12 months in the state. Do not assign precinct duration.
+
+- **S70:** [www.govinfo.gov — SERIALSET 01308 00 00 015 0014 0000](https://www.govinfo.gov/content/pkg/SERIALSET-01308_00_00-015-0014-0000/pdf/SERIALSET-01308_00_00-015-0014-0000.pdf#page=109). Retrieved 2026-12-22 UTC. GovInfo Correspondence Relative to Reconstruction, printed/PDF p.109, exact indexed text of oath; residence duration refers to state and current address clause to county/parish. Confirmed also in the actual Georgia Archives slide 27. Use original form wording.
+
+- **S71:** [MyHeritage Adds 123 Million Historical Records in April and May 2024](https://blog.myheritage.com/2024/06/myheritage-adds-123-million-historical-records-in-april-and-may-2024/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -82,3 +88,6 @@
 - Community and institutional sources S60 through S62 — Facts and methods paraphrased with attribution (adapted)
 - Community and institutional sources S63 and S64 — Facts and methods paraphrased with attribution (adapted)
 - Community and institutional sources S65 through S68 — Facts and methods paraphrased with attribution (adapted)
+- `www.georgiaarchives.org` — Documenting Reconstruction Website (S69) — Source material paraphrased with attribution (adapted)
+- `www.govinfo.gov` — SERIALSET 01308 00 00 015 0014 0000 (S70) — Source material paraphrased with attribution (adapted)
+- MyHeritage Adds 123 Million Historical Records in April and May 2024 (S71) — Source material paraphrased with attribution (adapted)
