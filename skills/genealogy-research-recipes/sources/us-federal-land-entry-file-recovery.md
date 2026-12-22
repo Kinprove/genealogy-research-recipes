@@ -250,6 +250,8 @@ This recipe's own contribution is the routing row, the party-role table, the two
 
 - **S132:** [XVFyw8K5yHs](https://www.youtube.com/watch?v=XVFyw8K5yHs), community video. Supplied transcript excerpt reviewed 2026-12-12. The video page did not open. The presenter suggests searching federal patents under associated surnames and checking books rendered as “tracked books” in the transcript. S18 and S52 support reading this as tract books.
 
+- **S133:** [How to Run a Research Case in a Claude Doc](https://ancestoraudit.substack.com/p/how-to-run-a-research-case-in-a-claude). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - United States Statutes at Large, S46 — Public-domain 1852 assignment provision paraphrased (adapted)
@@ -289,3 +291,4 @@ This recipe's own contribution is the routing row, the party-role table, the two
 - Nicole Elder Dyer, Family Locket, S128–S129 — Third-party research account and log paraphrased with attribution (adapted)
 - United States Statutes at Large and National Archives, S130–S131 — Public-domain statute and archival guidance paraphrased with attribution (adapted)
 - Community video excerpt, S132 — Third-party advice paraphrased with attribution (adapted)
+- How to Run a Research Case in a Claude Doc (S133) — Source material paraphrased with attribution (adapted)

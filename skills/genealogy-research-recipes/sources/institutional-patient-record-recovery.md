@@ -81,6 +81,8 @@ described policy; published repository and agency statements add context.
 - **S65:** Erik Brejl, [København Amt probate abstracts](https://www.brejl.dk/kbhamt.html). Entry 425, Peder Edelberg, p. 446, read 2026-12-19. The abstract reports a 3 September 1773 placement and a 20 September 1792 death. The original probate and institutional records were outside this check.
 - **S66:** [Hjortlund and Kalvslund clergy return](https://www.brejl.dk/blochA.html), Ribe Bispeembede C 4-772, in Erik Brejl’s *Bloch. Indberetninger A–G*. Section 1, minister 4, Bertel Struck, and child 4 read 2026-12-19. The published edition gives Dorthe in the household and Dorthe Hjortlunds as the name reportedly used at Ribe Hospital. No original hospital entry was checked.
 
+- **S67:** [www.archives.gov — soldiers home](https://www.archives.gov/publications/prologue/2004/spring/soldiers-home.html). Retrieved 2026-12-20 UTC. Genealogical Research, paragraphs beginning ‘A record of veterans admitted’ and ‘The home registers have been reproduced’. Retrieved 2026-12-20 UTC. Genealogical Research, opening pension-file paragraph and the paragraphs describing the home number, the four register sections, and General Remarks.
+
 ## Credits
 
 - Erik Brejl, Danish probate editions, private-archive catalogue and clergy-return edition (S61–S66) — Reuse licences not verified. Historical locators and wording paraphrased with source attribution (adapted)
@@ -108,3 +110,4 @@ described policy; published repository and agency statements add context.
 - Kinprove original citation apparatus and notes summarising published repository and agency statements — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedural synthesis, including the conditional Dutch discovery, municipal-correspondence and payer-decision checks attributed to Yvette Hoitink [S7, S8] — FSL-1.1-MIT (kinprove-original)
 - Genealogy Gems Episodes 120, 219 and 231; Family History Fanatics with Amy Johnson Crow, Get MORE CLUES From Genealogy Records — Third-party; attributed paraphrase, not licensed by Kinprove (adapted)
+- `www.archives.gov` — soldiers home (S67) — Source material paraphrased with attribution (adapted)

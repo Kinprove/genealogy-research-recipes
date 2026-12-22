@@ -21,8 +21,10 @@ router: {"section": "Records by type", "group": "Land, tax, probate and director
 - Goal
 - Before starting
 - 1\. Establish the case and its record-series scope
+- Follow a county-stamped Maryland probate citation
 - 2\. Resolve every discovered reference into its own inventory row
 - 3\. Search for later and non-will parts of the proceeding
+- Find a recorded Prerogative Court inventory
 - 4\. Reconcile retrieval coverage and hand off interpretation
 - Optional: recover a reported opinion about the estate
 - Optional: recover copied proceedings from an appeal
@@ -196,9 +198,25 @@ When no will survives for a colonial Maryland ancestor, search the court records
 
 For an item in the parallel colonial Maryland probate series, check the surviving county and central books separately. Maryland State Archives’ SE4 description notes that an instrument may appear in only one set. Its description of duplication excepts Anne Arundel County probate records and the Prerogative Court Proceedings. For either exception, verify the appropriate series and coverage separately [S413 @2026-12-20].
 
+## Follow a county-stamped Maryland probate citation
+
+Start with the colonial records on the Maryland State Archives’ main probate page. For an Index 1 card stamped “county,” match the county, record type and year in the *Pre-1778 County Records* guide and follow the citation in the listed series. For Anne Arundel County, follow the referral to the Prerogative Court under *1777 and Earlier*. If the guide omits the county, check *Counties: Important Dates* for documented losses and leave the survival of the specific book and any provincial copy open. [S414 @2026-12-21]
+
+Check access for the specific series. The guide lists Baltimore County wills, 1666–1777 (CM188), on Archives searchroom computers and Cecil County wills, 1675–1777, series C646, for consultation through the circulation desk. [S414 @2026-12-21]
+
+**Privacy gate:** <!-- privacy-gate: contact --> The inquiry gives the Maryland archive’s circulation-desk archivists only the county, record type and year range. Confirm the destination, access and that the reply is limited to series coverage. Keep names and other personal details local. Clear all identifying data before disclosure and separately obtain permission from any living person whose information would be shared. Keep the work local if the destination, reply scope, access or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the record remains unlocated, after obtaining the user’s approval for the exact inquiry and clearing the checkpoint, ask the Maryland State Archives’ circulation-desk archivists which series cover the county, record type and years sought. [S414 @2026-12-21]
+
 Route a Maryland will by its probate date, as the presenter suggests in the only available excerpt on the transition [S100]. Search the Prerogative Court’s will series and the relevant surviving county series for probate before the 1777 transfer. Search the county Register of Wills series for probate after the transfer. Search both if the probate date is uncertain around the transition [S101].
 
 For a Maryland Prerogative Court will cited by liber and page, use the page range in the Maryland State Archives’ S538 catalogue to select the part. For liber 29, choose S538-42 for pp. 1–276 and S538-43 for pp. 277–562. Open the cited page, verify the entry, and cite it as a recorded copy [S412].
+
+Check the Maryland State Archives’ online Huntington Collection microfilm (TE1) for the cited Prerogative Court series and volume. Coverage varies by series. If you cannot locate the volume there, check its series catalogue for a direct image link. Verify access, the volume heading and the cited page before resolving the reference. [S101 @2026-12-20]
+
+Record the exact S538 item and its catalogue description. The Archives describes the first two volumes as wills transcribed from other sources. Use the volume heading and entry to identify the version you consulted. Record the will date separately from any documented recording or transcription date, and leave the copy date open if the entry gives none. [S412]
+
+For a Prerogative Court inventory, match both book and page to the S534 catalogue row. For book 60, use S534-60 for pp. 1–376 and S534-61 for pp. 377–744. For book 40, p. 221, inspect both pages labelled 221 in S534-40. Match the estate and record the page label and image locator separately. Leave the reference open if you cannot inspect the relevant pages. [S415 @2026-12-20]
 
 For a Maryland estate after the transfer, use the Register of Wills series for the filing county or Baltimore City, even when the matter went before the Orphans’ Court (the courthouse lead from the available excerpt [S129 @2026-11-21]). The Register keeps the proceedings as clerk to the Orphans’ Court, which decides probate disputes [S130 @2026-11-21]. For historical records, use the Maryland State Archives’ county probate guide to check the series, years and access location [S131 @2026-11-21].
 
@@ -293,6 +311,8 @@ When a society or other institution's annual report describes a historical beque
 When a colonial Salem County, New Jersey, account abstract says no will was on file, check the *Calendar of New Jersey Wills* under each surname supported by the estate or a published cross-reference [S223] [S224] [S225]. In the Penn’s Neck case, Craig links the Unson will in *Salem Wills* 2:16–17 to the Johnson account indexed as `503Q` [S226] [S227]. Queue the will book and the account file separately and compare the named executors and heirs before linking the documents.
 
 For a colonial Maryland will whose probate year is unknown, start with Magruder’s alphabetical Index of Maryland Colonial Wills, 1634–1777, as the presenter suggests in the only available excerpt on the lookup [S100]. Record the probate year, county, will book and page from the entry [S102]. Use the year and book to choose the relevant volumes of the 16-volume Maryland Calendar of Wills. Use each volume’s name index to find the abstract and read every page listed for the name. Record the role given in each abstract, including witness and heir [S103], [S104]. Use the will book and page to retrieve the recorded will and preserve its locator separately from the abstract page [S102].
+
+Look up the decedent in a local copy of the Maryland State Archives’ colonial probate Index 1, series S1393. For an account, also check under the executor’s or administrator’s name. Copy the date, county, record type and citation. Use the type and citation to select the underlying series, then verify the estate on the cited entry. [S416]
 
 When looking for the estate of a relative in colonial Maryland, browse the will-book entries immediately before and after the known will for another will proved on the same day [S312] [S314]. Verify the kinship from the wills or independent records before linking the cases.
 
@@ -402,6 +422,8 @@ For a Hardin County settlement recorded before the County Clerk's separately lis
 
 Before classifying a will image, page back to the volume’s title and date range. Compare the handwriting and entry sequence with the surrounding pages and look for fastenings such as pins or ribbons that could identify an inserted paper. In Buchanan County’s Will Book B, the entries surrounding the purported original were dated two years after the testator’s death [S29]. Seek the loose instrument or an independently identified copy when the format remains uncertain.
 
+When two images carry the same will text in different hands, trace each to its own series and check the witnesses’ signatures or marks and their placement. In Edward Rott’s original (PROB 10/980), they appear at the foot of the will. The registered copy (PROB 11/317/402) lists them in the body. Leave the form unresolved if the signatures and filing context are inconclusive. The registered copy leaves the witnesses’ handwriting, literacy and authorship open. [S417]
+
 Inventory a loose original and a clerk's recorded copy as separate rows with separate locators,
 and record which form each image shows. A will in a will book is usually the court's recorded
 copy rather than the document the testator signed. Consecutive entries in one hand indicate
@@ -456,6 +478,8 @@ establish that any court still holds or will retrieve an unfilmed packet. [S7]
 
 When children appear in different clauses, copy each group with the widow’s name and any statement of earlier provision. A North Carolina will grouped children in a way that suggested two mothers [S33]. Test the proposed relationships against marriages, death dates, family Bibles or other independent records before assigning a parent.
 
+Record a token bequest with its recipient and clause locator. Molyneux reports that Matthew Rowsham left his son John one shilling. Look for separate evidence of lifetime provision or of any proposed motive. Leave the reason open if the gift is your only evidence. [S418]
+
 When a will gives land to named recipients and leaves the residue to a class of children, record the recipients of each clause separately [S269] [S270]. Copy the words that define who qualifies, including any date at which the children must qualify. Record any age or marriage condition for division separately from those eligibility terms [S269] [S270].
 
 In an eighteenth-century Carolina will, check for prayers and gifts to named synagogues of the kind reported in the supplied lecture transcript [S394†]. Record any prayer, scriptural passage or requested rite with its clause locator and use any named synagogue as a lead to its records [S395]. Leave personal observance and congregation membership open unless other records establish them.
@@ -499,6 +523,8 @@ after death demonstrates the need for that case's wider search; it supplies no u
 
 Check the court’s finding aids for separate indexes to bonds, intestate administrations, lists of heirs and fiduciary accounts (the series checklist from the available excerpt [S129]). Search the available inventories too, even after a will-index miss [S132], [S133]. When a relationship is at issue, retrieve any list of heirs and record the relationships it actually states [S132].
 
+Based on the available excerpt, for a Washington County, Virginia, guardian, administrator or executor bond from 1870–1901, check Jack Hockett’s published bonds volume if you can consult it. The announcement credits Donald Helton with arranging and indexing the volume. Check which roles and years the index actually covers and use any locator it supplies to verify the bond in the court records. This guidance is based on the available excerpt. [S419]
+
 For an England or Wales probate from 1858 onward, queue any referenced inventory, estate account, renunciation or supporting affidavit separately from the grant and will [S301 @2026-12-12] [S302 @2026-12-12]. Check the Ministry of Justice’s *Probate Registries* retention schedule by document type [S303 @2026-12-12] [S304 @2026-12-12]. Record the schedule’s disposition separately from the retrieval result.
 
 Identify the first filing in a Russian notarial case handled under the rules in force in 2019 [S285]. Check for the death certificate copy and any filed death statement or notice, following the suggestions reported in the supplied passages [S284†]. The case could open before death registration evidence arrived [S289]. Give each death document its own row and compare the issuer, death date and civil act number where given [S287].
@@ -528,6 +554,12 @@ only when the case papers tie it to the postponement.
 For a colonial Maryland estate, use Vernon L. Skinner Jr.’s administration account and balance book abstracts as leads to separate Prerogative Court series. Match the volume to the estate dates and queue the underlying records [S106]. If tracing estate land, use Skinner’s Provincial Land Office debt book abstracts by county and year [S107]. Record those entries as land and quit-rent evidence [S108]. The presenter points to these series in the only available excerpt on Skinner’s work [S100].
 
 When a colonial Maryland estate has a proved will and the inventory search comes up empty, leave the inventory's creation, recording and survival open [S314 @2026-12-12]. Check the county's surviving inventory records and the Prerogative Court's loose *Testamentary Papers* (MSA S541) for an inventory [S101 @2026-12-12] [S324 @2026-12-12]. Check *Testamentary Proceedings* for a return that mentions the inventory [S101 @2026-12-12].
+
+## Find a recorded Prerogative Court inventory
+
+Use *Inventories and Accounts*, series S536 for the listed span 1674–1718 and the separate *Inventories* books, series S534 for 1718–1777. For S534, look for a citation in a local copy of the *Inventories Index*, series S535 or colonial probate Index 1, series S1393. Check both book series for 1718 if the citation leaves the series unclear. Confirm the estate and document type on the cited page. An account leaves the inventory search open. [S415 @2026-12-20] [S258 @2026-12-20]
+
+Follow an explicit *Testamentary Proceedings* citation to S529 even when the date also fits S536. John Earickson’s Kent County index card gives 1674 and liber 6, with the folio transcribed as `?18`. Preserve the legible liber and flag the uncertain folio. Recheck the card or browse that liber for the named inventory before resolving the reference. [S415] [S420] [S258]
 
 For an 1875 Loviisa estate, check the inventories and lists under *Loviisan raastuvanoikeuden arkisto*, archival unit 679. Kyläkoski’s case links to a separate division image in the same unit [S182] [S183] [S184]. Check for the division and give it its own inventory row even when the inventory and division share a catalogue record. Where the entry lists grandchildren under a named parent, preserve each stated parent link and any explicit minority or earlier death along with the division’s locator [S182].
 
@@ -613,6 +645,8 @@ Enter a receipt worded “part of my legacy” as a partial payment [S22] [S282]
 Read the explanation and any supporting voucher for each credit the administrator claims. Record the actual payee and name both parties to any stated relationship [S22] [S281]. If the entry identifies the payee as the administrator's relative, attach the relationship to the administrator. Leave the payee's relationship to the decedent open unless the records establish it.
 
 Inventory the final settlement or final account as its own row, and compare its heirs with those first named in the will, petition or early accounts. Heirs who died during the settlement can be replaced there by others who were not listed at first [S90]; settlement records also show heirs who died and women who married before the final settlement [S83]. Record each change as a dated event on the heir, and pass the division of the money to the evidence workflow as a clue to each heir's relationship [S90].
+
+Attribute an opening petition’s heir list to the petitioner and preserve any limits in its wording. In *Leighton v. Hallstrom*, the appellate opinion quotes the petition’s list of known heirs on the decedent’s father’s side. Keep the maternal side open. Check any omitted candidate against later filings and the operative settlement or heirship order, and leave the relationship open if the disposition leaves it undecided. [S421]
 
 When the *Maryland Calendar of Wills* lists a legatee and the estate account shows no corresponding payment, compare the recorded bequest with the inventory and any distribution entry or receipt [S253] [S254] [S258]. Keep delivery in kind as a possibility. Use the inventory to identify candidate property and a distribution or receipt to establish what the legatee received.
 

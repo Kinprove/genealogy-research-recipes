@@ -20344,5 +20344,83 @@
   "kind": "request",
   "action": "send the cleared reproduction request for the exact file part and pages",
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
+ },
+ {
+  "action": "rerun the search using only the surname.",
+  "checkpoint": "The query sends the subject’s surname to FamilySearch’s California State Census, 1852 collection search. Verify access and that the form returns results from that collection. Before submitting, clear all identifying data and obtain permission from any living person whose information would be sent. Keep the lookup local if any condition remains unresolved. Verify the broader surname-only return scope and the exact fields returned before submitting.",
+  "kind": "third-party-tool",
+  "recipe": "california-gold-rush-record-recovery.md"
+ },
+ {
+  "action": "request a copy of that death entry from the Hamburg State Archives using the order reference, register year and entry number.",
+  "checkpoint": "Verify the Hamburg archive’s request channel, access and return scope for a copy of one death entry. Before sending the order reference, register year, entry number and any required requester name and return address to the archive, clear all identifying data and obtain permission from each living person whose details would be sent. Keep the work local if any condition remains unresolved.",
+  "kind": "request",
+  "recipe": "city-directory-observation-workflow.md"
+ },
+ {
+  "action": "ask the Maryland State Archives’ circulation-desk archivists which series cover the county, record type and years sought",
+  "checkpoint": "The inquiry gives the Maryland archive’s circulation-desk archivists only the county, record type and year range. Confirm the destination, access and that the reply is limited to series coverage. Keep names and other personal details local. Clear all identifying data before disclosure and separately obtain permission from any living person whose information would be shared. Keep the work local if the destination, reply scope, access or permissions cannot be verified.",
+  "kind": "contact",
+  "recipe": "probate-case-document-inventory.md"
+ },
+ {
+  "action": "search the MyHeritage collection by spouse name",
+  "checkpoint": "Verify access to the MyHeritage collection search and exactly what its results return. Limit the query to the spouses’ names and clear all identifying data before submission. Obtain any required living-person permission separately. Keep the work local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "texas-county-marriage-licenses-and-returns.md"
+ },
+ {
+  "action": "request a certified copy from the issuing county clerk under Texas Family Code § 2.209(a)",
+  "checkpoint": "Verify the issuing county clerk’s current procedure, requester eligibility and exactly what the certified copy will include. Before submitting to that clerk, clear the spouses’ names, marriage date or year, any book and page locator, and all other identifying data on the form or in required proof. Obtain any required living-person permission separately. Keep the request local if any check remains unresolved.",
+  "kind": "request",
+  "recipe": "texas-county-marriage-licenses-and-returns.md"
+ },
+ {
+  "action": "Submit the mail application to DSHS Vital Statistics for the verification or photocopy you selected.",
+  "checkpoint": "Confirm the current DSHS Vital Statistics mailing destination, applicant authorization and exact return scope for the selected product. Clear all identifying data before submission, including the spouses’ names and marriage date or year, the applicant’s name and return address, and any identifying details in required proof. Obtain separate approval for the specific contact and any payment, plus any required living-person permission. Keep the application local if any check remains unresolved.",
+  "kind": "request",
+  "recipe": "texas-state-marriage-index-and-verification.md"
+ },
+ {
+  "action": "request it from the clerk in the county where the license was obtained",
+  "checkpoint": "Verify the issuing county clerk’s current request destination, applicant authorization and exactly what the certified copy will include. Before sending the request to that clerk, clear the spouses’ names, marriage date or year, any book and page locator, and all identifying data in the applicant fields and required proof. Obtain separate approval for the specific contact and any payment, plus any required living-person permission. Keep the request local if any check remains unresolved.",
+  "kind": "request",
+  "recipe": "texas-state-marriage-index-and-verification.md"
+ },
+ {
+  "action": "search Reclaim The Records’ BIRLS index by the veteran’s name",
+  "checkpoint": "Verify access to Reclaim The Records’ BIRLS search and the exact identifying fields it can return within the public release. Limit the query to the confirmed-deceased veteran’s name and clear all identifying data in the query and return scope before submission. Obtain any required living-person permission separately. Keep the work local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-20th-century-military-service-reconstruction.md"
+ },
+ {
+  "action": "have them create their own USPTO.gov account",
+  "checkpoint": "Verify the official MyUSPTO registration page and the exact identifying fields and account response scope. The account holder must authorize the account creation and clear every identifying field before entering it. Keep the registration pending if the destination, exact return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "have the account holder sign in to Patent Public Search through the verified provider.",
+  "checkpoint": "Verify the official USPTO sign-in destination, account permission and exact return scope. The account holder signs in through their own session after approving that specific access. Keep the research local if access, data scope or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "Enter the formatted number in **Quick Lookup** and select **Search**.",
+  "checkpoint": "Clear the exact formatted grant or published application number and all identifying data in the lookup for submission to USPTO Patent Public Search Basic. Also obtain permission from each living person the submitted data identify. Verify the destination, access and exact return scope for the document type sought. Keep the lookup local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "Enter one name word in each box and select **Search**.",
+  "checkpoint": "For each query, clear both inventor-name words and all other identifying data for submission to USPTO Patent Public Search Basic in the Inventor Name fields. Also obtain permission from each living person the submitted data identify. Verify the destination, access and exact return scope, including the records the selected field can return. Keep the query local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "Enter one search word per box and select **Search**.",
+  "checkpoint": "For each query, clear the exact spelling or keyword in each box and all other identifying data for submission to USPTO Patent Public Search Basic in the Everything fields. Also obtain permission from each living person the submitted data identify. Verify the destination, access and exact return scope across the searched databases. Keep the query local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
  }
 ]
