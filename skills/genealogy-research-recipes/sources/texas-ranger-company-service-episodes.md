@@ -5,7 +5,13 @@
 
 - **S3:** Texas State Library and Archives Commission, [Military Records Research](https://www.tsl.texas.gov/arc/militaryrecords). Official research guide, reviewed with read access. Ranger abstract-card coverage and archive links read 2026-12-11. The guide identifies the collection and its Ranger span. The linked index was not inspected.
 
+- **S4:** [Benjamin Cox, Texas Ranger: Analyzing and Correlating Information with AI](https://familylocket.com/benjamin-cox-texas-ranger-analyzing-and-correlating-information-with-ai/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S5:** [familylocket.com — benjamin cox and john henry browns diary at the briscoe center for american history](https://familylocket.com/benjamin-cox-and-john-henry-browns-diary-at-the-briscoe-center-for-american-history/). Retrieved 2026-12-20 UTC. Benjamin Cox in the Diary, Bell County Scouts transcription, opening sentence through the eighth-day return and Cox’s signature. Source note 2 identifies the clipping. Retrieved 2026-12-20 UTC. Researching at the Briscoe Center, paragraph on the Waco Southerner annotation immediately before the April 5 correction
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Diana Elder, Family Locket and Texas State Library and Archives Commission — Case methods and record descriptions paraphrased with attribution (adapted)
+- Benjamin Cox, Texas Ranger: Analyzing and Correlating Information with AI (S4) — Source material paraphrased with attribution (adapted)
+- familylocket.com — benjamin cox and john henry browns diary at the briscoe center for american history (S5) — Source material paraphrased with attribution (adapted)

@@ -148,6 +148,8 @@ For Northampton County personal-property tax, look for Allen B. Hamilton's *Nort
 
 Use the Northampton County entry in the Library of Virginia's personal-property tax microfilm guide to check for the underlying roll for the target year [S149 @2026-12-11].
 
+For a Goochland County will that may have been recorded in 1755–1759, check the index to Deed Book No. 7 on Library of Virginia reel 3. The catalogue gives those years as the volume’s span and lists wills among its contents. Read the recorded will and any probate endorsement before reporting a witness or the date and place of signing or probate. [S442 @2026-12-20]
+
 ### Pennsylvania county and state tax lists
 
 For a Pennsylvania county return, search the FamilySearch Catalog by county under **Place**. Open **Taxation** and look for the target township and year in the listed volumes [S309 @2026-12-12], [S310 @2026-12-12]. Keep the year uninspected until you read the applicable return.
@@ -574,6 +576,8 @@ Read Virginia vehicle counts under their original headings. The 1815 act taxed t
 
 When comparing Antrim Township assessments around a documented land sale, line up the comparable returns before and after the deed date [S247]. Give acreage recorded as cleared or improved its own field and retain the roll's wording. Keep it separate from assessed tract acreage and livestock counts [S247], [S254]. If the land drops from the entry and livestock remains, record the continuing livestock assessment and leave residence open on that entry alone [S247].
 
+When several sales may explain changes in assessed acreage, match each dated deed to the assessed tract and record its stated consideration. Based on the available excerpt, the Harris account reports 115 assessed acres in 1874–1876 and 157 in 1877, and estimates about $2,900 in sales from 1873 to 1878 [S443]. Check the deeds for that total. Leave the amount actually received and how it was used open until payment or account records establish them.
+
 To test a farming hypothesis, compare the taxpayer's assessed acreage with comparable holdings of documented neighbors on the same roll and check the recorded occupation in the contemporary population census [S197], [S198]. For 1860, check the agricultural schedule for a corresponding operator and acreage. A small assessment and a trade entry leave farm operation unresolved. Check the schedule's inclusion rule before weighing a miss [S199].
 
 When a roll gives a miscellaneous-property total without itemizing it, compare it with the occupation recorded in the same year's population census [S198]. Use the trade to suggest what to look for, such as a blacksmith's tools [S334]. Keep the total under its original heading and leave its contents open until an itemized record identifies them.
@@ -676,6 +680,8 @@ Place the documented tract against the line in the 1777 act, which exchanged ter
 To follow an early Pulaski County tract into Lonoke County, match the section, township, range and part of section across the rolls [S411], [S412]. Plot the tract against the boundaries for the assessment years. Check whether it fell into Prairie County when Prairie was formed from Pulaski in 1846 or when Prairie gained more Pulaski territory in 1848. Lonoke was formed from parts of Prairie and Pulaski in 1873 [S414]. Use the tract's jurisdiction for each year to choose the roll and keep residence open on the change of county alone.
 
 For a move out of a federal land-entry tract, use the last date a case-file affidavit puts the claimant in residence there. Keep that date separate from the signing and patent dates [S258], [S259]. Use the first assessment found in the destination county as a lead. Use its date as the latest bound on the move only if the entry or its liability rule puts the taxpayer in residence there [S258].
+
+After finding assessments in a possible destination county, check later returns in the original county and record the beat or district as written. The account reports assessments for J. B. Harris in San Saba County in the early 1880s and later listings in Milam County’s Beat 4 in 1887 and 1890. This guidance is based on the available excerpt. [S443] Use the renewed listing to test a possible return. Check the underlying rolls for the taxpayer match and look for dated residence evidence in both counties before assigning either move.
 
 For an eighteenth-century Antrim Township gap, start with the Cumberland County Archives' *Tax Rates Books* inventory [S252 @2026-12-11]. It identifies the earliest volume as a later transcription and flags the spine label's 1753 as a possible 1758 [S252 @2026-12-11]. Check the internal dates and township headings before assigning a year or logging a miss.
 

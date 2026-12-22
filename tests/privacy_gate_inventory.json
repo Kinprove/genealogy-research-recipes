@@ -7640,8 +7640,14 @@
  {
   "recipe": "irish-foreign-birth-registration-document-chain.md",
   "kind": "request",
+  "action": "prepare an unsent local draft asking the responsible Department",
+  "checkpoint": "sends the Department of Foreign Affairs the parent's identifying details and the applicant's relationship to that parent"
+ },
+ {
+  "recipe": "irish-foreign-birth-registration-document-chain.md",
+  "kind": "request",
   "action": "prepare an unsent enquiry for the Foreign Births Registration section",
-  "checkpoint": "The parent's identifying details and the applicant's relationship to that parent"
+  "checkpoint": "sends the Department of Foreign Affairs the parent's identifying details and the applicant's relationship to that parent"
  },
  {
   "recipe": "irish-foreign-birth-registration-document-chain.md",
@@ -20380,6 +20386,246 @@
   "checkpoint": "Verify access to the index and exactly what the proposed query can return. Clear the surname prefix and all identifying data for submission to the Ulster Historical Foundation’s muster index, and obtain permission from any living person identified. Keep the search in your copy of the edition if any check is unresolved.",
   "kind": "third-party-tool",
   "recipe": "ulster-muster-roll-c1630.md"
+ },
+ {
+  "action": "send the cleared message to the verified address",
+  "checkpoint": "Before sending, clear the sender and recipient email addresses, subject and every identifying detail in the body, including any kit labels, shared DNA values and family details, for the verified Genera match at that address and both email providers. Clear the subject for anyone who may see it in a notification preview. Apply the sender limits in step 2, require the tester’s written consent for the sender, recipient and disclosure under step 1, and separately obtain any required permission from living people whose identifying details would be shared. Require the user’s specific approval of the exact message before sending; a helper must not send a sensitive-tier first message.",
+  "kind": "contact",
+  "recipe": "dna-match-outreach-staging.md"
+ },
+ {
+  "action": "download that test’s raw file from the original testing company to the approved local device",
+  "checkpoint": "Verify the original testing company, authorized account access and the exact scope of the export for that test. Before downloading to your own device, clear the raw autosomal genotypes, any tester name or kit ID, and all other identifying data in the file for local storage. Require the living tester’s explicit permission to acquire and process the file. If any check remains unresolved, keep the work to local records already held. Keep it out of shared and synchronized storage and require the tester’s explicit written authorization for the exact download.",
+  "kind": "export",
+  "recipe": "gedmatch-practical-dna-workflows.md"
+ },
+ {
+  "action": "upload the compatible original FamilyTreeDNA autosomal raw file to GEDmatch for database matching",
+  "checkpoint": "Use the recipe’s upload checkpoint. Verify the GEDmatch destination, authorized account access, and exactly who can see or match the kit and which result fields they can receive under the selected visibility and law-enforcement options in the current terms. Before submission, clear the original FamilyTreeDNA raw autosomal genotypes, any names or kit IDs in the file or form, and every other identifying field for transfer to GEDmatch. Require the tester’s explicit permission to process and transfer that file for the chosen options and result scope. Keep the file local if any check remains unresolved. Obtain the tester’s explicit written permission for this file and both options and clear the separate user approval before the transfer. Until the mandatory first-reply questions are answered, stop at those questions and a plan to inspect the controls before providing executable upload steps.",
+  "kind": "upload",
+  "recipe": "gedmatch-practical-dna-workflows.md"
+ },
+ {
+  "action": "enter the invented word in the **Text** field of FamGEN’s **Personenerfassung**",
+  "checkpoint": "The input to FamGEN’s Personenerfassung Text field is the invented letter sequence. Verify authorized access and what entry, preview and Übernehmen send, return or retain. Clear all identifying data before any submission and also obtain permission from each living person identified. Use only the invented sample and keep the comparison local if the destination, exact return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "old-german-handwriting-comparison.md"
+ },
+ {
+  "action": "enter and save the citation on the father’s profile",
+  "checkpoint": "Before entering the citation, clear all identifying data for the verified father’s Ancestry profile and its tree audience, including the father’s and child’s names, the occupation, certificate dates and places, and any locators or excerpts. Obtain explicit user approval for the save and permission from each person who may be living whose information would be disclosed.",
+  "kind": "publish",
+  "recipe": "source-citation.md"
+ },
+ {
+  "action": "add the supported occupation fact.",
+  "checkpoint": "Clear the father’s name, occupation and any date or place to be entered, plus all other identifying data the fact would disclose, for the verified Ancestry profile and its tree audience. Obtain explicit user approval for the fact and permission from each person who may be living whose information would be disclosed.",
+  "kind": "publish",
+  "recipe": "source-citation.md"
+ },
+ {
+  "action": "Open the saved citation for editing or enter a new citation if needed, select that fact and save the association.",
+  "checkpoint": "Before entering or changing the citation, clear its complete contents and its link to the father’s occupation for the verified Ancestry profile and tree audience. Include all identifying data, such as the father’s and child’s names, occupation, dates, places, certificate locators and excerpts. Obtain explicit user approval for the link and permission from each person who may be living whose information would be disclosed.",
+  "kind": "link",
+  "recipe": "source-citation.md"
+ },
+ {
+  "action": "Select **Custom Event**, enter a label and the supported event details, and click **ADD**.",
+  "checkpoint": "Verify the intended Ancestry profile, the exact event fields and the tree audience. Clear all identifying data in the label and event details, including any names, dates, places and details identifying the couple, their parents or the certificate copy holder. Obtain explicit user approval for the entry and permission from each person who may be living whose information would be disclosed.",
+  "kind": "publish",
+  "recipe": "source-citation.md"
+ },
+ {
+  "recipe": "myheritage-dna-match-investigation.md",
+  "kind": "link",
+  "action": "Have the researcher manually use **Confirm** or **Reject** above the full theory path",
+  "checkpoint": "Before any theory decision or undo, verify the exact authorized MyHeritage account, kit, match, theory, decision and audience, including what identifying and genetic details and status changes will be sent or become visible. Obtain the user’s specific authorization for the exact decision, separately obtain any required permission from living people, and clear the whole transfer under the privacy gate. The researcher performs the account edit and inspection manually. External AI assistance uses only permitted independent records and notes free of MyHeritage content. Keep the decision local while any condition remains unresolved."
+ },
+ {
+  "recipe": "myheritage-dna-match-investigation.md",
+  "kind": "link",
+  "action": "select **View theory** and undo the decision",
+  "checkpoint": "Before any theory decision or undo, verify the exact authorized MyHeritage account, kit, match, theory, decision and audience, including what identifying and genetic details and status changes will be sent or become visible. Obtain the user’s specific authorization for the exact decision, separately obtain any required permission from living people, and clear the whole transfer under the privacy gate. The researcher performs the account edit and inspection manually. External AI assistance uses only permitted independent records and notes free of MyHeritage content. Keep the decision local while any condition remains unresolved."
+ },
+ {
+  "action": "Have the researcher manually search the MyHeritage collection with the spouses’ historical names.",
+  "checkpoint": "Before submitting the spouses’ given names and surnames to MyHeritage’s Coutances and Avranches Catholic parish marriage collection, verify the destination, access and exact return scope, including any linked images and relatives’ details. Clear all identifying data for this submission and also obtain any required permission from living people. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
+  "kind": "third-party-tool",
+  "recipe": "catholic-parish-diocesan-record-recovery.md"
+ },
+ {
+  "action": "ask the Archdiocese of Denver Archives which St. Leo’s confirmation volumes cover the target year, giving only the parish, city, sacrament and year.",
+  "checkpoint": "Verify the Archdiocese of Denver Archives’ official enquiry destination and access rules before sending St. Leo’s parish name, Denver, the sacrament of confirmation and the target year. Verify that the reply can be limited to volume survival and dates. Clear any identifying data before submission and also obtain any required living-person permission. Keep the enquiry local if any condition remains unverified.",
+  "kind": "request",
+  "recipe": "catholic-parish-diocesan-record-recovery.md"
+ },
+ {
+  "action": "Look up the building in the Church Heritage Record using the public church name and locality.",
+  "checkpoint": "Before submitting the public church name and locality to the Church of England’s Church Heritage Record, verify the destination, access and exact return scope. Clear all identifying data for the submission and also obtain any required living-person permission. Keep the lookup local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "church-memorial-dedication-recovery.md"
+ },
+ {
+  "action": "Submit the historical first name, surname or both with the selected town setting and role for each pass.",
+  "checkpoint": "For each pass, verify the eGGSA Baptism Registers search destination and access. Check exactly which registers, result rows and identifying fields the selected town or All setting and the selected role can return, including details of associated people. Before submitting the first name, surname, town setting and role, clear every identifying value and the resulting disclosure, and also obtain any required living-person permission. Repeat this check for each changed name, town setting or role. Keep the work local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "eggsa-baptism-register-recovery.md"
+ },
+ {
+  "action": "Have the researcher manually search the MyHeritage collection using the spouses’ documented name variants.",
+  "checkpoint": "Before each search, verify the MyHeritage Québec Catholic parish marriage collection as the destination and check access and the exact return scope, including any related people or images. Clear every identifying given name, surname and variant for the submission, and also obtain any required living-person permission. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "have the subscriber enter their own card number and PIN in the verified sign-in form.",
+  "checkpoint": "Verify the authentication destination reached from Réseau BIBLIO CQLM’s official Généalogie Québec listing, including any proxy, and confirm the required fields, account access and response scope. Clear the subscriber card number, PIN and all identifying data for that destination before submission. The living subscriber must give permission by entering their own credentials. Keep the work local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "accept it themselves after clearing that separate checkpoint.",
+  "checkpoint": "Verify the recipient of the acceptance on the licence screen for Réseau BIBLIO CQLM’s Généalogie Québec service, along with access and the response scope. Clear the acceptance and any associated subscriber or session identifiers before submitting, and also obtain any required living-person permission. Keep the work local if any condition remains unverified. The account holder makes the licence acceptance decision.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "Search LAFRANCE by individual, couple or place.",
+  "checkpoint": "Before each query, verify the Généalogie Québec LAFRANCE destination and any library proxy, access, the exact input fields and the expected return scope, including any related people or images. Clear all identifying data for that submission, including the individual’s given name and surname, both partners’ names, or the locality if it identifies a person. Also obtain any required living-person permission. Keep the search local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "send the inquiry to the verified Research Inquiries address.",
+  "checkpoint": "Confirm the Center for Jewish History Research Inquiries recipient and access, and limit the reply scope to collection or folder guidance. Clear the exact society name, book title, edition, page, sender’s name and reply address for that recipient before sending. Keep all private family information and photographs local and obtain any required living-person permission. Keep the draft local if any condition remains unverified.",
+  "kind": "contact",
+  "recipe": "jewish-landsmanshaft-record-recovery.md"
+ },
+ {
+  "action": "use **Ask Us** to request a lookup in the 1990–2008 index or a specific dated entry from those years.",
+  "checkpoint": "Identify what the request will send through Ask Us to the Church History Library: your name and reply address if required, the deceased person’s name or historical subject, and the entry date and page if known. Verify the destination, access terms, request permissions, and full possible response scope. Before sending, clear all identifying data for that destination and obtain any living person’s permission in addition. Keep the request in your local notes if any check is unresolved.",
+  "kind": "request",
+  "recipe": "latter-day-saint-journal-history-recovery.md"
+ },
+ {
+  "action": "Search BYU’s *Mormon Missionary Collections* by mission name, mission date, or the name of a known deceased missionary.",
+  "checkpoint": "Before entering a mission name, mission date, or the exact name of a deceased missionary in BYU’s Mormon Missionary Collections search, verify the destination, access, permissions, and full possible return scope. Clear all identifying data for this destination and obtain any living person’s permission in addition before submitting. Keep the lookup local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "latter-day-saint-pioneer-journey-recovery.md"
+ },
+ {
+  "action": "select the verified **Activate Ancestor View** control.",
+  "checkpoint": "Verify the official Church History Biographical Database app, FamilySearch connection, authentication destination, consent and all granted operations. Clear the exact account identifiers, tree/profile data, names and relationships that may be exchanged and every possible returned field before activation. Limit research results and transferred family data to approved public profiles of deceased people, exclude living-person details, and obtain any required permission for separately identifying account data. Require the user’s specific approval of the connection and leave it off if any condition is unresolved.",
+  "kind": "link",
+  "recipe": "latter-day-saint-pioneer-journey-recovery.md"
+ },
+ {
+  "action": "search Google for the town name and *Heimatmuseum*",
+  "checkpoint": "Clear all identifying data before submitting the public town name and the word *Heimatmuseum* to Google Search for public museum listings. Obtain permission from any living person whose identifying data would be sent as an additional condition. Keep personal names and private research details local.",
+  "kind": "third-party-tool",
+  "recipe": "local-repository-uncatalogued-holdings.md"
+ },
+ {
+  "action": "ask its staff which materials cover the town and period or which repository to check next",
+  "checkpoint": "Before contacting the museum, clear all identifying data in the inquiry. Send only the sender’s authorised name and reply address, the historical town and the period to the museum’s staff through its verified public research inquiry channel. Limit the reply sought to collection descriptions or repository referrals. Obtain permission from every living person identified in the inquiry as an additional condition and apply the record-request rules if the inquiry concerns anyone who may be living. Keep the inquiry local if the destination, reply scope, access or permissions remain unclear.",
+  "kind": "contact",
+  "recipe": "local-repository-uncatalogued-holdings.md"
+ },
+ {
+  "action": "ask the local historical society for a referral to a custodian who may hold it",
+  "checkpoint": "Clear all identifying data before sending the sender’s authorised name and reply address, the funeral home’s name if known, the locality, the target month and year, and the public sources checked to the local historical society’s staff through its verified inquiry channel. Ask only for a referral and keep family details local. Obtain permission from every living person identified in the inquiry as an additional condition. Keep the inquiry local if the destination, reply scope, access or permissions remain unclear.",
+  "kind": "contact",
+  "recipe": "local-repository-uncatalogued-holdings.md"
+ },
+ {
+  "action": "search the Church History Catalog for alternate spellings of the writer’s name, then run separate searches for the historical locality and mission, such as *Tooele* and *Australian Mission*",
+  "checkpoint": "Before submitting, clear all identifying data in the writer’s name and spelling variants and in the historical locality or mission names sent to the Church History Catalog. Obtain permission from every living person whose identifying details would be sent as an additional condition. Keep the queries local if the destination, result scope, access or permissions remain unclear.",
+  "kind": "third-party-tool",
+  "recipe": "manuscript-collection-recovery.md"
+ },
+ {
+  "recipe": "latter-day-saint-pioneer-journey-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Have the account holder complete the cleared FamilySearch sign-in themselves.",
+  "checkpoint": "Before sign-in, verify the official FamilySearch authentication destination from the approved app, the exact account identifiers, credentials or one-time confirmation the account holder must supply, consent scope and authenticated return. Have the account holder enter their own authentication details directly in the verified destination. Clear that exact transfer and do not proceed if destination, consent, returned data or permissions are unresolved."
+ },
+ {
+  "action": "rerun the search using only the surname.",
+  "checkpoint": "The query sends the subject’s surname to FamilySearch’s California State Census, 1852 collection search. Verify access and that the form returns results from that collection. Before submitting, clear all identifying data and obtain permission from any living person whose information would be sent. Keep the lookup local if any condition remains unresolved. Verify the broader surname-only return scope and the exact fields returned before submitting.",
+  "kind": "third-party-tool",
+  "recipe": "california-gold-rush-record-recovery.md"
+ },
+ {
+  "action": "request a copy of that death entry from the Hamburg State Archives using the order reference, register year and entry number.",
+  "checkpoint": "Verify the Hamburg archive’s request channel, access and return scope for a copy of one death entry. Before sending the order reference, register year, entry number and any required requester name and return address to the archive, clear all identifying data and obtain permission from each living person whose details would be sent. Keep the work local if any condition remains unresolved.",
+  "kind": "request",
+  "recipe": "city-directory-observation-workflow.md"
+ },
+ {
+  "action": "ask the Maryland State Archives’ circulation-desk archivists which series cover the county, record type and years sought",
+  "checkpoint": "The inquiry gives the Maryland archive’s circulation-desk archivists only the county, record type and year range. Confirm the destination, access and that the reply is limited to series coverage. Keep names and other personal details local. Clear all identifying data before disclosure and separately obtain permission from any living person whose information would be shared. Keep the work local if the destination, reply scope, access or permissions cannot be verified.",
+  "kind": "contact",
+  "recipe": "probate-case-document-inventory.md"
+ },
+ {
+  "action": "have the researcher manually search the MyHeritage collection by spouse name",
+  "checkpoint": "Verify access to the MyHeritage collection search and exactly what its results return. Limit the query to the spouses’ names and clear all identifying data before submission. Obtain any required living-person permission separately. Keep the work local if any check remains unresolved. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
+  "kind": "third-party-tool",
+  "recipe": "texas-county-marriage-licenses-and-returns.md"
+ },
+ {
+  "action": "request a certified copy from the issuing county clerk under Texas Family Code § 2.209(a)",
+  "checkpoint": "Verify the issuing county clerk’s current procedure, requester eligibility and exactly what the certified copy will include. Before submitting to that clerk, clear the spouses’ names, marriage date or year, any book and page locator, and all other identifying data on the form or in required proof. Obtain any required living-person permission separately. Keep the request local if any check remains unresolved.",
+  "kind": "request",
+  "recipe": "texas-county-marriage-licenses-and-returns.md"
+ },
+ {
+  "action": "Submit the mail application to DSHS Vital Statistics for the verification or photocopy you selected.",
+  "checkpoint": "Confirm the current DSHS Vital Statistics mailing destination, applicant authorization and exact return scope for the selected product. Clear all identifying data before submission, including the spouses’ names and marriage date or year, the applicant’s name and return address, and any identifying details in required proof. Obtain separate approval for the specific contact and any payment, plus any required living-person permission. Keep the application local if any check remains unresolved.",
+  "kind": "request",
+  "recipe": "texas-state-marriage-index-and-verification.md"
+ },
+ {
+  "action": "request it from the clerk in the county where the license was obtained",
+  "checkpoint": "Verify the issuing county clerk’s current request destination, applicant authorization and exactly what the certified copy will include. Before sending the request to that clerk, clear the spouses’ names, marriage date or year, any book and page locator, and all identifying data in the applicant fields and required proof. Obtain separate approval for the specific contact and any payment, plus any required living-person permission. Keep the request local if any check remains unresolved.",
+  "kind": "request",
+  "recipe": "texas-state-marriage-index-and-verification.md"
+ },
+ {
+  "action": "search Reclaim The Records’ BIRLS index by the veteran’s name",
+  "checkpoint": "Verify access to Reclaim The Records’ BIRLS search and the exact identifying fields it can return within the public release. Limit the query to the confirmed-deceased veteran’s name and clear all identifying data in the query and return scope before submission. Obtain any required living-person permission separately. Keep the work local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-20th-century-military-service-reconstruction.md"
+ },
+ {
+  "action": "have them create their own USPTO.gov account",
+  "checkpoint": "Verify the official MyUSPTO registration page and the exact identifying fields and account response scope. The account holder must authorize the account creation and clear every identifying field before entering it. Keep the registration pending if the destination, exact return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "have the account holder sign in to Patent Public Search through the verified provider.",
+  "checkpoint": "Verify the official USPTO sign-in destination, account permission and exact return scope. The account holder signs in through their own session after approving that specific access. Keep the research local if access, data scope or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "Enter the formatted number in **Quick Lookup** and select **Search**.",
+  "checkpoint": "Clear the exact formatted grant or published application number and all identifying data in the lookup for submission to USPTO Patent Public Search Basic. Also obtain permission from each living person the submitted data identify. Verify the destination, access and exact return scope for the document type sought. Keep the lookup local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "Enter one name word in each box and select **Search**.",
+  "checkpoint": "For each query, clear both inventor-name words and all other identifying data for submission to USPTO Patent Public Search Basic in the Inventor Name fields. Also obtain permission from each living person the submitted data identify. Verify the destination, access and exact return scope, including the records the selected field can return. Keep the query local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
+ },
+ {
+  "action": "Enter one search word per box and select **Search**.",
+  "checkpoint": "For each query, clear the exact spelling or keyword in each box and all other identifying data for submission to USPTO Patent Public Search Basic in the Everything fields. Also obtain permission from each living person the submitted data identify. Verify the destination, access and exact return scope across the searched databases. Keep the query local if any check remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "us-invention-patent-recovery.md"
  },
  {
   "action": "Select **Start** to save the checked image to your USB drive.",

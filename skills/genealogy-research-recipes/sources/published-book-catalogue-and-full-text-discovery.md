@@ -623,6 +623,10 @@ Authored synthesis in the 2026-11-16 additions: adding each daughter's husband t
 - **S589:** Ancestry, [Ancestry Search Tips](https://redir.ancestry.help/hc/en-us/articles/53933347309331-Ancestry-Search-Tips). Finding specific collections and collection-search instructions read 2026-12-20. The public guide describes opening a collection’s own search form from the Card Catalog separately from Full Text Search. No account or person search was tested.
 - **S590:** Ancestry, [Viewing, Downloading, and Printing Record Images](https://redir.ancestry.help/hc/en-us/articles/53933324634003-Viewing-Downloading-and-Printing-Record-Images). Viewing record details and membership troubleshooting read 2026-12-20. The public guide describes browsing nearby pages in the image viewer and says that the account’s membership may determine whether a record can be opened. No authenticated book image was tested.
 
+- **S591:** [lisalouisecooke.com — ancestry compiled family histories](https://lisalouisecooke.com/2023/05/24/ancestry-compiled-family-histories/). Retrieved 2026-12-22 UTC. Public source text
+
+- **S592:** [County Histories: Samuel Cook Dimick](https://genealogypants.com/2022/10/26/county-histories-samuel-cook-dimick/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Sephardic Genealogy and Maarten Hell, The Double Life of Abraham Idanha, cited as S548 — Third-party content, rights retained by the rights holders, short paraphrase with attribution (adapted)
@@ -748,3 +752,5 @@ Authored synthesis in the 2026-11-16 additions: adding each daughter's husband t
 - Kaisa Kyläkoski (S541 and S544) and Center for Jewish History (S546) — Rights retained by the rights holders, with attributed paraphrases of the research leads (adapted)
 - Kinprove original edition verification, travel chronology and local history lookup instructions supported by S542–S543, S545 and S547 — FSL-1.1-MIT (kinprove-original)
 - Catalogue providers, archives, publishers and authors in S565–S590 — Reuse licences not verified. Bibliographic facts and research procedures paraphrased with attribution (adapted)
+- lisalouisecooke.com — ancestry compiled family histories (S591) — Source material paraphrased with attribution (adapted)
+- County Histories: Samuel Cook Dimick (S592) — Source material paraphrased with attribution (adapted)

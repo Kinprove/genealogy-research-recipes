@@ -460,6 +460,10 @@ The following are authored synthesis and do not come from the videos: the series
 - **S440:** Bjarne Nørgaard-Pedersen, [Viborg Landstings dombøger, Række B 1616–1664](https://www.brejl.dk/Bjarne/viblandB.html), community court-book edition. The Horsens review at marker (567) in the public edition read 2026-12-19. The November 1638 review recites the 3 October 1637 ruling against Johan Clausen and the later distraint of Hermand Hansen. It returns the case to the town court. The earlier judgments, municipal tax book and subsequent disposition were outside this check.
 - **S441:** Bjarne Nørgaard-Pedersen, [Sabro herreds tingbøger](https://www.brejl.dk/Bjarne/sabro.html), community court-book edition. The 19 September 1661 entry in the public edition read 2026-12-19. It distinguishes the reported district shortfall from the absence of *plovhavre* from the farms reported vacant that year. The original testimony and farm lists were outside this check.
 
+- **S442:** [www.lva.virginia.gov — VA103](https://www.lva.virginia.gov/collections/ccmf/VA/VA103). Retrieved 2026-12-20 UTC. Goochland County Microfilm → Land Records → Deed Subgroup → reel 3
+
+- **S443:** [RLP 439: Onsite Research about Marks and Brands in Milam County, Texas](https://familylocket.com/rlp-439-onsite-research-about-marks-and-brands-in-milam-county-texas/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Bjarne Nørgaard-Pedersen and Erik Brejl's site, cited as S419–S428, S430–S434 and S437–S441 — Historical record editions credited to the editor and host and paraphrased with attribution (adapted)
@@ -544,3 +548,5 @@ The following are authored synthesis and do not come from the videos: the series
 - Virginia General Assembly acts in Hening, cited as S89–S96 — Public-domain statutes paraphrased with attribution to the transcriptions (adapted)
 - National Society Sons of the American Revolution, cited as S97 — Third-party inventory credited to its publisher and paraphrased (adapted)
 - Kinprove original procedural synthesis; presenter statements cited as S1–S24 and checked against state library, archive and collection guides — FSL-1.1-MIT (kinprove-original)
+- `www.lva.virginia.gov` — VA103 (S442) — Source material paraphrased with attribution (adapted)
+- RLP 439: Onsite Research about Marks and Brands in Milam County, Texas (S443) — Source material paraphrased with attribution (adapted)

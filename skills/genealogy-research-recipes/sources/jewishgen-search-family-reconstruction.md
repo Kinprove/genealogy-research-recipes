@@ -109,6 +109,8 @@ delo.
 61. JewishGen, [Geographical Regions for the JewishGen Belarus Database](https://www.jewishgen.org/databases/Belarus/%24GeoRegions.htm). Public coverage guide opened and read 2026-12-12 (UTC). It lists Grodno gubernia among the geographical regions shared with the JewishGen Poland Database. The regional overlap does not establish a town's coverage for a particular year or dataset. <!-- markdownlint-disable-line MD029 -->
 62. JewishGen, [About the JewishGen Communities Database](https://www.jewishgen.org/Communities/about.htm). Public locality-page guide opened and read 2026-12-12 (UTC). It documents the town's Family Finder results link and additional references in Connect & Share. The guide describes the Family Finder link among the resources linked from Essential Resources and Connect & Share. No researcher listing was opened. <!-- markdownlint-disable-line MD029 -->
 
+- **S1:** [Historical Record Collections Added in July 2022](https://blog.myheritage.com/2022/08/historical-record-collections-added-in-july-2022/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
@@ -119,3 +121,4 @@ delo.
 - Kinprove synthesis of Roger Lustig's search and networking suggestions with JRI-Poland and JewishGen documentation — FSL-1.1-MIT (kinprove-original)
 - Kinprove synthesis of Günter Junkers's People Finder reference and JewishGen's project documentation — FSL-1.1-MIT (kinprove-original)
 - Kinprove synthesis of the GeneaVlogger interview with JewishGen's collection and locality guides — FSL-1.1-MIT (kinprove-original)
+- Historical Record Collections Added in July 2022 (S1) — Source material paraphrased with attribution (adapted)

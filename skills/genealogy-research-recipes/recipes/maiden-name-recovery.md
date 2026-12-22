@@ -166,6 +166,8 @@ If her death record gives her maiden name as unknown, look for an earlier death 
 
 Search each marriage under the groom's name, the place and the approximate date [S1], [S9]. The name the bride gives is the one she used at the time of that marriage [S7]. In England and Wales the certificate states her condition, such as spinster or widow, and her father's name and surname [S6]. A bride who had married before probably used her previous husband's surname; her father's name is then the lead to her maiden name [S8].
 
+On an England or Wales marriage certificate, read “Spinster” in the **Condition** column as the bride’s recorded status of having never married. Use the surname she gave at that marriage as a birth-surname candidate. If the condition records widowhood or a dissolved marriage, trace the earlier marriage. [S215]
+
 When a Russian ZAGS office holds the Soviet-era marriage act and the family lacks the certificate, request a ZAGS marriage extract (справка о заключении брака), according to the community author’s advice [S145† @2026-12-12]. Check eligibility under Article 9 before sending the request. Use the extract for a divorced spouse or a spouse whose marriage was annulled, as Article 9 provides [S147 @2026-12-12], [S146 @2026-12-12].
 
 In a Soviet marriage act on the form approved in 1969, start with the bride’s before-marriage field, as in the register example reported by the community author [S145†], [S148]. Check the bride’s stated marital status. If the act indicates a first marriage, use the surname as a birth-surname candidate. If it indicates an earlier marriage, use the surname to trace that marriage.

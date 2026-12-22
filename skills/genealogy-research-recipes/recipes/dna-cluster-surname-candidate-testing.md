@@ -36,6 +36,12 @@ Trace the recorded connection from each match to the person with the surname. Se
 
 For each candidate, compare all plausible shared ancestral couples. If the target surname is on a direct line but another documented couple could explain the DNA, keep both paths in the analysis. Carry forward only the paths that distinguish a candidate, and record which matches, links and alternative couples still need evidence. [S1]
 
+If shared cM is high for a documented relationship and pedigree collapse or endogamy is plausible, use only authorized DNA results and pedigrees kept on your device. Trace additional paths to the same ancestral couple and to other shared couples as possible joint contributors. Record each path and flag parent–child links that still need evidence. Keep documented distant paths in the comparison even if the total fits a closer relationship. Verify any proposed closer path independently and require evidence assigning shared segments to a path before crediting it with any of the total. [S4] [S5] [S6]
+
+Use the Shared cM Project 4.0 ranges as reference values in the local comparison. Its statistics make no allowance for pedigree collapse or endogamy. Keep documented paths under consideration whether the total falls inside or outside the range. [S7]
+
+In one reported case, a pair shared 225 cM and had two paths to the same ancestral couple. They were second cousins once removed on one line and second cousins twice removed on the other. [S4]
+
 ## Sources
 
 [Source bibliography and credits](../sources/dna-cluster-surname-candidate-testing.md).

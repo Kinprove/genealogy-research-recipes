@@ -26,6 +26,9 @@ For Irish parishes and the National Library of Ireland (NLI) images, use [Irish 
 - 2\. Widen the search in a fixed order and record each step
 - 3\. Record originals and copies as separate holdings
 - 4\. Treat an online miss as a coverage question first
+- Coutances and Avranches marriages
+- Croatian-language confirmation registers
+- St. Leo’s confirmations in Denver
 - 5\. Search dispensations and status proofs as separate records
 - 6\. Check for batch recording before using exact dates and places
 - 7\. Read names in sacramental entries
@@ -155,6 +158,14 @@ Treat burial separately. In the Archdiocese of Philadelphia, the archdiocesan ce
 
 **Atlanta sacramental registers.** Search Ancestry collection 62456 for an Atlanta-area Catholic marriage [S161 @2026-12-12], [S162 @2026-12-12]. Ancestry titles it *Atlanta, Georgia, U.S., Catholic Archdiocese of Atlanta Sacramental Records, 1840–1984* [S163 @2026-12-12]. Check the archdiocese's parish list, then open the register image to confirm the parish, sacrament and year before counting the search as coverage [S161 @2026-12-12], [S162 @2026-12-12].
 
+## Coutances and Avranches marriages
+
+In its July 2022 collection announcement, MyHeritage described *France, Coutances and Avranches Diocese, Catholic Parish Marriages* as an index with images of marriages from 1692 onward. [S257]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting the spouses’ given names and surnames to MyHeritage’s Coutances and Avranches Catholic parish marriage collection, verify the destination, access and exact return scope, including any linked images and relatives’ details. Clear all identifying data for this submission and also obtain any required permission from living people. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Verify current access and coverage for the parish and year. Have the researcher manually search the MyHeritage collection with the spouses’ historical names. If an image is available, the researcher manually confirms the record type, spouses, date, place and any parents named. Keep the marriage entry unresolved after an index miss or an unavailable image. [S257]
+
 **New Orleans combination books.** For a St. Louis Cathedral entry dated 1764–1774, look under *Combination books, 1731–1774* on the Archdiocese of New Orleans's *Online records* page. Check the three parts of *Baptisms, Marriages, and Funerals, 1764–1774* [S103 @2026-12-11]. Search that series before treating a gap in the separate marriage listing as a coverage gap [S102 @2026-12-11], [S103 @2026-12-11].
 
 **Koper diocesan registers.** On Matricula, open the Slovenian fonds for *Škofijski arhiv Koper* and select the parish that served the locality at the event date [S104 @2026-12-11], [S105 @2026-12-11]. Match the event type and year to an individual baptism, marriage or death book before marking the parish as covered for that event [S106 @2026-12-11].
@@ -171,9 +182,17 @@ Treat burial separately. In the Archdiocese of Philadelphia, the archdiocesan ce
 
 **Würzburg diocesan registers.** Open Matricula's *Würzburg, rk. Bistum* fonds and browse the serving parish or curacy for baptism, marriage and death books [S168 @2026-12-12], [S169 @2026-12-12]. In a mixed volume, read *Matrikelinfos* for the years each event type covers and browse the relevant pages. The volume's overall dates can span years missing from the section you need [S169 @2026-12-12].
 
+**St. Genevieve’s burials in Las Cruces.** Based on the available excerpt, Price Genealogy cites Cecilia Nevarez’s burial as entry 89, image 998 of 1088, in FamilySearch image group 007854353. The cited title lists Communion records and confirmation certificates. Use the locator to check the register heading and burial date if the image is accessible. Establish the burial section’s dates separately before relying on the group for another year. This guidance is based on the available excerpt. [S256]
+
 **Würzburg reading room.** If the parish or volume is missing online, look for it in the digital parish books on the reading-room computers at Archiv und Bibliothek des Bistums Würzburg, Domerschulstraße 17, Würzburg [S168 @2026-12-12], [S169 @2026-12-12], [S170 @2026-12-12]. Apply the archive's closure periods of 120 years for baptisms and 100 years for marriages and deaths [S170 @2026-12-12].
 
 **Würzburg companion books.** Check the parish's volume list for Communion and confirmation entries, and look under *Sonstiges* for parish chronicles (*Pfarrchroniken*) and confraternity books (*Bruderschaftsbücher*) [S168 @2026-12-12], [S169 @2026-12-12], [S171 @2026-12-12], [S172 @2026-12-12]. Check the dates of the relevant section and whether its images are online [S171 @2026-12-12], [S172 @2026-12-12].
+
+## Croatian-language confirmation registers
+
+Based on the available excerpt, in a Croatian-language inventory, look for *matica krizmanih*, a confirmation register. Match the listing to the parish and year, verify access and read the entry to see which people it names. This guidance is based on the available excerpt. [S254]
+
+The Fojnica monastery inventory labels its second confirmation register 1888–1908 and lists entries for 1888, 1895, 1902 and 1908. Check the listed entry years before counting a year within the volume’s span as covered. [S255]
 
 **Essen register deposits.** If the parish is missing from Matricula's Essen list [S120 @2026-12-11], match its town and dedication in the diocesan archive's *Kirchenbücher im Archiv des Bistums Essen* [S121 @2026-12-11], [S122 @2026-12-11]. Use the diocesan listing as a custody lead and verify the volume for the event type and year. Keep local parish custody open after a miss in both lists [S123 @2026-12-11].
 
@@ -223,6 +242,14 @@ If any of these apply, record a **coverage gap** naming the parish, diocese and 
 **Regensburg register access.** Use 120 years for baptism books and 100 years for marriage and death books [S222 @2026-12-12], [S224 @2026-12-12]. Check the book's latest entry for baptism and marriage closures and its closing date for full access to a death book [S223 @2026-12-12], [S227 @2026-12-12]. The 40-year period reported in the CompGen search-result excerpt applies to individual death information [S221† @2026-12-12], [S222 @2026-12-12]. If the volume is still closed and the death is at least 40 years old, request individual death information from the central diocesan archive [S222 @2026-12-12], [S223 @2026-12-12].
 
 **Philadelphia marriage image with no parish.** If the Ancestry image and source details leave the parish unidentified and the marriage qualifies for staff research [S56 @2026-12-12], ask the Catholic Historical Research Center which parish kept the register, following the suggestion reported in the transcript excerpt [S175† @2026-12-12]. Use the center's marriage request form with the spouses' names, marriage date and any known address from the time of the event [S176 @2026-12-12]. Keep the Ancestry image locator and name the creating parish in the citation once confirmed.
+
+## St. Leo’s confirmations in Denver
+
+Price Genealogy cites a 9 June 2026 email from the Archdiocese of Denver Archives reporting no St. Leo’s confirmations before 1938. Use the report as a lead to verify the volume dates. [S258]
+
+**Privacy gate:** <!-- privacy-gate: request --> Verify the Archdiocese of Denver Archives’ official enquiry destination and access rules before sending St. Leo’s parish name, Denver, the sacrament of confirmation and the target year. Verify that the reply can be limited to volume survival and dates. Clear any identifying data before submission and also obtain any required living-person permission. Keep the enquiry local if any condition remains unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+The Archdiocese of Denver Archives lists St. Leo’s sacramental registers among its holdings. It limits genealogical research to records dated before 1930 and withholds certificates and certified copies for deceased people. After clearing the checkpoint and obtaining the user’s specific approval for the exact enquiry, ask the Archdiocese of Denver Archives which St. Leo’s confirmation volumes cover the target year, giving only the parish, city, sacrament and year. If the year is confirmed to be uncovered, log a coverage gap and leave the confirmation unresolved. [S259 @2026-12-21] [S260 @2026-12-21]
 
 ## 5. Search dispensations and status proofs as separate records
 
