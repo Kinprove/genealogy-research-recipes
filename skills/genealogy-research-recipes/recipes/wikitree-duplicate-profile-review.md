@@ -10,7 +10,7 @@ guardrails: [{"id": "WIKITREE-DUPLICATE-PROFILE-REVIEW-01", "text": "Use approve
 handoff: ["wikitree-plus-profile-search", "evidence-proof-judgment"]
 checked: "2026-12-21"
 checked_basis: "Retrieved 2026-12-21"
-capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "link"], "contact": []}
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "link"], "contact": ["contact"]}
 router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 603}
 ---
 
@@ -28,9 +28,9 @@ An App Store release note for the WikiTree Browser Extension records the additio
 
 ## Propose a merge for a confirmed pair
 
-**Privacy gate:** <!-- privacy-gate: link --> Before proposing a merge, verify both approved public deceased profiles, your authority, the exact ID pair and any note or relationship data sent, the actual proposal audience and every possible returned profile. Clear all these through the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep the proposal local if any living, private or unknown-status profile could be disclosed or the scope is uncertain. Require the user’s specific approval of the exact merge proposal before submitting it.
+**Privacy gate:** <!-- privacy-gate: link, contact --> Before proposing a merge, verify both approved public deceased profiles, your authority, the exact ID pair and any note or relationship data sent, the actual proposal audience and every possible returned profile. Clear all these through the [privacy gate](../SKILL.md#privacy-gate) before submitting. Keep the proposal local if any living, private or unknown-status profile could be disclosed or the scope is uncertain. Require the user’s specific approval of the exact merge proposal before submitting it. If approval by another person is required, the proposal sends an email to the relevant profile manager or managers. Verify the exact recipients, sender identity and notification contents, including any profile IDs and identifying details, and clear the contact under the same authorization.
 
-Require evidence that the two profiles represent the same person before proposing a merge. Look for the merge shortcut under **Matches and Merges** on one of the confirmed profiles and verify both profile IDs. If WikiTree invites you to propose the merge, submit the proposal for the confirmed pair. Record a submitted proposal separately from a completed merge. [S3 @2026-12-21]
+Require evidence that the two profiles represent the same person before proposing a merge. Look for the merge shortcut under **Matches and Merges** on one of the confirmed profiles and verify both profile IDs. WikiTree’s FAQ explains that a proposal requiring another person’s approval sends a notification email to profile managers. If WikiTree invites you to propose the merge, after clearing both the association and any notification contact, submit the proposal for the confirmed pair. Record a submitted proposal separately from a completed merge. [S3 @2026-12-21] [S4 @2026-12-21]
 
 ## Review recorded matches and proposals
 

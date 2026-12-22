@@ -34,7 +34,7 @@ In that 1.99 development layout, boldface marks the person’s first surname as 
 
 If Place Details shows individual events but omits an expected marriage or marriage licence, open the unchanged local GEDCOM and check the couple’s `FAM` record for the event and its `PLAC` line. Kessler traced the omission to a reverse-reference bug introduced with the Living People filter in 0.99 and showed the repair in a 1.99 development build. An `INDI` event appearing under the place does not clear a `FAM` event on the same report [S1].
 
-If Place Details omits information about the locality itself, look for its custom level-0 record in the unchanged GEDCOM. Check for RootsMagic’s `0 _PLAC`, Legacy’s `0 _PLAC_DEFN` or GEDCOM-EL’s `0 _LOC`, as applicable. Compare the record with the place description in your local Behold build. [S1]
+If Place Details omits information about the locality itself, examine the unchanged GEDCOM. Check the custom level-0 place records in RootsMagic (`_PLAC`) or Legacy (`_PLAC_DEFN`), as applicable. In GEDCOM-L follow the subordinate `_LOC` pointer under the event’s `PLAC` to the corresponding level-0 location record, for example `0 @P1@ _LOC` when the pointer names `@P1@`. Compare the record with the place description in your local Behold build. [S1] [S4]
 
 Record the Behold version, the place as written, the GEDCOM record identifier and the event you located. Use [GEDCOM research export](gedcom-research-export.md) for missing fields after a transfer between programs.
 

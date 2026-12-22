@@ -38,7 +38,7 @@ Double-click a candidate file in the result list or select it and press **Enter*
 
 ## Search inside files
 
-Use `content:` to look for text inside files. Add a likely folder or extension to the same query to limit how many files Everything reads. For example, `*.pdf \downloads content:invoice` looks for `invoice` inside PDFs in a Downloads folder. Broaden the folder or extension and retry if that restriction may have excluded the file. [S2]
+Use `content:` to look for text inside files. Unless the entire index is verified as local-only, keep the full verified local folder path with its trailing backslash in every query, including retries. For example, `"C:\LocalArchive\Downloads\" ext:pdf content:invoice` looks for invoice inside PDFs in that exact verified folder and its subfolders. Broaden the extension or choose another independently verified local folder if the first restriction may have excluded the file. [S2]
 
 Everything searches standard text files directly. For formats such as Word and PDF, it uses an installed IFilter to extract searchable text and falls back to reading the file as text if the filter is unavailable. Before relying on a miss, locate a representative file of the same type by filename or folder to confirm it is in scope. Search for a word you can see in that file. If you cannot retrieve visible text from a representative scan, keep the plausible scans and inspect their pages locally. [S2]
 
