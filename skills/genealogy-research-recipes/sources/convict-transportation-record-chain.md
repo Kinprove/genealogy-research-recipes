@@ -72,6 +72,14 @@ The Queensland index supplies the court, sentence and ship reference. The trial 
 
 - **S39:** Edith M. Ziegler, [opening passage of “Servants and Masters”](https://www.jstor.org/stable/jj.30346724), in *Harlots, Hussies, and Poor Unfortunate Women: Crime, Transportation, and the Servitude of Female Convicts, 1718–1783*, University of Alabama Press, 2014. Displayed chapter excerpt read 2026-12-12. In the excerpt, Ziegler places the start of transported women's service at Maryland arrival.
 
+- **S40:** [www.nationalarchives.ie](https://nationalarchives.ie/topics/transportation/Ireland_Australia_transportation.pdf#page=14). Retrieved 2026-12-22 UTC. National Archives of Ireland transportation guide, PDF p.14, local prison, convict depot and prison registers, Department of Justice Prison Registers series.
+
+- **S41:** [www.mynewsdesk.com — history of carrickfergus gaol revealed in new exhibition 3155718](https://www.mynewsdesk.com/uk/meabc/pressreleases/history-of-carrickfergus-gaol-revealed-in-new-exhibition-3155718). Retrieved 2026-12-20 UTC. Mid & East Antrim Borough Council announcement, 17 January 2022, third body paragraph, beginning ‘Carrickfergus Gaol’.
+
+- **S42:** [www.nationalarchives.ie — Great Famine](https://www.nationalarchives.ie/topics/famine/Great_Famine.pdf#page=9). Retrieved 2026-12-22 UTC. National Archives of Ireland Great Famine guide, PDF p.9, specifically female convicts Grangegorman Depot, Prisons 1/9/7, 11 July 1840–22 December 1853. Restrict arrival entry procedure to this register.
+
+- **S43:** [www.nationalarchives.ie — Ireland Australia transportation](https://www.nationalarchives.ie/topics/transportation/Ireland_Australia_transportation.pdf#page=14). Retrieved 2026-12-22 UTC. National Archives of Ireland transportation guide, p.14, specifically Grangegorman female convict register Prisons 1/9/7; corroborating Great Famine guide p.9 describes fields. Copy fields only where present.
+
 ## Credits
 
 - Ancestry collection titles and the NSW indent column heading as shown in S2 and S3, checked against Ancestry's catalogue and the Digital Panopticon — Factual titles/labels; not subject to copyright (quoted)
@@ -80,3 +88,7 @@ The Queensland index supplies the court, sentence and ship reference. The trial 
 - Ireland Reaching Out via the MyHeritage Blog (S20), for the New South Wales and Van Diemen’s Land search leads — Third-party blog post, brief attributed paraphrase (adapted)
 - MyHeritage Blog (S24, S28, S30), for the transportation check, the early fleet and indent leads, and the meaning of “exile” — Third-party blog posts, brief attributed paraphrase (adapted)
 - Roberta Estes, DNAeXplained (S35), for reading years due and working back from the remaining service — Third-party blog post, brief attributed paraphrase (adapted)
+- `www.nationalarchives.ie` (S40) — Source material paraphrased with attribution (adapted)
+- `www.mynewsdesk.com` — history of carrickfergus gaol revealed in new exhibition 3155718 (S41) — Source material paraphrased with attribution (adapted)
+- `www.nationalarchives.ie` — Great Famine (S42) — Source material paraphrased with attribution (adapted)
+- `www.nationalarchives.ie` — Ireland Australia transportation (S43) — Source material paraphrased with attribution (adapted)

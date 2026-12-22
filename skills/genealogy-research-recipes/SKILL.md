@@ -752,6 +752,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/english-chancery-equity-suit-recovery.md` — Find an English Court of Chancery dispute by party, then retrieve its pleadings, depositions, orders and decrees as separate records.
 - `recipes/english-nonregister-record-recovery.md` — Take an English or Welsh question past the parish register to poor-law, apprenticeship, church-court probate, dissenter and Catholic records.
 - `recipes/jersey-occupation-registration-card-recovery.md` — Trace a Jersey resident or child through German Occupation registration cards and household entries.
+- `recipes/england-wales-historical-electoral-register-recovery.md` — Locate surviving registers for England and Wales and use their dates, headings and qualifications to assess evidence of residence.
+- `recipes/english-copyhold-and-leasehold-recovery.md` — Read the estate wording, match deeds to manorial records and trace changes in tenure for a specific holding.
 - `recipes/london-blitz-bomb-census-map.md` — Test a historical London address against the appropriate Bomb Sight layer and follow a plausible incident to the Bomb Census records.
 - `recipes/barts-hospital-benefactor-inscriptions.md` — Use the Barts benefaction boards and financial records to check a donor, and distinguish the charter window from the founding instrument.
 - `recipes/early-modern-english-letterforms.md` — Test ambiguous i, j, u, v, long s and thorn in early English records, and retain the original form beside any expansion.
@@ -771,6 +773,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/scottish-high-court-precognitions-trial-papers.md` — Find a Scottish High Court of Justiciary criminal case in the precognitions, trial papers and minute books, and read what each record does and does not show.
 - `recipes/scottish-highland-tenant-and-emigration-records.md` — Identify the estate and proprietor, find rentals and tacks, and distinguish private estate papers from the Exchequer series for forfeited estates.
 - `recipes/scottish-railway-employment-record-recovery.md` — Trace a Scottish railway occupation to the company operating the line at the time and its surviving staff records.
+- `recipes/highland-and-island-emigration-society-records.md` — Find a Society passenger, identify the sailing and verify the arrival separately.
+- `recipes/scottish-emigrant-home-parish.md` — Use the Statistical Accounts to identify parish leads and check them against records naming the emigrant.
 
 ### Ireland
 
@@ -791,6 +795,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-coastguard-service-record-recovery.md` — Follow an Irish Coastguard posting through establishment books and district ship records, then use the station dates to guide family event searches.
 - `recipes/irish-foreign-birth-registration-document-chain.md` — Choose the Irish Foreign Birth Registration route and assemble the civil certificates and identity evidence that establish it.
 - `recipes/ulster-plantation-holdings-and-tenants.md` — Use Ulster plantation surveys, the circa 1659 returns and estate papers to distinguish an original grantee from later owners, tenants and residents.
+- `recipes/rms-leinster-casualty-and-survivor-recovery.md` — Identify the final voyage, check the reconstructed roster and test candidate matches against contemporary records.
+- `recipes/ulster-muster-roll-c1630.md` — Find a muster entry by county and estate, check what the return covers, and test leads in other records.
 
 ### Shared British and Irish records
 
@@ -809,6 +815,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
 - `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
 - `recipes/british-jewry-book-of-honour-recovery.md` — Find a British or Commonwealth service member in the British Jewry Book of Honour and read the named entry, plates and roll context.
+- `recipes/british-wartime-casualty-identification.md` — Assess evidence about recovered British service remains or a specific unknown war grave and identify the responsible agency.
 
 ## Recipes: Nordic countries
 

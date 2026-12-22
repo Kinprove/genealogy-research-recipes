@@ -53,3 +53,5 @@ Follow each later-paper number in the subsequent communication column until a re
 For an available onsite item, take the confirmed reference to the Reading Room. Submit the archive’s order docket with the reference and present the reader’s ticket for retrieval. [S3 @2026-12-20]
 
 In your notes keep the index or register locator, the archival paper reference and the contents of the paper distinct. If a paper is unavailable, record its access status and the evidence you did see.
+
+Record the writer, the people the request concerns and the office addressed separately. Note any representative role the paper states. In the National Archives’ description of CSO/RP/1826/522, David Gordon wrote to the Chief Secretary seeking permission for his wife and family to join him in Australia. Where the evidence gives only relationships, leave the individual names open. [S5]

@@ -20344,5 +20344,41 @@
   "kind": "request",
   "action": "send the cleared reproduction request for the exact file part and pages",
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
+ },
+ {
+  "action": "email `DBS-MODWarDetectives@mod.gov.uk` to ask for general recovered-remains intake instructions.",
+  "checkpoint": "Before sending a general inquiry, verify the Joint Casualty and Compassionate Centre Commemorations team’s published email shown below and reply scope. Clear all identifying data in the exact message for disclosure to that team, including the sender’s reply address and any name or signature, and obtain permission from every living person identified. Keep the question local if access, destination, return scope or permission is uncertain.",
+  "kind": "contact",
+  "recipe": "british-wartime-casualty-identification.md"
+ },
+ {
+  "action": "Search the Scotland’s People passenger-list index by surname or forename, using spelling variants and any known ship, arrival port, residence or estate as needed.",
+  "checkpoint": "The passenger’s surname and forename, including variants, and any ship, arrival port, residence, estate, departure port or parish entered go to the Highland and Island Emigration Society passenger-list index on Scotland’s People. Verify the destination, access and exact result scope. Before each submission, clear all identifying data for that destination and also obtain permission from every living person whose identifying data would be sent. Keep the query local if any of these checks remain unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "highland-and-island-emigration-society-records.md"
+ },
+ {
+  "action": "Search both digitised editions in Statistical Accounts of Scotland Online using a public historical place name or topic keyword.",
+  "checkpoint": "Before submitting a historical place name or topic keyword to Statistical Accounts of Scotland Online, clear all identifying data in the exact query and obtain permission from each living person whose data would be sent as an additional condition. Use only public historical terms and keep any uncleared terms local. Verify the destination, access and exact returned content; keep the query local when those conditions are unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "scottish-emigrant-home-parish.md"
+ },
+ {
+  "action": "Enter and submit each query in the ScotlandsPeople form.",
+  "checkpoint": "Before each submission to the Scotland’s People Crofters and Cottars (Napier Commission) form, clear the exact surname, forename, gender, county, parish, estate, township or locality, and proprietor name or title that will be sent. Check every populated field for identifying data and obtain permission from each living person whose data would be sent as an additional condition. Keep any uncleared terms local. Verify the destination, exact return scope and access for each variant and keep the query local if any condition is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "scottish-highland-tenant-and-emigration-records.md"
+ },
+ {
+  "action": "Enter and submit the cleared fields manually on FreeCEN’s own search page.",
+  "checkpoint": "Before each manual person search with Surname blank, apply the recipe’s privacy gate to the exact County, Forename and Place values going to FreeCEN. Clear all identifying data in the query, including any optional or carried-over values, before entry or submission. Obtain permission from each living person whose data would be sent as an additional condition. Verify the exact return scope and access before submitting.",
+  "kind": "third-party-tool",
+  "recipe": "uk-census-and-1939-register-interpretation.md"
+ },
+ {
+  "action": "submit only the first few letters of the surname to the index.",
+  "checkpoint": "Verify access to the index and exactly what the proposed query can return. Clear the surname prefix and all identifying data for submission to the Ulster Historical Foundation’s muster index, and obtain permission from any living person identified. Keep the search in your copy of the edition if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "ulster-muster-roll-c1630.md"
  }
 ]

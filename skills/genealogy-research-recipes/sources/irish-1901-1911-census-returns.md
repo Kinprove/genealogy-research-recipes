@@ -81,6 +81,10 @@ The search order, the miss-is-not-absence tests, the age rule and its threshold,
 - **S72:** National Archives of Ireland, [Explore Irelands working past: new occupation filters now available](https://nationalarchives.ie/news-and-events/explore-irelands-working-past-new-occupation-filters-now-available/), 14 December 2026. Occupation filter documentation read 2026-12-19. Used for: broad employment groups, standardised occupations and incomplete matching of original entries to the standard list.
 - **S73:** National Archives of Ireland, [1926 Census search results](https://nationalarchives.ie/collections/search-the-1926-census/search-results/). Public results page heading read 2026-12-19. Used for: the label **Narrow your results**. The populated controls did not render in the page view inspected, so filter behaviour follows the documentation in S46, S69 and S72.
 
+- **S74:** [archive.org — op1247883 1001 djvu.txt](https://archive.org/stream/op1247883-1001/op1247883-1001_djvu.txt). Retrieved 2026-12-20 UTC. 1851 General Report, Appendix, Form A, Instructions for Filling these Tables, pp. cix–cx, paragraph for the third table Retrieved 2026-12-20 UTC. 1851 General Report, p. v, paragraph listing the additional particulars required on Form A Retrieved 2026-12-20 UTC. 1851 General Report, Appendix, p. cxxix, Instructions for Enumerators, Form A, Table III, paragraph 3
+
+- **S75:** [archive.org — op1245957 1001 djvu.txt](https://archive.org/stream/op1245957-1001/op1245957-1001_djvu.txt). Retrieved 2026-12-20 UTC. 1841 commissioners’ report, Appendix, Examples of Forms, Form A, Explanation of the Return IV, items 1–3
+
 ## Credits
 
 - Community source S1, 1901 census search and browse procedures — John Grenham retains his rights (adapted)
@@ -95,3 +99,5 @@ The search order, the miss-is-not-absence tests, the age rule and its threshold,
 - Community sources S37 — Third-party content, rights retained by its owners; short attributed paraphrases of the inspected text excerpts (adapted)
 - Community source S38, accessed via S39 — Family Tree Magazine interview with Daniel Loftus; rights retained by their owners; attributed paraphrase of the census research advice (adapted)
 - Kinprove original procedural synthesis drawing on genealogy blog posts, library and society presentations and live-stream talks (S1 to S16); search mechanics, form contents, printed instructions, coverage gaps and pension-era age figures checked against National Archives of Ireland pages (including an Internet Archive copy of its former search tips), a PRONI guide, IPUMS International transcriptions of the forms and the 1911 enumerator instructions, a reference page, a heritage news review, The National Archives (UK) census guide, a townland gazetteer page and published research on the 1908 old-age pension (S17 to S32) — FSL-1.1-MIT (kinprove-original)
+- archive.org — op1247883 1001 djvu.txt (S74) — Source material paraphrased with attribution (adapted)
+- archive.org — op1245957 1001 djvu.txt (S75) — Source material paraphrased with attribution (adapted)
