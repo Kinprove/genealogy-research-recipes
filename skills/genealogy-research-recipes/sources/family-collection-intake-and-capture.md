@@ -261,6 +261,16 @@
 - **S239:** PDF Commander, [FAQ от PDF Commander](https://pdf-editor.su/faq.php). Opened and read the batch-scanning answer on 2026-12-12. The publisher says there is no automatic batch mode and gives a command to add each subsequent page from the scanner.
 - **S240:** PDF Commander, [Как сделать ПДФ из фото](https://pdf-editor.su/kak-obedinit-foto-v-pdf.php). Opened and read the publisher’s desktop PDF Commander instructions on 2026-12-12. They show combining images, changing their sequence, placing visible text and saving the finished PDF to a local destination.
 
+- **S241:** [mostre.cab.unipd.it — from analogue to digital](https://mostre.cab.unipd.it/phaidra-collezioni-fotografiche/en/25/from-analogue-to-digital). Retrieved 2026-12-20 UTC. University of Padua, “From analogue to digital,” “File Names,” opening identifier paragraph and the paragraph on two-sided archival material. Retrieved 2026-12-20 UTC. University of Padua, “From analogue to digital,” “Digital Acquisition,” “Master File,” second and third bullets, and “File Names,” paragraph on book covers.
+
+- **S242:** [www.digitizationguidelines.gov — FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials ThirdEdition 05092023](https://www.digitizationguidelines.gov/guidelines/FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials_ThirdEdition_05092023.pdf). Retrieved 2026-12-20 UTC. May 2023 FADGI Technical Guidelines, §3.8, p. 52, “Prints and Photographs,” first note, with the colour-mode and bit-depth rows on p. 50. Retrieved 2026-12-20 UTC. May 2023 FADGI Technical Guidelines, §2.5.3, p. 22, “File Compression,” and §10.1, p. 106, “File Related,” compression and encoding checks.
+
+- **S243:** [How Many?](https://genealogytipoftheday.com/index.php/2023/01/15/how-many/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S244:** [Cull Your Digital Images and Photographs](https://genealogytipoftheday.com/index.php/2023/12/07/cull-your-digital-images-and-photographs/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S245:** [My Ancestor Survived the Civil War and Wrote It All Down in His Diaries](https://blog.myheritage.com/2026/06/my-ancestor-survived-the-civil-war-and-wrote-it-all-down-in-his-diaries/). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Mercedes, Who Are You Made Of?, What is the Storymaker Studio on Ancestry?, blog post, 2023-03-07 — All rights reserved; short attributed adaptation (adapted)
@@ -333,3 +343,8 @@
 - Kinprove procedural synthesis of the textile condition and capture guidance cited as S226–S228 — FSL-1.1-MIT (kinprove-original)
 - Roman Pokrovsky’s Habr article cited as S229 — Rights remain with the rights holder, with brief attributed paraphrases (adapted)
 - Kinprove procedural synthesis of the desktop scanning and PDF album documentation cited as S230–S240 — FSL-1.1-MIT (kinprove-original)
+- mostre.cab.unipd.it — from analogue to digital (S241) — Source material paraphrased with attribution (adapted)
+- `www.digitizationguidelines.gov` — FADGITechnicalGuidelinesforDigitizingCulturalHeritageMaterials ThirdEdition 05092023 (S242) — Source material paraphrased with attribution (adapted)
+- How Many? (S243) — Source material paraphrased with attribution (adapted)
+- Cull Your Digital Images and Photographs (S244) — Source material paraphrased with attribution (adapted)
+- My Ancestor Survived the Civil War and Wrote It All Down in His Diaries (S245) — Source material paraphrased with attribution (adapted)
