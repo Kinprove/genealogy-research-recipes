@@ -24,7 +24,9 @@ Start with a possible Huguenot ancestor and the known locality and date evidence
 
 Browse the Society’s public ancestor list by the first letter of the surname, or after clearing the checkpoint enter the approved surname in the search field. [S1 @2026-12-21]
 
-The list identifies approved ancestors represented by active members and is updated as research continues. Compare any entry with the person’s independently documented particulars. A listed ancestor is a candidate until identity and descent are documented. A miss leaves ancestry open. [S1]
+The list identifies approved ancestors represented by active members and is updated as research continues. [S1 @2026-12-21]
+
+Compare any entry with the person’s independently documented particulars. A listed ancestor is a candidate until identity and descent are documented. A miss leaves ancestry open. [S1]
 
 ## Check the applicable category
 

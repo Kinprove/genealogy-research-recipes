@@ -20242,5 +20242,11 @@
   "kind": "third-party-tool",
   "checkpoint": "A surname entered in the Society’s ancestor search may disclose a family research lead.",
   "action": "after clearing the checkpoint enter the approved surname in the search field"
+ },
+ {
+  "recipe": "guild-one-name-study-recovery.md",
+  "kind": "third-party-tool",
+  "checkpoint": "Selecting a surname button submits that surname to the Guild’s Results service.",
+  "action": "After clearing the register checkpoint, select the authorized surname entry"
  }
 ]

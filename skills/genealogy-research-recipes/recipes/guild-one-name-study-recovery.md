@@ -20,7 +20,11 @@ Start with a historical surname and known spellings.
 
 ## Find the matching study
 
-Open **Surnames A-Z** and choose the initial letter for each independently documented spelling. The Guild describes a light-grey link as a result that includes a study profile. Follow matching entries and record whether a profile was available. A missing spelling leaves other variants and research routes open. [S2 @2026-12-20]
+Open **Surnames A-Z** and choose the initial letter for each independently documented spelling. The Guild identifies entries with a study profile using a light-grey button. [S2 @2026-12-22]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Selecting a surname button submits that surname to the Guild’s Results service. Before selection, clear the exact surname and destination through the [privacy gate](../SKILL.md#privacy-gate). Verify any living-person permission.
+
+After clearing the register checkpoint, select the authorized surname entry and record whether a profile was available. A missing spelling leaves other variants and research routes open. [S2 @2026-12-22]
 
 If no active study or profile is found, follow the [Legacy Studies lookup](manuscript-collection-recovery.md#trace-the-hit-to-the-repositorys-own-finding-aid) to check where a former study's materials survive.
 
