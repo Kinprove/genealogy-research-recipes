@@ -11,7 +11,7 @@ handoff: ["heraldic-arms-bearer-attribution", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4133}
+router: {"section": "Records by type", "group": "Family papers, photographs, oral history and heraldry", "order": 4135}
 ---
 
 # Read a heraldic blazon

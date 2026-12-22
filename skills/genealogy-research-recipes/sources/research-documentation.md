@@ -1329,6 +1329,16 @@ are used.
 
 - **H4:** [Internet Archive, Using the Wayback Machine](https://help.archive.org/help/using-the-wayback-machine/). Internet Archive help page read 2026-11-19. Explains using dated URLs and why captures, pages or embedded resources can be absent.
 
+- **P1:** [The Likely Reason](https://genealogytipoftheday.com/index.php/2026/12/02/the-likely-reason/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **P2:** [familylocket.com — rlp 107 dealing with documents](https://familylocket.com/rlp-107-dealing-with-documents/). Retrieved 2026-12-20 UTC. Publisher transcript, Diana at 14:05 on adding the citation below the image and at 15:27 on matching document numbers.
+
+- **P3:** [www.cristacowan.com — three steps to better family history note taking](https://www.cristacowan.com/blog/three-steps-to-better-family-history-note-taking). Retrieved 2026-12-20 UTC. Develop a Template, the NEXT STEPS and RECORD TRANSCRIPTIONS and COMMENTARY subsections, and Keep All Notes in One Spot for the Ancestry setting.
+
+- **P4:** [Ancestry — Notes, Stickies, and Comments in Family Trees](https://redir.ancestry.help/hc/en-us/articles/53933288106259). Retrieved 2026-12-22 UTC. Ancestry help, View notes, stickies, and comments and Add, edit, and delete notes, stickies, and comments.
+
+- **P5:** [cms-z-assets.familysearch.org — i know i have it somewhere](https://cms-z-assets.familysearch.org/49/a7/99cc531dd1260ff428c388ec7659/i-know-i-have-it-somewhere.pdf#page=12). Retrieved 2026-12-22 UTC. FamilySearch-hosted I Know I Have It Somewhere, PDF p.12, section 32 NOTES, exact owner/editor rule. Current audience and separate approval required before entry.
+
 ## Credits
 
 - Family Locket and Diana Elder (S257–S258) — Third-party content paraphrased with attribution (adapted)
@@ -1390,3 +1400,8 @@ are used.
 - Diana Elder, Nicole Elder Dyer, Anthropic and WordPress.org (S48, S216, S237–S241) — Third-party rights retained by their holders. Log review, reusable drafting and footnote guidance paraphrased with attribution (adapted)
 - Diana Elder and Texas State Genealogical Society (S242–S244) — Source rights retained by their holders. Timeline labeling and report presentation methods paraphrased with attribution (adapted)
 - Goldie May, James Tanner, FamilySearch Help Center and Family Locket, S259–S265 — Product guidance, documentation and published demonstrations paraphrased with attribution (adapted)
+- The Likely Reason (P1) — Source material paraphrased with attribution (adapted)
+- familylocket.com — rlp 107 dealing with documents (P2) — Source material paraphrased with attribution (adapted)
+- `www.cristacowan.com` — three steps to better family history note taking (P3) — Source material paraphrased with attribution (adapted)
+- Ancestry — Notes, Stickies, and Comments in Family Trees (P4) — Source material paraphrased with attribution (adapted)
+- cms-z-assets.familysearch.org — i know i have it somewhere (P5) — Source material paraphrased with attribution (adapted)

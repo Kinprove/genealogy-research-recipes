@@ -32,9 +32,15 @@ Inspect the cuffs and gesture on clasped hands. From the available excerpt of th
 
 For an anchor, check the inscription for a title, trade or maritime connection. From the available excerpt of the tour, consider hope as a reading of the anchor [S1]. Oakdale’s guide also describes anchors associated with seafarers [S2]. Use a crew list or other occupational record before assigning an occupation.
 
+## Test a clue to military service
+
+If a marker tied to a named burial explicitly names War of 1812 veterans, transcribe the wording and use it to choose a service record to check. Match the record to the person before recording service. A DuMouchelles auction description illustrates the design with a star-shaped marker bearing “Veterans 1812-1814” and crossed rifles. Leave a detached marker’s burial association open until a source establishes it. [S8]
+
 ## Read devotional motifs in local context
 
 Use Oakdale Cemetery’s *Funerary Art Symbolism* guide for examples from its own monuments. The reference from the available excerpt of the tour is to the cemetery’s own guide [S1 @2026-12-11]. Match the photographed design and adjoining inscription with the guide before applying its reading. [S2 @2026-12-11]
+
+For carved drapery, record what the cloth covers and compare the epitaph and design with local examples. The Friends of Bolton Street Cemetery describe mourning, a veil between the living and the dead, and divine protection as possible readings. Cloth on an open book can suggest death interrupting life’s work. Keep plausible readings open and look for independent evidence of the family’s intent or the person’s affiliation. [S9]
 
 On an Oakdale monument, use the whole design before interpreting a dove and branch. The reading from the available excerpt of the tour associates the branch with the Noah story [S1]. Oakdale’s guide gives peace and purity for the dove and describes a dove descending with a branch or cross as a Holy Spirit image [S2]. Use the motif as a lead to Christian imagery and check other evidence for the person’s affiliations.
 

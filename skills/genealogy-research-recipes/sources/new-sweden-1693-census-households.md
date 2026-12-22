@@ -5,6 +5,12 @@
 - **S3:** [The Swedish Colonial Society, About the Peter S. Craig Collection](https://craigcollection.colonialswedes.net/about-the-craig-collection/). Reviewed web-page, read. Read 2026-12-11. The inspection covered the descriptions of Craig’s 1693 and 1671 census studies.
 - **S4:** [Peter Stebbins Craig, Chronology of Colonial Swedes on the Delaware](https://colonialswedes.net/chronology/). Reviewed web-page, read. Read 2026-12-11. The inspection covered the entries on the Crane Hook mission and its successor church.
 
+- **S5:** [colonialswedes.net — list of qualifying forefathers static](https://colonialswedes.net/list-of-qualifying-forefathers-static/). Retrieved 2026-12-20 UTC. A Guide to New Sweden Forefathers, Jonason/Jones (PA) row under Surname, Immigrant and Died, and the Carl (Charles) Christopherson Springer row
+
+- **S6:** [colonialswedes.net — SCSJournal 1994 Fall](https://colonialswedes.net/wp-content/uploads/2017/01/SCSJournal_1994-Fall.pdf#page=2). Retrieved 2026-12-20 UTC. Peter Stebbins Craig, Swedish Colonial News Fall 1994, printed/PDF p.2, paragraph beginning By 1693
+
 ## Credits
 
 - Recipe text — Original synthesis (kinprove-original)
+- colonialswedes.net — list of qualifying forefathers static (S5) — Source material paraphrased with attribution (adapted)
+- colonialswedes.net — SCSJournal 1994 Fall (S6) — Source material paraphrased with attribution (adapted)

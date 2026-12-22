@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 43}
+router: {"section": "Research method", "group": "Evidence and proof", "order": 45}
 ---
 
 # Using eye-color observations in genealogy
