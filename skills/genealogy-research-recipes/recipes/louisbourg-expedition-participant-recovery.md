@@ -10,7 +10,7 @@ guardrails: [{"id": "LOUISBOURG-EXPEDITION-PARTICIPANT-RECOVERY-01", "text": "Us
 handoff: ["evidence-proof-judgment", "source-citation"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Canada", "order": 3436}
 ---
 
@@ -29,6 +29,8 @@ For a 1745 Massachusetts militia lead, use the regiment number and officers' nam
 The University of New Brunswick's Loyalist Collection lists the *Louisbourg Papers* on one 35 mm reel containing five volumes, shelved as HIL-MICL FC LMR .M3L6P3. It identifies the Massachusetts Historical Society as the holder of the originals under Ms. N-1595. The reel is available for self-service at the Harriet Irving Library during opening hours. Staff assistance requires an appointment. Remote research and copying are unavailable through Microforms Collection staff. [S3 @2026-12-20]
 
 The Loyalist Collection also lists digital images made from the reel in ProQuest History Vault's *Revolutionary War and Early America*. If you have access, locate the volume and image for the specific document you need. [S3 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The ABIGAIL catalogue at the Massachusetts Historical Society receives the public collection title and any reference filters. Verify the catalogue destination and return scope and clear the exact public title and reference before searching. Keep the query in local notes if the destination, terms or scope cannot be cleared. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
 For the originals, or if the link from the University of New Brunswick fails, open ABIGAIL from the Massachusetts Historical Society's Explore MHS Collections page. Look up the public collection title *Louisbourg Papers* and compare any entry with the manuscript reference supplied by the university. Use a matching entry to locate the specific item. A broken link or empty result leaves access and contents unresolved. [S3 @2026-12-20] [S4 @2026-12-20]
 

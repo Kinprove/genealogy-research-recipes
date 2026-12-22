@@ -20386,5 +20386,17 @@
   "checkpoint": "Verify access, the exact transcript and annotation return scope, the receiving office and the applicant’s eligibility. Clear all identifying data for submission to the selected Household Registration Office in Taiwan, including the subject’s name and any required ID number or address, the applicant’s and any representative’s ID and seal or signature, and identifying details in the transcript request, relationship evidence, authorizations and annotation proof. Obtain permission from each living person whose information would be submitted. Obtain permission from each living person whose data could be returned. Keep the request local if its access, destination, precise scope or permissions cannot be verified.",
   "kind": "request",
   "recipe": "taiwan-colonial-name-change-recovery.md"
+ },
+ {
+  "recipe": "emigrant-surgeon-journal-recovery.md",
+  "kind": "third-party-tool",
+  "action": "search the public ship name and voyage date range",
+  "checkpoint": "Discovery receives the ship name, voyage dates and any record-series filters. Verify the catalogue destination and return scope and clear the exact public historical terms before searching. Keep the query in local notes if the destination, terms or scope cannot be cleared."
+ },
+ {
+  "recipe": "louisbourg-expedition-participant-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Look up the public collection title *Louisbourg Papers*",
+  "checkpoint": "The ABIGAIL catalogue at the Massachusetts Historical Society receives the public collection title and any reference filters. Verify the catalogue destination and return scope and clear the exact public title and reference before searching. Keep the query in local notes if the destination, terms or scope cannot be cleared."
  }
 ]
