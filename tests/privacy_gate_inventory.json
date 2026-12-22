@@ -20376,7 +20376,7 @@
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search the Rochester banns and marriage collection by the couple’s names.",
+  "action": "Have the researcher manually search the Rochester banns and marriage collection by the couple’s names.",
   "checkpoint": "Verify the Rochester banns and marriage collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"

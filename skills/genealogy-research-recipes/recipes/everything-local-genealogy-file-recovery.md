@@ -34,7 +34,7 @@ With ordinary substring matching, try the remembered surname and given name join
 
 A plain `jpg` query can match folder names and filenames with other extensions, and can miss `.jpeg` files. Check which hits are files and inspect their extensions. Use `ext:jpg` to require the whole `.jpg` extension or `ext:jpg;jpeg` to include both extensions. To require both an extension match and a filename fragment, add the fragment after an unquoted space. [S2] [S4]
 
-Before opening any candidate, verify its full path is inside the approved local-only folder and that the file is stored locally. If the location or storage status is uncertain, keep it unopened. Double-click a verified local candidate file in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
+Before opening any candidate, verify its full path is inside the approved local-only folder and that the file is stored locally. Skip shortcuts, symbolic links and other entries that could redirect to an unverified target. If the location or storage status is uncertain, keep it unopened. Double-click a verified local document in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
 
 ## Search inside files
 

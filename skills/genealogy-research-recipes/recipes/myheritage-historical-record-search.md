@@ -192,7 +192,7 @@ records only banns, follow any wedding-parish reference to the ceremony entry
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Rochester banns and marriage collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-MyHeritage’s 2024 release listed banns and marriage records from Kent’s Archdeaconry of Rochester spanning 1559–1939. Confirm the parish, year and access. Search the Rochester banns and marriage collection by the couple’s names. Compare any ages, fathers’ names and witnesses, then use the register entry to verify their roles and label each date and place as banns or marriage. If the entry records only banns, log them and look for the parish marriage entry. Leave the wedding date and place open until you find evidence of the ceremony. [S177]
+MyHeritage’s 2024 release listed banns and marriage records from Kent’s Archdeaconry of Rochester spanning 1559–1939. Confirm the parish, year and access. Have the researcher manually search the Rochester banns and marriage collection by the couple’s names. Compare any ages, fathers’ names and witnesses, then use the register entry to verify their roles and label each date and place as banns or marriage. If the entry records only banns, log them and look for the parish marriage entry. Leave the wedding date and place open until you find evidence of the ceremony. [S177]
 
 After a miss in **Denmark Church Records, 1576–1919**, find the known parish in
 Arkivalieronline’s *Kirkebøger* and browse the available scans for the event type and year
