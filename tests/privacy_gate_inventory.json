@@ -20380,5 +20380,41 @@
   "checkpoint": "Verify the exact Ancestry tree and profile, the profile’s living or deceased status, and the actual Comments audience, including public visibility. Before typing or submitting, clear the complete comment and its association with the profile for Ancestry and that audience, including every identifying detail. Obtain any required living-person permission in addition to clearance and get the user’s explicit authorization for the exact tree change. Apply the DNA transfer rules to any DNA or match data, including de-identifying living people and obtaining consent. Keep the comment local if the destination, access or permissions cannot be verified.",
   "kind": "publish",
   "recipe": "research-documentation.md"
+ },
+ {
+  "action": "Have the researcher manually search MyHeritage’s 1950 census index under the name supported for that year, running a separate query for each documented form if the change date is unclear.",
+  "checkpoint": "Clear each exact identifying name form and destination under the [privacy gate](../SKILL.md#privacy-gate) before entering it in the MyHeritage 1950 census search. Verify collection scope and access and any living-person permission. Keep unapproved details local. The researcher performs the site search and comparison manually. Keep MyHeritage site content out of external AI processing.",
+  "kind": "third-party-tool",
+  "recipe": "us-census-practical-workflows.md"
+ },
+ {
+  "action": "Search the Ancestry collection by the deceased’s name, adding a birth date, death date, death place or age at death only as needed.",
+  "checkpoint": "Verify that the destination is Ancestry's named consular report collection and clear the exact requested name and any birth/death dates, place or age under the [privacy gate](../SKILL.md#privacy-gate) before entry. Verify living-person permissions and access. Keep uncleared queries local.",
+  "kind": "third-party-tool",
+  "recipe": "us-consular-death-report-recovery.md"
+ },
+ {
+  "action": "Submit the supported surname or full name in the series search.",
+  "checkpoint": "Verify the specific destination NARA Catalog series and clear the exact entered name and optional identifiers through the [privacy gate](../SKILL.md#privacy-gate) before entry. Check access and living-person permissions; keep unapproved queries local.",
+  "kind": "third-party-tool",
+  "recipe": "us-oss-personnel-file-recovery.md"
+ },
+ {
+  "action": "ask National Archives Research Room staff whether that page survives in the folder",
+  "checkpoint": "Verify the receiving National Archives Research Room and current request route. Clear the exact file unit title, identifier, Container ID, requested pages, any subject identifiers and requester contact details through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending. Confirm any needed living-person permission.",
+  "kind": "request",
+  "recipe": "us-oss-personnel-file-recovery.md"
+ },
+ {
+  "action": "mail the Form 102 request",
+  "checkpoint": "Clear the exact subject identifiers, requested forms, destination NARA St. Louis, requester contact details, supporting authority and any required living-person consent through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending.",
+  "kind": "request",
+  "recipe": "us-world-war-ii-draft-card-reading.md"
+ },
+ {
+  "action": "Submit the completed form and supporting material to the General Society of Mayflower Descendants’ Silver Books Project.",
+  "checkpoint": "Before submitting a correction packet to the Society's Silver Books Project, clear the precise contact, entry references, correction summary, citations, record images and written analysis, destination and audience through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary permissions for living people. Keep the packet local while any requirement is unresolved.",
+  "kind": "request",
+  "recipe": "mayflower-and-great-migration-genealogies.md"
  }
 ]
