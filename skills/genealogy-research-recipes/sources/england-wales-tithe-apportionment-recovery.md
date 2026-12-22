@@ -12,6 +12,8 @@
 
 - **S6:** [www.dioceseofnorwich.org — Chancel Reparing Liability National Archive 331](https://www.dioceseofnorwich.org/wp-content/uploads/2019/08/Chancel-Reparing-Liability-National-Archive-331.pdf). Retrieved 2026-12-22 UTC. Public source text
 
+- **S7:** [national-library-wales.libanswers.com — tithe maps FAQ](https://national-library-wales.libanswers.com/faq/229982). Retrieved 2026-12-22 UTC. National Library of Wales FAQ on surviving tithe maps and apportionment records, paragraph on the original copies it holds
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -21,3 +23,4 @@
 - `www.foda.org.uk` — tithe apportionments project (S4) — Source material paraphrased with attribution (adapted)
 - steeplemordenhistory.com — ancient farmstead hay street (S5) — Source material paraphrased with attribution (adapted)
 - `www.dioceseofnorwich.org` — Chancel Reparing Liability National Archive 331 (S6) — Source material paraphrased with attribution (adapted)
+- `national-library-wales.libanswers.com` — tithe maps FAQ (S7) — Source material paraphrased with attribution (adapted)

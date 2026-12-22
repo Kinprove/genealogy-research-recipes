@@ -22,7 +22,9 @@ Start with the property’s historical locality. Use the map to identify the plo
 
 Use the historical locality in the record titles. Start with the 1840s for an original map and apportionment, then check the wider span from 1837 to the early 1850s. Record each document’s title, date and reference separately. Keep the 1836 Act date as context. Match the district and plot number before linking a map feature to an apportionment row. [S1] [S2]
 
-Identify the relevant historical locality and responsible archive first. For a North Yorkshire locality whose website has no map, check North Yorkshire Archives’ Guide 3, *Maps and Plans*, for holdings. For Welsh localities, follow the [National Library of Wales tithe route](english-nonregister-record-recovery.md), including historical exceptions for districts transferred to English dioceses. For places formerly in the West Riding, check West Yorkshire Archive Service’s *Tithe* guide. North Yorkshire’s guide also points to tithe maps at the Borthwick Institute for Archives. [S1 @2026-12-20]
+Identify the relevant historical locality and responsible archive first. For a North Yorkshire locality whose website has no map, check North Yorkshire Archives’ Guide 3, *Maps and Plans*, for holdings. For places formerly in the West Riding, check West Yorkshire Archive Service’s *Tithe* guide. North Yorkshire’s guide also points to tithe maps at the Borthwick Institute for Archives. [S1 @2026-12-20]
+
+For a Welsh locality, follow the [National Library of Wales tithe route](english-nonregister-record-recovery.md). On 22 December 2026, the Library’s FAQ described a complete set of original copies of the tithe maps for Welsh tithe districts remaining in Welsh dioceses after Disestablishment. For a district transferred to an English diocese, confirm which archive holds its copy. [S7 @2026-12-22]
 
 Staffordshire Past Track lists an 1845 tithe map under West Bromwich, Staffordshire. Its public description links to the *Tithe Awards Index for West Bromwich 1836–1845* (B/A/15/716). Use that historical heading and check the area covered before pairing the map and award. [S3 @2026-12-22]
 

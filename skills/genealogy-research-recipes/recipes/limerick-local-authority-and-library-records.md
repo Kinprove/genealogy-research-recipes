@@ -7,7 +7,7 @@ scope: {"platforms": [], "tasks": []}
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "LIMERICK-LOCAL-AUTHORITY-AND-LIBRARY-RECORDS-01", "text": "Inspect the underlying record before treating a listing as evidence about a person."}]
-handoff: ["irish-local-authority-and-library-records", "source-citation"]
+handoff: ["irish-civil-registration-jurisdiction-recovery", "irish-famine-relief-record-recovery", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": ["contact"]}
@@ -52,7 +52,7 @@ Before visiting, ask Limerick Local Studies whether it holds the exact newspaper
 
 **Privacy gate:** <!-- privacy-gate: request --> Before sending the booking request to Limerick Local Studies, clear your name, reply address, preferred visit date and time, and all other identifying data in the request. Obtain permission from any living person identifiable from those details. Keep the booking details local if the destination, expected reply scope, access or permissions are unclear. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-The collection guide on 21 December 2026 described newspapers as mainly on microfilm and asked readers to reserve equipment in advance. Book a microfilm reader with Limerick Local Studies before visiting. [S5 @2026-12-21]
+The collection guide on 21 December 2026 described newspapers as mainly on microfilm and asked readers to reserve equipment in advance. If the library confirms that you will consult the issue on microfilm, book a microfilm reader with Limerick Local Studies before visiting. [S5 @2026-12-21]
 
 **Privacy gate:** <!-- privacy-gate: request --> Before sending the scanning enquiry to Limerick Local Studies, clear the newspaper title, issue date, description of the microfilm problem, your reply address and all identifying data in the request. Obtain permission from any living person identifiable from those details. Keep the enquiry local if the destination, expected reply scope, access or permissions are unclear. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
@@ -70,7 +70,7 @@ On 22 December 2026, the City Council finding aid described its first twelve min
 
 ## Choose Poor Law union minutes
 
-Identify the Poor Law union for the locality and year before choosing minutes. For the Shelbourne Road workhouse in Limerick City, start with Limerick Union. The workhouse first admitted people on 22 May 1841 and succeeded the House of Industry on the North Strand. [S8]
+Identify the Poor Law union for the locality and year before choosing minutes. For the Shelbourne Road workhouse in Limerick City, start with Limerick Union. To identify another union, use [Irish civil registration jurisdictions](irish-civil-registration-jurisdiction-recovery.md). For individual relief registers, use [Irish Famine relief and workhouse records](irish-famine-relief-record-recovery.md). The workhouse first admitted people on 22 May 1841 and succeeded the House of Industry on the North Strand. [S8]
 
 On 22 December 2026, Limerick Archives listed Limerick Union minute books for 1842–1922, with a group described in detail for 1842–1870. The catalogue also listed separate series for Kilmallock and Newcastle West and a 1921 minute book for Rathkeale. Confirm which volume covers your target week, its format and how you can consult it. [S8 @2026-12-22]
 
