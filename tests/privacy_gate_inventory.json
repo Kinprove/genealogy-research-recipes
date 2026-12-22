@@ -14534,7 +14534,7 @@
  {
   "recipe": "myheritage-cousin-finder-audit.md",
   "kind": "export",
-  "action": "When screening a long results list, copy only the relevant candidates’ displayed names",
+  "action": "When screening a long results list, have the researcher copy only the relevant candidates’ displayed names",
   "checkpoint": "from MyHeritage to a spreadsheet on the user’s device"
  },
  {

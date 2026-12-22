@@ -36,7 +36,7 @@ A tester may inherit much more detectable autosomal DNA from one great-grandpare
 
 Start with recognizable cousins already visible in each kit's list and verify the descent path before using a match as an anchor. Rank the documented matches by shared cM within that kit and provider. Keep more than one anchor and prefer matches through a different child of the relevant ancestor than the tester's own branch. Keep each kit–provider comparison in its own row, even when the same person appears in several lists [S1].
 
-Keep one private worksheet per brick wall and add rows only from authorized data already lawfully held locally. Do not copy or export match-list data from a provider into the worksheet in this route. Record the kit, provider, match name, shared cM, descent to the common ancestor, relevant notes and the match's tree locator when available. For Ancestry comparisons, label the weighted and unweighted cM separately when both values are available. [S1]
+Keep one private worksheet per brick wall and add rows only from authorized data already lawfully held locally. Do not copy or export match-list data from a provider into the worksheet in this route. Keep any MyHeritage-derived rows out of external AI processing. Record the kit, provider, match name, shared cM, descent to the common ancestor, relevant notes and the match's tree locator when available. For Ancestry comparisons, label the weighted and unweighted cM separately when both values are available. [S1]
 
 For the next phase, use [unknown parentage and WATO](unknown-parentage-wato.md) to compare shared-match groups and test alternative family paths. Use [DNA comparison controls](dna-comparison-controls.md) to interpret an absent result or a discrepancy across providers.
 

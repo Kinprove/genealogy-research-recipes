@@ -133,7 +133,7 @@ any already authorized 23andMe DNA Relatives list even if another database yield
 distant matches. A person who tested for 23andMe's health reports can also opt in to DNA
 Relatives. [S49 @2026-12-11] [O39 @2026-12-11]
 
-For a search for a particular person, Turi King suggests considering a 23andMe test if Ancestry yielded no useful matches, the tester has no 23andMe results and the cost is affordable. A useful match may still be absent. Recommend that the tester consider this choice. Testing requires the tester’s permission, and any DNA Relatives opt-in requires the privacy gate above. [S77]
+For a search for a particular person, Turi King suggests considering a 23andMe test if Ancestry yielded no useful matches, the tester has no 23andMe results and the cost is affordable. A useful match may still be absent. Recommend that the tester consider this choice. Testing requires the tester’s permission, and any DNA Relatives opt-in requires the privacy gate above. If the tester declines, stop there and keep working with the evidence already held. [S77]
 
 Treat a missing autosomal match as **no match reported** and keep the relationship open.
 Use the 7 cM figure cited by Family Locket [S40 @2026-12-11] to check individual segments.

@@ -16,6 +16,8 @@ router: {"section": "Genealogy websites and tree software", "group": "MyHeritage
 
 # Audit MyHeritage Cousin Finder relationships against both trees
 
+Have the researcher carry out MyHeritage website and account steps manually. Use permitted independent records and notes free of MyHeritage content for external AI processing, as described in the [provider rules](../SKILL.md#how-to-use).
+
 ## Check the starting profile and matching scope
 
 Use Cousin Finder to look for potential relatives even when the user has no DNA results. [S2 @2026-12-11], [S5 @2026-12-11]
@@ -44,7 +46,7 @@ Treat each Cousin Finder relationship as a hypothesis based on the two trees. Un
 
 **Privacy gate:** <!-- privacy-gate: export --> Clear the tester’s and match’s shared DNA amount, its unit and any identifying data that ties the amount to either person before copying it from MyHeritage to the approved worksheet on the user’s device, with no external synchronization. Also obtain each living person’s explicit permission for the local copy of their data. If clearance or permission is unresolved, leave the amount in the authorized comparison. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-If the authorized Cousin Finder card offers **DNA Match**, verify the account, exact match and the scope of data the comparison can display. Open the comparison only when access and the tester’s permission cover that scope. If it is available, record the displayed shared amount and its unit in the local worksheet under that genetic comparison after clearing the export checkpoint. Audit the proposed ancestral path separately. If the comparison is unavailable, retain the card as a tree lead and leave the person’s testing status open. [S6 @2026-12-20]
+If the authorized Cousin Finder card offers **DNA Match**, have the researcher verify the account, exact match and the scope of data the comparison can display. The researcher opens the comparison themselves, and only when access and the tester’s permission cover that scope. If it is available, have the researcher record the displayed shared amount and its unit in the local worksheet under that genetic comparison after clearing the export checkpoint. Keep MyHeritage-derived worksheet data out of external AI processing. If the tester declines, leave the comparison unopened or the amount uncopied. Audit the proposed ancestral path separately. If the comparison is unavailable, retain the card as a tree lead and leave the person’s testing status open. [S6 @2026-12-20]
 
 When screening a lead for a lineage test, trace the candidate’s descent from the target ancestor in the relationship diagram. For Y-DNA, require an unbroken father-to-son path. For mtDNA, require a mother-to-child link at every step. Either a son or a daughter can be the mtDNA tester at the end of that path. [S2 @2026-12-11], [S10 @2026-12-11], [S11 @2026-12-11]
 
@@ -54,13 +56,13 @@ Open More details on the card and follow the pending or confirmed match count to
 
 Filter to the target family branch and read each card’s shared ancestors and both relationships. Include spouses of cousins when weighing relatives by marriage as possible leads. Clear Show members of your site when the worklist should exclude people already on it. [S1 @2026-11-22], [S2 @2026-11-22]
 
-If a Cousin Finder lead’s audited descent makes a DNA comparison relevant to an unresolved link, use only the person and relationship information already held in authorized local notes to list the person as a prospective tester and record which link the comparison could help evaluate. Leave the local list unchanged if the information is available only in Cousin Finder. Leave participation and results open. Apply the existing contact gate and staged outreach before any invitation. The source description is based on the available excerpt. [S14] [S15]
+If a Cousin Finder lead’s audited descent makes a DNA comparison relevant to an unresolved link, use only the person and relationship information already held in authorized local notes to list the person as a prospective tester and record which link the comparison could help evaluate. Leave the local list unchanged if the information is available only in Cousin Finder. Leave participation and results open. Apply the existing contact gate and staged outreach before any invitation, and stop if the person declines. The source description is based on the available excerpt. [S14] [S15]
 
 On the filtered Cousin Finder page, use the browser’s Find command to look for the ancestral surname and the surnames of the ancestor’s daughters’ spouses. Check which common ancestor each matching card names before assigning a surname hit to the target branch. [S2 @2026-12-11], [S6 @2026-12-11], [S7 @2026-12-11]
 
 **Privacy gate:** <!-- privacy-gate: export --> The selected candidates’ displayed names and proposed shared ancestors go from MyHeritage to a spreadsheet on the user’s device. Keep the spreadsheet there under the privacy gate’s retention rule.
 
-When screening a long results list, copy only the relevant candidates’ displayed names and proposed shared ancestors into the local spreadsheet after clearing the gate. Resume candidate review from that shortlist. [S10]
+When screening a long results list, have the researcher copy only the relevant candidates’ displayed names and proposed shared ancestors into the local spreadsheet after clearing the gate. Resume candidate review from that shortlist. [S10]
 
 **Privacy gate:** <!-- privacy-gate: contact --> The sender’s identity, the recipient’s own data and a minimal first question go to the selected recipient through the MyHeritage inbox. A photo inquiry includes the deceased ancestor’s name.
 
