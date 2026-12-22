@@ -10,6 +10,8 @@
 
 - **S5:** [www.saskarchives.com — court records](https://www.saskarchives.com/collection/court-records). Retrieved 2026-12-22 UTC. Public source text
 
+- **S6:** [Provincial Archives of Saskatchewan, Homesteading Records](https://www.saskarchives.com/collection/homesteading/homesteading-records). The Pre-1930 (S 42) and Post-1930 (S 43) series descriptions were read in the public archive capture on 2026-12-20. S 42 is indexed by name and legal land description. The page lists indexed roles, the public search, partial digitisation and a reproduction option. S 43 has a staff-only index by those two keys and has access restrictions. The carry-forward paragraph describes federal files used in later provincial administration when homestead requirements were still being completed at or after the 1930 transfer. Individual indexes, files and access decisions were outside this check. Retrieved 2026-12-20. S 42 and S 43 description, search and reproduction options; federal files continued after transfer when requirements remained incomplete.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -18,3 +20,4 @@
 - `www.saskarchives.com` — Homesteads Files Documentation Information (S3) — Source material paraphrased with attribution (adapted)
 - `www.saskarchives.com` — immigration naturalization citizenship records (S4) — Source material paraphrased with attribution (adapted)
 - `www.saskarchives.com` — court records (S5) — Source material paraphrased with attribution (adapted)
+- Provincial Archives of Saskatchewan, Homesteading Records (S6) — Source material paraphrased with attribution (adapted)

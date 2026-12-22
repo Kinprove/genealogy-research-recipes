@@ -22,7 +22,7 @@ Use this recipe when a family account or military record places someone at Louis
 
 New England forces attacked Louisbourg in 1745. A British army attacked with fleet support in 1758. Keep both sieges open if the clue lacks a year or another distinguishing detail. For a 1758 lead, follow the named unit into army records or the named vessel into fleet records and look for the person's assignment and role. Use dated evidence to link the person to the expedition before recording individual participation. [S1]
 
-For a 1745 Massachusetts militia lead, use the regiment number and officers' names to look for a dated record linking the person to a regiment or company. Based on the available excerpt of the regiment list, it names William Pepperrell as colonel of the First Massachusetts Regiment and Lieutenant Colonel John Bradstreet as its active commander. Carry both names into the lookup and keep their roles distinct. This guidance is based on the available excerpt. [S2]
+For a 1745 Massachusetts militia lead, use the regiment number and officers' names to look for a dated record linking the person to a regiment or company. A search-result snippet of the Canadian research publication identifies William Pepperrell as colonel of the First Massachusetts Regiment and Lieutenant Colonel John Bradstreet as active commander [S2†]. Carry both names into the lookup and keep their roles distinct. Verify their roles against the actual regiment list.
 
 ## Locate the 1745 expedition papers
 

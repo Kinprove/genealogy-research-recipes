@@ -2,7 +2,7 @@
 
 - **S1:** [parks.canada.ca — histoire history](https://parks.canada.ca/lhn-nhs/ns/louisbourg/decouvrir-discover/histoire-history). Retrieved 2026-12-20 UTC. History, paragraph beginning “In 1758 Louisbourg was besieged a second time,” third sentence.
 
-- **S2:** [parkscanadahistory.com](https://publications.gc.ca/collections/collection_2018/pc/R61-2-1-18-eng.pdf#page=12). Retrieved 2026-12-22 UTC. Official Canadian research publication search result identifies Pepperrell as colonel and Bradstreet as active commander of First Massachusetts. Partial excerpt, no individual service inference.
+- **S2:** [Government of Canada publications catalogue](https://publications.gc.ca/collections/collection_2018/pc/R61-2-1-18-eng.pdf#page=12). Retrieved 2026-12-22 UTC. Official Canadian research publication search result identifies Pepperrell as colonel and Bradstreet as active commander of First Massachusetts. Partial excerpt, no individual service inference.
 
 - **S3:** [loyalist.lib.unb.ca — louisbourg papers expedition 1745 1744 1758](https://loyalist.lib.unb.ca/record/louisbourg-papers-expedition-1745-1744-1758). Retrieved 2026-12-20 UTC. The Loyalist Collection, Louisbourg Papers entry, Originals and Archival Ref. No. fields. Retrieved 2026-12-20 UTC. The Loyalist Collection, Louisbourg Papers entry, Call Number, Material Description, Originals and Archival Ref. No. fields.
 
@@ -14,7 +14,7 @@
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - parks.canada.ca — histoire history (S1) — Source material paraphrased with attribution (adapted)
-- parkscanadahistory.com (S2) — Source material paraphrased with attribution (adapted)
+- Government of Canada publications catalogue (S2) — Source material paraphrased with attribution (adapted)
 - loyalist.lib.unb.ca — louisbourg papers expedition 1745 1744 1758 (S3) — Source material paraphrased with attribution (adapted)
 - libanswers.masshist.org — reference (S4) — Source material paraphrased with attribution (adapted)
 - upload.wikimedia.org — Diary kept at the siege of Louisburg, March 15 August 14, 1745 (IA diarykeptatsiege00emer) (S5) — Source material paraphrased with attribution (adapted)

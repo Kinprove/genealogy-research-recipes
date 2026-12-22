@@ -20,7 +20,7 @@ Use this when you have a candidate Saskatchewan homestead file and need to ident
 
 ## Match the parcel and read the file
 
-Copy the complete parcel descriptions from the S 42 homestead file and the land-grant entry, including any portion of a quarter section. Compare every component shown. If either description is incomplete or the portions differ, leave the match open until a record links the two descriptions. [S1]
+Identify the series before comparing parcels. S 42 covers pre-1930 federal homesteads. For a possible unfinished claim continued in provincial records, follow the [S 43 staff lookup and request gate](land-index-book-series-recovery.md). [S6] Copy the complete parcel descriptions from the matched homestead file and the land-grant entry, including any portion of a quarter section. Compare every component shown. If either description is incomplete or the portions differ, leave the match open until a record links the two descriptions. [S1]
 
 When a statement describes improvements, record the details and any visible signatures with the printed heading and page. Identify the homesteader and each witness where the page establishes their roles. Log the pages checked and leave any other signatures unresolved. [S2]
 
