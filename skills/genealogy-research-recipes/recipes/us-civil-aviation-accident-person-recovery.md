@@ -22,9 +22,11 @@ Start with a historical person and an independently supported aircraft, carrier,
 
 For an accident from 1967 onward, start with the investigating safety board’s reports. The NTSB began investigations in 1967 following the transfer of accident investigation responsibility under the 1966 Department of Transportation Act. For events near the transition, verify the responsible agency from the actual report. [S9] [S10]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the official NTSB Aviation Accident Database destination, access and exact return scope, including the report links and people or identifiers that may be returned. Clear the exact carrier, flight number, date, place and all identifying details for this search and obtain any required living-person permission. Leave the query local if any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the official NTSB Aviation Accident Database destination, access and exact return scope, including the report links and people or identifiers that may be returned. Clear the exact event date range, location, aircraft registration, make or model, operator, any narrative search terms and all identifying details for this search and obtain any required living-person permission. Leave the query local if any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
 
-After clearing the checkpoint, search the Aviation Accident Database by the approved carrier, flight number and date or locality. Match the report synopsis to the event before assigning it to the person. Follow available factual and probable-cause report links. [S2 @2026-12-20]
+The NTSB aviation database describes coverage from 1962 and notes limits in older data. After clearing the checkpoint, search the Aviation Accident Database using the approved event date range and any supported location or aircraft fields. Use the aircraft registration, make or model if known, and operator when applicable. A flight number may be absent from a private-flight lead. For a known flight number, the narrative text field can supplement the date and other supported criteria. Match the report synopsis to the event before assigning it to the person. Do not use database fields identified as unavailable before 1982 for earlier accidents. [S11 @2026-12-22]
+
+Follow available factual and probable-cause report links after identifying the matching accident. [S2 @2026-12-20]
 
 For the 14 November 1970 Marshall accident, use Southern Airways Flight 932. Start with the NTSB’s published investigation report NTSB-AAR-72-11 cited below. [S1] [S4]
 

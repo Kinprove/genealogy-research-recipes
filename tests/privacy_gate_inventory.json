@@ -20306,8 +20306,8 @@
  {
   "recipe": "us-civil-aviation-accident-person-recovery.md",
   "kind": "third-party-tool",
-  "action": "search the Aviation Accident Database by the approved carrier, flight number and date or locality",
-  "checkpoint": "Verify the official NTSB Aviation Accident Database destination, access and exact return scope, including the report links and people or identifiers that may be returned. Clear the exact carrier, flight number, date, place and all identifying details for this search and obtain any required living-person permission. Leave the query local if any condition remains unresolved."
+  "action": "search the Aviation Accident Database using the approved event date range and any supported location or aircraft fields",
+  "checkpoint": "Verify the official NTSB Aviation Accident Database destination, access and exact return scope, including the report links and people or identifiers that may be returned. Clear the exact event date range, location, aircraft registration, make or model, operator, any narrative search terms and all identifying details for this search and obtain any required living-person permission. Leave the query local if any condition remains unresolved."
  },
  {
   "recipe": "us-civil-aviation-accident-person-recovery.md",
@@ -20320,5 +20320,11 @@
   "kind": "third-party-tool",
   "action": "select the cleared person in the Index of Names or submit the cleared criteria through Comprehensive Query",
   "checkpoint": "Verify the NC Land Grants destination, access and exact return scope, including all grant and document details that may return. Clear the selected name or query terms, including any county, place, date, parcel or other identifying details, for this separate destination before either name selection or query submission. Obtain any required living-person permission and keep the query local if any condition remains unresolved."
+ },
+ {
+  "recipe": "halifax-explosion-family-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "submit the approved surname-only search",
+  "checkpoint": "A surname-only Remembrance Book query transmits the selected surname to Nova Scotia Archives and can return a broader set of people. Verify access, the exact returned fields and matching scope, clear the precise surname and any other identifying values for that destination, and obtain any required living-person permission. Keep the query local while any condition remains unresolved."
  }
 ]

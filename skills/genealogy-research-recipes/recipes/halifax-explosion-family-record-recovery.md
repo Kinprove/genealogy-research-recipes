@@ -22,7 +22,11 @@ Start with a possible relative, a period address or a family property clue from 
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The Remembrance Book query transmits the entered name or other criteria to Nova Scotia Archives. Clear the [privacy gate](../SKILL.md#privacy-gate) for the exact query and destination before submitting any identifying details. Verify living-person permissions and use only necessary criteria.
 
-The Maritime Museum of the Atlantic’s research links point to the Remembrance Book and the A Vision of Regeneration exhibit. After the query checkpoint is cleared, search the Remembrance Book by the approved first and last name. If needed, separately clear the exact surname-only query and its broader return scope before repeating the search. Compare age, address and the available particulars. Cite the entry and check its underlying record. A miss in the Remembrance Book leaves death in the disaster unresolved. [S1 @2026-12-20] [S2 @2026-12-20]
+The Maritime Museum of the Atlantic’s research links point to the Remembrance Book and the A Vision of Regeneration exhibit. After the query checkpoint is cleared, search the Remembrance Book by the approved first and last name. [S1 @2026-12-20] [S2 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A surname-only Remembrance Book query transmits the selected surname to Nova Scotia Archives and can return a broader set of people. Verify access, the exact returned fields and matching scope, clear the precise surname and any other identifying values for that destination, and obtain any required living-person permission. Keep the query local while any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
+
+If needed, after clearing the separate surname-only checkpoint, submit the approved surname-only search. Compare age, address and the available particulars. Cite the entry and check its underlying record. A miss in the Remembrance Book leaves death in the disaster unresolved. [S2 @2026-12-20]
 
 Record death and burial separately. The Henry Thomas Cope entry (ID 308) links to the 1917 death registration book, p. 264, no. 1582; read that entry for the fact it supports. For John E. Warner, the heritage report lists fatality no. 1880, Hawthorne Street in Dartmouth and burial in Christ Church Cemetery. Follow the cemetery lead to the burial record and verify its location for the period. [S3] [S4]
 
@@ -36,7 +40,7 @@ Browse Still Standing for damage photographs. Compare distinctive building featu
 
 For a lead to joint city and Relief Commission dealings, locate the special committee minute books 102-1G and check the listed meetings of 14 and 29 May, 10 June, 12 October and 26 November 1918. Match the person, property or matter to the relevant minutes and cite the meeting date and page. [S7]
 
-For a spouse or child pension lead, use the Nova Scotia Archives’ description of HRC claims, MG 36, Series P. Check the BosaNova catalogue and format in the finding aid; part of the series is on microfilm. Leave the claimant, recipient and award unresolved until the applicable record supports each. [S8]
+For a spouse or child pension lead, use the Nova Scotia Archives’ description of HRC claims, MG 36, Series P. Check the BosaNova catalogue and format in the finding aid; part of the series is on microfilm. Leave the claimant, recipient and award unresolved until the applicable record supports each. [S8 @2026-12-20]
 
 For a property fire-loss lead, use MG 36, Series F, including no. 251 (fire-loss claims), no. 252 (insurer payments) and nos. 253–255 (insurance lists for destroyed premises). Match the address and date and record which kind of evidence the entry supplies. [S9 @2026-12-20]
 

@@ -20,6 +20,8 @@
 
 - **S10:** [NTSB, History of the National Transportation Safety Board](https://www.ntsb.gov/about/history/Pages/default.aspx). Retrieved 2026-12-22. Establishment in 1967 and responsibility for aviation investigations since that year.
 
+- **S11:** [NTSB, Aviation Investigation Search](https://www.ntsb.gov/Pages/AviationQueryV2.aspx). Retrieved 2026-12-22. Database coverage from 1962, Event Start Date and Event End Date, City, State, Country, Aircraft Registration, Make, Model, Operator Name and synopsis/narrative text fields. Notes on pre-1983 briefs and unavailable pre-1982 fields.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -33,3 +35,4 @@
 - Herald-Advertiser, 15 November 1970, p. 1 (S8) — Source material paraphrased with attribution (adapted)
 - National Archives, Records of the Civil Aeronautics Board (S9) — Source material paraphrased with attribution (adapted)
 - NTSB, History of the National Transportation Safety Board (S10) — Source material paraphrased with attribution (adapted)
+- NTSB, Aviation Investigation Search (S11) — Source material paraphrased with attribution (adapted)

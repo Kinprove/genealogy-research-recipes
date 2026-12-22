@@ -8,6 +8,8 @@
 
 - **S4:** [National Archives, World War II Japanese Americans Incarceration: Search the Database](https://www.archives.gov/research/aapi/ww2/aad). Public NARA guide read 2026-12-21 (UTC), including the camp-birth exception, AAD search fields, the example result and DOJ follow-up; no named search was performed. Retrieved 2026-12-20. AAD instructions, negative result and camp-birth limitations; DOJ follow-up after a miss.
 
+- **S5:** [National Archives, War Relocation Authority Case File Request Form](https://www.archives.gov/files/research/japanese-americans/wra-request.pdf). Retrieved 2026-12-22. Page 1, subject’s Japanese and English names where applicable, birth date, head of family and birth date, center, requester contact details and access proof.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -15,3 +17,4 @@
 - National Archives, Final Accountability Rosters of Evacuees at Relocation Centers, 1944–46, M1865 (S2) — Source material paraphrased with attribution (adapted)
 - National Archives, 2024 Genealogy Series handout by Castillo, Chan and Seitz (S3) — Source material paraphrased with attribution (adapted)
 - National Archives, World War II Japanese Americans Incarceration: Search the Database (S4) — Source material paraphrased with attribution (adapted)
+- National Archives, War Relocation Authority Case File Request Form (S5) — Source material paraphrased with attribution (adapted)
