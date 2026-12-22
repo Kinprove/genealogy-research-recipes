@@ -20344,5 +20344,47 @@
   "kind": "request",
   "action": "send the cleared reproduction request for the exact file part and pages",
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
+ },
+ {
+  "action": "Search that Ancestry collection by the applicant’s surname.",
+  "checkpoint": "Confirm access and that results are limited to Ancestry’s Australia, Applications to Enlist in the AIF, 1915-1918 collection. Clear the applicant’s surname and all identifying data in the query for submission to that Ancestry collection search, and also obtain any required living-person permission before submitting. Keep the query local if any condition is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "australian-first-world-war-enlistment-application-recovery.md"
+ },
+ {
+  "action": "Search for the applicant’s surname within MT1486/1 in RecordSearch.",
+  "checkpoint": "Confirm access and that the query returns items from MT1486/1. Clear the applicant’s surname and all identifying data in the query for submission to the NAA RecordSearch series MT1486/1, and also obtain any required living-person permission before submitting. Keep the query local if any condition is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "australian-first-world-war-enlistment-application-recovery.md"
+ },
+ {
+  "action": "If a collection-specific query and its exact return scope can be verified, search FamilySearch collection 2076862 with the cleared spouse names, target locality and approximate marriage year that the search accepts.",
+  "checkpoint": "Before sending either spouse’s name, the target locality or the approximate marriage year to FamilySearch collection 2076862, verify access and the exact scope of the returned fields, entries and images, including any other people they may identify. Clear all identifying data that could be sent or returned. Also obtain permission from each living person whose identifying data could be sent or returned. Keep the work local if the destination, access, return scope or permissions cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "indian-community-register-recovery.md"
+ },
+ {
+  "action": "email JANM’s collections-access contact with the accession reference to ask about research access to that item.",
+  "checkpoint": "Before emailing JANM’s collections-access contact, verify the museum’s published address for those inquiries, the access rules and the exact scope of the reply. Clear all identifying data that could be sent or returned, including the identities the accession reference or access question reveals and the sender’s name and reply address. Also obtain permission from each living person whose identifying data could be sent or returned. Keep the inquiry local if the destination, access, return scope or permissions cannot be verified.",
+  "kind": "request",
+  "recipe": "japanese-diaspora-newspaper-and-community-records.md"
+ },
+ {
+  "action": "send the question through the Massachusetts Historical Society's reference form.",
+  "checkpoint": "The Massachusetts Historical Society's reference form receives the requester's name, email address entered twice, the Reference / Research category and the question limited to the public collection title, manuscript reference and consultation options. Before submission, verify the destination, form access and exact reply scope. Clear all identifying data for this transfer and also obtain permission from every living person whose identifying data would be sent. Keep the question local if any check is unresolved.",
+  "kind": "contact",
+  "recipe": "louisbourg-expedition-participant-recovery.md"
+ },
+ {
+  "action": "enter one cleared term in the map’s search bar.",
+  "checkpoint": "Verify access to the City of Kawartha Lakes’ Peter Robinson Land Grants map and the exact return scope. Clear all identifying data in the historical surname, community or county of origin, or ship name before submission to that map. Obtain permission from each living person whose information could be sent or returned. Keep the work local if the destination, exact return scope, access or permissions cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "peter-robinson-settlement-voyage-records.md"
+ },
+ {
+  "action": "submit the cleared transcript application and supporting documents to that office.",
+  "checkpoint": "Verify access, the exact transcript and annotation return scope, the receiving office and the applicant’s eligibility. Clear all identifying data for submission to the selected Household Registration Office in Taiwan, including the subject’s name and any required ID number or address, the applicant’s and any representative’s ID and seal or signature, and identifying details in the transcript request, relationship evidence, authorizations and annotation proof. Obtain permission from each living person whose information would be submitted. Obtain permission from each living person whose data could be returned. Keep the request local if its access, destination, precise scope or permissions cannot be verified.",
+  "kind": "request",
+  "recipe": "taiwan-colonial-name-change-recovery.md"
  }
 ]
