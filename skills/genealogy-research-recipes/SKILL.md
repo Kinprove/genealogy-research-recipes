@@ -278,6 +278,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/source-citation.md` — Write citations that let a reader retrieve the source and see which evidence each citation supports.
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
+- `recipes/fan-club-record-audit.md` — Use the records of friends, associates and neighbors to distinguish people with the same name and test proposed connections.
 
 ### AI and long projects
 
@@ -302,6 +303,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/genealogical-numbering-systems.md` — Decode Ahnentafel, Henry, Register and NGSQ numbers when extracting people and relationships from a pedigree chart, descendancy list or compiled genealogy.
 - `recipes/icapgen-four-generation-project-screening.md` — Screen candidate pedigrees for ICAPGen’s regional, date and linkage requirements before choosing a line for original research.
 - `recipes/pedigree-graph-generation-layout.md` — Build a pedigree graph from parent–child pairs, audit conflicting generation ranks and reduce line crossings without changing the links.
+- `recipes/bcg-kinship-determination-project-scope.md` — Plan a three-generation descending narrative lineage and check that its required kinship proofs cover two generations.
 
 ## Recipes: DNA
 
@@ -1271,6 +1273,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/repository-photograph-collection-search.md` — Search repository photograph collections for an ancestor, home, shop or community by place and subject.
 - `recipes/historical-photo-xmp-portability.md` — Test embedded face regions and XMP sidecars on local photo copies before migrating genealogy tags between desktop photo managers.
 - `recipes/historical-photo-photoshop-repair-check.md` — Inspect a layered historic photo repair with visibility toggles and aligned Difference previews before accepting repaired regions.
+- `recipes/historical-postcard-issue-and-copy.md` — Match a postcard to a catalogue entry and distinguish original production, mailing and later custody.
+- `recipes/historical-valentine-evidence.md` — Use wording, inscriptions and corroborating records to identify people, objects and occasions in family papers.
 
 <!-- recipe-catalog:end -->
 
