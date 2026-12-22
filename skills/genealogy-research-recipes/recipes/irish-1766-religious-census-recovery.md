@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1794}
+router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1798}
 ---
 
 # Trace a household in Ireland’s 1766 religious census

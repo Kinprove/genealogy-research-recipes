@@ -1,0 +1,6 @@
+schema: 1
+sources:
+  - {"id":"S1","kind":"web-page","urls":["https://www.priaulxlibrary.co.uk/articles/article/october-1892"],"published":null,"retrieved":"2026-12-20","access":"read","rights":null,"basis":"Retrieved 2026-12-20 UTC. “October 1892,” issue heading immediately above the SS Scott Harley extract.","entry_sha256":"fbafdd9eb8098815d7270aa290dcb7f04289dc6f0b07bf7eea9daad66a9696d2","claims":["C-6b5b98d51ea443","C-6e4c8e5f6988c5"],"review":"reviewed"}
+claims:
+  - {"id":"C-6b5b98d51ea443","kind":"method","anchor":"Match the item to its issue heading. Record the newspaper title, issue date and item heading, and cite the Priaulx Library extract as the version consulted. If you need the full issue or another article from it, keep the exact title and date for an issue-level holdings check. Full-issue survival, format, consultation and reproduction each require separate confirmation. [S1]","sources":["S1"],"checked":null,"stated_as":"fact","review":"reviewed"}
+  - {"id":"C-6e4c8e5f6988c5","kind":"example","anchor":"In Priaulx Library’s *October 1892* extracts, the *SS Scott Harley* item about a replacement propeller appears under *The Star* for 4 October 1892. [S1]","sources":["S1"],"checked":null,"stated_as":"observation","review":"reviewed"}

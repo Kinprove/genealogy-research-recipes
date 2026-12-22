@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1796}
+router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1765}
 ---
 
 # Find Royal Irish Constabulary service records
