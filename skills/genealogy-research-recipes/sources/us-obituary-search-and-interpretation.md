@@ -266,6 +266,12 @@ This recipe's own contribution is the expectation note, the relatives-first sear
 - **S253:** Nicole Elder Dyer, Family Locket, [RLP 263: Alford/Johnson Project – Interview with Michelle Mickelson Part 2](https://familylocket.com/rlp-263-alford-johnson-project-interview-with-michelle-mickelson-part-2/), published 2023-07-24. Community source. Published transcript's obituary discussion read 2026-12-12 UTC. At 27–31 minutes Mickelson reports comparing obituary survivors with census names, leaving one entry unidentified and ordering a table of siblings' notices by death year.
 - **S254:** Family Locket Genealogists, [James William Johnson Research Project](https://familylocket.com/wp-content/uploads/2023/04/ANONYMIZED-James-William-Johnson-Project-1.pdf#page=24), report dated 2022-09-15. Community source. Public report's sibling comparison and obituary table read 2026-12-12 UTC. Pages 22–25 identify the records used to connect names and localities, cite the sister's marriage, and give the death years, places and survivors in the notices. The table compiles the cited notices.
 
+- **S255:** [MyHeritage, Nikola Tesla: Exploring His Roots and Legacy](https://magazine.myheritage.com/discovery-stories/nikola-tesla-exploring-his-roots-and-legacy/). Retrieved 2026-12-21 UTC. September 18, 2025, Legacy section, reports chief mourner and heirs. Newspaper transcription separately identifies the estate petition's named heirs.
+
+- **S256:** [teslauniverse.com — tesla left no will](https://teslauniverse.com/nikola-tesla/articles/tesla-left-no-will). Retrieved 2026-12-20 UTC. The New York Times, 22 January 1943, “Tesla Left No Will,” final paragraph, as transcribed by Tesla Universe
+
+- **S257:** [dnasleuth.wordpress.com — mgs spring 2019 raymont article](https://dnasleuth.wordpress.com/wp-content/uploads/2021/03/mgs-spring-2019-raymont-article.pdf#page=7). Retrieved 2026-12-20 UTC. Ann Raymont, Minnesota Genealogist 50(1), p. 26, Table 1 caption and rows aligning the 1900 census with three children’s obituaries
+
 ## Credits
 
 - MyHeritage Blog, How to Find an Obituary for a Specific Person: A Comprehensive Guide, 2024-10-12, cited as S1 — Third-party content, all rights reserved by the rights holder; community source, short adapted paraphrase with attribution (adapted)
@@ -326,3 +332,6 @@ This recipe's own contribution is the expectation note, the relatives-first sear
 - Diana Elder, Family Locket and Wood County District Public Library, cited as S248 and S249 — Third-party content, short adapted paraphrases with attribution (adapted)
 - The Legal Genealogist and FamilySearch, cited as S250 and S251 — Third-party content, short adapted paraphrases with attribution (adapted)
 - Family Locket, Michelle Mickelson and Nicole Elder Dyer, cited as S252 to S254 — Third-party content, short adapted paraphrases with attribution (adapted)
+- MyHeritage, Nikola Tesla: Exploring His Roots and Legacy (S255) — Source material paraphrased with attribution (adapted)
+- teslauniverse.com — tesla left no will (S256) — Source material paraphrased with attribution (adapted)
+- dnasleuth.wordpress.com — mgs spring 2019 raymont article (S257) — Source material paraphrased with attribution (adapted)

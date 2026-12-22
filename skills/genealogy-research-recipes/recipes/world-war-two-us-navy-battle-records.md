@@ -22,6 +22,8 @@ Use this recipe when a Navy ancestor or family account names a World War II acti
 
 If a World War II draft card is the starting point, establish the branch from service evidence. A miss in the World War II Army Enlistment Records leaves possible Navy service unresolved. For enlisted Navy service, use Navy muster rolls. [S7], [S9]
 
+Record the draft card as evidence of registration. Match a Selective Service Classification History (SSS Form 102), if available, or a service record to the registrant and check for entry into active duty. If Form 102 records only civilian work in lieu of induction, leave military service unresolved. Record a service entry date or branch only when the matched record gives it. [S34]
+
 For an enlisted sailor, find the vessel or station in the World War II muster rolls, including the records around and after the battle date. Read changes, transfers and absences before concluding the sailor was aboard. Start from the service record if the ship is unknown. [S1], [S2], [S4]
 
 On the quarterly muster image, record the date at the head of the roll and the sailor's service number from the row. Compare an indexed date with the roll heading and with the particular duty-reporting and enlistment dates. Leave the meaning of the index date unresolved when it cannot be tied to a field. [S30]

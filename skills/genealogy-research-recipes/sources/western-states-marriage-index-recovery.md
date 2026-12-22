@@ -10,6 +10,8 @@
 
 - **S5:** [FamilySearch – United States, Western States Marriage Index](https://www.familysearch.org/en/search/collection/1854302). Reference page. Reviewed (catalogue, read). Search form, collection description and state distribution read 2026-12-11.
 
+- **S6:** [genealogysstar.blogspot.com — December 10, 2022 post, “Comments on the limitations of online genealogical research,” lines 329–331](https://genealogysstar.blogspot.com/2022/). Retrieved 2026-12-21 UTC. December 10, 2022 post, “Comments on the limitations of online genealogical research,” lines 329–331 of the annual archive, immediately after the Ancestry screenshot
+
 ## Credits
 
 - Great Databases, Part 3 (S1) — Source material paraphrased with attribution (adapted)
@@ -17,3 +19,4 @@
 - BYU–Idaho – List of Counties by State (S3) — Source material paraphrased with attribution (adapted)
 - BYU–Idaho – Western States Marriage Records Index search (S4) — Source material paraphrased with attribution (adapted)
 - FamilySearch – United States, Western States Marriage Index (S5) — Source material paraphrased with attribution (adapted)
+- genealogysstar.blogspot.com — December 10, 2022 post, “Comments on the limitations of online genealogical research,” lines 329–331 (S6) — Source material paraphrased with attribution (adapted)
