@@ -65,7 +65,13 @@ If this is a retry or replacement, complete the [earlier-invitation check](#chec
 
 Complete the [interview release check for wider tree access](#verify-interview-releases-before-widening-tree-access) before creating or sending either invitation route. For an initial direct invitation, establish the [exact pending readback](#establish-readback-before-any-direct-delivery) before the sign-in contact below.
 
+**Privacy gate:** <!-- privacy-gate: contact --> Before contacting the collaborator, verify the recipient, their Ancestry account and the private delivery channel. Clear the exact message and everything it identifies, including the tree, item references, names and family associations, for that recipient. Also obtain any required permission for anyone who is or may be living. Keep the proposed terms local if the destination, disclosure scope or permissions are unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Before granting access to a private tree, honor each contributor’s conditions on reuse. For planned copying or distribution of third-party material, verify the copyright owner’s permission or an applicable fair-use exception. Require evidence of consent for further sharing or publication of information about living people. After obtaining the user’s approval of the exact contact and clearing the checkpoint, agree with the verified collaborator through the cleared private channel on what they may copy, share or publish. [S6]
+
 Before either invitation route, use the cleared private channel to have them confirm that they are signed in to the approved Ancestry account. If the account is different, repeat the privacy check and confirm the active account before continuing. In your approved tree, choose **More** → **Invite**. Choose the least role that meets the task. [S1 @2026-12-20]
+
+For the planned invitation, **Guest** covers viewing and commenting. **Contributor** also covers adding photos and stories. Consider **Editor** only when the requested task requires adding people or records, or editing or removing existing content. Check living-profile access separately for **Guest** and **Contributor**. **Editor** grants that access automatically, so keep the invitation pending unless the approval covers it. [S7 @2026-12-20]
 
 Before copying a link or sending a direct invitation, compare the role and living-person access shown in the invitation form with the approval. Use the role’s documented visibility when it grants access automatically. If you cannot establish either setting or it differs from the approval, leave the invitation pending.
 

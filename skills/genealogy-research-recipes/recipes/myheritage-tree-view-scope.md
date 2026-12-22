@@ -18,6 +18,14 @@ router: {"section": "Genealogy websites and tree software", "group": "MyHeritage
 
 Use this on the desktop family site when someone, a relationship or a photo seems to be missing. Check the profile before recording a missing person or photo.
 
+## Check display settings in the mobile tree
+
+In the MyHeritage mobile tree you’re authorized to view, tap the upper-right **Settings** gear described in the March 2025 app update. Enable **Show icons for confirmed matches** to retain each match-type icon after all matches of that type are confirmed. Enable **Show black ribbons for deceased people** to see who the tree records as deceased. If an add-parent card is missing, enable **Show cards for adding parents** and check the profile before treating the parent link as absent. [S4 @2026-12-20]
+
+Turn on **Use color coding in Family view** to trace direct ancestors by branch. Branch colors are also available in mobile **Pedigree view**. Verify relationships from profiles and their sources. [S4 @2026-12-20]
+
+If a generation or cousin seems missing and the broader display is within the authorized tree scope, tap the number to the left of the **Settings** gear. Select **5+** for the widest documented generation display, or enable **Show cousins of main person** when looking for that person’s cousins. Check the branch again and verify any remaining gap from the profile. [S4 @2026-12-20]
+
 ## Expand the family branch
 
 Use **Family view** for aunts, uncles, cousins and other collateral relatives. If the branch symbol is visible, select it to expand that branch before recording a missing profile. [S1 @2026-12-12] [S2 @2026-12-12]

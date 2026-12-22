@@ -38,7 +38,13 @@ FamilySearch’s Terms of Use require prior written permission before using soft
 
 In Sourcer’s **Build All Citations** options, check the FamilySearch settings that applied to the batch. Look for the separate **Exclude sources that reference a FamilySearch image page** setting where available. Compare the output with the authorized source list you already have. Record excluded entries and retrieval failures separately when results report them, and keep an unexplained omission open. [S3 @2026-12-20] [S4 @2026-12-20] [S5 @2026-12-20]
 
+Based on the available excerpt, Sourcer 2.2.5 documented an option in **Build All Citations** to merge birth, birth registration and baptism narratives. If your existing batch combines these events, check each claim against its underlying entry. In your local notes, tie the baptism citation only to the person, event and details the entry supports. This guidance is based on the available excerpt. [S9]
+
 Before reusing a generated citation, compare its person, event and original entry locator with the underlying record you can inspect. Check each child individually when baptisms share a date. If only an index or extract is accessible, label that source level and keep the original-image check open. [S3] [S4]
+
+## Interpret FamilySearch reference icons
+
+Sourcer 3.4.7 documented a separate indicator for an image cited outside the current FamilySearch profile and a red circle with a diagonal line for an IP block. Check the installed version’s icon meanings before interpreting an indicator already visible on an authorized historical record. Leave the referring profile unresolved from the image indicator alone. If the lookup was blocked, record that outcome locally and leave the profile’s citation status open. [S10]
 
 ## Sources
 

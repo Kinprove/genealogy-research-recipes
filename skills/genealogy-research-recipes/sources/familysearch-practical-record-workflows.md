@@ -454,6 +454,22 @@ locality-guide search only; its wording is not reproduced.
 
 - **S372:** FamilySearch Help Center, [How do I use memories as sources in Family Tree?](https://articles.familysearch.org/hc/en-us/articles/41075594931611). Website source attachment steps read 2026-12-20. The guide documents attaching an existing Gallery document as a source from the person’s Sources tab. It does not verify the document’s actual audience.
 
+- **S373:** [genealogysstar.blogspot.com — familysearch oral histories where are](https://genealogysstar.blogspot.com/2026/11/familysearch-oral-histories-where-are.html). Retrieved 2026-12-22 UTC. Public source text
+
+- **S374:** [famgen.de — ortssuche](https://famgen.de/ortssuche/). Retrieved 2026-12-22 UTC. Public source text
+
+- **S375:** [famgen.eu — loc ge](https://famgen.eu/loc_ge.html). Retrieved 2026-12-22 UTC. Public source text
+
+- **S376:** [Getting Started with Genealogy](https://familytreemagazine.com/general-genealogy/getting-started-with-genealogy/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S377:** [About Creating a No-source zone on the FamilySearch.org Family Tree](https://genealogysstar.blogspot.com/2023/11/about-creating-no-source-zone-on.html). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S378:** [Real Genealogy Threatened by Illiteracy](https://genealogysstar.blogspot.com/2026/07/real-genealogy-threatened-by-illiteracy.html). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S379:** [How do I add or edit the title of a photo, story, document, or audio file?](https://articles.familysearch.org/hc/en-us/articles/41075725130011-How-do-I-add-or-edit-the-title-of-a-photo-story-document-or-audio-file). Retrieved 2026-12-22 UTC. Current FamilySearch Help Center, title edit guide updated 30 October 2026. Only a contributor can edit their own item title.
+
+- **S380:** [famgen.de — Public source passage](https://famgen.de/api/). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Community sources S96, S97, S98, S99 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -518,3 +534,11 @@ locality-guide search only; its wording is not reproduced.
 - Community talk S361 and FamilySearch slide S362 — Rights retained by their respective owners, browsing advice adapted from the supplied excerpt and checked against the illustrated example (adapted)
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
 - FamilySearch, refreshed S123, S124, S185, S186, S189–S191 and S363–S372 — Website workflows and audience guidance paraphrased with source attribution (adapted)
+- genealogysstar.blogspot.com — familysearch oral histories where are (S373) — Source material paraphrased with attribution (adapted)
+- famgen.de — ortssuche (S374) — Source material paraphrased with attribution (adapted)
+- famgen.eu — loc ge (S375) — Source material paraphrased with attribution (adapted)
+- Getting Started with Genealogy (S376) — Source material paraphrased with attribution (adapted)
+- About Creating a No-source zone on the FamilySearch.org Family Tree (S377) — Source material paraphrased with attribution (adapted)
+- Real Genealogy Threatened by Illiteracy (S378) — Source material paraphrased with attribution (adapted)
+- How do I add or edit the title of a photo, story, document, or audio file? (S379) — Source material paraphrased with attribution (adapted)
+- famgen.de — Public source passage (S380) — Source material paraphrased with attribution (adapted)

@@ -44,6 +44,14 @@ For a birth less than 120 years ago, check Filae’s stated birth-indexing bound
 
 Run a Filae person search with the target’s name and approximate place and year. If several matches remain, add one known spouse or parent and rerun. If that removes the expected hit, retry without the relative filter and inspect the indexed names and roles. Use the source filter to distinguish a civil act or census from a tree lead. [S3 @2026-11-22] [S5 @2026-11-22]
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify Filae’s return scope for the surname-only query, including the active collections and the records that can name the couple in secondary roles. Clear both exact surnames and any other identifying terms or filters for submission to Filae. Also obtain explicit permission from anyone living or possibly living whom the query identifies. Keep the query local if scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before each variant, verify Filae’s revised return scope and clear both exact surnames, the added given name or place and all other identifying terms and filters for submission to Filae. Also obtain explicit permission from anyone living or possibly living whom that variant identifies. Keep an uncleared or unverified variant local. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the return scope of the filtered query. Before applying the filter, clear the exact couple names, any given name, date or place, and every other identifying term sent with the event filter to Filae. Also obtain explicit permission from anyone living or possibly living whom the revised query identifies. Keep the filtering plan local if scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a couple search, submit one Filae query with both surnames and the given names blank. If the results are too broad, rerun with one given name or a place. Sort the results by date. Leave *Sujet principal uniquement* off to include children’s acts that name the couple as parents. To focus on the couple’s own acts, select *Sujet principal uniquement* in the event filter and click *Appliquer ma sélection*. Check the couple’s roles in each original act before assigning the event to them. [S34 @2026-12-20]
+
 When looking for the target’s own baptism, turn on *Sujet principal uniquement* in the event filter to exclude hits where the target is indexed only as a parent [S14 @2026-12-11].
 
 Before tallying baptism candidates, confirm that each hit names the target as the baptized child and count rows for the same register entry only once [S24].
@@ -55,6 +63,10 @@ If the husband’s surname and its variants leave the couple unidentified, searc
 In the surname field, use `?` for one uncertain character and `*` for several. Keep the exact form as a separate run so the wildcard does not obscure which spelling produced a hit. [S7 @2026-11-22]
 
 If the place is uncertain, inspect the map distribution and compare candidate places with the written event place in each result. Keep event and residence separate when the same indexed source shows both. [S4 @2026-11-22] [S5 @2026-11-22]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before removing the locality restriction, verify the broader geographic return scope and the collections the query can search. Clear the exact target and relative names, date and event filters, and all other identifying terms that will go to Filae. Also obtain explicit permission from anyone living or possibly living whom the query identifies. Keep the search local if the destination, return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the commune is unknown or a place-filtered search misses a family that may have moved, check the active source filters and collection coverage. Rerun the Filae person search with the place field blank. Compare the map with the written event places in the hits. A miss can still reflect spelling differences, gaps in the archives, or records awaiting digitization or indexing. [S35 @2026-12-20] [S34 @2026-12-20]
 
 Report a Filae same-name tally as hits for the query and record its date range [S27 @2026-12-12]. Use the *Sources* and *Carte* views to identify the collections and places represented in the results [S28 @2026-12-12]. Check for gaps in the collections’ geographic and date coverage before comparing regional totals [S10 @2026-12-12]. Leave historical name frequency unresolved when the tally is the only evidence.
 

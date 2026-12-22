@@ -368,6 +368,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/rootstech-on-demand-session-recovery.md` — Find a relevant RootsTech session across location, language and speaker filters and check for a recording or downloadable handout.
 - `recipes/familysearch-user-tree-research-staging.md` — Create a scoped FamilySearch User Tree, review who can see living profiles, and test record hints before connecting duplicate or directory-derived profiles.
 - `recipes/relatives-at-rootstech-match-scope.md` — Check the Relatives at RootsTech event, opt-in and FamilySearch tree scope before interpreting the displayed cousin list.
+- `recipes/familysearch-genealogies-archive-removal.md` — Verify the archive copy, opt out of FamilySearch hints on the service that archived it, and check the removal.
 
 ### MyHeritage
 
@@ -401,6 +402,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-record-annotation-audit.md` — Follow existing WikiTree-linked image frames to verify an entry and assess a suggested citation.
 - `recipes/wikitree-suggestions-profile-audit.md` — Compare WikiTree+ suggestions within their report scope, verify the competing evidence and diagnose a stale or merged memorial link.
 - `recipes/wikitree-living-notables-profile-access.md` — Read a visible Living Notable biography and tree, interpret omissions, and check eligibility for access to private profile fields.
+- `recipes/wikitree-1776-sticker-repair.md` — Match documented Revolutionary War service to a WikiTree unit category and prepare the sticker in a local draft.
+- `recipes/wikitree-christmas-tree-profile-audit.md` — Review an approved local profile list for gaps in dates, parentage and supporting evidence.
 
 ### Other websites and tree software
 
@@ -409,6 +412,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 - `recipes/rootsmagic-tree-reconciliation-workflow.md` — Reconcile selected facts and sources between RootsMagic, Ancestry TreeShare and FamilySearch.
 - `recipes/famgen-cross-portal-person-search.md` — Run the same deceased-person query through selected FamGEN portal buttons and compare the resulting collections and filters.
+- `recipes/goldie-may-subway-map-audit.md` — Use a timeline of dated places to identify events and family links that need a record check.
 - `recipes/rootsweb-broken-link-recovery.md` — Recover a vanished RootsWeb publication, society page or tree lead through archived URLs and successor hosts.
 - `recipes/agelong-tree-filtered-branch-save.md` — Build the desired branch in Древо Жизни and verify the filtered people and attached objects before saving a separate local data file.
 - `recipes/americanancestors-collection-routing.md` — Choose among American Ancestors databases, digitized manuscripts, and member access to NewspaperArchive.

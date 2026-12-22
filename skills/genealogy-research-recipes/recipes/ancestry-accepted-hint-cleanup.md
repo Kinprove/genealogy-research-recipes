@@ -20,6 +20,12 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 According to the community author, remove the incorrect facts introduced by the wrong record first, then remove the mistaken source [S1† @2026-12-09]. Check each fact for independent support and keep the supported facts. Ancestry documents fact removal and source removal as separate operations [S2 @2026-12-09]. Note which facts and attachments you intend to change before using either control. Reopen the profile afterward and compare it with that list.
 
+## Consolidate facts for the same marriage
+
+**Privacy gate:** <!-- privacy-gate: link --> Before attaching, verify the exact Ancestry tree, profile, marriage fact, index citation and audience, including what that audience can reach through the citation. Clear the association and all identifying details it would expose, including the spouses’ names and marriage details. Also obtain any required permission for anyone who is or may be living. Keep the citation local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If a valid index hint added a second marriage fact, compare the index with the certificate and verify which citation is attached to each fact. Consolidate only if both records identify the same couple and marriage. Keep distinct engagements, other marriages and unresolved conflicts intact. After the user explicitly authorizes this exact citation association and you clear the checkpoint, in **Facts**, open **Edit** on the fact with the verified certificate date and choose **Attach source**. If the existing index citation is offered, select **+** beside it to attach it to the retained fact. Reopen that fact and verify the date and citation. Keep both facts if the citation is unavailable or the attachment cannot be verified. Leave deletion pending until the tree owner explicitly approves the exact duplicate to remove and the citations to retain. [S7 @2026-12-20]
+
 ## Check for a separate image attachment
 
 According to the community author, the matching record image disappeared after the source was removed, while a separately saved profile picture could still remain [S1† @2026-12-09]. Check the person’s Gallery for a separate copy. Ancestry distinguishes unlinking an image from the person from deleting it from the tree [S3 @2026-12-09]. If another profile needs the image, unlink it only from this person.

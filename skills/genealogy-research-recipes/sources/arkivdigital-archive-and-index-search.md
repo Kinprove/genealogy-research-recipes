@@ -21,7 +21,10 @@
 - **S18:** ArkivDigital, [Mycket nytt material i Maskinell texttolkning](https://www.mynewsdesk.com/se/arkiv_digital_ad_ab/pressreleases/mycket-nytt-material-i-maskinell-texttolkning-3455764). Read 2026-12-20. The release list describes Fryksdals övre tingslags häradsrätt, Domböcker m.m., 1610–1875, with gaps.
 - **S19:** ArkivDigital, [Flygbilder](https://arkivdigital.zendesk.com/hc/sv/articles/360000795986-Flygbilder). Read 2026-12-20. Hur hittar jag flygbilderna? describes Flygfoton in Kartsökning and the aircraft symbols. The collection description identifies the scanned fronts and backs of available Råkopia proofs and the possible notes on the reverse.
 
+- **S20:** [www.mynewsdesk.com — nytt material tillgaengligt i maskinell texttolkning 3404953](https://www.mynewsdesk.com/se/arkiv_digital_ad_ab/pressreleases/nytt-material-tillgaengligt-i-maskinell-texttolkning-3404953). Retrieved 2026-12-22 UTC. Public source text
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and reference material in the bibliography — Paraphrased with attribution (adapted)
+- `www.mynewsdesk.com` — nytt material tillgaengligt i maskinell texttolkning 3404953 (S20) — Source material paraphrased with attribution (adapted)

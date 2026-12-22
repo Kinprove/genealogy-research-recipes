@@ -66,6 +66,10 @@
 
 - **S33:** [Filae, Actes Notariés du bas-Languedoc (1300-1790)](https://www.filae.com/recherche-genealogique/actes-notaries-bas-languedoc-58.html). Redirected collection description read 2026-12-12. Describes inventory extracts for marriage contracts, wills and other acts from selected notarial fonds held by the Gard and Hérault departmental archives. Lists the four towns and the fields identifying the underlying act. The collection description supplies the overall date range.
 
+- **S34:** [www.filae.com — comment bien exploiter letat civil enrichi](https://www.filae.com/ressources/comment-bien-exploiter-letat-civil-enrichi/). Retrieved 2026-12-20 UTC. “Nos conseils pour une recherche efficace”, first paragraph.
+
+- **S35:** [www.filae.com — les possibilites de recherche par lieux](https://www.filae.com/ressources/les-possibilites-de-recherche-par-lieux/). Retrieved 2026-12-20 UTC. “A chaque cas sa solution !”, paragraph after the two bullets, on unsuccessful searches and itinerant families.
+
 ## Credits
 
 - Community Filae walkthrough, S1 — Presenter’s approach paraphrased with attribution (adapted)
@@ -90,3 +94,5 @@
 - Günter Junkers, S31 — Community blog collection coverage paraphrased with attribution (adapted)
 - Filae, S32–S33 — Provider catalogue and collection description paraphrased with attribution (adapted)
 - Kinprove workflow and retrieval checks — FSL-1.1-MIT (kinprove-original)
+- `www.filae.com` — comment bien exploiter letat civil enrichi (S34) — Source material paraphrased with attribution (adapted)
+- `www.filae.com` — les possibilites de recherche par lieux (S35) — Source material paraphrased with attribution (adapted)

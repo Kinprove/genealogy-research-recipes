@@ -40,6 +40,12 @@ To retrieve a profile by event date alone, choose the event under **Events & pla
 
 After clearing the gate where required, open a person's card in an unshared tree and choose **More options** → **Add tag** or **Edit tags**. Apply a standard label such as **Military Service** or a custom label for the census worklist. To retrieve tagged profiles, open **All People** → **Filters**, select the corresponding category under **MyTreeTags** and choose the tag. These tag filters are available without Pro Tools. [S6 @2026-11-22] [S2 @2026-11-22]
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before saving each label, verify the exact profile, label text, unshared Ancestry tree and who can see the tag. Clear every identifying detail and association the label would reveal, and also obtain any required permission for anyone who is or may be living. Keep DNA data, living DNA match identities and labels that reveal genetic associations local unless the exact disclosure and audience are separately authorized. Keep the label local if any check is unresolved. Obtain the user’s approval for the exact saved label and profile association before editing. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+In an unshared tree you can edit, open the full profile. If a tag button appears beneath the vital information, use it to open **MyTreeTags**. When two custom labels serve different worklists for the same person, save each cleared label on that profile. Reopen either worklist by selecting its tag on its own in the tree’s tag filter. [S28 @2026-12-20] [S29 @2026-12-20]
+
+For a family history about Revolutionary War service, a common **Revolutionary War** tag can group profiles for review. The worklist covers the profiles that received the tag. Verify each person’s service in the underlying records and check the group’s completeness separately. [S28]
+
 To find an existing detached branch again, choose one starting profile in an unshared tree you can edit. After clearing the gate where required, use the tag controls above to create or apply a custom **Floating** tag to that profile. Return through the same tree’s tag filter and open the tagged profile to reach the branch. [S6 @2026-12-20] [S24 @2026-12-20]
 
 In the tree, open **View** → **Tree Mapper**. The map starts with direct ancestors. Set **Map Filters** to the family line, event, time or place you want to investigate. Check the active filters before comparing locations. Each numbered circle counts people with a matching event or fact in that area. Open the circle and check the underlying place entry before using it as a locality lead. [S3 @2026-11-22]
@@ -215,6 +221,8 @@ To review profiles with no recorded relationships, clear the **Tree checker** fi
 After clearing **Possible duplicates**, treat the empty list as the result of that pass. Reopen it on a later visit to check the current suggestions. Flags appearing after an earlier pass were reported in 2024 and 2025. [S12†] [S13]
 
 Open the flagged person's profile and use the circled exclamation mark or **Tools** → **Check for errors**. Review the profile and its sources to decide whether the flag points to a duplicate, an incorrect value or missing documentation. Leave unresolved gaps open. [S5 @2026-11-22]
+
+In February 2024, a researcher reported that a profile stayed in the Tree Checker list while its error panel showed only a completion message. If you see the same result, log that the checker showed no specific issue for that profile on that pass. Defer any edit prompted solely by the listing. [S30]
 
 For a possible duplicate involving an unnamed child, compare the dates, parents and records of both children. Check pairs with another unnamed child and pairs with a named child, both reported in early Tree Checker use. [S12†] [S14] Keep the flag open if the evidence is inconclusive.
 
