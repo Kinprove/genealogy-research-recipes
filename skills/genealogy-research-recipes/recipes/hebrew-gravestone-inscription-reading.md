@@ -36,13 +36,13 @@ Copy the Hebrew year letters and record their numerical sum separately. In Jewis
 
 ## Convert and check the date
 
-If a legible weekday accompanies a complete Hebrew date for the same event, record both as written and compare the weekday with the result from a local calendar reference. If they disagree, recheck the event wording, date reading and calendar convention. Keep any unresolved mismatch in your notes. If timing relative to sunset could change the civil day and remains uncertain, leave the civil day open. [S1] [S4] [S7]
+If a legible weekday or civil date accompanies a complete Hebrew date for the same event, record each as written. A Hebrew date begins at sunset, so it covers the evening of one civil day and the daytime of the next. Compare the carved weekday or civil date with both. If neither fits, recheck the event wording, date reading and calendar convention, and keep any unresolved mismatch in your notes. For the event date, use the preceding civil date when the evidence places the event in that opening evening. Use the converter’s date when it places the event in the following daytime. If timing is unresolved, keep both civil dates as possibilities. [S1] [S4] [S7] [S8]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Hebcal receives the entered date. Verify the destination and current lookup, keep names and images local, and clear the exact identifying data in the date and any required living-person permission through the [privacy gate](../SKILL.md#privacy-gate) before entry. If the access or disclosure scope cannot be verified, use a local calendar reference.
 
-Under **Convert from Hebrew to Gregorian**, enter only the resolved Hebrew day, month and full year in Day, Month and Year after clearing the checkpoint, then select **Convert to Gregorian**. Check the returned Hebrew date against your input and record the Gregorian date and weekday separately from the inscription. The After sunset control appears in the Gregorian-to-Hebrew form. Keep unresolved sunset timing open. [S7 @2026-12-20]
+Under **Convert from Hebrew to Gregorian**, enter only the resolved Hebrew day, month and full year in Day, Month and Year after clearing the checkpoint, then select **Convert to Gregorian**. Check the returned Hebrew date against your input and record the returned Gregorian date and weekday as the converter’s result, separately from the inscription and the event date. The After sunset control appears in the Gregorian-to-Hebrew form. Apply the sunset check above before you assign an event date. [S7 @2026-12-22]
 
-For example, 25 Kislev 5749 converts to Sunday, 4 December 1988. [S7]
+For example, the converter returns Sunday, 4 December 1988, for 25 Kislev 5749. That Hebrew date began at sunset on Saturday, 3 December. [S7] [S8]
 
 ## Sources
 

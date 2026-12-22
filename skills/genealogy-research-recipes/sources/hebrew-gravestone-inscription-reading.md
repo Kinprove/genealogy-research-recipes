@@ -12,7 +12,9 @@
 
 - **S6:** [auash.uab.ro — hebrew aramaic yiddish and judeo spanish sources concerning the history of the jews of romania and the history of romani](https://auash.uab.ro/up/AUASH/articles/hebrew_aramaic_yiddish_and_judeo-spanish_sources_concerning_the_history_of_the_jews_of_romania_and_the_history_of_romania-article-62910b5c7abaa.pdf#page=14). Retrieved 2026-12-20 UTC. Printed p. 92, Alba Iulia M 73 commentary immediately before the Hebrew transcription
 
-- **S7:** [www.hebcal.com — converter](https://www.hebcal.com/converter?h2g=1&hd=25&hm=Kislev&hy=5749). Retrieved 2026-12-20 UTC. Hebrew-to-Gregorian form below the result, lines 31–39, Day, Month, Year and Convert to Gregorian
+- **S7:** [www.hebcal.com — converter](https://www.hebcal.com/converter?h2g=1&hd=25&hm=Kislev&hy=5749). Retrieved 2026-12-22 UTC. Hebrew-to-Gregorian form below the result, lines 31–39, Day, Month, Year and Convert to Gregorian
+
+- **S8:** [www.hebcal.com — yahrzeit questions](https://www.hebcal.com/home/5323/yahrzeit-questions-when-do-i-light-the-candle-what-if-i-dont-know-the-year). Retrieved 2026-12-22 UTC. Yahrzeit questions, answers on when to light the candle and what After sunset means
 
 ## Credits
 
@@ -24,3 +26,4 @@
 - auash.uab.ro — hebrew aramaic yiddish and judeo spanish sources concerning the history of the jews of romania and the history of romani (S5) — Source material paraphrased with attribution (adapted)
 - auash.uab.ro — hebrew aramaic yiddish and judeo spanish sources concerning the history of the jews of romania and the history of romani (S6) — Source material paraphrased with attribution (adapted)
 - `www.hebcal.com` — converter (S7) — Source material paraphrased with attribution (adapted)
+- `www.hebcal.com` — yahrzeit questions (S8) — Source material paraphrased with attribution (adapted)

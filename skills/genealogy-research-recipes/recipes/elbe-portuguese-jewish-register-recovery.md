@@ -36,7 +36,7 @@ For a new citizen or incoming resident, check Glückstadt’s *Bürgerbuch* (Mc.
 
 The catalogue describes the two-volume typescript as available for research at Glückstadt Town Archive. Check current consultation arrangements before planning a visit. [S4 @2026-12-20]
 
-In Glückstadt Town Archive Collection A, ref. 1252, check file 1 (1709–1798) for correspondence with the Sephardic congregation and lists of members, file 2 (1800–1839) for reports and lists of local Jewish citizens, and file 3 (1840–1856) for further congregation lists. Record the document type and the wording that shows the capacity in which the person appears. [S5 @2026-12-20]
+In Glückstadt Town Archive Collection A, ref. 1252, check file 1 (1709–1798) for correspondence with the Sephardic congregation and lists of members, file 2 (1800–1839) for reports and lists of local Jewish citizens, and file 3 (1840–1856) for further congregation lists. Record the document type and the wording that shows the capacity in which the person appears. [S5 @2026-12-22]
 
 ## Distinguish burial evidence from cemetery administration
 
