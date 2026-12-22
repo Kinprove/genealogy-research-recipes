@@ -26,7 +26,7 @@ Check the season on the FamilySearch Connect page before asking the user to open
 
 During an active event, sign in with the user’s FamilySearch account or have them open the FamilySearch Family Tree app. Opt in to Relatives at RootsTech after clearing the checkpoint. Conference registration alone leaves the feature disabled [S3 @2026-12-11] [S4 @2026-12-11]. According to the 2022 community post, registration and sign-in were the route it gave for that edition [S1† @2026-12-11].
 
-A 2025 account described a map of potential relatives. Treat a location displayed on that map as a clue and verify residence separately. The account leaves the source and precision of the locations open. The source description is based on the available excerpt. [S6]
+A 2025 account described a map of potential relatives. Treat a location displayed on that map as a clue. Use only relevant evidence the user supplied to evaluate a potentially living participant’s residence, and otherwise leave it unknown. The account leaves the source and precision of the locations open. The source description is based on the available excerpt. [S6]
 
 ## Interpret the results
 

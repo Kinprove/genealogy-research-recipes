@@ -4,7 +4,7 @@ title: "Audit MyHeritage Cousin Finder relationships against both trees"
 summary: "Use Cousin Finder to find and audit tree-derived relationships, separate DNA matches from profile matches, and act on documented links."
 kind: "platform"
 scope: {"platforms": ["MyHeritage"], "tasks": []}
-privacy: "living-person"
+privacy: "genetic-third-party"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "MYHERITAGE-COUSIN-FINDER-AUDIT-01", "text": "Treat each Cousin Finder relationship as a hypothesis based on the two trees."}]
 handoff: ["myheritage-profile-hint-extraction", "cousin-relationship-paths", "myheritage-dna-match-investigation", "dna-match-outreach-staging", "gedcom-research-export"]

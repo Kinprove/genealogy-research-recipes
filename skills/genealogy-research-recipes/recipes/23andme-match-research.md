@@ -115,7 +115,7 @@ When an expected relative is missing, keep their opt-in status open even if thei
 test is confirmed. DNA Relatives compares only profiles that opt in.
 [S43 @2026-12-11] [O33 @2026-12-11]
 
-Record the other provider’s missing match as a coverage gap only if authorized information confirms that the sought relative participates in 23andMe DNA Relatives and has no eligible profile in the other provider’s matching pool. Check any already authorized 23andMe list, keep the tester’s details private, and leave the proposed relationship open. [S77]
+Record the other provider’s missing match as a coverage gap if authorized information confirms that the sought relative has no eligible profile in the other provider’s matching pool. Check 23andMe DNA Relatives participation independently to establish whether a comparison there is possible. Check any already authorized 23andMe list, keep the tester’s details private, and leave the proposed relationship open. [S77]
 
 For a managed profile with matching off, check **Family Tree** separately. After opt-out,
 the tree can retain directly connected or manually entered relatives. Record those
@@ -719,17 +719,17 @@ if the owner has granted viewer access. For a tree you manage, review the audien
 **Invite viewers** if the control is available.
 [S56 @2026-12-11] [O29 @2026-12-11]
 
-**Privacy gate:** <!-- privacy-gate: upload --> Entering relatives' names sends those names
-and their Family Tree positions to 23andMe. Check visibility to DNA Relatives, connections
-and authorized tree viewers, and answer the privacy gate in `SKILL.md` before saving.
-
-Label documented ancestors from the parents upward. Select a known, non-genotyped
-ancestor's circle, choose **Add basic info**, and enter the verified name. Leave
-unidentified circles unnamed. [S57 @2026-12-11] [O30 @2026-12-11]
-
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before selecting either circle, verify the exact authorized 23andMe account, family tree profile and circle identifier, all details that selection sends, and the precise return scope of the highlighted path and preview, including every person whose data may appear. Clear all identifying details for that account and scope and obtain any required permission from the tester and other living people. Keep the inspection local if the destination, exact return scope or permission remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before selection.
 
-After clearing the separate circle-view checkpoint, select the approved ancestor circle. If the view shows a highlighted path and relative preview, verify each displayed link against the documented pedigree before accepting the name. Leave the identity open if left or right position is the only clue. Apply the existing tree-edit privacy gate before any saved change. [S78 @2026-12-21]
+After clearing the separate circle-view checkpoint, select the approved ancestor circle. If the view shows a highlighted path and relative preview, verify each displayed link against the documented pedigree before entering a name. Leave the identity open if left or right position is the only clue. Continue to the separate tree-edit checkpoint before entering or saving any name. [S78 @2026-12-21]
+
+**Privacy gate:** <!-- privacy-gate: upload --> Entering relatives' names sends those names
+and their Family Tree positions to 23andMe. Check visibility to DNA Relatives, connections
+and authorized tree viewers, and answer the privacy gate in `SKILL.md` before entering or saving a name.
+
+Label documented ancestors from the parents upward. For an already inspected, verified non-genotyped
+ancestor's circle, choose **Add basic info** and enter the cleared verified name. Leave
+unidentified circles unnamed. [S57 @2026-12-11] [O30 @2026-12-11]
 
 A large age gap can occur within one generation, according to the podcast excerpt. [S33†]
 When one branch repeatedly had children at younger ages than the other, keep a
