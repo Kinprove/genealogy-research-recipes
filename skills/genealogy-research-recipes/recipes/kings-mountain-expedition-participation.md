@@ -24,6 +24,8 @@ The community account suggests checking whether a man who joined the march staye
 
 On a roster or monument miss, look for a dated description of service in federal or state pension or bounty-land papers and compare the veteran’s statement with any witness statements. Identify whether each witness puts the person on the march, at the battle, or with the force later. Keep the experienced event separate from the names on a commemorative roster [S3].
 
+Based on the available excerpt, when an account points to an officer’s name on a Kings Mountain monument, identify the monument and the inscribed face. Copy the heading, the name as inscribed and any note qualifying the officer’s role. Use a match to guide the search for dated service or witness evidence. Limit any miss to the face inspected and leave the inscription unverified when a legible image or transcription is unavailable. This guidance is based on the available excerpt. [S6]
+
 Check the Wisconsin Historical Society’s Draper Manuscripts, *King’s Mountain Papers*, for testimony and correspondence behind a published or family account. Record the volume and leaf. Compare a printed version with the manuscript’s author, date and wording when the manuscript survives [S2 @2026-12-12] [S4 @2026-12-12].
 
 ## Attribute the reported Ferguson message
