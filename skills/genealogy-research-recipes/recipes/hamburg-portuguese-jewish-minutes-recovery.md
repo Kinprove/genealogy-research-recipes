@@ -6,7 +6,7 @@ kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "none"
 gates: []
-guardrails: [{"id": "HAMBURG-PORTUGUESE-JEWISH-MINUTES-RECOVERY-01", "text": "Check both volumes when the year falls at a shared boundary."}]
+guardrails: [{"id": "HAMBURG-PORTUGUESE-JEWISH-MINUTES-RECOVERY-01", "text": "Check both volumes when the year falls at a shared boundary."}, {"id": "HAMBURG-PORTUGUESE-JEWISH-MINUTES-RECOVERY-02", "text": "A surname or naming pattern alone does not establish Sephardic origin."}]
 handoff: ["research-documentation", "source-citation"]
 checked: null
 checked_basis: null
@@ -16,7 +16,7 @@ router: {"section": "Western Europe", "group": "Germany", "order": 1309}
 
 # Find a resolution in Hamburg’s Portuguese-Jewish congregation minutes
 
-Start with the approximate date of the resolution. The protocol books record decisions of the Mahamad, the congregation’s governing body.
+Start with the approximate date of the resolution. A surname or naming pattern alone does not establish Sephardic origin.
 
 ## Select the protocol volume
 

@@ -11,7 +11,7 @@
 
 - **S7:** [circulaires.legifrance.gouv.fr — legifrance guide de cas d usage](https://circulaires.legifrance.gouv.fr/contenu/Media/Files/en-tete/legifrance-guide-de-cas-d-usage.pdf#page=7). Retrieved 2026-12-22 UTC. Official DILA guide p.7 excerpt confirms date-search control; dated conditional route.
 
-- **S8:** [bnf.libguides.com — c.php](https://bnf.libguides.com/c.php?g=659907&p=4659963). Retrieved 2026-12-20 UTC. BnF JORF Lois et décrets guide, Comment retrouver un JORF sur Légifrance depuis 1869 ?, step 5, and holdings table, Lois et décrets microfiche M-35133 Retrieved 2026-12-20 UTC. À la BnF : les collections du JORF depuis 1869, holdings table, Lois et décrets (Microfiche) row for 1881–2004, Cote Microforme column.
+- **S8:** [bnf.libguides.com — c.php](https://bnf.libguides.com/c.php?g=659907&p=4659963). Retrieved 2026-12-20 UTC. BnF JORF Lois et décrets guide, Comment retrouver un JORF sur Légifrance depuis 1869 ?, step 5, and holdings table, Lois et décrets microfiche M-35133 Retrieved 2026-12-20 UTC. À la BnF : les collections du JORF depuis 1869, holdings table, Lois et décrets (Microfiche) row for 1881–2004, Cote Microforme column; holdings table, Journal officiel de l’Empire français row (MICR D-1460, evening edition) and Journal officiel de la Commune de Paris row (MICR D-1461).
 
 ## Credits
 

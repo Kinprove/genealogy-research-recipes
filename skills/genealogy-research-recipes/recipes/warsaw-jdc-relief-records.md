@@ -16,11 +16,11 @@ router: {"section": "Central and Eastern Europe", "group": "Poland", "order": 74
 
 # Trace food parcel recipients in the JDC Warsaw Office records
 
-Start with a documented name or spelling variant and an approximate Warsaw date within the finding aid’s 1939–1941 scope. Keep those details in your local notes.
+Start with a documented name or spelling variant and an approximate Warsaw date within the finding aid’s date range. Keep those details in your local notes.
 
 ## Find the parcel lists
 
-In the JDC Archives’ Warsaw Office finding aid, open General Administration and Finance and check file 84 for lists of people receiving food parcels from abroad. Confirm the file reference and check whether you can read the list. If you can verify only the description, log the file as located and uninspected. [S1 @2026-12-21]
+In the JDC Archives’ Warsaw Office finding aid for 1939–1941, open General Administration and Finance and check file 84 for lists of people receiving food parcels from abroad. Confirm the file reference and check whether you can read the list. If you can verify only the description, log the file as located and uninspected. [S1 @2026-12-21]
 
 ## Verify the recipient
 
