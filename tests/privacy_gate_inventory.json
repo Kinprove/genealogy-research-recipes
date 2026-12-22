@@ -2102,7 +2102,7 @@
  {
   "recipe": "uk-census-and-1939-register-interpretation.md",
   "kind": "third-party-tool",
-  "action": "run the cleared FreeCEN person search for the target year with **nearby places**",
+  "action": "ask the researcher to run the cleared FreeCEN person search for the target year with **nearby places**",
   "checkpoint": "A FreeCEN person search sends the entered terms to FreeCEN."
  },
  {
@@ -20370,7 +20370,7 @@
   "recipe": "scottish-highland-tenant-and-emigration-records.md"
  },
  {
-  "action": "Enter and submit the cleared fields manually on FreeCEN’s own search page.",
+  "action": "The researcher enters and submits the cleared fields manually on FreeCEN’s own search page.",
   "checkpoint": "Before each manual person search with Surname blank, apply the recipe’s privacy gate to the exact County, Forename and Place values going to FreeCEN. Clear all identifying data in the query, including any optional or carried-over values, before entry or submission. Obtain permission from each living person whose data would be sent as an additional condition. Verify the exact return scope and access before submitting.",
   "kind": "third-party-tool",
   "recipe": "uk-census-and-1939-register-interpretation.md"
