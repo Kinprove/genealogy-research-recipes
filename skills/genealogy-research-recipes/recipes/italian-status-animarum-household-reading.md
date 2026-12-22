@@ -11,7 +11,7 @@ handoff: ["italian-stato-civile-parish-record-recovery", "evidence-proof-judgmen
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Western Europe", "group": "Italy", "order": 1476}
+router: {"section": "Western Europe", "group": "Italy", "order": 1478}
 ---
 
 # Read households in Italian parish stati delle anime

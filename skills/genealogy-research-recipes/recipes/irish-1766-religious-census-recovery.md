@@ -11,18 +11,20 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1798}
+router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1761}
 ---
 
 # Trace a household in Ireland’s 1766 religious census
 
-Use the 1766 religious census when you have a candidate parish and want to test whether a household appears there. Leave the household’s presence open when the search yields no identifying entry.
+Use the 1766 religious census when you have a candidate locality or parish and want to test whether a household appears there. Leave the household’s presence open when the search yields no identifying entry.
 
 ## Find the surviving parish material
 
-Follow the National Archives of Ireland’s guide to the Virtual Record Treasury of Ireland’s *1766 Religious Census of Ireland* Gold Seam. Browse the surviving originals, copies and abstracts for the candidate parish, keeping the household name in your local notes. Check coverage for that parish item by item. [S1 @2026-12-20]
+Start from the Church of Ireland parish and diocese that covered the locality in 1766. Church of Ireland rectors compiled the returns for their own parishes and included households of other religions. A Catholic or Presbyterian parish name alone can lead you to the wrong return. [S5]
 
-Identify the parish’s diocese in 1766 and use the National Archives of Ireland’s guide to look for an original return or a listed transcript. The guide omits transcript references where it lists a surviving original, and return numbers within a diocese can be nonconsecutive. Log any return you locate but have yet to read as unexamined. [S4 @2026-12-22]
+Follow the National Archives of Ireland’s guide to the Virtual Record Treasury of Ireland’s *1766 Religious Census of Ireland* Gold Seam. Browse the surviving originals, copies and abstracts for that Church of Ireland parish, keeping the household name in your local notes. Check coverage for that parish item by item. [S1 @2026-12-20]
+
+With that diocese identified, use the National Archives of Ireland’s guide to look for an original return or a listed transcript. The guide omits transcript references where it lists a surviving original, and return numbers within a diocese can be nonconsecutive. Log any return you locate but have yet to read as unexamined. [S4 @2026-12-22]
 
 ## Read the headings and record the search
 

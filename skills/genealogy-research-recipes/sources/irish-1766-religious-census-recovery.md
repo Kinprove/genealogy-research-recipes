@@ -8,6 +8,8 @@
 
 - **S4:** [www.nationalarchives.ie — ReligiousCensus 1766](https://www.nationalarchives.ie/wp-content/uploads/2019/02/ReligiousCensus_1766.pdf#page=2). Retrieved 2026-12-22 UTC. Physical PDF page 2
 
+- **S5:** [www.proni.gov.uk — Census Substitutes, Eighteenth and Nineteenth Century](https://www.proni.gov.uk/files/proni/2025-12/Your%20Family%20Tree%206%20-%20Census%20Substitutes%20-%20Eighteenth%20and%20Nineteenth%20Century.pdf#page=2). Retrieved 2026-12-22 UTC. PDF page 2, paragraph on the 1766 returns and who compiled them
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -15,3 +17,4 @@
 - `www.irishmanuscripts.ie` — the irish religious censuses (S2) — Source material paraphrased with attribution (adapted)
 - `www.scoilnet.ie` — 39289 (S3) — Source material paraphrased with attribution (adapted)
 - `www.nationalarchives.ie` — ReligiousCensus 1766 (S4) — Source material paraphrased with attribution (adapted)
+- `www.proni.gov.uk` — Census Substitutes (S5) — Source material paraphrased with attribution (adapted)

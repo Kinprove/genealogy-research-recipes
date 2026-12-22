@@ -207,6 +207,8 @@ one of several unions. If only one child is documented to have left descendants 
 other lines are ruled out, trace that child's branch first. Keep the target's placement
 provisional until its descent is documented.
 
+In a pre-1850 U.S. parentage search, keep a possible father in play if the only marriage shown for him in a close match's tree came after the child's birth. Look for an earlier marriage. If you find one, look for records that connect the child to that family. [S186]
+
 **Privacy gate:** <!-- privacy-gate: contact --> A message to the target's living cousin carries the sender's identity and a family-history question about the cousin's own deceased grandparents. Answer the privacy gate in `SKILL.md` and stage it through [DNA match outreach staging](dna-match-outreach-staging.md) before sending. Keep the target's DNA results and tentative relationships out of the message.
 
 If the target's sparse tree leaves a branch unnamed and you already have an authorized
@@ -612,6 +614,8 @@ tree profile, as Southard suggests [S118 @2026-12-12]. Open the person's card, c
 **More options → Add tag** and select **DNA Match** [S119 @2026-12-12] [S120 @2026-12-12].
 Reserve the suffix field for documented name suffixes.
 
+The **Common DNA Ancestor** tag identifies an ancestor shared with at least one of the tester's DNA matches. The tag may refer to a different match. Trace the descent of the tester and the match under review to the tagged ancestor, and leave unsupported links open. [S187 @2026-12-21]
+
 **Privacy gate:** <!-- privacy-gate: link --> A tree URL and common-ancestor names in an AncestryDNA match note can reveal the living match's family connection to Ancestry and the kit's invitees. Clear the match-note gate above for those fields and check what the URL exposes to each reader. If that disclosure is outside the cleared scope, keep the locator and connection in the local match note.
 
 When records establish the connection, put the most recent common ancestor or couple and
@@ -727,6 +731,8 @@ using the link shown for that person [S29 @2026-12-11]. If the link is missing, 
 **More → Tree viewing options → DNA → ThruLines icons** to see whether the tree is set to
 display it [S30 @2026-12-11].
 
+If the linked tree shows **Possible DNA matches**, treat each suggested profile as a candidate identity. Compare the profile with the match evidence you already have permission to review. Leave the identity open if that evidence cannot establish who tested. [S188 @2026-12-21]
+
 If the ancestor's card offers **Add DNA matches descending from**, choose the match and
 open **View connection** [S180 @2026-12-12] [S182 @2026-12-12]. Start with the first
 missing person below the ancestor and open **Review Person** [S182 @2026-12-12]. Use the
@@ -750,6 +756,8 @@ is unnamed, choose the known child on the tester's line [S31 @2026-12-11] [S32 @
 In **Relationships**, open the match count where shown and expand collapsed descendant branches
 before scanning their cM [S31 @2026-12-11]. Use **List** to scan the matches by family line
 [S33 @2026-12-11].
+
+In one December 2026 ThruLines chart with 29 matches, expanding two crowded branches moved previously visible matches off screen. If branches shift during your review, bring them back into view and rank the matches by their displayed cM within the authorized view, without copying names or amounts into a worksheet. [S31]
 
 For a kit with matching on, a linked public tree and family-history membership, choose
 **DNA → Matches → Filter → Common ancestors → Apply filters** to shortlist matches with
@@ -880,6 +888,14 @@ Within the cleared scope, seed the scratch tree with the visible deceased relati
 relevant links from the match's tree. Mark anyone who may be living as living and use
 placeholders for them. Treat each copied link as a lead [S65 @2026-12-11].
 
+**Privacy gate:** <!-- privacy-gate: link --> Verify that the temporary relationship can be removed while retaining the profile. Confirm authorization for creating and subsequently removing this temporary link. Before saving, clear all identifying data the two placeholder labels and the temporary spouse or child relationship would disclose to Ancestry. Obtain explicit permission for any disclosure involving a living person as an additional condition. Use the local working tree if removal, access, disclosure scope or permission is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: publish --> Before saving profiles to the Ancestry scratch tree, clear all identifying data in the deceased relatives' names, life details and family links, including what those links could reveal about living relatives. Obtain explicit permission from any living person whose information would be disclosed as an additional condition. Keep the branch local if access, disclosure scope or permission is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: link --> Before saving the connection in the Ancestry scratch tree, clear all identifying data disclosed by joining the detached profile and documented profile, including the connecting relationship and any identities the combined branch could reveal. Obtain explicit permission from any living person whose information would be disclosed as an additional condition. Keep the connection local if access, disclosure scope or permission is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+To start a disconnected branch for an unplaced match, use the same private, unsearchable, unshared Ancestry scratch tree and keep it unlinked from DNA. Keep living identities, DNA amounts and the placeholder key local. Add a placeholder as a temporary spouse or child of an existing placeholder. Remove only the explicitly authorized temporary relationship and confirm that the new profile remains with no temporary links. Add the deceased relatives and their family links to the detached branch within the cleared scope. Join the detached branch to the documented profile only when records establish the connecting relationship. If the user declines a save or removal, make no change to the Ancestry tree for that step and keep it in the local working tree. [S187]
+
 For each generation, open **Review Details → Records** on a potential-parent hint and
 check which records support the parent–child link [S69 @2026-12-11]. Add the supported
 parent to the scratch tree, then check the new profile's hints for the next generation
@@ -1006,6 +1022,8 @@ Even after documenting the displayed ThruLines path, check other branches of bot
 for a second connection through a different surname or locality. Keep the source of the
 shared DNA provisional while a second path could explain it [S77] [S33].
 
+If the highest-cM ThruLines matches fall under one child of the target couple, verify their displayed descents in records. Check whether those matches also descend from that child's spouse and whether the tester has a documented connection to the spouse's family. Keep uneven inheritance and a second family connection open as explanations for the concentration. [S31]
+
 Treat a ThruLines “half” relationship as a reading of the trees. A JewishGen presentation traced such labels to a contributing tree that recorded only one parent [B52]. Before
 recording a half relationship or a second partner, check whether your tree and the trees on the
 path record both spouses of the common couple. Resolve the couple from records and keep the half
@@ -1061,6 +1079,8 @@ If the DNA-based prediction and ThruLines differ, record the dated prediction an
 tree-derived path separately, even for a one-generation difference [S185 @2026-12-12]
 [S33 @2026-12-12]. Mark any shared-match-informed prediction accordingly [S107 @2026-12-12].
 Keep both hypotheses open while checking the cM alternatives and the disputed descent links.
+
+Before relying on a ThruLines parental-side label, compare it with the label for the same match in the same kit's DNA match list. If they differ, compare them within the authorized views without copying the labels out, and treat the side as unconfirmed. Check the documented descent and leave the side unresolved if the records cannot settle it. [S31 @2026-12-20]
 
 If the shared cM leaves second cousin and first cousin twice removed in play, check the
 match's own Ancestry member profile for a self-reported **Age Group** [S140 @2026-12-12].
@@ -1185,6 +1205,8 @@ testing companies [S165 @2026-12-12]. Check the original database if you already
 an authorized comparison kit there. Keep the relationship unresolved if that pair
 cannot be compared.
 
+If a tester reports a failed sample, check any processing notice they already supplied. If it confirms the lab could not process the sample, record the comparison as unavailable and keep the relationship open. Leave the reported failure unconfirmed if the notice is missing or unclear. Keep the notice and kit details private. If results later become available and both kits participate in matching, review the already available, authorized focal kit's full match list. [S189]
+
 If the initial match list yields only distant candidates, date the observation and
 revisit the same kit later [S22 @2026-11-22] [S27 @2026-11-22]. Use **Filter → New →
 Apply filters** to inspect recently added matches, then clear the filter to review the
@@ -1271,6 +1293,8 @@ when a shared-list omission is the only negative evidence.
 Keep a proposed second-cousin-once-removed or more distant path open after a single
 absence in a thresholded shared-match list [S126]. The reported range for second
 cousins once removed extends below 20 cM [S127].
+
+Once both kits are eligible to match, check the full match list for the expected distant cousin. An absence leaves open whether the pair inherited any of the same DNA from the proposed common ancestors and whether the service could have displayed the pair. Keep the proposed descent open and check it in records. [S190]
 
 If an apparent close relative of a promising match is missing from a documented cousin's
 shared-match list, keep leads about deceased ancestors from their shared tree in the local

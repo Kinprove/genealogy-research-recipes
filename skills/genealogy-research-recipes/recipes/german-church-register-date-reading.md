@@ -11,7 +11,7 @@ handoff: ["german-register-image-recovery", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Western Europe", "group": "Germany", "order": 1308}
+router: {"section": "Western Europe", "group": "Germany", "order": 1301}
 ---
 
 # Read dates in German church registers

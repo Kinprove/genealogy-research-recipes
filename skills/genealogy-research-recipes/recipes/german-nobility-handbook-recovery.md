@@ -11,7 +11,7 @@ handoff: ["german-register-image-recovery", "evidence-proof-judgment", "source-c
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Western Europe", "group": "Germany", "order": 1309}
+router: {"section": "Western Europe", "group": "Germany", "order": 1302}
 ---
 
 # Find German Noble Families in the Gotha Handbooks
