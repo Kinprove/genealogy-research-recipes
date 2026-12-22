@@ -12,6 +12,8 @@
 
 - **S6:** [www.voidtools.com — search history](https://www.voidtools.com/support/everything/search_history/). Retrieved 2026-12-22 UTC. Search History → enabling and save location.
 
+- **S7:** [www.voidtools.com — run history](https://www.voidtools.com/support/everything/run_history/). Retrieved 2026-12-22 UTC. Run History → Disable Run History and Run History Location.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -21,3 +23,4 @@
 - `www.voidtools.com` — search functions (S4) — Source material paraphrased with attribution (adapted)
 - `www.voidtools.com` — using everything (S5) — Source material paraphrased with attribution (adapted)
 - `www.voidtools.com` — search history (S6) — Source material paraphrased with attribution (adapted)
+- `www.voidtools.com` — run history (S7) — Source material paraphrased with attribution (adapted)

@@ -24,13 +24,15 @@ Before adding a folder or typing an identifying term, check where Everything wri
 
 Search history is disabled by default. When enabled, it is saved to `%APPDATA%\Everything\Search History.csv`, or beside `Everything.exe` if that setting is disabled. [S6 @2026-12-22]
 
-Confirm that the actual database and history destinations are local-only and outside synced folders. Stop if you cannot confirm it.
+Opening a file from the results records it in a separate Run History, saved to `%APPDATA%\Everything\Run History.csv`, or beside `Everything.exe` if that setting is disabled. You can turn it off under **Tools → Options → History** by clearing **Enable run history**. [S7 @2026-12-22]
+
+Confirm that the actual database, search history and run history destinations are local-only and outside synced folders, or that the history is disabled. Stop if you cannot confirm it.
 
 ## Check which folders are indexed
 
 In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
 
-To search within a specific indexed folder, enter its full path with a trailing backslash. If the path contains spaces, put double quotes around the full path, including the final backslash, as in `"C:\Program Files\"`. Without the trailing backslash, `C:\Windows\Media` can also match `C:\Windows\Media2`. On a mixed index, include the full verified local folder path in every filename and content query and every retry. Verify the actual path of selected results, including expected filenames, before opening them. [S2]
+To search within a specific indexed folder, enter its full path with a trailing backslash. If the path contains spaces, put double quotes around the full path, including the final backslash, as in `"C:\Program Files\"`. Without the trailing backslash, `C:\Windows\Media` can also match `C:\Windows\Media2`. On a mixed index, include the full verified local folder path in every filename and content query and every retry. Verify the actual path of selected results, including expected filenames, before opening them. [S2 @2026-12-20]
 
 ## Search by filename
 
@@ -40,9 +42,9 @@ Everything treats a leading `!` as exclusion, so `!Smith` hides the files you wa
 
 Search for a remembered filename fragment and scan the matches. If you remember a date from the filename, enter it in the same form to search it as text. Treat a filename miss as limited to the query, indexed locations and active settings. Keep plausible documents and scans in play when the clue may appear only on a page. [S2]
 
-With ordinary substring matching, try the remembered surname and given name joined as one term, then separate them with an unquoted space. Keep the index, filter and search options fixed as you compare results. For example, `abc123` looks for one continuous string. `abc 123` requires both fragments in any order and can match `123-abc`. To narrow a broad name search, add a term you expect in the filename, such as `school`. Remove it if the filename may omit it. [S3]
+With ordinary substring matching, try the remembered surname and given name joined as one term, then separate them with an unquoted space. Keep the index, filter and search options fixed as you compare results. For example, `abc123` looks for one continuous string. `abc 123` requires both fragments in any order and can match `123-abc`. To narrow a broad name search, add a term you expect in the filename, such as `school`. Remove it if the filename may omit it. [S3 @2026-12-20]
 
-A plain `jpg` query can match folder names and filenames with other extensions, and can miss `.jpeg` files. Check which hits are files and inspect their extensions. Use `ext:jpg` to require the whole `.jpg` extension or `ext:jpg;jpeg` to include both extensions. To require both an extension match and a filename fragment, add the fragment after an unquoted space. [S2] [S4]
+A plain `jpg` query can match folder names and filenames with other extensions, and can miss `.jpeg` files. Check which hits are files and inspect their extensions. Use `ext:jpg` to require the whole `.jpg` extension or `ext:jpg;jpeg` to include both extensions. To require both an extension match and a filename fragment, add the fragment after an unquoted space. [S2 @2026-12-20] [S4 @2026-12-20]
 
 Before opening any candidate, verify its full path is inside the approved local-only folder and that the file is stored locally. Skip shortcuts, symbolic links and other entries that could redirect to an unverified target. If the location or storage status is uncertain, keep it unopened. Double-click a verified local document in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
 
