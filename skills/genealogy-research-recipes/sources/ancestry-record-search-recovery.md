@@ -179,7 +179,7 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 
 - **S40:** [Ancestry Support, U.S. Discovery Membership](https://redir.ancestry.help/hc/en-us/articles/53933332017555-U-S-Discovery-Membership). Ancestry Support article read 2026-11-22. Distinguishes U.S. Discovery’s record scope from World Explorer and All Access and advises verifying the signed-in account.
 
-- **S41:** [Ancestry Support, Ancestry Accounts after Cancellation](https://redir.ancestry.help/hc/en-us/articles/53933300904083-Ancestry-Accounts-after-Cancellation). Ancestry Support article read 2026-11-22. A registered guest can retain a tree and find index hits without necessarily retaining access to attached premium records.
+- **S41:** [Ancestry Support, Ancestry Accounts after Cancellation](https://redir.ancestry.help/hc/en-us/articles/53933300904083-Ancestry-Accounts-after-Cancellation). Ancestry Support article read 2026-11-22. A registered guest can retain a tree and find index hits without necessarily retaining access to attached premium records. Retrieved 2026-12-20 UTC. Family trees, Without a membership, Viewing records on your tree
 
 - **S42:** [Ancestry Support, Preserve My Tree Membership](https://redir.ancestry.help/hc/en-us/articles/53933287962387-Preserve-My-Tree-Membership). Ancestry Support article read 2026-11-22. The membership test covers eligible Ancestry records attached to the member’s own trees and excludes shared trees, Shoebox saves and certain partner-site images.
 
@@ -225,7 +225,7 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 
 - **S63:** Andrew Koch, Family Tree Magazine, [Breaking Brick Walls in Genealogy – An Overview with Andrew Koch | Episode 211](https://www.youtube.com/watch?v=lpQQniC_xtQ). Supplied transcript excerpt read 2026-12-11. Koch suggests broadening exact matches on Ancestry. The YouTube page did not open. S64 documents the name-field control used for the retry.
 
-- **S64:** [Ancestry Support, Ancestry Search Tips](https://redir.ancestry.help/hc/en-us/articles/53933347309331-Ancestry-Search-Tips). Ancestry Support article read 2026-12-11. The Exact searching section explains that clearing Exact for a name admits close name matches while other exact fields still constrain results. It also documents restricting the location match to a county after selecting a place from the suggestions.
+- **S64:** [Ancestry Support, Ancestry Search Tips](https://redir.ancestry.help/hc/en-us/articles/53933347309331-Ancestry-Search-Tips). Ancestry Support article read 2026-12-11. The Exact searching section explains that clearing Exact for a name admits close name matches while other exact fields still constrain results. It also documents restricting the location match to a county after selecting a place from the suggestions. Retrieved 2026-12-20 UTC. Advanced searching → Wildcard searching, first two bullets.
 
 - **S65:** Roberta Estes, DNAeXplained, [Genealogy Proof Series: Gathering Location Resources](https://dna-explained.com/2024/05/23/genealogy-proof-series-gathering-location-resources/), 2024-05-23. Community article read 2026-12-11. In the Ancestry Card Catalog section, Estes suggests retrying place spellings, using state abbreviations and omitting the word `County`. She suggests opening a local history to search by surname or keyword. The suggested county queries were not run for this check.
 
@@ -331,6 +331,22 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 
 - **S116:** Georgia Archives, [Colonial will books, 1754–1779](https://dlg.usg.edu/record/gaarchives_cwb), Digital Library of Georgia. Archival collection description read 2026-12-12. It identifies RG 049-01-005 as the official recorded will copies from the Royal Colony of Georgia. The catalogue description was checked without reviewing individual images.
 
+- **S117:** [www.archives.gov — nr16 04](https://www.archives.gov/press/press-releases/2016/nr16-04.html). Retrieved 2026-12-20 UTC. NARA renewed Ancestry partnership release, 14 October 2015, paragraph beginning Additionally, the renewed partnership agreement.
+
+- **S118:** [lisalouisecooke.com — us public records index](https://lisalouisecooke.com/2016/06/15/us-public-records-index/). Retrieved 2026-12-20 UTC. June 15, 2016 article, Worthington’s first quoted contribution above the sample result Retrieved 2026-12-20 UTC. More on the US Public Records Index, numbered point 2
+
+- **S119:** [archives.cdn.sos.ca.gov — historical county records](https://archives.cdn.sos.ca.gov/local-gov-program/pdf/historical-county-records.pdf#page=33). Retrieved 2026-12-20 UTC. California State Archives, The Historical Records of County Government in California, 2nd ed. (2004), p. 33, Clerk, series 71, Affidavits of Registration, description and arrangement
+
+- **S120:** [1950census.archives.gov — Public source text](https://1950census.archives.gov/). Retrieved 2026-12-22 UTC. Public source text
+
+- **S121:** [www.archives.gov — Public source text](https://www.archives.gov/research/census/1950/faqs). Retrieved 2026-12-22 UTC. Public source text
+
+- **S122:** [www.archives.gov — using](https://www.archives.gov/research/catalog/help/using). Retrieved 2026-12-20 UTC. How are records in the Catalog organized?, paragraph beginning ‘Beneath the record group or collection is the series’
+
+- **S123:** [www.archives.gov — research room rules](https://www.archives.gov/research/research-room-rules). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S124:** [proquest.libguides.com — email](https://proquest.libguides.com/ancestrylibraryedition/email). Retrieved 2026-12-20 UTC. Printing & Saving, Saving an Image, option 2
+
 ## Credits
 
 - Roberta Estes, DNAeXplained, RootsTech 2024: DNA Academy and Ancestry Announcements, blog post, 2024-03-14, cited as S1 — All rights reserved; short attributed facts (adapted)
@@ -362,3 +378,11 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 - McDevitt and Irwin, cited as S112 — Rights retained by their owners, with a finding paraphrased (adapted)
 - Stacy Ashmore Cole, cited as S115 — Rights retained by the author, with the source citation paraphrased (adapted)
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
+- `www.archives.gov` — nr16 04 (S117) — Source material paraphrased with attribution (adapted)
+- lisalouisecooke.com — us public records index (S118) — Source material paraphrased with attribution (adapted)
+- archives.cdn.sos.ca.gov — historical county records (S119) — Source material paraphrased with attribution (adapted)
+- 1950census.archives.gov — Public source text (S120) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — Public source text (S121) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — using (S122) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — research room rules (S123) — Source material paraphrased with attribution (adapted)
+- proquest.libguides.com — email (S124) — Source material paraphrased with attribution (adapted)

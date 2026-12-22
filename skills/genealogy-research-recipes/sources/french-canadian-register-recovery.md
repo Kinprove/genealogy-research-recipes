@@ -133,6 +133,10 @@ given parish.
 - **S84:** Diocese of Québec, [Extrait du rituel de Québec](https://upload.wikimedia.org/wikipedia/commons/a/a6/Extrait_du_rituel_de_Qu%C3%A9bec_%28microforme%29_-_contenant_l%27administration_des_sacremens_de_bapt%C3%AAme%2C_de_la_confirmation%2C_de_p%C3%A9nitence%2C_de_l%27eucharistie%2C_de_l%27extr%C3%AAme-onction_et_de_mariage_-_et_aussi_les_b%C3%A9n%C3%A9dictions_et_diverses_formes_d%27actes_%28IA_cihm_35046%29.pdf#page=8), 1836, adult baptism formula on p. 66 read 2026-12-12. It prescribes the conditional formula where there is doubt about an earlier baptism. The edition postdates the L’Acadie case and was used for the meaning of the formula.
 - **S85:** Paroisse de L’Assomption, [Certified extract of baptism act B 2, 10 January 1797](https://ppolinks.com/spmhs/2020-1-20_THE_FAMILY_BELLEQUE.pdf#page=18), certified extract reproduced in *The Family Belleque* read 2026-12-12. The extract dated 27 June 1956 names both godparents, identifies the father and godfather as unable to sign and renders the godmother’s signature with both her birth surname and her husband’s surname.
 
+- **S86:** [BAnQ, Généalogie Québec (sur place seulement)](https://www.banq.qc.ca/plateformes-numeriques/genealogie-quebec/). On-site-only access notice read 2026-12-20. Exact entry conditions remain unverified.
+
+- **S87:** [Institut Drouin, How to use Genealogy Quebec’s new search engine](https://www.genealogiequebec.com/blog/en/2024/09/26/how-to-use-genealogy-quebecs-new-search-engine/). Basic search documentation read 2026-12-20, including names, birth year, result roles and breadth. No search submitted.
+
 ## Credits
 
 - Roberta Estes, cited as S83 — Third-party content, with rights retained by its owner and the account paraphrased (adapted)
@@ -159,3 +163,5 @@ given parish.
 - Vermont Genealogy Library page on French currency, cited as S9 — Facts paraphrased with attribution (adapted)
 - Maureen Brady, The Québecois – French-Canadian Research (BYU Family History Library, 2024); same wording in Family History Research in Illinois and Wisconsin (S2) — Source video license (YouTube standard; all rights reserved by publisher) — two-word quotation for attribution and correction (quoted)
 - Kinprove original procedural synthesis; presenter teaching observations cited as S1 and S2 (Maureen Brady, BYU Family History Library webinars); register dates, Notre-Dame de Montréal correction and judicial tutelle series checked against the Diocese of Belleville archives, the FamilySearch Catalog, the BAnQ tutelles and curatelles database and the FamilySearch Québec Judicial District guardianships collection — FSL-1.1-MIT (kinprove-original)
+- BAnQ, Généalogie Québec (sur place seulement) (S86) — Source material paraphrased with attribution (adapted)
+- Institut Drouin, How to use Genealogy Quebec’s new search engine (S87) — Source material paraphrased with attribution (adapted)

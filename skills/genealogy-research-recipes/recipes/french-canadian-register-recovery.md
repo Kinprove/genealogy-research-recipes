@@ -10,7 +10,7 @@ guardrails: [{"id": "FRENCH-CANADIAN-REGISTER-RECOVERY-01", "text": "Do not call
 handoff: []
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
 router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Oceania", "group": "Canada", "order": 3430}
 ---
 
@@ -41,6 +41,12 @@ A miss under the name the family used is not a finding. Before reporting absence
 search with these forms and log every form and its result. Run them in every index you use,
 including Généalogie Québec and the PRDH database, which the presenter lists among the Québec
 resources. [S1]
+
+BAnQ lists on-site-only access to Généalogie Québec. Confirm the local access conditions before travelling. [S86 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Submitting a Genealogy Quebec Basic search sends the exact names, birth year or range and selected filters to the search service. Verify authorized access, the receiving service and any institutional proxy, and the precise search and results scope. Clear all identifying values for each destination and obtain required permission from anyone who may be living. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
+
+For a deceased person, use the provider’s documented Basic search if it is available. After clearing the checkpoint, submit the approved name and approximate birth year through Basic search. The provider says the year should be the birth year, even when looking for a marriage or burial. Select the permitted search breadth and read each candidate record for the person’s actual role. Record the coverage and leave an identity unresolved until the record supports it. [S87 @2026-12-20]
 
 - **Baptismal prefix.** Search each given name alone and in combination. A person indexed as Cécile might be baptized Marie Cécile, and Pierre might also occur as Jean-Baptiste Pierre. Try a hyphen, a space, an initial or the omission of the first name. Brady’s worked example pairs M. Louise with Marie Louise [S1]. Check parents or spouse on the register image before accepting a match.
 - **Dit names.** For Briault dite Lamarche, search Briault and Lamarche separately, both surname orders, and the forms dit and dite. Brady described M. Louise under each surname and the name sequence reversed in the records she consulted [S1]. Keep a separate citation for each form you find. Establish any connection to a place or earlier generation from records naming that place or relative.

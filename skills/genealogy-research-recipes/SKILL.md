@@ -284,6 +284,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/agent-research-project.md` — Keep a months-long AI-agent genealogy project honest: evidence rules, Markdown notes, status words, corrections and safe tree writes.
 - `recipes/ai-for-documentary-records.md` — Use AI safely on records: handwriting transcription and translation, OCR full-text search, AI-indexed records, record hints and photo restoration.
 - `recipes/printed-register-ocr-structuring.md` — Reassemble wrapped OCR lines from printed lists, split each entry into fields, and check disputed rows against their source images.
+- `recipes/notebooklm-fan-club-source-audit.md` — Use selected genealogy records to identify friends, associates and neighbors, then verify each lead in the underlying records.
 
 ### Search coverage and name searches
 
@@ -409,6 +410,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 - `recipes/rootsmagic-tree-reconciliation-workflow.md` — Reconcile selected facts and sources between RootsMagic, Ancestry TreeShare and FamilySearch.
 - `recipes/famgen-cross-portal-person-search.md` — Run the same deceased-person query through selected FamGEN portal buttons and compare the resulting collections and filters.
+- `recipes/heritagequest-online-collection-search.md` — Find census images, books and directory editions, and record what each search covered.
+- `recipes/rootsfinder-ancestrees-hint-coverage.md` — Check which profiles and providers are in scope, then verify the collections and records behind the hints.
+- `recipes/wayback-genealogy-site-recovery.md` — Find old genealogy pages, verify which captures you opened, and preserve individual public pages you have authority to archive.
 - `recipes/rootsweb-broken-link-recovery.md` — Recover a vanished RootsWeb publication, society page or tree lead through archived URLs and successor hosts.
 - `recipes/agelong-tree-filtered-branch-save.md` — Build the desired branch in Древо Жизни and verify the filtered people and attached objects before saving a separate local data file.
 - `recipes/americanancestors-collection-routing.md` — Choose among American Ancestors databases, digitized manuscripts, and member access to NewspaperArchive.
@@ -616,6 +620,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-military-record-period-routing.md` — Route a German soldier to the surviving series for his period, army and rank, including hospital books.
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
+- `recipes/german-historical-newspaper-portal-recovery.md` — Find a German newspaper issue by title, distribution place or date and check library holdings when the digitized run leaves a gap.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
 - `recipes/berleburg-marriage-contract-recovery.md` — Find a Berleburg Weinkaufsbrief through the groom’s register and use the written terms to establish obligations affecting either family.
 - `recipes/berlin-postwar-family-document-recovery.md` — Look for contributed first-hand documents from postwar Berlin and use the collection’s separate review and publication steps when contributing a record.

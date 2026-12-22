@@ -114,7 +114,7 @@ These parts are authored synthesis: the error list, the rule to record both base
 - **S99:** Library of Congress, [Ask a Librarian: Maps, Geography](https://ask.loc.gov/map-geography). Service page and form read 2026-11-21. The Geography and Map Division describes its cartographic reference service. The form requests a name, email address and question. No inquiry was submitted.
 - **S100:** Library of Congress, [Interpreting Sanborn Maps](https://guides.loc.gov/fire-insurance-maps/sanborn-interpreting). Interpretation guide read 2026-11-21. Explains building materials, abbreviations for uses, multiple symbols within one building and the need to read the volume's key.
 - **S101:** MyHeritage Blog, [6 Tips to Find Ancestors and Uncover Your Family’s Past](https://blog.myheritage.com/2025/01/tips-to-find-ancestors-and-uncover-your-familys-past/), 2025-01-16. Community article read 2026-11-21. The author suggests comparing the dates and addresses in successive census entries on period maps. The addresses in the post are hypothetical. A move, a new street name and renumbering are alternatives to test.
-- **S102:** Chicago History Museum, [Address Conversion Guides](https://libguides.chicagohistory.org/familyhistory/addressconversion). Address guide read 2026-11-21. Distinguishes the 1909 renumbering guide from the 1911 Loop adjustments and explains exceptions to the general Chicago numbering scheme.
+- **S102:** Chicago History Museum, [Address Conversion Guides](https://libguides.chicagohistory.org/familyhistory/addressconversion). Address guide read 2026-11-21. Distinguishes the 1909 renumbering guide from the 1911 Loop adjustments and explains exceptions to the general Chicago numbering scheme. Retrieved 2026-12-20 UTC. Street Name Changes, bullets on multiple street names and suffixes Retrieved 2026-12-20 UTC. Public source passage
 - **S103:** Just Genealogy, [The Appointment of Charles J. Knilans, Postmaster from the Genealogist point of view - JG0073](https://www.youtube.com/watch?v=D9UoUS5Zyi8), 2022-05-20. Supplied transcript passages read 2026-11-21. The video did not load. Craig R. Scott points to Special List 29 and the RG 28 Preliminary Inventory, describes the Topographer and gives site-report clues. S104–S107 and S122 supply the retained locators, dates and entry titles.
 - **S104:** National Archives, [Finding Aids: Special List 29](https://www.archives.gov/publications/finding-aids/maps). State and territory index read 2026-11-21. The finding aid links lists of selected maps arranged by state and territory.
 - **S105:** National Archives, [Records of the Post Office Department \[POD\]](https://www.archives.gov/research/guide-fed-records/groups/028.html). Record Group 28 guide read 2026-11-21. Section 28.6.2 identifies the Topographer's site reports and maps, including Burr's 1839 atlas and later route maps. Section 28.11 also identifies earlier post-road maps collected by the department library.
@@ -777,6 +777,22 @@ These parts are authored synthesis: the error list, the rule to record both base
 - **S746:** Library of Congress, Geography and Map Division, [Sanborn Time Series: Coney Island, New York](https://www.loc.gov/static/collections/sanborn-maps/articles-and-essays/sanborn-time-series/). Read the opening discussion of changes in coverage and the 1906-to-1930 and 1950 sheet correspondences on 2026-12-20. Reports that redrawing may split a former sheet’s footprint across several sheets. Coney Island sheet 22 in 1906 corresponds to sheet 57 in the two later editions. Target building locations were outside this check.
 - **S747:** North Yorkshire Archives, [Guide to historic map regression](https://nycroblog.com/house-history-historic-map-regression/). Read Step 4, the Alne comparison table and its conclusion on 2026-12-20. Distinguishes limited individual-building coverage in the 1771 county map from the earlier vicarage building depicted in the 1795 plan. The case study compares the dating, purpose and detail of each map.
 
+- **S748:** [www.raa.se — BBR Beskrivningsboken 1998](https://www.raa.se/app/uploads/2012/06/BBR_Beskrivningsboken_1998.pdf#page=22). Retrieved 2026-12-20 UTC. RAÄ Bebyggelseregistret Beskrivningsboken, PDF p.22, right-hand relocation field and left-hand construction-year field
+
+- **S749:** [www.lantmateriet.se — Soktips](https://www.lantmateriet.se/sv/kartor/vara-karttjanster/Historiska-kartor/Soktips/?faq=db2f). Retrieved 2026-12-20 UTC. Söktips, adjacent FAQs on finding maps in a socken and “Hur hittar jag akter via skannade register?”
+
+- **S750:** [www.lantmateriet.se — historiskakartor](https://www.lantmateriet.se/historiskakartor). Retrieved 2026-12-20 UTC. Historiska kartor, “Vilka akter och kartor visar vi?”, first and second paragraphs.
+
+- **S751:** [www.lantmateriet.se — ta del av allman handling](https://www.lantmateriet.se/sv/om-lantmateriet/kontakta-oss/ta-del-av-allman-handling/). Retrieved 2026-12-20 UTC. Ta del av allmän handling, “Skicka in din beställning,” Akt/akter, Aktbeteckning and Beskriv din begäran fields, plus the “Vad är en allmän handling?” FAQ.
+
+- **S752:** [www.riksdagen.se — SOU 1913:1, commentary to draft § 3, p. 123, and draft § 4, pp. 126–127. Quotation from p. 127.](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/statens-offentliga-utredningar/en-dartill-forordnad-kommitte_dae01b4b1/html/). Retrieved 2026-12-20 UTC. SOU 1913:1, commentary to draft § 3, p. 123, and draft § 4, pp. 126–127. Quotation from p. 127. Retrieved 2026-12-20 UTC. SOU 1913:1, draft §§ 35, 39–40, 44 and 47, and commentary to § 35, p. 167. Quotation from draft § 47, p. 13.
+
+- **S753:** [englishancestors.blog — englishancestors](https://englishancestors.blog/author/englishancestors/). Retrieved 2026-12-20 UTC. 26 March 2026 entry, In search of Shackleton’s Fold (and other lost places), map credits, Side by Side Map caption.
+
+- **S754:** [chicagocop.com — Plan of Re Numbering City of Chicago Streets Outside the Loop 1909 August](https://chicagocop.com/wp-content/uploads/Plan-of-Re-Numbering-City-of-Chicago-Streets-Outside-the-Loop-1909-August.pdf#page=3). Retrieved 2026-12-20 UTC. August 1909 Plan of Re-Numbering, PDF p. 6, Explanatory, and PDF p. 7, New and Old House Numbers, opening instructions Retrieved 2026-12-20 UTC. August 1909 Plan of Re-Numbering, PDF p. 7, New and Old House Numbers, paragraph immediately above the table
+
+- **S755:** [www.census.gov — 1910 instructions](https://www.census.gov/programs-surveys/decennial-census/technical-documentation/questionnaires/1910/1910-instructions.html). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Erik Brejl, Bjarne Nørgaard-Pedersen and Manuel Abranches de Soveral, Danish records and the Mondego plan quotation (S736–S739) — Reuse licences not verified. Document locators and their evidence distinctions paraphrased with attribution (adapted)
@@ -844,3 +860,11 @@ These parts are authored synthesis: the error list, the rule to record both base
 - Kinprove original procedures for testing tract placements, tracing former church approaches and finding Finnish maps using S506–S515 — FSL-1.1-MIT (kinprove-original)
 - Swedish Parliamentary Ombudsman, Riksantikvarieämbetet, Riksarkivet in Uppsala and Stockholm University Library (S740–S745) — Published inquiry, archival guidance and catalogue descriptions paraphrased with attribution (adapted)
 - Library of Congress and North Yorkshire Archives (S746–S747) — Map sequence guidance and case comparisons paraphrased with attribution (adapted)
+- `www.raa.se` — BBR Beskrivningsboken 1998 (S748) — Source material paraphrased with attribution (adapted)
+- `www.lantmateriet.se` — Soktips (S749) — Source material paraphrased with attribution (adapted)
+- `www.lantmateriet.se` — historiskakartor (S750) — Source material paraphrased with attribution (adapted)
+- `www.lantmateriet.se` — ta del av allman handling (S751) — Source material paraphrased with attribution (adapted)
+- `www.riksdagen.se` — SOU 1913:1, commentary to draft § 3, p. 123, and draft § 4, pp. 126–127. Quotation from p. 127. (S752) — Source material paraphrased with attribution (adapted)
+- englishancestors.blog — englishancestors (S753) — Source material paraphrased with attribution (adapted)
+- chicagocop.com — Plan of Re Numbering City of Chicago Streets Outside the Loop 1909 August (S754) — Source material paraphrased with attribution (adapted)
+- `www.census.gov` — 1910 instructions (S755) — Source material paraphrased with attribution (adapted)

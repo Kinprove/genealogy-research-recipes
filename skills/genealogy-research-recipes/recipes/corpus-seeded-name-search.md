@@ -357,6 +357,8 @@ the translated surname as its own lane: a spelling-variant or Soundex search wil
 the literal form in the inventory, and treat a translated-name hit as a candidate until place,
 family and dates connect it.
 
+In a local index or transcription, search a historical German surname as written and test its plausible `ä`/`ae`, `ö`/`oe` or `ü`/`ue` counterpart separately. For example, try both `Müller` and `Mueller`. Check the field with a known hit before interpreting a miss. Keep the recorded spelling and treat the alternate as a candidate until you verify it in an underlying record. [S170]
+
 When comparing Dutch and English-language American records, test Derrick and Richard separately
 for Derk or Dirk [S100]. If a historical tax entry gives Derrick and other records suggest a
 Dutch naming context, test Richard in the warrant and deed indexes [S99, S100]. Use the tract,
@@ -437,6 +439,14 @@ For William in Irish church records, test the Irish `Uilliam` and the Latin `Gul
 
 When tracing `Honora` from Ireland to the United States in historical records, add `Onóra` and
 `Onora` to the Irish query inventory [S119, S121]. Try `Nora` in both countries [S119, S121].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before each online query, identify the exact historical index and its provider and verify authorized access, the fields used and the exact return scope. Clear the precise given-name form, surname, locality and date filters and all identifying data for that provider. Obtain permission from anyone who may be living and whose information would be sent. Keep the query local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Read both columns of Matheson’s 1901 table for candidate forms suited to the historical district and period. Draft one query per form with the same surname, locality and date bounds. After separately clearing each query under the checkpoint, submit each approved given-name form separately with the approved surname, locality and date filters. Log each query and result, preserve the spelling in each source and compare independent identifying details in the underlying records before linking entries. [S171] [S172]
+
+Matheson’s 1901 table lists Darby, Dermot, Diarmid and Diarmud alongside Jeremiah, and Paudrick and Phadrig alongside Patrick. The Mary row lists Maura, Maureen, Moira and Moya. The Timothy row lists Teigue, Thiag, Thigue and Theigue. For Sheela, keep the two rows distinct. One pairs Sheela and Sheelah with Celia, Cecily or Cicely, and the other pairs Sheela with Julia. [S171]
+
+The Stewartstown district registrar reported that Darby Martin of Brookend had a son named Jeremiah Martin, who was named after him. Keep the two generations separate and verify each identity and the relationship against the actual registrations. [S171]
 
 ## Retrieve through another recorded participant
 
