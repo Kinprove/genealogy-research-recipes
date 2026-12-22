@@ -636,7 +636,7 @@ Use the controls actually exposed to attach it only to facts the item supports, 
 reopen each fact's source association to check the citation and its target. Keep the
 repository (holder) distinct from the source's author or publisher.
 
-For a marriage in England or Wales, compare the General Register Office index entry with the certificate copy you consulted. Once the match is verified, record the indexed name, registration year and quarter, registration district, volume and page as a separate locator in the local citation. Keep the ceremony date and the identification of the certificate copy in their own fields. Omit the index locator while the match remains unverified. [S4]
+For a civilly registered marriage in England or Wales, compare the General Register Office index entry with the certificate copy you consulted. Once the match is verified, record the indexed name, registration district and reference fields the verified index entry actually shows for that registration period as a separate locator in the local citation. For marriages before civil registration, use the relevant parish or other record locator instead. Keep the ceremony date and the identification of the certificate copy in their own fields. Omit the index locator while the match remains unverified. [S4]
 
 When a child’s marriage certificate explicitly records the father’s occupation, identify it in the local citation as the child’s marriage certificate. Give the occupation a date only when the evidence supports it. [S4]
 
