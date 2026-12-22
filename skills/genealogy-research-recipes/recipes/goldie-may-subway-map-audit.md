@@ -38,7 +38,7 @@ If the current controls and their data scope are verified, add each cleared chil
 
 **Privacy gate:** <!-- privacy-gate: publish --> Obtain the user’s specific authorization for the verified shared FamilySearch Family Tree profile and its audience. Clear the exact profile ID, corrected names, dates, places or relationships, and all identifying data in the citations and edit explanation. Also obtain explicit permission from anyone living or possibly living whom the edit identifies, and keep living-person details out of the shared correction. Keep the correction local if the destination, visibility, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Verify a proposed correction against the underlying record. Save the supported correction on the verified FamilySearch Family Tree profile. Keep the finding in local notes when authorization or sharing scope remains unresolved. [S1] [S3]
+Verify a proposed correction against the underlying record. Save the supported correction on the verified FamilySearch Family Tree profile. Reopen that exact profile and compare the saved date, place or relationship with the approved correction. Leave the result pending if you cannot verify it, and check the saved value before submitting again. Keep the finding in local notes when authorization or sharing scope remains unresolved. [S1] [S3]
 
 ## Review an automatic research log
 
