@@ -2,14 +2,14 @@
 id: "guild-one-name-study-recovery"
 title: "Recover leads from a Guild one-name study"
 summary: "Find a surname study’s stated variants and scope, and follow its document references to underlying genealogical records."
-kind: "records"
-scope: {"platforms": [], "tasks": []}
+kind: "platform"
+scope: {"platforms": ["Guild of One-Name Studies", "Rowley study website"], "tasks": []}
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "GUILD-ONE-NAME-STUDY-RECOVERY-01", "text": "A surname study entry is a lead to evidence, and each underlying record needs its own locator."}]
 handoff: ["published-book-catalogue-and-full-text-discovery", "source-citation", "manuscript-collection-recovery"]
-checked: null
-checked_basis: null
+checked: "2026-12-20"
+checked_basis: "retrieved on 2026-12-20"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "Records by type", "group": "Books, periodicals and manuscripts", "order": 3893}
 ---

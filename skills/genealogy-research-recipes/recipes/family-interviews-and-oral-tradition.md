@@ -139,7 +139,7 @@ For a question about an ancestral house, consider neighbors and longtime residen
 
 **Privacy gate:** <!-- privacy-gate: contact --> A house-history inquiry can send property details and requester information to the approved former owner or heritage association. Confirm the recipient and clear the [privacy gate](../SKILL.md#privacy-gate) before asking; keep unapproved living-person details local.
 
-For a historical house in the guide’s area, ask the user whether a former owner known to them or a local heritage association could supply an account. Follow the [privacy gate](../SKILL.md#privacy-gate) and Living people rule before contacting anyone. Avoid current residents’ identifying details. Ask for the historical property period and attribute each relayed account to its original teller when identified. [S325]
+For a historical house in Älvdalen Municipality, ask the user whether a former owner known to them or a local heritage association could supply an account. Follow the [privacy gate](../SKILL.md#privacy-gate) and Living people rule before contacting anyone. Avoid current residents’ identifying details. Ask for the historical property period and attribute each relayed account to its original teller when identified. [S325]
 
 During the house interview, if the maker of a carved window surround is in question, ask the resident who made that particular surround, according to the advice in the Dzen excerpt [S235†]. Record any name as the resident's attribution to that surround [S236]. Leave the maker unresolved if the resident only names carpenters who worked locally.
 

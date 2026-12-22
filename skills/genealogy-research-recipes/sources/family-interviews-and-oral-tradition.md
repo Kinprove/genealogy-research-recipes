@@ -346,7 +346,7 @@ The spoken wording of [S25] and [S28] is known only from a community transcript 
 
 - **S324:** [Huron County Museum, Oral History Guide](https://www.huroncountymuseum.ca/wp-content/uploads/2026/02/Huron-County-Museum-Oral-History-Guide-General-Use.pdf#page=64). Physical PDF page 64 retrieved 2026-12-20, collector prompts about a favorite artifact and a memory or anecdote.
 
-- **S325:** [Älvdalen Municipality, Bygga varsamt](https://www.alvdalen.se/download/18.36ce139b17a7613d6e98dba/1625643921614/Bygga_varsamt_2021-07-01_webb.pdf#page=43). Physical PDF page 43 read 2026-12-21. Describes oral information supplied by previous house owners or local heritage associations in the guide’s area.
+- **S325:** [Älvdalen Municipality, Bygga varsamt](https://www.alvdalen.se/download/18.36ce139b17a7613d6e98dba/1625643921614/Bygga_varsamt_2021-07-01_webb.pdf#page=43). Physical PDF page 43 read 2026-12-21. Describes oral information supplied by previous house owners or local heritage associations in Älvdalen Municipality.
 
 - **S326:** [National Park Service, Museum Handbook, Appendix J, Marking](https://www.nps.gov/subjects/museums/upload/MHII_AppJ_Marking.pdf#page=14). Physical PDF page 14 read 2026-12-21. Describes assigning a catalog number and distinct component designator to paired objects.
 
