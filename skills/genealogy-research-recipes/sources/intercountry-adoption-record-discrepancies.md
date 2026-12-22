@@ -32,7 +32,16 @@
 
 - **S16:** Connecting Roots, [official site](https://www.connecting-roots.com/). Chilean adoptee search assistance and contact section read 2026-11-23. Used for the organization’s stated scope and public contact route.
 
+- **S17:** [artifacts.childwelfare.gov — completing intercountry adoptions not finalized abroad](https://artifacts.childwelfare.gov/public/documents/completing-intercountry-adoptions-not-finalized-abroad.pdf?VersionId=IJjxSHi.Dfosua5gWodUKsYAGwsWMjGw#page=6). Retrieved 2026-12-21 UTC. Completing Intercountry Adoptions Not Finalized Abroad, p. 6, Obtaining a U.S. Birth Certificate, first paragraph and note 12. The guide summarizes state laws through May 2019.
+
+- **S18:** [assets.hcch.net — cb923c9e 98c9 4101 a158 a364db53b610](https://assets.hcch.net/docs/cb923c9e-98c9-4101-a158-a364db53b610.pdf#page=55). Retrieved 2026-12-21 UTC. HCCH Toolkit, Part I, Fact Sheet 5, printed p. 81 (PDF p. 55), recommendation to issuing authorities and endnote 1.
+
+- **S19:** [www.nsw.gov.au — life story work](https://www.nsw.gov.au/community-services/foster-relative-and-kinship-care/caring-for-children-and-young-people/life-story-work). Retrieved 2026-12-21 UTC. NSW Life story work, Where to Find Information, first bullet
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and independent sources credited above — Source rights remain with their holders. Instructions and source details paraphrased with attribution (adapted)
+- artifacts.childwelfare.gov — completing intercountry adoptions not finalized abroad (S17) — Source material paraphrased with attribution (adapted)
+- assets.hcch.net — cb923c9e 98c9 4101 a158 a364db53b610 (S18) — Source material paraphrased with attribution (adapted)
+- `www.nsw.gov.au` — life story work (S19) — Source material paraphrased with attribution (adapted)

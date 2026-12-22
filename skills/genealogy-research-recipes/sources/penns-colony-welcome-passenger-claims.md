@@ -7,7 +7,10 @@
 
 - **S5:** Swedish Colonial Society, *Chronology of Colonial Swedes on the Delaware*. [New Sweden Era, 1643](https://colonialswedes.net/chronology/). Captured source checked 2026-12-20. The chronology names Jonas Nilsson among the soldiers and the two ships for Printz’s expedition. The entry does not assign an individual ship and the separate passenger list was not read.
 
+- **S6:** [Heritage Books, Penn's Colony volume 1](https://heritagebooks.com/products/101-s0664). Retrieved 2026-12-21 UTC. Publisher product description for Passengers and Ships Prior to 1684; scope includes the eastern bank of the Delaware River in New Jersey and original or reprinted articles.
+
 ## Credits
 
 - Recipe text — Original instructions by Kinprove (kinprove-original)
 - Swedish Colonial Society (S5) — Source details paraphrased with attribution (adapted)
+- Heritage Books, Penn's Colony volume 1 (S6) — Source material paraphrased with attribution (adapted)
