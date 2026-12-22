@@ -248,7 +248,22 @@
 
 - **S124:** [Where’d They Go? Finding Ancestral Migrations in Federal Records](https://www.archives.gov/publications/prologue/2014/winter/ancestral-migrations), Jean Nudd, National Archives, *Prologue*, Winter 2014, research article. Read the section on what to know before doing migration research on 2026-12-12. It discusses census records and uses deeds and federal land records as leads to where people lived at particular times.
 
+- **S125:** [www.riksdagen.se — folkbokforingslag 1967198 sfs 1967 198](https://www.riksdagen.se/sv/dokument-och-lagar/dokument/svensk-forfattningssamling/folkbokforingslag-1967198_sfs-1967-198/). Retrieved 2026-12-20 UTC. Folkbokföringslag (1967:198), §§ 11, 20, 23 and 27, and § 39, second paragraph, on carrying both headings into the annual roll.
+
+- **S126:** [stockholmslansmuseum.se — en dorr till historien](https://stockholmslansmuseum.se/byggnadswebben/artiklar/en-dorr-till-historien/). Retrieved 2026-12-20 UTC. Stockholms läns museum, En dörr till historien, “Människorna i huset,” paragraph on parish archives.
+
+- **S127:** [www.rotter.se — SHF nr 1 2017 tema](https://www.rotter.se/modules/mod_flipbookmaster/assets/pdf_files/SHF_nr_1_2017-tema.pdf#page=15). Retrieved 2026-12-22 UTC. Swedish society publication p.15 encourages contacting parish heritage society for croft clues. Clear exact contact and identifying information before any inquiry.
+
+- **S128:** [sok.stadsarkivet.stockholm.se — Rotemansarkivet digital klar](https://sok.stadsarkivet.stockholm.se/content/uploads/2020/08/Rotemansarkivet_digital_klar.pdf#page=1). Retrieved 2026-12-22 UTC. Stockholm city archive guide excerpt p.1 documents multiple addresses per property and mantalsregister guidance. Partial source, no asserted apartment.
+
+- **S129:** [stockholmskallan.stockholm.se — Stockholmskällan, 1901 Kronkvarnen 32 huvudförteckning, object SE/SSA/MU/Rote24/1901/2539-3767, “Bil](https://stockholmskallan.stockholm.se/post/1221). Retrieved 2026-12-20 UTC. Stockholmskällan, 1901 Kronkvarnen 32 huvudförteckning, object SE/SSA/MU/Rote24/1901/2539-3767, “Bild 2,” publisher’s description of the columns and Wicander entry.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and supporting documentation — Paraphrased with attribution (adapted)
+- `www.riksdagen.se` — folkbokforingslag 1967198 sfs 1967 198 (S125) — Source material paraphrased with attribution (adapted)
+- stockholmslansmuseum.se — en dorr till historien (S126) — Source material paraphrased with attribution (adapted)
+- `www.rotter.se` — SHF nr 1 2017 tema (S127) — Source material paraphrased with attribution (adapted)
+- sok.stadsarkivet.stockholm.se — Rotemansarkivet digital klar (S128) — Source material paraphrased with attribution (adapted)
+- stockholmskallan.stockholm.se — Stockholmskällan, 1901 Kronkvarnen 32 huvudförteckning, object SE/SSA/MU/Rote24/1901/2539-3767, “Bil (S129) — Source material paraphrased with attribution (adapted)
