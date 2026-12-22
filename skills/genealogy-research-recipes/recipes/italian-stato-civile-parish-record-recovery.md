@@ -108,6 +108,8 @@ Fix who registered the event before you choose a series. Use the event year and 
 
 **Search by name to identify the comune.** When only the province is known, start with civil-registration indexes, according to the Prignano author's advice [S53† @2026-12-12]. On Antenati, leave the place field blank in *Cerca per nome* because a province name can restrict results to a comune of the same name [S75 @2026-12-12]. On FamilySearch, use **Find a Collection** under **Search > Records** to choose an indexed Italian civil-registration collection covering the province, then search it by name [S76 @2026-12-12], [S77 @2026-12-12]. Use the hit's comune and locator to open the register image where available [S75 @2026-12-12], [S76 @2026-12-12].
 
+Based on the available excerpt, MyHeritage’s 2022 announcement listed *Italy, Teramo, Civil Registration of Marriages*. Use the title as a finding lead. Compare the collection description with the *Matrimoni* listings for the target comune and year. Keep any name query in your notes while coverage, search access, the scope of results or permissions remain unverified. This guidance is based on the available excerpt. [S83]
+
 ### Recover a birth act
 
 **Separate the birth from its declaration.** Take the birth date from the sentence that says when the child was born and record the declaration date separately. For an act under the 1865 Civil Code, inspect the margin for a waiver of presenting the newborn. Record any stated reason and leave the method of verification open when the act is silent. [S43], [S42]

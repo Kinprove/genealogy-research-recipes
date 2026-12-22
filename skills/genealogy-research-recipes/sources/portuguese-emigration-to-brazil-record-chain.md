@@ -17,6 +17,8 @@
 - **S15:** [Márcia Helena Miranda de Sousa, Pesquisar no Brasil para principiantes](https://genealogiafb.blogspot.com/2017/02/pesquisar-no-brasil-para-principiantes.html). Community post. Published 2017-02-10. Read 2026-12-19. Under question 2 the author suggests using the Hemeroteca for arrival clues and says some newspapers named arriving passengers. The procedure does not adopt the post’s blanket assertion about earlier records.
 - **S16:** [Fundação Biblioteca Nacional, Tutorial básico HDB, v5](https://www.gov.br/bn/pt-br/atuacao/colecoes-e-servicos-aos-leitores/publicacoes-seriadas/tutorial-basico_hdb_v5.pdf/@@display-file/file). Read 2026-12-19. PDF pp. 2–5 document search by title, period and place and show the optional text field for issue browsing. This check covers the manual. A live individual search was outside the check.
 
+- **S17:** [blog.myheritage.com — myheritage publishes 4 7 million brazilian immigration records](https://blog.myheritage.com/2022/09/myheritage-publishes-4-7-million-brazilian-immigration-records/). Retrieved 2026-12-20 UTC. September 4, 2022 announcement, paragraph beginning “This collection consists of immigration cards,” second sentence. The opening paragraph gives the date range.
+
 ## Credits
 
 - Kinprove workflow and evidence checks — FSL-1.1-MIT (kinprove-original)
@@ -24,3 +26,4 @@
 - Manuela Alves, Arquivo Distrital de Viseu and tombo.pt (S6–S8) — Index scope, notation and book-finding information paraphrased with source attribution, rights where applicable retained by their holders (adapted)
 - Maria do Céu Barros, Rosana Barbosa, Arquivo Histórico Ultramarino, Arquivo Nacional do Brasil, Arquivo Nacional da Torre do Tombo and Gilberto da Silva Guizelin (S9–S14) — Research leads and historical examples adapted with attribution, rights where applicable retained by their holders (adapted)
 - Márcia Helena Miranda de Sousa and Fundação Biblioteca Nacional (S15–S16) — Historical newspaper suggestion and search manual paraphrased with attribution, rights where applicable retained by their holders (adapted)
+- blog.myheritage.com — myheritage publishes 4 7 million brazilian immigration records (S17) — Source material paraphrased with attribution (adapted)
