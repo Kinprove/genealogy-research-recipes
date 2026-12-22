@@ -50,7 +50,7 @@ The National Archives describes the digitized 1963–1974 reports as available a
 
 ## Check the full file
 
-Inspect the full file or image sequence for attachments. Record which papers you saw and keep separate locators for cited papers you still need. In the Numerical Files, later documents can carry the case number with a slash-number suffix. If the number is absent from the first page, check the back of the last page or the wrapper. For an unserved file, follow the [gated archival request procedure](us-national-archives-finding-aids-and-microfilm.md). [S3] [S5]
+Inspect the full file or image sequence for attachments. Record which papers you saw and keep separate locators for cited papers you still need. In the Numerical Files, later documents can carry the case number with a slash-number suffix. If the number is absent from the first page, check the back of the last page or the wrapper. For an unserved file, preserve the verified record group, series, file number and locator in local notes. Establish the RG 59 holder’s current request route and clear a separate request before sending any identifying information. [S3] [S5]
 
 ## Sources
 
