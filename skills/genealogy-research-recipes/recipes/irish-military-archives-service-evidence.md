@@ -24,19 +24,19 @@ The Irish Military Archives has been the official place of deposit for Irish Def
 
 Use the Irish Army Census for National Army presence on the night of 12–13 November 1922 and the Bureau of Military History for accounts and documents about the 1913–1921 revolutionary period. For a veteran’s pension or medal claim, check the claim category and file availability in the Military Service Pensions Collection, listed as covering 1916–1923. Read the application for what was claimed and check the file for any award or refusal. For later Defence Forces service, use the collection descriptions to identify a series covering the force and dates. [S1] [S2] [S3]
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Use only public unit titles, dates or record types in the Military Archives global search. Check its current scope, and clear the exact terms and destination through the [privacy gate](../SKILL.md#privacy-gate) if any identifying details would be sent. Keep uncleared terms local.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Use only public unit titles, dates or record types in the Military Archives global search. Check its current scope, and clear the exact terms and destination through the [privacy gate](../SKILL.md#privacy-gate) if any identifying details would be sent. Keep uncleared terms local. If the user declines, do not run this search; open the likely collection’s catalogue without it.
 
 Search the Military Archives website’s global search by unit name, date range or record type. Open the relevant collection pages and check their catalogues. If the search yields no useful result, go directly to the likely collection’s catalogue. Record which catalogues and records you actually examined. [S2 @2026-12-20]
 
 ## Find and read an Army Census return
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the exact name terms, destination and current Army Census index scope under the [privacy gate](../SKILL.md#privacy-gate) before entry. Verify any living-person permission and keep uncleared information local.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear the exact name terms, destination and current Army Census index scope under the [privacy gate](../SKILL.md#privacy-gate) before entry. Verify any living-person permission and keep uncleared information local. If the user declines, do not search the index.
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> For a fresh county-only query, clear the precise county and destination and any identifying data under the [privacy gate](../SKILL.md#privacy-gate) before entry. Keep uncleared data local.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> For a fresh county-only query, clear the precise county and destination and any identifying data under the [privacy gate](../SKILL.md#privacy-gate) before entry. Keep uncleared data local. If the user declines, do not run the county search.
 
 Search the Military Archives Army Census index by forename, surname or both. If the name search gives no usable result and you know the likely county, run a county-only search in the same index. The index is documented as linking results to the census records. Open the linked return if it is available. [S4 @2026-12-20]
 
-If you know the post, use the index link at the bottom left of the A–G or H–Y census map. Find the post and follow its plotted link to the return if available. The archive's map page describes targeting cookies for the embedded maps. Use the public index if the map or its access conditions are unavailable. If the maps are unavailable, use the Army Census index. [S5 @2026-12-20] [S4 @2026-12-20]
+If you know the post, use the index link at the bottom left of the A–G or H–Y census map. Find the post and follow its plotted link to the return if available. The archive's map page describes targeting cookies for the embedded maps, so the researcher chooses the cookie setting. If they decline, or the maps are unavailable, do not load the maps and use the Army Census index instead. [S5 @2026-12-20] [S4 @2026-12-20]
 
 When checking posts in a locality, include small outposts in private houses alongside barracks. Verify the post heading and the soldier’s row before recording the posting. The archive flags private-house outposts and the 2nd and 3rd Northern Division around the Curragh Camp as difficult to plot precisely. Check the return’s location wording against a contemporary map or address record before naming a building. If the evidence establishes only a post name or wider area, record that level of detail. [S4] [S3]
 
