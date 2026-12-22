@@ -70,6 +70,8 @@ Gather these before searching:
 - **Use siblings to test a state boundary.** Two siblings’ baptisms point to Pedra Lavrada, Paraíba, in 1915 and Parelhas, Rio Grande do Norte, in 1917 [S3]. Search both parishes for the missing sibling. Verify the parents and estate in each entry before extending the family.
 - **Search inside the estate first.** In the Northeast, baptisms were often performed in estate chapels and entered by chapel and estate (engenho). Keep each search on the family's estate before you widen it: a wider area fills the results with same-named people from other estates [S6].
 
+- **Use a parish marriage to trace a possible move within nineteenth-century Brazil.** Read the entry for each spouse’s birthplace. Identify the parish that served any named birthplace and look there for earlier records of the spouse or family. Compare dated records from both places to test the link. Leave the move date and motive open until other evidence supports them. If the entry omits the birthplace or the couple formed a consensual union, look for dated family records in other series. The São Carlos study cautions that relying on formal marriages underrepresents poorer people and likely also enslaved people. [S77]
+
 ## 2. Send a civil entry to the registry district of its date, then up the chain
 
 - **Civil registration started on 1 January 1889.** Decree 9.886 of 7 March 1888 set the rules, and Decree 10.044 of 22 September 1888 fixed the start date [S7], [S8].
@@ -106,6 +108,10 @@ Gather these before searching:
 - **Check the 1930s books.** Decree 19.710 of 18 February 1931 waived fines through 31 December 1932 [S15]. Two sisters born in 1922 and 1923 appeared together in the 1933 registrations [S16]. Search beyond the decree’s deadline and establish the legal basis of a later entry from its own papers.
 - **Keep the registration date and the stated birth date in separate fields.** Under the 1888 rules a late declaration needed an order from the justice of the peace and carried a fine [S7].
 - **Trace a court-ordered entry to the petition.** A modern registration for a woman born in 1843 drew on documents her descendant submitted [S17]. Record the judicial act under its own date. Cite and assess the underlying documents separately when using them to establish the birth.
+
+**Privacy gate:** <!-- privacy-gate: request --> Before any court filing, verify the competent court, actual filing process and access to the papers, including authority to submit. Clear the complete exact petition, witness details, exhibits, subject identifiers and requester details through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary living-person permissions. Keep the entire packet local until clearance is complete.
+
+- If the civil entry is still missing, log the offices, books and years covered and identify the documents or witnesses that can establish the event and identity. Article 109 of Law 6,015/1973 describes a reasoned application to a judge for supplementation of a missing civil registration, supported by documents or identified witnesses. Civil Procedure Code Article 319 describes initial-petition information, including identifying and contact details, subject to its exceptions. Recommend that the researcher verify the applicable procedure and required fields with a qualified local adviser before preparing a filing. If pursuing this procedure, prepare the petition locally and submit the approved petition and evidence only after clearing the court request. If the petition is contested, §1 provides for production of evidence. If granted, read the warrant under §4 for the exact facts the court ordered recorded. [S78 @2026-12-22] [S79 @2026-12-22]
 
 ## 4. Choose the record that can answer the question
 
@@ -196,6 +202,8 @@ Look in each series for a dated document that ties a couple to one more relative
 - **Search by given name and parents.** Given names were more stable than surnames [S43]. Search the given name with the parents' given names and the place, then each surname alone. In indexes, search with one surname [S1].
 - **Allow for a married woman's chosen name.** A civil marriage entry can state the name the bride will use [S1].
 - **Allow for immigrant patterns.** Immigrant families often gave sons only the father's surname [S42]. A father's given name could become the family's recorded surname when officials misread the order on a foreign document [S37].
+
+- When a civil birth record and a person's later name usage differ, keep each spelling with its source and check both forms in the records you inspect. The published account of Pelé's certificate describes Edison with an i, while he used Edson. Inspect the certificate image for the actual spelling and any correction, and preserve the original and corrected versions separately. [S80]
 
 ## 9. Record access states, not absences
 

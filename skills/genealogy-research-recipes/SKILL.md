@@ -616,6 +616,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/german-military-record-period-routing.md` — Route a German soldier to the surviving series for his period, army and rank, including hospital books.
 - `recipes/german-official-gazette-notice-search.md` — Read German gazette personnel, expulsion and expatriation notices as dated acts by a named authority.
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
+- `recipes/elbe-portuguese-jewish-register-recovery.md` — Find Altona and Glückstadt records by congregation, event and date, and follow supported leads to Amsterdam.
+- `recipes/german-church-register-date-reading.md` — Resolve dates written by feast or named Sunday and verify the calendar a parish register used.
+- `recipes/german-nobility-handbook-recovery.md` — Find the right series, volume and family branch, then follow earlier entries and verify the relationships you recover.
 - `recipes/old-german-handwriting-comparison.md` — Compare a disputed Old German word with script samples, generated candidate forms and examples in the same hand.
 - `recipes/berleburg-marriage-contract-recovery.md` — Find a Berleburg Weinkaufsbrief through the groom’s register and use the written terms to establish obligations affecting either family.
 - `recipes/berlin-postwar-family-document-recovery.md` — Look for contributed first-hand documents from postwar Berlin and use the collection’s separate review and publication steps when contributing a record.
@@ -723,6 +726,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/italian-nominative-census-household-recovery.md` — Find named Italian census households by census year and municipal inventory, then distinguish a missing sheet from a missing family.
 - `recipes/italian-royal-marriage-dispensation-recovery.md` — Trace an Italian civil marriage dispensation through the marriage act, supporting documents and the office that handled the application under the 1865 code.
 - `recipes/italian-war-pension-widow-status.md` — Read Italian Second World War pension papers for a marriage proxy, banns or evidence of an intended marriage interrupted by death.
+- `recipes/italian-status-animarum-household-reading.md` — Transcribe household boundaries, numbering and stated relationships in Italian parish household lists.
 
 ### Spain, Portugal and Andorra
 
@@ -791,6 +795,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-coastguard-service-record-recovery.md` — Follow an Irish Coastguard posting through establishment books and district ship records, then use the station dates to guide family event searches.
 - `recipes/irish-foreign-birth-registration-document-chain.md` — Choose the Irish Foreign Birth Registration route and assemble the civil certificates and identity evidence that establish it.
 - `recipes/ulster-plantation-holdings-and-tenants.md` — Use Ulster plantation surveys, the circa 1659 returns and estate papers to distinguish an original grantee from later owners, tenants and residents.
+- `recipes/irish-1766-religious-census-recovery.md` — Find surviving parish material and distinguish named householders from counts.
+- `recipes/irish-military-archives-service-evidence.md` — Choose a collection for the force and period, then use Army Census returns and revolutionary-era records to test service and family leads.
+- `recipes/royal-irish-constabulary-family-record-recovery.md` — Use the HO 184 indexes to locate a service entry and check whose record it is.
 
 ### Shared British and Irish records
 
@@ -809,6 +816,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wwii-liberated-prisoner-questionnaire-recovery.md` — Find a British or Allied liberation questionnaire and separate reported captivity, the respondent’s actions and accounts of other people.
 - `recipes/british-post-office-appointment-recovery.md` — Find the right POST 58 index and follow its minute reference by jurisdiction, date and prefix.
 - `recipes/british-jewry-book-of-honour-recovery.md` — Find a British or Commonwealth service member in the British Jewry Book of Honour and read the named entry, plates and roll context.
+- `recipes/british-and-irish-return-of-owners-of-land.md` — Choose the return by where the land lay, then check what its dates, acreage and rental figures describe.
 
 ## Recipes: Nordic countries
 
@@ -1176,6 +1184,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/memorial-card-and-coffin-plate-evidence.md` — Read a memorial, mourning or funeral card or a coffin plate from a family collection as evidence of a death and route its leads to the death's records.
 - `recipes/cemetery-monument-symbol-evidence.md` — Use a historical gravestone’s carving, emblem and form to guide a search for age, membership, occupation or the date of the monument.
 - `recipes/vienna-death-inspection-record-recovery.md` — Find a historical Vienna death in municipal lists or indexes and follow it to the original inspection record.
+- `recipes/hebrew-gravestone-inscription-reading.md` — Transcribe names, blessings and dates, then check calendar conversions against the wording on the stone.
 
 ### Land, tax, probate and directories
 

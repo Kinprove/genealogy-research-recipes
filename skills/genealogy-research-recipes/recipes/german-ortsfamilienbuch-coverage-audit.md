@@ -4,13 +4,13 @@ title: "Audit a German Ortsfamilienbuch before relying on a missing event"
 summary: "Check which parish registers a German local family book extracts and reconcile its event counts with the underlying entries."
 kind: "records"
 scope: {"platforms":[],"tasks":[]}
-privacy: "none"
-gates: []
+privacy: "living-person"
+gates: ["privacy-transfer"]
 guardrails: [{"id":"GERMAN-ORTSFAMILIENBUCH-COVERAGE-AUDIT-01","text":"Bound the absence to the specified register even when the extraction is complete."}]
 handoff: ["german-register-image-recovery"]
 checked: null
 checked_basis: null
-capabilities: {"browse":["public catalogues, guides and historical records"],"local_script":[],"extensions":[],"data_transfer":[],"contact":[]}
+capabilities: {"browse": ["public catalogues, guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["request"], "contact": ["contact"]}
 router: {"section": "Western Europe", "group": "Germany", "order": 1332}
 ---
 
@@ -21,6 +21,16 @@ Use this recipe when a German local family book (*Ortsfamilienbuch*, or OFB) has
 ## Bound the book's coverage
 
 Find the locality in CompGen's Online-Ortsfamilienbücher project. Treat a family grouping there as a compiled lead. Check the book's introduction and associated documentation for the parish or congregation, record type, dates and extraction method before interpreting a missing event. [S1 @2026-12-11] [S2 @2026-12-11]
+
+If CompGen misses the locality, check library catalogue listings for the public place name with each of *Ortssippenbuch*, *Familienbücher* and *Ortsfamilienbücher*. For a print lead, match the village, district, state and country in St. Louis County Library’s place list and record the title and call number. Its row for Aach, Freudenstadt, Baden-Württemberg, Germany, points to the Grüntal parish book, R 943.464 F893O. Aach appears among the places named in the title. [S3] [S4]
+
+**Privacy gate:** <!-- privacy-gate: contact --> Clear the exact title, receiving St. Louis County Library History & Genealogy department, and any required sender name and reply address through the [privacy gate](../SKILL.md#privacy-gate) before a holdings inquiry. Verify its current route and any living-person permission. Keep uncleared inquiries local.
+
+Use the current catalogue to check the book’s location and access. If the holding remains unclear, the department's guide asks researchers to let an existing lookup finish before submitting another. After clearing the checkpoint, ask History & Genealogy whether the library holds the exact title. [S5 @2026-12-22]
+
+**Privacy gate:** <!-- privacy-gate: request --> Clear the exact title, index entry or citation, selected passage, destination St. Louis County Library History & Genealogy department, and any requester details through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending. Verify copying terms and any living-person permission. Keep uncleared requests local.
+
+For a passage lookup, prepare the exact title and indexed entry or an exact edition, volume and page citation. An exact citation allows a request for an unindexed book. The library's published guidance limits book lookups to three searches per mailing. Check its copying limits and rights for the exact passage. After clearing the request, ask History & Genealogy for a copy of the specified passage. Use it for private study, scholarship or research and check separate permission before redistribution. [S5 @2026-12-22]
 
 Distinguish families reconstructed by following individuals across places from books compiled by extracting specific registers. For each register, record whether the compiler read the handwriting or reused an index, and whether extraction was full, partial or undocumented. Bound the absence to the specified register even when the extraction is complete. Keep an unrecorded move or residence open. [S1]
 
