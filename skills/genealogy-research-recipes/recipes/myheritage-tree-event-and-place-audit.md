@@ -126,6 +126,8 @@ On the desktop family site, open the ancestor’s profile and look for **Life jo
 
 Use List view to sort or narrow the set of profiles for review. Use Pedigree view to follow direct ancestors compactly, or Fan view to compare how far their branches extend and which generation has a gap. Verify the fields available for sorting and filtering in the account. [S4 @2026-11-22], [S5 @2026-11-22]
 
+If a Family Infographic you already have omits an event, check the person’s **Facts**. MyHeritage describes the infographic timeline as a selection of milestones. If the fact is present, log the omission as a display difference. If it is missing from the profile too, check the underlying records before proposing an addition. [S38 @2026-12-20]
+
 James Tanner describes a profile displayed without a parent–child connection in the March 2022 Family Tree Timeline [S6]. If you see a similar display, inspect the person’s recorded parents and children in the tree before flagging a missing or incorrect link.
 
 ## Update individual events in Pedigree view

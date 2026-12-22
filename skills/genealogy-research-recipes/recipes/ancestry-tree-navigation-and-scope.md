@@ -28,17 +28,25 @@ Count a **Private** placeholder in another member’s public tree as a displayed
 
 If a viewer can’t see a descendant’s details, check whether the owner’s tree marks the profile **Living**. From the available excerpt, Nicole Elder Dyer suggests that status for living descendants to keep their details private [S10† @2026-12-12] [S11 @2026-12-12]. In the owner’s browser view, open **More** → **Tree Settings** → **Invitations**. Look for the viewer’s entry and inspect its role and permission to see living people [S12 @2026-12-12]. **Editors** can see living profiles automatically [S12 @2026-12-12]. **Guests** and **Contributors** need separate permission [S12 @2026-12-12] [S13 @2026-12-12]. Record restricted visibility when those settings explain the gap.
 
+If a tree link is blocked for a registered guest, check whether that account already has an invitation to the tree. Ancestry’s guest-account guide describes access to invited trees without a membership. Check permission to see living profiles separately. If you still cannot inspect the tree, leave the profile’s presence unresolved. [S19 @2026-12-21]
+
 In a DNA match’s tree supplied by the user, check whether the view shows a child’s name [S17 @2026-12-12]. Ancestry can reveal a name based on the owner’s **Deceased** label or its own status estimate. A viewer with permission can also see names on **Living** profiles [S13 @2026-12-12]. Keep the child’s living status unresolved when a visible or missing name is the only clue. Apply the [Living people rule](../SKILL.md#living-people) until the supplied materials establish death.
 
 ## Check the display before interpreting a relationship
 
 In vertical view, open **More** → **Tree viewing options** and turn on **Relationship line labels**. Identify the person in focus before reading the labels. To use the tree’s designated home person as your reference, return to that person with **Home Person** and check the labels again [S2 @2026-12-09].
 
+In a 2018 pedigree-view walkthrough, selecting the house icon returned the tree’s designated home person to the left of the pedigree. Use that shortcut if your pedigree view shows the house icon for the home person. [S20]
+
+In a 2015 Ancestry example, selecting the displayed relationship opened a pop-up chart tracing the path to the tree’s designated reference person. If an accessible profile offers that chart, open it and check each relationship against its sources. If the chart is unavailable, leave the displayed path unchecked. [S21]
+
 From the available excerpt, the presenter expands the view when only the preferred spouse appears [S1 @2026-12-09]. In vertical view, open **More** → **Tree viewing options** and turn on **Always view all spouses** [S2 @2026-12-09]. Open the relevant profiles and check the relationship and its sources before recording a marriage.
 
 If one parent’s profile lists a child and omits the other parent, open the child’s profile if it’s visible to you. Check the parent links there. If both parents are listed, check the adults’ profiles for a link between them [S8 @2026-12-11] [S9 @2026-12-11]. From the available excerpt, the presenter describes a case where the child’s profile still listed both parents after their link to each other was removed [S5 @2026-12-11]. Require evidence of an earlier link before attributing the omission to its removal.
 
 From the available excerpt, the presenter turns on **Comments** in **Tree viewing options** to spot existing discussion [S1 @2026-12-09]. When a comment icon appears, open the profile and read the available comment. Treat it as a lead to evidence [S2 @2026-12-09].
+
+Ancestry withholds private notes from public-tree viewers. Leave their contents unresolved even when you can read a comment on the same profile. [S22 @2026-12-21]
 
 ## Compare a branch with another Ancestry tree
 

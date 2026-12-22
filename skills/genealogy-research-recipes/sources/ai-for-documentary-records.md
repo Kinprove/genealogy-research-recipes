@@ -278,7 +278,7 @@ used.
 - **S108:** James Tanner, [Guiding Principles for Responsible AI in Genealogy: Disclosure](https://genealogysstar.blogspot.com/2025/09/guiding-principles-for-responsible-ai.html), published 2025-09-16. Reviewed. Public community post read 2026-12-11. Tanner warns that a generated image or text can resemble an original photograph or human writing. The post offers no test that determines origin from appearance.
 - **S109:** Coalition for Responsible AI in Genealogy, [Guiding Principles for Responsible AI in Genealogy](https://craigen.org/). Reviewed. Public coalition statement read 2026-12-11. Its accuracy and disclosure principles call for verifying AI-generated information against records and disclosing material effects on the creation or modification of content.
 - **S110:** Diana Elder, [Benjamin Cox, Texas Ranger: Analyzing and Correlating Information with AI](https://familylocket.com/benjamin-cox-texas-ranger-analyzing-and-correlating-information-with-ai/), published 2026-12-06. Reviewed. Public community post text read 2026-12-11. Elder reports that the model added a disagreement table to her requested timeline. The narrative reproduced on the page explicitly distinguishes the sources that connect the person to the event from the absence of an account of his specific actions. The underlying records and generated table were not independently checked.
-- **S111:** Nicole Elder Dyer and Diana Elder, [RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones](https://familylocket.com/rlp-438-review-of-mastering-genealogical-proof-2nd-edition-by-tom-jones/), published 2026-11-30. Reviewed. Public community podcast transcript read 2026-12-11. At about 2–4 minutes, Elder reports that a will-book collection search missed a page she found through an index at the beginning of the volume. She suggests the faint hand caused the miss. The reported search and the cause were not independently reproduced.
+- **S111:** Nicole Elder Dyer and Diana Elder, [RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones](https://familylocket.com/rlp-438-review-of-mastering-genealogical-proof-2nd-edition-by-tom-jones/), published 2026-11-30. Reviewed. Public community podcast transcript read 2026-12-11. At about 2–4 minutes, Elder reports that a will-book collection search missed a page she found through an index at the beginning of the volume. She suggests the faint hand caused the miss. The reported search and the cause were not independently reproduced. Retrieved 2026-12-20 UTC. RLP 438 publisher transcript, Diana at 7m 34s for the AI trial and 2m 60s as printed for the index lookup
 - **S112:** FamilySearch, [What is Full-Text Search?](https://www.familysearch.org/en/blog/what-is-full-text-search). Reviewed. Public provider article read 2026-12-11. It distinguishes a search of a catalog collection’s machine transcriptions from browsing the records and notes that the transcriptions can contain errors.
 - **S113:** James Tanner, [How Google Gemini Can Help Your Genealogical Research -- Part Two - Transcribing Journals Diaries and other documents](https://genealogysstar.blogspot.com/2026/11/how-google-gemini-can-help-your_01426674158.html), published 2026-11-27. Reviewed. Public community post read 2026-12-11. Tanner suggests custom chat instructions for a diary transcription. His results concern one diary and his own plan. Use Google’s current help for the location of the control.
 - **S114:** Google, [Use chat in Gemini Notebook](https://support.google.com/gemininotebook/answer/16179559). Reviewed. Public provider help page read 2026-12-11. Google documents Configure Chat in the web Chat panel and how to select Custom and save the setting. Public provider help page rechecked 2026-12-12 for selecting sources for a chat question and opening citations to passages in the selected material. No account was tested.
@@ -426,7 +426,7 @@ used.
 - **S251:** Günter Junkers, CompGen, [MyHeritage mit neuer KI-Anwendung „Scribe AI“](https://www.compgen.de/2026/03/myheritage-mit-neuer-ki-anwendung-scribe-ai/), published 2026-03-16. Reviewed. Public community post read in the publisher’s Discourse republication (S252) on 2026-12-12. The original URL did not open directly. Junkers lists JPG and PNG as supported formats for scanned letters and reports a line-by-line transcription and German translation of one partly legible Hebrew inscription. He found the translation plausible and left the Hebrew reading unverified. The example establishes no general transcription accuracy or line-alignment feature.
 - **S252:** Roehling, comment on [MyHeritage mit neuer KI-Anwendung „Scribe AI“](https://discourse.genealogy.net/t/myheritage-mit-neuer-ki-anwendung-scribe-ai/842180), 2026-03-31. Reviewed. Public community thread and comment read 2026-12-12. The thread republishes Junkers’s post. In reply 6 Roehling reports reading bet where the AI read yod in the day on the third line. The photographed reading and the complete generated report were not independently checked.
 - **S253:** Esther Zyskina and Alexandra Fishel, European Jewish Cemeteries Initiative, [Reading a Jewish Epitaph: Tips and Guidelines](https://www.jewishcemeteries.eu/media/43121/download#page=31), in *Jewish Cemeteries in the Classroom*, 2020. Reviewed. Public guide’s linked numeral table read 2026-12-12. The table gives bet as 2 and yod as 10. The guide does not assess the CompGen example.
-- **S254:** Coalition for Responsible AI in Genealogy, [Protecting Trust in Historical Images](https://craigen.org/protecting-trust-in-historical-images/), published 2025-11-04. Reviewed. Public coalition position statement read 2026-12-12. The statement restricts generated and modified images to illustration and directs readers to the original for evidence of time, identity or place. It does not assess Estes’s composite.
+- **S254:** Coalition for Responsible AI in Genealogy, [Protecting Trust in Historical Images](https://craigen.org/protecting-trust-in-historical-images/), published 2025-11-04. Reviewed. Public coalition position statement read 2026-12-12. The statement restricts generated and modified images to illustration and directs readers to the original for evidence of time, identity or place. It does not assess Estes’s composite. Retrieved 2026-12-21 UTC. Our Position, guidelines 1–3, especially guideline 1, Always Label
 - **S255:** Lisa Louise Cooke, Genealogy Gems, [Top Genealogy Mobile Apps – Episode 312](https://www.youtube.com/watch?v=0yOZ1Mmy_Pc), published 2026-10-26. Reviewed. Supplied episode excerpt read 2026-12-12. The linked video did not open. In the excerpt, Cooke suggests using AI to transcribe handwritten and typed documents in the Ancestry app. The publisher’s written episode page (S256) corroborates that advice.
 - **S256:** Lisa Louise Cooke, Genealogy Gems, [Top Genealogy Mobile Apps – Episode 312](https://lisalouisecooke.com/2026/10/26/genealogy-apps/), published 2026-10-26. Reviewed. Public publisher’s episode page read 2026-12-12. Its Ancestry section describes transcription of supported handwritten and typed documents and embeds S255. It does not give the transcription button labels.
 - **S257:** Hunter Cannon and Trevor Ralph, Ancestry, [Ancestry Launches Document Transcription Feature](https://www.ancestry.com.au/c/ancestry-blog/ancestry-news/document-transcription-feature), published 2025-04-30. Reviewed. Public provider launch article read 2026-12-12. It documents single-document JPG and PNG scans and the app’s Transcribe and Transcript controls at launch. No signed-in app controls were tested.
@@ -498,7 +498,7 @@ used.
 
 - **S320:** Google, [Use Gemini Apps on Android](https://support.google.com/gemini/answer/13275745?co=GENIE.Platform%3DAndroid&hl=en). Read 2026-12-20. Read Start a conversation in chat and Start a temporary chat for the New chat control, Temporary chat indicator and lack of personalized responses in Temporary chat. Availability of the Photos control in that mode was not tested.
 
-- **S321:** Google, [Generate Video Overviews in Gemini Notebook](https://support.google.com/gemininotebook/answer/16454555?hl=en). Read 2026-12-20. Generate video overviews and Customize your Video Overview document Studio and the optional steering prompt. No account or video was tested.
+- **S321:** Google, [Generate Video Overviews in Gemini Notebook](https://support.google.com/gemininotebook/answer/16454555?hl=en). Read 2026-12-20. Generate video overviews and Customize your Video Overview document Studio and the optional steering prompt. No account or video was tested. Retrieved 2026-12-21 UTC. (Optional) Customize your Video Overview, Format bullets for Cinematic, Explainer and Short Retrieved 2026-12-21 UTC. (Optional) Customize your Video Overview, Cinematic eligibility note under Format and Cinematic language note under Language Retrieved 2026-12-21 UTC. (Optional) Customize your Video Overview, Format list and Visual Style paragraph, including its Custom bullet Retrieved 2026-12-21 UTC. (Optional) Customize your Video Overview, Steering prompt bullet Retrieved 2026-12-20 UTC. Public source passage
 
 - **S322:** Genealogy’s Star, [Instructions for using the Overview Video Function of NotebookLM](https://genealogysstar.blogspot.com/2026/05/instructions-for-using-overview-video.html). Read 2026-12-20. The advice before the template and its narrative, scene, period-detail and design constraints were checked. Current prompt history and generation quality were outside the check.
 
@@ -509,6 +509,38 @@ used.
 - **S325:** Google, [Get started with the Gemini Notebook mobile app — Android](https://support.google.com/gemininotebook/answer/16296687?co=GENIE.Platform%3DAndroid&hl=en). Manage Video Overviews on your mobile device read 2026-12-20. Google describes choosing sources in the customization opened with the pencil beside the Studio Video Overviews item. Verify availability on the exact surface in use.
 
 - **S326:** Google, [Create a notebook in Gemini Notebook](https://support.google.com/gemininotebook/answer/16206563?hl=en). Notebook scope and Get started with your first notebook read 2026-12-20. Google describes independent notebooks, source uploads and Studio generation based on the notebook sources. Check the actual set of usable inputs and any handoff for the generation.
+
+- **S327:** [worldbank.github.io — AI reproducibility guidelines](https://worldbank.github.io/wb-reproducible-research-repository/guidance/AI_reproducibility_guidelines.html). Retrieved 2026-12-21 UTC. §3.2 Inputs, Input data row, alongside User prompt(s)
+
+- **S328:** [blog.google — video overviews nano banana](https://blog.google/innovation-and-ai/models-and-research/google-labs/video-overviews-nano-banana/). Retrieved 2026-12-21 UTC. 13 October 2025 release, Two ways to watch, step 2
+
+- **S329:** [support.google.com — 16215270](https://support.google.com/gemininotebook/answer/16215270?co=GENIE.Platform%3DDesktop&hl=en). Retrieved 2026-12-21 UTC. Understand source types & limitations, Tips, first bullet Retrieved 2026-12-21 UTC. Understand source types & limitations, Tips, first and second bullets Retrieved 2026-12-20 UTC. Public source passage
+
+- **S330:** [support.google.com — 15274899](https://support.google.com/gemini/answer/15274899?co=GENIE.Platform%3DiOS&hl=en-SE). Retrieved 2026-12-20 UTC. Manage your Live chat with Gemini → Exit or resume a Live chat and review the transcript → first bullet.
+
+- **S331:** [www.archives.gov — Public source passage](https://www.archives.gov/citizen-archivist/transcribe/tips). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S332:** [libguides.chicagohistory.org — directories](https://libguides.chicagohistory.org/familyhistory/directories). Retrieved 2026-12-20 UTC. Types of Directories → paragraph on street renumbering and renaming and the following City directories entry.
+
+- **S333:** [www.archives.gov — history dec of intent](https://www.archives.gov/research/immigration/naturalization/history-dec-of-intent). Retrieved 2026-12-20 UTC. NARA, Evolution of the Declaration Process, researcher reminders about different courts, multiple declarations, and naturalization proof.
+
+- **S334:** [papers.neurips.cc — ffeb860479ccae44d84c0de32acd693d Paper Datasets and Benchmarks](https://papers.neurips.cc/paper_files/paper/2023/file/ffeb860479ccae44d84c0de32acd693d-Paper-Datasets_and_Benchmarks.pdf#page=6). Retrieved 2026-12-20 UTC. American Stories, page 6, section 4, Content Association paragraph.
+
+- **S335:** [www.anthropic.com — privacy](https://www.anthropic.com/legal/privacy). Retrieved 2026-12-20 UTC. Anthropic Privacy Policy effective December 10, 2026, §1 → Personal data you provide to us directly, Inputs and Outputs and the paragraph beginning “When you provide Inputs”.
+
+- **S336:** [stoswaldbollington.org.uk — burial records](https://stoswaldbollington.org.uk/burial-records/). Retrieved 2026-12-20 UTC. Burial Records and Memorial Inscriptions Guidance Notes, “More detail,” paragraph beginning “There are evidently some mistakes”
+
+- **S337:** [blogs.loc.gov — tips for searching in chronicling america](https://blogs.loc.gov/headlinesandheroes/2025/01/tips-for-searching-in-chronicling-america/). Retrieved 2026-12-20 UTC. Proximity searching, “Searching ‘All of these words’,” first sentence
+
+- **S338:** [AI on a Letter from a Cousin](https://genealogytipoftheday.com/index.php/2026/12/10/ai-on-a-letter-from-a-cousin/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S339:** [genealogytipoftheday.com — December 10, 2026 entry “AI on a Letter from a Cousin,” opening paragraph](https://genealogytipoftheday.com/). Retrieved 2026-12-20 UTC. December 10, 2026 entry “AI on a Letter from a Cousin,” opening paragraph
+
+- **S340:** [Real or Generated: Can You Tell?](https://genealogysstar.blogspot.com/2026/12/real-or-generated-can-you-tell.html). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S341:** [AI for Genealogy Webinar](https://genealogytipoftheday.com/index.php/2024/11/10/ai-for-genealogy-webinar/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S342:** [Expanded Perplexity for Genealogy Presentation](https://genealogytipoftheday.com/index.php/2025/09/16/expanded-perplexity-for-genealogy-presentation/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
 
 ## Credits
 
@@ -618,3 +650,19 @@ used.
 - Google (S321, S325–S326) — Video Overview and notebook controls paraphrased from provider help (adapted)
 - Genealogy’s Star (S322) — source observations paraphrased (adapted)
 - W3C (S323) — Alpha and transparency representation and compositing guidance paraphrased (adapted)
+- worldbank.github.io — AI reproducibility guidelines (S327) — Source material paraphrased with attribution (adapted)
+- blog.google — video overviews nano banana (S328) — Source material paraphrased with attribution (adapted)
+- support.google.com — 16215270 (S329) — Source material paraphrased with attribution (adapted)
+- support.google.com — 15274899 (S330) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — Public source passage (S331) — Source material paraphrased with attribution (adapted)
+- libguides.chicagohistory.org — directories (S332) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — history dec of intent (S333) — Source material paraphrased with attribution (adapted)
+- papers.neurips.cc — ffeb860479ccae44d84c0de32acd693d Paper Datasets and Benchmarks (S334) — Source material paraphrased with attribution (adapted)
+- `www.anthropic.com` — privacy (S335) — Source material paraphrased with attribution (adapted)
+- stoswaldbollington.org.uk — burial records (S336) — Source material paraphrased with attribution (adapted)
+- blogs.loc.gov — tips for searching in chronicling america (S337) — Source material paraphrased with attribution (adapted)
+- AI on a Letter from a Cousin (S338) — Source material paraphrased with attribution (adapted)
+- genealogytipoftheday.com — December 10, 2026 entry “AI on a Letter from a Cousin,” opening paragraph (S339) — Source material paraphrased with attribution (adapted)
+- Real or Generated: Can You Tell? (S340) — Source material paraphrased with attribution (adapted)
+- AI for Genealogy Webinar (S341) — Source material paraphrased with attribution (adapted)
+- Expanded Perplexity for Genealogy Presentation (S342) — Source material paraphrased with attribution (adapted)

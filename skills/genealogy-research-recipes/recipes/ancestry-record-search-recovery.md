@@ -10,7 +10,7 @@ guardrails: [{"id": "ANCESTRY-RECORD-SEARCH-RECOVERY-01", "text": "Keep three ob
 handoff: ["ai-for-documentary-records", "dna-match-outreach-staging", "evidence-proof-judgment"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
-capabilities: {"browse": ["ancestry", "volksbund", "Pennsylvania State Archives", "Landesarchiv Berlin", "Szukaj w Archiwach", "Fold3", "Forces War Records", "Charleston County Public Library", "Digital Library of Georgia"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["ancestry", "volksbund", "Pennsylvania State Archives", "Landesarchiv Berlin", "Szukaj w Archiwach", "Fold3", "Forces War Records", "Charleston County Public Library", "Digital Library of Georgia"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request", "third-party-tool", "link"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 340}
 ---
 
@@ -93,6 +93,8 @@ Try the singular and plural separately, then clear the text and compare a catego
 If the Card Catalog’s **Title** or **Keyword(s)** search for a U.S. county returns few collections, keep the geographic filter fixed while you retry the text [S14 @2026-12-11]. Test the full state name and its abbreviation separately, try known place-name variants, and run a pass without `County` [S65 @2026-12-11]. Open a relevant county history and use its own search form where offered. Start with the deceased person’s surname for a name lookup, or use **Keyword** for a historical topic [S65 @2026-12-11] [S66 @2026-12-11].
 
 For American Jewish Historical Society records held in New York, follow Moriah Amit’s advice from the available excerpt and open **Resources at the Center for Jewish History → American Jewish Historical Society** in the Center’s genealogy guides [S70 @2026-12-11] [S71 @2026-12-11]. Check the record-type page for Ancestry coverage and read the dates and notes beside the **A** label, which can also mark a browse-only collection [S72 @2026-12-11]. Use the title of a name-searchable collection in Ancestry’s Card Catalog [S71 @2026-12-11].
+
+In the Center for Jewish History’s **Family History Collections** listing, use the title *Industrial Removal Office. Records* and reference I-91 to identify the matching finding aid. Check the series and item for the relevant place, dates, locator and access when looking for immigrants’ removal records or correspondence. The listing’s full-digitization note applies to the Galveston Immigration Plan (I-90). Verify image availability for the specific I-91 item. [S117 @2026-12-20]
 
 For M841, enter `postmasters` in the Card Catalog’s Title field to find *U.S., Appointments of U. S. Postmasters, 1832–1971* [S14 @2026-11-21], [S20 @2026-11-21]. A 2022 Title search from the available excerpt missed the collection with `post office` [S19 @2026-11-21]. Compare the terms in the current account if the collection is missing.
 
@@ -441,6 +443,16 @@ Use the current per-person attachment controls to address a missing link; do not
 infer a parent-child relationship from household membership. Ancestry documents
 [field and person selection](https://help.ancestry.com/hc/en-us/articles/53933314225043-Adding-Records-to-a-Tree)
 and [saving a source to another person](https://help.ancestry.com/hc/en-us/articles/53933348187923-Managing-Facts-Events-and-Sources-in-Trees).
+
+**Privacy gate:** <!-- privacy-gate: publish --> Before entering or saving any source details, verify the destination Ancestry tree, profile, actual tree audience and authority to create the source. Clear the exact source title, author and publisher details and any identifying data through the [privacy gate](../SKILL.md#privacy-gate), including living-person permission. Keep the draft local if uncleared. Require the user’s specific approval of the exact source creation before entering or saving the source.
+
+**Privacy gate:** <!-- privacy-gate: link --> Before entering the citation URL or selecting the facts, clear the precise source details, web address, profile identity, fact dates and places, associations, destination tree and actual audience through the [privacy gate](../SKILL.md#privacy-gate). Verify the authority and any living-person permission. Keep it local if uncleared. Require the user’s specific approval of the precise citation and each association before entering or submitting them.
+
+For a fact or event already on the intended profile, verify the exact article or episode and record the supporting passage or timestamp locally. Leave any fact unselected if the content is inaccessible, the identity is uncertain or the passage is ambiguous. In the profile’s **Sources** column, choose **Add → Add Source**, then **create a new source**. Enter the title and known author or publisher details, then click **Save source**. In **Create Source Citation**, enter the article or episode’s exact web address, select only the supported facts or events and click **Submit**. Reopen the profile and check that the citation opens the intended source and is attached to each supported fact or event. [S118 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: link --> Verify the intended Ancestry tree, profile, event, actual audience and authorization for the attachment. Before linking, clear all identifying data in the sailor’s profile, the event and its date, and the saved roll citation and entry locator. Also obtain permission from anyone who may be living whom the citation or association identifies. Keep the proposed link in local notes if any check is unresolved. Require the user’s specific approval of this exact event-source association before saving it. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+When a Navy roll citation is already saved on the correct profile, compare the event date and roll locator with the sailor’s row. Hover over the matching event, choose **Edit**, then **Attach source**. If the citation is absent from the list, recheck the profile and the saved citation. When the verified citation appears, click **+** beside the saved roll citation. Reopen the event to verify the attachment. [S118 @2026-12-20]
 
 In a multi-person record, select the subject’s own row before choosing the destination profile. Check the proposed age, birthplace and parents against that row and the existing sources. Selecting another household member can offer that member’s details for the intended person [B9]. Leave conflicting facts and unrelated attachments in place while resolving the identity.
 

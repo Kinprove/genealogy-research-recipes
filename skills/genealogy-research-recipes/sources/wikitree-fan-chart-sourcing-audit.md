@@ -8,8 +8,14 @@
 
 - **S4:** [WikiTree Tech Talk, May 2025](https://www.youtube.com/watch?v=Hy2WpYIm5TQ). A supplied transcript excerpt describes the separate and combined inheritance highlights in chart settings. The supplied excerpt was reviewed 2026-12-04. The source access for this observation was limited to the transcript excerpt.
 
+- **S5:** [www.wikitree.com — Help:Sources](https://www.wikitree.com/wiki/Help:Sources#Examples_of_Complete_Source_Citations). Retrieved 2026-12-21 UTC. Examples of Complete Source Citations, lines 84–96. The companion Reliable Sources guide uses the gravestone example at line 38 to distinguish support for death and birth information.
+
+- **S6:** [www.wikitree.com — Space:Fan Chart app](https://www.wikitree.com/wiki/Space:Fan_Chart_app). Retrieved 2026-12-22 UTC. Current Fan Chart app page, Profile Detail Popup, read direct text confirming ancestor details popup. Loads only approved public deceased-only scope; no new query or follow-on app without separate clearance.
+
 ## Credits
 
 - WikiTree walkthroughs (S1, S4) — source material paraphrased with attribution (adapted)
 - WikiTree Tree Apps (S2–S3) — published feature behavior summarized with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- `www.wikitree.com` — Help:Sources (S5) — Source material paraphrased with attribution (adapted)
+- `www.wikitree.com` — Space:Fan Chart app (S6) — Source material paraphrased with attribution (adapted)

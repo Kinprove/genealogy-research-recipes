@@ -278,6 +278,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/source-citation.md` — Write citations that let a reader retrieve the source and see which evidence each citation supports.
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
+- `recipes/everything-local-genealogy-file-recovery.md` — Locate misplaced scans, photos and documents using filename clues or searchable text.
 
 ### AI and long projects
 
@@ -401,6 +402,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-record-annotation-audit.md` — Follow existing WikiTree-linked image frames to verify an entry and assess a suggested citation.
 - `recipes/wikitree-suggestions-profile-audit.md` — Compare WikiTree+ suggestions within their report scope, verify the competing evidence and diagnose a stale or merged memorial link.
 - `recipes/wikitree-living-notables-profile-access.md` — Read a visible Living Notable biography and tree, interpret omissions, and check eligibility for access to private profile fields.
+- `recipes/wikitree-cc7-missing-links-worklist.md` — Use CC7 results to identify parentage questions and count the steps along a proposed relationship path.
+- `recipes/wikitree-duplicate-profile-review.md` — Check for an existing profile, review the evidence for a possible duplicate and track any merge proposal.
 
 ### Other websites and tree software
 

@@ -1,0 +1,47 @@
+---
+id: "everything-local-genealogy-file-recovery"
+title: "Find local genealogy files with Everything"
+summary: "Locate misplaced scans, photos and documents using filename clues or searchable text."
+kind: "platform"
+scope: {"platforms": ["Everything"], "tasks": []}
+privacy: "none"
+gates: []
+guardrails: [{"id": "EVERYTHING-LOCAL-GENEALOGY-FILE-RECOVERY-01", "text": "Keep file indexing and search within verified local storage. A filename or text-search miss leaves the file’s existence unresolved."}]
+handoff: ["research-documentation", "evidence-proof-judgment"]
+checked: "2026-12-20"
+checked_basis: "Retrieved 2026-12-20"
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
+router: {"section": "Research method", "group": "Evidence and proof", "order": 43}
+---
+
+# Find local genealogy files with Everything
+
+Use Everything on Windows to search your local index. Start with the drive or folder where the record may be and a clue you remember from its filename or a page. Keep file indexing and search within verified local storage. A filename or text-search miss leaves the file’s existence unresolved.
+
+## Check which folders are indexed
+
+In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
+
+To search within a specific indexed folder, enter its full path with a trailing backslash. If the path contains spaces, put double quotes around the full path, including the final backslash, as in `"C:\Program Files\"`. Without the trailing backslash, `C:\Windows\Media` can also match `C:\Windows\Media2`. Check the paths of unexpected hits. [S2]
+
+## Search by filename
+
+For a literal search within filenames, turn off **Match Path** and **Regular Expressions** in the **Search** menu. If the active filter excludes files you need, double-click it on the right side of the status bar to disable it. If capitalization is uncertain and **Match Case** is on, clear it in the **Search** menu or double-click its active status-bar indicator, then rerun the same query. [S2 @2026-12-20]
+
+Search for a remembered filename fragment and scan the matches. If you remember a date from the filename, enter it in the same form to search it as text. Treat a filename miss as limited to the query, indexed locations and active settings. Keep plausible documents and scans in play when the clue may appear only on a page. [S2]
+
+With ordinary substring matching, try the remembered surname and given name joined as one term, then separate them with an unquoted space. Keep the index, filter and search options fixed as you compare results. For example, `abc123` looks for one continuous string. `abc 123` requires both fragments in any order and can match `123-abc`. To narrow a broad name search, add a term you expect in the filename, such as `school`. Remove it if the filename may omit it. [S3]
+
+A plain `jpg` query can match folder names and filenames with other extensions, and can miss `.jpeg` files. Check which hits are files and inspect their extensions. Use `ext:jpg` to require the whole `.jpg` extension or `ext:jpg;jpeg` to include both extensions. To require both an extension match and a filename fragment, add the fragment after an unquoted space. [S2] [S4]
+
+Double-click a candidate file in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
+
+## Search inside files
+
+Use `content:` to look for text inside files. Add a likely folder or extension to the same query to limit how many files Everything reads. For example, `*.pdf \downloads content:invoice` looks for `invoice` inside PDFs in a Downloads folder. Broaden the folder or extension and retry if that restriction may have excluded the file. [S2]
+
+Everything searches standard text files directly. For formats such as Word and PDF, it uses an installed IFilter to extract searchable text and falls back to reading the file as text if the filter is unavailable. Before relying on a miss, locate a representative file of the same type by filename or folder to confirm it is in scope. Search for a word you can see in that file. If you cannot retrieve visible text from a representative scan, keep the plausible scans and inspect their pages locally. [S2]
+
+## Sources
+
+[Source bibliography and credits](../sources/everything-local-genealogy-file-recovery.md).

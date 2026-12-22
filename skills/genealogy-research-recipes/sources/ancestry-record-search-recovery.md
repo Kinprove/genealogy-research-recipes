@@ -331,6 +331,10 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 
 - **S116:** Georgia Archives, [Colonial will books, 1754–1779](https://dlg.usg.edu/record/gaarchives_cwb), Digital Library of Georgia. Archival collection description read 2026-12-12. It identifies RG 049-01-005 as the official recorded will copies from the Royal Colony of Georgia. The catalogue description was checked without reviewing individual images.
 
+- **S117:** [genealogy-collections.cjh.org — Family History Collections → Collections Available to Search → Industrial Removal Office. Records, n](https://genealogy-collections.cjh.org/). Retrieved 2026-12-20 UTC. Family History Collections → Collections Available to Search → Industrial Removal Office. Records, n.d., 1899–1922, identifier line
+
+- **S118:** [redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees](https://redir.ancestry.help/hc/en-us/articles/53933348187923-Managing-Facts-Events-and-Sources-in-Trees). Retrieved 2026-12-20 UTC. Creating custom sources, prerequisite and steps 1–5, and Editing sources, steps 1–2 Retrieved 2026-12-20 UTC. Adding media and sources to facts and events, steps 1–2 and the Attach source bullet
+
 ## Credits
 
 - Roberta Estes, DNAeXplained, RootsTech 2024: DNA Academy and Ancestry Announcements, blog post, 2024-03-14, cited as S1 — All rights reserved; short attributed facts (adapted)
@@ -362,3 +366,5 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 - McDevitt and Irwin, cited as S112 — Rights retained by their owners, with a finding paraphrased (adapted)
 - Stacy Ashmore Cole, cited as S115 — Rights retained by the author, with the source citation paraphrased (adapted)
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
+- genealogy-collections.cjh.org — Family History Collections → Collections Available to Search → Industrial Removal Office. Records, n (S117) — Source material paraphrased with attribution (adapted)
+- redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees (S118) — Source material paraphrased with attribution (adapted)
