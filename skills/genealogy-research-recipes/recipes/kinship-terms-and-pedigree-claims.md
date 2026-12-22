@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 44}
+router: {"section": "Research method", "group": "Evidence and proof", "order": 46}
 ---
 
 # Interpret kinship terms before extending a pedigree

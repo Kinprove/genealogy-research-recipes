@@ -279,8 +279,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
 - `recipes/fan-club-record-audit.md` — Use the records of friends, associates and neighbors to distinguish people with the same name and test proposed connections.
-- `recipes/kinship-terms-and-pedigree-claims.md` — Evaluate nursing ties, attributed fatherhood and waka connections in family-history sources.
 - `recipes/eye-color-genealogical-evidence.md` — Date eye-color observations and assess what they can contribute to a parentage question.
+- `recipes/kinship-terms-and-pedigree-claims.md` — Evaluate nursing ties, attributed fatherhood and waka connections in family-history sources.
 
 ### AI and long projects
 

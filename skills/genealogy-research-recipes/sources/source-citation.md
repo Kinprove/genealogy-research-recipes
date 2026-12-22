@@ -209,17 +209,17 @@
 - **N21:** RootsMagic 11 Help, [Adding a source](https://help.rootsmagic.com/RM11/adding-a-source.html) (vendor help). Source type selection and templated source instructions read 2026-12-12. The help includes user-added templates in the source type list for new sources.
 - **N22:** RootsMagic Community, [Copy and Paste Entire Footnote From Source Tab Request](https://community.rootsmagic.com/t/copy-and-paste-entire-footnote-from-source-tab-request/14585) (community forum, 2025-09-03). Footnote selection and copying discussion read 2026-12-12. Participants describe both successful copying and a case where the preview text could not be selected. The thread supports checking selectability in the installed copy.
 
-- **S1:** [www.evidenceexplained.com — Public source text](https://www.evidenceexplained.com/node/1573). Retrieved 2026-12-22 UTC. Public source text
+- **S184:** [www.evidenceexplained.com — Public source text](https://www.evidenceexplained.com/node/1573). Retrieved 2026-12-22 UTC. Public source text
 
-- **S2:** [RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones](https://familylocket.com/rlp-438-review-of-mastering-genealogical-proof-2nd-edition-by-tom-jones/). Retrieved 2026-12-20 UTC. Public source passage
+- **S185:** [RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones](https://familylocket.com/rlp-438-review-of-mastering-genealogical-proof-2nd-edition-by-tom-jones/). Retrieved 2026-12-20 UTC. Public source passage
 
-- **S3:** [www.english-heritage.org.uk — commemorative plaques guidance pt1](https://www.english-heritage.org.uk/siteassets/home/visit/blue-plaques/propose-plaque/commemorative-plaques-guidance-pt1.pdf#page=67). Retrieved 2026-12-22 UTC. Physical PDF page 67
+- **S186:** [www.english-heritage.org.uk — commemorative plaques guidance pt1](https://www.english-heritage.org.uk/siteassets/home/visit/blue-plaques/propose-plaque/commemorative-plaques-guidance-pt1.pdf#page=67). Retrieved 2026-12-22 UTC. Physical PDF page 67
 
-- **S4:** [www.gro.gov.uk — Marriage Cert PDF](https://www.gro.gov.uk/gro/content/certificates/images/Marriage%20Cert%20PDF.pdf#page=1). Retrieved 2026-12-21 UTC. Physical PDF page 1
+- **S187:** [www.gro.gov.uk — Marriage Cert PDF](https://www.gro.gov.uk/gro/content/certificates/images/Marriage%20Cert%20PDF.pdf#page=1). Retrieved 2026-12-21 UTC. Physical PDF page 1
 
-- **S5:** [www.familyhistoryfanatics.com — managing ancestry sources](https://www.familyhistoryfanatics.com/managing-ancestry-sources). Retrieved 2026-12-22 UTC. Public source text
+- **S188:** [www.familyhistoryfanatics.com — managing ancestry sources](https://www.familyhistoryfanatics.com/managing-ancestry-sources). Retrieved 2026-12-22 UTC. Public source text
 
-- **S6:** [cms-z-assets.familysearch.org — i know i have it somewhere](https://cms-z-assets.familysearch.org/49/a7/99cc531dd1260ff428c388ec7659/i-know-i-have-it-somewhere.pdf#page=7). Retrieved 2026-12-21 UTC. Physical PDF page 7
+- **S189:** [cms-z-assets.familysearch.org — i know i have it somewhere](https://cms-z-assets.familysearch.org/49/a7/99cc531dd1260ff428c388ec7659/i-know-i-have-it-somewhere.pdf#page=7). Retrieved 2026-12-21 UTC. Physical PDF page 7
 
 ## Credits
 
@@ -263,9 +263,9 @@
 - Kinprove, bound marriage register citation guidance adapted from Nicole Elder Dyer and Elizabeth Shown Mills — Third-party rights remain with the rights holders. Short paraphrases with attribution (adapted)
 - Kinprove, citation-abbreviation guidance adapted from the Rugholm and Winther compilation, with a passage locator from Kofod's edition — Third-party rights remain with the rights holders. Short paraphrases with attribution (adapted)
 - Kinprove, local citation-field and media guidance adapted from GenealogiaFB, with the supporting standard, confidence guidance and inventory cited above — Third-party rights remain with the rights holders. Short paraphrases with attribution (adapted)
-- `www.evidenceexplained.com` — Public source text (S1) — Source material paraphrased with attribution (adapted)
-- RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones (S2) — Source material paraphrased with attribution (adapted)
-- `www.english-heritage.org.uk` — commemorative plaques guidance pt1 (S3) — Source material paraphrased with attribution (adapted)
-- `www.gro.gov.uk` — Marriage Cert PDF (S4) — Source material paraphrased with attribution (adapted)
-- `www.familyhistoryfanatics.com` — managing ancestry sources (S5) — Source material paraphrased with attribution (adapted)
-- cms-z-assets.familysearch.org — i know i have it somewhere (S6) — Source material paraphrased with attribution (adapted)
+- `www.evidenceexplained.com` — Public source text (S184) — Source material paraphrased with attribution (adapted)
+- RLP 438 – Review of Mastering Genealogical Proof, 2nd Edition by Tom Jones (S185) — Source material paraphrased with attribution (adapted)
+- `www.english-heritage.org.uk` — commemorative plaques guidance pt1 (S186) — Source material paraphrased with attribution (adapted)
+- `www.gro.gov.uk` — Marriage Cert PDF (S187) — Source material paraphrased with attribution (adapted)
+- `www.familyhistoryfanatics.com` — managing ancestry sources (S188) — Source material paraphrased with attribution (adapted)
+- cms-z-assets.familysearch.org — i know i have it somewhere (S189) — Source material paraphrased with attribution (adapted)

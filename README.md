@@ -217,8 +217,8 @@ rule, look under both its present-day country and the state that held it at the 
 - [Interpret signatures and marks in historical records](skills/genealogy-research-recipes/recipes/historical-signature-evidence.md)
 - [Identify and interpret LGBTQ family-history evidence](skills/genealogy-research-recipes/recipes/lgbtq-historical-family-evidence.md)
 - [Audit identities using the FAN principle](skills/genealogy-research-recipes/recipes/fan-club-record-audit.md)
-- [Interpret kinship terms before extending a pedigree](skills/genealogy-research-recipes/recipes/kinship-terms-and-pedigree-claims.md)
 - [Using eye-color observations in genealogy](skills/genealogy-research-recipes/recipes/eye-color-genealogical-evidence.md)
+- [Interpret kinship terms before extending a pedigree](skills/genealogy-research-recipes/recipes/kinship-terms-and-pedigree-claims.md)
 
 #### AI and long projects
 

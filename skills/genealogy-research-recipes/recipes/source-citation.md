@@ -363,7 +363,7 @@ FamilySearch, include the provider and the specific item URL in the access layer
 If you start with an AI-generated template, fill the placeholders locally and leave unverified
 locators unresolved [B31].
 
-If an Ancestry census image you inspected shows that the index gives the wrong name or the database extract gives the wrong age, append a brief note describing the discrepancy to the image citation. [S1]
+If an Ancestry census image you inspected shows that the index gives the wrong name or the database extract gives the wrong age, append a brief note describing the discrepancy to the image citation. [S184]
 
 When a reference note in a local report draft cites AI-generated text, identify the tool,
 the company that made it and the date the response was generated. Give the prompt or a brief
@@ -565,7 +565,7 @@ dedicated source and citation fields. Check for the volume in the source list. R
 the specific event’s citation and verify its entry locator. When the report uses footnotes,
 verify that event’s footnote as well [B180].
 
-Use the chapter-end citation exercises in the second edition of *Mastering Genealogical Proof* to evaluate selected citations from the proof arguments in Appendices A and B. For each citation, answer the five questions about who, what, when, where the source is and where in it the evidence appears. Compare your reasoning with the book’s answers. [S2]
+Use the chapter-end citation exercises in the second edition of *Mastering Genealogical Proof* to evaluate selected citations from the proof arguments in Appendices A and B. For each citation, answer the five questions about who, what, when, where the source is and where in it the evidence appears. Compare your reasoning with the book’s answers. [S185]
 
 Give a parish or notarial volume a display title that identifies it in the local source
 list and report. Use the distinguishing details, such as parish, shelfmark, record type
@@ -612,9 +612,9 @@ Attach the citation or its local handle to each extracted observation. Preserve 
 reading, its field role and any uncertain letters in the working packet. Link additional pages
 and annotation or outcome records through their own locators.
 
-When a street number changes across dated entries, compare the sequence of residents in street directories and rate books. Keep the addresses as recorded and give each inspected entry its own locator. Cite the comparison with any conclusion that two numbers identify the same building. Leave the address match open if the entries fail to link the sites. Before inferring a move, find evidence that places the same person at distinct sites. [S3]
+When a street number changes across dated entries, compare the sequence of residents in street directories and rate books. Keep the addresses as recorded and give each inspected entry its own locator. Cite the comparison with any conclusion that two numbers identify the same building. Leave the address match open if the entries fail to link the sites. Before inferring a move, find evidence that places the same person at distinct sites. [S186]
 
-English Heritage reports that comparing residents in directories and rate books traced the old no. 7 Craven Street in London to no. 36 through two renumberings. [S3]
+English Heritage reports that comparing residents in directories and rate books traced the old no. 7 Craven Street in London to no. 36 through two renumberings. [S186]
 
 When a surname extract covers several people on the same dated tax list, cite the dated list
 once for the group in the local research log [B164] [B165]. When a finding in the local report
@@ -636,9 +636,9 @@ Use the controls actually exposed to attach it only to facts the item supports, 
 reopen each fact's source association to check the citation and its target. Keep the
 repository (holder) distinct from the source's author or publisher.
 
-For a civilly registered marriage in England or Wales, compare the General Register Office index entry with the certificate copy you consulted. Once the match is verified, record the indexed name, registration district and reference fields the verified index entry actually shows for that registration period as a separate locator in the local citation. For marriages before civil registration, use the relevant parish or other record locator instead. Keep the ceremony date and the identification of the certificate copy in their own fields. Omit the index locator while the match remains unverified. [S4]
+For a civilly registered marriage in England or Wales, compare the General Register Office index entry with the certificate copy you consulted. Once the match is verified, record the indexed name, registration district and reference fields the verified index entry actually shows for that registration period as a separate locator in the local citation. For marriages before civil registration, use the relevant parish or other record locator instead. Keep the ceremony date and the identification of the certificate copy in their own fields. Omit the index locator while the match remains unverified. [S187]
 
-When a child’s marriage certificate explicitly records the father’s occupation, identify it in the local citation as the child’s marriage certificate. Give the occupation a date only when the evidence supports it. [S4]
+When a child’s marriage certificate explicitly records the father’s occupation, identify it in the local citation as the child’s marriage certificate. Give the occupation a date only when the evidence supports it. [S187]
 
 **Privacy gate:** <!-- privacy-gate: publish --> Before entering the citation, clear all identifying data for the verified father’s Ancestry profile and its tree audience, including the father’s and child’s names, the occupation, certificate dates and places, and any locators or excerpts. Obtain explicit user approval for the save and permission from each person who may be living whose information would be disclosed. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
@@ -646,14 +646,14 @@ When a child’s marriage certificate explicitly records the father’s occupati
 
 **Privacy gate:** <!-- privacy-gate: link --> Before entering or changing the citation, clear its complete contents and its link to the father’s occupation for the verified Ancestry profile and tree audience. Include all identifying data, such as the father’s and child’s names, occupation, dates, places, certificate locators and excerpts. Obtain explicit user approval for the link and permission from each person who may be living whose information would be disclosed. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-A previously demonstrated Ancestry workflow saved a citation before adding the fact. Confirm the intended father’s profile and verify that the current editor supports each step. Keep the work local if you cannot verify the fields, access, audience or permissions. Check for an existing occupation fact matching the supported wording and date. If it is missing, first enter and save the citation on the father’s profile and add the supported occupation fact. Otherwise select the matching fact. Open the saved citation for editing or enter a new citation if needed, select that fact and save the association. Reopen the occupation fact to verify the citation and its target. [S5]
+A previously demonstrated Ancestry workflow saved a citation before adding the fact. Confirm the intended father’s profile and verify that the current editor supports each step. Keep the work local if you cannot verify the fields, access, audience or permissions. Check for an existing occupation fact matching the supported wording and date. If it is missing, first enter and save the citation on the father’s profile and add the supported occupation fact. Otherwise select the matching fact. Open the saved citation for editing or enter a new citation if needed, select that fact and save the association. Reopen the occupation fact to verify the citation and its target. [S188]
 
 Historical example: Family History Fanatics, [external-source citations](https://www.youtube.com/watch?v=0nbKvYysxn0)
 (2023-02-06); the demonstrated screen controls are not a current interface contract.
 
 **Privacy gate:** <!-- privacy-gate: publish --> Verify the intended Ancestry profile, the exact event fields and the tree audience. Clear all identifying data in the label and event details, including any names, dates, places and details identifying the couple, their parents or the certificate copy holder. Obtain explicit user approval for the entry and permission from each person who may be living whose information would be disclosed. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-The training syllabus about Ancestry shows a list of timeline event types and a **Custom Event** option. Choose a listed type when one fits. Use the custom procedure only when no listed type fits and the editor you are using offers the controls shown. Keep the draft local if you cannot verify the profile, fields, access, audience or permissions. Select **Custom Event**, enter a label and the supported event details, and click **ADD**. Reopen the timeline to check the saved event on the intended profile. [S6]
+The training syllabus about Ancestry shows a list of timeline event types and a **Custom Event** option. Choose a listed type when one fits. Use the custom procedure only when no listed type fits and the editor you are using offers the controls shown. Keep the draft local if you cannot verify the profile, fields, access, audience or permissions. Select **Custom Event**, enter a label and the supported event details, and click **ADD**. Reopen the timeline to check the saved event on the intended profile. [S189]
 
 Two providers can display the same underlying record. Preserve both access paths without
 counting them as independent corroboration. Use
