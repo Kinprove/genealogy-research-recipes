@@ -11,7 +11,7 @@ handoff: ["jewish-wimpel-inscription-and-provenance", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Records by type", "group": "Deaths, burials and memorials", "order": 3723}
+router: {"section": "Records by type", "group": "Deaths, burials and memorials", "order": 3725}
 ---
 
 # Read Hebrew Gravestone Inscriptions
@@ -30,13 +30,13 @@ Check the closing on each inscription, including each half of a shared marker. I
 
 Copy each date with the words that identify birth, death or burial. In the Alba Iulia study, Sinay’s inscription gives one date for both death and burial. Feiga’s inscription gives a death date, and the suggested Sunday burial remains an inference pending a burial record. If two dates appear to describe the same event, retain both readings and check their calendar conventions before reconciling them. [S6]
 
-Identify what each number counts before converting the date. If it counts a day of a holiday, use the applicable holiday's starting date to resolve the Hebrew month and day. For Hanukkah counted from 25 Kislev, the fourth day is 28 Kislev; for Pesach counted from 15 Nissan, the seventh day is 21 Nissan. Leave unclear letters unresolved and use a civil date on the stone to check a doubtful reading only if both dates describe the same event. [S2]
+Identify what each number counts before converting the date. If it counts a day of a holiday, use the applicable holiday's starting date to resolve the Hebrew month and day. For Hanukkah counted from 25 Kislev, the fourth day is 28 Kislev; for Pesach counted from 15 Nissan, the seventh day is 21 Nissan. Leave unclear letters unresolved and use a civil date on the stone to check a doubtful reading only if both dates describe the same event, and compare them on one calendar. [S2]
 
 Copy the Hebrew year letters and record their numerical sum separately. In JewishGen’s example, תרפג gives 400 + 200 + 80 + 3 = 683. Check whether a carved ה already supplies the millennium. Add 5,000 to a shortened year only when the notation and chronology support it. If the millennium remains uncertain, leave the full year and civil conversion open. [S4] [S2]
 
 ## Convert and check the date
 
-If a legible weekday or civil date accompanies a complete Hebrew date for the same event, record each as written and identify which calendar it uses. A Hebrew date begins at sunset, so it covers the evening of one civil day and the daytime of the next. Its Hebrew weekday is the one that matches the daytime civil date, including during the opening evening. Check a Hebrew weekday against that weekday alone. Check an independently stated civil date or civil weekday against both civil days. If the convention is unclear, leave the match unresolved. If a check fails, recheck the event wording, date reading and calendar convention, and keep any mismatch in your notes. For the event date, use the preceding civil date when the evidence places the event in that opening evening. Use the converter’s date when it places the event in the following daytime. If timing is unresolved, keep both civil dates as possibilities. [S1] [S4] [S7] [S8]
+If a legible weekday or civil date accompanies a complete Hebrew date for the same event, record each as written and identify which calendar it uses. A Hebrew date begins at sunset, so it covers the evening of one civil day and the daytime of the next. Its Hebrew weekday is the one that matches the daytime civil date, including during the opening evening. Check a Hebrew weekday against that weekday alone. Keep a civil date as written, with its calendar. Put it on the converter’s Gregorian calendar before you compare it, since a Julian date for the same day has a different number. Then check the independently stated civil date or civil weekday against both civil days. If the convention is unclear, leave the match unresolved. If a check fails, recheck the event wording, date reading and calendar convention, and keep any mismatch in your notes. For the event date, use the preceding civil date when the evidence places the event in that opening evening. Use the converter’s date when it places the event in the following daytime. If timing is unresolved, keep both civil dates as possibilities. [S1] [S4] [S7] [S8]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Hebcal receives the entered date. Verify the destination and current lookup, keep names and images local, and clear the exact identifying data in the date and any required living-person permission through the [privacy gate](../SKILL.md#privacy-gate) before entry. If the user declines, or the access or disclosure scope cannot be verified, do not enter the date; use a local calendar reference.
 

@@ -22,6 +22,10 @@ Use this after a pre-Expulsion Port Royal record or site report identifies a hou
 
 Use Brenda Dunn’s *Acadian Architecture in Port-Royal* to locate the early engineer’s observations and the separate Belleisle and Melanson excavation accounts. Record whether a feature comes from a contemporary written description, an excavated building phase or the author’s interpretation. Carry a feature from a neighbouring dwelling only as a comparison [S1] [S2].
 
+## Read the outdoor cooking scene
+
+The author of *At the Acadian Table* reads the inset as showing an outdoor cauldron suspended by chains over a fire. Based on the available excerpt, the post credits the painting to Samuel Scott and the underlying 1751 drawing to John Henry Bastide. Check the detail in a clear reproduction and use the scene as a comparison unless separate evidence links it to the dwelling. If you consult either work independently, cite that version with its catalogue date and any attribution qualifiers. This guidance is based on the available excerpt. [S4, S5]
+
 ## Read the room, frame and finish separately
 
 Read *cabinets* in the cited Port Royal descriptions as small rooms that could be formed with movable board partitions. Where the source describes *lambrissage*, record interior panelling and leave the finish open beyond what the description specifies. Dunn allows that the panelling may have consisted of plain boards [S1] [S2].

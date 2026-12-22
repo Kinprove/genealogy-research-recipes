@@ -10,7 +10,7 @@ guardrails: [{"id": "LOCAL-REPOSITORY-UNCATALOGUED-HOLDINGS-01", "text": "Treat 
 handoff: []
 checked: null
 checked_basis: null
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": [], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Research method", "group": "Search coverage and name searches", "order": 90}
 ---
 
@@ -28,6 +28,7 @@ to weigh a compiler's knowledge and conclusions.
 ## Contents
 
 - Bound what the empty catalogue covers
+- Check online volume coverage
 - Check library guides and newspaper holdings
 - Ask about four categories by name
 - Check society and museum collections
@@ -44,6 +45,14 @@ holdings. Do not write "not held", "nothing found" or "searched [repository]" on
 The presenters describe vertical files as donated material that often never enters the card catalogue
 or indexed collection [S6], [S9]. They also describe accessioned donations waiting on shelves without
 being processed, filmed or put online [S1], [S2], [S3].
+
+## Check online volume coverage
+
+After a FamilySearch name-search miss, browse **Explore Historical Images**. Use the place, record type, dates and volume details where shown to choose image groups. Check the volume labels or pages for the locality and years they cover, and log the pages you actually inspected. [S81 @2026-12-21]
+
+In Essex Archives Online’s parish register list, select the parish’s initial, then the parish and church. Match the register type and years and check the format. A register covering several event types can appear more than once under the same reference. [S82 @2026-12-20]
+
+Use **View** for entries marked **digital images** if you have online access. For microfiche, microfilm or originals, **View** opens the catalogue entry. Keep the volume reference and listed format as a retrieval lead until you inspect the relevant pages. [S82 @2026-12-20]
 
 ## Check library guides and newspaper holdings
 
@@ -123,9 +132,23 @@ aids under both society names for the collection and follow any transfer notice 
 different holder. If the finding aids give no destination, ask the successor where the
 collection went [S22, S44].
 
+**Privacy gate:** <!-- privacy-gate: contact --> Clear all identifying data before sending the sender’s authorised name and reply address, the funeral home’s name if known, the locality, the target month and year, and the public sources checked to the local historical society’s staff through its verified inquiry channel. Ask only for a referral and keep family details local. Obtain permission from every living person identified in the inquiry as an additional condition. Keep the inquiry local if the destination, reply scope, access or permissions remain unclear. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Based on the available excerpt, if a funeral-home register remains unlocated and the user approves the exact inquiry, ask the local historical society for a referral to a custodian who may hold it. Keep the inquiry brief and name the public sources you already checked. This guidance is based on the available excerpt. [S85]
+
+Based on the available excerpt, in a published Doña Ana County, New Mexico, case, a historical society volunteer contacted someone with access to privately held records. The referral led to a June 1934 funeral-home register entry. This guidance is based on the available excerpt. [S85]
+
 Use the society's collection summaries and partial indexes to name the relevant series or file
 when you ask about material absent online. If the society runs a museum, ask the archivist about
 off-display records and whether to request a lookup or book a research appointment [S22–S25].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Clear all identifying data before submitting the public town name and the word *Heimatmuseum* to Google Search for public museum listings. Obtain permission from any living person whose identifying data would be sent as an additional condition. Keep personal names and private research details local. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a known German or Austrian hometown, search Google for the town name and *Heimatmuseum*. Check whether a museum serves the town and what research or contact options it publishes. [S84]
+
+**Privacy gate:** <!-- privacy-gate: contact --> Before contacting the museum, clear all identifying data in the inquiry. Send only the sender’s authorised name and reply address, the historical town and the period to the museum’s staff through its verified public research inquiry channel. Limit the reply sought to collection descriptions or repository referrals. Obtain permission from every living person identified in the inquiry as an additional condition and apply the record-request rules if the inquiry concerns anyone who may be living. Keep the inquiry local if the destination, reply scope, access or permissions remain unclear. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the museum has a verified public research inquiry channel and the user has approved the exact message, ask its staff which materials cover the town and period or which repository to check next. [S84]
 
 For someone associated with the Cassia County Historical Society and Museum in Idaho, use the
 scrapbooks described in Bunker's collection guide as a lead [S80]. Browse the pages about the
@@ -181,6 +204,10 @@ When a county website gives no catalogue coverage for the historical series you 
 likely holding office directly. Ask who holds the volumes for the target years, where they are
 stored, and where you can consult them [S64]. Log each reply against the office, series and years
 it covers.
+
+Saint Peter’s Chapter transferred part of its archive to the Vatican Apostolic Library in 1940. Whole series and individual units entered the deposit at different times. [S86]
+
+As of December 2026, the Basilica lists the parish’s *Status Animarum* for 1547–1926 among the records retained by the Chapter Archive. For a specific unit, check its exact shelfmark against item records or inventories for the Vatican Apostolic Library deposit and the Chapter Archive. A fonds description or an online viewer entry alone leaves the unit’s physical custody open. [S86 @2026-12-20]
 
 In Love County, Oklahoma, start with the County Clerk for recorded deeds [S65 @2026-12-12], the
 County Treasurer for property-tax inquiries [S66 @2026-12-12], and the Court Clerk for District
@@ -242,6 +269,8 @@ not held; unanswered. The presenters say some archives allow patrons to view unp
 and others refuse outright [S2], [S3]. A refusal or no reply is not absence. Keep that material on the
 worklist as unsearched, with the collection named as staff described it [S2]. An accession inventory
 tells you what the archivist recorded on intake, not what the boxes actually contain.
+
+FamilySearch says image access depends on record custodians and applicable legal requirements. After a name-search miss, keep relevant volumes you could not inspect on the worklist as unsearched. Record each volume reference and check the collection description and any viewing notice. Distinguish a volume outside the online collection from one whose images are included but restricted. Leave the reason open if coverage or access is unclear. [S83 @2026-12-21]
 
 Check whether the repository has digitized any vertical files, but do not assume it has. The
 presenters say most remain on site only, with some exceptions [S6], [S10].

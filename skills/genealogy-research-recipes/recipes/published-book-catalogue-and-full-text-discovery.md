@@ -342,6 +342,8 @@ without evidence that it applies there.
 
 **Look for people named inside someone else's sketch.** A county-history sketch named Effie Barnes as the daughter of John and Emma even though Barnes was absent from the table of contents. A separate surname hit appeared on a church membership list [S8]. Record the page and whether it names a relative or a church member, then follow the appropriate family or congregation records.
 
+Based on the available excerpt, in the Wood County, Ohio, history, look for Samuel C. Dimick’s sketch. The quoted passage names Chester as his father, gives Chester’s birth as 6 July 1802, and describes Chester’s father Samuel as a native of Dorchester, Massachusetts. Match the volume to its title page and read the full sketch to resolve Chester’s birthplace. Verify both parent–child links and the elder Samuel’s origin separately. Use the reported aid to the Colonies as a lead to contemporary records and leave his role open. This guidance is based on the available excerpt. [S592]
+
 **When the ancestor has no sketch, look for each child's.** A child's biography may name a parent who has no entry [S44]. Search the index and full text for each child and each daughter's husband. A sketch indexed under the husband's name can identify his wife's parents [S8]. Treat the relationship, origin and migration reported by a county history as leads until independently verified [S45]. Follow [section 8](#8-treat-snippets-incidental-mentions-and-transcriptions-as-leads).
 
 **If the immigrant lacks a named sketch, extend the search to documented later descendants.** The Maine examples described in the Bangor Daily News include parents' and earlier generations' origins inside descendants' biographies [S53]. Extract the literal origin statement, whose ancestor it concerns and the relationship asserted. Use it to choose an origin search; a sketch does not guarantee an exact birth town [S57].
@@ -726,6 +728,8 @@ verified here; use the procedure to check the actual case rather than copy its e
 ## 6. Open the copy and cite the real host
 
 **Verify a claimed digital copy.** A result advertising a free copy of the 1964 Tanner book led to advertisements [S6]. Open the title page and the relevant printed page. If neither is available, record the listing as a lead and try a library holding.
+
+In an accessible Ancestry compiled family history, use the filmstrip or left and right arrow keys where available to read the surrounding pages and follow the entry to its end. Confirm the edition on the title page. Record each detail’s printed page if numbered and keep the viewer image number separately. [S591 @2026-12-22]
 
 **Identify the Litteraturbanken format before interpreting a search or copying a page number.** Searchable e-texts are proofread, and searchable facsimiles use OCR [S329 @2026-12-11]. For a Fraktur facsimile, use the contents and page images to inspect the relevant span after an OCR miss. Lewenhaupt's *Karl XII:s officerare* has a facsimile viewer with both controls [S330 @2026-12-11]. For a numbered e-text such as Geijer's *Minnen* [S331 @2026-12-11], match the edition and the passage to the printed page in a scan before citing a print locator. Kyläkoski used that comparison for Geijer [S328 @2026-12-11].
 

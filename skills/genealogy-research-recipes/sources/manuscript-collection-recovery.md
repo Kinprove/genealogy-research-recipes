@@ -209,7 +209,7 @@ The two Tanner talks give conflicting extents and family relationships for the s
 
 - **S130:** Discover Stafford, [Additional Resources](https://discoverstafford.org/museum/additional-resources/). Museum bibliography entry for *Laying the Hoe* read 2026-12-11. It identifies the Accokeek Furnace business ledger, dates it to 1749–1760 and describes a transcription. The entry does not specify whether a disc comes with any particular copy or whether the disc contains page images.
 
-- **S131:** MyHeritage, [My Ancestor Survived the Civil War and Wrote It All Down in His Diaries](https://blog.myheritage.com/2026/06/my-ancestor-survived-the-civil-war-and-wrote-it-all-down-in-his-diaries/), 17 June 2026. Community article read at its magazine redirect 2026-12-11. The article quotes Henry W. Tisdale naming Sgt. John K. Hull near Jackson in July 1863, with Hull’s regiment supplied in brackets. It also names Cpl. Benjamin F. Pratt in its account of the March 1865 exchange near Wilmington. The complete online diary could not be opened.
+- **S131:** MyHeritage, [My Ancestor Survived the Civil War and Wrote It All Down in His Diaries](https://blog.myheritage.com/2026/06/my-ancestor-survived-the-civil-war-and-wrote-it-all-down-in-his-diaries/), 17 June 2026. Community article read at its magazine redirect 2026-12-11. The article quotes Henry W. Tisdale naming Sgt. John K. Hull near Jackson in July 1863, with Hull’s regiment supplied in brackets. It also names Cpl. Benjamin F. Pratt in its account of the March 1865 exchange near Wilmington. The complete online diary could not be opened. Retrieved 2026-12-20 UTC. Public source passage
 
 - **S132:** Lawrence Van Alstyne, [Diary of an Enlisted Man](https://www.gutenberg.org/cache/epub/40890/pg40890-images.html), 1910. Dated entries in the Project Gutenberg edition read 2026-12-11. The 29 December 1862 entry names a sick soldier and gives his company. The 1 January 1863 entry reports his death the previous night. The 22 July 1863 entry attributes a report of a soldier’s death to a newspaper. The edition is a transcription of the printed diary.
 
@@ -441,7 +441,7 @@ The two Tanner talks give conflicting extents and family relationships for the s
 
 - **S246:** Nicole Elder Dyer and Diana Elder, Research Like a Pro, [RLP 354: Ancestors’ Journals – Phinehas Richards in Church Archives](https://www.youtube.com/watch?v=Izys5HQSnOA), 21 April 2025. Episode transcript read on Family Locket 2026-12-12. At 11:50–12:50 Dyer describes following a chapter in *Richards Family History* to the journal and finding it in the wider family papers. She speaks tentatively about a separate collection. The check used the publisher’s transcript because the YouTube watch page did not open.
 
-- **S247:** Church History Library, [Answers to Common Questions About the Church History Catalog](https://churchhistorylibrary.churchofjesuschrist.org/catalog/common-questions?lang=eng). Catalogue help under *Collections* read 2026-12-12. It describes the **Browse Collection** tab and the expandable **Collection Contents** list. The check covered the documented navigation.
+- **S247:** Church History Library, [Answers to Common Questions About the Church History Catalog](https://churchhistorylibrary.churchofjesuschrist.org/catalog/common-questions?lang=eng). Catalogue help under *Collections* read 2026-12-12. It describes the **Browse Collection** tab and the expandable **Collection Contents** list. The check covered the documented navigation. Retrieved 2026-12-20 UTC. General Library and Catalog, “How do I search in the Church History Catalog?”, Tooele and Australian Mission example. The following question describes the Genre filter for journals.
 
 - **S248:** Church History Biographical Database, [Transcript for Phinehas Richards, Diary, 1837 April–1871 March](https://history.churchofjesuschrist.org/chd/transcript?name=transcript-for-phinehas-richards-diary-1837-april-1871-march-phinehas-richards). Transcript heading and 1848 entries read 2026-12-12. The heading places the diary under *Phinehas Richards papers, 1837–1874* within *Richards family collection, 1837–1961*. This check used the database transcript and its collection path. The catalogue image viewer did not yield readable images.
 
@@ -603,6 +603,8 @@ The two Tanner talks give conflicting extents and family relationships for the s
 
 - **S327:** Erik Brejl, [Private personarkiver S](https://www.brejl.dk/privatS.html). Frozen published text read 2026-12-20. Part 2 of 2, no. 2058, items 2–3. The appointment is dated 2 April 1812 and the separately numbered clergy-list copy is described as undated. The originals and hymnbook were outside the check.
 
+- **S328:** [ead-pdfs.library.yale.edu — Yale Joseph Brodsky papers GEN MSS 613, Series XI, Masha Vorobiov Papers, b.190 f.4141–4142, printed](https://ead-pdfs.library.yale.edu/784.pdf#page=161). Retrieved 2026-12-22 UTC. Yale Joseph Brodsky papers GEN MSS 613, Series XI, Masha Vorobiov Papers, b.190 f.4141–4142, printed p.161, uncertain service attribution and date 1996?.
+
 ## Credits
 
 - Shari Rabin, the Center for Jewish History, the University of Georgia Libraries, the Southern Jewish Historical Society and the Routledge editors (S314–S318) — Rights unreviewed, with attributed paraphrases of the transcript excerpt and source descriptions (adapted)
@@ -699,3 +701,4 @@ The two Tanner talks give conflicting extents and family relationships for the s
 - University of New Brunswick Libraries (S325) — Microfilm and originals catalogue details paraphrased with source attribution (adapted)
 - Paula Peixoto (S326) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
 - Erik Brejl (S327) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- ead-pdfs.library.yale.edu — Yale Joseph Brodsky papers GEN MSS 613, Series XI, Masha Vorobiov Papers, b.190 f.4141–4142, printed (S328) — Source material paraphrased with attribution (adapted)

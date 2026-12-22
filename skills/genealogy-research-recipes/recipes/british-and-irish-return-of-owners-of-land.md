@@ -34,7 +34,7 @@ To check a Scottish county or borough annual value, start with the valuation rol
 
 The digitised text of the Irish introduction dates the instructions to 10 February 1873 and receipt of the last return to November 1875. Check the printed page for those dates and the imprint separately. To date an individual’s interest, look for a dated union return, valuation or rate-book entry. Record what the document dates and the role it names. A valuation or rate book may identify the immediate lessor. [S6]
 
-For a joint holding in the Irish return, copy each named owner’s name, address and any stated share. The instructions called for allocating shares where practicable, so leave an unstated share open. If a valuation or rate book also names the person as owner, check whether the interest it records meets the return’s definition of owner. Leave the ownership reference date open unless an original instruction or schedule expressly sets it for the return you are using. [S6]
+For a joint holding in the Irish return, copy each named owner’s name, address and any stated share. The instructions, read here as digitised OCR text, called for allocating shares where practicable, so leave an unstated share open. Check that rule on the printed page. If a valuation or rate book also names the person as owner, check whether the interest it records meets the return’s definition of owner. Leave the ownership reference date open unless an original instruction or schedule expressly sets it for the return you are using. [S6]
 
 ## Read the acreage and rental
 
