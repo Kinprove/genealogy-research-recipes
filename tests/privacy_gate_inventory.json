@@ -20358,7 +20358,7 @@
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search the collection by the child’s name.",
+  "action": "Have the researcher manually search the collection by the child’s name.",
   "checkpoint": "Verify the Rochester baptism collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
@@ -20370,7 +20370,7 @@
   "recipe": "myheritage-historical-record-search.md"
  },
  {
-  "action": "Search the Rochester burial collection by the deceased person’s name.",
+  "action": "Have the researcher manually search the Rochester burial collection by the deceased person’s name.",
   "checkpoint": "Verify the Rochester burial collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.",
   "kind": "third-party-tool",
   "recipe": "myheritage-historical-record-search.md"
@@ -20521,7 +20521,7 @@
  },
  {
   "action": "send the cleared page-and-line correction to ChatGPT",
-  "checkpoint": "Before sending a correction, verify the exact ChatGPT conversation receiving it through OpenAI, the required mode, access and exact return scope. Apply the consumer-chat rule to the entire correction, page and line locators, any source material supplied again and all context the conversation can use. Clear all identifying data in those combined inputs and obtain permission from each living or possibly living person they could identify. Keep the correction local if the destination, context, access, return scope or required permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material.",
+  "checkpoint": "Before sending a correction, verify the exact ChatGPT conversation receiving it through OpenAI, the required mode, access and exact return scope. Apply the consumer-chat rule to the entire correction, page and line locators, any source material supplied again and all context the conversation can use. Clear all identifying data in those combined inputs and obtain permission from each living or possibly living person they could identify. Keep the correction local if the destination, context, access, return scope or required permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Verify the exact transcription draft and necessary source pages in that verified conversation. If either is absent, clear the precise copy and filename and any text or attachment needed to supply it, together with the correction. Keep the revision local if the required material or conversation cannot be verified.",
   "kind": "third-party-tool",
   "recipe": "ai-for-documentary-records.md"
  },
@@ -20546,6 +20546,12 @@
  {
   "action": "attach only the verified cleared display copy",
   "checkpoint": "Verify reuse rights for the scan and display copy, the exact Gemini account and conversation receiving the prompt through Google, who can access the material, and exactly what Gemini can return. Apply the consumer-chat rule where applicable. Clear the complete follow-up prompt, original scan, prior restoration, conversation history and any other context or files available to the run, including all identifying data. Also obtain permission from each living or possibly living person the combined material could identify. Keep the repair local if rights, destination, access, context, return scope or permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Verify the actual cleared display copy and its filename, the attachment control and the exact conversation before selecting or attaching that copy. Keep the repair local if the image cannot be supplied in the verified conversation.",
+  "kind": "upload",
+  "recipe": "ai-for-documentary-records.md"
+ },
+ {
+  "action": "supply only the verified and cleared draft and source pages",
+  "checkpoint": "Before sending a correction, verify the exact ChatGPT conversation receiving it through OpenAI, the required mode, access and exact return scope. Apply the consumer-chat rule to the entire correction, page and line locators, any source material supplied again and all context the conversation can use. Clear all identifying data in those combined inputs and obtain permission from each living or possibly living person they could identify. Keep the correction local if the destination, context, access, return scope or required permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Verify the exact transcription draft and necessary source pages in that verified conversation. If either is absent, clear the precise copy and filename and any text or attachment needed to supply it, together with the correction. Keep the revision local if the required material or conversation cannot be verified.",
   "kind": "upload",
   "recipe": "ai-for-documentary-records.md"
  }

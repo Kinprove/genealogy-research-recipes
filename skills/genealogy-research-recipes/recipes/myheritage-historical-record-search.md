@@ -310,7 +310,7 @@ For a Cheshire burial, MyHeritage’s 2024 release listed **England, Cheshire Bi
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Rochester baptism collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-For a baptism in Kent’s Archdeaconry of Rochester, MyHeritage announced coverage spanning 1560–1915 in 2024. Confirm the parish and year in the baptism collection and check access. Search the collection by the child’s name. Compare candidates using the parents’ names and the recorded residence. Verify the details against the parish register, keeping the birth date, baptism date, baptism place and residence separate. Leave unreported details open. The description is based on the available excerpt of the 2024 announcement. [S332]
+A publisher search-result snippet from MyHeritage’s 2024 announcement describes baptism coverage for Kent’s Archdeaconry of Rochester spanning 1560–1915 [S332†]. Confirm the parish and year in the baptism collection and check access. Have the researcher manually search the collection by the child’s name. Compare candidates using the parents’ names and the recorded residence. Verify the details against the parish register, keeping the birth date, baptism date, baptism place and residence separate. Leave unreported details open.
 
 In **France, Church Marriages and Civil Marriages**, open the image and identify whether it
 shows banns, a church marriage or a civil act [S110 @2026-11-22] [S108 @2026-11-22] [S109 @2026-11-22]. Use a banns entry to look for
@@ -485,7 +485,7 @@ certificate search open.
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the Rochester burial collection’s return scope and account access. Clear the exact identifying search terms and destination through the [privacy gate](../SKILL.md#privacy-gate) before entry, including permission for any living person identified. Keep uncleared queries local.
 
-MyHeritage’s 2024 announcement described burial registers for Kent’s Archdeaconry of Rochester starting in 1538. Confirm the target parish and year in the collection and check access. Search the Rochester burial collection by the deceased person’s name. Check the register entry for residence, burial date and place, and any named parents or spouse. Record a death date only if the entry states it separately. The description is based on the available excerpt of the 2024 announcement. [S332]
+A publisher search-result snippet from MyHeritage’s 2024 announcement describes burial registers for Kent’s Archdeaconry of Rochester starting in 1538 [S332†]. Confirm the target parish and year in the collection and check access. Have the researcher manually search the Rochester burial collection by the deceased person’s name. Check the register entry for residence, burial date and place, and any named parents or spouse. Record a death date only if the entry states it separately.
 
 When a global search for a birth record returns too many hits, choose **Birth, Marriage & Death**
 in the left-hand results panel and narrow to a relevant collection if needed

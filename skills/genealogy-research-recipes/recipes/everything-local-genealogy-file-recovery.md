@@ -22,7 +22,7 @@ Use Everything on Windows to search your local index. Start with the drive or fo
 
 In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
 
-To search within a specific indexed folder, enter its full path with a trailing backslash. If the path contains spaces, put double quotes around the full path, including the final backslash, as in `"C:\Program Files\"`. Without the trailing backslash, `C:\Windows\Media` can also match `C:\Windows\Media2`. Check the paths of unexpected hits. [S2]
+To search within a specific indexed folder, enter its full path with a trailing backslash. If the path contains spaces, put double quotes around the full path, including the final backslash, as in `"C:\Program Files\"`. Without the trailing backslash, `C:\Windows\Media` can also match `C:\Windows\Media2`. On a mixed index, include the full verified local folder path in every filename and content query and every retry. Verify the actual path of selected results, including expected filenames, before opening them. [S2]
 
 ## Search by filename
 
@@ -34,7 +34,7 @@ With ordinary substring matching, try the remembered surname and given name join
 
 A plain `jpg` query can match folder names and filenames with other extensions, and can miss `.jpeg` files. Check which hits are files and inspect their extensions. Use `ext:jpg` to require the whole `.jpg` extension or `ext:jpg;jpeg` to include both extensions. To require both an extension match and a filename fragment, add the fragment after an unquoted space. [S2] [S4]
 
-Double-click a candidate file in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
+Before opening any candidate, verify its full path is inside the approved local-only folder and that the file is stored locally. If the location or storage status is uncertain, keep it unopened. Double-click a verified local candidate file in the result list or select it and press **Enter**. Inspect it locally and compare its contents with the record you sought before deciding whether it matches. [S5 @2026-12-20]
 
 ## Search inside files
 
