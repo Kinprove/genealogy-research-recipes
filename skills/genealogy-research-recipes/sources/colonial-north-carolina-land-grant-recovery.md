@@ -12,6 +12,10 @@
 
 - **S6:** [State Archives of North Carolina, DOC Search Guides](https://archives.ncdcr.gov/documents/doc-search-guides). Retrieved 2026-12-22. Land grants by county, Record ID version, steps 1–8, and introductory statement that DOC does not contain images.
 
+- **S7:** [NC Land Grants, January 2022 missing-grants release](https://info.nclandgrants.com/news/1434-missing-north-carolina-land-grants-now-online/). Retrieved 2026-12-22. Release of 12 January 2022, background on omitted county names and historical jurisdictions.
+
+- **S8:** [NC Land Grants, Land Grant Card Catalog Images](https://nclandgrants.com/cards/). Retrieved 2026-12-22. Card catalog descriptions and No County Given alphabetical images. Individual card contents were not inspected.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -21,3 +25,5 @@
 - State Archives of North Carolina, Secretary of State Land Office Land Grant Records, 1693–1959 (S4) — Source material paraphrased with attribution (adapted)
 - NC Land Grants, Getting Started (S5) — Source material paraphrased with attribution (adapted)
 - State Archives of North Carolina, DOC Search Guides (S6) — Source material paraphrased with attribution (adapted)
+- NC Land Grants, January 2022 missing-grants release (S7) — Source material paraphrased with attribution (adapted)
+- NC Land Grants, Land Grant Card Catalog Images (S8) — Source material paraphrased with attribution (adapted)

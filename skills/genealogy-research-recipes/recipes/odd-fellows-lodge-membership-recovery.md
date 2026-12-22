@@ -22,7 +22,7 @@ Start with a historical person, locality and approximate period of residence.
 
 Identify the order from the original membership record, lodge name, seal, charter or jurisdiction report before choosing a custodian. An ambiguous Odd Fellows clue leaves the order and jurisdiction open. For example, Virginia Tech identifies Blacksburg’s Tadmore Light Lodge No. 6184 as part of the Grand United Order of Odd Fellows. Use the records and custodians for the established order. [S3]
 
-For an established Independent Order of Odd Fellows (IOOF) lead, use local town or county histories to identify the matching IOOF lodge. Copy the lodge name, number, jurisdiction, locality and dates with the source locator. Aldrich’s Clearfield County history reports Houtzdale Lodge no. 990 as instituted on 26 October 1882. A claim predating that date needs a different lodge or corrected date. Look for a named membership record when the dates fit. [S1] [S2]
+For an established Independent Order of Odd Fellows (IOOF) lead, use local town or county histories to identify the matching IOOF lodge. Copy the lodge name, number, jurisdiction, locality and dates with the source locator. Aldrich’s Clearfield County history reports Houtzdale Lodge no. 990 as instituted on 26 October 1882. A membership claim predating that reported date is a conflict to resolve. Keep the candidate open and seek the lodge charter, jurisdiction reports or a dated membership record before changing the lodge identification or date. [S1] [S2]
 
 Copy the precise role in each dated entry. An appearance as a visitor or associate leaves the membership lodge open. Seek a lodge record or jurisdiction report locating the person's actual membership. [S1]
 

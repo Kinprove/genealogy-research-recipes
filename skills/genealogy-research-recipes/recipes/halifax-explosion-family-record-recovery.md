@@ -26,7 +26,7 @@ The Maritime Museum of the Atlantic’s research links point to the Remembrance 
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A surname-only Remembrance Book query transmits the selected surname to Nova Scotia Archives and can return a broader set of people. Verify access, the exact returned fields and matching scope, clear the precise surname and any other identifying values for that destination, and obtain any required living-person permission. Keep the query local while any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before submitting.
 
-If needed, after clearing the separate surname-only checkpoint, submit the approved surname-only search. Compare age, address and the available particulars. Cite the entry and check its underlying record. A miss in the Remembrance Book leaves death in the disaster unresolved. [S2 @2026-12-20]
+If needed, after clearing the separate surname-only checkpoint, submit the approved surname-only search. Compare age, address and the available particulars. Cite the entry and check its underlying record. A miss in the Remembrance Book leaves death in the disaster unresolved. [S2 @2026-12-20] [S1 @2026-12-20]
 
 Record death and burial separately. The Henry Thomas Cope entry (ID 308) links to the 1917 death registration book, p. 264, no. 1582; read that entry for the fact it supports. For John E. Warner, the heritage report lists fatality no. 1880, Hawthorne Street in Dartmouth and burial in Christ Church Cemetery. Follow the cemetery lead to the burial record and verify its location for the period. [S3] [S4]
 
