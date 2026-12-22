@@ -897,12 +897,6 @@ a recorded termination before assigning an outcome. The Home's disbursing office
 could receive pension payments even when the member's own payments were reduced
 (S160 from the available excerpt) [S160], [S150], [S151].
 
-## Trace a National Home admission
-
-If a Civil War veteran’s death record names a National Home for Disabled Volunteer Soldiers hospital, use the hospital name and locality to identify the branch. Check National Archives Record Group 15 for a branch *Historical Register* covering the relevant years. Leave admission unresolved if the register is unavailable. [S150 @2026-12-20]
-
-Compare the register entry’s military and domestic details with the veteran’s other records. If it matches, cite the branch and page, copy the Military History details and record any legible pension certificate number in General Remarks. Keep the Home admission number in its own field. If the certificate is mentioned without a readable number, record the reference and keep the veteran’s name and service details as pension search leads. Check admission, discharge and readmission dates before placing the veteran at the Home at death. Leave admission unresolved if the entry cannot be matched. [S150]
-
 When "Invalid" appears on the jacket of a military service record, read it first as the noun for a disabled or infirm soldier and look for evidence of a claimed service-related injury or disability; taking it to mean "void" can wrongly suggest that the enlistment or record had no force. [S20], [S21] The Legal Genealogist traces this usage in American service from the Revolution through Civil War pension forms. [S20] Confirm the reading from the injury or disability evidence in the record. [S20], [S22]
 
 Check federal and state service records for enlistments outside the pension narrative. One claimant’s Civil War pension omitted his later enlistment in the 13th U.S. Infantry [S89]; a different claimant’s federal pension omitted earlier Confederate service [S90]. Compare identifiers before linking the episodes and leave the reason for an omission open. If the pension index names a unit but its published roster omits the applicant, retain both findings, check whether the claim was allowed and look for independent service papers [S86].
@@ -919,6 +913,12 @@ If a Continental soldier or officer is linked to a corps of invalids under the 2
 **Check:** An early rejection may be followed by further submissions or a later decision.
 Read the received sequence before describing the outcome; never turn missing pages into an inferred
 final disposition.
+
+## Trace a National Home admission
+
+If a Civil War veteran’s death record names a National Home for Disabled Volunteer Soldiers hospital, use the hospital name and locality to identify the branch. Check National Archives Record Group 15 for a branch *Historical Register* covering the relevant years. Leave admission unresolved if the register is unavailable. [S150 @2026-12-20]
+
+Compare the register entry’s military and domestic details with the veteran’s other records. If it matches, cite the branch and page, copy the Military History details and record any legible pension certificate number in General Remarks. Keep the Home admission number in its own field. If the certificate is mentioned without a readable number, record the reference and keep the veteran’s name and service details as pension search leads. Check admission, discharge and readmission dates before placing the veteran at the Home at death. Leave admission unresolved if the entry cannot be matched. [S150]
 
 ## 5. Read the claim against the act it was filed under
 

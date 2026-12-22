@@ -6,7 +6,7 @@
 
 - **S3:** [www.regnery.com — backstage at the lincoln assassination](https://www.regnery.com/9781621570837/backstage-at-the-lincoln-assassination/). Retrieved 2026-12-20 UTC. Regnery listing for ISBN 9781621570837, description paragraph beginning “This is the untold story,” and the paragraph on witnesses’ lives after the investigation.
 
-- **S4:** [lincolnconspirators.com — the fords theatre orchestra](https://lincolnconspirators.com/2018/08/11/the-fords-theatre-orchestra/). Retrieved 2026-12-20 UTC. The Ford’s Theatre Orchestra, opening paragraph beginning “Over the past week,” immediately before the roster.
+- **S4:** [lincolnconspirators.com — the fords theatre orchestra](https://lincolnconspirators.com/2018/08/11/the-fords-theatre-orchestra/). Retrieved 2026-12-20 UTC. The Ford’s Theatre Orchestra, opening paragraph beginning “Over the past week,” immediately before the roster, and the roster entry for Paul S. Schnieder.
 
 ## Credits
 
