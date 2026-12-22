@@ -110,7 +110,7 @@ A Big Y-700 tester already has the Y-111 panel. FamilyTreeDNA's Big Y-700 includ
 
 **Check a dated pedigree against the whole birth interval.** If the documented common ancestor died before the earliest year in the estimated birth interval, flag the interval as incompatible with that chronology. FamilyTreeDNA's first reported 95% interval for R-S781 began in 1331, after Sir John Stewart's death in 1298 [N320] [N384]. Check the model version, branch-specific rate and sequence coverage before inferring a pedigree error. A fixed number of years per SNP cannot reproduce this estimate [N29].
 
-In FamilyTreeDNA's Y-DNA Discover Time Tree, record the displayed SNP date as the mean of its reported range. Compare the full interval for the shared node with the proposed ancestor's documented dates. If you have only the displayed year, leave interval compatibility unresolved. [N219 @2026-12-21]
+In FamilyTreeDNA's Y-DNA Discover Time Tree, record the displayed mean SNP date separately from its reported interval. Compare the full interval for the shared node with the proposed ancestor's documented dates. If you have only the displayed year, leave interval compatibility unresolved. [N219 @2026-12-21]
 
 **Check what the dating model used before treating a date as independent evidence.** For the Big Y estimates compared in FamilyTreeDNA's 2022 update, the model used genetic data and present-day testers' self-reported birth years [N320]. The published method used Y-SNPs and also used Y-STRs on recent stems [N29] [N110]. Use the documented pedigrees and radiocarbon ranges presented alongside those estimates as external benchmarks for that comparison. For other releases, check whether a proposed benchmark also went into the model [N320].
 
