@@ -20400,8 +20400,8 @@
   "recipe": "london-fire-insurance-policy-recovery.md"
  },
  {
-  "action": "email Fingal Local Studies & Archives to ask whether the item survives and how it can be consulted.",
-  "checkpoint": "Verify the published Fingal Local Studies & Archives email address and limit the requested reply to survival and access for the specified item. Before sending, clear your name, reply address, public locality, record type, target date, volume reference and any other identifying data for disclosure to Fingal Local Studies & Archives. Obtain permission from every living person identified as an additional condition. Keep the draft local if the destination, reply scope or permissions remain unverified.",
+  "action": "email Fingal Local Studies & Archives to ask for the unresolved series, sitting date or volume reference and whether the item survives and can be consulted.",
+  "checkpoint": "Verify the published Fingal Local Studies & Archives email address and limit the requested reply to the unresolved series, sitting date, volume reference, survival and access for the specified item. Before sending, clear your name, reply address, public locality, record type, target date, volume reference and any other identifying data for disclosure to Fingal Local Studies & Archives. Obtain permission from every living person identified as an additional condition. Keep the draft local if the destination, reply scope or permissions remain unverified.",
   "kind": "contact",
   "recipe": "irish-local-authority-and-library-records.md"
  },
@@ -20431,13 +20431,13 @@
  },
  {
   "action": "choose **Save → Save to someone in your tree**, select the tree and the named spouse’s existing profile, then click **Attach**",
-  "checkpoint": "For each attachment, clear all identifying data in the index entry and profile for the selected Ancestry tree, including the names shown, registration year and quarter, district, volume and page, and the spouse’s profile identity. Verify who can see the link and what it will add. Obtain permission from everyone identified who may be living. Keep the reference in your notes if any check is unresolved.",
+  "checkpoint": "For each attachment, clear all identifying data in the index entry and profile for the selected Ancestry tree, including the names shown, registration year and quarter, district, volume and page, and the spouse’s profile identity. Verify who can see the link and what it will add. Obtain permission from everyone identified who may be living. Keep the reference in your notes if any check is unresolved. Obtain the user’s specific authorization to add this exact citation to the named spouse’s existing profile in the selected tree. Keep the references in local notes if authorization is absent.",
   "kind": "link",
   "recipe": "england-wales-gro-index-recovery.md"
  },
  {
   "action": "click **Save to tree** only if the existing event and certificate date will be preserved",
-  "checkpoint": "Before committing the save, verify that it will add only the index citation to the selected spouse’s profile in the chosen Ancestry tree. Clear every identifying detail for that destination, including the profile identity, indexed names, registration year and quarter, district, volume and page. Confirm permission from everyone identified who may be living. Keep the reference in your notes if the save’s scope, access, clearance or permission remains unverified.",
+  "checkpoint": "Before committing the save, verify that it will add only the index citation to the selected spouse’s profile in the chosen Ancestry tree. Clear every identifying detail for that destination, including the profile identity, indexed names, registration year and quarter, district, volume and page. Confirm permission from everyone identified who may be living. Keep the reference in your notes if the save’s scope, access, clearance or permission remains unverified. Obtain the user’s specific authorization to add this exact citation to the named spouse’s existing profile in the selected tree. Keep the references in local notes if authorization is absent.",
   "kind": "link",
   "recipe": "england-wales-gro-index-recovery.md"
  }
