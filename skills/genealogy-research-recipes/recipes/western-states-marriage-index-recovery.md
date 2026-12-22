@@ -30,6 +30,8 @@ In the BYU–Idaho form, select **Groom** or **Bride** and enter the name accord
 
 Record the marriage date and place, residence if shown, and recording county and state separately. Use the recording county to locate the underlying register or certificate, and compare the names and event details against that record [S2] [S5].
 
+In 2022, a researcher writing in *Genealogy’s Star* reported finding one Apache County, Arizona, marriage record on FamilySearch. If your index entry names Apache County as the recording county, check FamilySearch’s public collection descriptions for coverage of the marriage year and for access requirements. [S6]
+
 ## Handoffs
 
 - [Rank other jurisdictions when the marriage is still missing](missing-marriage-jurisdiction-search.md)
