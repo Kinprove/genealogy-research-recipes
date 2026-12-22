@@ -8,8 +8,11 @@
 
 - **S4:** National Archives of Ireland, [Chief Secretary’s Office Registered Papers, 1818–1922, /ga collection page](https://nationalarchives.ie/ga/collections/chief-secretarys-office-registered-papers-1818-1922/). Preserved /ga collection page read 2026-12-20. In “How to access the Chief Secretary’s Office Registered Papers,” check the online finding-aid list and the processing list below the Reading Room sentence. The supplied page serves English text. Its 1918 and 1835 descriptions differ from S1. Current access to the disputed papers requires separate confirmation.
 
+- **S5:** [www.nationalarchives.ie — NAI Sources for Family History FINAL](https://www.nationalarchives.ie/wp-content/uploads/2017/09/NAI_Sources_for_Family_History_FINAL.pdf#page=35). Retrieved 2026-12-22 UTC. Physical PDF page 35
+
 ## Credits
 
 - National Archives of Ireland (S1, S3, S4) — Access and ordering guidance paraphrased with source attribution (adapted)
 - Tom Quinlan, Irish Society for Archives and National Archives of Ireland (S2) — Archival description paraphrased with source attribution (adapted)
 - Workflow and wording — Original Kinprove instructions (kinprove-original)
+- `www.nationalarchives.ie` — NAI Sources for Family History FINAL (S5) — Source material paraphrased with attribution (adapted)

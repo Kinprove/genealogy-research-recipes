@@ -74,6 +74,8 @@ The sources supply the procedures demonstrated and the presenters' or author's s
 
 - **S47:** Sjoerd Wielenga / CBG, [De nieuwe WieWasWie: interview over het vernieuwde platform voor familiegeschiedenis](https://cbg.nl/nieuws/de-nieuwe-wiewaswie-interview-over-het-vernieuwde-platform-voor-familiegeschiedenis/), December 2026. Public interview read 2026-12-12. The WieWasWie curator describes the redesigned platform's name search and how results group sources by person.
 
+- **S48:** [www.dutchgenealogy.nl — maiden names](https://www.dutchgenealogy.nl/maiden-names/). Retrieved 2026-12-20 UTC. Yvette Hoitink, Quick tip: maiden names, first sentence below the wedding photograph caption.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter demonstrations and statements cited as S1 (BYU Family History Library / Laurie Castillo), S2 and S3 (BYU Family History Library / Ina Robertson), S4 (GeneaVlogger), and retrieval leads from Yvette Hoitink's Dutch Genealogy articles S5–S7; archive, CBG and reference facts cited as S8–S23; corrections drawn from the IISG, the Amsterdam City Archives DTB guide, ECAL information sheets, the Stadsarchief Delft, CODART and archimon.nl — FSL-1.1-MIT (kinprove-original)
@@ -86,3 +88,4 @@ The sources supply the procedures demonstrated and the presenters' or author's s
 - Tresoar and CBG guide, Yvette Hoitink’s burial guidance and Rotterdam’s register listing cited as S37, S39 and S40 — Paraphrased with attribution (adapted)
 - Esther Shuman / MyHeritage Blog, MyHeritage and Nationaal Archief (S41–S44) — Collection descriptions and archival guidance paraphrased with attribution (adapted)
 - Günter Junkers / CompGen and CBG (S45–S47) — Community lead and search guidance paraphrased with attribution (adapted)
+- `www.dutchgenealogy.nl` — maiden names (S48) — Source material paraphrased with attribution (adapted)

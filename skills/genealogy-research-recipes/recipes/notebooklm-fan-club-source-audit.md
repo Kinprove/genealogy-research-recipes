@@ -10,7 +10,7 @@ guardrails: [{"id": "NOTEBOOKLM-FAN-CLUB-SOURCE-AUDIT-01", "text": "Keep the wor
 handoff: ["source-citation", "research-documentation", "evidence-proof-judgment", "ai-for-documentary-records"]
 checked: "2026-12-20"
 checked_basis: "Retrieved 2026-12-20"
-capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["upload", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["upload", "export", "third-party-tool"], "contact": []}
 router: {"section": "Research method", "group": "AI and long projects", "order": 62}
 ---
 
@@ -46,7 +46,9 @@ When an answer pairs two surnames, check whether they occur in the same relevant
 
 Draft a follow-up asking which sources mention a recurring surname or migration locality, who appears across records and which places connect them. Ask for a citation for each proposed connection. After clearing the new question and all effective context under the existing notebook privacy gate, submit the cleared follow-up in that notebook’s Chat. Open the cited passages and verify the names, places, dates and what each account says about the route. Put supported appearances in date order to choose follow-up records. Leave proposed identities, relationships and the ancestor’s place in a traveling party open until the records support them. [S9]
 
-Log the exact question, selected material and relevant earlier messages. If Chat returns no relevant result, record that outcome for those inputs and leave open what the selected records may still contain. Unimported records, including paywalled records you did not supply, remain outside that pass. Log any separate web research on its own. [S5] [S3]
+**Privacy gate:** <!-- privacy-gate: export --> Before copying earlier messages out of Gemini Notebook, check what the excerpt contains and where the research log is stored, including sync, sharing and everyone with access. Clear all identifying data in the exact excerpt for that destination and audience, and obtain separate permission for any living person whose information is included. If the user declines or any check is unresolved, leave the messages in the notebook and log only where to find them. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Log the exact question and selected material. After clearing the checkpoint above, copy the relevant earlier messages into your research log. If Chat returns no relevant result, record that outcome for those inputs and leave open what the selected records may still contain. Unimported records, including paywalled records you did not supply, remain outside that pass. Log any separate web research on its own. [S5] [S3]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering the instruction, verify the receiving Gemini Notebook Chat settings and who can access them. Clear all identifying data in the exact instruction together with the effective sources, notes and available chat history for that destination and audience. Obtain separate permission for any living person whose information is included. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 

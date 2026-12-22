@@ -77,6 +77,8 @@ DNA Matching and its chromosome browser) in
 59. *How to Use Chromosome Browsers for Genealogy* — Esther Shuman, MyHeritage Magazine, 2019-09-21 as dated on the destination page — <https://education.myheritage.com/article/how-to-use-chromosome-browsers-for-genealogy/> — Community article. Read 2026-12-12 after following the Education article’s redirect to MyHeritage Magazine, for the author’s suggestion to use adjoining segment endpoints to investigate a known parental side. The article offers this as a heuristic. N40 and N60 support the limits on interpreting a crossover and its location. Rights: cited with attribution. <!-- markdownlint-disable-line MD029 -->
 60. *Probabilistic Estimation of Identity by Descent Segment Endpoints and Detection of Recent Selection* — Sharon R. Browning and Brian L. Browning, American Journal of Human Genetics 107(5), 2020-10-13 — <https://pmc.ncbi.nlm.nih.gov/articles/PMC7553009/> — Research article. Read 2026-12-12 for the uncertainty of reported identity-by-descent segment endpoints, including Figure 1 and the analysis of endpoint estimates in simulated sequence and SNP-array data. Rights: cited reference, not reproduced. <!-- markdownlint-disable-line MD029 -->
 
+- **S1:** [www.pbs.org — things we dont discuss](https://www.pbs.org/video/things-we-dont-discuss/). Retrieved 2026-12-20 UTC. Finding Your Roots, season 8, episode 4, public transcript, lines 515–557, from the five candidate sons to the comparison with one son’s daughter.
+
 ## Credits
 
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
@@ -95,3 +97,4 @@ DNA Matching and its chromosome browser) in
 - Tanner Tolman, DNA Painter Blog, post cited as N11 — Third-party case report paraphrased with attribution (adapted)
 - Roberta Estes, FamilyTreeDNA Blog, post cited as N58 — Third-party blog post paraphrased with attribution (adapted)
 - Esther Shuman, MyHeritage Magazine, article cited as N59 — Third-party article paraphrased with attribution (adapted)
+- `www.pbs.org` — things we dont discuss (S1) — Source material paraphrased with attribution (adapted)
