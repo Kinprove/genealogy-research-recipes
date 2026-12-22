@@ -11,7 +11,7 @@ handoff: ["historical-newspaper-section-search", "local-repository-uncatalogued-
 checked: "2026-12-22"
 checked_basis: "Retrieved 2026-12-22"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Western Europe", "group": "Germany", "order": 1307}
+router: {"section": "Western Europe", "group": "Germany", "order": 1306}
 ---
 
 # Recover a historical German newspaper issue
