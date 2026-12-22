@@ -20,6 +20,8 @@ router: {"section": "United States", "group": "Colonial and Revolutionary era", 
 
 Start with Peter Stebbins Craig’s 1993 study. Compare an early printed list with Craig’s transcription from the census sent with Charles Springer’s letter. Copy the original name form, Craig’s normalized form and Craig’s assigned entry number into separate fields. Treat family details in Craig’s later chapters as reconstructions from other documents and follow the references for each relationship [S1] [S2] [S3].
 
+If you start with a later surname, check *A Guide to New Sweden Forefathers* for candidate immigrant names. The Jonason/Jones (PA) row points to Jonas Nilsson and displays PA and 1693 as the reported place and death year. Separate Johnson (PA) rows point to Claes Johansson and Johan Hendricksson. Carry each candidate’s reported death place and year into dated-record checks and verify the chronology before assigning a census entry, and keep the candidates separate until the records identify the person. If the guide yields no match, keep other immigrant candidates open. [S5]
+
 The number opposite a name counts household members. It supplies neither their names nor their relationships. If a parent’s instructions assign a child to another household, compare the proposed placement with that household’s count and check for a later record naming the child there. Leave the placement tentative when the count is the only corroboration [S1] [S2].
 
 ## Choose the congregation before inferring residence
@@ -27,6 +29,8 @@ The number opposite a name counts household members. It supplies neither their n
 Search the Crane Hook entries for Penn’s Neck households on the New Jersey side of the Delaware. Begin with the northern settlements when reading the Penn’s Neck sequence. Use the order as a locality lead and test it against land or tax records because the list sometimes groups relatives together. For later Crane Hook church records, follow the congregation to its successor, Holy Trinity at Christina in present-day Wilmington [S1] [S2] [S4].
 
 Include Finnish-speaking settlers in a search under the collective label Swedes. Check a family’s own records before assigning a language or place of origin. Carry an attested patronymic, adopted surname and spelling forms from the census into the will and land searches [S1] [S2].
+
+For a Steelman line already linked to Ella Stille’s household, check earlier records for her six sons under Hansson. Craig’s account in the middle column of p. 2 places Ella and the sons under Steelman by 1693. Match an earlier Hansson entry to the particular son in dated records before adding it to the chronology. Leave the exact year and derivation of the name change open. [S6]
 
 ## Check omissions against nearby records
 
