@@ -147,7 +147,10 @@ The decision order, the register-by-state table, the coverage-gap checklist, the
 
 - **S82:** Michael Bing and Andreas Butz, eds., [Evangelische Kirchenbücher in Württemberg](https://www.archiv.elk-wue.de/fileadmin/mediapool/gemeinden/E_landeskirchlichesarchivneu/Texte/Kirchenbuchbrosch%C3%BCre_kleine_Schriften.pdf#page=33), 2nd ed. (2016). Glossary on p. 33 read 2026-12-12. Used for the Latin terms *eodem die* (on the same day) and *natus* (born). The terms support the translation wherever the birth clause explicitly refers back to the date of baptism.
 
+- **S83:** [MyHeritage Accelerates Publication of Content, Adds 74 Collections with 130 Million Historical Records](https://blog.myheritage.com/2022/09/myheritage-accelerates-publication-of-content-adds-74-collections-with-130-million-historical-records/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Kinprove original procedural synthesis; civil-registration dates, decrees, series names, custody and portal origin checked against Italian State Archive pages, Ministero della Cultura pages, Normattiva legal texts, Regione Veneto, Provincia di Trento, BeWeB, a Soprintendenza parish-archive inventory, comune archive pages and Portale Antenati pages cited as S1 to S24 — FSL-1.1-MIT (kinprove-original)
 - Kinprove original procedural additions; community passages and separately checked guides listed above are paraphrased with attribution, without reproducing their expression — FSL-1.1-MIT (kinprove-original)
+- MyHeritage Accelerates Publication of Content, Adds 74 Collections with 130 Million Historical Records (S83) — Source material paraphrased with attribution (adapted)

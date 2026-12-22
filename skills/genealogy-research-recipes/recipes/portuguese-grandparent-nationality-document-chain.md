@@ -30,6 +30,8 @@ For a missing certificate, check the issuing registry’s access rule before req
 
 For a foreign certificate, check the checklist for apostille or Portuguese consular legalization and for certified Portuguese translation when the document is in another language. An apostille authenticates the signature, the signer’s official capacity and, where applicable, the seal or stamp. Evaluate the names, dates and parentage on the underlying certificate on their own evidence [S1 @2026-12-11] [S2 @2026-12-11] [S4 @2026-12-11].
 
+Check the current nationality checklist for foreign criminal-record certificates separately from the birth certificates. The Portuguese justice ministry’s grandparent route lists foreign countries of birth, nationality and residence from age 16 and certified Portuguese translations. Verify any applicable exemption against the current checklist. For authentication, identify which country and authority issued the certificate and the exact document type. Regulation (EU) 2016/1191 exempts covered public documents from legalization; for absence of a criminal record this includes a certificate issued by the authorities of an EU citizen’s Member State of nationality. Check whether the individual certificate qualifies, and verify any multilingual form and translation requirements with the receiving registry, using public guidance or a general question that names no one and attaches no document. Keep the certificate private while eligibility, disclosure and submission requirements are unresolved. [S5] [S2] [S6]
+
 ## Sources
 
 [Source bibliography and credits](../sources/portuguese-grandparent-nationality-document-chain.md).

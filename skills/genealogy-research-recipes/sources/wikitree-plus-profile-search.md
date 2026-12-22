@@ -16,9 +16,17 @@
 
 - **S8:** WikiTree community livecast, [Connect-a-Thon 22 Jan 2024 4 AM EST Livecast #January2024ConnectAThon](https://www.youtube.com/watch?v=NQuqrmrq97M). Read the supplied transcript excerpt on 2026-12-11. The video page did not open. The speaker describes the expected gap after the dump cutoff and proposes an event search and surname analysis. The excerpt gives no working event link.
 
-- **S9:** WikiTree Help, [WikiTree Plus](https://www.wikitree.com/wiki/Help:WikiTree_Plus). Read the text-search, results and grouping guidance on 2026-12-11. The help identifies the database dump date in the results, documents the January 2024 `profilelist` query and describes last-name grouping and its limits. The January 2024 search could not be opened to confirm which profiles it currently returns. Read the prepared profile-list and missing-relative filter guidance on 2026-12-12. The help documents `noparents` and how space-separated terms combine in a query.
+- **S9:** WikiTree Help, [WikiTree Plus](https://www.wikitree.com/wiki/Help:WikiTree_Plus). Read the text-search, results and grouping guidance on 2026-12-11. The help identifies the database dump date in the results, documents the January 2024 `profilelist` query and describes last-name grouping and its limits. The January 2024 search could not be opened to confirm which profiles it currently returns. Read the prepared profile-list and missing-relative filter guidance on 2026-12-12. The help documents `noparents` and how space-separated terms combine in a query. Retrieved 2026-12-21 UTC. WikiTree+ help documents OR with ancestor expressions. Use local draft, strict approved public deceased-only scope for both inputs and every possible return before submission. Retrieved 2026-12-21 UTC. WikiTree+ help confirms exact CategoryFull syntax; retain strict return scope for every possible profile.
 
 - **S10:** WikiTree community livecast, [2026 WikiTree Challenge 11 Kick-off for @gideongreenspan](https://www.youtube.com/watch?v=DWauUMbrjbM). Read the supplied transcript excerpt on 2026-12-12. The presenter suggests starting from the active challenge no-parents query. The video page, the Challenge 11 free-space page and the live query did not open, so the excerpt supports the recommendation only.
+
+- **S11:** [#ConnectAThonXVI 18 Jan 2026 Noon EST Livecast](https://www.youtube.com/watch?v=8gtUoPlqrHY). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S12:** [www.wikitree.com — Space:Nowell Name Study](https://www.wikitree.com/wiki/Space:Nowell_Name_Study#WikiTree.2B_Profile_Searches). Retrieved 2026-12-21 UTC. Nowell Name Study guide confirms Get profiles after opening a prepared search, not universal challenge cohort or noparents. Limit to conditional UI and verified exact query + complete deceased/public return scope.
+
+- **S13:** [github.com — getCategories](https://github.com/wikitree/wikitree-api/blob/main/getCategories.md). Retrieved 2026-12-20 UTC. Examples, first request at line 257. WikiTree+ Help, Search → Text search, WikiTreeID and CategoryFull rows and Search priority. Retrieved 2026-12-20 UTC. Opening action description, Parameters → key, Results → categories, and Examples, lines 239–257
+
+- **S14:** [www.wikitree.com — Help:Categorization](https://www.wikitree.com/wiki/Help:Categorization). Retrieved 2026-12-21 UTC. Help documents category tag attachment on save; distinguish actual live category and separate indexed worklist; approved scope before lookup.
 
 ## Credits
 
@@ -29,3 +37,7 @@
 - WikiTree Help (S9) — search and grouping procedures paraphrased with attribution (adapted)
 - WikiTree Challenge 11 kick-off (S10) — supplied excerpt paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- #ConnectAThonXVI 18 Jan 2026 Noon EST Livecast (S11) — Source material paraphrased with attribution (adapted)
+- `www.wikitree.com` — Space:Nowell Name Study (S12) — Source material paraphrased with attribution (adapted)
+- github.com — getCategories (S13) — Source material paraphrased with attribution (adapted)
+- `www.wikitree.com` — Help:Categorization (S14) — Source material paraphrased with attribution (adapted)
