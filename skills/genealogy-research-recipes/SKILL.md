@@ -754,6 +754,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/english-chancery-equity-suit-recovery.md` — Find an English Court of Chancery dispute by party, then retrieve its pleadings, depositions, orders and decrees as separate records.
 - `recipes/english-nonregister-record-recovery.md` — Take an English or Welsh question past the parish register to poor-law, apprenticeship, church-court probate, dissenter and Catholic records.
 - `recipes/jersey-occupation-registration-card-recovery.md` — Trace a Jersey resident or child through German Occupation registration cards and household entries.
+- `recipes/england-wales-tithe-apportionment-recovery.md` — Pair a tithe map with its apportionment and trace the people, land and rent-charge recorded for a plot.
+- `recipes/guernsey-priaulx-newspaper-issue-recovery.md` — Use a dated extract to recover the newspaper title, issue date and item heading.
+- `recipes/london-apothecary-and-pharmacy-records.md` — Use occupation, place and date to find apprenticeship, licensing, career and pharmacy premises records.
+- `recipes/london-fire-insurance-policy-recovery.md` — Choose a finding aid by insurer and year, then trace the policy register and any endorsements.
+- `recipes/london-lives-hospital-and-settlement-records.md` — Use archive inventories, admissions registers, out-letter books and settlement examinations to check a dated London lead.
+- `recipes/worcestershire-quarter-sessions-order-book-recovery.md` — Find the right court and sitting, then use Order Books and session papers to establish what the court did.
 - `recipes/london-blitz-bomb-census-map.md` — Test a historical London address against the appropriate Bomb Sight layer and follow a plausible incident to the Bomb Census records.
 - `recipes/barts-hospital-benefactor-inscriptions.md` — Use the Barts benefaction boards and financial records to check a donor, and distinguish the charter window from the founding instrument.
 - `recipes/early-modern-english-letterforms.md` — Test ambiguous i, j, u, v, long s and thorn in early English records, and retain the original form beside any expansion.
@@ -793,6 +799,10 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/irish-coastguard-service-record-recovery.md` — Follow an Irish Coastguard posting through establishment books and district ship records, then use the station dates to guide family event searches.
 - `recipes/irish-foreign-birth-registration-document-chain.md` — Choose the Irish Foreign Birth Registration route and assemble the civil certificates and identity evidence that establish it.
 - `recipes/ulster-plantation-holdings-and-tenants.md` — Use Ulster plantation surveys, the circa 1659 returns and estate papers to distinguish an original grantee from later owners, tenants and residents.
+- `recipes/irish-army-census-and-barracks-handover.md` — Locate a National Army census return by military post and look for separate evidence of the barracks transfer.
+- `recipes/irish-defence-forces-personnel-file-recovery.md` — Identify the applicable access route and prepare the service details and proof required by Military Archives.
+- `recipes/irish-revolutionary-pension-and-medal-file-recovery.md` — Find service, dependant and medal claims, then trace the evidence and decisions in the associated files.
+- `recipes/limerick-local-authority-and-library-records.md` — Use the place, date and record type to find Limerick newspaper cuttings, directories and local government records.
 
 ### Shared British and Irish records
 
@@ -1122,6 +1132,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/canadian-second-world-war-casualty-recovery.md` — Find a Canadian Second World War casualty’s service file and read dated rank and unit movements.
 - `recipes/canadian-war-of-1812-militia-roll-recovery.md` — Route a War of 1812 Canadian militia lead to the series and unindexed microfilm reel for the correct province and unit.
 - `recipes/french-canadian-register-recovery.md` — Recover French-Canadian ancestors from combined registers, French-post and Notre-Dame de Montréal entries and notarial acts.
+- `recipes/louisbourg-expedition-participant-recovery.md` — Use the siege date, regiment or vessel to look for evidence of individual participation.
+- `recipes/peter-robinson-settlement-voyage-records.md` — Find a settler in the 1823 or 1825 embarkation records, then follow voyage and land evidence for the same person.
+- `recipes/saskatchewan-homestead-file-recovery.md` — Match the exact parcel, read the stages recorded in the homestead file and follow title or naturalization leads.
 - `recipes/halifax-explosion-family-record-recovery.md` — Trace fatality entries, maps, damage photographs and relief records to their underlying evidence.
 - `recipes/united-church-canada-congregation-records.md` — Route a predecessor congregation by affiliation, place and date, and use The Christian Guardian when a register search leaves a gap.
 - `recipes/acadia-1708-indigenous-and-french-census.md` — Search Indigenous and French lists in the 1708 census of Acadia and read each locality’s household, wigwam or fighting-men coverage.
@@ -1156,6 +1169,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/british-child-migrant-records-in-australia.md` — Use the sending agency, arrival and receiving institution to locate a British child migrant’s file and route family tracing through the Child Migrants Trust.
 - `recipes/australian-royal-show-catalogue-recovery.md` — Find a Sydney Royal Easter Show entry by year and class, then distinguish a listed exhibitor, judge and named animal.
 - `recipes/new-south-wales-1828-census-copy-recovery.md` — Match Sydney and UK census-volume entries, compare readings with collected returns, and distinguish residence from employer or workplace.
+- `recipes/australian-first-world-war-enlistment-application-recovery.md` — Find an AIF enlistment application, establish its outcome and check for later service.
+- `recipes/australian-variety-performer-recovery.md` — Compare stage names, theatre notices and production entries to build a dated engagement chronology.
+- `recipes/new-zealand-crown-grant-recovery.md` — Use a deed-delivery notice to find a grant and check its grantee and land description.
 
 ### Asia, Africa and the Pacific Islands
 
@@ -1170,6 +1186,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/vietnamese-gia-pha-recovery.md` — Locate a Vietnamese gia phả through its family custodian or a Hán-Nôm catalogue and identify the branch and generations the manuscript covers.
 - `recipes/moroccan-jewish-record-recovery.md` — Trace Moroccan Jewish families through marriage contracts, cemetery records and named community works, then follow documented routes to Algeria or the Land of Israel.
 - `recipes/turkish-edevlet-lineage-recovery.md` — Guide a Turkish citizen to the e-Devlet lineage query and distinguish its result from an individual civil-registration extract.
+- `recipes/cape-1820-settler-party-recovery.md` — Compare settler returns, voyage records and local histories to trace a candidate from party list to settlement.
+- `recipes/cape-compiled-pedigree-verification.md` — Use Cape surname registers to find family leads and verify them in church and estate records.
+- `recipes/indian-community-register-recovery.md` — Use village identifiers and collection descriptions to find family, land and marriage entries.
+- `recipes/japanese-diaspora-newspaper-and-community-records.md` — Follow leads through newspaper issues, volunteer profiles and museum collections.
+- `recipes/malaysian-name-and-title-reading.md` — Preserve the recorded name order and verify which elements identify a parent, surname or given name.
+- `recipes/taiwan-colonial-name-change-recovery.md` — Read a family name-change announcement and determine which household transcript you can obtain.
 
 ## Recipes: Records by type
 
@@ -1244,6 +1266,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/piracy-and-privateering-records.md` — Use a commission, vessel history and surviving court papers to distinguish a commissioned capture from piracy and follow a sailor’s disposition.
 - `recipes/titanic-boarding-and-body-recovery.md` — Test whether a named person sailed on the Titanic and trace a body number to the recovery and disposition records.
 - `recipes/dutch-voc-personnel-and-pay-books.md` — Follow a Dutch East India Company personnel lead from the Opvarenden index to the ship pay account, named beneficiaries and surviving rolls.
+- `recipes/emigrant-surgeon-journal-recovery.md` — Match a voyage to its journal and trace what it records about a passenger or family.
 
 ### Slavery and the slave trade
 
