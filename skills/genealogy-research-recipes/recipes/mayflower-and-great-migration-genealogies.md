@@ -10,7 +10,7 @@ guardrails: [{"id": "MAYFLOWER-AND-GREAT-MIGRATION-GENEALOGIES-01", "text": "Sel
 handoff: ["early-new-england-town-records", "published-book-catalogue-and-full-text-discovery"]
 checked: null
 checked_basis: null
-capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
+capabilities: {"browse": ["public catalogues, documentation and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "request"], "contact": []}
 router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2900}
 ---
 
@@ -24,6 +24,8 @@ According to the presenter, use the passenger’s Silver Books line as the first
 
 Use the Mayflower Society’s volume guide to pick the part that covers the child branch and generation. For Desire Howland, search for the separately published Picton Press descendant volume and check the Society’s edition guide for its branch coverage. Look for George Soule in the pink *Mayflower Families in Progress* series and for the relevant Philip Delano lines in that guide’s green softcover sequence. Search a library catalogue by the exact volume or part when you need a copy. [S2]
 
+If the Silver Books leave a question about a deceased Mayflower branch, use the public Mayflower Discussion in G2G as a lead. WikiTree describes posts as public. Keep any draft question local and clear the exact content and actual public audience before any publication; if the question depends on living or unknown-status identifying details, keep it local. [S44 @2026-12-21] [S45 @2026-12-21]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The name search sends the deceased candidate’s name to American Ancestors. Keep details about anyone who may be living out of the query.
 
 For a claimed William White line, search for the deceased candidate in American Ancestors’ *Mayflower Families Fifth Generation Descendants, 1700–1880* under *White, William (Vol. 13)*. [S41 @2026-12-12], [S42 @2026-12-12], [S43 @2026-12-12] Use the online index for fifth-generation descendants and their children, and open the page behind any hit. [S43 @2026-12-12] Check earlier generations in the full Silver Book. [S22 @2026-12-12]
@@ -33,6 +35,10 @@ When a FamilySearch discovery email names a Mayflower ancestor, treat the displa
 Before carrying a parent–child link from FamilySearch Family Tree into a Mayflower pedigree, look for the specific link in the applicable Silver Books part and read the records cited for it. Keep the link open if the online tree is its only support. [S18], [S19], [S20]
 
 According to the author, check proposed edits to Francis Cooke’s FamilySearch Family Tree profile against *Francis Cooke*, volume 12. [S29†], [S22] Before recommending a Mayflower profile edit that departs from the Silver Books sketch, identify the disputed or missing detail and explain how the evidence corrects or supplements the published account. [S30]
+
+**Privacy gate:** <!-- privacy-gate: request --> Before submitting a correction packet to the Society's Silver Books Project, clear the precise contact, entry references, correction summary, citations, record images and written analysis, destination and audience through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary permissions for living people. Keep the packet local while any requirement is unresolved.
+
+Prepare the Silver Book Correction or Change Request Form with the contact and identification fields, affected volumes, parts, sketches, pages and child numbers, and a short summary of the change. For a typo or incorrect date clearly supported by contemporary records, include full citations with the form. For other changes, include full citations, original record images and an analysis showing how the evidence corrects or completes the published entry. The Society reviews submissions that meet the Genealogical Proof Standard. Submit the completed form and supporting material to the General Society of Mayflower Descendants’ Silver Books Project. [S46 @2026-12-20]
 
 Follow the volume guide’s cross-reference when a married child’s descendants fall under another passenger’s volume. For Sarah Warren’s children and later descendants, follow the guide from Richard Warren (volume 18) to *Francis Cooke* (volume 12). [S21], [S22]
 

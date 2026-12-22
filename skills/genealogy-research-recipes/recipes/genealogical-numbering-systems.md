@@ -25,6 +25,7 @@ To find the compiled genealogy or periodical article, use [published book catalo
 - What goes wrong
 - 1\. Name the system before decoding
 - 2\. Ahnentafel: parents, child, generation and direct lines
+- Organize ancestor files
 - 3\. Henry and d'Aboville: count positions, not digits
 - 4\. Register: follow identification numbers to full entries
 - 5\. NGSQ: decide continuation by the plus sign
@@ -70,6 +71,12 @@ Keep editable working identifiers while you are still adding or moving descendan
 The paternal line 2, 4, 8, 16 is the line a Y-DNA test follows: men inherit the Y chromosome from their fathers, so person 1 carries it only if male. [S7] Take any test or match question to [Y-DNA and mtDNA interpretation](ydna-mtdna-interpretation.md).
 
 The Just Genealogy presenter reports the father-is-2 numbering and the 1, 2, 4, 8, 16 line as the Y-DNA line [S1†].
+
+## Organize ancestor files
+
+If your Ahnentafel uses Kekule numbers, you can file ancestor material in number order. For each set of numbered folders, record who is person 1 and use that person’s chart to assign and read the labels. Folder 2 identifies the father of person 1 in that chart. Read a folder from another chart against its original chart before assigning it a number in your set. [S36] [S37]
+
+Give each major ancestral branch its own hanging-folder color. Within each color, sort the hanging folders by surname. Label individual folders with surname followed by given name. Distinguish people with the same name by adding a middle initial or name, birth year or place. If a document concerns several people, file a copy with each person’s papers. [S38]
 
 ## 3. Henry and d'Aboville: count positions, not digits
 

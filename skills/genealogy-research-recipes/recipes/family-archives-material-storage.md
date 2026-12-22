@@ -34,6 +34,8 @@ Open this recipe when inherited documents, albums, photographs or textiles need 
 
 Keep photographic prints and albums in a cool, dry place with little variation in temperature or humidity. For acetate negatives and color negatives, slides or prints, consider cold storage with protective packaging. [S3], [S10], [S11]
 
+Consider an above-ground interior closet for boxed prints if it stays cool and dry year-round. A finished basement can stay cool and still be too damp for photographs. Choose another spot if it is damp. [S12]
+
 Move boxes of family papers off garage or basement floors and onto shelves in a climate-controlled interior room. [S3], [S12] Move them even if scanning has to wait, according to Family Tree Magazine’s advice. [S13†]
 
 Inspect stored papers, photos and the surrounding shelves for pest activity. For books and magazines, check monitoring traps near the shelves regularly. [S32], [S34], [S19]
@@ -43,6 +45,8 @@ Inspect stored papers, photos and the surrounding shelves for pest activity. For
 According to the presenter’s advice, house family papers in archival folders and separate retained newsprint from other originals. [S1†]
 
 Use acid-free, lignin-free folders and boxes large enough to support loose records. House oversize sheets flat if they open without resistance. Leave brittle or tightly rolled material supported as found pending conservation advice. [S3]
+
+Place a loose contents list on top of boxed schoolwork or children’s artwork so whoever opens the box can see what it holds before handling the papers. [S66]
 
 If a news clipping came out of a Bible, photograph or note where it lay before moving it. File the original separately in flat housing and keep the clipping locator with the Bible. A flat copy can preserve the association without placing a stiff sleeve inside the binding. [S3], [S4]
 
@@ -76,6 +80,8 @@ Sleeve selected prints individually, according to Taylor’s advice. [S46†] Pr
 
 Label the empty enclosure before putting in the original. [S38], [S25] If a print itself needs an identifier, distinguish paper from resin-coated stock, according to the episode’s advice. [S40†] Use a No. 2 pencil or softer on the reverse edge of a paper print. For resin-coated stock, use a waterproof, fade-resistant, nonacidic photo-marking pen with the ACMI AP Seal on the reverse edge. [S25]
 
+When a plain paper-backed print needs a mark on the original, keep ballpoint pens and felt-tip markers off the print. [S67]
+
 Check the back of a cardboard photo mount for identifying writing and flag prints identified only on the mount, according to Neill’s advice. [S51†] Copy the inscription into the local item record and note where it appears. Leave attached mounts in place. If a known print and mount have already separated, put the same item reference on both enclosures. [S52], [S25]
 
 For stable film that can be stored in plastic, use photo-tested pockets that fit the strip or a sleeve sized to the sheet negative, according to the episode’s advice. [S43†], [S44] If prints and their negatives came together, preserve the roll grouping, according to the episode’s advice. [S43†] Put matching locators on the separate print and film enclosures. [S44], [S25]
@@ -89,6 +95,8 @@ Turn paper album pages with clean, dry hands. When handling loose prints or nega
 Leave a photograph stuck to glass in place. Avoid heat, prying and other DIY removal methods. [S10], [S14]
 
 Use existing scans for routine viewing and display on the user's own device. Keep the original album boxed to limit handling and light exposure. [S16], [S17]
+
+Keep original photographic prints and film after digitizing them, including loose originals. Even clear scans depend on readable storage media and compatible hardware or software. [S12]
 
 **Privacy gate:** <!-- privacy-gate: contact --> The conservator may receive the user's contact details and the original portrait, including likenesses and identifying inscriptions of people who may still be living. Answer the privacy gate in `SKILL.md` before contacting the conservator or handing over the original.
 
@@ -111,6 +119,8 @@ According to the interview, use an enclosure for a family Bible or album on a st
 Box fragile Bibles and albums. For shelving, support sound volumes upright and lay oversized or weak volumes flat. Grip both sides near the middle when removing a book. For a torn or unstable binding, protect it in its box and choose professional conservation for treatment. [S6], [S7], [S8]
 
 When a sound volume is crowded on a shelf, move its neighbors aside before gripping the covers. Keep any horizontal stack short. Give fragile or special books a fitted acid-free box when they need structural support, or a protective polyester jacket for a sound binding that needs a dust cover. To view pages in a tight binding, support both covers with a cradle and stop at the opening the binding allows. [S32], [S6], [S7]
+
+When consulting a funeral guest book, write notes on a separate sheet beside the book so writing pressure cannot imprint the original pages. For local copies, use a camera on a copy stand. Support both covers in a cradle, photograph the pages at the angle the binding opens freely and keep the book off the flatbed. [S67] [S68]
 
 For a dusty volume with a stable binding and surface, keep it closed and use a soft brush with a low-suction HEPA vacuum, brushing away from the spine. Clean the shelf before returning the book, according to the interview’s advice. [S47†], [S32], [S33]
 
@@ -143,6 +153,8 @@ Keep metal pin-back buttons dry and separate them in a divided tray so that pins
 Keep solvents away from old plastic buttons, according to Levenick’s advice. [S28†] For a sound, identified surface, start with gentle dry cleaning. Leave degrading or unidentified plastics untreated pending conservation assessment. [S30]
 
 Store vinyl bumper stickers in a separate enclosure from photographs and papers, according to Levenick’s advice. [S28†] Keep flexible PVC out of direct contact with other objects. [S50]
+
+For baseball cards made of flat paper stock with sound surfaces, use a supportive acid- and lignin-free box or polyester sleeves stiff enough to support each card. Keep rubber bands off the stacks and self-adhesive tape and glue off the cards. Set cards with powdery or flaking surfaces aside for condition assessment before sleeving. [S69]
 
 ## Store optical discs and memory cards
 

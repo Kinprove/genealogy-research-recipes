@@ -11,7 +11,7 @@ handoff: ["research-documentation", "evidence-proof-judgment"]
 checked: "2026-12-20"
 checked_basis: "Retrieved 2026-12-20"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Research method", "group": "Evidence and proof", "order": 43}
+router: {"section": "Research method", "group": "Evidence and proof", "order": 44}
 ---
 
 # Find local genealogy files with Everything
