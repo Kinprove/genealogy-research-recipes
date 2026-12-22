@@ -3312,7 +3312,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `gedcom-research-export#C-f3c0c3dd1bff71` | platform-ui | 2026-12-20 | 2027-06-18 | S164 |
 | `gedcom-research-export#C-be01f010a6eaad` | platform-ui | 2026-12-20 | 2027-06-18 | S164 |
 | `gedcom-research-export#C-28d8c41e53b19d` | portal-availability | 2026-12-20 | 2027-03-20 | S165 |
-| `gedcom-research-export#C-f70a57c6887466` | custody | 2026-12-20 | 2027-06-18 | S165 |
+| `gedcom-research-export#C-f70a57c6887466` | portal-availability | 2026-12-20 | 2027-03-20 | S165 |
 | `gedcom-research-export#C-77dcf1c0cead9a` | platform-ui | 2026-12-20 | 2027-06-18 | S154 |
 | `gedcom-research-export#C-a89044b1901d38` | platform-ui | 2026-12-20 | 2027-06-18 | S166 |
 | `gedmatch-practical-dna-workflows#C-4e9da65b05fc` | fee | 2026-11-12 | 2027-02-10 | H9, H1, H4 |

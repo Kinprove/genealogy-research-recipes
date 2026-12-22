@@ -35,14 +35,11 @@ Link out for the shared steps:
 - Inputs to gather first
 - 1\. Choose the destination and the version
 - 2\. Put only evaluated findings in the file
-- Review copied person data in FamGEN
 - 3\. Export each parent link on its own evidence
 - 4\. Cite the source, and carry the status in a NOTE, not in QUAY
 - 5\. Keep names, dates and calendars as the records give them
 - 6\. Convert a supplied tree without culling or confirming it
 - 7\. Bring a supplied tree into existing research
-- Check a cited Archion register
-- Check the scope of a FamGEN branch retrieval
 - 8\. Check the written file before handing it over
 - 9\. When the destination rejects the file or replaces a tree
 - Close with an export packet
@@ -205,14 +202,6 @@ before handing it over.
 - **Export only people, events and links that have been evaluated against the evidence.** Keep hypotheses, candidates and unresolved alternatives in the research notes, not as facts or links in the file.
 - **If the user wants a hypothesis in the file, flag it in a NOTE** on that event or link, with its handle from the notes.
 
-## Review copied person data in FamGEN
-
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the chosen FamGEN generator’s destination, input handling, storage and full returned content before pasting. Clear all identifying data in the exact copied names, person IDs, dates, places, events, family details, remarks and source permalinks for that destination. Also obtain explicit permission from each living or possibly living person identified. Exclude genetic data and match identifiers. Keep the work local if the destination, handling, return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-When the user chooses the FamGEN generator, paste the cleared data for one person into the generator. In a verified local session with external synchronization disabled and every saved field scoped and cleared, correct the mapped fields against the source, add only the cleared source permalinks and remarks, and review the generated ADatP record before adding it to the collection. Check each person identifier and family role against the evidence before linking relatives locally. Keep unresolved links in the research notes. [S164 @2026-12-20]
-
-FamGEN documents that both the test GEDCOM and the final download open the external Topola Viewer. Use a local exporter while the viewer destination, exact data sent and returned, access or permissions remain unverified. For a FamGEN file already downloaded, check the header and actual encoding against the documented GEDCOM 5.5.1 and UTF-8 output, then run section 8’s conformance, pointer and evidence checks. [S164 @2026-12-20]
-
 **Map the spreadsheet columns before writing GEDCOM.** For a checked Excel transcription,
 map the columns for names, events, relationships and source locators to the fields they
 support [S133]. Keep a local crosswalk from worksheet and row to the underlying source
@@ -245,6 +234,14 @@ status unresolved.
 write `1 NO MARR` in the couple's `FAM` record. Add a subordinate `DATE` period whenever
 the evidence limits the finding in time [S1]. Treat `1 MARR N` as invalid. The `MARR`
 payload can be `Y` or absent in both versions [S4], [S1].
+
+### Review copied person data in FamGEN
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the chosen FamGEN generator’s destination, input handling, storage and full returned content before pasting. Clear all identifying data in the exact copied names, person IDs, dates, places, events, family details, remarks and source permalinks for that destination. Also obtain explicit permission from each living or possibly living person identified. Exclude genetic data and match identifiers. Keep the work local if the destination, handling, return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+When the user chooses the FamGEN generator, paste the cleared data for one person into the generator. In a verified local session with external synchronization disabled and every saved field scoped and cleared, correct the mapped fields against the source, add only the cleared source permalinks and remarks, and review the generated ADatP record before adding it to the collection. Check each person identifier and family role against the evidence before linking relatives locally. Keep unresolved links in the research notes. [S164 @2026-12-20]
+
+FamGEN documents that both the test GEDCOM and the final download open the external Topola Viewer. Use a local exporter while the viewer destination, exact data sent and returned, access or permissions remain unverified. For a FamGEN file already downloaded, check the header and actual encoding against the documented GEDCOM 5.5.1 and UTF-8 output, then run section 8’s conformance, pointer and evidence checks. [S164 @2026-12-20]
 
 ## 3. Export each parent link on its own evidence
 
@@ -467,31 +464,11 @@ Storied and check its attachment. List missing items in the export packet.
 - **State partial coverage,** for example "40 of 200 people parsed", and keep the unsupported fields for review. Work on the parsed part without waiting for the rest.
 - **Do not let a re-import restore an identification rejected earlier.** Keep the rejection, its reason and any justified revision, as the evidence/proof judgment worksheet does when a premise changes.
 
-## Check a cited Archion register
-
-**Privacy gate:** <!-- privacy-gate: request --> Send only the cleared locality, date range and register type to Archion’s public catalogue. Clear any identifying data in those terms and obtain explicit permission from any living or possibly living person they identify. Keep the lookup local if the destination, catalogue return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-If the tree’s Archion citation lacks a usable book link, search Archion’s signed-out catalogue by locality and narrow by date range or register type. The archive browse route runs through the district or deanery to the locality. A green arrow marks a digitized book. [S165 @2026-12-20]
-
-**Privacy gate:** <!-- privacy-gate: link --> Verify the link destination or selected register, the pages the Archion viewer can return, and the account holder’s access. Clear the exact link, including any identifying parameters, or the locality, register and image locator that the viewer request sends to Archion. Clear all identifying data and also obtain explicit permission from any living or possibly living person it identifies. Keep the comparison local if the destination, return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-For a pass-restricted scan, the account holder needs to be signed in with an active pass. After checking access for the specific book, open the cleared Archion link or select **Digitalisat anzeigen (Viewer)** for the verified register. Compare the entry with the person and event in the tree before citing it. Check reproduction rights separately. [S165 @2026-12-20]
-
 **Identify the lineage-linked file before import.** When compatible software supplies both
 a FamilySearch GEDCOM X response and a converted `.ged`, preserve both as received.
 FamilySearch’s API uses GEDCOM X [S162]. Use the converted file for the lineage-linked
 import. Read its `HEAD.GEDC.VERS`, check it against the destination’s supported version,
 and compare its people, relationships and attached citations with the received source [S1] [S4].
-
-## Check the scope of a FamGEN branch retrieval
-
-**Privacy gate:** <!-- privacy-gate: link --> Verify the exact registered FamGEN app, redirect destination and FamilySearch permissions, including the account and profile data FamGEN can receive and the operations it can perform. Clear every identifying field for that access and obtain the account holder’s explicit authorization and any other required living-person permission. Verify the intended fetch’s exact possible return scope and exclude access beyond what the account holder approves. Keep the branch local if the app, scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-When the user chooses FamGEN for branch retrieval, check the registered app’s client ID and redirect page. FamGEN’s **Login** opens a FamilySearch consent dialog. Check the app-specific consent scope for the data and operations it grants, and ensure any actual profile access is confined to approved public profiles of deceased people. Have the account holder grant FamGEN only the verified and explicitly approved access in the FamilySearch consent dialog. Check FamGEN’s status before retrieval. [S154 @2026-12-20]
-
-**Privacy gate:** <!-- privacy-gate: request --> Clear the exact focus person ID, fetch direction, generation limits and all identifying data sent by FamGEN to FamilySearch. Before entering the ID, verify the full possible API response to FamGEN for every person and field, including source links and relationship data. Restrict it to cleared public profiles of deceased people and data free of living-person identifiers. Living-person permission is an additional condition for any identifying account data. Keep the branch plan local if the exact response scope, destination, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
-
-The **Fetch** options specify ancestors, descendants or both. Enter the cleared **Focus person ID**, set **Ancestors (gen.)** and **Descendants (gen.)** as needed, and start the chosen fetch. Compare the returned focus person and generations with the approved request, log gaps, and verify links against records. Review a returned copy locally if available and keep any supplied `.ged` unchanged for the import checks. **Tree / Topola** requires a separate review of what the viewer would receive and return. [S166 @2026-12-20]
 
 **Keep a supplied GEDCOM 5.3 file from GEDBAS in scope.** Evaluate its entries and
 citations as research leads when the 5.3 header is the only reason to suspect test
@@ -628,6 +605,26 @@ Catholic rite, following the distinction Hartenthaler discusses [S113]. Leave th
 denomination unresolved when the display label is the only clue.
 
 For a person independently known to be deceased when both death date and place are unknown, GEDCOM 5.5.1 uses `1 DEAT Y` to assert the event. Verify that the receiving program preserves that assertion without inventing a date. Do not add it merely because a death field is empty or a privacy cutoff makes death seem likely; retain the evidence and unresolved status under the rules above [S23](https://www.beholdgenealogy.com/blog/?p=3910), [S22](https://gedcom.io/specifications/ged551.pdf).
+
+### Check a cited Archion register
+
+**Privacy gate:** <!-- privacy-gate: request --> Send only the cleared locality, date range and register type to Archion’s public catalogue. Clear any identifying data in those terms and obtain explicit permission from any living or possibly living person they identify. Keep the lookup local if the destination, catalogue return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the tree’s Archion citation lacks a usable book link, search Archion’s signed-out catalogue by locality and narrow by date range or register type. The archive browse route runs through the district or deanery to the locality. A green arrow marks a digitized book. [S165 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: link --> Verify the link destination or selected register, the pages the Archion viewer can return, and the account holder’s access. Clear the exact link, including any identifying parameters, or the locality, register and image locator that the viewer request sends to Archion. Clear all identifying data and also obtain explicit permission from any living or possibly living person it identifies. Keep the comparison local if the destination, return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a pass-restricted scan, the account holder needs to be signed in with an active pass. After checking access for the specific book, open the cleared Archion link or select **Digitalisat anzeigen (Viewer)** for the verified register. Compare the entry with the person and event in the tree before citing it. Check reproduction rights separately. [S165 @2026-12-20]
+
+### Check the scope of a FamGEN branch retrieval
+
+**Privacy gate:** <!-- privacy-gate: link --> Verify the exact registered FamGEN app, redirect destination and FamilySearch permissions, including the account and profile data FamGEN can receive and the operations it can perform. Clear every identifying field for that access and obtain the account holder’s explicit authorization and any other required living-person permission. Verify the intended fetch’s exact possible return scope and exclude access beyond what the account holder approves. Keep the branch local if the app, scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+When the user chooses FamGEN for branch retrieval, check the registered app’s client ID and redirect page. FamGEN’s **Login** opens a FamilySearch consent dialog. Check the app-specific consent scope for the data and operations it grants, and ensure any actual profile access is confined to approved public profiles of deceased people. Have the account holder grant FamGEN only the verified and explicitly approved access in the FamilySearch consent dialog. Check FamGEN’s status before retrieval. [S154 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: request --> Clear the exact focus person ID, fetch direction, generation limits and all identifying data sent by FamGEN to FamilySearch. Before entering the ID, verify the full possible API response to FamGEN for every person and field, including source links and relationship data. Restrict it to cleared public profiles of deceased people and data free of living-person identifiers. Living-person permission is an additional condition for any identifying account data. Keep the branch plan local if the exact response scope, destination, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+The **Fetch** options specify ancestors, descendants or both. Enter the cleared **Focus person ID**, set **Ancestors (gen.)** and **Descendants (gen.)** as needed, and start the chosen fetch. Compare the returned focus person and generations with the approved request, log gaps, and verify links against records. Review a returned copy locally if available and keep any supplied `.ged` unchanged for the import checks. **Tree / Topola** requires a separate review of what the viewer would receive and return. [S166 @2026-12-20]
 
 ## 8. Check the written file before handing it over
 

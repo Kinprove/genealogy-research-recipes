@@ -189,10 +189,6 @@ from DNA Connections.
    autosomal, Y/mtDNA or X-DNA judgment recipe. Stop this workflow once the registrations,
    observed links and remaining research tasks are recorded.
 
-## Check an already authorized ancestor-sticker category
-
-After a separately authorized and verified ancestor-sticker save, inspect the categories on that approved public profile of a deceased person within the cleared return scope. The YDNA 700 Earliest Known Ancestor template documentation describes a DNA Maintenance category when a category for the supplied haplogroup does not yet exist. Record the category actually displayed and compare it with the entered value. Category availability leaves the ancestral assignment dependent on the genetic and pedigree evidence. [S28 @2026-12-22]
-
 Allow up to 24 hours after registering a test for WikiTree to display it on eligible
 linked profiles [S2 @2026-12-12] [S7 @2026-12-12]. Mark an early absence as `pending`
 and recheck the same eligible profile after that window before troubleshooting registration.
@@ -307,6 +303,10 @@ use the user's supplied materials under the [Living people rule](../SKILL.md#liv
 
 For a proposed testing invitation, use [DNA match outreach staging](dna-match-outreach-staging.md#4-inviting-an-untested-relative-to-test)
 before drafting a message.
+
+## Check an already authorized ancestor-sticker category
+
+After a separately authorized and verified ancestor-sticker save, inspect the categories on that approved public profile of a deceased person within the cleared return scope. The YDNA 700 Earliest Known Ancestor template documentation describes a DNA Maintenance category when a category for the supplied haplogroup does not yet exist. Record the category actually displayed and compare it with the entered value. Category availability leaves the ancestral assignment dependent on the genetic and pedigree evidence. [S28 @2026-12-22]
 
 ## Prompt pattern
 
