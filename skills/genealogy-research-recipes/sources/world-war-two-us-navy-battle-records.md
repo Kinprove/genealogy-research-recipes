@@ -66,6 +66,8 @@
 
 - **S33:** [National Archives DocsTeach, Japanese Planes Bomb Pearl Harbor, USS Arizona Explodes and Sinks](https://docsteach.org/document/japanese-planes-bomb-pearl-harbor-uss-arizona-explodes-sinks/). Retrieved 2026-12-20. Item citation, RG 428 and National Archives Identifier 76168, and NARA rights and permissions terms read in the archived public source window.
 
+- **S34:** [www.archives.gov — selective service](https://www.archives.gov/st-louis/selective-service). Retrieved 2026-12-20 UTC. What information is in a Selective Service Record?, the paragraphs describing SSS Forms 1 and 102.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -74,3 +76,4 @@
 - National Archives, Visualizing Pearl Harbor 75 Years Later (S31) — Source material paraphrased with attribution (adapted)
 - National Archives, Reference Information Paper 70, Part III, Motion Pictures (S32) — Source material paraphrased with attribution (adapted)
 - National Archives DocsTeach, Japanese Planes Bomb Pearl Harbor, USS Arizona Explodes and Sinks (S33) — Source material paraphrased with attribution (adapted)
+- `www.archives.gov` — selective service (S34) — Source material paraphrased with attribution (adapted)
