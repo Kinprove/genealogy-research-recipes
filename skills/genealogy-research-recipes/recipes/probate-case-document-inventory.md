@@ -21,10 +21,8 @@ router: {"section": "Records by type", "group": "Land, tax, probate and director
 - Goal
 - Before starting
 - 1\. Establish the case and its record-series scope
-- Follow a county-stamped Maryland probate citation
 - 2\. Resolve every discovered reference into its own inventory row
 - 3\. Search for later and non-will parts of the proceeding
-- Find a recorded Prerogative Court inventory
 - 4\. Reconcile retrieval coverage and hand off interpretation
 - Optional: recover a reported opinion about the estate
 - Optional: recover copied proceedings from an appeal
@@ -198,7 +196,7 @@ When no will survives for a colonial Maryland ancestor, search the court records
 
 For an item in the parallel colonial Maryland probate series, check the surviving county and central books separately. Maryland State Archives’ SE4 description notes that an instrument may appear in only one set. Its description of duplication excepts Anne Arundel County probate records and the Prerogative Court Proceedings. For either exception, verify the appropriate series and coverage separately [S413 @2026-12-20].
 
-## Follow a county-stamped Maryland probate citation
+### Follow a county-stamped Maryland probate citation
 
 Start with the colonial records on the Maryland State Archives’ main probate page. For an Index 1 card stamped “county,” match the county, record type and year in the *Pre-1778 County Records* guide and follow the citation in the listed series. For Anne Arundel County, follow the referral to the Prerogative Court under *1777 and Earlier*. If the guide omits the county, check *Counties: Important Dates* for documented losses and leave the survival of the specific book and any provincial copy open. [S414 @2026-12-21]
 
@@ -219,6 +217,8 @@ Record the exact S538 item and its catalogue description. The Archives describes
 For a Prerogative Court inventory, match both book and page to the S534 catalogue row. For book 60, use S534-60 for pp. 1–376 and S534-61 for pp. 377–744. For book 40, p. 221, inspect both pages labelled 221 in S534-40. Match the estate and record the page label and image locator separately. Leave the reference open if you cannot inspect the relevant pages. [S415 @2026-12-20]
 
 For a Maryland estate after the transfer, use the Register of Wills series for the filing county or Baltimore City, even when the matter went before the Orphans’ Court (the courthouse lead from the available excerpt [S129 @2026-11-21]). The Register keeps the proceedings as clerk to the Orphans’ Court, which decides probate disputes [S130 @2026-11-21]. For historical records, use the Maryland State Archives’ county probate guide to check the series, years and access location [S131 @2026-11-21].
+
+### Other jurisdiction and court searches
 
 For a New Hampshire estate before 1771, search the provincial probate records, not a county court. Probate from 1636 to 1771 was filed at Exeter and Portsmouth, and the colonial probate files are now at the New Hampshire State Archives [S60 @2026-11-14], [S61 @2026-11-14]. Counties were created in 1769, but the provincial probate period runs to 1771 [S61 @2026-11-14]. For a town near the Massachusetts border, also search the Massachusetts county probate records [S61 @2026-11-14].
 
@@ -555,11 +555,13 @@ For a colonial Maryland estate, use Vernon L. Skinner Jr.’s administration acc
 
 When a colonial Maryland estate has a proved will and the inventory search comes up empty, leave the inventory's creation, recording and survival open [S314 @2026-12-12]. Check the county's surviving inventory records and the Prerogative Court's loose *Testamentary Papers* (MSA S541) for an inventory [S101 @2026-12-12] [S324 @2026-12-12]. Check *Testamentary Proceedings* for a return that mentions the inventory [S101 @2026-12-12].
 
-## Find a recorded Prerogative Court inventory
+### Find a recorded Prerogative Court inventory
 
 Use *Inventories and Accounts*, series S536 for the listed span 1674–1718 and the separate *Inventories* books, series S534 for 1718–1777. For S534, look for a citation in a local copy of the *Inventories Index*, series S535 or colonial probate Index 1, series S1393. Check both book series for 1718 if the citation leaves the series unclear. Confirm the estate and document type on the cited page. An account leaves the inventory search open. [S415 @2026-12-20] [S258 @2026-12-20]
 
 Follow an explicit *Testamentary Proceedings* citation to S529 even when the date also fits S536. John Earickson’s Kent County index card gives 1674 and liber 6, with the folio transcribed as `?18`. Preserve the legible liber and flag the uncertain folio. Recheck the card or browse that liber for the named inventory before resolving the reference. [S415] [S420] [S258]
+
+### Further estate checks
 
 For an 1875 Loviisa estate, check the inventories and lists under *Loviisan raastuvanoikeuden arkisto*, archival unit 679. Kyläkoski’s case links to a separate division image in the same unit [S182] [S183] [S184]. Check for the division and give it its own inventory row even when the inventory and division share a catalogue record. Where the entry lists grandchildren under a named parent, preserve each stated parent link and any explicit minority or earlier death along with the division’s locator [S182].
 

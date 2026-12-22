@@ -2,14 +2,14 @@
 id: "us-invention-patent-recovery"
 title: "Recover a U.S. invention patent or published application"
 summary: "Follow a name, keyword, patent number or Gazette entry to the U.S. document and verify the names and roles it records."
-kind: "records"
+kind: "platform"
 scope: {"platforms": ["USPTO Patent Public Search"], "tasks": []}
 privacy: "living-person"
 gates: ["privacy-transfer"]
 guardrails: [{"id": "US-INVENTION-PATENT-RECOVERY-01", "text": "A name or keyword miss leaves an early grant lead open."}]
 handoff: ["evidence-proof-judgment", "source-citation"]
-checked: null
-checked_basis: null
+checked: "2026-12-20"
+checked_basis: "Retrieved 2026-12-20"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
 router: {"section": "United States", "group": "Land, courts, law and government", "order": 3339}
 ---

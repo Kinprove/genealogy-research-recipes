@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "one-place-household-reconstruction"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by type", "group": "Slavery and the slave trade", "order": 3991}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2724}
 ---
 
 # Trace enslaved people and families from Mount Vernon

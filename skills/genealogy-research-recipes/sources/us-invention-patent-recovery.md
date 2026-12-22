@@ -1,6 +1,6 @@
 ## Sources
 
-- **S1:** [www.uspto.gov — Public source passage](https://www.uspto.gov/patents/search/patent-public-search/faqs). Retrieved 2026-12-20 UTC. Public source passage Retrieved 2026-12-20 UTC. Search, ‘What is the coverage of patent documents that can be accessed with Patent Public Search?’, USPAT, USOCR and US-PGPUB coverage paragraphs
+- **S1:** [www.uspto.gov — Public source passage](https://www.uspto.gov/patents/search/patent-public-search/faqs). Retrieved 2026-12-20 UTC. Public source passage Retrieved 2026-12-20 UTC. Search, ‘What is the coverage of patent documents that can be accessed with Patent Public Search?’, USPAT, USOCR and US-PGPUB coverage paragraphs; ‘Getting started’, ‘Why is a USPTO account required to access PPUBS?’ paragraph
 
 - **S2:** [ppubs.uspto.gov — basic](https://ppubs.uspto.gov/basic/). Retrieved 2026-12-20 UTC. Patent Public Search Basic, Query building guidance dialog, inventor example and first formatting rule
 

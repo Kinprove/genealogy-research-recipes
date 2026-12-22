@@ -959,7 +959,11 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
 - `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
 - `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
+- `recipes/new-york-almshouse-admission-recovery.md` — Locate an admission card or ledger entry and use its residence, contact and age details to check census candidates.
+- `recipes/mount-vernon-enslaved-household-reconstruction.md` — Follow Fairfax court references, Custis estate divisions and Arlington land claims to trace individuals and families.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
+- `recipes/ohio-county-marriage-entry-reading.md` — Identify the oath, ceremony and filing dates from the clauses that record them.
+- `recipes/rhode-island-vital-record-recovery.md` — Use Arnold’s entry conventions and book-and-page references to find the underlying town record.
 - `recipes/cherokee-clan-claim-interpretation.md` — Use historical accounts and family records to interpret Cherokee kinship terms, clan labels and marriage claims.
 - `recipes/texas-state-marriage-index-and-verification.md` — Use the state index to locate a filing county and choose between a verification letter, an application photocopy and a certified license.
 - `recipes/new-paltz-reformed-church-register-recovery.md` — Locate baptism, marriage and membership entries in the specific digitized registers and their finding aid.
@@ -1170,8 +1174,6 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/lakonia-village-church-book-recovery.md` — Search indexed Lakonia village church entries and check the event type and village coverage before drawing conclusions from a miss.
 - `recipes/latter-day-saint-patriarchal-blessing-recovery.md` — Use the Church History Library’s family blessing process and distinguish a blessing’s historical identifiers from its religious lineage and counsel.
 - `recipes/amish-settlement-and-district-records.md` — Distinguish a settlement from its districts, and use dated directories and settlement correspondence to corroborate a historical household.
-- `recipes/ohio-county-marriage-entry-reading.md` — Identify the oath, ceremony and filing dates from the clauses that record them.
-- `recipes/rhode-island-vital-record-recovery.md` — Use Arnold’s entry conventions and book-and-page references to find the underlying town record.
 
 ### Deaths, burials and memorials
 
@@ -1198,7 +1200,6 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/illegitimacy-record-recovery.md` — Find the bastardy bonds, court cases, support orders and church entries a birth outside marriage could create.
 - `recipes/institutional-patient-record-recovery.md` — Find asylum or state-hospital patient records through custodians, courts and newspapers, including Dutch admission correspondence.
 - `recipes/intercountry-adoption-record-discrepancies.md` — Compare birth and placement records, adoption papers and attributed family accounts when an intercountry adoption may have been irregular.
-- `recipes/new-york-almshouse-admission-recovery.md` — Locate an admission card or ledger entry and use its residence, contact and age details to check census candidates.
 
 ### Newspapers
 
@@ -1240,7 +1241,6 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/enslavement-record-disclosure.md` — Make privately held records of enslaved people discoverable through source-cited extracts, archival deposits and documented tree links.
 - `recipes/slavery-convention-territorial-record-recovery.md` — Find the records a jurisdiction created while accepting, excluding or implementing obligations under the 1926 Slavery Convention.
 - `recipes/slavevoyages-person-and-voyage-linkage.md` — Choose the named-person dataset that fits the route, then trace the candidate through the underlying record and voyage.
-- `recipes/mount-vernon-enslaved-household-reconstruction.md` — Follow Fairfax court references, Custis estate divisions and Arlington land claims to trace individuals and families.
 
 ### Wars, persecution and displacement
 

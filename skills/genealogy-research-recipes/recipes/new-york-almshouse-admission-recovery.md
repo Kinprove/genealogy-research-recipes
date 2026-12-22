@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Records by type", "group": "Adoption, illegitimacy and institutions", "order": 3821}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2723}
 ---
 
 # Recover and read a New York almshouse admission
