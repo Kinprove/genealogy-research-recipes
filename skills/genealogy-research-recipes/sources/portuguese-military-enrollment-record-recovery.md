@@ -11,9 +11,12 @@
 
 - **S8:** Câmara Municipal de Ponte de Lima, [Livro dos recrutas do concelho de Geraz do Lima](https://portal.arquivos.pt/record?id=oai%3APT%2FMPTL%3A6001&s=F0bGj), via Portal Português de Arquivos. Indexed search result read 2026-12-19. It exposes the archival reference, title and dates. The catalogue record and scan did not open directly.
 
+- **S9:** [The 1926 Portuguese Coup d’Etat: How It Shaped Portuguese Family History](https://blog.myheritage.com/2026/05/the-1926-portuguese-coup-detat-how-it-shaped-portuguese-family-history/). Retrieved 2026-12-22 UTC. Publisher search result reproduces the 2026 article's military documentation paragraph and literacy field.
+
 ## Credits
 
 - Kinprove workflow and evidence checks — FSL-1.1-MIT (kinprove-original)
 - Community guidance and supporting publications in the bibliography — Paraphrased with attribution (adapted)
 - Genealogia FB and Paula Peixoto (S7) — Municipal catalogue lead paraphrased with source attribution. Rights remain with their holders (adapted)
 - Kinprove workflow using Câmara Municipal de Ponte de Lima catalogue metadata (S8) — FSL-1.1-MIT (kinprove-original)
+- The 1926 Portuguese Coup d’Etat: How It Shaped Portuguese Family History (S9) — Source material paraphrased with attribution (adapted)

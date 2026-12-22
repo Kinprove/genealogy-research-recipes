@@ -107,6 +107,14 @@ The decision order, the two-chain jurisdiction rule, the youngest-sibling and ci
 
 - **S76:** [Arquivo Nacional, Reprodução de documentos](https://www.gov.br/arquivonacional/pt-br/servicos/atendimento/reproducao-e-transcricao-de-documentos). Read 2026-12-19. The service page describes copies through the remote service module or at the archives in person and directs users to SIAN to check whether a digital copy is present. Eligibility and delivery for any specific stub need confirmation.
 
+- **S77:** [www.nepo.unicamp.br — VOLUME 10](https://www.nepo.unicamp.br/publicacoes/livros/colecaosp/VOLUME_10.pdf#page=26). Retrieved 2026-12-20 UTC. Truzzi, Zuccolotto and Follis, printed p. 25, methods paragraph beginning “Metodologicamente.” Civil death fields and start date appear in Decree 9.886, art. 77, items 2–3 and Decree 10.044, operative paragraph
+
+- **S78:** [www2.camara.leg.br — lei 6015 31 dezembro 1973 357511 normaatualizada pl](https://www2.camara.leg.br/legin/fed/lei/1970-1979/lei-6015-31-dezembro-1973-357511-normaatualizada-pl.html). Retrieved 2026-12-22 UTC. Law 6,015/1973 Article 109 and §§1, 4–6, current consolidated text read 2026-12-22.
+
+- **S79:** [www2.camara.leg.br — lei 13105 16 marco 2015 780273 normaatualizada pl](https://www2.camara.leg.br/legin/fed/lei/2015/lei-13105-16-marco-2015-780273-normaatualizada-pl.html). Retrieved 2026-12-22 UTC. Civil Procedure Code Law 13,105/2015 Articles 318–320, including Article 319 II and exceptions §§1–3, current text read 2026-12-22.
+
+- **S80:** [ge.globo.com — certidao de nascimento de pele tem correcao no nome e erro na data.ghtml](https://ge.globo.com/pele/noticia/2022/12/29/certidao-de-nascimento-de-pele-tem-correcao-no-nome-e-erro-na-data.ghtml). Retrieved 2026-12-20 UTC. ge, 29 December 2022, text between the labelled civil birth and baptism certificate reproductions, including the quotation from Pelé’s autobiography.
+
 ## Credits
 
 - Kinprove original procedural synthesis of Portuguese-, English-, German- and French-language genealogy lectures and videos (Genealogia para Iniciantes, Colégio Brasileiro de Genealogia, FamilySearch Library, Ahnenforscher-Stammtisch Unna, Généalogie Archives & Culture, Allen County Public Library); civil-registration dates, record contents, certificate rules, marriage-file and land-register custody, voter-list contents and municipal histories checked against Brazilian federal decrees and laws on Câmara dos Deputados and Senado Federal pages, the national justice council's code of norms for registries, IBGE municipal histories and a municipal monograph, FamilySearch Research Wiki pages, an Italian consulate document list, a registrars' association page, a research-foundation magazine, a genealogical-society journal article and an archive-project record, cited as S1 to S49 — FSL-1.1-MIT (kinprove-original)
@@ -118,3 +126,7 @@ The decision order, the two-chain jurisdiction rule, the youngest-sibling and ci
 - Kinprove original guidance on civil fallback searches and Catholic marriage qualification files based on Genealogia para Iniciantes, Macedo’s research and the Curitiba and Rio de Janeiro cathedral archive descriptions, cited as S3 and S66 to S68 — FSL-1.1-MIT (kinprove-original)
 - Maria do Céu Barros, Genealogia FB’s index contributors and Fábio Menino de Oliveira (S69–S70, S72–S73) — Historical index and register leads paraphrased with source attribution, rights where applicable retained by their holders (adapted)
 - Kinprove workflow using FamilySearch and Arquivo Nacional findings (S71, S74–S76) — FSL-1.1-MIT (kinprove-original)
+- `www.nepo.unicamp.br` — VOLUME 10 (S77) — Source material paraphrased with attribution (adapted)
+- www2.camara.leg.br — lei 6015 31 dezembro 1973 357511 normaatualizada pl (S78) — Source material paraphrased with attribution (adapted)
+- www2.camara.leg.br — lei 13105 16 marco 2015 780273 normaatualizada pl (S79) — Source material paraphrased with attribution (adapted)
+- ge.globo.com — certidao de nascimento de pele tem correcao no nome e erro na data.ghtml (S80) — Source material paraphrased with attribution (adapted)
