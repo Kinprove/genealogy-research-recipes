@@ -32,11 +32,17 @@ For County Dublin roads and other public works, choose the series by the date an
 
 For the former Dublin County Council’s full council minutes, start with the Irish Archives Resource description `IE FCCA/DCC/1`, held by Fingal County Archives [S2 @2026-12-20]. Match the meeting date to the chronological series. The description reports gaps including May 1961–December 1967 and names a descriptive list and database for this series [S2 @2026-12-20]. Record an exact volume reference if the finding aid gives one. If the reference remains unresolved, follow the [gated confirmation step](#confirm-an-archival-item-with-its-holder).
 
+Fingal’s Dublin County Council collection also includes minutes of finance, housing and local area committees. Match the committee and meeting date to a specific volume. Fingal’s 1899–1994 dates describe the collection as a whole. [S1 @2026-12-21]
+
 Fingal describes its **County of Dublin Grand Jury** collection as including minutes, baronial and grand jury presentments, and abstracts of presentments and proposals across north and south County Dublin. The 1818–1919 dates describe the collection as a whole [S1 @2026-12-20].
 
 Use the older *Discovering Historic Fingal* guide, printed p. 42, as a starting point for the record type. It describes manuscript minute books for 1818–1899 and printed presentment books for 1818–1898 [S6]. Verify the record type, sitting date and volume reference before treating any year as covered. When the target falls outside the guide’s narrower spans, check the volume descriptions instead of extending those spans to the collection endpoint [S1], [S6].
 
 **Turnpike roads.** For a historic toll road, use the route to look for the relevant records in Fingal’s *Turnpike Trusts* collection. The description includes the Dublin–Malahide and Dublin–Navan roads. Its 1775–1938 span is for the whole collection. Verify the record type, dates, reference and access for the particular road before drawing a conclusion from a gap [S1 @2026-12-20].
+
+Fingal’s overview gives 1775 as the earliest date for its County Dublin local-government holdings. Check the individual series for coverage of your locality and year. [S1 @2026-12-21]
+
+For a toll gate or turnpike house, check for a map of the named road. *Discovering Historic Fingal* describes maps from around 1831 showing routes, quarries, gates and turnpike houses, and reports that holdings vary considerably by road. [S6]
 
 **Howth Harbour construction.** Look for construction correspondence in Fingal’s *Howth Harbour Collection*, described as spanning 1809–1822 and including letters from John Rennie and John Rennie Jnr. Match the project, correspondent and approximate date against the item description. Verify the letter’s reference, date and access. Read the original or an image before citing its contents [S1 @2026-12-20].
 
@@ -60,6 +66,10 @@ Search the chosen library catalogue by public title or historical place. If the 
 
 **Newspaper access in branch.** Fingal lists Irish Newspaper Archives as an in-branch e-resource [S1 @2026-12-20]. Treat the listing as a lead. Confirm the branch, visitor eligibility, charges and access to the exact title and issue. Use the [gated library inquiry](#confirm-a-library-item-with-the-local-studies-service) if those details remain open. Check the provider’s terms and any item-specific permission before copying or sharing an image.
 
+Fingal’s branch guide lists Findmypast Ireland at all Fingal library branches except Garristown. Before choosing a branch, verify visitor eligibility, any charge, access to the exact collection and the copying terms. [S11 @2026-12-20]
+
+Fingal’s spring 2019 brochure reported free Findmypast access on Local Studies library PCs. For a visit to Local Studies, verify its current workstation eligibility, charges, collection access and copying terms separately. [S12]
+
 ### Confirm a library item with the Local Studies service
 
 **Privacy gate:** <!-- privacy-gate: contact --> A Local Studies inquiry sends your name and contact details, the item description and any project details you include to the holding library’s Local Studies service. Draft the inquiry locally using a public title, creator, date, place or catalogue reference as available. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
@@ -77,6 +87,10 @@ For a Fingal series, start with Fingal’s separate public archive descriptions 
 **Privacy gate:** <!-- privacy-gate: contact --> An archive inquiry sends your name and contact details, public locality and any historical project, period or reference you include to the documented holding archive. Draft the request locally with public record details and apply the [privacy gate](../SKILL.md#privacy-gate) before sending.
 
 If the public descriptions leave a target volume or its access unresolved, ask the documented holding archive to confirm the series, surviving sitting date, volume reference and access arrangements. Use Fingal Local Studies & Archives for its own holdings [S1], [S2]. If the holder remains uncertain, return to the creator and custody check before sending. Keep the requested item’s access status open until the holder confirms it.
+
+**Privacy gate:** <!-- privacy-gate: contact --> Verify the published Fingal Local Studies & Archives email address and limit the requested reply to the unresolved series, sitting date, volume reference, survival and access for the specified item. Before sending, clear your name, reply address, public locality, record type, target date, volume reference and any other identifying data for disclosure to Fingal Local Studies & Archives. Obtain permission from every living person identified as an additional condition. Keep the draft local if the destination, reply scope or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Fingal Local Studies & Archives accepts enquiries by email. Only if Fingal is the confirmed holder and the initial holdings enquiry has not yet been sent, use email as the way to send that draft. If the enquiry has already been sent, record the reply as pending and do not send a duplicate. Draft the public locality, record type, target date and any known volume reference in your notes. After clearing the checkpoint, email Fingal Local Studies & Archives to ask for the unresolved series, sitting date or volume reference and whether the item survives and can be consulted. [S1 @2026-12-21]
 
 Fingal’s visit guide says many of its collections are stored off site and that it usually asks researchers to arrange an appointment in advance [S1 @2026-12-20].
 

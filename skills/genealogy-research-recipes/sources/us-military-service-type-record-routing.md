@@ -355,7 +355,7 @@ The War of 1812 additions (2026-11-16) are also authored synthesis where they te
 
 - **S186:** Hessisches Staatsarchiv Marburg, Arcinsys, [Fonds 10 e: Truppentagebücher](https://arcinsys.hessen.de/arcinsys/showFondsDetails.action?fondsId=597). Fonds description and scope read 2026-12-11 for regimental campaign journals and the American campaigns subseries, 1776–1783.
 
-- **S187:** Katie, Price Genealogy (community source), [Revolutionary War – Part 1](https://www.pricegen.com/revolutionary-war-part-1/), published 2023-07-07. County militia passage read 2026-12-11. The post distinguishes local militia duty from service away from home. The blanket unpaid-duty and border-based payer rules in the post go beyond the evidence for particular tours.
+- **S187:** Katie, Price Genealogy (community source), [Revolutionary War – Part 1](https://www.pricegen.com/revolutionary-war-part-1/), published 2023-07-07. County militia passage read 2026-12-11. The post distinguishes local militia duty from service away from home. The blanket unpaid-duty and border-based payer rules in the post go beyond the evidence for particular tours. Retrieved 2026-12-21 UTC. Public source text
 
 - **S188:** Pennsylvania State Archives, [Record Group 4: Records of the Comptroller General](https://www.phmc.state.pa.us/bah/dam/Rg/sd/r4sd.htm). Series descriptions 4.20 and 4.51 read 2026-12-11 for militia debt certificates, certificate holders and the underlying militia accounts.
 
