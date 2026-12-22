@@ -20406,8 +20406,8 @@
   "recipe": "polish-second-world-war-service-transition.md"
  },
  {
-  "action": "search MyHeritage’s *Brazil, São Paulo Immigration Cards* by the traveler’s name",
-  "checkpoint": "The name query sends the traveler’s name to MyHeritage’s *Brazil, São Paulo Immigration Cards* search. Verify current access and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while access, return scope or permissions remain unresolved.",
+  "action": "have the researcher manually search MyHeritage’s *Brazil, São Paulo Immigration Cards* by the traveler’s name",
+  "checkpoint": "The name query sends the traveler’s name to MyHeritage’s *Brazil, São Paulo Immigration Cards* search. Verify current access and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while access, return scope or permissions remain unresolved. The researcher manually searches and compares these records. External AI follow-up uses only permitted independent records and notes free of MyHeritage content.",
   "kind": "third-party-tool",
   "recipe": "portuguese-emigration-to-brazil-record-chain.md"
  },

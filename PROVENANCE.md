@@ -5762,7 +5762,6 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `portuguese-emigration-to-brazil-record-chain#C-portuguese-emigration-to-brazil-record-chain-04` | custody | 2026-12-11 | 2027-06-09 | S1, S5 |
 | `portuguese-emigration-to-brazil-record-chain#C-rio-police-passport-presentation` | custody | 2026-12-19 | 2027-06-17 | S10, S12 |
 | `portuguese-emigration-to-brazil-record-chain#C-hemeroteca-dated-browse` | platform-ui | 2026-12-19 | 2027-06-17 | S16 |
-| `portuguese-emigration-to-brazil-record-chain#C-7dfa885e942419` | portal-availability | 2026-12-20 | 2027-03-20 | S17 |
 | `portuguese-military-enrollment-record-recovery#C-portuguese-military-enrollment-record-recovery-01` | custody | 2026-12-11 | 2027-06-09 | S1, S2, S6 |
 | `portuguese-military-enrollment-record-recovery#C-portuguese-military-enrollment-record-recovery-02` | custody | 2026-12-11 | 2027-06-09 | S3, S5 |
 | `portuguese-parish-civil-register-recovery#C-866ab6daf659` | portal-availability | 2026-11-08 | 2027-02-06 | S7, S8, S2, S1, S16, S18, S3, S22, S11, S23 |
