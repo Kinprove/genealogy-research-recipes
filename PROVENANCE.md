@@ -6196,10 +6196,10 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `research-documentation#C-goldie-subway-family-view` | platform-ui | 2026-12-20 | 2027-06-18 | B259, B260 |
 | `research-documentation#C-familysearch-birth-detail-behind-gap` | platform-ui | 2026-12-20 | 2027-06-18 | B262, B265 |
 | `research-documentation#C-familysearch-compare-entered-and-standard-place` | platform-ui | 2026-12-20 | 2027-06-18 | B261, B263 |
-| `research-documentation#C-8dcac94098af93` | platform-ui | 2026-12-22 | 2027-06-20 | S4 |
-| `research-documentation#C-fac2df928b8c73` | portal-availability | 2026-12-22 | 2027-03-22 | S5 |
-| `research-documentation#C-253e02b8cccc8a` | platform-ui | 2026-12-22 | 2027-06-20 | S4 |
-| `research-documentation#C-fd7745c1a74c6d` | platform-ui | 2026-12-22 | 2027-06-20 | S4 |
+| `research-documentation#C-8dcac94098af93` | platform-ui | 2026-12-22 | 2027-06-20 | P4 |
+| `research-documentation#C-fac2df928b8c73` | portal-availability | 2026-12-22 | 2027-03-22 | P5 |
+| `research-documentation#C-253e02b8cccc8a` | platform-ui | 2026-12-22 | 2027-06-20 | P4 |
+| `research-documentation#C-fd7745c1a74c6d` | platform-ui | 2026-12-22 | 2027-06-20 | P4 |
 | `rhineland-palatinate-forced-sterilization-files#C-eaf8f062a0f1` | custody | 2026-12-11 | 2027-06-09 | S2 |
 | `rhineland-palatinate-forced-sterilization-files#C-02484b3bb871` | custody | 2026-12-11 | 2027-06-09 | S1, S3, S5 |
 | `riga-swedish-finnish-parish-recovery#C-03` | portal-availability | 2026-11-22 | 2027-02-20 | S1, S2, S3 |

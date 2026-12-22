@@ -24,7 +24,6 @@ example an [emigrant-origin packet](russian-empire-emigrant-origin-recovery.md).
 - Plan an investigation
 - Reopen a stalled question
 - Research log
-- Use Ancestry profile notes and comments
 - Turn locality coverage into the next searches
 - Find a manuscript collection's holder
 - Recover a dated page behind a dead citation
@@ -123,7 +122,7 @@ Assign each inspected record a local document number, such as `R1`. Record the c
 place/date coverage, exact query or browsing range, and the result. Link the entry to its
 [source citation](source-citation.md) and saved images when available.
 
-Based on the available excerpt, when already authorized shared DNA match results suggest a family for an unidentified match, record the review date, the total number of shared matches examined and how many you can verify descend from the named ancestral couple. Treat the unidentified match’s descent as tentative while checking other possible lines. If you did extensive analysis, put its document number or private file locator in the same local note. This guidance is based on the available excerpt. [S1]
+Based on the available excerpt, when already authorized shared DNA match results suggest a family for an unidentified match, record the review date, the total number of shared matches examined and how many you can verify descend from the named ancestral couple. Treat the unidentified match’s descent as tentative while checking other possible lines. If you did extensive analysis, put its document number or private file locator in the same local note. This guidance is based on the available excerpt. [P1]
 
 If a passage from a book or other source exceeds the local spreadsheet's text field, index
 the item on its own row with its citation. Keep the full transcription in the person's local
@@ -134,7 +133,7 @@ Label each retained local copy of an official record with the person's name, the
 the source and the date you obtained the copy. Keep the label with the copy so it can be
 identified apart from the log [B99] [B100].
 
-Where retention terms permit, insert the record image in a local document, paste its research-log citation below it and save the document or a PDF outside sync. In a local image editor, you can instead add space below the image for the citation and save a separate image copy. Make sure the citation is legible in the saved copy. [S2]
+Where retention terms permit, insert the record image in a local document, paste its research-log citation below it and save the document or a PDF outside sync. In a local image editor, you can instead add space below the image for the citation and save a separate image copy. Make sure the citation is legible in the saved copy. [P2]
 
 When browsing annual runs of a newspaper such as *Posttidningar*, log one row per inspected
 issue with its title, publication date, issue number if shown and copy locator [B51]. If a saved
@@ -267,23 +266,23 @@ For an existing historical profile on the FamilySearch website, open **Time Line
 profile's **Facts** timeline and check its **Family Events** filter [B124 @2026-12-11]. In
 Ancestral Quest, use **Research Timeline** for personal and historical events [B125 @2026-12-11].
 
-## Use Ancestry profile notes and comments
+### Use Ancestry profile notes and comments
 
-Before deciding whether to attach a record to a tree, transcribe it locally and compare it with the evidence you already have. Check for errors in the record and for details that might identify a different person of the same name. [S3]
+Before deciding whether to attach a record to a tree, transcribe it locally and compare it with the evidence you already have. Check for errors in the record and for details that might identify a different person of the same name. [P3]
 
-Ancestry’s browser help routes profile notes and comments through **Tools → View notes** or **View comments**, then the **Notes** and **Comments** tabs in the side panel. Check the current editor for those controls in the authorized tree. [S4 @2026-12-22]
+Ancestry’s browser help routes profile notes and comments through **Tools → View notes** or **View comments**, then the **Notes** and **Comments** tabs in the side panel. Check the current editor for those controls in the authorized tree. [P4 @2026-12-22]
 
-The separate handout describes Notes as visible to the owner and invited editors and Comments as following tree privacy settings, including public availability on deceased profiles of public trees. Verify the actual audience in the intended account before entering either kind of text. [S5 @2026-12-22]
+The separate handout describes Notes as visible to the owner and invited editors and Comments as following tree privacy settings, including public availability on deceased profiles of public trees. Verify the actual audience in the intended account before entering either kind of text. [P5 @2026-12-22]
 
-Ancestry’s browser help says that notes and edits save automatically. Verify the actual editor and complete the checkpoint before entering any text. [S4 @2026-12-22]
+Ancestry’s browser help says that notes and edits save automatically. Verify the actual editor and complete the checkpoint before entering any text. [P4 @2026-12-22]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the exact Ancestry tree, profile, tree owner, invited editors and effective Notes audience. Before typing, clear the complete text for Ancestry and that audience, including all identifying details in the next steps, transcriptions and commentary. Verify copying rights, obtain any required living-person permission in addition to clearance, and get the user’s explicit authorization for the exact tree change. Apply the DNA transfer rules to any DNA or match data, including de-identifying living people and obtaining consent. Keep the notes local if the destination, access or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-In **Notes**, enter the cleared next steps at the top and the cleared transcriptions and commentary below. On return, start with the next steps. [S3 @2026-12-20]
+In **Notes**, enter the cleared next steps at the top and the cleared transcriptions and commentary below. On return, start with the next steps. [P3 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: publish --> Verify the exact Ancestry tree and profile, the profile’s living or deceased status, and the actual Comments audience, including public visibility. Before typing or submitting, clear the complete comment and its association with the profile for Ancestry and that audience, including every identifying detail. Obtain any required living-person permission in addition to clearance and get the user’s explicit authorization for the exact tree change. Apply the DNA transfer rules to any DNA or match data, including de-identifying living people and obtaining consent. Keep the comment local if the destination, access or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-After verifying the actual comment audience and clearing the checkpoint, select **Comments**, enter the cleared comment and choose **Comment** in the browser. [S4 @2026-12-22]
+After verifying the actual comment audience and clearing the checkpoint, select **Comments**, enter the cleared comment and choose **Comment** in the browser. [P4 @2026-12-22]
 
 Place dated historical events beside the subject's life events as context, following the
 presenters’ advice from the available excerpt [B121] [B122]. If age and residence make U.S.
