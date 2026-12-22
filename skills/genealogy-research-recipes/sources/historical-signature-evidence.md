@@ -19,6 +19,10 @@
 
 - **S12:** Published on Erik Brejl’s site, [Lyngbygård Gods Fæstebreve](https://www.brejl.dk/Bjarne/blyngbyg.rtf). Frozen published text read 2026-12-20. Hasle entry dated 13 March 1723, opening name and subscription note. The original lease, hand and signatory capacity were outside the check.
 
+- **S13:** [Rare Books and Manuscripts Section, Descriptive Cataloging of Rare Materials (Graphics)](https://rbms.info/files/dcrm/dcrmg/DCRMG-A4.pdf#page=135). Physical PDF page 135, 7B6.2–7B6.3, read 2026-12-21. Distinguishes hand-applied and printed signatures and identifies attribution authority.
+
+- **S14:** [NIST IR 8282r1, Forensic Handwriting Examination and Human Factors](https://nvlpubs.nist.gov/nistpubs/ir/2021/NIST.IR.8282r1.pdf#page=48). Known Writing Pre-Analysis section read 2026-12-21. Describes collecting comparable writing form, style, letter combinations and words. Does not establish a signer in any individual case.
+
 ## Credits
 
 - Cited community and institutional sources — Guidance and record descriptions paraphrased with attribution (adapted)
@@ -30,3 +34,5 @@
 - GenealogiaFB (S9, S11) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
 - Manuel Abranches de Soveral (S10) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
 - Published on Erik Brejl’s site (S12) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- Rare Books and Manuscripts Section, Descriptive Cataloging of Rare Materials (Graphics) (S13) — Source material paraphrased with attribution (adapted)
+- NIST IR 8282r1, Forensic Handwriting Examination and Human Factors (S14) — Source material paraphrased with attribution (adapted)

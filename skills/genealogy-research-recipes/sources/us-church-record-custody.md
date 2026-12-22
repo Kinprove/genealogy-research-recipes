@@ -382,6 +382,8 @@ The four-state negative ledger, the candidate register fields, the order of step
 
 - **S203:** FamilySearch Library, [Special Collections](https://www.familysearch.org/en/library/special-collections). The Temple Microfilm listing and access requirements read 2026-12-12. The listing covers both lifetime and proxy ordinances and requires a valid temple recommend and ID. This is the library’s general rule for its Special Collections temple microfilms. No specific Manti film or entry was inspected.
 
+- **S204:** [Reading Conference, Lutherans in Berks County, index to map](https://upload.wikimedia.org/wikipedia/commons/d/d5/Lutherans_in_Berks_county%3Btwo_centuries_of_continuous_organized_church_life%2C_1723-1923._%28IA_lutheransinberks00evan%29.pdf#page=23). Printed p. 15, index to map, read in retrieved PDF text 2026-12-21. Distinguishes the Bethany locations. Building use in a target year not checked.
+
 ## Credits
 
 - Family History Fanatics, Genealogy Research: How to Research When Records Have Scanty information (2020-12-05) — Short quotation for attribution and commentary; source rights retained by the presenter (quoted)
@@ -418,3 +420,4 @@ The four-state negative ledger, the candidate register fields, the order of step
 - George Franklin McNeil’s account published by Roberta Estes, Paschal’s Baptist history and Wake Forest University’s Reddies River Baptist Church finding aid (S194–S196) — Search terms and records guidance with attribution, with applicable source rights retained (adapted)
 - Diana Elder’s Family Locket video and Bowling Green State University’s county bibliography (S197–S198) — Research lead and catalogue guidance paraphrased with attribution, with applicable source rights retained (adapted)
 - Nicole Elder Dyer’s Family Locket article, the Family History Library research outlines, Julie Merrill’s handout and FamilySearch Library’s Special Collections guide (S199–S203) — Research advice, chronology and access guidance paraphrased with attribution, with applicable source rights retained (adapted)
+- Reading Conference, Lutherans in Berks County, index to map (S204) — Source material paraphrased with attribution (adapted)

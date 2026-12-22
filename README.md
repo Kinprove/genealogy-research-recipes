@@ -202,9 +202,9 @@ rule, look under both its present-day country and the state that held it at the 
 - **[Western Europe](#western-europe)** [Germany](#germany) (60) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (11) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
 - **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (16) · [Scotland](#scotland) (6) · [Ireland](#ireland) (17) · [Shared British and Irish records](#shared-british-and-irish-records) (15)
 - **[Nordic countries](#nordic-countries)** [Denmark, Norway, Sweden and Iceland](#denmark-norway-sweden-and-iceland) (39) · [Finland: archives, parishes and population](#finland-archives-parishes-and-population) (23) · [Finland: courts, prisons, honours and observances](#finland-courts-prisons-honours-and-observances) (14) · [Finland: farms, property and trades](#finland-farms-property-and-trades) (14) · [Finland: newspapers, letters and folklore](#finland-newspapers-letters-and-folklore) (15)
-- **[United States](#united-states)** [People, vital and church records](#people-vital-and-church-records) (44) · [Colonial and Revolutionary era](#colonial-and-revolutionary-era) (40) · [Military and maritime service](#military-and-maritime-service) (23) · [Land, courts, law and government](#land-courts-law-and-government) (27)
-- **[Canada, Latin America, the Caribbean, Asia, Africa and Oceania](#canada-latin-america-the-caribbean-asia-africa-and-oceania)** [Canada](#canada) (22) · [Latin America and the Caribbean](#latin-america-and-the-caribbean) (9) · [Australia and New Zealand](#australia-and-new-zealand) (7) · [Asia, Africa and the Pacific Islands](#asia-africa-and-the-pacific-islands) (11)
-- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (9) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (6) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (6) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (5) · [Places and maps](#places-and-maps) (7) · [Ships and the sea](#ships-and-the-sea) (3) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (4) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (4) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (10)
+- **[United States](#united-states)** [People, vital and church records](#people-vital-and-church-records) (48) · [Colonial and Revolutionary era](#colonial-and-revolutionary-era) (41) · [Military and maritime service](#military-and-maritime-service) (23) · [Land, courts, law and government](#land-courts-law-and-government) (28)
+- **[Canada, Latin America, the Caribbean, Asia, Africa and Oceania](#canada-latin-america-the-caribbean-asia-africa-and-oceania)** [Canada](#canada) (22) · [Latin America and the Caribbean](#latin-america-and-the-caribbean) (9) · [Australia and New Zealand](#australia-and-new-zealand) (8) · [Asia, Africa and the Pacific Islands](#asia-africa-and-the-pacific-islands) (11)
+- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (9) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (6) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (6) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (6) · [Places and maps](#places-and-maps) (7) · [Ships and the sea](#ships-and-the-sea) (3) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (4) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (4) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (11)
 
 ### Research method
 
@@ -894,7 +894,11 @@ rule, look under both its present-day country and the state that held it at the 
 - [Recover and interpret a historical U.S. passport application](skills/genealogy-research-recipes/recipes/us-historical-passport-application-recovery.md)
 - [Find and interpret obituaries in U.S. newspapers](skills/genealogy-research-recipes/recipes/us-obituary-search-and-interpretation.md)
 - [Find local history at Wayne County Public Library in Ohio](skills/genealogy-research-recipes/recipes/wayne-county-ohio-library-record-routing.md)
+- [Check HeritageQuest Online access through a Texas library](skills/genealogy-research-recipes/recipes/heritagequest-online-texshare-access.md)
 - [Recover a U.S. Social Security application for a birthplace or parent clue](skills/genealogy-research-recipes/recipes/us-social-security-application-recovery.md)
+- [Identify the historical classification of a U.S. death-certificate code](skills/genealogy-research-recipes/recipes/historical-us-death-certificate-codes.md)
+- [Locate and read Latter-day Saint genealogical survey returns](skills/genealogy-research-recipes/recipes/latter-day-saint-genealogical-survey-returns.md)
+- [Trace a Nauvoo proxy baptism through compilation and register](skills/genealogy-research-recipes/recipes/nauvoo-proxy-baptism-records.md)
 - [Find a claimed Native American ancestor on the right tribal roll, and read what the roll proves](skills/genealogy-research-recipes/recipes/us-tribal-enrollment-record-recovery.md)
 - [Find onsite genealogy material at Allen County Public Library](skills/genealogy-research-recipes/recipes/allen-county-genealogy-center-onsite-access.md)
 - [Recover an Arizona Pioneers’ Home resident ledger entry](skills/genealogy-research-recipes/recipes/arizona-pioneers-home-resident-records.md)
@@ -943,6 +947,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace Virginia landholders in parish processioning records](skills/genealogy-research-recipes/recipes/virginia-parish-processioning-records.md)
 - [Recover a Revolutionary Virginia public service claim across all its series](skills/genealogy-research-recipes/recipes/virginia-revolutionary-public-service-claims.md)
 - [Trace Black Revolutionary War service across Patriot and British records](skills/genealogy-research-recipes/recipes/black-revolutionary-war-service-evidence.md)
+- [Check Huguenot Society of South Carolina lineage criteria](skills/genealogy-research-recipes/recipes/south-carolina-huguenot-lineage-eligibility.md)
 - [Trace a Wyoming Valley settler or claimant through the Susquehanna Company](skills/genealogy-research-recipes/recipes/wyoming-valley-susquehanna-company-claims.md)
 - [Test ancestor service for the Colonial Dames of America or the Society of the Cincinnati](skills/genealogy-research-recipes/recipes/colonial-and-revolutionary-lineage-service-eligibility.md)
 - [Trace a colonial Maryland manor lease through rent rolls and surveys](skills/genealogy-research-recipes/recipes/colonial-maryland-manor-lease-recovery.md)
@@ -990,6 +995,7 @@ rule, look under both its present-day country and the state that held it at the 
 
 - [Inventory a U.S. county's records through the state archives' county guide](skills/genealogy-research-recipes/recipes/state-archives-county-records-guides.md)
 - [Route a U.S. National Archives finding aid to the records it describes](skills/genealogy-research-recipes/recipes/us-national-archives-finding-aids-and-microfilm.md)
+- [Trace Japanese American wartime incarceration and related internment records](skills/genealogy-research-recipes/recipes/japanese-american-wartime-incarceration-record-recovery.md)
 - [Recover a U.S. court case file from its pointer records](skills/genealogy-research-recipes/recipes/court-case-file-recovery.md)
 - [Identify the issuer of a colonial or state military bounty grant](skills/genealogy-research-recipes/recipes/colonial-and-state-military-bounty-land.md)
 - [Trace a U.S. arrest or imprisonment to its trying court, prison and clemency records, with England/Wales and Swedish routes](skills/genealogy-research-recipes/recipes/criminal-court-prison-record-recovery.md)
@@ -1064,6 +1070,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace a Queensland publican through victuallers' licences](skills/genealogy-research-recipes/recipes/queensland-victuallers-licence-recovery.md)
 - [Trace the records of a British child migrant sent to Australia](skills/genealogy-research-recipes/recipes/british-child-migrant-records-in-australia.md)
 - [Find an exhibitor or judge in a Sydney Royal Easter Show catalogue](skills/genealogy-research-recipes/recipes/australian-royal-show-catalogue-recovery.md)
+- [Reconcile the two compiled copies of the 1828 New South Wales census](skills/genealogy-research-recipes/recipes/new-south-wales-1828-census-copy-recovery.md)
 
 #### Asia, Africa and the Pacific Islands
 
@@ -1135,6 +1142,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Find a published local history, compiled genealogy or family book across catalogues and full text](skills/genealogy-research-recipes/recipes/published-book-catalogue-and-full-text-discovery.md)
 - [Find a historical foreign official gazette issue in the Law Library of Congress](skills/genealogy-research-recipes/recipes/foreign-official-gazette-issue-recovery.md)
 - [Test whether a published diary comes from a manuscript](skills/genealogy-research-recipes/recipes/published-diary-authenticity.md)
+- [Recover leads from a Guild one-name study](skills/genealogy-research-recipes/recipes/guild-one-name-study-recovery.md)
 
 #### Places and maps
 
@@ -1186,6 +1194,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Organize historical photo scans by date evidence in Mylio Photos](skills/genealogy-research-recipes/recipes/mylio-historical-photo-date-and-worklist.md)
 - [Search repository photograph collections by place and subject](skills/genealogy-research-recipes/recipes/repository-photograph-collection-search.md)
 - [Audit historical photo metadata when changing desktop photo managers](skills/genealogy-research-recipes/recipes/historical-photo-xmp-portability.md)
+- [Compare local Photoshop repairs with the source photograph](skills/genealogy-research-recipes/recipes/historical-photo-photoshop-repair-check.md)
 
 <!-- recipe-list:end -->
 
@@ -1555,6 +1564,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [greenland-church-register-recovery](skills/genealogy-research-recipes/recipes/greenland-church-register-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [griesbach-schuldbrief-recovery](skills/genealogy-research-recipes/recipes/griesbach-schuldbrief-recovery.md) | Griesbach court books, regests and finding aids | — | — | — | — | — |
 | [guernsey-occupation-and-evacuee-records](skills/genealogy-research-recipes/recipes/guernsey-occupation-and-evacuee-records.md) | public source guides and the relevant material | — | — | third-party-tool | — | required |
+| [guild-one-name-study-recovery](skills/genealogy-research-recipes/recipes/guild-one-name-study-recovery.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [haitian-historical-record-recovery](skills/genealogy-research-recipes/recipes/haitian-historical-record-recovery.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [hamm-charter-and-protection-record-recovery](skills/genealogy-research-recipes/recipes/hamm-charter-and-protection-record-recovery.md) | HammWiki and public historical archive catalogues | — | — | — | — | — |
 | [hapi-dna-parent-side-detection](skills/genealogy-research-recipes/recipes/hapi-dna-parent-side-detection.md) | public source guides and historical records | — | — | third-party-tool | — | required |
@@ -1568,6 +1578,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [heraldic-arms-bearer-attribution](skills/genealogy-research-recipes/recipes/heraldic-arms-bearer-attribution.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [heraldic-arms-bearer-recovery](skills/genealogy-research-recipes/recipes/heraldic-arms-bearer-recovery.md) | public catalogues, reference works and historical records | — | — | — | — | — |
 | [herford-kerkerbuecher-recovery](skills/genealogy-research-recipes/recipes/herford-kerkerbuecher-recovery.md) | public catalogues, guides and historical records | — | — | — | — | — |
+| [heritagequest-online-texshare-access](skills/genealogy-research-recipes/recipes/heritagequest-online-texshare-access.md) | public source guides and historical records | — | — | — | — | — |
 | [hispanic-catholic-register-recovery](skills/genealogy-research-recipes/recipes/hispanic-catholic-register-recovery.md) | record catalogues and original images | — | — | third-party-tool, request | — | required |
 | [historic-hungary-record-routing](skills/genealogy-research-recipes/recipes/historic-hungary-record-routing.md) | record catalogues and original images | — | — | third-party-tool | — | required |
 | [historical-finnish-vocabulary-lookup](skills/genealogy-research-recipes/recipes/historical-finnish-vocabulary-lookup.md) | public catalogues, documentation and historical records | — | — | — | — | — |
@@ -1576,11 +1587,13 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [historical-map-record-recovery](skills/genealogy-research-recipes/recipes/historical-map-record-recovery.md) | record catalogues and original images | — | — | third-party-tool, export | contact | required |
 | [historical-motor-vehicle-register-recovery](skills/genealogy-research-recipes/recipes/historical-motor-vehicle-register-recovery.md) | public source guides and the relevant material | — | — | — | — | — |
 | [historical-newspaper-section-search](skills/genealogy-research-recipes/recipes/historical-newspaper-section-search.md) | public catalogues, documentation and historical records | — | — | — | — | — |
+| [historical-photo-photoshop-repair-check](skills/genealogy-research-recipes/recipes/historical-photo-photoshop-repair-check.md) | Adobe Photoshop Help | — | — | — | — | — |
 | [historical-photo-xmp-portability](skills/genealogy-research-recipes/recipes/historical-photo-xmp-portability.md) | public documentation, catalogues and historical sources | — | — | — | — | — |
 | [historical-place-name-resolution](skills/genealogy-research-recipes/recipes/historical-place-name-resolution.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [historical-signature-evidence](skills/genealogy-research-recipes/recipes/historical-signature-evidence.md) | public finding aids and source documents | — | — | — | — | — |
 | [historical-spanish-name-and-word-forms](skills/genealogy-research-recipes/recipes/historical-spanish-name-and-word-forms.md) | historical Spanish manuscript images and transcription guides | — | — | — | — | — |
 | [historical-streetscape-photo-identification](skills/genealogy-research-recipes/recipes/historical-streetscape-photo-identification.md) | public historical records and finding aids, public gazetteers and elevation data | geodesic calculations, terrain profiles and viewshed maps | — | third-party-tool, publish | contact | required |
+| [historical-us-death-certificate-codes](skills/genealogy-research-recipes/recipes/historical-us-death-certificate-codes.md) | public source guides and historical records | — | — | — | — | — |
 | [holocaust-register-and-survivor-list-recovery](skills/genealogy-research-recipes/recipes/holocaust-register-and-survivor-list-recovery.md) | record catalogues and original images | — | — | third-party-tool, request | contact | required |
 | [holocaust-testimony-source-interpretation](skills/genealogy-research-recipes/recipes/holocaust-testimony-source-interpretation.md) | record catalogues and original images | — | — | request, third-party-tool, publish | contact | required |
 | [human-lineage-profile-and-relationship-search](skills/genealogy-research-recipes/recipes/human-lineage-profile-and-relationship-search.md) | public platform documentation | — | — | third-party-tool | — | required |
@@ -1626,6 +1639,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [italian-stato-civile-parish-record-recovery](skills/genealogy-research-recipes/recipes/italian-stato-civile-parish-record-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [italian-war-pension-widow-status](skills/genealogy-research-recipes/recipes/italian-war-pension-widow-status.md) | Italian historical legislation and civil registers | — | — | — | — | — |
 | [jamaican-parish-civil-record-recovery](skills/genealogy-research-recipes/recipes/jamaican-parish-civil-record-recovery.md) | record catalogues and original images | — | — | request | — | required |
+| [japanese-american-wartime-incarceration-record-recovery](skills/genealogy-research-recipes/recipes/japanese-american-wartime-incarceration-record-recovery.md) | public source guides and historical records | — | — | third-party-tool, request | contact | required |
 | [japanese-koseki-honseki-recovery](skills/genealogy-research-recipes/recipes/japanese-koseki-honseki-recovery.md) | record catalogues and original images | — | — | request | — | required |
 | [jersey-occupation-registration-card-recovery](skills/genealogy-research-recipes/recipes/jersey-occupation-registration-card-recovery.md) | source guides, catalogues and the relevant record or session | — | — | third-party-tool | — | required |
 | [jewish-archival-list-triage](skills/genealogy-research-recipes/recipes/jewish-archival-list-triage.md) | record catalogues and original images | — | — | — | — | — |
@@ -1648,6 +1662,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [lakonia-village-church-book-recovery](skills/genealogy-research-recipes/recipes/lakonia-village-church-book-recovery.md) | public documentation, catalogues and historical sources | — | — | third-party-tool | — | required |
 | [land-index-book-series-recovery](skills/genealogy-research-recipes/recipes/land-index-book-series-recovery.md) | record catalogues and original images | — | — | request, third-party-tool | — | required |
 | [landesarchiv-nrw-digitized-and-reading-room-access](skills/genealogy-research-recipes/recipes/landesarchiv-nrw-digitized-and-reading-room-access.md) | Archive in NRW and DFG-Viewer | — | — | export, third-party-tool, request | — | required |
+| [latter-day-saint-genealogical-survey-returns](skills/genealogy-research-recipes/recipes/latter-day-saint-genealogical-survey-returns.md) | public source guides and historical records | — | — | — | — | — |
 | [latter-day-saint-patriarchal-blessing-recovery](skills/genealogy-research-recipes/recipes/latter-day-saint-patriarchal-blessing-recovery.md) | public finding aids and source documents | — | — | request | — | required |
 | [latter-day-saint-pioneer-journey-recovery](skills/genealogy-research-recipes/recipes/latter-day-saint-pioneer-journey-recovery.md) | historical voyage and company records | — | — | — | — | — |
 | [leipzig-family-and-testament-card-recovery](skills/genealogy-research-recipes/recipes/leipzig-family-and-testament-card-recovery.md) | public catalogues, guides and historical records | — | — | — | — | — |
@@ -1711,12 +1726,14 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [myheritage-wiki-research-guide-routing](skills/genealogy-research-recipes/recipes/myheritage-wiki-research-guide-routing.md) | MyHeritage Wiki | — | — | — | — | — |
 | [mylio-historical-photo-date-and-worklist](skills/genealogy-research-recipes/recipes/mylio-historical-photo-date-and-worklist.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [namur-historical-newspaper-search](skills/genealogy-research-recipes/recipes/namur-historical-newspaper-search.md) | public catalogues, guides and historical records | — | — | — | — | — |
+| [nauvoo-proxy-baptism-records](skills/genealogy-research-recipes/recipes/nauvoo-proxy-baptism-records.md) | public source guides and historical records | — | — | — | — | — |
 | [nazi-biomedical-victim-record-recovery](skills/genealogy-research-recipes/recipes/nazi-biomedical-victim-record-recovery.md) | Leopoldina historical database and institution map | — | — | third-party-tool, request | — | required |
 | [nazi-era-ancestry-proof-records](skills/genealogy-research-recipes/recipes/nazi-era-ancestry-proof-records.md) | record catalogues and original images | — | — | request | — | required |
 | [nazi-era-imposed-given-name-annotations](skills/genealogy-research-recipes/recipes/nazi-era-imposed-given-name-annotations.md) | historical legislation and civil-register copies | — | — | request | — | required |
 | [new-hampshire-vital-record-access-and-substitutes](skills/genealogy-research-recipes/recipes/new-hampshire-vital-record-access-and-substitutes.md) | record catalogues and original images | — | — | — | — | — |
 | [new-jersey-marriage-index-recovery](skills/genealogy-research-recipes/recipes/new-jersey-marriage-index-recovery.md) | public finding aids and record catalogues | — | — | third-party-tool, request | — | required |
 | [new-plymouth-colony-court-orders](skills/genealogy-research-recipes/recipes/new-plymouth-colony-court-orders.md) | public documentation, catalogues and historical sources | — | — | — | — | — |
+| [new-south-wales-1828-census-copy-recovery](skills/genealogy-research-recipes/recipes/new-south-wales-1828-census-copy-recovery.md) | public source guides and historical records | — | — | — | — | — |
 | [new-sweden-1693-census-households](skills/genealogy-research-recipes/recipes/new-sweden-1693-census-households.md) | record finding aids and transcriptions | — | — | — | — | — |
 | [new-york-city-vital-certificate-extraction](skills/genealogy-research-recipes/recipes/new-york-city-vital-certificate-extraction.md) | public catalogues, documentation and historical records | — | — | third-party-tool, request | — | required |
 | [newspaper-finder-title-coverage](skills/genealogy-research-recipes/recipes/newspaper-finder-title-coverage.md) | record catalogues and original images | — | — | third-party-tool | — | required |
@@ -1844,6 +1861,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [source-citation](skills/genealogy-research-recipes/recipes/source-citation.md) | MyHeritage family site, Ancestry census record pages, FamilySearch Family Tree, library catalogues, Cite-Builder, RecordSeek, Ancestry member trees | — | Online Repository Assistant (ORA), Zotero Connector, RecordSeek | link, publish, upload, third-party-tool | — | required |
 | [south-african-death-notices-and-estate-files](skills/genealogy-research-recipes/recipes/south-african-death-notices-and-estate-files.md) | public catalogues and historical record images | — | — | — | — | — |
 | [south-bohemian-farm-name-recovery](skills/genealogy-research-recipes/recipes/south-bohemian-farm-name-recovery.md) | public catalogues and historical record images | — | — | — | — | — |
+| [south-carolina-huguenot-lineage-eligibility](skills/genealogy-research-recipes/recipes/south-carolina-huguenot-lineage-eligibility.md) | public source guides and historical records | — | — | third-party-tool | contact | required |
 | [south-carolina-state-grant-plat-recovery](skills/genealogy-research-recipes/recipes/south-carolina-state-grant-plat-recovery.md) | South Carolina Archives finding aids and nineteenth-century plat images | — | — | — | — | — |
 | [southern-claims-commission-case-files](skills/genealogy-research-recipes/recipes/southern-claims-commission-case-files.md) | public catalogues, documentation and historical records | — | — | third-party-tool | — | required |
 | [southern-us-jewish-congregation-record-recovery](skills/genealogy-research-recipes/recipes/southern-us-jewish-congregation-record-recovery.md) | synagogue finding aids, rabbinic collections and historical Jewish newspapers | — | — | — | — | — |

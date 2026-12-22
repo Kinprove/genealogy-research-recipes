@@ -956,7 +956,11 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/us-historical-passport-application-recovery.md` — Find U.S. passport applications through March 1925 and separate recorded identity, companions and planned travel from the journey itself.
 - `recipes/us-obituary-search-and-interpretation.md` — Judge whether a U.S. obituary should exist, find it through relatives' notices, cards of thanks and funeral cards, and read it as an informant's account.
 - `recipes/wayne-county-ohio-library-record-routing.md` — Choose the public newspaper archive, digitized Ohio collections, or card and branch access for the Wayne County material and date you need.
+- `recipes/heritagequest-online-texshare-access.md` — Check whether a participating Texas library offers HeritageQuest Online and establish the patron access route.
 - `recipes/us-social-security-application-recovery.md` — Choose between a Social Security death index, Numident extract and original SS-5 when researching a deceased person’s birth or parents.
+- `recipes/historical-us-death-certificate-codes.md` — Choose the U.S. mortality classification revision by death year and code system before interpreting an annotation.
+- `recipes/latter-day-saint-genealogical-survey-returns.md` — Find the 1924–1929 survey series and identify the complete family return and informant evidence.
+- `recipes/nauvoo-proxy-baptism-records.md` — Locate 1840–1845 Nauvoo proxy baptism references and preserve the proxy, beneficiary, stated relationship and ordinance date separately.
 - `recipes/us-tribal-enrollment-record-recovery.md` — Find a claimed Native American ancestor on the right tribal roll and read what enrollment, rejection or absence proves.
 - `recipes/allen-county-genealogy-center-onsite-access.md` — Use the Genealogy Center’s locality shelves, microtext catalogue and onsite database access to find material for an Allen County Public Library visit.
 - `recipes/arizona-pioneers-home-resident-records.md` — Use Prescott’s Pioneers’ Home ledger to recover recorded parents and a reported arrival in Arizona, then verify both in earlier records.
@@ -1005,6 +1009,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/virginia-parish-processioning-records.md` — Pair colonial Virginia vestry orders with processioners’ returns to identify adjoining tracts and test a change in landholding.
 - `recipes/virginia-revolutionary-public-service-claims.md` — Trace a Revolutionary Virginia public service (impressed property) claim across court booklets, certificates, Commissioner's Books and offline rejected claims, and date a commissioner's office from its act.
 - `recipes/black-revolutionary-war-service-evidence.md` — Test a Black ancestor’s Revolutionary War service on either side and verify individual evidence behind a Black Regiment lead.
+- `recipes/south-carolina-huguenot-lineage-eligibility.md` — Check a candidate ancestor against the Society’s documented qualifying categories and trace the required descent links.
 - `recipes/wyoming-valley-susquehanna-company-claims.md` — Distinguish Wyoming Valley company share ownership, settlement and Pennsylvania title by following the relevant lists and tract papers.
 - `recipes/colonial-and-revolutionary-lineage-service-eligibility.md` — Compare documented colonial office or Revolutionary military service with the two societies’ distinct ancestor rules.
 - `recipes/colonial-maryland-manor-lease-recovery.md` — Identify a colonial Maryland manor lot, track the lives that measured its lease and compare the lease with later rent rolls and surveys.
@@ -1052,6 +1057,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 - `recipes/state-archives-county-records-guides.md` — Read a state archives' county-records guide to see which series it holds for a U.S. county, as originals or microfilm, and choose how to retrieve each.
 - `recipes/us-national-archives-finding-aids-and-microfilm.md` — Resolve a U.S. National Archives series or film reference into an exact entry, roll and access route.
+- `recipes/japanese-american-wartime-incarceration-record-recovery.md` — Distinguish WRA intake and departure rosters from DOJ enemy-alien internee cards and case-file references.
 - `recipes/court-case-file-recovery.md` — Recover a U.S. state or local civil, divorce, criminal or incapacity case file through the records that point to it.
 - `recipes/colonial-and-state-military-bounty-land.md` — Distinguish a colonial or state military land award from a federal warrant and trace the soldier, heir, assignee and tract separately.
 - `recipes/criminal-court-prison-record-recovery.md` — Trace U.S., English, Welsh, Swedish, Finnish and Danish arrest, court, prison and clemency leads and remember that a state or local court's case file belongs to court case-file recovery.
@@ -1126,6 +1132,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/queensland-victuallers-licence-recovery.md` — Find Queensland publicans in gazette notices and licensing files, and distinguish applications from granted licences and transfers.
 - `recipes/british-child-migrant-records-in-australia.md` — Use the sending agency, arrival and receiving institution to locate a British child migrant’s file and route family tracing through the Child Migrants Trust.
 - `recipes/australian-royal-show-catalogue-recovery.md` — Find a Sydney Royal Easter Show entry by year and class, then distinguish a listed exhibitor, judge and named animal.
+- `recipes/new-south-wales-1828-census-copy-recovery.md` — Match Sydney and UK census-volume entries, compare readings with collected returns, and distinguish residence from employer or workplace.
 
 ### Asia, Africa and the Pacific Islands
 
@@ -1197,6 +1204,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/published-book-catalogue-and-full-text-discovery.md` — Find a published local history, compiled genealogy or family book across catalogues and full text.
 - `recipes/foreign-official-gazette-issue-recovery.md` — Use the Law Library of Congress gazette guide to locate a foreign official issue and distinguish catalogue holdings from digitized coverage.
 - `recipes/published-diary-authenticity.md` — Check a printed diary’s preface, author roles and reception before using it as a historical person’s testimony.
+- `recipes/guild-one-name-study-recovery.md` — Find a surname study’s stated variants and scope, and follow its document references to underlying genealogical records.
 
 ### Places and maps
 
@@ -1248,6 +1256,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/mylio-historical-photo-date-and-worklist.md` — Use Mylio Photos to keep uncertain original photo dates, review queues, event groups and a local backup for a scan project.
 - `recipes/repository-photograph-collection-search.md` — Search repository photograph collections for an ancestor, home, shop or community by place and subject.
 - `recipes/historical-photo-xmp-portability.md` — Test embedded face regions and XMP sidecars on local photo copies before migrating genealogy tags between desktop photo managers.
+- `recipes/historical-photo-photoshop-repair-check.md` — Inspect a layered historic photo repair with visibility toggles and aligned Difference previews before accepting repaired regions.
 
 <!-- recipe-catalog:end -->
 

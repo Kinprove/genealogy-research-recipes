@@ -20176,5 +20176,77 @@
   "kind": "contact",
   "action": "ask NARA research-room staff for approval to image the specific records",
   "checkpoint": "An imaging-approval request identifies the specific pulled records and any required locator to NARA research-room staff."
+ },
+ {
+  "recipe": "guild-one-name-study-recovery.md",
+  "kind": "third-party-tool",
+  "action": "after clearing the checkpoint use the authorized historical name and variants",
+  "checkpoint": "The study search sends the entered name or variant to the external study website."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After clearing the checkpoint, search Records About Japanese Americans Removed During World War II in AAD",
+  "checkpoint": "A name or other entered identifier goes to NARA’s AAD or catalogue search."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After clearing the search checkpoint, submit the approved name in the series search",
+  "checkpoint": "The DOJ internee-card search sends the entered name to NARA’s catalogue."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "request",
+  "action": "After clearing the request gate, ask staff to locate the file if the individual locator is still unknown",
+  "checkpoint": "A case-file lookup or copy request may disclose the internee’s names and birth date, detention or case-file locator and requester contact details."
+ },
+ {
+  "recipe": "south-carolina-huguenot-lineage-eligibility.md",
+  "kind": "contact",
+  "action": "After clearing the checkpoint, ask its researchers what documentation is available",
+  "checkpoint": "A question to the Society can disclose the applicant’s identity and the proposed family relationships."
+ },
+ {
+  "recipe": "family-interviews-and-oral-tradition.md",
+  "kind": "third-party-tool",
+  "action": "After clearing the checkpoint, submit the approved historical search terms",
+  "checkpoint": "The FamilySearch Oral Genealogies search sends the entered names, places or other identifiers to FamilySearch."
+ },
+ {
+  "recipe": "guild-one-name-study-recovery.md",
+  "kind": "third-party-tool",
+  "action": "use the Guild’s documented **Surname Search** after clearing the checkpoint",
+  "checkpoint": "A surname query goes to the Guild’s search service."
+ },
+ {
+  "recipe": "family-interviews-and-oral-tradition.md",
+  "kind": "contact",
+  "action": "Ask for the historical property period",
+  "checkpoint": "A house-history inquiry can send property details and requester information to the approved former owner or heritage association."
+ },
+ {
+  "recipe": "japanese-american-wartime-incarceration-record-recovery.md",
+  "kind": "request",
+  "action": "for a verified file, request the specific copy under the cleared requirements",
+  "checkpoint": "A case-file lookup or copy request may disclose the internee’s names and birth date, detention or case-file locator and requester contact details."
+ },
+ {
+  "recipe": "guild-one-name-study-recovery.md",
+  "kind": "third-party-tool",
+  "action": "after clearing the locator checkpoint enter its year, quarter, volume and page in the Guild’s Marriage Locator",
+  "checkpoint": "The Marriage Locator receives the GRO index reference."
+ },
+ {
+  "recipe": "south-carolina-huguenot-lineage-eligibility.md",
+  "kind": "third-party-tool",
+  "checkpoint": "A surname entered in the Society’s ancestor search may disclose a family research lead.",
+  "action": "after clearing the checkpoint enter the approved surname in the search field"
+ },
+ {
+  "recipe": "guild-one-name-study-recovery.md",
+  "kind": "third-party-tool",
+  "checkpoint": "Selecting a surname button submits that surname to the Guild’s Results service.",
+  "action": "After clearing the register checkpoint, select the authorized surname entry"
  }
 ]

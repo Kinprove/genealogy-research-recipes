@@ -351,6 +351,8 @@ The local register sources below extend the earlier bibliography to Alexandria C
 - **S306:** National Park Service, [The Underground Railroad](https://www.nps.gov/liho/learn/historyculture/underground-railroad.htm). The definition, geography, commemoration and source examples read 2026-12-20. The Lincoln Home National Historic Site page describes the wartime extent of escapes, geographic routes and period records used to check commemorated events. No individual route or commemoration was verified.
 - **S307:** National Park Service, [Explore Network to Freedom Listings](https://www.nps.gov/subjects/undergroundrailroad/ntf-listings.htm). The search and table instructions immediately above the listings read 2026-12-20. The page describes sorting, filtering and searching by listing name, state or town. No query, particular listing or inventory coverage was checked.
 
+- **S308:** [Robin, More Enslaved People Emerge in Story of James Madison Flake](https://genealogyjustask.substack.com/p/more-enslaved-people-emerge-in-story). Edie section read 2026-12-21. The author reports a family history describing four children and recommends family-group research; original narrative and identities require verification.
+
 ## Credits
 
 - Judy G. Russell, The Legal Genealogist blog, posts cited as S49 — Third-party blog; no explicit licence; paraphrase with attribution (adapted)
@@ -449,3 +451,4 @@ The local register sources below extend the earlier bibliography to Alexandria C
 - National Archives and Smithsonian Transcription Center, S302–S303 — Federal record descriptions and historical correspondence summarized with attribution (adapted)
 - Goldring/Woldenberg Institute of Southern Jewish Life, S304 — Rights retained by the rights holder, historical account summarized with attribution (adapted)
 - National Park Service (S305–S307) — Historical discussion and public finding-aid instructions paraphrased with source attribution (adapted)
+- Robin, More Enslaved People Emerge in Story of James Madison Flake (S308) — Source material paraphrased with attribution (adapted)

@@ -459,6 +459,8 @@ Not verified:
 
 - **S235:** Rhode Island State Archives, [Discover Your Family Story](https://www.sos.ri.gov/divisions/state-archives/discover-your-family-story). Step 2, What is Available, vital records referral read 2026-12-20. Refers births and marriages under 100 years old and deaths under 50 years old to the Department of Health’s Office of Vital Records. The page supplies a referral. Exact custody, eligibility and individual entries were outside this check.
 
+- **S236:** [Texas Department of State Health Services, Birth and Death Indexes](https://www.dshs.texas.gov/vital-statistics/death-records/birth-death-indexes). Available Digital Indexes description read 2026-12-21. Specifies event-year and alphabetic surname arrangement and fields, including any given name or initials.
+
 ## Credits
 
 - Kinprove original procedural synthesis; presenter examples are cited as S1 to S10 and S14 and dates were checked against named archival and vital-records authorities, including the Pennsylvania State Archives municipal records inventory — FSL-1.1-MIT (kinprove-original)
@@ -524,3 +526,4 @@ Not verified:
 - Kinprove procedural synthesis using agency, archive, county and research-project sources S219 to S226 and S228 to S232 — FSL-1.1-MIT (kinprove-original)
 - FamilySearch and Rhode Island Department of State, State Archives (S233–S234) — Indexing instructions and record definitions paraphrased with attribution (adapted)
 - Rhode Island State Archives (S235) — Family-history referral paraphrased with source attribution (adapted)
+- Texas Department of State Health Services, Birth and Death Indexes (S236) — Source material paraphrased with attribution (adapted)
