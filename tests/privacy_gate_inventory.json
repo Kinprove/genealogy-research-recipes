@@ -20442,8 +20442,8 @@
   "recipe": "wayback-genealogy-site-recovery.md"
  },
  {
-  "action": "Paste the full URL into the Save Page Now web form and click “Save Page”.",
-  "checkpoint": "Before using Save Page Now, verify your authority to archive the page publicly. Clear every identifying detail in the full live URL, including its query, and in the page content for the Internet Archive’s public Wayback Machine archive. Obtain permission from each living person identified.",
+  "action": "Click “Save Page” only when the capture scope is verified.",
+  "checkpoint": "Before using Save Page Now, verify your authority to archive the page publicly. Clear every identifying detail in the full live URL, including its query, and in the page content for the Internet Archive’s public Wayback Machine archive. Obtain permission from each living person identified. Verify the form will capture only the approved page, with Save outlinks disabled if offered.",
   "kind": "publish",
   "recipe": "wayback-genealogy-site-recovery.md"
  },

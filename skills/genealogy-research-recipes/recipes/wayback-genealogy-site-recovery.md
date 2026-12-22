@@ -46,9 +46,9 @@ If you already know the public result URL, verify a server-side literal-original
 
 A basic Save Page Now request targets a single page. Check each linked page you need for its own usable replay. A linked page without a suitable capture is a candidate for a separate single-page save. [S5 @2026-12-20]
 
-**Privacy gate:** <!-- privacy-gate: publish --> Before using Save Page Now, verify your authority to archive the page publicly. Clear every identifying detail in the full live URL, including its query, and in the page content for the Internet Archive’s public Wayback Machine archive. Obtain permission from each living person identified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+**Privacy gate:** <!-- privacy-gate: publish --> Before using Save Page Now, verify your authority to archive the page publicly. Clear every identifying detail in the full live URL, including its query, and in the page content for the Internet Archive’s public Wayback Machine archive. Obtain permission from each living person identified. Verify the form will capture only the approved page, with Save outlinks disabled if offered. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Paste the full URL into the Save Page Now web form and click “Save Page”. If the form returns a success link, open it and inspect the replay. [S7 @2026-12-20]
+Paste the full URL into the Save Page Now web form and confirm single-page capture. If offered, leave Save outlinks disabled and clear any additional page separately. Click “Save Page” only when the capture scope is verified. If the form returns a success link, open it and inspect the replay. [S7 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: publish --> Verify your authority to archive that page publicly, clear every identifying detail in its full URL, including its query, and its content for the Internet Archive’s public Wayback Machine archive, and obtain permission from each living person identified. Verify permission for the extension, all actual data transfers and receiving hosts, disable automatic sharing and saving before using it, and keep the extension disabled if its exact access scope cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 

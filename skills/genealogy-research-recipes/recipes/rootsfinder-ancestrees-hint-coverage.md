@@ -20,7 +20,7 @@ If a profile has no hints, start with the settings and relationships recorded in
 
 RootsFinder lists hints under **Free Forever** and the private-tree option under **Pro**. American AncesTREES offers tree import and hints on its free standard service with a Guest Membership or higher. Verify the selected plan’s import, hint and tree-visibility terms before preparing a copy for that service. [S6 @2026-12-21] [S7 @2026-12-21]
 
-Keep your main tree in the site or software you already use and prepare a separate local GEDCOM copy for a hint trial, and clear the entire file and effective audience under the existing upload checkpoint before any import. In February 2024, a researcher described testing RootsFinder’s free plan with a GEDCOM while doing most of their research on Ancestry. [S8]
+Keep your main tree in the site or software you already use. Use an already-cleared local GEDCOM copy for the hint trial. If no such copy exists, follow the [GEDCOM export workflow](gedcom-research-export.md) and its export checkpoint before creating one. Clear the entire selected file and effective audience under the upload checkpoint before any import. In February 2024, a researcher described testing RootsFinder’s free plan with a GEDCOM while doing most of their research on Ancestry. [S8]
 
 ## Prepare a RootsFinder GEDCOM
 
