@@ -20338,5 +20338,11 @@
   "kind": "request",
   "action": "use **Title and From Title Documents** to order the cleared instrument",
   "checkpoint": "A myLTSA document order sends the selected title and document identifiers and any necessary requester, account, contact or payment details to the service. Verify the authorized account, eligibility, exact recipient and return scope, including any title or document that could identify living people. Clear the complete order for that destination, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact order. Keep the order local if any condition remains unresolved."
+ },
+ {
+  "recipe": "land-index-book-series-recovery.md",
+  "kind": "request",
+  "action": "send the cleared reproduction request for the exact file part and pages",
+  "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  }
 ]
