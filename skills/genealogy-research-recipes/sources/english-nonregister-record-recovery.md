@@ -317,6 +317,8 @@ S41 to S102 were read on 2026-11-14; the community posts were read both in a sav
 
 - **S210:** [www.gloucestershire.gov.uk — 11 bishops transcripts](https://www.gloucestershire.gov.uk/media/1bbpumrn/11-bishops-transcripts.pdf#page=1). Retrieved 2026-12-20 UTC. Research Mini Guide 11, p. 1, Background, first two paragraphs
 
+- **S211:** [William Blackstone, Commentaries on the Laws of England, Book 1](https://www.gutenberg.org/files/30802/30802-h/30802-h.htm). Retrieved 2026-12-22 UTC. Chapter 17, Of Guardian and Ward, discussion of legal full age, page 451, paragraph before note q.
+
 ## Credits
 
 - The National Archives, UK Parliament and University of York (S103–S111) — Archive guidance and statutory text paraphrased with attribution (adapted)
@@ -362,3 +364,4 @@ S41 to S102 were read on 2026-11-14; the community posts were read both in a sav
 - searches.oxfordshirefhs.org.uk — Public source text (S208) — Source material paraphrased with attribution (adapted)
 - `www.folger.edu` — untangling dating (S209) — Source material paraphrased with attribution (adapted)
 - `www.gloucestershire.gov.uk` — 11 bishops transcripts (S210) — Source material paraphrased with attribution (adapted)
+- William Blackstone, Commentaries on the Laws of England, Book 1 (S211) — Source material paraphrased with attribution (adapted)
