@@ -20395,7 +20395,7 @@
  },
  {
   "action": "transfer the linked source file through the approved file-sync service to the expected folder on the second computer",
-  "checkpoint": "Verify the exact whole file, including its filename and embedded metadata, the file-sync account and shared-folder access, and the receiving computer and folder. Confirm the transfer scope in both directions and your right to copy the file. Clear all identifying data for those destinations and obtain any required living-person permission before transfer.",
+  "checkpoint": "Verify the exact whole file, including its filename and embedded metadata, the file-sync account and shared-folder access, and the receiving computer and folder. Confirm the transfer scope in both directions and your right to copy the file. Clear all identifying data for those destinations and obtain any required living-person permission before transfer. Downloaded record copies required to stay on the user’s device and other local-only files are excluded from the entire sync scope. Keep their recovery local.",
   "kind": "upload",
   "recipe": "zotero-genealogy-source-file-recovery.md"
  },
@@ -20407,7 +20407,7 @@
  },
  {
   "action": "Run a manual sync on the source device and check for errors.",
-  "checkpoint": "Before each attempt, verify every library the command can sync and the exact Zotero account, group audience, and Zotero File Storage or WebDAV destination. Confirm the full send and return scope for metadata, linked paths, notes, annotations, enabled full-text content, and whole attachments. Verify access and copying rights, clear all identifying data for every recipient, and obtain any required living-person permission before syncing.",
+  "checkpoint": "Before each attempt, verify every library the command can sync and the exact Zotero account, group audience, and Zotero File Storage or WebDAV destination. Confirm the full send and return scope for metadata, linked paths, notes, annotations, enabled full-text content, and whole attachments. Verify access and copying rights, clear all identifying data for every recipient, and obtain any required living-person permission before syncing. Downloaded record copies required to stay on the user’s device and other local-only files are excluded from the entire sync scope. Keep their recovery local.",
   "kind": "upload",
   "recipe": "zotero-genealogy-source-file-recovery.md"
  },
@@ -20425,7 +20425,7 @@
  },
  {
   "action": "Run a manual sync on the receiving device and check for errors.",
-  "checkpoint": "Verify the receiving device, every library this command can sync, the exact Zotero account and group audience, and the file-storage endpoint. Confirm everything this device may send or receive, including metadata, linked paths, notes, annotations, enabled extracted text, and whole attachments. Clear all identifying data for every destination, verify access and copying rights, and obtain any required living-person permission before syncing.",
+  "checkpoint": "Verify the receiving device, every library this command can sync, the exact Zotero account and group audience, and the file-storage endpoint. Confirm everything this device may send or receive, including metadata, linked paths, notes, annotations, enabled extracted text, and whole attachments. Clear all identifying data for every destination, verify access and copying rights, and obtain any required living-person permission before syncing. Downloaded record copies required to stay on the user’s device and other local-only files are excluded from the entire sync scope. Keep their recovery local.",
   "kind": "upload",
   "recipe": "zotero-genealogy-source-file-recovery.md"
  },
@@ -20508,8 +20508,8 @@
   "recipe": "family-interviews-and-oral-tradition.md"
  },
  {
-  "action": "download the approved PDF to the user’s device and open the saved file to check it.",
-  "checkpoint": "Before downloading, verify that the PDF contains the intended book interior. Clear its complete contents, including the story text, photos, captions and every identifying detail, for storage on the user’s device. Confirm authorized access to the saved copy and obtain any required living-person permission separately. Leave the PDF in the authorized account if its contents, destination, access or permissions cannot be verified. Verify the destination is private local storage outside synchronization or backup. Obtain the user’s specific approval of the exact whole-file export.",
+  "action": "have the researcher manually download the approved PDF to their own device and open the saved file to check it.",
+  "checkpoint": "Before downloading, verify that the PDF contains the intended book interior. Clear its complete contents, including the story text, photos, captions and every identifying detail, for storage on the user’s device. Confirm authorized access to the saved copy and obtain any required living-person permission separately. Leave the PDF in the authorized account if its contents, destination, access or permissions cannot be verified. Verify the destination is private local storage outside synchronization or backup. Obtain the user’s specific approval of the exact whole-file export. The researcher performs the preview, download and local inspection themselves. External AI assistance uses only permitted independent notes free of site content.",
   "kind": "export",
   "recipe": "family-interviews-and-oral-tradition.md"
  },
@@ -20536,5 +20536,11 @@
   "kind": "contact",
   "action": "ask that office about access to the matched item using only the cleared details",
   "checkpoint": "Verify the NARA office listed under Archived Copy for the matched item, the applicable access conditions and the exact scope of any reply or record release. Clear every identifying detail in the message for that office, including the item identifier, any subject name and your reply address. Obtain any required living-person permission before sending. Keep the inquiry local if any condition remains unresolved. Obtain the user’s specific approval of the exact inquiry before sending."
+ },
+ {
+  "recipe": "gedminer-census-gap-audit.md",
+  "kind": "third-party-tool",
+  "action": "open the approved real GEDCOM export in the verified signed-out analyzer",
+  "checkpoint": "Before opening a real export, verify the exact signed-out GEDminer session, full content and filename of the approved GEDCOM, normalized places, automatic metrics, fingerprint, map tile and error reporting exchanges, all recipients, access, return scope and retention. Clear every identifying detail for each destination and obtain required living-person permission separately. Obtain the user’s specific authorization for this exact file and these transfers. Keep the real file local if any condition remains unresolved."
  }
 ]

@@ -2035,7 +2035,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [ydna-mtdna-interpretation](skills/genealogy-research-recipes/recipes/ydna-mtdna-interpretation.md) | — | — | — | third-party-tool, upload | contact | required |
 | [zamoyski-estate-german-colonist-records](skills/genealogy-research-recipes/recipes/zamoyski-estate-german-colonist-records.md) | public catalogues, guides and historical records | — | — | — | — | — |
 | [zeitpunkt-nrw-newspaper-search-recovery](skills/genealogy-research-recipes/recipes/zeitpunkt-nrw-newspaper-search-recovery.md) | historical newspapers and title inventories | — | — | third-party-tool | — | required |
-| [zotero-genealogy-source-file-recovery](skills/genealogy-research-recipes/recipes/zotero-genealogy-source-file-recovery.md) | public source guides and historical records | — | — | upload, request, third-party-tool, export | — | required |
+| [zotero-genealogy-source-file-recovery](skills/genealogy-research-recipes/recipes/zotero-genealogy-source-file-recovery.md) | public source guides and historical records | — | Zotero Connector | upload, request, third-party-tool, export | — | required |
 | [zvenigorod-podolsk-archival-guide-recovery](skills/genealogy-research-recipes/recipes/zvenigorod-podolsk-archival-guide-recovery.md) | public catalogues, reference works and historical records | — | — | — | — | — |
 <!-- recipe-capabilities:end -->
 

@@ -34,6 +34,10 @@ Leave account registration and saving off by default. The guide retrieved Decemb
 
 ## Review the findings before editing
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before opening a real export, verify the exact signed-out GEDminer session, full content and filename of the approved GEDCOM, normalized places, automatic metrics, fingerprint, map tile and error reporting exchanges, all recipients, access, return scope and retention. Clear every identifying detail for each destination and obtain required living-person permission separately. Obtain the user’s specific authorization for this exact file and these transfers. Keep the real file local if any condition remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before opening.
+
+After clearing that checkpoint, open the approved real GEDCOM export in the verified signed-out analyzer. Verify that the displayed tree matches the intended export. If clearance is incomplete, stop at the synthetic demonstration.
+
 Read **Overview** for tree-wide completeness indicators and potential issues. Use the birth-year chart to find periods with few recorded births. Check the underlying entries before treating a dip as a research gap. [S4 @2026-12-20]
 
 In one April 2026 analysis, sourcing and citations were 98–99%, completeness was 73%, and the overall score was 88.79%. The writer expected lower completeness because crucial dates were missing. If your results show a similar pattern, inspect known gaps in date fields. [S6]

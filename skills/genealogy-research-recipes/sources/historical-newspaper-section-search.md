@@ -809,6 +809,8 @@
 - tile.loc.gov — LOC Newspaper page, New-York Daily Tribune, 10 March 1912, Old Point Comfort column exact OCR excerp (S364) — Source material paraphrased with attribution (adapted)
 - journals.sagepub.com — 03631990241263594 (S365) — Source material paraphrased with attribution (adapted)
 - journals.sagepub.com — 03631990241263594 (S366) — Source material paraphrased with attribution (adapted)
+- August Babcock’s notice, quoted by Sparrow (S365) — “carried off two of my children,” reproduced with attribution (quoted)
+- Goodrich’s 1776 notice, quoted by Sparrow (S366) — “harbouring or entertaining said Esther,” reproduced with attribution (quoted)
 - `www.clinton-county.org` — The Clinton Republican, 27 May 1896, PDF page 1, visually read casualty list introductory sentence s (S367) — Source material paraphrased with attribution (adapted)
 - How to Run a Research Case in a Claude Doc (S368) — Source material paraphrased with attribution (adapted)
 - cms-z-assets.familysearch.org — your ancestors fan club (S369) — Source material paraphrased with attribution (adapted)
