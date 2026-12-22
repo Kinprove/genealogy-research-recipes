@@ -20344,5 +20344,101 @@
   "kind": "request",
   "action": "send the cleared reproduction request for the exact file part and pages",
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
+ },
+ {
+  "action": "Submit the name to the Limerick Local Studies Obituaries search.",
+  "checkpoint": "Before submitting, verify that Limerick Local Studies’ Obituaries search is the destination and confirm what its results can return. Clear the name and all other identifying data the search would send, and obtain permission from any living person identifiable from the query. Keep the query local if the destination, result scope, access or permissions are unclear.",
+  "kind": "third-party-tool",
+  "recipe": "limerick-local-authority-and-library-records.md"
+ },
+ {
+  "action": "Send Limerick Local Studies a broken-link report with the extract link and listed date.",
+  "checkpoint": "Before sending the report to Limerick Local Studies, clear the extract link, listed date, your reply address and all identifying data in the link or message. Obtain permission from any living person identifiable from those details. Keep the report local if the destination, expected reply scope, access or permissions are unclear.",
+  "kind": "contact",
+  "recipe": "limerick-local-authority-and-library-records.md"
+ },
+ {
+  "action": "ask Limerick Local Studies whether it holds the exact newspaper title and issue date and which format you can consult.",
+  "checkpoint": "Before sending the holdings enquiry to Limerick Local Studies, clear the newspaper title, issue date, your reply address and all identifying data in the message. Obtain permission from any living person identifiable from those details. Keep the enquiry local if the destination, expected reply scope, access or permissions are unclear.",
+  "kind": "request",
+  "recipe": "limerick-local-authority-and-library-records.md"
+ },
+ {
+  "action": "Book a microfilm reader with Limerick Local Studies before visiting.",
+  "checkpoint": "Before sending the booking request to Limerick Local Studies, clear your name, reply address, preferred visit date and time, and all other identifying data in the request. Obtain permission from any living person identifiable from those details. Keep the booking details local if the destination, expected reply scope, access or permissions are unclear.",
+  "kind": "request",
+  "recipe": "limerick-local-authority-and-library-records.md"
+ },
+ {
+  "action": "ask Limerick Local Studies whether it can scan the issue in-house.",
+  "checkpoint": "Before sending the scanning enquiry to Limerick Local Studies, clear the newspaper title, issue date, description of the microfilm problem, your reply address and all identifying data in the request. Obtain permission from any living person identifiable from those details. Keep the enquiry local if the destination, expected reply scope, access or permissions are unclear.",
+  "kind": "request",
+  "recipe": "limerick-local-authority-and-library-records.md"
+ },
+ {
+  "action": "ask Limerick Local Studies about access to that edition before visiting.",
+  "checkpoint": "Before sending the directory enquiry to Limerick Local Studies, clear the directory title, edition year, locality, your reply address and all identifying data in the message. Obtain permission from any living person identifiable from those details. Keep the enquiry local if the destination, expected reply scope, access or permissions are unclear.",
+  "kind": "request",
+  "recipe": "limerick-local-authority-and-library-records.md"
+ },
+ {
+  "action": "submit the name to the London Lives tagged search",
+  "checkpoint": "Before submitting, verify the London Lives tagged search destination, your access and the exact scope of results it can return for the document type. Clear the name and all other identifying data the query would send, and obtain permission from any living person identifiable from the query. Keep it local if any of these checks remain unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "london-lives-hospital-and-settlement-records.md"
+ },
+ {
+  "action": "submit the same name to the London Lives keyword search",
+  "checkpoint": "Before submitting, verify the London Lives keyword search destination, your access and the exact scope of results it can return for the document type. Clear the name and all other identifying data the query would send, and obtain permission from any living person identifiable from the query. Keep it local if any of these checks remain unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "london-lives-hospital-and-settlement-records.md"
+ },
+ {
+  "action": "Submit each query to The London Archives’ catalogue.",
+  "checkpoint": "For each `insured` query containing the policyholder’s name, occupation or address, verify The London Archives’ catalogue as the destination and confirm access and the exact scope of the results. Clear all identifying data for submission to that catalogue and obtain permission from every living person identified. Keep the query local if any of these checks remains unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "london-fire-insurance-policy-recovery.md"
+ },
+ {
+  "action": "Email Fingal Local Studies & Archives to ask whether the item survives and how it can be consulted.",
+  "checkpoint": "Verify the published Fingal Local Studies & Archives email address and limit the requested reply to survival and access for the specified item. Before sending, clear your name, reply address, public locality, record type, target date, volume reference and any other identifying data for disclosure to Fingal Local Studies & Archives. Obtain permission from every living person identified as an additional condition. Keep the draft local if the destination, reply scope or permissions remain unverified.",
+  "kind": "contact",
+  "recipe": "irish-local-authority-and-library-records.md"
+ },
+ {
+  "action": "Submit the name or known file reference in the selected Military Service Pensions Collection search.",
+  "checkpoint": "Verify the selected section of the Military Archives’ Military Service Pensions Collection search, which claim, medal application or nominal-roll records it returns, and your access to those results. Clear the exact name or file reference and all other identifying data for that destination before submitting. Obtain permission from every living person identified as an additional condition. Keep the query local if the destination, return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "irish-revolutionary-pension-and-medal-file-recovery.md"
+ },
+ {
+  "action": "For a located medal-file reference, email the Military Archives Reading Room to request an appointment to consult the file.",
+  "checkpoint": "Verify the published Military Archives Reading Room appointment address and the access rules for the exact medal file. Limit the requested reply to availability and appointment arrangements for that file. Before sending, clear your name, reply address, medal-file reference and all other identifying data for disclosure to the Military Archives Reading Room. Obtain permission from every living person identified as an additional condition. Keep the request local if the destination, return scope, access or permissions remain unverified.",
+  "kind": "request",
+  "recipe": "irish-revolutionary-pension-and-medal-file-recovery.md"
+ },
+ {
+  "action": "If a release could cover the case, resubmit the name or known file reference in the relevant Military Service Pensions Collection search.",
+  "checkpoint": "Verify the relevant section of the Military Archives’ Military Service Pensions Collection search, the records it returns for the release or claim, and your access to them. Clear the exact name or file reference and all other identifying data for that destination before resubmitting. Obtain permission from every living person identified as an additional condition. Keep the retry local if the destination, return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "irish-revolutionary-pension-and-medal-file-recovery.md"
+ },
+ {
+  "action": "Search the digitised Irish Army Census collection at Military Archives using the soldier’s name.",
+  "checkpoint": "Verify that the Military Archives search accepts a name query and returns results from the 12–13 November 1922 Irish Army Census. Clear the soldier’s name and any other identifying data for submission to that search. Obtain permission from anyone whose data the query includes who may be living. Keep the query in your notes if access, scope, clearance or permission remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "irish-army-census-and-barracks-handover.md"
+ },
+ {
+  "action": "choose **Save → Save to someone in your tree**, select the tree and the named spouse’s existing profile, then click **Attach**",
+  "checkpoint": "For each attachment, clear all identifying data in the index entry and profile for the selected Ancestry tree, including the names shown, registration year and quarter, district, volume and page, and the spouse’s profile identity. Verify who can see the link and what it will add. Obtain permission from everyone identified who may be living. Keep the reference in your notes if any check is unresolved.",
+  "kind": "link",
+  "recipe": "england-wales-gro-index-recovery.md"
+ },
+ {
+  "action": "click **Save to tree** only if the existing event and certificate date will be preserved",
+  "checkpoint": "Before committing the save, verify that it will add only the index citation to the selected spouse’s profile in the chosen Ancestry tree. Clear every identifying detail for that destination, including the profile identity, indexed names, registration year and quarter, district, volume and page. Confirm permission from everyone identified who may be living. Keep the reference in your notes if the save’s scope, access, clearance or permission remains unverified.",
+  "kind": "link",
+  "recipe": "england-wales-gro-index-recovery.md"
  }
 ]

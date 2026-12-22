@@ -120,7 +120,7 @@ ordering prices" above.
 
 - **S70:** General Register Office, [Birth certificate application form](https://assets.publishing.service.gov.uk/media/6787d9a2868b2b1923b64690/Birth_12_2024__2_.pdf#page=1), form B-ICR, December 2024. The birth-details and parent fields in section 2 read 2026-12-12 UTC specify a day, month and year of birth and include a field for the mother's maiden surname.
 
-- **S71:** FreeBMD, [Finding the spouse](https://www.freebmd.org.uk/marriage-help.html), undated. The two-surname search guidance read 2026-12-12 UTC explains that the search returns candidate matches on the same register page. The shared page alone cannot identify the correct pairing.
+- **S71:** FreeBMD, [Finding the spouse](https://www.freebmd.org.uk/marriage-help.html), undated. The two-surname search guidance read 2026-12-12 UTC explains that the search returns candidate matches on the same register page. The shared page alone cannot identify the correct pairing. Retrieved 2026-12-20 UTC. Finding the spouse, “Wrong number of entries found,” omission bullets under “Fewer entries than expected” and first bullet under “More entries than expected.”
 
 - **S72:** Ancestry, [MI5 Spies, Secret Societies & Lost Millions | Heir Hunters | MARATHON | Ancestry](https://www.youtube.com/watch?v=hfbqfRFBntc), 2026-10-29. Supplied transcript excerpt read 2026-12-12 UTC for the initial birth-index search by family surname around the wedding locality and after the wedding year. This is a different passage of the programme cited at S33. The video page could not be opened and the case records were not inspected.
 
@@ -129,6 +129,14 @@ ordering prices" above.
 - **S74:** General Register Office, [Guide to Marriage certificates](https://www.gro.gov.uk/gro/content/certificates/images/Marriage%20Cert%20PDF.pdf), September 2025. The residence, father's details and marriage-search guidance read 2026-12-12 UTC explains that couples sometimes gave temporary addresses and that a first child could predate the wedding. It describes using a father's name and occupation to check a candidate marriage certificate.
 
 - **S75:** Nicole Elder Dyer, Family Locket, [Back to the Basics with Marriage Records Part 4: Civil Marriage Records](https://familylocket.com/back-to-the-basics-with-marriage-records-part-4-civil-marriage-records/), 2023-07-08. The community post's England civil marriage section read 2026-12-12 UTC suggests using the recorded fathers' names to check the spouses' identities and trace the previous generation. S74 supports the use of names and occupations for that comparison.
+
+- **S76:** [redir.ancestry.help — 53933318427795 Attaching a Source to Multiple People](https://redir.ancestry.help/hc/en-us/articles/53933318427795-Attaching-a-Source-to-Multiple-People). Retrieved 2026-12-20 UTC. Attaching a Source to Multiple People, “Ancestry sources,” steps 2 and 4–7.
+
+- **S77:** [redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees](https://redir.ancestry.help/hc/en-us/articles/53933348187923-Managing-Facts-Events-and-Sources-in-Trees). Retrieved 2026-12-20 UTC. Managing Facts, Events, and Sources in Trees, “Saving sources to another person,” step 4, existing-person branch
+
+- **S78:** [2023: MyHeritage Year in Review](https://blog.myheritage.com/2024/01/2023-myheritage-year-in-review/). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S79:** [www.gro.gov.uk — Marriage Cert PDF](https://www.gro.gov.uk/gro/content/certificates/images/Marriage%20Cert%20PDF.pdf#page=2). Retrieved 2026-12-20 UTC. GRO Guide to Marriage certificates, page 2, field 3, “Age.” The Undercover Policing Inquiry notice, page 1, footnote 1, confirms the age of majority changed from 21 to 18 on 1 January 1970.
 
 ## Credits
 
@@ -151,3 +159,7 @@ ordering prices" above.
 - Kinprove original wording of the rules added on 2026-11-14, with facts checked against GOV.UK and GRO guidance, Gloucestershire Archives, Who Do You Think You Are? Magazine, the Paternoster family-history site and Wishful Thinking (S24, S42–S46) — FSL-1.1-MIT (kinprove-original)
 - English Ancestors blog, posts cited as S47–S51 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - The GRO's phrase "no evidential value" (S42) — Crown copyright; short quotation with attribution, not relicensed (quoted)
+- redir.ancestry.help — 53933318427795 Attaching a Source to Multiple People (S76) — Source material paraphrased with attribution (adapted)
+- redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees (S77) — Source material paraphrased with attribution (adapted)
+- 2023: MyHeritage Year in Review (S78) — Source material paraphrased with attribution (adapted)
+- `www.gro.gov.uk` — Marriage Cert PDF (S79) — Source material paraphrased with attribution (adapted)
