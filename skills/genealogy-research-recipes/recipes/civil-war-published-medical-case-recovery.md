@@ -22,6 +22,8 @@ Use this recipe when you know a Civil War patient's name, unit, hospital or inju
 
 Find digitised volumes by the work's full title. Search the NLM copy's searchable text or PDF for the surname, and browse the relevant part by the injury or disease when a name search fails. Use Civil War Washington's case index as another entry point and take a found case back to its printed page. [S2 @2026-11-22] [S3 @2026-11-22] [S4 @2026-11-22]
 
+Based on the available excerpt, the presenter describes a digital set of six files containing medical material about both armies. Check the printed part and volume of each file you actually consult and the service designation in each relevant case. The source description is based on the available excerpt. [S12]
+
 According to the presenter, start with Part I, Volume I (*Medical History*) for a Union medical officer or a question about wartime reporting [S7†]. Read the preface and introduction to see how the returns were collected [S8]. For an officer's work in the field, browse the 289 reports in the separately paginated Appendix to Part I by date and match the officer and command named in the report [S9] [S10].
 
 According to the presenter, check the first medical volume for campaign maps [S7†]. Look for field-hospital maps in the Appendix to Part I for the battle in question [S11]. Treat each mapped hospital as a candidate and look for the patient's admission in the hospital records.

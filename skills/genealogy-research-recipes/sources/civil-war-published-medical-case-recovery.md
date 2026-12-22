@@ -12,6 +12,9 @@
 - **S10:** [Wellcome Collection, The Medical and Surgical History of the War of the Rebellion](https://wellcomecollection.org/works/jyyrfbm9). Catalogue notes read 2026-12-11. Used to confirm the appendix's separate title page and pagination.
 - **S11:** [John H. Brinton, Personal Memoirs of John H. Brinton, pp. 284–285](https://digitalcollections.lrc.usuhs.edu/digital/api/collection/p16005coll4/id/4013/download#page=145), 1914. Account of the field-hospital maps read 2026-12-11. Brinton describes their preparation and places them in the appendix to the first medical volume.
 
+- **S12:** [Civil War Genealogy  - The Otis Archive  - Medical Surgical History, Part One  - JG0237](https://www.youtube.com/watch?v=kU36LaZAVQs). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Recipe text and research workflow — original wording by Kinprove (kinprove-original)
+- Civil War Genealogy  - The Otis Archive  - Medical Surgical History, Part One  - JG0237 (S12) — Source material paraphrased with attribution (adapted)

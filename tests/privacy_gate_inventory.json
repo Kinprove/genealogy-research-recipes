@@ -20344,5 +20344,11 @@
   "kind": "request",
   "action": "send the cleared reproduction request for the exact file part and pages",
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
+ },
+ {
+  "action": "Select **Start** to save the checked image to your USB drive.",
+  "checkpoint": "Verify that the library permits the copy and that PerfectView will save only the checked register-page image to the selected folder on the authorized local USB drive, with no external synchronization. Clear all identifying data visible on the page or present in the filename and folder path for that destination. Obtain permission from any living person identified in those data before exporting. Keep the work local if the permitted copy, destination or scope is uncertain.",
+  "kind": "export",
+  "recipe": "marks-and-brands-record-recovery.md"
  }
 ]

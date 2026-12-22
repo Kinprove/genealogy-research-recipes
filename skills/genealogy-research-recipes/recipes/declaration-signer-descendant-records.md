@@ -18,6 +18,8 @@ router: {"section": "United States", "group": "Colonial and Revolutionary era", 
 
 Open this recipe when you have a named candidate and need to confirm signer status, identify a descent line or recover the evidence cited for it. Treat a compiled descendant line as a lead to prove one parent–child link at a time.
 
+If you already have a Relative Finder result suggesting a connection to a signer, use it as a lead. Compare the candidate’s full name locally with the National Archives signer list. A shared surname leaves identity open, and a cousin path leaves direct descent open. Verify each parent–child link in any proposed direct line. Keep tree data local while the scope of any transfer and who can see the results remain unverified. The source description is based on the available excerpt. [S11]
+
 ## Confirm the candidate signed
 
 When a claim rests on Trumbull’s *Declaration of Independence*, compare the candidate’s name locally with the signer names in the National Archives transcription of the Stone engraving, whether the candidate is depicted or missing [S10]. From the available excerpt, the presenter identifies the scene as the five-member drafting committee presenting its draft to John Hancock, president of Congress [S8†] [S9]. The Capitol Rotunda version includes 42 of the 56 signers and five non-signers. Trumbull omitted people for whom he could find or make no reliable likeness [S9].
