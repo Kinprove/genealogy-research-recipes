@@ -20382,7 +20382,7 @@
   "recipe": "rootsfinder-ancestrees-hint-coverage.md"
  },
  {
-  "action": "Select **FamilySearch** and its second, sharing checkbox, then click **SAVE**.",
+  "action": "select **FamilySearch** and its second, sharing checkbox, then click **SAVE**.",
   "checkpoint": "Verify the intended American AncesTREES tree and FamilySearch account, the exact profiles, relationships, notes, and other fields that would go to FamilySearch Genealogies, and who could view them. Clear all identifying data for that archive and audience, and obtain permission from each living person whose data would be shared.",
   "kind": "publish",
   "recipe": "rootsfinder-ancestrees-hint-coverage.md"

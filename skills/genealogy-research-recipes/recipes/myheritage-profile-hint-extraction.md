@@ -53,6 +53,8 @@ If you are already a member of the matching family site, open the matched person
 
 Within the authorized family site and profile scope, check existing photographs and scans associated with the profile. MyHeritage’s scanner guide says a scan saved to Photos can appear on the family tree profile of the person tagged in it. If you see no scan, leave both its location and its association with the profile open. [S67 @2026-12-20]
 
+Have the researcher carry out this check manually in MyHeritage, as described in the [provider rules](../SKILL.md#how-to-use).
+
 **Privacy gate:** <!-- privacy-gate: contact --> A membership request shares the requester’s MyHeritage identity and any note about the ancestor or branch with the matching site manager through MyHeritage. Apply the [privacy gate](../SKILL.md#privacy-gate) and the [Living people contact rules](../SKILL.md#living-people) before starting the request.
 
 If the matching family site limits access to the profile details you need, choose **Request membership** on that site if the user has that option. Some sites require an invitation. [S41 @2026-12-12] If the form offers a note, briefly explain your interest in the deceased ancestor or branch. [S40 @2026-12-12]

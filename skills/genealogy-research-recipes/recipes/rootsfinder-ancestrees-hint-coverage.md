@@ -86,11 +86,11 @@ FamilySearch hints in American AncesTREES require agreement to share the tree wi
 
 **Privacy gate:** <!-- privacy-gate: publish --> Verify the intended American AncesTREES tree and FamilySearch account, the exact profiles, relationships, notes, and other fields that would go to FamilySearch Genealogies, and who could view them. Clear all identifying data for that archive and audience, and obtain permission from each living person whose data would be shared. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Review **FamilySearch** in American AncesTREES **Hint Settings**. Leave it unselected if you decline to share. Select **FamilySearch** and its second, sharing checkbox, then click **SAVE**. If a save prompt returns you to the sharing checkbox, review the sharing terms again. [S5 @2026-12-20]
+Review **FamilySearch** in American AncesTREES **Hint Settings**. If the user declines or has not approved sharing this tree with this audience, leave it unselected and stop this section: do not save the sharing choice or sign in. Only after that approval, select **FamilySearch** and its second, sharing checkbox, then click **SAVE**. If a save prompt returns you to the sharing checkbox, review the sharing terms again. [S5 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool, publish --> Verify that the prompt goes to FamilySearch’s sign-in or registration page for the intended account. Verify the exact account details that page receives, the exact fields the intended American AncesTREES tree would send to FamilySearch Genealogies, their audience, and what confirmation the sync returns. Clear all identifying data for each destination and obtain permission from each living person whose data would be shared. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Use the verified prompt to sign in to the authorized FamilySearch account and sync the specifically approved tree. If an account is needed, have its intended owner create it. Confirm that setup completed for the intended tree and account. The American AncesTREES guide describes this setup as a one-time step. [S5 @2026-12-20]
+Only if the user approved this sharing, use the verified prompt to sign in to the authorized FamilySearch account and sync the specifically approved tree. If an account is needed, have its intended owner create it. Confirm that setup completed for the intended tree and account. The American AncesTREES guide describes this setup as a one-time step. [S5 @2026-12-20]
 
 ## Sources
 
