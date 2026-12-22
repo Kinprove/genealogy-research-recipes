@@ -20494,5 +20494,11 @@
   "checkpoint": "Before submitting a correction packet to the Society's Silver Books Project, clear the precise contact, entry references, correction summary, citations, record images and written analysis, destination and audience through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary permissions for living people. Keep the packet local while any requirement is unresolved.",
   "kind": "request",
   "recipe": "mayflower-and-great-migration-genealogies.md"
+ },
+ {
+  "action": "Have the researcher manually search MyHeritage’s Teramo marriage collection by the spouses’ names.",
+  "checkpoint": "The name query sends the spouses’ names and any dates or places entered to MyHeritage’s *Italy, Teramo, Civil Registration of Marriages* search. Verify current access, the collection’s coverage and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while coverage, access, return scope or permissions remain unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "italian-stato-civile-parish-record-recovery.md"
  }
 ]

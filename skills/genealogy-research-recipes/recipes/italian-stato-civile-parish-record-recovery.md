@@ -108,7 +108,11 @@ Fix who registered the event before you choose a series. Use the event year and 
 
 **Search by name to identify the comune.** When only the province is known, start with civil-registration indexes, according to the Prignano author's advice [S53† @2026-12-12]. On Antenati, leave the place field blank in *Cerca per nome* because a province name can restrict results to a comune of the same name [S75 @2026-12-12]. On FamilySearch, use **Find a Collection** under **Search > Records** to choose an indexed Italian civil-registration collection covering the province, then search it by name [S76 @2026-12-12], [S77 @2026-12-12]. Use the hit's comune and locator to open the register image where available [S75 @2026-12-12], [S76 @2026-12-12].
 
-Based on the available excerpt, MyHeritage’s 2022 announcement listed *Italy, Teramo, Civil Registration of Marriages*. Use the title as a finding lead. Compare the collection description with the *Matrimoni* listings for the target comune and year. Keep any name query in your notes while coverage, search access, the scope of results or permissions remain unverified. This guidance is based on the available excerpt. [S83]
+Based on the available excerpt, MyHeritage’s 2022 announcement listed *Italy, Teramo, Civil Registration of Marriages*. Use the title as a finding lead. Have the researcher manually compare the collection description with the *Matrimoni* listings for the target comune and year. This guidance is based on the available excerpt. [S83]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The name query sends the spouses’ names and any dates or places entered to MyHeritage’s *Italy, Teramo, Civil Registration of Marriages* search. Verify current access, the collection’s coverage and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while coverage, access, return scope or permissions remain unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Have the researcher manually search MyHeritage’s Teramo marriage collection by the spouses’ names. External AI follow-up uses only permitted independent records and notes free of MyHeritage content.
 
 ### Recover a birth act
 
