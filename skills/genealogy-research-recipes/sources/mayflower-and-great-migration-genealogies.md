@@ -86,7 +86,16 @@
 
 - **S43:** [Don LeClair, Update to Mayflower Families Fifth Generation Descendants, 1700–1880](https://dbnews.americanancestors.org/2017/09/01/update-to-mayflower-families-fifth-generation-descendants-1700-1880/), published 2017-09-01. Reviewed 2026-12-12, web-page, access read. Read the American Ancestors database update on 2026-12-12. It identifies the White volume as volume 13 and describes the fifth-generation descendant and child index and its corresponding page images.
 
+- **S44:** [www.wikitree.com — Project:Mayflower](https://www.wikitree.com/wiki/Project:Mayflower). Retrieved 2026-12-21 UTC. How to Join, the two bullets linking the mayflower tag and Mayflower Discussion in G2G to the same destination.
+
+- **S45:** [www.wikitree.com — Help:Privacy Policy](https://www.wikitree.com/wiki/Help:Privacy_Policy). Retrieved 2026-12-21 UTC. Overview, second paragraph. The G2G Recent questions and answers listing also displays the question title and asker’s display name.
+
+- **S46:** [themayflowersociety.org — Silver Book Correction Request Guide 12 25](https://themayflowersociety.org/wp-content/uploads/2025/12/Silver-Book-Correction-Request-Guide-12-25.pdf). Retrieved 2026-12-20 UTC. Page 1, All Corrections, first bullet. Page 2, Documentation Requirements, For published sources column, lists the citation fields.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- `www.wikitree.com` — Project:Mayflower (S44) — Source material paraphrased with attribution (adapted)
+- `www.wikitree.com` — Help:Privacy Policy (S45) — Source material paraphrased with attribution (adapted)
+- themayflowersociety.org — Silver Book Correction Request Guide 12 25 (S46) — Source material paraphrased with attribution (adapted)
