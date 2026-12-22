@@ -20566,5 +20566,77 @@
   "checkpoint": "Verify the partner host and redirects from the RootsFinder record hint, the exact record or profile identifiers and other values the link carries, the exact item and view it returns, and who can access it. Clear all identifying data for each recipient before opening the link and obtain separate permission from every living person whose information would be sent. Keep the work local if any of these checks remains unresolved.",
   "kind": "link",
   "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "search the Newberry’s Curt Teich Postcard Archives Digital Collection by its public production number or published title",
+  "checkpoint": "Before submitting the public production number or published title to the Newberry’s Curt Teich Postcard Archives Digital Collection, verify access and the scope of the public catalogue results. Clear every identifying detail in the exact query and obtain any required permission from living people it identifies. Keep the query local if the destination, return scope, access or permissions cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "historical-postcard-issue-and-copy.md"
+ },
+ {
+  "action": "contact the Newberry at least five business days before your planned visit and name the collection or item you want to see",
+  "checkpoint": "Verify the Newberry’s official appointment channel, who can read the message and the scope of the reply about access to the named material. Clear the sender’s name and reply address, proposed visit date, collection title or item locator and all other identifying details in the exact message for Newberry reference staff before sending. Obtain any required permission from living people whose details appear and secure the user’s approval of the exact request. Keep the draft local if the channel, return scope, access or permissions cannot be verified.",
+  "kind": "contact",
+  "recipe": "historical-postcard-issue-and-copy.md"
+ },
+ {
+  "action": "ask the society whether an inventory covers the croft and period and, if so, for its reference.",
+  "checkpoint": "Verify the exact parish heritage society for the historical croft, its contact route and access, and limit the reply to whether an inventory covers the croft and period and its reference. Before sending, clear all identifying data for that recipient, including the croft name, parish, study dates and any required sender name or reply address. Omit living-person research details and obtain any required living-person permission separately. Keep the inquiry as a local draft if any verification or clearance is incomplete.",
+  "kind": "contact",
+  "recipe": "one-place-household-reconstruction.md"
+ },
+ {
+  "action": "Search **Photographer** by the published photographer name or **Keywords** by a public imprint term.",
+  "checkpoint": "The published photographer name or public imprint term goes to the University of Washington Libraries’ Pacific Northwest Photographers Database. Before searching, clear every identifying query term for that destination and obtain permission from any living person it identifies. Keep the comparison local unless you can verify the destination, the scope of the public listing fields returned, access and permissions.",
+  "kind": "third-party-tool",
+  "recipe": "family-photograph-attribution-and-dating.md"
+ },
+ {
+  "action": "In **Notes**, enter the cleared next steps at the top and the cleared transcriptions and commentary below.",
+  "checkpoint": "Verify the exact Ancestry tree, profile, tree owner, invited editors and effective Notes audience. Before typing, clear the complete text for Ancestry and that audience, including all identifying details in the next steps, transcriptions and commentary. Verify copying rights, obtain any required living-person permission in addition to clearance, and get the user’s explicit authorization for the exact tree change. Apply the DNA transfer rules to any DNA or match data, including de-identifying living people and obtaining consent. Keep the notes local if the destination, access or permissions cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "research-documentation.md"
+ },
+ {
+  "action": "select **Comments**, enter the cleared comment and choose **Comment** in the browser.",
+  "checkpoint": "Verify the exact Ancestry tree and profile, the profile’s living or deceased status, and the actual Comments audience, including public visibility. Before typing or submitting, clear the complete comment and its association with the profile for Ancestry and that audience, including every identifying detail. Obtain any required living-person permission in addition to clearance and get the user’s explicit authorization for the exact tree change. Apply the DNA transfer rules to any DNA or match data, including de-identifying living people and obtaining consent. Keep the comment local if the destination, access or permissions cannot be verified.",
+  "kind": "publish",
+  "recipe": "research-documentation.md"
+ },
+ {
+  "action": "Have the researcher manually search MyHeritage’s 1950 census index under the name supported for that year, running a separate query for each documented form if the change date is unclear.",
+  "checkpoint": "Clear each exact identifying name form and destination under the [privacy gate](../SKILL.md#privacy-gate) before entering it in the MyHeritage 1950 census search. Verify collection scope and access and any living-person permission. Keep unapproved details local. The researcher performs the site search and comparison manually. Keep MyHeritage site content out of external AI processing.",
+  "kind": "third-party-tool",
+  "recipe": "us-census-practical-workflows.md"
+ },
+ {
+  "action": "Search the Ancestry collection by the deceased’s name, adding a birth date, death date, death place or age at death only as needed.",
+  "checkpoint": "Verify that the destination is Ancestry's named consular report collection and clear the exact requested name and any birth/death dates, place or age under the [privacy gate](../SKILL.md#privacy-gate) before entry. Verify living-person permissions and access. Keep uncleared queries local.",
+  "kind": "third-party-tool",
+  "recipe": "us-consular-death-report-recovery.md"
+ },
+ {
+  "action": "Submit the supported surname or full name in the series search.",
+  "checkpoint": "Verify the specific destination NARA Catalog series and clear the exact entered name and optional identifiers through the [privacy gate](../SKILL.md#privacy-gate) before entry. Check access and living-person permissions; keep unapproved queries local.",
+  "kind": "third-party-tool",
+  "recipe": "us-oss-personnel-file-recovery.md"
+ },
+ {
+  "action": "ask National Archives Research Room staff whether that page survives in the folder",
+  "checkpoint": "Verify the receiving National Archives Research Room and current request route. Clear the exact file unit title, identifier, Container ID, requested pages, any subject identifiers and requester contact details through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending. Confirm any needed living-person permission.",
+  "kind": "request",
+  "recipe": "us-oss-personnel-file-recovery.md"
+ },
+ {
+  "action": "mail the Form 102 request",
+  "checkpoint": "Clear the exact subject identifiers, requested forms, destination NARA St. Louis, requester contact details, supporting authority and any required living-person consent through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending.",
+  "kind": "request",
+  "recipe": "us-world-war-ii-draft-card-reading.md"
+ },
+ {
+  "action": "Submit the completed form and supporting material to the General Society of Mayflower Descendants’ Silver Books Project.",
+  "checkpoint": "Before submitting a correction packet to the Society's Silver Books Project, clear the precise contact, entry references, correction summary, citations, record images and written analysis, destination and audience through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary permissions for living people. Keep the packet local while any requirement is unresolved.",
+  "kind": "request",
+  "recipe": "mayflower-and-great-migration-genealogies.md"
  }
 ]

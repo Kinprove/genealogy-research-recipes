@@ -93,7 +93,7 @@
 - **S69:** [FamilySearch: Five ways to identify an unknown family photo](https://www.familysearch.org/en/blog/5-ways-to-identify-an-unknown-family-photo), opened 2026-11-16. Read the comparison of furniture, houses and room corners; the separate photographer discussion describes same-angle snapshots. Scene resemblance supplies a lead rather than sitter identity.
 
 - **S70:** MyHeritage Blog / Daniella Levy, [Long-Lost, 100-Year-Old Family Album Returned to Man in Norway](https://blog.myheritage.com/2022/08/myheritage-returns-long-lost-family-album-to-user-in-norway/), published 2022-08-01, read 2026-11-18. Community source. The article transcribes an album dedication and reports that members of the giver's family appear in it. The article's suggestion of friendship and its inference about the families' influence from their dress are unconfirmed. The recipe uses the dedication as a provenance clue and limits the interpretation of dress to the portrait's presentation.
-- **S71:** Los Angeles County Museum of Art, [André-Adolphe-Eugène Disdéri, Self-Portrait](https://collections.lacma.org/object/94202), catalogue entry read 2026-11-18. The curatorial notes describe giving cartes de visite to friends and relatives and using dress, props and posture to convey status or aspirations. The entry does not independently identify the people in S70's album.
+- **S71:** Los Angeles County Museum of Art, [André-Adolphe-Eugène Disdéri, Self-Portrait](https://collections.lacma.org/object/94202), catalogue entry read 2026-11-18. The curatorial notes describe giving cartes de visite to friends and relatives and using dress, props and posture to convey status or aspirations. The entry does not independently identify the people in S70's album. Retrieved 2026-12-22 UTC. Public source text
 - **S72:** Google Search Help, [Search with an image on Google](https://support.google.com/websearch/answer/1325808?co=GENIE.Platform%3DDesktop&hl=en), desktop instructions read 2026-11-18. Documents the Search by image control, file picker and drag-and-drop, and lists similar images among the possible results. No private photograph was uploaded to test the steps.
 - **S73:** Family Tree Magazine / Rick Crume, [How to Use Search Engines for Genealogy Research](https://familytreemagazine.com/strategies/how-to-use-search-engines-for-genealogy-research/), published online in January 2024 and updated February 2025, read 2026-11-18. Community source. Crume suggests using similar images to identify the setting of an uncaptioned photograph and illustrates the idea with views of a building from the same vantage point as an already captioned picture. The recipe takes the upload instructions from S72.
 - **S74:** Family Tree Magazine / Sunny Jane Morton, [How to Use the FamilySearch Tree As a Source](https://familytreemagazine.com/websites/familysearch/how-to-use-the-familysearch-tree-as-a-source/), a version appeared in July/August 2023 and the page was updated March 2025, read 2026-11-18. Community source. Morton suggests searching from clues on antique photographs and gives a worked example that pairs the photographer's mark and handwritten name and relationship with an attached census. The recipe uses the method without adopting the example's studio dates or sitter identification.
@@ -410,6 +410,26 @@
 - **S367:** Pillow, [TIFF loader source](https://pillow.readthedocs.io/en/stable/_modules/PIL/TiffImagePlugin.html). The TIFF open and seek implementations read 2026-12-20. The loader opens frame 0 and loads the selected TIFF directory and reloads EXIF when seeking. Verify the metadata’s attribution to the intended capture in the individual file.
 - **S368:** LibTIFF, [TIFFWriteDirectory](https://libtiff.gitlab.io/libtiff/functions/TIFFWriteDirectory.html). The TIFFRewriteDirectory description read 2026-12-20. It documents writing a replacement directory at the end of the file and updating the preceding pointer. The procedure for a particular editor remains a separate check.
 
+- **S369:** [db.lib.washington.edu — PNWphotographers](https://db.lib.washington.edu/PNWphotographers/). Retrieved 2026-12-22 UTC. Public source text
+
+- **S370:** [www.photohistory-sussex.co.uk — HastingsPhotgrsGa Gr](https://www.photohistory-sussex.co.uk/HastingsPhotgrsGa-Gr.htm). Retrieved 2026-12-22 UTC. Public source text
+
+- **S371:** [www.ephemerasociety.org — how to date cards](https://www.ephemerasociety.org/how-to-date-cards/). Retrieved 2026-12-22 UTC. Public source text
+
+- **S372:** [assets-eu-01.kc-usercontent.com — 1 Lichtbild ArgentoVivo History Photography Tyrol South Tyrol Trentino](https://assets-eu-01.kc-usercontent.com/c39f6c30-fa42-01a9-2897-a1f3f831f5b0/7f1676c5-ffc7-4a57-a358-8844c51d94de/1_Lichtbild_ArgentoVivo_History_Photography_Tyrol_South_Tyrol_Trentino.pdf#page=32). Retrieved 2026-12-22 UTC. Physical PDF page 32
+
+- **S373:** [patents.google.com — Public source text](https://patents.google.com/patent/US14300A/en). Retrieved 2026-12-22 UTC. Public source text
+
+- **S374:** [www.trentu.ca — guide early photographic formats](https://www.trentu.ca/library/archives-special-collections/archival-research-guides/guide-early-photographic-formats). Retrieved 2026-12-22 UTC. Public source text
+
+- **S375:** [findingaids.library.nyu.edu — pr011 carte de visite](https://findingaids.library.nyu.edu/nyhs/pr011_carte_de_visite/). Retrieved 2026-12-22 UTC. Public source text
+
+- **S376:** [archive-media.museumsassociation.org — collections 01 12 2009 factsheet dating victorian portraits](https://archive-media.museumsassociation.org/collections-01-12-2009-factsheet-dating-victorian-portraits.pdf#page=3). Retrieved 2026-12-22 UTC. Physical PDF page 3
+
+- **S377:** [www.mdpi.com — Public source text](https://www.mdpi.com/2571-9408/4/3/81). Retrieved 2026-12-22 UTC. Public source text
+
+- **S378:** [www.lbi.org — 395416](https://www.lbi.org/griffinger/record/395416). Retrieved 2026-12-22 UTC. Public source text
+
 ## Credits
 
 - Kaisa Kyläkoski / Sukututkijan loppuvuosi and Dzen community post excerpt, cited as S294 and S298 — Rights retained by the rights holders, with short attributed adaptations (adapted)
@@ -537,3 +557,13 @@
 - State Archives of North Carolina (S365) — Postcard finding-aid details paraphrased with attribution (adapted)
 - Pillow (S366–S367) — Multi-frame TIFF navigation and metadata behavior paraphrased with source attribution (adapted)
 - LibTIFF (S368) — TIFF directory rewrite behavior paraphrased with source attribution (adapted)
+- db.lib.washington.edu — PNWphotographers (S369) — Source material paraphrased with attribution (adapted)
+- `www.photohistory-sussex.co.uk` — HastingsPhotgrsGa Gr (S370) — Source material paraphrased with attribution (adapted)
+- `www.ephemerasociety.org` — how to date cards (S371) — Source material paraphrased with attribution (adapted)
+- assets-eu-01.kc-usercontent.com — 1 Lichtbild ArgentoVivo History Photography Tyrol South Tyrol Trentino (S372) — Source material paraphrased with attribution (adapted)
+- patents.google.com — Public source text (S373) — Source material paraphrased with attribution (adapted)
+- `www.trentu.ca` — guide early photographic formats (S374) — Source material paraphrased with attribution (adapted)
+- findingaids.library.nyu.edu — pr011 carte de visite (S375) — Source material paraphrased with attribution (adapted)
+- archive-media.museumsassociation.org — collections 01 12 2009 factsheet dating victorian portraits (S376) — Source material paraphrased with attribution (adapted)
+- `www.mdpi.com` — Public source text (S377) — Source material paraphrased with attribution (adapted)
+- `www.lbi.org` — 395416 (S378) — Source material paraphrased with attribution (adapted)

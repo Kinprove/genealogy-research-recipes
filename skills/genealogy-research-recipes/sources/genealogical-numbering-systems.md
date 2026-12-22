@@ -42,6 +42,12 @@ This recipe's own contributions include the decoding arithmetic (a person's chil
 
 **Not verified independently:** the presenter's readings and the publication date for S1, and the title, channel, publication date and excerpts for S9.
 
+- **S36:** [www.blf-online.de — 2015 02 25 genealogischer nachlass](https://www.blf-online.de/sites/default/files/blf_termine_dateien/2015-02-25_genealogischer_nachlass.pdf). Retrieved 2026-12-21 UTC. Wulf von Restorff, Der genealogische Nachlass, PDF p. 9, option D under “Ordnung der Unterlagen/Quellen”
+
+- **S37:** [tng.rolandgen.de — RzD Forschungshilfen Heft 13   Nummerierungssysteme in der Genealogie](https://tng.rolandgen.de/documents/RzD-Forschungshilfen%20Heft%2013%20-%20Nummerierungssysteme%20in%20der%20Genealogie.pdf). Retrieved 2026-12-21 UTC. Heiko Hungerige, Nummerierungssysteme in der Genealogie, p. 9, opening paragraph of “Ahnennummerierung nach Kekule”
+
+- **S38:** [cms-z-assets.familysearch.org — syllabus for organizing your genealogy files](https://cms-z-assets.familysearch.org/92/38/fd4972f6bbbc05e0519ab5c5ad0d/syllabus-for-organizing-your-genealogy-files.pdf). Retrieved 2026-12-20 UTC. Drew Smith, Organizing Your Genealogy Files, PDF p. 2, first bullet under “Organizing and naming physical genealogical folders”
+
 ## Credits
 
 - Just Genealogy, Numbering Your Genealogy - The Basics - JG0194, video published 2022-09-19 — Standard YouTube license, all rights reserved by the rights holder; attributed paraphrase only (adapted)
@@ -60,3 +66,6 @@ This recipe's own contributions include the decoding arithmetic (a person's chil
 - Research Like a Pro and Family Locket episode and transcript cited as S27 and S28 — Rights unverified, numbering explanation paraphrased with attribution (adapted)
 - Board for Certification of Genealogists and Faye Jenkins Stallings, cited as S29 and S30 — Third-party content, numbering guidance and example paraphrased with attribution (adapted)
 - Manuel Abranches de Soveral, errata and genealogies cited as S31–S35 — Rights unverified. Corrections, cross-references and numbering conventions paraphrased with attribution (adapted)
+- `www.blf-online.de` — 2015 02 25 genealogischer nachlass (S36) — Source material paraphrased with attribution (adapted)
+- tng.rolandgen.de — RzD Forschungshilfen Heft 13   Nummerierungssysteme in der Genealogie (S37) — Source material paraphrased with attribution (adapted)
+- cms-z-assets.familysearch.org — syllabus for organizing your genealogy files (S38) — Source material paraphrased with attribution (adapted)
