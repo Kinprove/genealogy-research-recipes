@@ -38,13 +38,15 @@ In a personal library, a chain on the attachment icon marks a link to a file at 
 
 With sync off, if Zotero reports **File Not Found**, compare its expected path with the file’s actual location. Check whether a missing target was moved or deleted. If you find the intended copy and choose to restore its original location, move it back only if that folder is verified private and outside every synced, shared or watched location. Otherwise, and for any downloaded record copy, keep the file in its private location. If you are keeping it where it is, confirm you may use that copy on the device, then choose **Locate** in the dialog and select the file. Reopen the attachment and check the passage or edition against the citation. [S6 @2026-12-20]
 
-With sync off on both computers, if both already have authorized local copies, open **Advanced → Files and Folders** and set **Linked Attachment Base Directory** to the containing folder on each computer. Check that the file has the same relative path under both roots. If the receiving computer still shows an absolute path from the other computer, correct the root on the computer named by that path. Zotero can convert references for targets under the corrected root to relative paths. The setting leaves the files in place. Check the attachment on both computers once the corrected reference is available there. [S7 @2026-12-20] [S6 @2026-12-20]
+With sync off on both computers, if both already have authorized local copies, open **Advanced → Files and Folders** and set **Linked Attachment Base Directory** to the containing folder on each computer. Check that the file has the same relative path under both roots. If the receiving computer still shows an absolute path from the other computer, correct the root on the computer named by that path. Zotero can convert references for targets under the corrected root to relative paths. The setting leaves the files in place. Once the corrected reference is available there, check that both computers open the same file, comparing its content or a checksum computed on each. [S7 @2026-12-20] [S6 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: upload --> Verify the exact whole file, including its filename and embedded metadata, the file-sync account and shared-folder access, and the receiving computer and folder. Confirm the transfer scope in both directions and your right to copy the file. Clear all identifying data for those destinations and obtain any required living-person permission before transfer. Downloaded record copies required to stay on the user’s device and other local-only files are excluded from the entire sync scope. Keep their recovery local. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-If the expected path is correct and the linked target is absent on the second computer, check whether it reached that computer through your separate file-sync service. If it still needs to be sent and is eligible for transfer outside the user’s device, transfer the linked source file through the approved file-sync service to the expected folder on the second computer. Reopen the attachment there. [S3] [S6] [S4]
+If the expected path is correct and the linked target is absent on the second computer, check whether it reached that computer through your separate file-sync service. If it still needs to be sent and is eligible for transfer outside the user’s device, transfer the linked source file through the approved file-sync service to the expected folder on the second computer. Reopen the attachment there and compare the file’s content or checksum with the source copy. [S3] [S6] [S4]
 
-To make a linked file eligible for Zotero file sync, first preserve the original and confirm which attachments you may copy into the local library. With sync off, use **Tools → Manage Attachments → Convert Linked Files to Stored Files** on the desktop that can open the source. Check that the stored copy opens before proceeding to the sync checks. [S3 @2026-12-20]
+Before converting, expand the citation and select only the approved linked attachment rows. Selecting the parent item can include its other linked attachments.
+
+To make a linked file eligible for Zotero file sync, first preserve the original and confirm which attachments you may copy into the local library. With sync off, use **Tools → Manage Attachments → Convert Linked Files to Stored Files** on the desktop that can open the source. Check that each stored copy opens and matches its original before proceeding to the sync checks. [S3 @2026-12-20]
 
 ## Check sync and file access
 
@@ -72,11 +74,13 @@ For a stored file, confirm the upload before troubleshooting the receiving devic
 
 With **Download files** set to **As needed**, opening a stored attachment can fetch the file. To test access on the authorized receiving device, double-click the stored attachment itself. Record whether it opens on that device at the time of the check. [S8 @2026-12-20] [S4 @2026-12-20] [S3 @2026-12-20]
 
+Then compare the received file with the approved source copy by content or by a checksum computed on each device. A matching filename or a successful open can also come from an older copy, so mark recovery complete only when they match.
+
 **Privacy gate:** <!-- privacy-gate: upload --> Verify the affected library, desktop, account, storage endpoint, and group access. Confirm the full recheck and follow-up sync scope, including every attachment that could be uploaded or downloaded and any other data exchanged. Verify rights, clear all identifying data for each destination, and obtain any required living-person permission before resetting. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
 If upload still fails on the source desktop, or download still fails on the receiving desktop after upload is confirmed, Zotero’s troubleshooting procedure can recheck every attachment in the affected library. On the desktop where the failure remains, choose **Reset File Sync History** under **Sync → Reset** for that library. [S3 @2026-12-20]
 
-A reset does not confirm the transfer. Repeat the applicable manual sync above with its permission checks, check for errors, and verify that the file opens on the receiving device. [S3 @2026-12-20]
+A reset does not confirm the transfer. Repeat the applicable manual sync above with its permission checks, check for errors, and verify that the file opens on the receiving device and matches the approved source copy. [S3 @2026-12-20]
 
 ## Save and check a source copy
 
@@ -96,7 +100,7 @@ If highlights are missing in another reader, open the local attachment in Zotero
 
 **Privacy gate:** <!-- privacy-gate: export --> Verify the exact source PDF, the full contents and annotations to be exported, and the approved local, non-synced destination folder and filename. Confirm copying rights, preserve the original, clear all identifying data in the copy for that destination, and obtain any required living-person permission before exporting. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-If the PDF opens locally and Zotero shows the annotations you need, choose **File → Export PDF…** in the library view or **Save As…** in the PDF reader to save a separate copy with embedded annotations. Open the exported copy in a local PDF reader and check that the annotations appear on the intended pages. [S11 @2026-12-21]
+If the PDF opens locally and Zotero shows the annotations you need, select only that PDF attachment row, not its parent item, and choose **File → Export PDF…** in the library view or **Save As…** in the PDF reader to save a separate copy with embedded annotations. Open the exported copy in a local PDF reader and check that the annotations appear on the intended pages. [S11 @2026-12-21]
 
 ## Sources
 
