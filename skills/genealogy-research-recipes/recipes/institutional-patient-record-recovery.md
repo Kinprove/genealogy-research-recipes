@@ -328,6 +328,10 @@ hospital entry to the family [S66].
 - Label the result as an inference. It doesn't replace an admission register, a court order or
   a transfer list. Use it to narrow the court, newspaper and register searches.
 
+- **National Homes for Disabled Volunteer Soldiers.** For a deceased veteran with a known branch, use National Archives Microfilm Publication M1749, *Historical Registers of National Homes for Disabled Volunteer Soldiers, 1866–1938*. Verify which roll covers the branch and years. Once you have confirmed access and permission to inspect the individual record, browse the roll directly and record the roll and entry locator. If coverage, access or permission remains uncertain, keep the lead in your private notes and leave the search open. [S67]
+
+- Compare the register entry’s branch and any recorded death details with the death certificate before accepting the match. Read General Remarks for references to admission papers, an army discharge certificate or a pension certificate. Carry any recorded service details or pension identifiers into [pension file recovery](us-military-pension-file-recovery.md) and verify a pension reference against the index or file. Record any place of burial as a separate lead. [S67]
+
 ## 5. Use annual reports only as context
 
 - Find the institution's annual reports to the legislature or governor. Presenters describe

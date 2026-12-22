@@ -198,6 +198,8 @@ Link out for the shared steps:
 
 **Read the gift and its recipient from the will clause.** In the traditional usage Neill describes, a `bequest` gives personal property and a `devise` gives real property [S262], [S264], [S265]. According to Neill, the corresponding recipients are the `legatee` and `devisee` [S263†], [S265], [S266]. Classify the property from the clause and the law in force. North Dakota’s 2025 enactment used `devise` for gifts of either kind [S267].
 
+Based on the available excerpt, a will can give property to someone with or without a statutory right to inherit. For a named legatee or devisee, check heirship separately under the law in force at the death. Leave heirship open until you establish the applicable rule and the facts that qualify the recipient. This guidance is based on the available excerpt. [S546]
+
 **Identify the instrument that names a `beneficiary`.** According to Neill, a person designated to take at death may be named in a will, a trust or another instrument [S263†]. North Dakota’s 2025 enactment included nonprobate designations such as payable-on-death accounts [S267]. Record the instrument and the interest it gives before assigning the transfer to probate.
 
 **Read `coparceners` as co-heirs to the same land.** According to Neill, the term points to an inheritance that descends jointly [S268†]. Identify the land and the decedent from whom it descended, then check the descent rule in force before assigning a relationship or share to each person [S269].

@@ -14,7 +14,13 @@
 
 - **S7:** Texas Department of State Health Services, [Marriage and Divorce Records](https://www.dshs.texas.gov/vital-statistics/marriage-divorce-records), official guidance. Marriage verification and county clerk guidance read 2026-12-11. Used to distinguish the state verification from the county license.
 
+- **S8:** [MyHeritage Adds 84 Million Historical Records in August 2024](https://blog.myheritage.com/2024/09/myheritage-adds-84-million-historical-records-in-august-2024/). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S9:** [tcss.legis.texas.gov — Public source passage](https://tcss.legis.texas.gov/resources/FA/htm/FA.2.htm). Retrieved 2026-12-20 UTC. Public source passage Retrieved 2026-12-20 UTC. Texas Family Code § 2.206(a), officiant’s entry on the returned license
+
 ## Credits
 
 - Family Locket, S1–S2 — Third-party practical guidance and reported comparisons paraphrased with attribution (adapted)
 - Texas custodial guides and FamilySearch collection description, S3–S7 — Finding-aid and record-series facts paraphrased (adapted)
+- MyHeritage Adds 84 Million Historical Records in August 2024 (S8) — Source material paraphrased with attribution (adapted)
+- tcss.legis.texas.gov — Public source passage (S9) — Source material paraphrased with attribution (adapted)

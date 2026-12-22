@@ -346,6 +346,8 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 
 - **S312:** Manuel Abranches de Soveral, [Quinta do Maravedi. Subsídios para a sua História](https://www.soveral.info/mas/Maravedi.htm), revised online text of the 1994 study. Note 5 and the 27 June 1748 deed abstract with note 15 read 2026-12-20 from the snapshot retrieved 2026-12-19. Note 5 names sublessees and gives the 1742–1748 run. It cites Arquivo Distrital do Porto (ADP), PO5, first series, books 183, 186, 188, 189, 190, 191, 193, 197, 204, 214, 219, 253, 257, 263 and 358 after describing that run and a later one, without assigning a book and leaf to each instrument. The dowry abstract identifies the intended spouses, donor relationships and succession designations in the separately named Maravedi and Tapada do Bom Jardim holdings. It gives the *prazo de vidas* wording for Maravedi. Note 15 cites ADP, PO5, first series, book 191, p. 133. The underlying instruments and any later succession evidence were outside the check.
 
+- **S313:** [Week 6: How Deed Books Reveal Enslaved Lives](https://genealogyjustask.substack.com/p/week-6-how-deed-books-reveal-enslaved). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Nicole Elder Dyer and Diana Elder, Merriam-Webster, and the Smithsonian Transcription Center (S250–S252) — Episode transcript, dictionary entry and transcription guidance paraphrased with attribution, rights retained by their respective holders (adapted)
@@ -456,3 +458,4 @@ Motives stated by presenters (tax avoidance, probate avoidance) are not adopted.
 - Cristián Cofré León (S307) — Published genealogy’s marriage contributions and payments paraphrased with attribution. Rights remain with the author (adapted)
 - Kirstin Nørgaard-Pedersen and Bjarne Nørgaard-Pedersen (S308–S311) — Edited title and court extracts paraphrased with attribution. Rights remain with their holders (adapted)
 - Manuel Abranches de Soveral (S312) — Published deed abstracts and archive references paraphrased with attribution. Rights remain with their holders (adapted)
+- Week 6: How Deed Books Reveal Enslaved Lives (S313) — Source material paraphrased with attribution (adapted)

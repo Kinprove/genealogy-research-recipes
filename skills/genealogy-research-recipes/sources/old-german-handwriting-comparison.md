@@ -96,8 +96,14 @@
 
 - **S48:** [FamilySearch, Difficulties Reading German Script?](https://www.familysearch.org/en/blog/difficulties-reading-german-script), published 2010-08-30. Reviewed 2026-12-12, web-page, access read. Read 2026-12-12. FamilySearch suggests starting with the letterforms in legible given names, family names or place names in the document and comparing them with other words in the record.
 
+- **S49:** [germanologyunlocked.com — think like german spelling variations genealogy documents](https://germanologyunlocked.com/think-like-german-spelling-variations-genealogy-documents/). Retrieved 2026-12-20 UTC. Think Like a German, “F and V” paragraph, the Varmer example.
+
+- **S50:** [famgen.eu — data ge](https://famgen.eu/data_ge.html). Retrieved 2026-12-20 UTC. Personenerfassung v3.19 GE, §1 Datenwerte erfassen / Lesehilfen, input immediately above Datum
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
 - [Research Like a Pro episode 208 video](https://www.youtube.com/watch?v=JeykKm62UMk), credited via the publisher’s transcript in S33 — Third-party content, all rights reserved by the rights holder (adapted)
+- germanologyunlocked.com — think like german spelling variations genealogy documents (S49) — Source material paraphrased with attribution (adapted)
+- famgen.eu — data ge (S50) — Source material paraphrased with attribution (adapted)

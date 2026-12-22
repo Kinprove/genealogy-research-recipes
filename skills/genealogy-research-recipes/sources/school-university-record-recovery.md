@@ -900,6 +900,14 @@ Forum participants supplied the fond numbers, case contents, start years, covera
 
 - **S460:** J. Chr. Sixhøj, ed. Carl E. Jørgensen, [Viborg Katedralskoles dimittender, 1630–1879](https://slaegtsbibliotek.dk/2023/937563.pdf), Viborg Byhistoriske Arkiv, publication no. 8 (1968). Read the combined title page and entries 73 and 1181 on 2026-12-19. The entries cite Dombog B, 1633, locator 224, and a 1750 school census respectively. The compiler asks whether the people named at the court locator are Niels Jensen Karmark’s parents.
 
+- **S461:** [Unveiling the History Behind Graduation Traditions](https://blog.myheritage.com/2023/05/unveiling-the-history-behind-graduation-traditions/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S462:** [www.alumni.vt.edu — 2009VTbrochure](https://www.alumni.vt.edu/content/dam/alumni_vt_edu/classrings/brochures/2009VTbrochure.pdf#page=10). Retrieved 2026-12-20 UTC. Class of 2009 ring brochure, PDF pp. 10–11, class-side MMIX and university-side 1872 design keys
+
+- **S463:** [Historical Records Added in the Second Half of July 2023](https://blog.myheritage.com/2023/08/historical-records-added-in-the-second-half-of-july-2023/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S464:** [www.dplindiana.org — indiana room](https://www.dplindiana.org/indiana-room). Retrieved 2026-12-20 UTC. Indiana Room, Central Normal College Collection, first paragraph
+
 ## Credits
 
 - Melissa Barker, MyHeritage and William B. Harlan Memorial Library Archives (S456–S458) — Article and catalogue descriptions paraphrased with attribution, with rights retained by their holders where applicable (adapted)
@@ -1149,3 +1157,7 @@ Forum participants supplied the fond numbers, case contents, start years, covera
 - Judy G. Russell, FamilySearch and South Dakota State Historical Society (S448–S451) — The research lead and public browse and inventory locators are credited to their sources. No pupil entry reproduced (adapted)
 - Diana Elder, Nicole Elder Dyer, the Archives of Appalachia and Georgia Department of Education (S452–S455) — The tentative credential reading and its documentary context are paraphrased with attribution. Rights retained where applicable (adapted)
 - Arquivo da Universidade de Coimbra and J. Chr. Sixhøj, cited as S459–S460 — Holding guidance and school-list examples paraphrased with source attribution and rights retained by the respective rights holders where applicable (adapted)
+- Unveiling the History Behind Graduation Traditions (S461) — Source material paraphrased with attribution (adapted)
+- `www.alumni.vt.edu` — 2009VTbrochure (S462) — Source material paraphrased with attribution (adapted)
+- Historical Records Added in the Second Half of July 2023 (S463) — Source material paraphrased with attribution (adapted)
+- `www.dplindiana.org` — indiana room (S464) — Source material paraphrased with attribution (adapted)
