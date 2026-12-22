@@ -18,7 +18,7 @@ router: {"section": "United States", "group": "Colonial and Revolutionary era", 
 
 Open this recipe when you have a named candidate and need to confirm signer status, identify a descent line or recover the evidence cited for it. Treat a compiled descendant line as a lead to prove one parent–child link at a time.
 
-If you already have a Relative Finder result suggesting a connection to a signer, use it as a lead. Compare the candidate’s full name locally with the National Archives signer list. A shared surname leaves identity open, and a cousin path leaves direct descent open. Verify each parent–child link in any proposed direct line. Keep tree data local while the scope of any transfer and who can see the results remain unverified. The source description is based on the available excerpt. [S11]
+Based on the available excerpt, treat a Relative Finder result suggesting a connection to a signer as a lead [S11]. Compare the candidate’s full name locally with the National Archives signer list [S10]. A shared surname leaves identity open, and a cousin path leaves direct descent open. Verify each parent–child link in any proposed direct line. Keep tree data local while the scope of any transfer and who can see the results remain unverified.
 
 ## Confirm the candidate signed
 

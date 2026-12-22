@@ -32,7 +32,9 @@ The Pennsylvania State Archives’ *Coal Miner Records* guide lists links labele
 
 The listed dates describe the registers. Check the index’s own date coverage, inclusion rules, and reference format. Search the index copy already held locally for a match to the miner’s name and approximate accident date, then use any reference shown to locate the register page. Keep an unverified hit as an index lead. For a miss, record the dates and index material you checked and leave questions about the accident and employment open. [S4]
 
-The series finding aid lists 20 volumes on digitized rolls 3586–3592. Use it to select the bituminous district and browse in report-date order. Compare the miner’s name, mine, district, and accident date on the register page with your evidence. Record the report date separately from the accident date and use the accident date on the timeline. Read the entry under its original headings and copy the fields present, including cause, whether the accident was fatal, and any job classification, citizenship status, nationality, marital status, or number of children. Mark absent or illegible values and cite the volume or roll and page. Use separate evidence to identify any children. [S5]
+The series finding aid lists 20 volumes on digitized rolls 3586–3592. [S5 @2026-12-22]
+
+Use the series finding aid to select the bituminous district and browse in report-date order. Compare the miner’s name, mine, district, and accident date on the register page with your evidence. Record the report date separately from the accident date and use the accident date on the timeline. Read the entry under its original headings and copy the fields present, including cause, whether the accident was fatal, and any job classification, citizenship status, nationality, marital status, or number of children. Mark absent or illegible values and cite the volume or roll and page. Use separate evidence to identify any children. [S5]
 
 ## Sources
 
