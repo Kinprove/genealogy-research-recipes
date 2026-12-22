@@ -384,6 +384,14 @@ The worksheet schemas, validation controls and prompt are original synthesis.
 - **S268:** Stadtarchiv Witten, [Digitale Bibliothek des Vereins für Computergenealogie](https://www.kulturforum-witten.de/de/stadtarchiv/bestaende/digitale-bibliothek-des-vereins-fuer-computergenealogie/). Finding-aid entry read 2026-12-12. It places Amt Herbede and its villages on pages 116–151 of the 1891 Kreis Hattingen edition and links to a DigiBib copy. The linked scan could not be opened.
 - **S269:** CompGen, DES Bedienungsanleitung, [Statt der angebotenen Quellen würde ich gerne eine andere erfassen](https://docs.genealogy.net/des/18_neue_quellen/). Project proposal guidance read 2026-12-12. It describes submitting a proposal for a new DES source and outlines requirements for digitized material. It lists the general DES mailbox. S262 gives the mailbox for the address-book team.
 
+- **S270:** [www.sa.gov — 20230712 hdc become a citizen historian](https://www.sa.gov/files/assets/main/v/1/ohp/documents/20230712_hdc-become-a-citizen-historian.pdf#page=18). Retrieved 2026-12-22 UTC. San Antonio Office of Historic Preservation, citizen historian slides, PDF p.18, Ninth St 1909 example. Distinguishes r and rear in that directory.
+
+- **S271:** [www.duden.de — Baeckergeselle](https://www.duden.de/rechtschreibung/Baeckergeselle). Retrieved 2026-12-20 UTC. Bedeutung, sole definition. The cross-reference leads to Duden’s Geselle, Bedeutungen, sense 1, which defines the rank after apprenticeship and the journeyman examination.
+
+- **S272:** [www.hamburg.de — 332 5 standesaemter nvz digital einfuehrung 111268](https://www.hamburg.de/politik-und-verwaltung/behoerden/behoerde-fuer-kultur-und-medien/einrichtungen/staatsarchiv/332-5-standesaemter-nvz-digital-einfuehrung-111268). Retrieved 2026-12-20 UTC. Bestand 332-5, Einführung in die Benutzung der Namensverzeichnisse, register-number paragraph and the following jurisdiction rules and field list.
+
+- **S273:** [libguides.chicagohistory.org — addressconversion](https://libguides.chicagohistory.org/buildings/addressconversion). Retrieved 2026-12-20 UTC. Street Numbering Guides, 1909 changes, second bullet, and Exceptions to the Rule, the 1001 Prairie block example.
+
 ## Credits
 
 - Kinprove — original distillation and synthesis — FSL-1.1-MIT (kinprove-original)
@@ -465,3 +473,7 @@ The worksheet schemas, validation controls and prompt are original synthesis.
 - FamilySearch, cited as S259–S260 — Collection field descriptions paraphrased with attribution, rights retained by their holder (adapted)
 - Melissa C. Tennant, cited as S261 — Directory guidance paraphrased with attribution, rights retained by its holder (adapted)
 - Günter Junkers, Klaus P. Graf, CompGen, Geschichtswerkstatt Achim and Stadtarchiv Witten, cited as S262–S269 — Community reporting, edition finding aids and project guidance paraphrased with attribution, rights retained by their holders (adapted)
+- `www.sa.gov` — 20230712 hdc become a citizen historian (S270) — Source material paraphrased with attribution (adapted)
+- `www.duden.de` — Baeckergeselle (S271) — Source material paraphrased with attribution (adapted)
+- `www.hamburg.de` — 332 5 standesaemter nvz digital einfuehrung 111268 (S272) — Source material paraphrased with attribution (adapted)
+- libguides.chicagohistory.org — addressconversion (S273) — Source material paraphrased with attribution (adapted)

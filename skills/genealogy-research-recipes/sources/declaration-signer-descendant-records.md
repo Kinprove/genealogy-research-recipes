@@ -20,6 +20,8 @@
 
 - **S10:** [National Archives, Declaration of Independence: A Transcription](https://www.archives.gov/founding-docs/declaration-transcript). Transcription of the Stone engraving read 2026-12-12. Lists the signers by state.
 
+- **S11:** [Descendants of the Signers of the Declaration of Independence on Findmypast.com](https://www.thefhguide.com/blog/descendants-of-the-signers-of-the-declaration-of-independence-on-findmypast-com/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Kinprove original procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -27,3 +29,4 @@
 - St. Louis County Library, S5 — Catalogue description paraphrased with attribution (adapted)
 - James Tanner and Findmypast, S6 and S7 — Collection guidance and description paraphrased with attribution (adapted)
 - Damien Cregeau, Architect of the Capitol and National Archives, S8–S10 — Webinar and catalogue descriptions paraphrased with attribution and transcription cited (adapted)
+- Descendants of the Signers of the Declaration of Independence on Findmypast.com (S11) — Source material paraphrased with attribution (adapted)

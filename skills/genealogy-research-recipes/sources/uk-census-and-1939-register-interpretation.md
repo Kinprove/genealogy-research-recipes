@@ -116,7 +116,15 @@ The community posts and videos below (S23, S25, S26, S29, S32, S36, S37, S39, S4
 - **S106:** Ancestry, [MI5 Spies, Secret Societies & Lost Millions | Heir Hunters | MARATHON | Ancestry](https://www.youtube.com/watch?v=hfbqfRFBntc), 2026-10-29. Supplied transcript excerpt read 2026-12-12. The video page did not open. In the excerpt, the researchers say that the 1939 Register placed the subject in prison and leave the reason and duration of detention open. S85 establishes the Register's date and fields. S107 illustrates the separate evidence available in prison records.
 - **S107:** London Metropolitan Archives, [Wandsworth, HM Prison](https://atom.aim25.com/index.php/wandsworth-hm-prison), published through AIM25. Catalogue description of the nominal registers read 2026-12-12. The entry describes committal dates, offence and sentence details, and discharge dates in a historical prison series. Used as an example of record fields.
 
-- **S108:** FreeCEN, *FreeCEN Help*. [database contents and census location](https://www.freecen.org.uk/help). Captured source checked 2026-12-20. The Database contents and Census location & year sections describe online pieces, name lists, place-year coverage and the nearby-place search. The Ampthill 1851 example is from the help. No live piece status or worked entry was checked.
+- **S108:** FreeCEN, *FreeCEN Help*. [database contents and census location](https://www.freecen.org.uk/help). Captured source checked 2026-12-20. The Database contents and Census location & year sections describe online pieces, name lists, place-year coverage and the nearby-place search. The Ampthill 1851 example is from the help. No live piece status or worked entry was checked. Retrieved 2026-12-20 UTC. Exploring your results → View, paragraph beginning “Use the ‘View’ button,” line 165.
+
+- **S109:** [If Your Last Name Means This, Your Ancestors May Have Practiced This Trade in the Middle Ages](https://blog.myheritage.com/2025/11/if-your-last-name-means-this-your-ancestors-may-have-practiced-this-trade-in-the-middle-ages/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S110:** [www.freecen.org.uk — terms and conditions](https://www.freecen.org.uk/terms-and-conditions). Retrieved 2026-12-20 UTC. Terms and Conditions, first two paragraphs, lines 28–29.
+
+- **S111:** [www.freecen.org.uk — Search our Census Records → Person → Surname, line 31, and Census location & year, lines 40–43.](https://www.freecen.org.uk/). Retrieved 2026-12-20 UTC. Search our Census Records → Person → Surname, line 31, and Census location & year, lines 40–43.
+
+- **S112:** [www.freecen.org.uk — about](https://www.freecen.org.uk/about). Retrieved 2026-12-20 UTC. Citing the FreeCEN database, paragraph beginning “For citations of a transcription or index,” line 69.
 
 ## Credits
 
@@ -143,3 +151,7 @@ The community posts and videos below (S23, S25, S26, S29, S32, S36, S37, S39, S4
 - Kinprove original wording of the 1901 spouse and boarder rules, informed by Raquel Levy-Toledano's case and checked against the 1901 schedule and the General Register Office's death certificate guidance (S103–S105) — FSL-1.1-MIT (kinprove-original)
 - Kinprove original wording of the 1939 prison-entry rule, informed by Heir Hunters and checked against archive guidance and a prison-register catalogue description (S85, S106, S107) — FSL-1.1-MIT (kinprove-original)
 - FreeCEN (S108) — Source details paraphrased with attribution (adapted)
+- If Your Last Name Means This, Your Ancestors May Have Practiced This Trade in the Middle Ages (S109) — Source material paraphrased with attribution (adapted)
+- `www.freecen.org.uk` — terms and conditions (S110) — Source material paraphrased with attribution (adapted)
+- `www.freecen.org.uk` — Search our Census Records → Person → Surname, line 31, and Census location & year, lines 40–43. (S111) — Source material paraphrased with attribution (adapted)
+- `www.freecen.org.uk` — about (S112) — Source material paraphrased with attribution (adapted)

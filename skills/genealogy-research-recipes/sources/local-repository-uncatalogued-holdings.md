@@ -88,6 +88,18 @@ was verified.
 - **S79:** Diana Elder and Nicole Elder Dyer, [RLP 377: Visiting the Cassia County Historical Society & Museum](https://familylocket.com/rlp-377-visiting-the-cassia-county-historical-society-museum/), Family Locket, 2025-09-29. Publisher transcript's scrapbook discussion at 7:11–9:25 read 2026-12-12. Elder describes newspaper coverage in scrapbooks about the museum and a tribute letter on a page of death clippings, some of which she already had. The transcript documents a 2025 visit and gives no current access terms.
 - **S80:** Nancy A. Bunker, [Primary Source Collections in the Pacific Northwest: An Historical Researcher's Guide](https://api.pageplace.de/preview/DT0400.9780897899390_A23453309/preview-9780897899390_A23453309.pdf#page=43), Libraries Unlimited, 2005, pp. 31–33. Cassia County Historical Society profile read 2026-12-12. The directory describes scrapbooks seen during a 2003 visit and does not establish current access.
 
+- **S81:** [www.familysearch.org — explore historical images tool unlocks data in digital records](https://www.familysearch.org/en/blog/explore-historical-images-tool-unlocks-data-in-digital-records). Retrieved 2026-12-21 UTC. Official FamilySearch article describes Explore Historical Images place, record type, dates and volume fields; confirm exact current UI.
+
+- **S82:** [www.essexarchivesonline.co.uk — ParishRegisters](https://www.essexarchivesonline.co.uk/ParishRegisters.aspx?selAlphabet=b&selChurch=581&selParish=577). Retrieved 2026-12-20 UTC. “The lists show,” second bullet, and Belchamp Otten, St. Ethelbert and All Saints, “Documents held,” Format for D/P 214/1/9.
+
+- **S83:** [articles.familysearch.org — 59823554888219 Why is no camera icon showing for a digitized microfilm in the FamilySearch Catalog](https://articles.familysearch.org/hc/en-us/articles/59823554888219-Why-is-no-camera-icon-showing-for-a-digitized-microfilm-in-the-FamilySearch-Catalog). Retrieved 2026-12-21 UTC. Official FamilySearch help explains custodian/legal access restrictions; do not infer reason behind specific miss.
+
+- **S84:** [germanologyunlocked.com — unlockgermantownspotential](https://germanologyunlocked.com/unlockgermantownspotential/). Retrieved 2026-12-20 UTC. “9 Tips for Finding Records in Your German Hometown,” tip 8, “Local German Museums and History Centers,” first paragraph.
+
+- **S85:** [Finding Cecilia Nevarez’s Parents in Doña Ana County, New Mexico](https://www.pricegen.com/finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S86:** [www.basilicasanpietro.va — the basilica archives](https://www.basilicasanpietro.va/en/san-pietro/the-basilica-archives). Retrieved 2026-12-20 UTC. The Archive of the Chapter of Saint Peter in the Vatican, paragraphs on the 1940 transfer, the deposited collection and the records still held by the Chapter.
+
 ## Credits
 
 - Diana Elder, Nicole Elder Dyer and Nancy A. Bunker (S78–S80) — Third-party visit account and collection guide paraphrased (adapted)
@@ -113,3 +125,9 @@ was verified.
 - Jennings County Public Library (S11) — Gray Boxes collection description paraphrased (adapted)
 - Genealogy Gems Episode 205 (Lisa Louise Cooke with Melissa Barker) and Episode 210 (Melissa Barker segment) — Third-party, all rights reserved; short attributed paraphrase (adapted)
 - Kinprove original procedural synthesis; presenter accounts cited as S1-S10 (Genealogy Gems, Lisa Lisson, GeneaVlogger videos) — FSL-1.1-MIT (kinprove-original)
+- `www.familysearch.org` — explore historical images tool unlocks data in digital records (S81) — Source material paraphrased with attribution (adapted)
+- `www.essexarchivesonline.co.uk` — ParishRegisters (S82) — Source material paraphrased with attribution (adapted)
+- articles.familysearch.org — 59823554888219 Why is no camera icon showing for a digitized microfilm in the FamilySearch Catalog (S83) — Source material paraphrased with attribution (adapted)
+- germanologyunlocked.com — unlockgermantownspotential (S84) — Source material paraphrased with attribution (adapted)
+- Finding Cecilia Nevarez’s Parents in Doña Ana County, New Mexico (S85) — Source material paraphrased with attribution (adapted)
+- `www.basilicasanpietro.va` — the basilica archives (S86) — Source material paraphrased with attribution (adapted)

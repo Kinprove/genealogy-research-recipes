@@ -91,6 +91,10 @@ The following are authored synthesis: the worklist fields, the ranking rule, the
 - **S79:** Sons of the American Revolution, [Application Preparation Guide, appendix F](https://washingtonsar.org/__static/784b7528140bd0a9c93c7c1096e7a1ca/apg.pdf?dl=1#page=52), dated 2023-09-22. Reviewed (PDF, read), retrieved 2026-12-12. Basis: opened 2026-12-12 and read appendix F on identifying married names in a sibling's probate and requiring separate support for the sibling relationship.
 - **S80:** FamilySearch, [Find a marriage record in historical records](https://www.familysearch.org/en/help/helpcenter/find-marriage-records-in-historical-records). Reviewed (help page, read), retrieved 2026-12-12. Basis: opened 2026-12-12 and read the guidance to look for a marriage using the spouses' names and the woman's married and birth surnames.
 
+- **S81:** [www.wikitree.com — Help:Connection Counts](https://www.wikitree.com/wiki/Help:Connection_Counts). Retrieved 2026-12-21 UTC. How to increase your count, first bullet under CC7 Views
+
+- **S82:** [gedminer.com — how to read census records](https://gedminer.com/guides/how-to-read-census-records). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - U.S. National Archives (S12) — Historical census coverage paraphrased from the federal population census catalogue (adapted)
@@ -152,3 +156,5 @@ The following are authored synthesis: the worklist fields, the ranking rule, the
 - Center for Jewish History (S78) — Probate-to-marriage search paraphrased from the supplied video excerpts with attribution (adapted)
 - Sons of the American Revolution (S79) — Probate and kinship guidance paraphrased with attribution (adapted)
 - FamilySearch (S80) — Marriage-search guidance paraphrased with attribution (adapted)
+- `www.wikitree.com` — Help:Connection Counts (S81) — Source material paraphrased with attribution (adapted)
+- gedminer.com — how to read census records (S82) — Source material paraphrased with attribution (adapted)

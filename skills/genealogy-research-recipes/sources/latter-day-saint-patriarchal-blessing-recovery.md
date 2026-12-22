@@ -8,7 +8,10 @@
 
 - **S4:** [Church History Topics: Patriarchal Blessings](https://www.churchofjesuschrist.org/study/history/topics/patriarchal-blessings?lang=eng). Historical overview read 2026-12-12. Used for the distinction between family blessings and the church office.
 
+- **S5:** [More Enslaved People Emerge in Story of James Madison Flake: “Break Off the Shackles”](https://genealogyjustask.substack.com/p/more-enslaved-people-emerge-in-story). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Cited community and institutional sources — Guidance and record descriptions paraphrased with attribution (adapted)
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
+- More Enslaved People Emerge in Story of James Madison Flake: “Break Off the Shackles” (S5) — Source material paraphrased with attribution (adapted)

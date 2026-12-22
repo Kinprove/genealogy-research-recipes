@@ -283,6 +283,20 @@
 
 - **S253:** GenealogiaFB, [Câmara Eclesiástica de Évora](https://genealogiafb.blogspot.com/2015/04/camara-eclesiastica-de-evora.html). Frozen published text read 2026-12-20. Diligências de Estilo de Vida e Costumes, inquirições de vita et moribus paragraph. The original cases were outside the check.
 
+- **S254:** [Predavanje Vladimira Mateka u Gradskoj knjižnici Slavonski Brod](https://www.rodoslovlje.hr/o-radu-drustva/predavanja-i-prezentacije/predavanje-vladimira-mateka-u-gradskoj-knjiznici-slavonski-brod). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S255:** [www.fojnica-samostan.com — 170 arhiv1](https://www.fojnica-samostan.com/novo/index.php/2-uncategorised/170-arhiv1). Retrieved 2026-12-20 UTC. Fojnica monastery archive inventory, Matica krizmanih Fojnica, entry 2 for 1888–1908, final sentence
+
+- **S256:** [Finding Cecilia Nevarez’s Parents in Doña Ana County, New Mexico](https://www.pricegen.com/finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S257:** [Historical Record Collections Added in July 2022](https://blog.myheritage.com/2022/08/historical-record-collections-added-in-july-2022/). Retrieved 2026-12-20 UTC. Public source passage
+
+- **S258:** [www.pricegen.com — finding cecilia nevarezs parents in dona ana county new mexico](https://www.pricegen.com/finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico/?utm_source=rss&utm_medium=rss&utm_campaign=finding-cecilia-nevarezs-parents-in-dona-ana-county-new-mexico). Retrieved 2026-12-21 UTC. Public source text
+
+- **S259:** [archden.org — searching records](https://archden.org/archives/searching-records/). Retrieved 2026-12-21 UTC. Public source text
+
+- **S260:** [archden.org — Public source text](https://archden.org/archives/faqs/). Retrieved 2026-12-21 UTC. Public source text
+
 ## Credits
 
 - CompGen News-Redaktion, Diözesanarchiv Rottenburg, Matricula Online and Bistum Passau, cited as S232–S234 and S236–S239 — Holdings guidance paraphrased with attribution and rights retained by the respective rights holders where applicable (adapted)
@@ -337,3 +351,10 @@
 - Kinprove original procedural synthesis drawing on talks S1–S13, forum threads S14–S15 and the paraphrased research accounts S16 and S24, with Swiss and Latgale routing cited to the official pages S17–S23 and dispensation-degree counting cited to the reference and archive pages S25–S28, and the Latgale revision and Białystok diocesan-copy leads cited to the reference, journal, catalogue, archive and episcopal pages S29–S35; earlier checks against provider, archive and diocesan pages and the Code of Canon Law do not verify S16's archival or eligibility claims — FSL-1.1-MIT (kinprove-original)
 - Manuel Abranches de Soveral, Ana Sandra Meneses and tombo.pt (S246–S252) — Historical witnesses and archival locators paraphrased with attribution, rights where applicable retained by their holders (adapted)
 - GenealogiaFB (S253) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
+- Predavanje Vladimira Mateka u Gradskoj knjižnici Slavonski Brod (S254) — Source material paraphrased with attribution (adapted)
+- `www.fojnica-samostan.com` — 170 arhiv1 (S255) — Source material paraphrased with attribution (adapted)
+- Finding Cecilia Nevarez’s Parents in Doña Ana County, New Mexico (S256) — Source material paraphrased with attribution (adapted)
+- Historical Record Collections Added in July 2022 (S257) — Source material paraphrased with attribution (adapted)
+- `www.pricegen.com` — finding cecilia nevarezs parents in dona ana county new mexico (S258) — Source material paraphrased with attribution (adapted)
+- archden.org — searching records (S259) — Source material paraphrased with attribution (adapted)
+- archden.org — Public source text (S260) — Source material paraphrased with attribution (adapted)

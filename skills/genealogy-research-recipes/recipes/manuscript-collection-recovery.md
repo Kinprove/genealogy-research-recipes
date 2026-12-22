@@ -128,6 +128,10 @@ In the [Center for Jewish History catalogue](https://search.cjh.org/), search by
 
 For an early Latter-day Saint’s personal account, search the Church History Catalog under the writer’s name. Try `autobiography`, `journal`, `diary` and `reminiscence`, and open the digitised manuscript when available [S168 @2026-12-11].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting, clear all identifying data in the writer’s name and spelling variants and in the historical locality or mission names sent to the Church History Catalog. Obtain permission from every living person whose identifying details would be sent as an additional condition. Keep the queries local if the destination, result scope, access or permissions remain unclear. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+After a name miss, search the Church History Catalog for alternate spellings of the writer’s name, then run separate searches for the historical locality and mission, such as *Tooele* and *Australian Mission*. Use **Genre** to narrow a broad result set to journals. The catalogue searches descriptions. Open promising materials where accessible and check their dates and contents for the person. [S247 @2026-12-20]
+
 When a family-history chapter cites a journal, follow the lead into the Church History Catalog, as Dyer did [S246 @2026-12-12]. Open the broader family collection’s **Browse Collection** tab and expand **Collection Contents** to look for the writer’s papers [S247 @2026-12-12], [S248 @2026-12-12]. Check the family collection even if the catalogue lists separate papers under the writer’s name.
 
 Read the autobiography’s preface in the image and record the stated writing date and place [S167]. Keep those details separate from the dates and places of the events narrated. Check the text for earlier events before using the catalogue’s date span to rule out the volume [S167], [S169].
@@ -265,6 +269,8 @@ Read the finding aid’s creator, scope and acquisition fields before assigning 
 
 Compare each repository’s description of the actual materials. Utah’s *Mormon Settlement in Arizona* collection describes Tanner’s material as including photocopies and transcriptions. A presenter also reported consulting copies at Northern Arizona University [S69], [S15]. Record the holder, reference, extent and whether the particular diary or letter is an original, copy or transcript. Two collections bearing the same name can differ.
 
+The family’s 2026 account points to a web transcription of Henry Tisdale’s Civil War diary and reports three handwritten volumes at Boston Public Library’s Rare Books Department. Use the web address in the account to look for the target dates. Compare dated entries with the handwritten volumes before treating the transcription as complete. The account reports a hardbound copy at the Dedham Historical Society as a separate lead; verify its date coverage and custody. Keep missing dates on the worklist and verify current custody and access for the relevant volume separately. [S131]
+
 For a family in eighteenth-century British America, look for handwritten family entries in personal account books and annotated almanacs as well as in Bibles, letters, notebooks and diaries [S293], [S294]. Inspect relevant account books even when their catalogue descriptions omit any mention of family records [S295].
 
 For an unindexed diary, read the pages covering the target dates in order for references to the family, as the presenter suggests according to the supplied transcript [S234†]. Read past a weather report or routine opening to the end of the entry [S235]. Log the dates and pages actually read.
@@ -398,6 +404,8 @@ When an archive’s journal profiles a family collection, read the illustration 
 For a historical Baltic German family, follow CompGen’s lead to Gottfried Carl Georg von Törne’s genealogy collection at the National Archives of Estonia, *Törne arhiiv* (`EAA.4918`, 1699–1939) [S241 @2026-12-12], [S242 @2026-12-12]. Include non-noble families [S242 @2026-12-12]. In the Herder Institute’s [finding aid](https://archivalien.herder-institut.de/actaproweb/archive.xhtml?id=Vz++++++34C71A83-E734-4301-A4BB-30A1AFD248CCACTAPRO), browse the *Namensverzeichnis* sections under *Törne-Archiv* and copy the full reference of each matching family file [S243 @2026-12-12].
 
 Record each finding-aid entry exactly as written, with its date and its series/box/folder position. That entry stays an unread lead until someone inspects the item.
+
+For a memorial-service guest book, also look for *visitor register* in the finding aid. Yale’s guide to the Joseph Brodsky papers, p. 161, lists `Visitor register [for Brodsky's memorial service?]` in box 190, folders 4141–4142, with the date `1996?`. Preserve both qualifiers and check the register or a matching service record before assigning it to the service. [S328]
 
 ## Form a bounded request and keep three states
 

@@ -95,6 +95,12 @@ Use section 9 for 1926: that return set covers the Irish Free State [S36 @2026-1
 
 **Read the absent and deceased entries on surviving 1841 and 1851 household returns.** For 1851, both are search leads from the available excerpt of Eliza Watson’s interview [S65]. Read the absent-family entries separately from the list of people present. Copy the stated residence, including any place overseas, and use it to direct the next search [S41], [S66]. Check the separate entries for family deaths reported since 1831 on an 1841 return or since 1841 on an 1851 return [S41], [S66]. Use any date given to narrow the burial search.
 
+On an 1841 or 1851 Form A that follows the printed layout, look in Table III for people who died while living with the family in the preceding ten years. The 1851 instructions limited reporting to families still in existence. If Table III is missing or unreadable in the surviving item, mark the death check as incomplete. [S74] [S75]
+
+For an 1851 death entry, use any reported season and year to set the initial burial-search window. Transcribe a legible cause exactly as written, including any Irish or common disease name, and label it as the reported cause. Distinguish a missing field from a blank or unreadable entry. [S74]
+
+If someone is missing from the census-night list, check the surviving absentee and death tables. A person who slept elsewhere in Ireland could have been counted there. Leave their vital status open on a household miss alone, even if the absentee table is missing. Before recording a death, match the person to a death entry or other evidence of death. [S75] [S74]
+
 ## 4. Look for absent people where they slept that night
 
 - **Form A lists only who slept in the house on census night.** Census nights were Sunday 31 March 1901 and Sunday 2 April 1911. Absent members were left out unless they were out at work or travelling that night and came home on the Monday [S48], [S49], [S24]. A missing son or daughter is a lead to search elsewhere. Look as a visitor, boarder or servant (use the relation field), and in institutions.

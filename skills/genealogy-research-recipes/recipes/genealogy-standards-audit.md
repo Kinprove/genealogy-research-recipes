@@ -168,6 +168,8 @@ first child’s birth before their recorded marriage [S10 p. 10]. According to t
 supplied transcript excerpt, Jacobus describes a pedigree in which a birth before
 the recorded marriage prompted a review of the assigned parents [S9†].
 
+When a family timeline flags a child’s birth date or place, audit the birth event and the parent–child link as separate claims. Check the birth date and place against the birth or baptism entry. Then check what that entry and other records establish about the parents. Keep either claim open when its evidence falls short. [S24]
+
 If a compiled chart cites an English will for an American immigrant’s parentage, locate the
 will by testator, probate court and probate date. Inspect the original will or the court’s
 registered copy and cite the exact passage that bears on parentage [S4]. Leave the link open
