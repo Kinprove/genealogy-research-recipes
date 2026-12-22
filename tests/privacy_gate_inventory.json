@@ -20448,6 +20448,12 @@
   "recipe": "wayback-genealogy-site-recovery.md"
  },
  {
+  "action": "open the verified replay and inspect it",
+  "checkpoint": "Before opening a Save Page Now success link or any other replay of the saved page, verify the exact replay address, its receiving host and any redirect, including a fallback to the live site. Clear every identifying path and query value for each destination and obtain permission from each living person identified.",
+  "kind": "link",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
   "action": "Click “Save Page” only when the capture scope is verified.",
   "checkpoint": "Before using Save Page Now, verify your authority to archive the page publicly. Clear every identifying detail in the full live URL, including its query, and in the page content for the Internet Archive’s public Wayback Machine archive. Obtain permission from each living person identified. Verify the form will capture only the approved page, with Save outlinks disabled if offered.",
   "kind": "publish",

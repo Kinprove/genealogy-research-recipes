@@ -10,7 +10,7 @@ guardrails: [{"id": "WAYBACK-GENEALOGY-SITE-RECOVERY-01", "text": "Keep the work
 handoff: ["research-documentation", "source-citation", "evidence-proof-judgment"]
 checked: "2026-12-20"
 checked_basis: "Retrieved 2026-12-20"
-capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": ["Wayback Machine browser extension"], "data_transfer": ["third-party-tool", "publish"], "contact": []}
+capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": ["Wayback Machine browser extension"], "data_transfer": ["third-party-tool", "publish", "link"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 649}
 ---
 
@@ -48,7 +48,9 @@ A basic Save Page Now request targets a single page. Check each linked page you 
 
 **Privacy gate:** <!-- privacy-gate: publish --> Before using Save Page Now, verify your authority to archive the page publicly. Clear every identifying detail in the full live URL, including its query, and in the page content for the Internet Archive’s public Wayback Machine archive. Obtain permission from each living person identified. Verify the form will capture only the approved page, with Save outlinks disabled if offered. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
-Paste the full URL into the Save Page Now web form and confirm single-page capture. If offered, leave Save outlinks disabled and clear any additional page separately. Click “Save Page” only when the capture scope is verified. If the form returns a success link, open it and inspect the replay. [S7 @2026-12-20]
+**Privacy gate:** <!-- privacy-gate: link --> Before opening a Save Page Now success link or any other replay of the saved page, verify the exact replay address, its receiving host and any redirect, including a fallback to the live site. Clear every identifying path and query value for each destination and obtain permission from each living person identified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Paste the full URL into the Save Page Now web form and confirm single-page capture. If offered, leave Save outlinks disabled and clear any additional page separately. Click “Save Page” only when the capture scope is verified. If the form returns a success link, verify and clear its exact replay address and any redirect, then open the verified replay and inspect it. If you cannot, leave the link unopened and preservation unconfirmed. [S7 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: publish --> Verify your authority to archive that page publicly, clear every identifying detail in its full URL, including its query, and its content for the Internet Archive’s public Wayback Machine archive, and obtain permission from each living person identified. Verify permission for the extension, all actual data transfers and receiving hosts, disable automatic sharing and saving before using it, and keep the extension disabled if its exact access scope cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
 
