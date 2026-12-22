@@ -32,7 +32,7 @@ Check the qualifying date and basis of an entry before using it as evidence of r
 
 ## Trace an address across issues
 
-Work back from a located entry through the nearest surviving issues for its polling district that give addresses. Record the issue date and address wording each time. If an address has both a hut number and a site number, record each as labelled and check any change before linking entries to the same dwelling. Leave gaps where issues are missing or omit addresses. [S3]
+Work back from a located entry through the nearest surviving issues for its polling district that give addresses. Record the issue date and both the elector’s residence address and qualifying property address separately under their original headings when supplied. A change in the qualifying property alone leaves the elector’s home unresolved. Require independent residence evidence before recording it as a move. If an address has both a hut number and a site number, record each as labelled and check any change before linking entries to the same dwelling. Leave gaps where issues are missing or omit addresses. [S3]
 
 In the immediate post-war period, reconditioned huts at Blakehill accommodated workers and their families. For a Blakehill entry, look for a dated occupancy or accommodation record that matches the hut and site. Use person-specific evidence to establish residence, employment or military service. [S6]
 
