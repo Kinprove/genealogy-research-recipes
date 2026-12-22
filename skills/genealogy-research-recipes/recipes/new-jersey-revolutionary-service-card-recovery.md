@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2956}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2953}
 ---
 
 # New Jersey Revolutionary War Service Cards and Slips

@@ -11,7 +11,7 @@ handoff: ["ancestry-record-search-recovery", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records", "Ancestry Industrial Removal Office records (account)"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "People, vital and church records", "order": 2733}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2731}
 ---
 
 # Find Industrial Removal Office town surveys

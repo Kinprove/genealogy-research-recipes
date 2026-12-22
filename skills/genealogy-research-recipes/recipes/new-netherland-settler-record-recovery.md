@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "research-documentation", "source-citation"
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2957}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2952}
 ---
 
 # Recover New Netherland Settler Records

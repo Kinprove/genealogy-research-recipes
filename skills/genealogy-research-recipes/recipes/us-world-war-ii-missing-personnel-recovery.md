@@ -11,7 +11,7 @@ handoff: ["us-korean-war-missing-personnel-recovery", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "Military and maritime service", "order": 3164}
+router: {"section": "United States", "group": "Military and maritime service", "order": 3166}
 ---
 
 # U.S. World War II Missing Personnel Records

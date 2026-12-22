@@ -11,7 +11,7 @@ handoff: ["early-new-england-town-records", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2955}
+router: {"section": "United States", "group": "Colonial and Revolutionary era", "order": 2954}
 ---
 
 # Christmas Observance in Colonial New England
