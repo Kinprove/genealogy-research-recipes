@@ -51,6 +51,8 @@ The sequence of steps, the failure list and the request packet are authored synt
 - **S38:** FamilySearch, [Japan, Census Records, 1661–1875](https://www.familysearch.org/en/search/collection/2313184). Read the public collection description and browse link on 2026-12-19. The description identifies the collection as primarily from Ehime Prefecture. The image-browse waypoints did not open, so individual villages and volumes remain unverified.
 - **S39:** Akira Hayami, [Thank You Francisco Xavier: An Essay in the Use of Micro-Data for Historical Demography of Tokugawa Japan](https://koara.lib.keio.ac.jp/xoonips/modules/xoonips/download.php?file_id=29121#page=5), *Keio Economic Studies* 16, nos. 1–2 (1979), pp. 65–81. Read the English annotations to the Niremata facsimiles and the comparison on printed pp. 68–70 on 2026-12-19. Figures 1 and 2 distinguish the 1638 entry without ages from the 1796 entry with ages and separate kin and servant roles. The examples are published facsimiles. Their availability through FamilySearch was outside this check.
 
+- **S40:** [www.familysearch.org — 1398719](https://www.familysearch.org/en/search/collection/1398719). Retrieved 2026-12-21 UTC. FamilySearch public collection description confirms prefecture, county/city or town/village then record type; route conditional on collection access.
+
 ## Credits
 
 - Kinprove original procedural synthesis. Presenter facts are paraphrased and cited as S1 (Koji Sekiguchi, BYU Family History Library, 30 May 2024) and S2 (Koji Sekiguchi, BYU Family History Library, 12 Nov 2025). Legal and fee details are paraphrased from official authority pages linked inline. Other details are paraphrased from the third-party pages S6, S8, S12 and S15. — FSL-1.1-MIT (kinprove-original)
@@ -67,3 +69,4 @@ The sequence of steps, the failure list and the request packet are authored synt
 - Historical household-register guidance adapted from James Tanner's Genealogy's Star post (S32) and Kita City guidance (S33) — Paraphrased with attribution, rights retained by the respective holders (adapted)
 - Postal signature guidance adapted from Legacy Tree Genealogists (S34–S35) and scoped using Fuchū City and Kariya City instructions (S36–S37) — Paraphrased with attribution, rights retained by the respective holders (adapted)
 - FamilySearch census collection description and Hayami's annotated Niremata examples (S38–S39) — Paraphrased with source attribution (adapted)
+- `www.familysearch.org` — 1398719 (S40) — Source material paraphrased with attribution (adapted)

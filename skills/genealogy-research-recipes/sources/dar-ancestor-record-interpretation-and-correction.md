@@ -41,6 +41,8 @@ This recipe's own contribution is the field-by-field record extract, the scope c
 - **S35:** Kadri Kallikorm-Rhodes, DAR Library Reference Services Librarian, Today's DAR blog, [Using Indirect Evidence to Establish Genealogical Connections](https://blog.dar.org/2018/10/12/using-indirect-evidence-establish-genealogical-connections), published 2018-10-12, read 2026-12-12. Used for testing competing explanations for a disputed relationship against the underlying documents and addressing conflicting evidence. The article does not establish what triggered a notice on any particular DAR paper.
 - **S36:** Ashley Morin, Vita Brevis, American Ancestors, [The Warham Wheeler Affair](https://vitabrevis.americanancestors.org/the-warham-wheeler-affair), published 2026-11-02. Community blog post, read 2026-12-12. Morin cites a DAR patriot number and a town vital record for a child's birth date, and names the patriot's captain in a discussion of service citing *Massachusetts Soldiers and Sailors*. Used for the birth-date and company leads. The case's DAR record and underlying sources were uninspected.
 
+- **S37:** [From Patriots to Pioneers: Exploring Lineage Societies in America’s 250th Year](https://www.pricegen.com/from-patriots-to-pioneers-exploring-lineage-societies-in-americas-250th-year/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Just Genealogy, Just Genealogy Live Stream Recording for 15 Sep 2022 - JG0190, video published 2022-09-15 — Third-party content, all rights reserved by the rights holder; technique paraphrased with attribution, no quotation (adapted)
@@ -56,3 +58,4 @@ This recipe's own contribution is the field-by-field record extract, the scope c
 - MyHeritage Blog post, American Ancestors course slide and DAR search-results example cited as S31 to S33 — Record-locator example and interface facts paraphrased with attribution (adapted)
 - Library of Virginia claims guide and DAR Library staff article cited as S34 and S35 — Facts and methods paraphrased with attribution (adapted)
 - Ashley Morin, Vita Brevis post cited as S36 — Third-party content, all rights reserved by the rights holder, with research leads paraphrased with attribution (adapted)
+- From Patriots to Pioneers: Exploring Lineage Societies in America’s 250th Year (S37) — Source material paraphrased with attribution (adapted)

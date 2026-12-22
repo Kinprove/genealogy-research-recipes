@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "People, vital and church records", "order": 2731}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2728}
 ---
 
 # Read the dates in an Ohio county marriage entry

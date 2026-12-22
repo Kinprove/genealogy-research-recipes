@@ -46,6 +46,8 @@ Search RG 249 for Federal prisoner registers, including escapes, deaths, exchang
 
 When a Union soldier is reported missing, compare the report with his diary accounts of capture and confinement. If he describes reading the report while held in a named prison, use the diary to place him in custody there by the date described [S19]. Keep the missing report as a separate observation and check the capture date and place against a dated roster or capture record [S20].
 
+When a diary looks back on an earlier event, record the event date separately from the entry date. In the published Savannah extract, use “Midnight of the twenty-third” as the lead for custody in Savannah and leave the calendar day open. The article dates the entry to November 28, 1864. Check the original heading and wording against the manuscript. [S19]
+
 For an Andersonville letter home, record the date the prisoner reported being alive and how he described his health. Use nearby entries in his own diary to date his observations of stockade conditions separately from the reassurance he sent home. [S19] [S21]
 
 For a Federal prisoner who lived in Hancock County, Indiana, check the prison discussions and surname index in Sue Baker’s *Hancock County, Indiana, Civil War Soldiers Plus Related Facts* [S17] [S18]. According to the presenter in the available excerpt, Andersonville, Cahaba and Libby Prison are leads to check in the book [S16†]. Record a book match as a lead and check it against the soldier’s camp or service records.

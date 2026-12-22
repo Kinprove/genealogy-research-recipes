@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "source-citation"]
 checked: "2026-12-20"
 checked_basis: "Retrieved 2026-12-20"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "United States", "group": "Land, courts, law and government", "order": 3339}
+router: {"section": "United States", "group": "Land, courts, law and government", "order": 3338}
 ---
 
 # Recover a U.S. invention patent or published application

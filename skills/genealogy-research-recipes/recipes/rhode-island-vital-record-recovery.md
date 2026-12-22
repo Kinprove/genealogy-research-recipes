@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "United States", "group": "People, vital and church records", "order": 2732}
+router: {"section": "United States", "group": "People, vital and church records", "order": 2727}
 ---
 
 # Trace Arnold’s Rhode Island vital entries to town records
