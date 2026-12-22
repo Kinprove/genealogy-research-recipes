@@ -8,7 +8,10 @@
 - **S6:** [DPAA 2024 Year in Review, Korean War Identification Project](https://www.dpaa.mil/Portals/85/Documents/Newsletters/DPAA%20Year%20in%20Review%202024.pdf#page=31). Reviewed pdf, access read. Read 2026-12-12. Used the description of commingled remains and multiple disciplines used to make identifications.
 - **S7:** [Defense Health Agency, AFMES support for missing personnel recovery](https://health.mil/News/Dvids-Articles/2024/04/10/news468270?type=Presentations). Reviewed web-page, access read. Read 2026-12-12. Used the family reference database process and the documented use of mitochondrial and autosomal comparisons.
 
+- **S8:** [www.storiesthatliveinus.com — 15202681 we ll always keep searching with emily paulson episode 10](https://www.storiesthatliveinus.com/1028815/episodes/15202681-we-ll-always-keep-searching-with-emily-paulson-episode-10). Retrieved 2026-12-20 UTC. Transcript, “Identifying Missing Service Members Through DNA,” Cowan at 16:44 and Paulson at 17:11, with the distant-cousin example at 15:43
+
 ## Credits
 
 - Recipe instructions — Original synthesis (kinprove-original)
 - Numbered sources — Descriptions and guidance paraphrased with attribution (adapted)
+- `www.storiesthatliveinus.com` — 15202681 we ll always keep searching with emily paulson episode 10 (S8) — Source material paraphrased with attribution (adapted)

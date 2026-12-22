@@ -11,7 +11,7 @@ handoff: ["research-documentation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1628}
+router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1621}
 ---
 
 # Trace addresses in historical electoral registers

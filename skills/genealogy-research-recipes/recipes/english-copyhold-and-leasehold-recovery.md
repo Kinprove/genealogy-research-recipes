@@ -11,7 +11,7 @@ handoff: ["source-citation", "evidence-proof-judgment"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1629}
+router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1622}
 ---
 
 # Trace English copyhold and leasehold records

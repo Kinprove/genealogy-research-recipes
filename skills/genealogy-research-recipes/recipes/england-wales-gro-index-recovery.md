@@ -10,7 +10,7 @@ guardrails: [{"id": "ENGLAND-WALES-GRO-INDEX-RECOVERY-01", "text": "These entrie
 handoff: ["uk-census-and-1939-register-interpretation"]
 checked: "2026-11-04"
 checked_basis: "opened 2026-11-04"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["request", "third-party-tool", "link"], "contact": []}
 router: {"section": "Britain and Ireland", "group": "England, Wales and the Channel Islands", "order": 1550}
 ---
 
@@ -204,6 +204,14 @@ already have the other parent's surname, use both to narrow the candidate pages 
     [S23]. From 1912, a matching spouse surname narrows the page but still does not replace the
     record.
 
+After confirming one couple from the marriage record, compare the remaining transcriptions with the printed index entry by entry. An omitted bride and a duplicate transcription for another bride can leave equal numbers of brides and grooms. Keep each remaining pairing provisional until its marriage record confirms it. [S71]
+
+**Privacy gate:** <!-- privacy-gate: link --> For each attachment, clear all identifying data in the index entry and profile for the selected Ancestry tree, including the names shown, registration year and quarter, district, volume and page, and the spouse’s profile identity. Verify who can see the link and what it will add. Obtain permission from everyone identified who may be living. Keep the reference in your notes if any check is unresolved. Obtain the user’s specific authorization to add this exact citation to the named spouse’s existing profile in the selected tree. Keep the references in local notes if authorization is absent. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: link --> Before committing the save, verify that it will add only the index citation to the selected spouse’s profile in the chosen Ancestry tree. Clear every identifying detail for that destination, including the profile identity, indexed names, registration year and quarter, district, volume and page. Confirm permission from everyone identified who may be living. Keep the reference in your notes if the save’s scope, access, clearance or permission remains unverified. Obtain the user’s specific authorization to add this exact citation to the named spouse’s existing profile in the selected tree. Keep the references in local notes if authorization is absent. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Once the marriage record confirms the couple, work from each spouse’s own index entry. Keep the reference in your notes if the save option is missing or you cannot verify that attaching the entry will preserve the single marriage event and its certificate date. After clearing the first checkpoint and obtaining authorization for the exact tree edit, where offered, choose **Save → Save to someone in your tree**, select the tree and the named spouse’s existing profile, then click **Attach**. If a comparison appears, review the proposed people and facts. **NEW** marks a fact absent from the tree, and **DIFFERENT** marks a mismatch. Leave proposed changes to the marriage unselected. After clearing the separate save checkpoint, click **Save to tree** only if the existing event and certificate date will be preserved. Check each profile’s **Sources** for its own entry and each timeline for a single marriage event with the certificate date. [S76 @2026-12-20] [S77 @2026-12-20]
+
 Use the fathers named on the marriage certificate to check each spouse's identity, as Nicole
 Elder Dyer suggests [S75]. Compare each father's recorded name and occupation with the
 evidence for that spouse's family [S74]. Keep the paternal link provisional when the name
@@ -266,6 +274,8 @@ a query with data about anyone who may be living.
     its coverage, start with a copy that covers it, as Michelle Leonard suggests [S65 @2026-12-12].
     Findmypast lists births through 2006 [S67 @2026-12-12]. Ancestry lists its later birth index
     as 1916–2007 [S68 @2026-12-12].
+
+    MyHeritage’s 2023 year in review names *England & Wales, Birth Index, 1837-2005*. Keep it in your notes as a possible alternate until a current catalogue confirms coverage for the registration quarter you need. [S78]
 
 6. Before calling a miss final, search the local register-office index for the district,
     reached through the UKBMD county pages. Local indexes are transcribed from the district's own
@@ -354,3 +364,5 @@ index".
     district, spelling, search option) with the unresolved out-of-district hits; a
     candidate-spouse list for each marriage page with the reason for each elimination; and the
     certificates to order. Proof rulings go to evidence-proof-judgment.md.
+
+If the certificate’s Age field reads ‘Of full age’, copy those words into the marriage notes. Leave the birth year open until another record supplies evidence. Check the rule in force on the wedding date before inferring a minimum age. [S79]

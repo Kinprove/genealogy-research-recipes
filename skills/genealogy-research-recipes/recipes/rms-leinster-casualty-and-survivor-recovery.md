@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "source-citation"]
 checked: null
 checked_basis: null
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1794}
+router: {"section": "Britain and Ireland", "group": "Ireland", "order": 1798}
 ---
 
 # Trace a casualty or survivor of the RMS Leinster
