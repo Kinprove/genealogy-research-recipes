@@ -18,13 +18,17 @@ router: {"section": "Research method", "group": "Evidence and proof", "order": 4
 
 Use Everything on Windows to search your local index. Start with the drive or folder where the record may be and a clue you remember from its filename or a page. Keep file indexing and search within verified local storage. A filename or text-search miss leaves the file’s existence unresolved.
 
-## Check where Everything saves its data
+## Check where Everything saves and shares its data
 
 Before adding a folder or typing an identifying term, check where Everything writes. It saves its index database to disk, by default under `%LOCALAPPDATA%\Everything`. If **Store settings and data in %APPDATA%\Everything** is disabled, the database is stored beside `Everything.exe`, and 1.5 also allows a custom **Database location**. [S1 @2026-12-22]
 
 Search history is disabled by default. When enabled, it is saved to `%APPDATA%\Everything\Search History.csv`, or beside `Everything.exe` if that setting is disabled. [S6 @2026-12-22]
 
 Opening a file from the results records it in a separate Run History, saved to `%APPDATA%\Everything\Run History.csv`, or beside `Everything.exe` if that setting is disabled. You can turn it off under **Tools → Options → History** by clearing **Enable run history**. [S7 @2026-12-22]
+
+Everything can also serve its index to other devices through its HTTP server, its ETP/FTP server or, in 1.5, the Everything Server. The HTTP and ETP/FTP servers are disabled by default. Check all three under **Tools → Options**, including the plug-in pages in 1.5. [S8 @2026-12-22] [S9 @2026-12-22] [S10 @2026-12-22]
+
+Before adding genealogy folders, confirm that this instance is not served to any other device. If you cannot confirm it, stop or use a verified local-only instance.
 
 Confirm that the actual database, search history and run history destinations are local-only and outside synced folders, or that the history is disabled. Stop if you cannot confirm it.
 

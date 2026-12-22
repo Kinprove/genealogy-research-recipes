@@ -14,6 +14,12 @@
 
 - **S7:** [www.voidtools.com — run history](https://www.voidtools.com/support/everything/run_history/). Retrieved 2026-12-22 UTC. Run History → Disable Run History and Run History Location.
 
+- **S8:** [www.voidtools.com — HTTP server](https://www.voidtools.com/support/everything/http/). Retrieved 2026-12-22 UTC. HTTP server → Start the HTTP server.
+
+- **S9:** [www.voidtools.com — ETP server](https://www.voidtools.com/support/everything/etp/). Retrieved 2026-12-22 UTC. ETP server → Start the ETP/FTP server.
+
+- **S10:** [www.voidtools.com — Everything Server](https://www.voidtools.com/support/everything/everything_server/). Retrieved 2026-12-22 UTC. Everything Server → Server setup.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -24,3 +30,6 @@
 - `www.voidtools.com` — using everything (S5) — Source material paraphrased with attribution (adapted)
 - `www.voidtools.com` — search history (S6) — Source material paraphrased with attribution (adapted)
 - `www.voidtools.com` — run history (S7) — Source material paraphrased with attribution (adapted)
+- `www.voidtools.com` — HTTP server (S8) — Source material paraphrased with attribution (adapted)
+- `www.voidtools.com` — ETP server (S9) — Source material paraphrased with attribution (adapted)
+- `www.voidtools.com` — Everything Server (S10) — Source material paraphrased with attribution (adapted)
