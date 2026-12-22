@@ -20344,5 +20344,41 @@
   "kind": "request",
   "action": "send the cleared reproduction request for the exact file part and pages",
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
+ },
+ {
+  "action": "Search MyHeritage’s 1950 census index under the name supported for that year, running a separate query for each documented form if the change date is unclear.",
+  "checkpoint": "Clear each exact identifying name form and destination under the [privacy gate](../SKILL.md#privacy-gate) before entering it in the MyHeritage 1950 census search. Verify collection scope and access and any living-person permission. Keep unapproved details local.",
+  "kind": "third-party-tool",
+  "recipe": "us-census-practical-workflows.md"
+ },
+ {
+  "action": "Search the Ancestry collection by the deceased’s name, adding a birth date, death date, death place or age at death only as needed.",
+  "checkpoint": "Verify that the destination is Ancestry's named consular report collection and clear the exact requested name and any birth/death dates, place or age under the [privacy gate](../SKILL.md#privacy-gate) before entry. Verify living-person permissions and access. Keep uncleared queries local.",
+  "kind": "third-party-tool",
+  "recipe": "us-consular-death-report-recovery.md"
+ },
+ {
+  "action": "Submit the supported surname or full name in the series search.",
+  "checkpoint": "Verify the specific destination NARA Catalog series and clear the exact entered name and optional identifiers through the [privacy gate](../SKILL.md#privacy-gate) before entry. Check access and living-person permissions; keep unapproved queries local.",
+  "kind": "third-party-tool",
+  "recipe": "us-oss-personnel-file-recovery.md"
+ },
+ {
+  "action": "ask National Archives Research Room staff whether that page survives in the folder",
+  "checkpoint": "Verify the receiving National Archives Research Room and current request route. Clear the exact file unit title, identifier, Container ID, requested pages, any subject identifiers and requester contact details through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending. Confirm any needed living-person permission.",
+  "kind": "request",
+  "recipe": "us-oss-personnel-file-recovery.md"
+ },
+ {
+  "action": "mail the Form 102 request",
+  "checkpoint": "Clear the exact subject identifiers, requested forms, destination NARA St. Louis, requester contact details, supporting authority and any required living-person consent through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests) before sending.",
+  "kind": "request",
+  "recipe": "us-world-war-ii-draft-card-reading.md"
+ },
+ {
+  "action": "Submit the completed form and supporting material to the General Society of Mayflower Descendants’ Silver Books Project.",
+  "checkpoint": "Before submitting a correction packet to the Society's Silver Books Project, clear the precise contact, entry references, correction summary, citations, record images and written analysis, destination and audience through the [privacy gate](../SKILL.md#privacy-gate) and [record request rules](../SKILL.md#record-requests). Include necessary permissions for living people. Keep the packet local while any requirement is unresolved.",
+  "kind": "request",
+  "recipe": "mayflower-and-great-migration-genealogies.md"
  }
 ]
