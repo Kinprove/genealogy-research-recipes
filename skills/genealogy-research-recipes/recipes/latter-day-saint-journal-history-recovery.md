@@ -30,7 +30,9 @@ Record the card’s locator, every date it gives, and any page number shown. Car
 
 ## Check access to the dated entry
 
-The library guide lists dated entries through 1924 as online, subject to individual access notices. The 2024 FamilySearch handout reports an online permission requirement for 1914–1923 and starts its on-site range in 1924. Check the actual item’s access notice, especially around that boundary. Leave the date uninspected if you cannot obtain access. [S1] [S2]
+The library guide retrieved December 20, 2026 lists dated entries through 1924 as online, subject to individual access notices. Check the actual item’s access notice. [S1 @2026-12-20]
+
+The 2024 FamilySearch handout reports an online permission requirement for 1914–1923 and starts its on-site range in 1924. Compare the historical handout with the current access notice, especially around that boundary. Leave the date uninspected if you cannot obtain access. [S2]
 
 For 1925–1989, use the microfilm at the Church History Library. The library guide also describes temporary digital access by request for those years, so check the terms for the specific item. Dated entries for 1990–2008 are closed to public research. [S1 @2026-12-20]
 

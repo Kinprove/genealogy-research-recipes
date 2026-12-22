@@ -20346,8 +20346,8 @@
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  },
  {
-  "action": "Search the MyHeritage collection with the spouses’ historical names.",
-  "checkpoint": "Before submitting the spouses’ given names and surnames to MyHeritage’s Coutances and Avranches Catholic parish marriage collection, verify the destination, access and exact return scope, including any linked images and relatives’ details. Clear all identifying data for this submission and also obtain any required permission from living people. Keep the search local if any condition remains unverified.",
+  "action": "Have the researcher manually search the MyHeritage collection with the spouses’ historical names.",
+  "checkpoint": "Before submitting the spouses’ given names and surnames to MyHeritage’s Coutances and Avranches Catholic parish marriage collection, verify the destination, access and exact return scope, including any linked images and relatives’ details. Clear all identifying data for this submission and also obtain any required permission from living people. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
   "kind": "third-party-tool",
   "recipe": "catholic-parish-diocesan-record-recovery.md"
  },
@@ -20370,8 +20370,8 @@
   "recipe": "eggsa-baptism-register-recovery.md"
  },
  {
-  "action": "Search the MyHeritage collection using the spouses’ documented name variants.",
-  "checkpoint": "Before each search, verify the MyHeritage Québec Catholic parish marriage collection as the destination and check access and the exact return scope, including any related people or images. Clear every identifying given name, surname and variant for the submission, and also obtain any required living-person permission. Keep the search local if any condition remains unverified.",
+  "action": "Have the researcher manually search the MyHeritage collection using the spouses’ documented name variants.",
+  "checkpoint": "Before each search, verify the MyHeritage Québec Catholic parish marriage collection as the destination and check access and the exact return scope, including any related people or images. Clear every identifying given name, surname and variant for the submission, and also obtain any required living-person permission. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
   "kind": "third-party-tool",
   "recipe": "french-canadian-register-recovery.md"
  },
@@ -20440,5 +20440,11 @@
   "checkpoint": "Before submitting, clear all identifying data in the writer’s name and spelling variants and in the historical locality or mission names sent to the Church History Catalog. Obtain permission from every living person whose identifying details would be sent as an additional condition. Keep the queries local if the destination, result scope, access or permissions remain unclear.",
   "kind": "third-party-tool",
   "recipe": "manuscript-collection-recovery.md"
+ },
+ {
+  "recipe": "latter-day-saint-pioneer-journey-recovery.md",
+  "kind": "third-party-tool",
+  "action": "Have the account holder complete the cleared FamilySearch sign-in themselves.",
+  "checkpoint": "Before sign-in, verify the official FamilySearch authentication destination from the approved app, the exact account identifiers, credentials or one-time confirmation the account holder must supply, consent scope and authenticated return. Have the account holder enter their own authentication details directly in the verified destination. Clear that exact transfer and do not proceed if destination, consent, returned data or permissions are unresolved."
  }
 ]

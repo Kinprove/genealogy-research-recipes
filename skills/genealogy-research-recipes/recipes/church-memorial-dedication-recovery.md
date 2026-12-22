@@ -42,7 +42,7 @@ On the Church of England’s Building Management Portal, follow the **Church Her
 
 For a faculty application, browse **Faculty Public Notices** during the application’s individual public-notice period. A missing notice leaves the existence of an application open. [S7 @2026-12-21]
 
-Based on the available excerpt of Imperial War Museums’ indexed guidance, the register covers church fittings such as windows and lecterns among the types of war memorial its register covers. In a register entry you can read, match the church and fitting before recording the reference. Keep a reference found in another catalogue as a lead until you inspect the register entry. This guidance is based on the available excerpt. [S8 @2026-12-22]
+A publisher search-result snippet from Imperial War Museums lists church fittings such as windows and lecterns among the types of war memorial its register covers [S8† @2026-12-22]. In a register entry you can read, match the church and fitting before recording the reference. Keep a reference found in another catalogue as a lead until you inspect the register entry.
 
 ## Find faculties and committee records
 
