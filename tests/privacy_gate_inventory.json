@@ -20346,6 +20346,66 @@
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  },
  {
+  "action": "send the cleared message to the verified address",
+  "checkpoint": "Before sending, clear the sender and recipient email addresses, subject and every identifying detail in the body, including any kit labels, shared DNA values and family details, for the verified Genera match at that address and both email providers. Clear the subject for anyone who may see it in a notification preview. Apply the sender limits in step 2, require the tester’s written consent for the sender, recipient and disclosure under step 1, and separately obtain any required permission from living people whose identifying details would be shared. Require the user’s specific approval of the exact message before sending; a helper must not send a sensitive-tier first message.",
+  "kind": "contact",
+  "recipe": "dna-match-outreach-staging.md"
+ },
+ {
+  "action": "download that test’s raw file from the original testing company to the approved local device",
+  "checkpoint": "Verify the original testing company, authorized account access and the exact scope of the export for that test. Before downloading to your own device, clear the raw autosomal genotypes, any tester name or kit ID, and all other identifying data in the file for local storage. Require the living tester’s explicit permission to acquire and process the file. If any check remains unresolved, keep the work to local records already held. Keep it out of shared and synchronized storage and require the tester’s explicit written authorization for the exact download.",
+  "kind": "export",
+  "recipe": "gedmatch-practical-dna-workflows.md"
+ },
+ {
+  "action": "upload the compatible original FamilyTreeDNA autosomal raw file to GEDmatch for database matching",
+  "checkpoint": "Use the recipe’s upload checkpoint. Verify the GEDmatch destination, authorized account access, and exactly who can see or match the kit and which result fields they can receive under the selected visibility and law-enforcement options in the current terms. Before submission, clear the original FamilyTreeDNA raw autosomal genotypes, any names or kit IDs in the file or form, and every other identifying field for transfer to GEDmatch. Require the tester’s explicit permission to process and transfer that file for the chosen options and result scope. Keep the file local if any check remains unresolved. Obtain the tester’s explicit written permission for this file and both options and clear the separate user approval before the transfer. Until the mandatory first-reply questions are answered, stop at those questions and a plan to inspect the controls before providing executable upload steps.",
+  "kind": "upload",
+  "recipe": "gedmatch-practical-dna-workflows.md"
+ },
+ {
+  "action": "enter the invented word in the **Text** field of FamGEN’s **Personenerfassung**",
+  "checkpoint": "The input to FamGEN’s Personenerfassung Text field is the invented letter sequence. Verify authorized access and what entry, preview and Übernehmen send, return or retain. Clear all identifying data before any submission and also obtain permission from each living person identified. Use only the invented sample and keep the comparison local if the destination, exact return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "old-german-handwriting-comparison.md"
+ },
+ {
+  "action": "enter and save the citation on the father’s profile",
+  "checkpoint": "Before entering the citation, clear all identifying data for the verified father’s Ancestry profile and its tree audience, including the father’s and child’s names, the occupation, certificate dates and places, and any locators or excerpts. Obtain explicit user approval for the save and permission from each person who may be living whose information would be disclosed.",
+  "kind": "publish",
+  "recipe": "source-citation.md"
+ },
+ {
+  "action": "add the supported occupation fact.",
+  "checkpoint": "Clear the father’s name, occupation and any date or place to be entered, plus all other identifying data the fact would disclose, for the verified Ancestry profile and its tree audience. Obtain explicit user approval for the fact and permission from each person who may be living whose information would be disclosed.",
+  "kind": "publish",
+  "recipe": "source-citation.md"
+ },
+ {
+  "action": "Open the saved citation for editing or enter a new citation if needed, select that fact and save the association.",
+  "checkpoint": "Before entering or changing the citation, clear its complete contents and its link to the father’s occupation for the verified Ancestry profile and tree audience. Include all identifying data, such as the father’s and child’s names, occupation, dates, places, certificate locators and excerpts. Obtain explicit user approval for the link and permission from each person who may be living whose information would be disclosed.",
+  "kind": "link",
+  "recipe": "source-citation.md"
+ },
+ {
+  "action": "Select **Custom Event**, enter a label and the supported event details, and click **ADD**.",
+  "checkpoint": "Verify the intended Ancestry profile, the exact event fields and the tree audience. Clear all identifying data in the label and event details, including any names, dates, places and details identifying the couple, their parents or the certificate copy holder. Obtain explicit user approval for the entry and permission from each person who may be living whose information would be disclosed.",
+  "kind": "publish",
+  "recipe": "source-citation.md"
+ },
+ {
+  "recipe": "myheritage-dna-match-investigation.md",
+  "kind": "link",
+  "action": "Have the researcher manually use **Confirm** or **Reject** above the full theory path",
+  "checkpoint": "Before any theory decision or undo, verify the exact authorized MyHeritage account, kit, match, theory, decision and audience, including what identifying and genetic details and status changes will be sent or become visible. Obtain the user’s specific authorization for the exact decision, separately obtain any required permission from living people, and clear the whole transfer under the privacy gate. The researcher performs the account edit and inspection manually. External AI assistance uses only permitted independent records and notes free of MyHeritage content. Keep the decision local while any condition remains unresolved."
+ },
+ {
+  "recipe": "myheritage-dna-match-investigation.md",
+  "kind": "link",
+  "action": "select **View theory** and undo the decision",
+  "checkpoint": "Before any theory decision or undo, verify the exact authorized MyHeritage account, kit, match, theory, decision and audience, including what identifying and genetic details and status changes will be sent or become visible. Obtain the user’s specific authorization for the exact decision, separately obtain any required permission from living people, and clear the whole transfer under the privacy gate. The researcher performs the account edit and inspection manually. External AI assistance uses only permitted independent records and notes free of MyHeritage content. Keep the decision local while any condition remains unresolved."
+ },
+ {
   "action": "Have the researcher manually search the MyHeritage collection with the spouses’ historical names.",
   "checkpoint": "Before submitting the spouses’ given names and surnames to MyHeritage’s Coutances and Avranches Catholic parish marriage collection, verify the destination, access and exact return scope, including any linked images and relatives’ details. Clear all identifying data for this submission and also obtain any required permission from living people. Keep the search local if any condition remains unverified. The researcher performs the search and inspection in MyHeritage manually. External AI assistance uses permitted independent records and notes free of site content.",
   "kind": "third-party-tool",

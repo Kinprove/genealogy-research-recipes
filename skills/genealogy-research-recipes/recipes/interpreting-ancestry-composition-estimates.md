@@ -133,6 +133,8 @@ When a tester with Latin American or Caribbean roots gets a new or larger **Cana
 
 For a recent migration, open **DNA → Origins → Journeys** and select the journey that includes a place where the ancestor is documented. In the map and timeline, work back from that place to earlier stops and use the places and periods to choose record searches. Treat the routes as group history. A finely named percentage region still belongs in **Regions**, even if its name sounds as specific as a Journey. [S12 @2026-11-22] [S37 @2026-11-22] According to the submitted interview excerpt [S44† @2026-11-22], Southard suggests using a later known place to look for earlier ones.
 
+When several existing AncestryDNA Journey maps could fit a documented branch, compare the branch's documented towns with each mapped area, including overlaps at the edges. If several maps cover the same town, record it once as a locality lead for record searches. Leave the number of contributing family lines unresolved. [S194]
+
 ### Read MyHeritage Ethnicity Estimates and Genetic Groups
 
 Before recording an ethnicity as absent, open **View full estimate** from **DNA → Overview** if the link is shown, or choose **Ethnicity Estimate** from the **DNA** menu. Check the percentage list there. The Overview can omit entries. [S106 @2026-12-11] [S107 @2026-12-11]
@@ -158,6 +160,8 @@ When comparing Genetic Groups across two existing kits, set both confidence slid
 Read the heading above a Genetic Group as MyHeritage's choice based on the group's common ethnicities and the tester's estimate. Check **Additional Genetic Groups** at the bottom for assignments without a specific ethnicity heading. If all assignments appear together under **Genetic Groups**, read that list the same way. Use the group and its geographic details directly when deciding where to search. [S86 @2026-12-11] [S87 @2026-12-11]
 
 Open the tester's Genetic Group from **DNA → Ethnicity Estimate**. Compare periods on the **Timeline Widget** to follow the group's migration. For the period under research, expand **Top Places** to shortlist localities for record searches. Use the period and places as group leads and establish the ancestor's residence from records. [S19 @2026-11-20] [S20 @2026-11-20] [S21 @2026-11-20]
+
+If a MyHeritage Genetic Group points to a region of Norway, use the ancestor's documented locality and dates to look for accounts of local traditions. Require dated family evidence before attributing a custom to the ancestor. [S195]
 
 For a kit already linked to a tree, open **DNA → Ethnicity Estimate** and select **Family tree events** on the map. Use the ancestral birth pins to compare the tree's localities with the estimate. Treat the pins as assertions from the tree and check the underlying records. [S23 @2026-11-20] [S24 @2026-11-20] [S25 @2026-11-20]
 
@@ -226,6 +230,8 @@ When several descendants' estimates show an African share, leave its source open
 When a match cluster stalls in a search for the father of an enslaved ancestor, shortlist matches with substantially higher European estimates if the proposed paternal line could differ from the maternal line that way. Use an ethnicity filter if it can show that contrast. Keep the whole cluster in play, especially if both lines could have substantial European ancestry. Test the shortlisted branches with shared DNA and documented descent. [S78] [S88]
 
 When testing descent from a specific Native American tribe, use an ethnicity estimate as a geographic lead. Use shared DNA to test the proposed family relationships and trace the line to a named ancestor in records for the relevant tribe or reservation. For a deceased ancestor, look for the appropriate historical reservation census or tribal roll through [US tribal enrollment record recovery](us-tribal-enrollment-record-recovery.md). [S31], [S32], [S33]
+
+A consumer ancestry estimate leaves affiliation with a specific tribal nation and cultural identity unresolved. For a U.S. tribal citizenship question, read the named nation's current published enrollment criteria. [S196]
 
 If a Native American estimate seems to fit an ancestor's known residence, use that place to look for records of the family's earlier generations. Keep the geographic source of the estimate open when the evidence only places the family at that later residence. [S179] [S180]
 

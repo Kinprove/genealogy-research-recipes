@@ -149,6 +149,10 @@ the form's source and file-format requirements [H44 @2026-12-12]. Keep the file 
 the exact export meets both the build and format requirements. Use the existing upload
 checkpoint for any transfer.
 
+**Privacy gate:** <!-- privacy-gate: export --> Verify the original testing company, authorized account access and the exact scope of the export for that test. Before downloading to your own device, clear the raw autosomal genotypes, any tester name or kit ID, and all other identifying data in the file for local storage. Require the living tester’s explicit permission to acquire and process the file. If any check remains unresolved, keep the work to local records already held. Keep it out of shared and synchronized storage and require the tester’s explicit written authorization for the exact download. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a transferred Family Finder result, identify the exact autosomal test that produced it, especially if the tester took more than one test. FamilyTreeDNA’s transfer FAQ directs testers to the original testing company for the raw file. After the checkpoint is cleared, have the authorized account holder download that test’s raw file from the original testing company to the approved local device. Keep the original private, record the testing company, and check the file’s build and format against GEDmatch’s current requirements. [S93 @2026-12-22]
+
 For a reconstructed raw file, record the proportion of the target genome recovered and the
 no-call fraction of the intended SNP panel as separate measures. Record what each denominator
 counts [S75]. Confirm the receiving service accepts that reconstructed file type and source
@@ -171,6 +175,12 @@ testing services [H3 @2026-09-27], [H20 @2026-09-27].
 
 GEDmatch offers free upload of an existing AncestryDNA file [H21 @2026-12-18] and free basic
 matching in One-to-Many Limited [H3 @2026-12-18].
+
+GEDmatch’s offer page, retrieved December 20, 2026, advertised free uploads from major testing sites. Confirm that the exact export qualifies for free upload and check the fee for the intended analysis tool separately. [H21 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: upload --> Use the recipe’s upload checkpoint. Verify the GEDmatch destination, authorized account access, and exactly who can see or match the kit and which result fields they can receive under the selected visibility and law-enforcement options in the current terms. Before submission, clear the original FamilyTreeDNA raw autosomal genotypes, any names or kit IDs in the file or form, and every other identifying field for transfer to GEDmatch. Require the tester’s explicit permission to process and transfer that file for the chosen options and result scope. Keep the file local if any check remains unresolved. Obtain the tester’s explicit written permission for this file and both options and clear the separate user approval before the transfer. Until the mandatory first-reply questions are answered, stop at those questions and a plan to inspect the controls before providing executable upload steps. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+GEDmatch lists FamilyTreeDNA as an autosomal upload source. For a test run by FamilyTreeDNA, check the exact export’s source, build and format against the current signed-in upload requirements. Complete the mandatory first-reply questions and upload checkpoint in Before starting. Only after each answer is established and the tester has given explicit written permission for this file, service and selected visibility and law-enforcement options, upload the compatible original FamilyTreeDNA autosomal raw file to GEDmatch for database matching. Check that the resulting kit shows as ready before moving to the matching workflow. [S94 @2026-12-20]
 
 Never combine raw files from different people into one uploaded kit. A merged file can carry
 more than two alleles at a position, so the matcher may report sharing that no single genome
