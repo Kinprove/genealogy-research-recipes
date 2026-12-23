@@ -11,7 +11,7 @@ handoff: ["research-documentation", "source-citation"]
 checked: "2026-12-22"
 checked_basis: "Retrieved 2026-12-22"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": ["Zotero Connector"], "data_transfer": ["upload", "request", "third-party-tool", "export"], "contact": []}
-router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 649}
+router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 643}
 ---
 
 # Recover genealogy source files in Zotero

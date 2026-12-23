@@ -54,6 +54,12 @@
 
 - **S27:** [Ancestry, Fixing Relationships in Trees](https://redir.ancestry.help/hc/en-au/articles/53933325058963-Fixing-Relationships-in-Trees). Read 2026-12-20 in public Help. The browser sections Disconnecting people and relationships and Reconnecting people and relationships describe the relationship editor and separate controls to change a link. The guide does not establish which links a census save changed or what a particular viewer can see. The recipe requires before-and-after checks on the exact affected profiles.
 
+- **S28:** [lisalisson.com — mytree tags tool](https://lisalisson.com/mytree-tags-tool/). Retrieved 2026-12-20 UTC. How To Use the MyTreeTags Feature, steps 1–3 Retrieved 2026-12-20 UTC. Why MyTreeTags?, Revolutionary War example, final sentence
+
+- **S29:** [familylocket.com — combining the dna power of 23andme with the tree building power of ancestry](https://familylocket.com/combining-the-dna-power-of-23andme-with-the-tree-building-power-of-ancestry/). Retrieved 2026-12-20 UTC. Adding a Floating Branch to an Ancestry Tree, two-custom-tag instruction and accompanying profile caption
+
+- **S30:** [atreewithnoname.blogspot.com — two months in ancestry tree checker](https://atreewithnoname.blogspot.com/2024/02/two-months-in-ancestry-tree-checker.html). Retrieved 2026-12-20 UTC. 26 February 2024 post, paragraphs beginning “Finally, I was done” and “Yesterday, in addition.” The quoted panel message follows the first paragraph.
+
 ## Credits
 
 - Community advice and independent sources in S1 onward — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -62,3 +68,6 @@
 - Ancestry (S25) — Tree search and privacy scope paraphrased from public Help (adapted)
 - Ancestry (S26) — Registered-guest access and record eligibility paraphrased from public Help (adapted)
 - Ancestry (S27) — Browser relationship correction controls paraphrased from public Help (adapted)
+- lisalisson.com — mytree tags tool (S28) — Source material paraphrased with attribution (adapted)
+- familylocket.com — combining the dna power of 23andme with the tree building power of ancestry (S29) — Source material paraphrased with attribution (adapted)
+- atreewithnoname.blogspot.com — two months in ancestry tree checker (S30) — Source material paraphrased with attribution (adapted)

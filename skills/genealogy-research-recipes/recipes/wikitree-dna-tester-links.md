@@ -23,6 +23,7 @@ router: {"section": "DNA", "group": "DNA testing sites and tools", "order": 290}
 - 1\. Register the test on the tested person's profile
 - 2\. Verify the correct external linking mechanism
 - 3\. Turn propagated connections into a bounded research queue
+- Check an already authorized ancestor-sticker category
 - Prompt pattern
 
 ## Goal
@@ -111,6 +112,8 @@ answer the privacy gate in `SKILL.md` for that provider and the link's audience 
 GEDmatch kit ID on WikiTree links the living tester's kit to their WikiTree tree and pedigree;
 answer the privacy gate in `SKILL.md` first.
 
+In the FamilyTreeDNA row below, a match's Profile Card never serves as the view to select from. Use the card only to compare the displayed WikiTree ID, and check the destination only through a separately authorized route.
+
 | Provider | Connection route | Destination check |
 | --- | --- | --- |
 | FamilyTreeDNA | In the intended kit's Account Settings → Genealogy → Family Tree area, enter the tester's WikiTree ID in the WikiTree field and save. This can coexist with a connected MyHeritage or archived FamilyTreeDNA tree. [S1] | Reopen the setting. Where an authorized match/profile view offers the tree, select WikiTree and verify the tester's ID and expected immediate family. |
@@ -120,6 +123,10 @@ For FamilyTreeDNA, a tree menu may offer several trees; selecting the first icon
 checking its destination is insufficient. The vendor also documents a WikiTree link on
 the match's Profile Card. A missing option means the view supplied no usable link; record
 that state before investigating the saved ID and access. [S1]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify which match identifiers and signed-in account identifiers the card request sends to FamilyTreeDNA, including any name or kit ID. Clear all identifying data for submission to FamilyTreeDNA, confirm authorized access to the card, and verify the exact identity, profile and genetic fields it returns. Separately obtain explicit permission from each living person whose identifying or genetic data is sent or returned. Keep the review local if any field, access right, return scope or permission is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Click the match’s name in the authorized FamilyTreeDNA match list to open the **Match Profile Card**. Compare any displayed WikiTree link target with the expected tester’s profile ID in your private register and stop if it does not match. This step ends with comparing the displayed ID; do not follow the link from the match card. If the ID matches but the destination cannot be checked through a separately authorized route, record “ID matched; destination pending” in the private link register. Leave the destination unverified until the intended tester and immediate family can be checked. [S25 @2026-12-22]
 
 For GEDmatch, the older tutorial shows alias settings affecting whether a WikiTree link
 is public. Preserve the current setting and inspect the offered control; do not change an
@@ -152,6 +159,8 @@ link_input_type, saved_input, previous_setting, saved_at, observed_at, view,
 link_status, destination_wikitree_id, destination_mitoydna_kit_id, visibility_checked,
 remaining_action`.
 
+When several FamilyTreeDNA kits show the same WikiTree ID, keep a separate private row for each kit number. FamilyTreeDNA assigns kit numbers by sample. Check the donor of each sample against kit records the tester has authorized you to use. If all you have is a shared profile ID or manager, leave the donor unresolved and keep that kit out of pedigree conclusions. [S26]
+
 **Checkpoint:** each observed link reaches the intended tester. A saved setting,
 an unavailable match view and a verified destination are different completion states.
 
@@ -183,6 +192,8 @@ from DNA Connections.
 Allow up to 24 hours after registering a test for WikiTree to display it on eligible
 linked profiles [S2 @2026-12-12] [S7 @2026-12-12]. Mark an early absence as `pending`
 and recheck the same eligible profile after that window before troubleshooting registration.
+
+For two registered Big Y-700 testers with documented father-to-son paths to the same earliest known paternal ancestor, check each tester separately in an authorized, dated **DNA Connections** view of that ancestor. Keep each display status beside its paternal path in the private register. Apply the recheck window to a missing entry, then check that tester’s registration and tree path. Require independent evidence for a genetic match or an ancestral haplogroup assignment. [S2]
 
 When a DNA Connections entry is attributed to a research sample, check the original study
 to verify whose DNA was sampled and what the assay measured [S18] [S19]. Keep the
@@ -228,6 +239,8 @@ Open the public **Y-DNA Results Overview**, where available, and compare the dis
 register [S11 @2026-12-11]. Check for an older WikiTree assignment [S10 @2026-12-11]
 or different test resolutions that place the testers at different depths on the same
 branch [S12 @2026-12-11]. Leave a missing row or unknown test basis unresolved.
+
+FamilyTreeDNA can add a branch when additional results share a previously private variant. If later reports show a newly distinguished branch, reopen the ancestral assignment and compare the dated labels, branch placements and test resolutions. Record when the reports describe different depths on the same branch. If they support a split, verify both documented father-to-son paths before revising the assignment. Leave it open if either path or branch placement remains unresolved. [S27]
 
 ### Find autosomal candidates for a brick wall
 
@@ -290,6 +303,10 @@ use the user's supplied materials under the [Living people rule](../SKILL.md#liv
 
 For a proposed testing invitation, use [DNA match outreach staging](dna-match-outreach-staging.md#4-inviting-an-untested-relative-to-test)
 before drafting a message.
+
+## Check an already authorized ancestor-sticker category
+
+After a separately authorized and verified ancestor-sticker save, inspect the categories on that approved public profile of a deceased person within the cleared return scope. The YDNA 700 Earliest Known Ancestor template documentation describes a DNA Maintenance category when a category for the supplied haplogroup does not yet exist. Record the category actually displayed and compare it with the entered value. Category availability leaves the ancestral assignment dependent on the genetic and pedigree evidence. [S28 @2026-12-22]
 
 ## Prompt pattern
 

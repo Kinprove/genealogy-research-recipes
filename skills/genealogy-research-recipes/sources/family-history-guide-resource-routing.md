@@ -24,7 +24,7 @@
 
 - **S12:** [The Family History Guide – Ireland Research](https://www.thefhguide.com/project-9-ireland.html). Reference page. Reviewed (web-page, read). Ireland goals and choice-based resource lists read 2026-12-11.
 
-- **S13:** [The Family History Guide – Vault](https://www.thefhguide.com/vault.html). Reference page. Reviewed (web-page, read). Topic sections, Main links, and dated video and article links read 2026-12-11. Read the general military, Revolutionary War, colonial immigration and African American sections on 2026-12-19.
+- **S13:** [The Family History Guide – Vault](https://www.thefhguide.com/vault.html). Reference page. Reviewed (web-page, read). Topic sections, Main links, and dated video and article links read 2026-12-11. Read the general military, Revolutionary War, colonial immigration and African American sections on 2026-12-19. Retrieved 2026-12-21 UTC. Public source text
 
 - **S14:** The Family History Guide, [United States Goal C2, Census by Decade](https://www.thefhguide.com/project-9-united-statesc2.html). Read the decade choices and the 1950 tools on 2026-12-19.
 - **S15:** The Family History Guide, [United States Goal B1, Vital Records](https://www.thefhguide.com/project-9-united-statesb1.html). Read Choice A and its state vital-record topic links on 2026-12-19.
@@ -55,6 +55,14 @@
 - **S39:** The Family History Guide, [Topics](https://thefhguide.com/topics.html). Read the available alphabetical topic index and its links on 2026-12-20.
 - **S40:** The Family History Guide, [United States Goal D4, Migration](https://www.thefhguide.com/project-9-united-statesd4.html). The Migration goal and its regional choices were read 2026-12-20.
 
+- **S41:** [www.thefhguide.com — 50 fabulous features in the family history guide](https://www.thefhguide.com/blog/50-fabulous-features-in-the-family-history-guide/). Retrieved 2026-12-21 UTC. Public source text
+
+- **S42:** [www.thefhguide.com — project 9 united states](https://www.thefhguide.com/project-9-united-states.html). Retrieved 2026-12-21 UTC. Public source text
+
+- **S43:** [www.thefhguide.com — dates for the vault](https://www.thefhguide.com/blog/dates-for-the-vault/). Retrieved 2026-12-21 UTC. Public source text
+
+- **S44:** [www.thefhguide.com — resources from the allen county public library](https://www.thefhguide.com/blog/resources-from-the-allen-county-public-library/). Retrieved 2026-12-21 UTC. Public source text
+
 ## Credits
 
 - “Hidden” Features in The Family History Guide (S1) — Source material paraphrased with attribution (adapted)
@@ -72,3 +80,7 @@
 - The Family History Guide – Vault (S13) — Source material paraphrased with attribution (adapted)
 - The Family History Guide (S14–S37) — Public navigation routes paraphrased with source attribution (adapted)
 - The Family History Guide (S38–S40) — Public navigation routes paraphrased with source attribution (adapted)
+- `www.thefhguide.com` — 50 fabulous features in the family history guide (S41) — Source material paraphrased with attribution (adapted)
+- `www.thefhguide.com` — project 9 united states (S42) — Source material paraphrased with attribution (adapted)
+- `www.thefhguide.com` — dates for the vault (S43) — Source material paraphrased with attribution (adapted)
+- `www.thefhguide.com` — resources from the allen county public library (S44) — Source material paraphrased with attribution (adapted)

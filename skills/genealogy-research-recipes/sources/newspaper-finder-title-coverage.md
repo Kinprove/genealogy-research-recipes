@@ -99,6 +99,14 @@
 
 - **P1:** GenealogiaFB, [Pesquisar no Brasil](https://genealogiafb.blogspot.com/2014/07/pesquisar-no-brasil.html). Frozen published text read 2026-12-20. Chronology from Gazeta Official do Império do Brasil through the 1862 Jornal do Commercio boundary. The published guide leaves 2–31 July 1848 outside its stated bands. The issue inventory and scans were outside the check.
 
+- **S75:** [www.loc.gov — Module33](https://www.loc.gov/aba/pcc/conser/CCM/Module33.pdf#page=31). Retrieved 2026-12-21 UTC. CONSER Cataloging Manual, module 33, p. 31, §33.9, opening paragraph Retrieved 2026-12-21 UTC. Physical PDF page 31
+
+- **S76:** [historicnewspapers.sc.edu — holdings](https://historicnewspapers.sc.edu/lccn/sn86063790/holdings/). Retrieved 2026-12-21 UTC. The Bamberg Herald, Libraries that Have It, message below the tabs
+
+- **S77:** [www.loc.gov — bd260](https://www.loc.gov/marc/bibliographic/bd260.html). Retrieved 2026-12-21 UTC. Public source text
+
+- **S78:** [www.ru.ac.za — genealogy](https://www.ru.ac.za/corylibrary/genealogy/). Retrieved 2026-12-22 UTC. Public source text
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -119,3 +127,7 @@
 - GenealogiaFB (P1) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
 - Library of Congress (S73) — Reprocessing table and batch links paraphrased with source attribution (adapted)
 - National Digital Newspaper Program (S74) — Title-essay guidance paraphrased with source attribution (adapted)
+- `www.loc.gov` — Module33 (S75) — Source material paraphrased with attribution (adapted)
+- historicnewspapers.sc.edu — holdings (S76) — Source material paraphrased with attribution (adapted)
+- `www.loc.gov` — bd260 (S77) — Source material paraphrased with attribution (adapted)
+- `www.ru.ac.za` — genealogy (S78) — Source material paraphrased with attribution (adapted)

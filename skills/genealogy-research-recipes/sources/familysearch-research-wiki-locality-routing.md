@@ -132,7 +132,16 @@
 
 - **S66:** J. Elliott Russo, [Somerset County Tax Lists: Introduction](https://msa.maryland.gov/msa/coagser/c1800/c1812/html/c1812_intro.html), Maryland State Archives. Household liability and list-creation guidance read 2026-12-12. Russo describes the colonial poll-tax grouping by household and the householder’s liability for dependents, including taxable people whose kinship to the householder the grouping does not establish.
 
+- **S67:** [cms-z-assets.familysearch.org — finding records using the resources on familysearch compressed](https://cms-z-assets.familysearch.org/39/b3/da324ba98a1e3d00b016b9b410d7/finding-records-using-the-resources-on-familysearch-compressed.pdf#page=99). Retrieved 2026-12-21 UTC. PDF page 99, Research Wiki search screenshot, suggestions for Germany
+
+- **S68:** [Exploring Pre-1850 Censuses – An Interview With Lindsey Harner](https://familytreemagazine.com/podcasts/exploring-pre-1850-censuses/). Retrieved 2026-12-21 UTC. Verified the preserved article passage against the public publisher result, 2026-12-21 UTC.
+
+- **S69:** [Mennonite Resources](https://atreewithnoname.blogspot.com/2025/11/mennonite-resources.html). Retrieved 2026-12-21 UTC. Verified the preserved article passage against the public publisher result, 2026-12-21 UTC.
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
 - Community guidance and independent sources credited above — Source rights remain with their holders. Instructions and source details paraphrased with attribution (adapted)
+- cms-z-assets.familysearch.org — finding records using the resources on familysearch compressed (S67) — Source material paraphrased with attribution (adapted)
+- Exploring Pre-1850 Censuses – An Interview With Lindsey Harner (S68) — Source material paraphrased with attribution (adapted)
+- Mennonite Resources (S69) — Source material paraphrased with attribution (adapted)

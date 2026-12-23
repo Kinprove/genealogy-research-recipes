@@ -11,7 +11,7 @@ handoff: ["descendancy-gap-worklist", "evidence-proof-judgment"]
 checked: "2026-12-20"
 checked_basis: "Retrieved 2026-12-20"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "export"], "contact": []}
-router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 648}
+router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 644}
 ---
 
 # Audit census gaps with GEDminer

@@ -10,7 +10,7 @@ guardrails: [{"id": "GEDCOM-RESEARCH-EXPORT-01", "text": "The recipe prevents se
 handoff: ["descendancy-gap-worklist", "evidence-proof-judgment", "familysearch-practical-record-workflows", "geni-practical-research-workflows", "research-documentation", "rootsmagic-tree-reconciliation-workflow", "source-citation"]
 checked: "2026-11-02"
 checked_basis: "opened 2026-11-02"
-capabilities: {"browse": ["Familio profile verification", "Familio GEDCOM help and locality directory", "WikiTree profile comparison"], "local_script": [], "extensions": [], "data_transfer": ["export", "upload", "link", "third-party-tool", "publish"], "contact": ["contact"]}
+capabilities: {"browse": ["Familio profile verification", "Familio GEDCOM help and locality directory", "WikiTree profile comparison"], "local_script": [], "extensions": [], "data_transfer": ["export", "upload", "link", "third-party-tool", "publish", "request"], "contact": ["contact"]}
 router: {"section": "Research method", "group": "Trees, relationships and research planning", "order": 140}
 ---
 
@@ -55,6 +55,8 @@ Gather these before writing:
 - who in the data may be living, and whether the file is for the user's own use or for sharing
 
 Treat structural validity and sharing readiness as separate findings. For an online destination, identify living or possibly living people and keep the upload conditional on each one's explicit permission for that destination or on leaving that person out completely (section 8). Pointing only to the privacy gate or the destination's privacy settings is not a sharing assessment.
+
+If the location of a supplied GEDCOM is unknown, ask the user to select the file, or to approve specific folders to search. Use GEDCOM File Finder only if it can be restricted to those folders, keep its list of candidates local, and inspect only the file the user confirms: check its header for the declared version and any character-set declaration. Leave the input unresolved if the search cannot be restricted or several copies still fit. [S163]
 
 ## 1. Choose the destination and the version
 
@@ -232,6 +234,14 @@ status unresolved.
 write `1 NO MARR` in the couple's `FAM` record. Add a subordinate `DATE` period whenever
 the evidence limits the finding in time [S1]. Treat `1 MARR N` as invalid. The `MARR`
 payload can be `Y` or absent in both versions [S4], [S1].
+
+### Review copied person data in FamGEN
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify the chosen FamGEN generator’s destination, input handling, storage and full returned content before pasting. Clear all identifying data in the exact copied names, person IDs, dates, places, events, family details, remarks and source permalinks for that destination. Also obtain explicit permission from each living or possibly living person identified. Exclude genetic data and match identifiers. Keep the work local if the destination, handling, return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+When the user chooses the FamGEN generator, paste the cleared data for one person into the generator. In a verified local session with external synchronization disabled and every saved field scoped and cleared, correct the mapped fields against the source, add only the cleared source permalinks and remarks, and review the generated ADatP record before adding it to the collection. Check each person identifier and family role against the evidence before linking relatives locally. Keep unresolved links in the research notes. [S164 @2026-12-20]
+
+FamGEN documents that both the test GEDCOM and the final download open the external Topola Viewer. Use a local exporter while the viewer destination, exact data sent and returned, access or permissions remain unverified. For a FamGEN file already downloaded, check the header and actual encoding against the documented GEDCOM 5.5.1 and UTF-8 output, then run section 8’s conformance, pointer and evidence checks. [S164 @2026-12-20]
 
 ## 3. Export each parent link on its own evidence
 
@@ -596,6 +606,26 @@ denomination unresolved when the display label is the only clue.
 
 For a person independently known to be deceased when both death date and place are unknown, GEDCOM 5.5.1 uses `1 DEAT Y` to assert the event. Verify that the receiving program preserves that assertion without inventing a date. Do not add it merely because a death field is empty or a privacy cutoff makes death seem likely; retain the evidence and unresolved status under the rules above [S23](https://www.beholdgenealogy.com/blog/?p=3910), [S22](https://gedcom.io/specifications/ged551.pdf).
 
+### Check a cited Archion register
+
+**Privacy gate:** <!-- privacy-gate: request --> Send only the cleared locality, date range and register type to Archion’s public catalogue. Clear any identifying data in those terms and obtain explicit permission from any living or possibly living person they identify. Keep the lookup local if the destination, catalogue return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the tree’s Archion citation lacks a usable book link, search Archion’s signed-out catalogue by locality and narrow by date range or register type. The archive browse route runs through the district or deanery to the locality. A green arrow marks a digitized book. [S165 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: link --> Verify the link destination or selected register, the pages the Archion viewer can return, and the account holder’s access. Clear the exact link, including any identifying parameters, or the locality, register and image locator that the viewer request sends to Archion. Clear all identifying data and also obtain explicit permission from any living or possibly living person it identifies. Keep the comparison local if the destination, return scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a pass-restricted scan, the account holder needs to be signed in with an active pass. After checking access for the specific book, open the cleared Archion link or select **Digitalisat anzeigen (Viewer)** for the verified register. Compare the entry with the person and event in the tree before citing it. Check reproduction rights separately. [S165 @2026-12-20]
+
+### Check the scope of a FamGEN branch retrieval
+
+**Privacy gate:** <!-- privacy-gate: link --> Verify the exact registered FamGEN app, redirect destination and FamilySearch permissions, including the account and profile data FamGEN can receive and the operations it can perform. Clear every identifying field for that access and obtain the account holder’s explicit authorization and any other required living-person permission. Verify the intended fetch’s exact possible return scope and exclude access beyond what the account holder approves. Keep the branch local if the app, scope, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+When the user chooses FamGEN for branch retrieval, check the registered app’s client ID and redirect page. FamGEN’s **Login** opens a FamilySearch consent dialog. Check the app-specific consent scope for the data and operations it grants, and ensure any actual profile access is confined to approved public profiles of deceased people. Have the account holder grant FamGEN only the verified and explicitly approved access in the FamilySearch consent dialog. Check FamGEN’s status before retrieval. [S154 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: request --> Clear the exact focus person ID, fetch direction, generation limits and all identifying data sent by FamGEN to FamilySearch. Before entering the ID, verify the full possible API response to FamGEN for every person and field, including source links and relationship data. Restrict it to cleared public profiles of deceased people and data free of living-person identifiers. Living-person permission is an additional condition for any identifying account data. Keep the branch plan local if the exact response scope, destination, access or permissions remain unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+The **Fetch** options specify ancestors, descendants or both. Enter the cleared **Focus person ID**, set **Ancestors (gen.)** and **Descendants (gen.)** as needed, and start the chosen fetch. Compare the returned focus person and generations with the approved request, log gaps, and verify links against records. Review a returned copy locally if available and keep any supplied `.ged` unchanged for the import checks. **Tree / Topola** requires a separate review of what the viewer would receive and return. [S166 @2026-12-20]
+
 ## 8. Check the written file before handing it over
 
 - **Check that the file conforms to the declared version:** the header, the character set, the date syntax and the tags of that version. A 5.5.1 header needs `SOUR`, `SUBM`, `GEDC` with `VERS` and `FORM LINEAGE-LINKED`, and `CHAR`, and the file needs the SUBM record that `SUBM` points to [S4]. That record needs a `NAME` [S16], and every copy of the file carries it: ask the user, write the name or label the user chooses for the file's submitter, and do not invent one. In a 5.5.1 file every line, counting its level, cross-reference ID, tag, value, delimiters and terminator, is at most 255 characters, and every cross-reference ID, counting its `@` signs, is at most 22 [S16]. Check the 5.5.1 grammar for the field before continuing a value. Where the field permits `CONC`, split between two non-space characters so the next part joins without adding a space or a line break [S16]. Where the field permits it, `CONT` marks a line break inside the value [S4]. When the full value still cannot fit, use the [research notes and locator instructions](#4-cite-the-source-and-carry-the-status-in-a-note-not-in-quay).
@@ -664,6 +694,8 @@ to correct the chart. Hold print approval until the revised proof shows the corr
 **Privacy gate:** <!-- privacy-gate: export --> A Behold round trip writes another local GEDCOM and read logs on the user's own device. The files may contain data about living or possibly living people. Review the privacy gate in `SKILL.md` before re-exporting and keep both exports, the logs and the comparison local.
 
 **Round-trip a Behold 5.5.1 export.** Reopen the first export in Behold and inspect the errors and warnings in its read log [S44 @2026-12-11]. Resolve errors before handing the file over. Review warnings, such as a value-length warning, and record any that remain [S43 @2026-12-11].
+
+Based on the available excerpt, Behold’s developer tested traversal of the Everything Report by searching for text known to be absent and checking for a system error. To repeat the check, verify that your release searches from the beginning through the end of the report. Record the check as incomplete if the search errors or you cannot verify that it finished. Assess the report’s genealogy separately against the GEDCOM. This guidance is based on the available excerpt. [S167]
 
 Re-export the reopened file to a second local GEDCOM with the same settings, then reopen that file for its read log. Compare the GEDCOM files byte for byte and compare the two read logs, ignoring only run metadata such as dates, filenames and file sizes in the logs [S43]. Investigate any other difference. Check conformance and test in the intended receiving program separately.
 

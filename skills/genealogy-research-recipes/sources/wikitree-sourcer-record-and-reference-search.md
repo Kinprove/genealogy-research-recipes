@@ -16,8 +16,14 @@
 
 - **S8:** Rob Pavey and contributors, [WikiTree Sourcer Privacy Policy](https://www.wikitree.com/wiki/Space:WikiTree_Sourcer_Privacy_Policy). Read 2026-12-20. Summary and More details describe reading the open page through a user-initiated menu action and using the browser clipboard or extension storage.
 
+- **S9:** [www.wikitree.com — Space:WikiTree Sourcer Release Notes](https://www.wikitree.com/wiki/Space:WikiTree_Sourcer_Release_Notes). Retrieved 2026-12-22 UTC. WikiTree Sourcer release notes, version 2.2.5, 22 April 2024, exact indexed Build All Citations entry supports optional merging of narratives. Verify current installed release; preserve independent facts and sources.
+
+- **S10:** [apps.apple.com — id1590224647](https://apps.apple.com/nl/app/wikitree-sourcer/id1590224647). Retrieved 2026-12-22 UTC. Public source text
+
 ## Credits
 
 - Rob Pavey and WikiTree Sourcer contributors (S1–S5, S8) — Extension documentation and behavior paraphrased with source attribution (adapted)
 - FamilySearch and Ancestry (S6, S7) — Terms summarized with source attribution (adapted)
 - Workflow and wording — Original Kinprove instructions (kinprove-original)
+- `www.wikitree.com` — Space:WikiTree Sourcer Release Notes (S9) — Source material paraphrased with attribution (adapted)
+- apps.apple.com — id1590224647 (S10) — Source material paraphrased with attribution (adapted)
