@@ -32,6 +32,8 @@ According to the community author, the matching record image disappeared after t
 
 ## Recheck the hint disposition
 
+Use this section only for a wrong hint. Leave a valid hint accepted, including after you consolidate its citation above.
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The hint decision sends the person-to-record association and the researcher’s choice to Ancestry. If it concerns anyone who may be living, clear the gate in the skill before submitting the decision.
 
 According to the community author, reopen the Hints tab, expand **Accepted** and open the affected hint in a separate tab [S1† @2026-12-09]. According to the same account, No rejected the match and Maybe left it open [S1† @2026-12-09]. If these controls appear in the researcher’s account, submit the hint decision after clearing the checkpoint. Reopen the list and check where it filed the hint. Changing hint status alone leaves the attached evidence to be reviewed separately.

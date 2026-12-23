@@ -20365,7 +20365,7 @@
  },
  {
   "action": "Export a fresh GEDCOM to a local file.",
-  "checkpoint": "Before exporting, confirm the exact records, names, dates, places, relationships, notes, sources and metadata included in the export and the destination file on the user’s device. Clear all identifying data for that local export and obtain any required living-person permission separately.",
+  "checkpoint": "Before exporting, confirm the exact records, names, dates, places, relationships, notes, sources and metadata included in the export and the destination file in a private folder on the user’s device that is not synced, shared or backed up to the cloud. Clear all identifying data for that local export and obtain any required living-person permission separately.",
   "kind": "export",
   "recipe": "gedminer-census-gap-audit.md"
  },
