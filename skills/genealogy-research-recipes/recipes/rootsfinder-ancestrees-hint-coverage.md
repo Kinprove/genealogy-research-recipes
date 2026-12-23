@@ -24,6 +24,8 @@ Keep your main tree in the site or software you already use. Use an already-clea
 
 ## Prepare a RootsFinder GEDCOM
 
+Before an assistant opens the file, confirm that it holds only content the assistant may process under the [provider restrictions](../SKILL.md#how-to-use). A file cleared for upload can still hold restricted site content, such as a MyHeritage or Geni export. If it does, or you cannot tell, the assistant leaves it unopened and you review it yourself.
+
 Review the exact GEDCOM locally. RootsFinder says it cannot identify private information in notes. Remove private email addresses, phone numbers, home addresses, and similar details, then recheck the notes and other identifying content in the file selected for upload. Keep the work local unless you can verify where the data goes, exactly what comes back, who can access it, and that you have permission to share it. [S1]
 
 A RootsFinder GEDCOM import creates a new tree. The FAQ lists limits of 75,000 people and 75 MB. Notes and sources import with the tree data. Image files are outside the GEDCOM import. [S2 @2026-12-20]
