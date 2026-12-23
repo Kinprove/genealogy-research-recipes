@@ -14,6 +14,8 @@
 
 - **S7:** [Become an American Ancestors Member](https://www.americanancestors.org/join). Reference page. Reviewed (web-page, read). Membership comparisons and partner-database benefits read 2026-12-11.
 
+- **S8:** [A Genealogist’s Guide to America 250: Top Destinations and Why They’re Important](https://familytreemagazine.com/travel/american-history-destinations/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input Full article retrieved 2026-12-22. Its American Ancestors passage describes a central Revolutionary War resource page; availability of the linked collections was not tested.
+
 ## Credits
 
 - American Ancestors: Perks Well Worth the Cost (S1) — Source material paraphrased with attribution (adapted)
@@ -23,3 +25,4 @@
 - Locating Family Bible Records (S5) — Source material paraphrased with attribution (adapted)
 - Partner Databases From Home (S6) — Source material paraphrased with attribution (adapted)
 - Become an American Ancestors Member (S7) — Source material paraphrased with attribution (adapted)
+- A Genealogist’s Guide to America 250: Top Destinations and Why They’re Important (S8) — Source material paraphrased with attribution (adapted)

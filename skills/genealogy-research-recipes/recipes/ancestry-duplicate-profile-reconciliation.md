@@ -22,6 +22,8 @@ Compare the profile numbers in the two browser addresses. A repeated display wit
 
 From the available excerpt, the presenter suggests comparing dates already on same-named profiles before choosing a merge target [S1 @2026-12-11]. Use the dates, relatives and supported relationships to check which generation each profile represents. Verify the candidate against the two profiles’ facts in the comparison screen [S2 @2026-12-11].
 
+When two children with the same name appear to share parents, check whether the earlier child died before the later child was born. Families sometimes reused a deceased child’s name for a later sibling. Use available death or burial records and birth or baptism records to verify the chronology and both children’s parentage. Defer the merge while identity remains unresolved. [S4]
+
 ## Merge the confirmed pair and check the resulting links
 
 **Privacy gate:** <!-- privacy-gate: link --> Identify the living people whose names, facts or family links could become visible in the Ancestry tree. Verify the audience and permission for the change before merging.

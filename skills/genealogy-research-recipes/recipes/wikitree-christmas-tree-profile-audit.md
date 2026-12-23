@@ -11,7 +11,7 @@ handoff: ["wikitree-suggestions-profile-audit", "evidence-proof-judgment"]
 checked: "2026-12-21"
 checked_basis: "Retrieved 2026-12-21"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": ["WikiTree Browser Extension"], "data_transfer": ["third-party-tool"], "contact": []}
-router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 603}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 605}
 ---
 
 # Audit WikiTree profiles using Christmas Tree flags

@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "research-documentation", "source-citation"
 checked: "2026-12-20"
 checked_basis: "Retrieved 2026-12-20"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": ["Goldie May browser extension"], "data_transfer": ["third-party-tool", "publish"], "contact": []}
-router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 649}
+router: {"section": "Genealogy websites and tree software", "group": "Other websites and tree software", "order": 646}
 ---
 
 # Audit dated places and family links with Goldie May’s Subway Map

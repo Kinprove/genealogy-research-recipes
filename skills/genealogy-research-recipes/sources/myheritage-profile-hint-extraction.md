@@ -132,8 +132,11 @@
 
 - **S66:** [MyHeritage, What is a collection?](https://www.myheritage.com/help/en/articles/12852474-what-is-a-collection), published 2026-07-21. Reviewed 2026-12-12, help-page, access read. Read 2026-12-12. Provider help identifies the Geni and FamilySearch family trees as separately named collections. S63 supplies the distinction between the match types. WikiTree appears in that guide, with current availability unconfirmed.
 
+- **S67:** [www.myheritage.com — 12852048 how do i scan photos and documents from the myheritage app](https://www.myheritage.com/help/en/articles/12852048-how-do-i-scan-photos-and-documents-from-the-myheritage-app). Retrieved 2026-12-20 UTC. Steps 10–11, saving the scan to Photos and tagging the person so it appears on their profile.
+
 ## Credits
 
 - Community advice and independent sources in S1–S64 and S66 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
 - U.S. Census Bureau Form P1 in S65 — U.S. government work, public domain in the United States (adapted)
 - Kinprove original research procedure — FSL-1.1-MIT (kinprove-original)
+- `www.myheritage.com` — 12852048 how do i scan photos and documents from the myheritage app (S67) — Source material paraphrased with attribution (adapted)

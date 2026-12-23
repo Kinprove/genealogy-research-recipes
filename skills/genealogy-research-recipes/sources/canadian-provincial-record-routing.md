@@ -108,6 +108,8 @@
 - **S96:** Public Archives of Canada, [Upper Canada bonds, licences and certificates, inventory and shelf list](https://loyalist.lib.unb.ca/sites/default/files/Inventory-Description-Shelf-List_Upper-Canada-Marriage-Bonds_UC-Provincial-Civil-Secretary.pdf#page=14), reproduced by University of New Brunswick Libraries. 1834 A–K row of the shelf list read 2026-12-20 UTC. PDF p. 14 lists volume 27, pp. 3851–4129, reel C-6783. Individual bonds on the reel were not inspected.
 - **S97:** Library and Archives Canada, [Further Research, *I Do. Love and Marriage in 19th Century Canada*](https://epe.lac-bac.gc.ca/100/201/301/news_release_lac/2009/03-30/love-and-marriage/031001-9000-e.html?nodisclaimer=1). Bibliography entry for B 28 read 2026-12-20 UTC. It distinguishes the Lower Canada bond reels H-1129–H-1132 from the nominal index and Finding Aid 1808 on H-1125 and H-1126. The Lower Canada index images were not inspected.
 
+- **S98:** [MyHeritage, Canada, People of Quebec, collection 20875](https://www.myheritage.com/research/collection-20875/canada-people-of-quebec). Retrieved 2026-12-21 UTC. Public collection description retrieved from publisher search result; access plan not confirmed.
+
 ## Credits
 
 - M.C. Moran, S82 — Published example and declaration account paraphrased with attribution (adapted)
@@ -125,3 +127,4 @@
 - Kinprove procedural synthesis using Nova Scotia Archives and Bibliothèque et Archives nationales du Québec sources S86 to S89 — FSL-1.1-MIT (kinprove-original)
 - Upper Canada statutes transcribed by the University of New Brunswick and Ontario Historical Society transcription of John Miller’s Ancaster register, cited as S90, S91 and S93 — Public-domain historical sources paraphrased with attribution (adapted)
 - Archives of Ontario, Library and Archives Canada, Canadiana Héritage and University of New Brunswick Libraries, cited as S92 and S94 to S97 — Finding aids, guides and catalogues paraphrased with attribution (adapted)
+- MyHeritage, Canada, People of Quebec, collection 20875 (S98) — Source material paraphrased with attribution (adapted)

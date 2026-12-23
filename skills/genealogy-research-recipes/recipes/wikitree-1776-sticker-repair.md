@@ -11,7 +11,7 @@ handoff: ["evidence-proof-judgment", "wikitree-profile-revision-audit"]
 checked: "2026-12-22"
 checked_basis: "Retrieved 2026-12-22"
 capabilities: {"browse": ["public source guides and historical records"], "local_script": [], "extensions": [], "data_transfer": [], "contact": []}
-router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 602}
+router: {"section": "Genealogy websites and tree software", "group": "WikiTree and Geni", "order": 604}
 ---
 
 # Repair a WikiTree 1776 Sticker

@@ -283,6 +283,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
 - `recipes/fan-club-record-audit.md` — Use the records of friends, associates and neighbors to distinguish people with the same name and test proposed connections.
+- `recipes/everything-local-genealogy-file-recovery.md` — Locate misplaced scans, photos and documents using filename clues or searchable text.
 - `recipes/eye-color-genealogical-evidence.md` — Date eye-color observations and assess what they can contribute to a parentage question.
 - `recipes/kinship-terms-and-pedigree-claims.md` — Evaluate nursing ties, attributed fatherhood and waka connections in family-history sources.
 
@@ -291,6 +292,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/agent-research-project.md` — Keep a months-long AI-agent genealogy project honest: evidence rules, Markdown notes, status words, corrections and safe tree writes.
 - `recipes/ai-for-documentary-records.md` — Use AI safely on records: handwriting transcription and translation, OCR full-text search, AI-indexed records, record hints and photo restoration.
 - `recipes/printed-register-ocr-structuring.md` — Reassemble wrapped OCR lines from printed lists, split each entry into fields, and check disputed rows against their source images.
+- `recipes/notebooklm-fan-club-source-audit.md` — Use selected genealogy records to identify friends, associates and neighbors, then verify each lead in the underlying records.
 
 ### Search coverage and name searches
 
@@ -410,6 +412,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-record-annotation-audit.md` — Follow existing WikiTree-linked image frames to verify an entry and assess a suggested citation.
 - `recipes/wikitree-suggestions-profile-audit.md` — Compare WikiTree+ suggestions within their report scope, verify the competing evidence and diagnose a stale or merged memorial link.
 - `recipes/wikitree-living-notables-profile-access.md` — Read a visible Living Notable biography and tree, interpret omissions, and check eligibility for access to private profile fields.
+- `recipes/wikitree-cc7-missing-links-worklist.md` — Use CC7 results to identify parentage questions and count the steps along a proposed relationship path.
+- `recipes/wikitree-duplicate-profile-review.md` — Check for an existing profile, review the evidence for a possible duplicate and track any merge proposal.
 - `recipes/wikitree-1776-sticker-repair.md` — Match documented Revolutionary War service to a WikiTree unit category and prepare the sticker in a local draft.
 - `recipes/wikitree-christmas-tree-profile-audit.md` — Review an approved local profile list for gaps in dates, parentage and supporting evidence.
 
@@ -421,6 +425,9 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/rootsmagic-tree-reconciliation-workflow.md` — Reconcile selected facts and sources between RootsMagic, Ancestry TreeShare and FamilySearch.
 - `recipes/famgen-cross-portal-person-search.md` — Run the same deceased-person query through selected FamGEN portal buttons and compare the resulting collections and filters.
 - `recipes/goldie-may-subway-map-audit.md` — Use a timeline of dated places to identify events and family links that need a record check.
+- `recipes/heritagequest-online-collection-search.md` — Find census images, books and directory editions, and record what each search covered.
+- `recipes/rootsfinder-ancestrees-hint-coverage.md` — Check which profiles and providers are in scope, then verify the collections and records behind the hints.
+- `recipes/wayback-genealogy-site-recovery.md` — Find old genealogy pages, verify which captures you opened, and preserve individual public pages you have authority to archive.
 - `recipes/rootsweb-broken-link-recovery.md` — Recover a vanished RootsWeb publication, society page or tree lead through archived URLs and successor hosts.
 - `recipes/agelong-tree-filtered-branch-save.md` — Build the desired branch in Древо Жизни and verify the filtered people and attached objects before saving a separate local data file.
 - `recipes/americanancestors-collection-routing.md` — Choose among American Ancestors databases, digitized manuscripts, and member access to NewspaperArchive.
@@ -633,6 +640,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/nazi-era-ancestry-proof-records.md` — Find and read a Nazi-era Ahnenpass or certified ancestry proof, and route the search by the role that required it.
 - `recipes/german-church-register-date-reading.md` — Resolve dates written by feast or named Sunday and verify the calendar a parish register used.
 - `recipes/german-nobility-handbook-recovery.md` — Trace a German noble family through Gotha, GHdA and GGH, then verify the branch and relationships in independent records.
+- `recipes/german-historical-newspaper-portal-recovery.md` — Find a German newspaper issue by title, distribution place or date and check library holdings when the digitized run leaves a gap.
 - `recipes/elbe-portuguese-jewish-register-recovery.md` — Find Altona and Glückstadt records by congregation, event and date, and follow supported leads to Amsterdam.
 - `recipes/german-lutheran-confirmation-register-recovery.md` — Find the confirmation years in mixed parish books and verify the language and fields on the folio.
 - `recipes/hamburg-portuguese-jewish-minutes-recovery.md` — Locate the protocol book by date and match any translated passage to the original folio.
