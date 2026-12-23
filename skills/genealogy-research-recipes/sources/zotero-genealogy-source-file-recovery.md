@@ -22,6 +22,10 @@
 
 - **S11:** [www.zotero.org — annotations in database](https://www.zotero.org/support/kb/annotations_in_database). Retrieved 2026-12-21 UTC. Public source text
 
+- **S12:** [www.zotero.org — the Zotero data directory](https://www.zotero.org/support/zotero_data). Retrieved 2026-12-23 UTC. Opening section, Show Data Directory button in the Advanced settings
+
+- **S13:** [forums.zotero.org — changing linked attachment base directory](https://forums.zotero.org/discussion/85518/changing-linked-attachment-base-directory-can-take-a-while-wait-for-it). Retrieved 2026-12-23 UTC. Zotero developer reply on relative paths converted back to absolute paths
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -36,3 +40,5 @@
 - `www.zotero.org` — adding items to zotero (S9) — Source material paraphrased with attribution (adapted)
 - `www.zotero.org` — pdf reader (S10) — Source material paraphrased with attribution (adapted)
 - `www.zotero.org` — annotations in database (S11) — Source material paraphrased with attribution (adapted)
+- `www.zotero.org` — the Zotero data directory (S12) — Source material paraphrased with attribution (adapted)
+- `forums.zotero.org` — changing linked attachment base directory (S13) — Source material paraphrased with attribution (adapted)
