@@ -24,6 +24,8 @@ Open the [FamilySearch Research Wiki](https://www.familysearch.org/en/wiki/Main_
 
 Use the Wiki to select a record set. Search for the ancestor in the record set it identifies. According to the presenters, start with the place page and follow its links to the relevant smaller jurisdiction [S1† @2026-11-21]. Search for the historical locality or use the map. For a birth, marriage or death, check Guided Research where its country list includes the locality. Use the guide for the jurisdiction responsible on the event date. [S2 @2026-11-21] [S3 @2026-11-21]
 
+When you know an emigrant came from Germany and still need to identify the hometown, look for *Germany Finding Town of Origin* in the Research Wiki. Identify the town before choosing its locality guide. [S67]
+
 If the Wiki search misses a U.S. county guide, search Google using only the public county and state names plus “FamilySearch Wiki.” Open the Wiki result that matches both names. [S13 @2026-12-11] [S14 @2026-12-11]
 
 Where a locality page lists smaller jurisdictions below its map, use the list to open the smaller locality’s guide if you cannot use the map links. [S9 @2026-12-11] [S10 @2026-12-11]
@@ -64,6 +66,8 @@ When using Mexico’s **Online Genealogy Records**, identify the host of the rel
 
 For a U.S. nonfederal census search, start with the state table in the Wiki’s *United States Census State Censuses* guide. According to the transcript excerpt, Alice Childs recommends following the state link to identify census years [S28† @2026-12-11] [S29 @2026-12-11]. Match the listed years to the target period [S30 @2026-12-11]. Follow any relevant leads for colonial or territorial censuses, Indian census rolls or school censuses [S29 @2026-12-11].
 
+For a pre-1850 U.S. federal census, look for the target state’s census guide in the Research Wiki. If the guide is unavailable or leaves a question about the schedule, consult the National Archives page for that census year. [S68]
+
 Before interpreting a Georgia census miss, check the state Wiki guide for county coverage by year. According to the transcript excerpt, Diana Elder noted that the table specified select counties [S28† @2026-12-11] [S29 @2026-12-11]. Confirm coverage with the custodian or collection description. The Georgia Archives lists 1859 state census reports for Terrell and Columbia counties [S31 @2026-12-11], and FamilySearch’s 1896 city census collection covers Atlanta wards 1 through 6 [S32 @2026-12-11]. Treat places outside the searched collection’s coverage as unsearched.
 
 When a search returns no entry, check the Wiki’s record-type page for missing-record notes [S22 @2026-12-11]. For a U.S. census, look for the state’s **Censuses Existing and Lost** page and match the listed gaps to the place and census year [S23 @2026-12-11].
@@ -81,6 +85,8 @@ When the usual county records leave a gap, look for **Societies** in the county 
 When you start with the record type, open the Wiki’s *United States Church Records* for church records [S6 @2026-12-11] [S7 @2026-12-11] or *United States Cemeteries* for burials [S6 @2026-12-11] [S8 @2026-12-11]. Follow the leads for the state where the event occurred before searching a nationwide name index.
 
 When you know the church for a U.S. marriage, look in the Wiki under the congregation’s public name and locality [S33 @2026-12-12]. Check for a guide to its denomination as well. Use any relevant guide to identify the marriage register and where it is held before searching a name index [S34 @2026-12-12].
+
+If Mennonite affiliation is your first clue to a U.S. ancestor’s church, look for *Mennonite Church in the United States* in the Research Wiki, even if you have yet to identify the congregation. [S69]
 
 ## Look up terms in the record language
 

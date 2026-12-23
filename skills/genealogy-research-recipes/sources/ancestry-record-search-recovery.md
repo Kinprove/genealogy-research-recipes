@@ -347,6 +347,10 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 
 - **S124:** [proquest.libguides.com — email](https://proquest.libguides.com/ancestrylibraryedition/email). Retrieved 2026-12-20 UTC. Printing & Saving, Saving an Image, option 2
 
+- **S125:** [genealogy-collections.cjh.org — Family History Collections → Collections Available to Search → Industrial Removal Office. Records, n](https://genealogy-collections.cjh.org/). Retrieved 2026-12-20 UTC. Family History Collections → Collections Available to Search → Industrial Removal Office. Records, n.d., 1899–1922, identifier line
+
+- **S126:** [redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees](https://redir.ancestry.help/hc/en-us/articles/53933348187923-Managing-Facts-Events-and-Sources-in-Trees). Retrieved 2026-12-20 UTC. Creating custom sources, prerequisite and steps 1–5, and Editing sources, steps 1–2 Retrieved 2026-12-20 UTC. Adding media and sources to facts and events, steps 1–2 and the Attach source bullet
+
 ## Credits
 
 - Roberta Estes, DNAeXplained, RootsTech 2024: DNA Academy and Ancestry Announcements, blog post, 2024-03-14, cited as S1 — All rights reserved; short attributed facts (adapted)
@@ -386,3 +390,5 @@ its read earlier that day. Videos were not re-read. No live Ancestry search was 
 - `www.archives.gov` — using (S122) — Source material paraphrased with attribution (adapted)
 - `www.archives.gov` — research room rules (S123) — Source material paraphrased with attribution (adapted)
 - proquest.libguides.com — email (S124) — Source material paraphrased with attribution (adapted)
+- genealogy-collections.cjh.org — Family History Collections → Collections Available to Search → Industrial Removal Office. Records, n (S125) — Source material paraphrased with attribution (adapted)
+- redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees (S126) — Source material paraphrased with attribution (adapted)

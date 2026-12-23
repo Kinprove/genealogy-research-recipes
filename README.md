@@ -195,9 +195,9 @@ place that changed hands, such as one in Central or Eastern Europe or in Finland
 rule, look under both its present-day country and the state that held it at the time. Each recipe's sources are in [`sources/`](skills/genealogy-research-recipes/sources/).
 
 <!-- recipe-list:start -->
-- **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (9) · [AI and long projects](#ai-and-long-projects) (4) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (7)
+- **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (10) · [AI and long projects](#ai-and-long-projects) (4) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (7)
 - **[DNA](#dna)** [DNA reasoning](#dna-reasoning) (10) · [DNA testing sites and tools](#dna-testing-sites-and-tools) (20) · [Ethnicity, admixture and match outreach](#ethnicity-admixture-and-match-outreach) (4)
-- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (8) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (13) · [Other websites and tree software](#other-websites-and-tree-software) (34)
+- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (8) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (15) · [Other websites and tree software](#other-websites-and-tree-software) (34)
 - **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (13) · [Poland](#poland) (19) · [Czech lands](#czech-lands) (10) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (22)
 - **[Western Europe](#western-europe)** [Germany](#germany) (66) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (14) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
 - **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (26) · [Scotland](#scotland) (8) · [Ireland](#ireland) (26) · [Shared British and Irish records](#shared-british-and-irish-records) (17)
@@ -217,6 +217,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Interpret signatures and marks in historical records](skills/genealogy-research-recipes/recipes/historical-signature-evidence.md)
 - [Identify and interpret LGBTQ family-history evidence](skills/genealogy-research-recipes/recipes/lgbtq-historical-family-evidence.md)
 - [Audit identities using the FAN principle](skills/genealogy-research-recipes/recipes/fan-club-record-audit.md)
+- [Find local genealogy files with Everything](skills/genealogy-research-recipes/recipes/everything-local-genealogy-file-recovery.md)
 - [Using eye-color observations in genealogy](skills/genealogy-research-recipes/recipes/eye-color-genealogical-evidence.md)
 - [Interpret kinship terms before extending a pedigree](skills/genealogy-research-recipes/recipes/kinship-terms-and-pedigree-claims.md)
 
@@ -344,6 +345,8 @@ rule, look under both its present-day country and the state that held it at the 
 - [Locate a register entry with WikiTree Record Annotator](skills/genealogy-research-recipes/recipes/wikitree-record-annotation-audit.md)
 - [Audit WikiTree profile suggestions as a worklist](skills/genealogy-research-recipes/recipes/wikitree-suggestions-profile-audit.md)
 - [Interpret privacy and editing access on a WikiTree Living Notable profile](skills/genealogy-research-recipes/recipes/wikitree-living-notables-profile-access.md)
+- [Turn WikiTree CC7 gaps into a parentage worklist](skills/genealogy-research-recipes/recipes/wikitree-cc7-missing-links-worklist.md)
+- [Review possible duplicate profiles on WikiTree](skills/genealogy-research-recipes/recipes/wikitree-duplicate-profile-review.md)
 
 #### Other websites and tree software
 
@@ -1325,7 +1328,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [ancestry-duplicate-profile-reconciliation](skills/genealogy-research-recipes/recipes/ancestry-duplicate-profile-reconciliation.md) | Ancestry help and the authorized tree | — | — | link | — | required |
 | [ancestry-gallery-albums](skills/genealogy-research-recipes/recipes/ancestry-gallery-albums.md) | authorized tree Gallery, profile Gallery and albums | — | — | link, publish | — | required |
 | [ancestry-pro-tools-tree-worklists](skills/genealogy-research-recipes/recipes/ancestry-pro-tools-tree-worklists.md) | public catalogues, documentation and historical records, the authorized private Network and linked tree | — | — | export, link, publish, third-party-tool | contact | required |
-| [ancestry-record-search-recovery](skills/genealogy-research-recipes/recipes/ancestry-record-search-recovery.md) | ancestry, volksbund, Pennsylvania State Archives, Landesarchiv Berlin, Szukaj w Archiwach, Fold3, Forces War Records, Charleston County Public Library, Digital Library of Georgia | — | — | publish, request, third-party-tool, export | — | required |
+| [ancestry-record-search-recovery](skills/genealogy-research-recipes/recipes/ancestry-record-search-recovery.md) | ancestry, volksbund, Pennsylvania State Archives, Landesarchiv Berlin, Szukaj w Archiwach, Fold3, Forces War Records, Charleston County Public Library, Digital Library of Georgia | — | — | publish, request, third-party-tool, link, export | — | required |
 | [ancestry-tree-invitation-and-access-audit](skills/genealogy-research-recipes/recipes/ancestry-tree-invitation-and-access-audit.md) | authorized tree settings and invitations | — | — | publish, export | contact | required |
 | [ancestry-tree-navigation-and-scope](skills/genealogy-research-recipes/recipes/ancestry-tree-navigation-and-scope.md) | public collections and documentation | — | — | — | — | — |
 | [ancien-regime-french-sephardic-records](skills/genealogy-research-recipes/recipes/ancien-regime-french-sephardic-records.md) | public finding aids and source documents | — | — | — | — | — |
@@ -1536,6 +1539,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [estonian-surname-and-household-recovery](skills/genealogy-research-recipes/recipes/estonian-surname-and-household-recovery.md) | Rahvusarhiiv VAU, AIS, Saaga and Onomastika, historical registers and tax lists, FamilySearch historical collections | — | — | request | — | required |
 | [ethnicity-estimate-version-comparison](skills/genealogy-research-recipes/recipes/ethnicity-estimate-version-comparison.md) | — | — | — | export | — | required |
 | [european-witchcraft-trial-record-recovery](skills/genealogy-research-recipes/recipes/european-witchcraft-trial-record-recovery.md) | court finding aids and historical court publications | — | — | — | — | — |
+| [everything-local-genealogy-file-recovery](skills/genealogy-research-recipes/recipes/everything-local-genealogy-file-recovery.md) | public source guides and historical records | — | — | — | — | — |
 | [evidence-proof-judgment](skills/genealogy-research-recipes/recipes/evidence-proof-judgment.md) | — | — | — | request | — | required |
 | [eye-color-genealogical-evidence](skills/genealogy-research-recipes/recipes/eye-color-genealogical-evidence.md) | public source guides and historical records | — | — | — | — | — |
 | [facebook-memorial-profile-evidence](skills/genealogy-research-recipes/recipes/facebook-memorial-profile-evidence.md) | public documentation, catalogues and historical sources | — | — | — | — | — |
@@ -2178,10 +2182,12 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [westphalia-lippe-jewish-dissenter-registers](skills/genealogy-research-recipes/recipes/westphalia-lippe-jewish-dissenter-registers.md) | JuWeL search and North Rhine-Westphalia archive guides | — | — | third-party-tool | — | required |
 | [wieliczka-census-family-reconstruction](skills/genealogy-research-recipes/recipes/wieliczka-census-family-reconstruction.md) | public catalogues, guides and historical records | — | — | — | — | — |
 | [wikitree-api-relationship-review](skills/genealogy-research-recipes/recipes/wikitree-api-relationship-review.md) | WikiTree API documentation and authorised historical profile results | — | — | third-party-tool | — | required |
+| [wikitree-cc7-missing-links-worklist](skills/genealogy-research-recipes/recipes/wikitree-cc7-missing-links-worklist.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [wikitree-cemetery-category-audit](skills/genealogy-research-recipes/recipes/wikitree-cemetery-category-audit.md) | cemetery reports, categories and burial evidence | — | — | — | — | — |
 | [wikitree-cross-site-identifier-links](skills/genealogy-research-recipes/recipes/wikitree-cross-site-identifier-links.md) | public profile endpoints, identifier catalogue and platform help | — | — | link | — | required |
 | [wikitree-dna-relationship-review](skills/genealogy-research-recipes/recipes/wikitree-dna-relationship-review.md) | WikiTree DNA views and Relationship Finder | — | — | third-party-tool | — | required |
 | [wikitree-dna-tester-links](skills/genealogy-research-recipes/recipes/wikitree-dna-tester-links.md) | wikitree, familytreedna, gedmatch, mitoydna, authorized autosomal match lists | — | — | link, third-party-tool | — | required |
+| [wikitree-duplicate-profile-review](skills/genealogy-research-recipes/recipes/wikitree-duplicate-profile-review.md) | public source guides and historical records | — | — | third-party-tool, link | contact | required |
 | [wikitree-extension-profile-evidence-audit](skills/genealogy-research-recipes/recipes/wikitree-extension-profile-evidence-audit.md) | historical WikiTree profiles and their sources | — | WikiTree Browser Extension | third-party-tool, publish | — | required |
 | [wikitree-fan-chart-sourcing-audit](skills/genealogy-research-recipes/recipes/wikitree-fan-chart-sourcing-audit.md) | published guides and historic records | — | — | third-party-tool | — | required |
 | [wikitree-living-notables-profile-access](skills/genealogy-research-recipes/recipes/wikitree-living-notables-profile-access.md) | existing WikiTree profiles and public help | — | — | — | contact | required |

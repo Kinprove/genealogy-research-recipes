@@ -39,6 +39,8 @@
 - **S36:** [Daniella Levy, Tips for Planning & Documenting Your Heritage Trip with MyHeritage](https://education.myheritage.com/article/tips-for-planning-documenting-your-heritage-tour-with-myheritage/). Reviewed community web page, access snippet-only. Checked 2026-12-12. The search extract gives Levy’s advice to compare mapped family places with one another and with the traveler’s starting area. The English page did not open. S37 supplies the same advice in German.
 - **S37:** [MyHeritage Knowledge Base, Tipps zum Planen und Dokumentieren Ihrer Familiengeschichtsreise mit MyHeritage](https://education.myheritage.de/article/tips-for-planning-documenting-your-heritage-tour-with-myheritage/). German edition of Daniella Levy’s community article. Reviewed web page, access read. Checked 2026-12-12. Read the itinerary section, which suggests using the map to compare how close family places are to one another and to where the traveler lives. S3 describes the event filters and how the map handles unresolved places.
 
+- **S38:** [www.myheritage.com — 15014114 family infographics turn a life story into a work of art](https://www.myheritage.com/help/en/articles/15014114-family-infographics-turn-a-life-story-into-a-work-of-art). Retrieved 2026-12-20 UTC. A New Frontier in Family Storytelling → Curated Milestones
+
 ## Credits
 
 - Recipe workflow and wording — original contribution (kinprove-original)
@@ -79,3 +81,4 @@
 - MyHeritage Help Center, Editing a photo’s date and place [S35] — paraphrased, rights remain with the respective holders (adapted)
 - Daniella Levy, Tips for Planning & Documenting Your Heritage Trip with MyHeritage [S36] — paraphrased, rights remain with the respective holders (adapted)
 - MyHeritage Knowledge Base, German edition of the heritage trip article [S37] — paraphrased, rights remain with the respective holders (adapted)
+- `www.myheritage.com` — 15014114 family infographics turn a life story into a work of art (S38) — Source material paraphrased with attribution (adapted)

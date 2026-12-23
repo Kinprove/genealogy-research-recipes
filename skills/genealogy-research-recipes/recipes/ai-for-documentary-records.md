@@ -153,6 +153,8 @@ After those checks, if the question requires the photo and the exact cleared pho
 
 Ask which new research leads the added context suggests [S163]. In the research log, tie each clue to a visible feature or to the material that supplied it. Check suggested dates, places and occasions against independent sources. Exclude facial resemblance from identity evidence. Record a person’s recognition only as their attributed claim.
 
+For a Chicago studio stamp, transcribe the street name and number as printed and log any suggested later address as a separate lead. Chicago changed its numbering system in 1909, and street names also changed over time. Check both address forms in dated city directories and leave the link open unless the entries connect the street names and numbers. [S332]
+
 Before starting Live on Android, open **New chat** and confirm an empty conversation. Google documents that **Live** can continue an existing text conversation and follows the account’s personalization permissions. Verify that past-chat memory and personal connected context are excluded for this conversation and when it switches to Live. Where offered in the fresh chat, turn **Personal Intelligence** off before starting Live. Keep Live off if you cannot verify a fresh conversation or exclude uncleared context. [S317 @2026-12-20] [S320 @2026-12-20] [S324 @2026-12-20]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Gemini Live sends speech and, when the camera is on, the camera view to Google. Use independently held material you have permission to show. Before starting Live or turning on the camera, check what the microphone could pick up and what the frame shows, including nearby voices and faces. Apply the [consumer-chat rule below](#verification--privacy-discipline) to the intended spoken prompt and camera view together before clearing them. Keep Live off if you would withhold any part from a public post or if the speech, view or surroundings could reveal living-person information. Keep Live off for any record about a living or possibly living person, even with redacted or pseudonymized inputs. Use the temporary text-chat path below only for otherwise permitted material. Review the account’s Gemini History and model-use settings and answer the [privacy gate](../SKILL.md#privacy-gate) for the actual inputs. If the surroundings or permissions cannot be controlled, leave Live off. [S273 @2026-12-20] [S317 @2026-12-20]
@@ -161,9 +163,17 @@ After clearing the Live gate, start the spoken Gemini Live session and turn on t
 
 Tap **End** to stop Gemini Live before returning to local work, including taking notes or opening photo settings. On Android, a Live conversation can continue in the background when its notifications are enabled. [S317 @2026-12-20]
 
+After an iPhone or iPad photo review that passed all existing Live restrictions and the Live device, photo and audio checks, tap **End** and review the transcript. Check reported features on the original card and suggested dates against independent references. Return to the card for any clue missing from the transcript. Leave unsupported dates open. [S330 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: export --> Verify the exact Gemini Live transcript excerpt and its destination in the local research notes. Confirm that the clipboard and notes stay on the device outside sync and backup. Clear the complete excerpt, including all identifying data, and obtain permission from each living or possibly living person it could identify. Leave the excerpt in the transcript if the selection, destination, access or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the relevant transcript text is present and selectable, copy only the cleared excerpt into the verified local research notes. [S330]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> An automatic photo backup can send the unredacted still to a cloud photo library before the Gemini check. Before taking a fallback still, check the camera’s actual save destination and whether any photo service backs up or syncs it. Confirm that the still will stay in an unsynced location on the user’s device before taking it. If you cannot confirm a local unsynced destination, read the text locally without taking a new photo. [S319 @2026-12-20]
 
 If small print in an independently held document is unreadable in Live, keep the original. Once the capture destination is cleared, take a sharp still of the relevant text and enough surrounding context to read it.
+
+Read the studio stamp on the original card. Mark an unreadable digit `[illegible]` in the transcript and retain the marker if Live suggests a number that the original still cannot confirm. [S331]
 
 **Privacy gate:** <!-- privacy-gate: export --> An editor can save a delivery copy or recovery file to a location under backup or sync. Start with an independently held image you have permission to share. Before opening the still in the editor, verify that the intended editing operations process the original on the user’s device without sending it to a remote service. Before opening the still in the editor, confirm that both the actual export destination and any autosave or recovery destination are local and excluded from backup and sync. Verify that autosave is off if it has no local destination. If you cannot verify local processing and these destinations, read the text locally without opening it in that editor or creating a copy. [S319 @2026-12-20]
 
@@ -423,6 +433,10 @@ file in Drive and choose **Open with → Google Docs** [S178 @2026-12-11], [S180
 Use the Doc as editable working text and keep the original image or PDF. Read the original
 page for line breaks, column order and table layout [S180 @2026-12-11].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify transfer rights for this copy, the exact Claude account and conversation receiving it through Anthropic, account data handling, who can access the inputs and output, and exactly what the service can return. Apply the consumer-chat rule where applicable. Clear the full image and filename, any prompt and any accessible conversation history or connected context together, including all identifying data anywhere in the clipping. Also obtain permission from each living or possibly living person the combined inputs could identify. Keep the clipping local if rights, destination, access, return scope or permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a clipping you have permission to send to Claude, check the whole image, including neighboring items and captions. Attach only the cleared clipping to the verified Claude conversation. [S335]
+
 If the converted Doc includes the clipping image, work in the editable text below it, as
 shown in a clipping example from the available excerpt of Dyer’s demonstration [S177].
 
@@ -675,6 +689,8 @@ Each of these is a documented failure, not a hypothetical.
 - **Technical drawings requested as generated images.** "Generate an image" of a metes-and-bounds plat yields artistic pixels — accurate output needs a code path plus a human who understands deed mapping. (Family Locket)
 - **Final evidentiary judgment / GPS compliance.** AI drafts proof arguments; humans rule — even FamilySearch's own stance is to leave conflicting-record judgments to people. (FamilySearch; Legacy Tree)
 
+- For a U.S. naturalization record, record the exact document type as printed, including a declaration of intention, petition, certificate, oath or order. Record the date and court for that document, and distinguish a filing from any stated disposition or outcome. Check which requirements and exemptions applied. Filing a declaration became voluntary on December 24, 1952. If a declaration was required, look for earlier filings in other plausible courts as well as the court named on the record. If you find only a declaration, record the filing and leave citizenship unconfirmed. [S333]
+
 For an AI deed abstract, check the deed’s wording for any land expressly excluded from the
 conveyance. Give each exclusion a separate entry with its page locator and carry it into any
 parcel match or plat based on the abstract [S241], [S242].
@@ -796,6 +812,8 @@ issue and page to check the first host’s copy. Log a search miss when the firs
 page. In a reported comparison, one host retrieved an article that other hosts carrying the same
 issue failed to return [S71]. Differences in machine text can affect retrieval [S72].
 
+A Chronicling America **All of these words** hit can place a given name and surname anywhere on the same page. Locate both words on the scan and count the hit as a match only when the printed item uses both to name the same person. [S337 @2026-12-20]
+
 For a MyHeritage **United States Consolidated Federal Censuses** hit, open **See variations from
 sources** and follow the links to the individual census records. Check each household and the
 identifying details on that year’s image before accepting the proposed link across years
@@ -829,6 +847,10 @@ issue and page for your reading [S65 @2026-11-22], [S85 @2026-11-22].
 12. **Use strict, command-style language and skip politeness** — the AI has no emotions, and imperative phrasing keeps you aware it's a tool. (James Tanner)
 13. **Privacy gate:** <!-- privacy-gate: export --> A GEDCOM index or obituary extraction can name living relatives; answer the privacy gate in `SKILL.md` before exporting it to a spreadsheet. **Verify large batches in Excel.** Export a big structured extraction (a GEDCOM index, obituary fields) to a spreadsheet and check row counts and filters, because LLMs silently drop or invent data in the *middle* of a large input rather than raising a capacity error. (Genealogy TV — Little & Thompson)
 14. **Run two strong models and diff to find the uncertain tokens.** Transcribe or translate the same record with two different models; the diff points straight at the uncertain tokens. It is neither verification nor corroboration: settle each disputed token against the image, and do not feed both models one draft. (Kitty Cooper)
+
+The available excerpt of a 2025 genealogy presentation described using Perplexity Spaces with selected files or websites. When reviewing an answer already in hand from that workflow, compare its citations with the intended source list. Flag sources outside that list and verify the details you use in the original files or sites. The source description is based on the available excerpt. [S342]
+
+When comparing burial-register drafts, judge each disputed field against the entry image and its heading. Leave fields blank where the register gives no value. If the register repeats the burial with different details, retain both checked readings with their page and entry locators and leave the conflict visible. [S336]
 
 When summarizing a supplied county-history page from its checked transcription, put verbatim
 extracts in brackets and keep paraphrases outside them. Match each bracketed passage word for
@@ -872,6 +894,8 @@ message [S29]. For a complex multi-column page, make one reading crop per column
 columns can be read separately [S29]. Keep the full page for checking headings and entries
 that span columns.
 
+Before OCR, trace the article from its headline on the full newspaper page and check the automatic crop against the printed boundaries. Follow continuations across columns or pages. Make separate crops for disconnected parts, keep them in reading order and flag any continuation you cannot inspect. The 2023 American Stories release left separate article boxes unjoined. [S334]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The passage, any sample and the prompt’s notes go to the selected AI transcription provider. They may disclose names, relationships or other details of living or possibly living people. Answer the privacy gate in `SKILL.md` before sending them.
 
 For a will attestation that still needs a reading after the blind pass, clear the gate where
@@ -894,6 +918,12 @@ each corrected reading with its location on the page, as in the prompt
 reported by Dyer [S224†], [S225]. Put a proposed reading of an unclear signature in square brackets
 with a question mark, such as `[name?]` [S226]. Compare the revised draft with the previous
 version and check each changed line on the image.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify reuse rights for the PDF, the exact ChatGPT account and conversation receiving it through OpenAI, the required mode, who can access the inputs and output, and exactly what can be returned. Apply the consumer-chat rule and confirm a fresh temporary chat where required. Clear the full PDF, including every page image and any metadata, the exact filename, the prompt and any context available to the conversation, including all identifying data. Also obtain permission from each living or possibly living person the inputs could identify. Keep the work local if image access, rights, destination, mode, context, return scope or permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool, upload --> Before sending a correction, verify the exact ChatGPT conversation receiving it through OpenAI, the required mode, access and exact return scope. Apply the consumer-chat rule to the entire correction, page and line locators, any source material supplied again and all context the conversation can use. Clear all identifying data in those combined inputs and obtain permission from each living or possibly living person they could identify. Keep the correction local if the destination, context, access, return scope or required permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Verify the exact transcription draft and necessary source pages in that verified conversation. If either is absent, clear the precise copy and filename and any text or attachment needed to supply it, together with the correction. Keep the revision local if the required material or conversation cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a scanned PDF, verify that the exact ChatGPT account and mode can read the relevant page images. If you cannot confirm image access, read the scan directly. Submit the cleared PDF and page-specific transcription prompt to ChatGPT. Check the draft on the source image and note corrections by page and line. If you revise the draft with ChatGPT, verify that the exact cleared draft and source pages are present in the cleared conversation. If absent, including in a required fresh chat, after clearing the combined inputs, supply only the verified and cleared draft and source pages. Keep the correction local if the material or attachment control cannot be verified. Once the draft and pages are present, send the cleared page-and-line correction to ChatGPT and check the revised wording on the image. The source description is based on the available excerpt. [S341]
 
 For a chatbot’s census extraction, locate the person’s or household’s row on the original
 page and follow it across to the exact column heading for each value [S52], [S54]. If the page
@@ -1004,17 +1034,49 @@ Adapt the published template locally for the intended source material. Ask the v
 
 Save a local copy of the final prompt before generating only when that local destination is verified. [S322]
 
+Keep a source list for the specific video run beside the prompt in the verified local destination. Give each input version a full citation or other documentation, with a page or item locator where available. Check the saved list against the sources actually selected for that run. [S327]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Generating a Video Overview sends the selected source material and your steering prompt to Google. Check the planned sources, any notes or prior context that Studio can use, and the complete final prompt for restrictions and for living or possibly living people. Answer the [privacy gate](../SKILL.md#privacy-gate) for the combined inputs before changing the source selection, entering the prompt or choosing Generate. If the notebook, source set, available context or prompt changes, repeat the check before entering changed material or submitting. Keep the work local if the intended inputs cannot be cleared. [S321 @2026-12-20]
 
 Open **Studio > Video Overview** in an authorized notebook after clearing the gate, using the customization control to inspect the setup before starting any generation [S321 @2026-12-20]. Google’s Android guide documents a source selector under the pencil beside **Video Overviews** [S325 @2026-12-20]. Where your exact Studio setup offers a per-item source list, use it to select only the cleared sources and verify the actual list for this generation. Base that check on the Video Overview setup itself. Treat Chat selections and source names in the prompt as planning aids.
 
+If the **Video Overview** tile shows a pencil, select it to open customization. [S328 @2026-12-21]
+
+Choose **Short** where offered for a summary of the key points in about 60 seconds. Choose **Cinematic** only if the format is offered, you are at least 18 and English narration suits the video. Use **Visual Style** only if you are at least 18 and the chosen format offers the control. Skip it for Cinematic and Short. [S321 @2026-12-21]
+
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Adding source copies to a separate Gemini Notebook sends their titles and contents to Google through the destination notebook. Clear the exact copies, titles, destination notebook and audience under the [privacy gate](../SKILL.md#privacy-gate) as a separate transfer before supplying any new material. Keep the material local if that intake cannot be cleared. [S326 @2026-12-20]
+
+Check the reuse terms or permission for each document and image before adding it to Gemini Notebook, including material you may leave unselected for the video. Keep each item local while permission to upload it is unresolved. [S329]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify reuse permission, the exact Gemini Notebook and who can access its sources. Before entering either input, clear the exact text and title, including all identifying data, for submission to Google in that notebook. Also obtain permission from each living or possibly living person the inputs could identify. Keep the text and title local if the destination, access, what the notebook will expose or any required permission cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If you use edited instructions as a source, add the cleared edited instructions to Gemini Notebook as a pasted-text source with the cleared title. Include the item when checking the effective source set for the video; the separate steering prompt remains part of Studio customization. [S329 @2026-12-21]
 
 If the source list cannot be verified in the current notebook, use a dedicated authorized notebook. Google describes individual notebooks as independent and Studio outputs as based on their sources [S326 @2026-12-20]. If intake is needed, add only the exact cleared source copies and titles to the dedicated notebook after clearing the separate intake gate. Verify that its full source list matches the cleared set before opening the Video Overview setup there.
 
-Use the direct Studio flow and verify the effective source set and any notes, prior context or handoff that Studio can use for this generation. Keep the work local if the source set or its isolation from uncleared context cannot be verified. Once that scope is verified, enter the exact cleared prompt. Compare the effective inputs with the cleared version and choose **Generate** only after confirming the match. Use **Generate now** where Studio distinguishes immediate and scheduled generation. [S321 @2026-12-20]
+Google’s source guidance says source updates or deletions do not change existing Studio outputs. If the video must reflect a correction or deletion, verify the exact corrected or reduced source set and prepare fresh generation under the combined-input clearance in this procedure. [S329 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering the topic, verify the exact Gemini Notebook and its Studio audience, the effective source set, any notes or prior context the run can use and what the run returns. Clear the complete steering prompt and all identifying data in those combined inputs for Google in that notebook. Also obtain permission from each living or possibly living person the inputs could identify. Keep the prompt local if the destination, return scope, access, isolation or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If the verified Video Overview customization offers **Steering prompt**, use that field for the exact cleared genealogy topic. Confirm the full source and context scope and check the displayed prompt before generation. [S321 @2026-12-21]
+
+Use the direct Studio flow and verify the effective source set and any notes, prior context or handoff that Studio can use for this generation. Keep the work local if the source set or its isolation from uncleared context cannot be verified. Once that scope is verified, enter the exact cleared prompt. Compare the effective inputs with the cleared version and choose **Generate** only after confirming the match. For producer-note review, follow the optional procedure below before generating. For direct generation, use **Generate now** where Studio distinguishes immediate and scheduled generation. [S321 @2026-12-20]
+
+If you want to review producer notes and have edit access, enable **Review producer notes** in the verified Video Overview customization before any generation. Google documents **Generate later** as bypassing producer-note review. [S321 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before generating, verify the exact Gemini Notebook, your edit access, the audience and what Studio returns when producer-note review is enabled. Clear the selected source titles and contents, the complete steering prompt and any notes or prior context Studio can use, including all identifying data, for submission to Google in that notebook. Also obtain permission from each living or possibly living person the combined inputs could identify. Keep the work local if the destination, effective inputs, return scope, access or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For this producer-note route, choose **Generate now** to create the producer notes. [S321 @2026-12-20]
+
+When the producer notes are ready in Studio, select **Review**. Draft all feedback together locally and check that it is complete. [S321 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering feedback and again before proceeding, verify the exact Gemini Notebook, the producer notes under review, the effective inputs and who can access the rendered video. Clear the complete feedback and all identifying data in it and in the combined sources, prompt and notes for submission to Google in that notebook. Also obtain permission from each living or possibly living person the combined material could identify. Keep the feedback local if the destination, effective inputs, return scope, access or permissions cannot be verified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Enter all cleared feedback together and select **Proceed** to render the video after confirming that the combined inputs and feedback are still cleared. **Proceed** closes review of that set of producer notes. [S321 @2026-12-20]
 
 After generation, check the narration and sequence against the records and label generated scenes as illustrations.
+
+Watch the rendered copy and check that each modified or generated image has a visible, readable label describing how it was produced. Label a realistic AI depiction of a named person as an AI-generated illustration and identify any alteration to a historical photograph on that image. [S254]
 
 ### Check a chronological tax-list table
 
@@ -1200,6 +1262,12 @@ images and native page transcripts. Label the combined reading copy as a derivat
 pages. The [four-page letter example](https://whoareyoumadeof.com/blog/ancestry-ai-image-transcript-feature-how-to-use/)
 motivates this portable output; its historical interface and accuracy claims are not required.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify reuse rights for the entire letter, the exact AI provider and receiving account or conversation, access to the inputs and output, and exactly what can be returned. Clear the whole letter and filename, tentative sample, full question and any available history or connected context together, including all identifying data. Apply the consumer-chat rule where applicable. Also obtain permission from each living or possibly living person the inputs could identify. Keep the material local if unread portions prevent clearance or if rights, destination, access, return scope or permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Read the handwritten letter yourself first and mark the passages that still need work. If a more legible passage would help with an assisted reading, label your sample reading tentative. Send the cleared letter and tentative sample to the verified AI reader with a question limited to the hard passages. Keep this assisted reading separate from the blind reading and check suggestions against the scan. The source description is based on the available excerpt. [S338] [S339]
+
+If only part of the AI draft holds up against the handwriting, use the words you can confirm and clues elsewhere in the letter to write a separate, provisional gist. Keep unresolved wording marked in the transcript. The source description is based on the available excerpt. [S338]
+
 The same applies to register entries. Do not hand the model only the indexed page. Also open and supply the following page, because an entry can run across pages, with the parents' names on the continuation. Supply the facing page too: consent for under-age parties may name their parents outside the printed form. Record a page locator for each part. The [marriage-register example](https://www.youtube.com/watch?v=gsbQIuilOYk) motivates this step. Layouts vary by county and register, and its images are not in the transcript.
 
 ### Build a pension timeline from checked page text
@@ -1314,6 +1382,10 @@ After a will-book collection search misses, use the volume’s own index to find
 and open that page [S111], [S112]. One researcher reported finding a readable but faint will
 this way after a collection-limited FamilySearch Full-Text Search missed it [S111].
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Verify reuse rights for the scan, the exact transcription provider and receiving account or session, who can access the inputs and output, and exactly what the service can return. Apply the consumer-chat rule where applicable. Clear the full page image, filename, exact transcription prompt and any existing history or other context the reader can use, including all identifying data. Also obtain permission from each living or possibly living person those inputs could identify. Read the page locally if rights, destination, access, return scope or permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Try transcribing the faint page directly. If you use an external reader, submit only the cleared will-book page for a draft transcription. Check the faint passages on the scan and mark any remaining unread words. [S111]
+
 If a FamilySearch Full-Text Search reading shows a vertical bar or an apparent break in the
 text, check whether it lines up with a printed margin before using it to split the entry. In one
 reported transcription, a ruled margin appeared as a vertical bar [S78].
@@ -1346,14 +1418,24 @@ Treat any AI-altered image as a **derived, non-documentary** artifact and keep i
 - **Convert a reconstruction to a pencil drawing or painting** to signal it is interpretive, not photographic. (Denyse Allen; Genealogy TV)
 - Keep generated, enhanced and colourised images separate from the original. Colourisation invents an original colour, removing a background can erase a building or an album mount used for dating, and generative restoration can change a face or add anachronisms. Date or identify the photograph from the original and label the derivative when showing it [B2], [B12].
 
+- Compare the first restored copy with the untouched scan, including areas that appear unchanged. Mark details that fill gaps in the scan as generated or of unknown origin. Use the unedited scan for any detail that bears on dating or identification. The source description is based on the available excerpt. [S340]
+
 When planning a repair, mark text or features obliterated on the source scan as unreadable
 there, according to Tanner’s suggested repair instructions [S116†]. Keep the gap in the
 evidence notes even if the restored copy supplies a plausible replacement [S117].
+
+Base the repair plan on visible pixels. If an eye, mouth or historical text is completely obliterated, mark the area **Unrecoverable Loss**. If a display copy needs a fill and the user specifically approves that edit, use a neutral tonal fill and retain the loss in the evidence notes. The source description is based on the available excerpt. [S340]
 
 Before accepting another enhancement pass on a display copy, compare it with the previous edit
 and the unedited scan at the same scale. Stop if apparent age or hair changes, or if a hat brim
 or eyeglass rim loses its outline. In the 2020 Remini account, repeated passes painted hair over
 headwear, and enhancement sometimes merged the outlines of eyes and glasses [S141].
+
+When comparing authorized Gemini display copies made from the same scan with a short request and detailed instructions, inspect the same areas against the untouched scan. Record the exact versions, available prior context and follow-up repairs. Leave the effect of prompt length unresolved when earlier context or later edits could explain a difference. The source description is based on the available excerpt. [S340]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool, upload --> Verify reuse rights for the scan and display copy, the exact Gemini account and conversation receiving the prompt through Google, who can access the material, and exactly what Gemini can return. Apply the consumer-chat rule where applicable. Clear the complete follow-up prompt, original scan, prior restoration, conversation history and any other context or files available to the run, including all identifying data. Also obtain permission from each living or possibly living person the combined material could identify. Keep the repair local if rights, destination, access, context, return scope or permissions cannot be verified. Apply the [consumer-chat rule](#verification--privacy-discipline) to the complete inputs and any accessible context before entry or attachment. Keep the work local if the combined material would be withheld from a public post. When that rule requires a fresh temporary chat, verify its exact mode, freshness and isolation before supplying any material. Verify the actual cleared display copy and its filename. Run the [delivery-file checks](family-photograph-attribution-and-dating.md#read-gps-metadata-from-the-file-or-archive-member) on that exact saved file, including its metadata, embedded previews and stored pixels, and keep the repair local if any of them cannot be verified. Also verify the attachment control and the exact conversation before selecting or attaching that copy. Keep the repair local if the image cannot be supplied in the verified conversation. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+If a scratch remains on an authorized display copy, after separately clearing the complete follow-up and required fresh conversation, verify that exact display copy is present in the cleared conversation. If it is absent, including in a required fresh chat, verify the attachment control, select and attach only the verified cleared display copy that passed the file checks above. Keep the repair local if the copy or control cannot be verified. Once the copy is present, send Gemini a cleared follow-up locating the scratch relative to the subject. In one reported example, the scratch was beneath the baby’s left foot. Compare the revised area and the details around it with the untouched scan. The source description is based on the available excerpt. [S340]
 
 For an AI composite made from several views of a place, match the position and shape of each
 feature you intend to describe to the unedited photographs. Leave the layout unresolved where

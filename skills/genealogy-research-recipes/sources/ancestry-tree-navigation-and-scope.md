@@ -20,6 +20,14 @@
 
 - **S18:** Ancestry, [Navigating an Ancestry Family Tree](https://redir.ancestry.help/hc/en-gb/articles/53933347829779). Read 2026-12-20, Viewing a specific person’s tree and Tree orientation, gallery, search, hints, and navigation, item 1, Horizontal. Read the full publisher help page for the person-card control and the position of the focus person.
 
+- **S19:** [redir.ancestry.help — 53933331416467 Free Registered Guest Accounts](https://redir.ancestry.help/hc/en-gb/articles/53933331416467-Free-Registered-Guest-Accounts). Retrieved 2026-12-21 UTC. Opening definition of a registered guest. As a registered guest, you can't, View public family trees.
+
+- **S20:** [learngenealogy.com — how to navigate an online ancestry member tree](https://learngenealogy.com/how-to-navigate-an-online-ancestry-member-tree/). Retrieved 2026-12-21 UTC. Open in Pedigree View, paragraph immediately below the screenshot.
+
+- **S21:** [static1.squarespace.com — Methodology for Researching Autosomal DNA Results V3 1 9 2015](https://static1.squarespace.com/static/55b76681e4b01425a08f48be/t/5613ababe4b009acd615cd60/1444129707240/Methodology_for_Researching_Autosomal_DNA_Results_V3_1-9-2015.pdf#page=30). Retrieved 2026-12-21 UTC. C. Trace the Relationship, pp. 30–33, steps 1–2 and figures 20 and 22–23.
+
+- **S22:** [www.ancestry.com — privacy center](https://www.ancestry.com/c/privacy-center?msockid=29f1e76c1a956c581ae7f18b1b376d92). Retrieved 2026-12-21 UTC. Sharing with Others → Who can see information in my family tree and my profile? → Public trees.
+
 ## Credits
 
 - Workflow and wording — Original Kinprove instructions (kinprove-original)
@@ -30,3 +38,7 @@
 - Member-tree search guidance (S14) — Paraphrased with attribution (adapted)
 - Tree visibility example (S17) — Paraphrased with attribution (adapted)
 - Ancestry (S18) — Person-card navigation paraphrased from provider help (adapted)
+- redir.ancestry.help — 53933331416467 Free Registered Guest Accounts (S19) — Source material paraphrased with attribution (adapted)
+- learngenealogy.com — how to navigate an online ancestry member tree (S20) — Source material paraphrased with attribution (adapted)
+- static1.squarespace.com — Methodology for Researching Autosomal DNA Results V3 1 9 2015 (S21) — Source material paraphrased with attribution (adapted)
+- `www.ancestry.com` — privacy center (S22) — Source material paraphrased with attribution (adapted)

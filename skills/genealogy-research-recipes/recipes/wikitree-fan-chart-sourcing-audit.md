@@ -26,11 +26,15 @@ Open the deceased focus profile in the Tree Apps Fan Chart. In chart settings, e
 
 Use the Bio Check status colour mode and read its legend. First see whether the sector actually contains a profile. Separate an empty sector, an occupied sector whose Bio Check status is unknown, and an occupied sector with a source or style flag. A pass records that the app found sources under its checks. Treat every chart status as a prompt to inspect a profile or source [S3 @2026-12-09].
 
+In the Fan Chart loaded under its privacy gate, click the flagged ancestor’s occupied sector to open the person pop-up. Use only an approved public profile of a person known to be deceased and details already loaded in the chart. Any new query or opening of Bio Check requires its own clearance. [S6 @2026-12-22]
+
 ## Inspect an eligible flagged profile
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Opening the person pop-up’s Bio Check link sends the selected deceased ancestor’s profile ID to the WikiTree-hosted BioCheck app for a biography check. Apply the [privacy gate](../SKILL.md#privacy-gate) before opening that link.
 
 Open the Bio Check link for the flagged deceased ancestor after clearing its checkpoint. The chart’s published person pop-up links to an automatically started check of that individual [S3]. According to the August 2023 preview, the check could identify the specific style issue [S1†]. Use the biography and the evidence cited there to decide which issue belongs on the worklist.
+
+For each disputed claim, record whether it has a citation and whether the citation gives enough detail to find the source. If you can inspect the source, record whether it supports that specific claim. If you cannot inspect it, leave the claim’s support unresolved. [S5]
 
 ## Use badges as filters on the displayed pedigree
 
