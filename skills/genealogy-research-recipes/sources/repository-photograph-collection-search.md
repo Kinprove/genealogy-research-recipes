@@ -499,6 +499,18 @@ No identification in the presenters' examples was independently checked.
 
 - **S262:** Lowcountry Digital Library, [William A. Rosenthall Judaica Collection – Postcards](https://lcdl.library.cofc.edu/content/william-a-rosenthall-judaica-collection-postcards/). Collection description read 2026-12-12. It identifies the College of Charleston as contributor, describes the international scope of the synagogue postcards and links to the catalogue results. The linked results did not open during the check.
 
+- **S263:** [www.diva-portal.org — FULLTEXT01](https://www.diva-portal.org/smash/get/diva2%3A1869030/FULLTEXT01.pdf#page=19). Retrieved 2026-12-21 UTC. Publisher search result for 100 000 Bildminnen, p.19, Oscar Bladh and AB Aeromaterial paragraph read 2026-12-21. Full PDF was unavailable.
+
+- **S264:** [tengbom.se — industri](https://tengbom.se/project_category/arkitektur/industri/). Retrieved 2026-12-21 UTC. Public caption names place, photographer and holder; do not identify a building from this alone.
+
+- **S265:** [www.loc.gov — 2013646983](https://www.loc.gov/pictures/item/2013646983/). Retrieved 2026-12-21 UTC. Library of Congress item title and postcard metadata read; search names as public locality/catalog title.
+
+- **S266:** [fortmonroe.org — fort monroe landscape report 23 jun](https://fortmonroe.org/wp-content/uploads/fort-monroe-landscape-report-23-jun.pdf#page=93). Retrieved 2026-12-21 UTC. Physical PDF p.93, printed p.79, Figure 64, Hotel Chamberlin and Baltimore Wharf, date unknown. Printed postcard title read from the original figure.
+
+- **S267:** [www.cjh.org — GaliciaResources07](https://www.cjh.org/pdfs/GaliciaResources07.pdf#page=8). Retrieved 2026-12-21 UTC. Galicia Resources page 8 confirms YIVO RG105 film lead and towns/years; film content unseen.
+
+- **S268:** [wwv.yadvashem.org — flashes of memory](https://wwv.yadvashem.org/yv/en/exhibitions/ready2print/pdf/flashes-of-memory.pdf#page=17). Retrieved 2026-12-21 UTC. Publisher search result for Flashes of Memory, physical PDF p.17, Jewish Photography in the Warsaw Ghetto panel, including 1940 album credit. Full PDF was unavailable.
+
 ## Credits
 
 - Raquel Levy-Toledano, Center for Jewish History, and Centre de la Culture Judéo-Marocaine (S220–S225) — transcript lead and catalogue guidance paraphrased (adapted)
@@ -572,3 +584,9 @@ No identification in the presenters' examples was independently checked.
 - Dzen post author and Tulskaya Molva, cited in S250–S252 — source rights remain with their respective holders, with caption descriptions paraphrased and archival references retained (adapted)
 - CompGen News-Redaktion, Topothek Portal and Stadtgemeinde Zistersdorf, cited in S253–S257 — source rights remain with their respective holders, with collection and search guidance paraphrased (adapted)
 - Family History Today, College of Charleston and Lowcountry Digital Library, cited in S258–S262 — source rights remain with their respective holders, with the transcript lead and browsing guidance paraphrased (adapted)
+- `www.diva-portal.org` — FULLTEXT01 (S263) — Source material paraphrased with attribution (adapted)
+- tengbom.se — industri (S264) — Source material paraphrased with attribution (adapted)
+- `www.loc.gov` — 2013646983 (S265) — Source material paraphrased with attribution (adapted)
+- fortmonroe.org — fort monroe landscape report 23 jun (S266) — Source material paraphrased with attribution (adapted)
+- `www.cjh.org` — GaliciaResources07 (S267) — Source material paraphrased with attribution (adapted)
+- wwv.yadvashem.org — flashes of memory (S268) — Source material paraphrased with attribution (adapted)

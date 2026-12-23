@@ -575,6 +575,10 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 
 - **S512:** Nova Scotia Archives, [Halifax Explosion: A List of those that Died, Henry Thomas Cope](https://archives.novascotia.ca/remembrance/list/?ID=308). Address and adjacent fields read in the public capture on 2026-12-20. The page at URL ID=308 labels the entry fatality no. 1881, lists Windsor Junction, Nova Scotia, in Address and gives a separate burial field. There is no explicit place-of-death field in this entry. The embedded death registration image and other event or residence records were outside this check.
 
+- **S513:** [de.wikisource.org — Verfassung des Deutschen Reichs (1871)](https://de.wikisource.org/wiki/Verfassung_des_Deutschen_Reichs_%281871%29). Retrieved 2026-12-20 UTC. Wikisource transcription of the 16 April 1871 constitution, I. Bundesgebiet, Article 1, Reichsgesetzblatt p. 64.
+
+- **S514:** [Boundary Changes After they Left?](https://genealogytipoftheday.com/index.php/2026/12/05/boundary-changes-after-they-left/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - GenealogiaFB / Paulo César Martins and Xunta de Galicia, Nomenclátor lookup (S501–S503) — Reuse licences not verified. Resource guidance, file fields and documented geographic scope paraphrased with attribution (adapted)
@@ -731,3 +735,5 @@ S84–S85 supply the Ontario Locator rule in §2; S86–S88 the postal-place rul
 - Kirstin Nørgaard-Pedersen, hosted by Erik Brejl (S510) — Historical descriptions and evidence paraphrased with source attribution. Reuse licence not verified (adapted)
 - BC Geographical Names Office (S511) — Place-name notes, recorded map labels and archival leads paraphrased with attribution (adapted)
 - Nova Scotia Archives (S512) — Fatality-list field labels and item identifiers paraphrased with attribution (adapted)
+- de.wikisource.org — Verfassung des Deutschen Reichs (1871) (S513) — Source material paraphrased with attribution (adapted)
+- Boundary Changes After they Left? (S514) — Source material paraphrased with attribution (adapted)
