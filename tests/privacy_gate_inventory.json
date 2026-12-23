@@ -20419,7 +20419,7 @@
  },
  {
   "action": "open the attachment in the Zotero web library to verify the upload",
-  "checkpoint": "Verify the exact Zotero web account, personal or group library, attachment record, and authorized receiving device. Confirm which sign-in and item data the request sends and the exact page and whole file it can return. Clear all identifying data in that exchange and obtain any required living-person permission before opening.",
+  "checkpoint": "Verify the exact Zotero web account, personal or group library, attachment record, and authorized receiving device. Confirm which sign-in and item data the request sends and the exact page and whole file it can return. Check where the browser would save a downloaded file: that folder must be private, outside synced or shared locations and excluded from cloud backup. Clear all identifying data in that exchange and obtain any required living-person permission before opening.",
   "kind": "request",
   "recipe": "zotero-genealogy-source-file-recovery.md"
  },
@@ -20461,7 +20461,7 @@
  },
  {
   "action": "choose **File → Export PDF…** in the library view or **Save As…** in the PDF reader to save a separate copy with embedded annotations",
-  "checkpoint": "Verify the exact source PDF, the full contents and annotations to be exported, and the approved local, non-synced destination folder and filename. Confirm copying rights, preserve the original, clear all identifying data in the copy for that destination, and obtain any required living-person permission before exporting.",
+  "checkpoint": "Verify the exact source PDF, the full contents and annotations to be exported, and the approved local destination folder and filename, excluded from sync and cloud backup. Confirm copying rights, preserve the original, clear all identifying data in the copy for that destination, and obtain any required living-person permission before exporting.",
   "kind": "export",
   "recipe": "zotero-genealogy-source-file-recovery.md"
  },
