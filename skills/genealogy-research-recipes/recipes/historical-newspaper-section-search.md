@@ -68,6 +68,8 @@ When no photograph survives, check local wedding coverage for descriptions of wh
 
 For a missing associate, browse society columns for meetings, club events and private gatherings. Copy the guest and organizer names with their roles and the event’s date. Party attendance gives a social link to investigate. [S1], [S2]
 
+Compare the guest list with names recorded alongside the person you are tracing in other records. For each recurring name, compare dates, places and other associates to test whether the records identify the same person. Look for evidence of the relationship before recording it. The source description is based on the available excerpt. [S368] [S369]
+
 When deeds, wills and censuses leave a historical family’s movements or collateral branches unclear, browse local columns for reunions, visits and moves. [S285], [S286] For each visiting relative, record the place the paper says they came from. Compare it with known family localities to choose which branch to investigate. Leave residence and kinship open where they depend on the place match alone. [S285], [S286]
 
 When a historical news story links several families through marriages, sketch the reported ties in a local relationship chart, as Roberta Estes did. Label each marriage and kinship link with its wording and issue citation. Leave inferred links provisional. [S285]
@@ -110,6 +112,8 @@ An unclaimed-letter list records undelivered mail. [S255] Require separate evide
 
 When tracing someone’s role in a nineteenth-century U.S. farmers’ institute, read the meeting report and any printed resolutions of thanks. Record offices held separately from contributions, and pair each credited paper or essay title with the contributor’s printed name. [S93], [S94]
 
+Use clues in a county-history biographical sketch to look for newspaper coverage of the person’s organization work. In the available excerpt of the Dimick example, the lead for his 1886 presidency of the Wood County Farmer’s Institute is “Farmer’s Institute,” *Perrysburg Journal* (Ohio), 12 February 1886, p. 3, col. 4. Check the issue for Dimick’s printed name and office before recording the presidency. The source description is based on the available excerpt. [S370]
+
 For a political organization’s meeting in 1918 Tula, browse *Революционный вестник* for printed proceedings or a signed resolution, following the lead reported in the community post. [S147†], [S151], [S152] Record the decision and any signer’s stated capacity. Keep the meeting date separate from the issue date. [S152]
 
 When a historical newspaper writer champions an association, check its organizing committee list, later election notices and reports naming who carried out its work, including annual reports printed in the paper. Record public support, organizing work, election and later service with their own dates. Require explicit evidence of founding before assigning that role. [S122], [S123] When two societies in the same town served the same cause, match each membership announcement to the society it names and check founding accounts for who formed each group. [S122], [S124]
@@ -119,6 +123,8 @@ To trace an association officer’s work, browse signed event notices for the si
 For association work in early 1890s Kuopio, browse meeting reports in *Savo* (ISSN 1458-655X) and *Savo-Karjala* (ISSN 1458-6606). Look for lectures, committee elections and commitments to teach, following Kaisa Kyläkoski’s examples. [S331], [S332] For a workers’ association office, also check *Työväen kalenteri* (`fk36610`) for a separately dated listing. Leave the start and end of service open unless a source dates them. [S331], [S333]
 
 For a deceased person’s travels and civic ties, browse society columns for visits, parties they hosted and named group memberships, according to Rhonda Lauritzen’s guidance. [S17†], [S18] Check the destination paper using the reported place and date of a visit. Keep a host or guest role distinct from an explicitly stated membership. [S18]
+
+If a historical reference places someone at Fort Monroe without giving a purpose, look for the Chamberlin in society columns. The available OCR excerpt for the *New-York Daily Tribune*’s *Old Point Comfort* column of 10 March 1912 mentions dinners at the Chamberlin and at officers’ homes. Check the page image and record the venue and any role the item actually gives. A dinner mention leaves military duty and overnight lodging open. The source description is based on the available excerpt. [S364]
 
 For a possible late eighteenth-century visit to a health spa in the Swedish realm, browse *Inrikes Tidningar* for guest reports from the spa. [S217], [S216] For Medevi, look for reports naming guests who arrived for the term. [S218] Keep people counted only as a group unidentified. [S216]
 
@@ -230,6 +236,8 @@ from the notice’s opening and debt warning separately. George Davey’s notice
 Gazette*, 15 April 1775, p. 4, col. 1, supplies *bed and board* and *debts of her contracting*.
 Record the advertiser’s name, the stated parties and the wording as published. Attribute
 the claims and warnings to the advertiser. [S360]
+
+If a separation advertisement says children went with a spouse, record the signer’s wording, the stated number and any names. In the available article excerpt, Sparrow quotes August Babcock as saying “carried off two of my children.” Cite Sparrow until you verify the newspaper notice. Leave unnamed children unidentified and require separate evidence of custody. The source description is based on the available excerpt. [S365]
 
 When a notice says that a spouse *eloped*, retain it as the advertiser’s claim and browse later
 issues for a rebuttal or clarification. In the *New-Hampshire Gazette* of 2 September 1768,
@@ -391,6 +399,8 @@ If the estate inventory notice leads to no will notice, search retrospective pro
 
 If the death-notice search turns up a summons about the deceased’s debts, take the court and parties from that notice and browse later issues for the reported bankruptcy decision, as in the *Posttidningar* case. Record the summons and decision as distinct stages. [S41]
 
+According to the available excerpt, in the Russian court-notice scheme Shilov and Krasko describe for the 1880s, *Разряд I* means a summons to court in a civil case and *Разряд II* means a summons to hear the court’s decision. When a notice uses that scheme, record the category with the issue and page. Look for the ruling separately and leave the outcome open until you find it. The source description is based on the available excerpt. [S371]
+
 For a missing heir or spouse, search notice columns as well as news of the disappearance. Read the notice for whom it seeks and why. Establish any obligation to publish from separate evidence for that place and period. [S48]
 
 ## Follow divorce and annulment notices to the case
@@ -401,6 +411,8 @@ For a historical divorce, browse the county-seat paper’s court news as well as
 
 Also search for a spouse’s notice disclaiming responsibility for debts after the other spouse left the household, according to Judy Russell’s guidance. [S50†], [S51] Record its place, date and signer’s account as a separation lead. Look for a case record before recording a divorce. [S51]
 
+Transcribe any warning against harbouring or entertaining the spouse separately from a debt disclaimer. Sparrow quotes Goodrich’s 9 October 1776 notice warning against “harbouring or entertaining said Esther.” Attribute the warning to the signer and cite Sparrow until you inspect the notice. Leave readers’ actions open until another record describes them. [S366]
+
 For a suspected historical annulment, search local legal notices and follow-up news for the parties and the reported stage of proceedings. [S52]
 
 ## Reconstruct an unusual death away from home
@@ -408,6 +420,8 @@ For a suspected historical annulment, search local legal notices and follow-up n
 Search the news columns in towns near the incident as well as the deceased person’s home paper. Keep the initial account and follow-up reports as dated observations. Record their witnesses, sequence and conflicting details separately. [S1]
 
 For someone missing after a disaster, check papers in the affected area and the person’s former hometown for casualty and missing-person lists, hospital admissions, relief reports, funerals and accounts of survivors. Pair a surname with a period address, employer, neighborhood or relative. Browse with event and status terms such as *reported missing* and *among the injured*, then track subsequent reports before recording a death. [S34], [S35]
+
+If a casualty list calls itself partial, record that qualification with the citation. The *Clinton Republican* of 27 May 1896 describes its list of dead and injured as partial. If the person is absent from such a list, leave death and injury open and check subsequent reports. [S367]
 
 When a historical fire report identifies a woman only as the householder’s wife, compare the householder’s surname, any title and the house location with records for the candidate family. Keep the wife’s identity provisional and record separately whom the report places at home during the fire. [S230], [S231]
 

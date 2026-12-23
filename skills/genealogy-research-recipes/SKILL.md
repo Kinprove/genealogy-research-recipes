@@ -423,6 +423,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/ftm-research-workflows.md` — Use Family Tree Maker to keep Ancestry record images locally, compare a FamilySearch branch, list people by place, search and merge records, undo edits and share with relatives.
 - `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 - `recipes/rootsmagic-tree-reconciliation-workflow.md` — Reconcile selected facts and sources between RootsMagic, Ancestry TreeShare and FamilySearch.
+- `recipes/zotero-genealogy-source-file-recovery.md` — Find a citation or passage, recover its attachment, and verify the copy on the device where you need it.
+- `recipes/gedminer-census-gap-audit.md` — Review tree completeness and errors, then turn suggested census gaps into a local research worklist.
 - `recipes/famgen-cross-portal-person-search.md` — Run the same deceased-person query through selected FamGEN portal buttons and compare the resulting collections and filters.
 - `recipes/goldie-may-subway-map-audit.md` — Use a timeline of dated places to identify events and family links that need a record check.
 - `recipes/heritagequest-online-collection-search.md` — Find census images, books and directory editions, and record what each search covered.
@@ -1313,6 +1315,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/austro-german-historical-postal-directory.md` — Use the 1899 Austrian directory to distinguish similarly named German post towns and interpret tax squares and entered distance zones.
 - `recipes/genealogical-map-layering-in-qgis.md` — Plot coordinate-tagged genealogical observations against a georeferenced historical map and export a figure that shows which layers support the comparison.
 - `recipes/vanished-and-relocated-house-reconstruction.md` — Recover the layout and successive uses of a family house from dated photographs, occupant accounts, relocation records and surviving building fabric.
+- `recipes/google-my-maps-genealogy-events.md` — Plot genealogy events from a spreadsheet, group them by event type and check the mapped rows.
 
 ### Ships and the sea
 

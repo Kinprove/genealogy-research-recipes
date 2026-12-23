@@ -46,6 +46,8 @@ In the Herald-Advertiser of 15 November 1970, use the first-page list as evidenc
 
 On the Marshall memorial roster, compare the name, role and jersey number where given. Copy a boarding annotation explicitly saying that a person was not on the plane as the memorial's statement; a photo-only absence annotation leaves boarding unresolved. An absent name or missing annotation also leaves boarding unresolved. Cite the actual entry, and corroborate boarding and outcome separately. [S6]
 
+On Marshall University’s Fans memorial page, record the exact heading with the name. Charles M. Arnold appears under “Fans On The Airplane” and Mike Brown under “Some Fans, Who Could Have Been on the Airplane, Were Not.” On the separate Flight Crew page, retain the role as printed, such as Captain for Frank Abbott and Charter Coordinator for Danny Deese. Use the entries as memorial leads. Verify boarding against a manifest or another record that explicitly addresses the person’s presence on that flight, and verify the actual flight role separately. [S12] [S13]
+
 ## Sources
 
 [Source bibliography and credits](../sources/us-civil-aviation-accident-person-recovery.md).

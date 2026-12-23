@@ -723,6 +723,22 @@
 
 - **S363:** Nottinghamshire County Council, [Nottingham – Holy Trinity Church (demolished)](https://rollofhonour.nottinghamshire.gov.uk/Memorial/Details?id=498). Roll of Honour entry 498, opening description and reproduced *Nottingham Evening Post* report read 2026-12-20. The entry dates the unveiling to 12 September 1920 and cites *Trinity Church Memorials* from the 13 September 1920 issue. The newspaper image, its page and column, the original committee’s actions and the installation date were outside the check.
 
+- **S364:** [tile.loc.gov — LOC Newspaper page, New-York Daily Tribune, 10 March 1912, Old Point Comfort column exact OCR excerp](https://tile.loc.gov/storage-services/service/ndnp/dlc/batch_dlc_keady_ver01/data/sn83030214/00206531514/1912031001/0229.pdf#page=1). Retrieved 2026-12-22 UTC. LOC Newspaper page, New-York Daily Tribune, 10 March 1912, Old Point Comfort column exact OCR excerpt. Record the visit or venue only as reported; original image remains uninspected.
+
+- **S365:** [journals.sagepub.com — 03631990241263594](https://journals.sagepub.com/doi/pdf/10.1177/03631990241263594#page=11). Retrieved 2026-12-22 UTC. Sparrow, The Exit Option, article printed p. 46, exact source excerpt quotes August Babcock’s notice. Attribute the claim and verify newspaper before citing original.
+
+- **S366:** [journals.sagepub.com — 03631990241263594](https://journals.sagepub.com/doi/full/10.1177/03631990241263594). Retrieved 2026-12-22 UTC. Sparrow, The Exit Option, opening discussion of 9 October 1776 Goodrich notice; explicit warning and debt statement. Cite as quoted in the article; newspaper not separately inspected.
+
+- **S367:** [www.clinton-county.org — The Clinton Republican, 27 May 1896, PDF page 1, visually read casualty list introductory sentence s](https://www.clinton-county.org/ArchiveCenter/ViewFile/Item/7086#page=1). Retrieved 2026-12-22 UTC. The Clinton Republican, 27 May 1896, PDF page 1, visually read casualty list introductory sentence stating list is partial, fourth column.
+
+- **S368:** [How to Run a Research Case in a Claude Doc](https://ancestoraudit.substack.com/p/how-to-run-a-research-case-in-a-claude). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S369:** [cms-z-assets.familysearch.org — your ancestors fan club](https://cms-z-assets.familysearch.org/c2/50/170880cb940e230e4a88c839bf3e/your-ancestors-fan-club.pdf#page=1). Retrieved 2026-12-20 UTC. Drew Smith, Your Ancestor’s FAN Club, page 1, “Records and relationships” and “Application of the FAN Club principle,” first bullets on co-occurrence and same-name comparisons.
+
+- **S370:** [County Histories: Clues to Other Records, Newspapers](https://genealogypants.com/2022/11/30/county-histories-clues-to-other-records-newspapers/). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
+- **S371:** [djvu.online](https://ru.djvu.online/file/Rp4QGpBmR9xuu). Retrieved 2026-12-22 UTC. Shilov and Krasko, 2013, newspaper legal categories described explicitly for the 1880s, with more categories by 1917. Restrict numeric labels to that scheme.
+
 ## Credits
 
 - Community advice and independent sources in S1–S78, except S43 and S62 — Third-party content, all rights reserved by the rights holder; short adapted paraphrase with attribution (adapted)
@@ -790,3 +806,13 @@
 - Colonial Williamsburg Foundation and Carl Robert Keyes (S360–S361) — Published historical notices and their source context paraphrased with attribution (adapted)
 - George Davey’s 1775 notice, transcribed by the Colonial Williamsburg Foundation (S360) — Two search phrases, “bed and board” and “debts of her contracting,” reproduced with attribution (quoted)
 - National Park Service and Nottinghamshire County Council (S362–S363) — Research guidance and memorial inventory paraphrased with source attribution (adapted)
+- tile.loc.gov — LOC Newspaper page, New-York Daily Tribune, 10 March 1912, Old Point Comfort column exact OCR excerp (S364) — Source material paraphrased with attribution (adapted)
+- journals.sagepub.com — 03631990241263594 (S365) — Source material paraphrased with attribution (adapted)
+- journals.sagepub.com — 03631990241263594 (S366) — Source material paraphrased with attribution (adapted)
+- August Babcock’s notice, quoted by Sparrow (S365) — “carried off two of my children,” reproduced with attribution (quoted)
+- Goodrich’s 1776 notice, quoted by Sparrow (S366) — “harbouring or entertaining said Esther,” reproduced with attribution (quoted)
+- `www.clinton-county.org` — The Clinton Republican, 27 May 1896, PDF page 1, visually read casualty list introductory sentence s (S367) — Source material paraphrased with attribution (adapted)
+- How to Run a Research Case in a Claude Doc (S368) — Source material paraphrased with attribution (adapted)
+- cms-z-assets.familysearch.org — your ancestors fan club (S369) — Source material paraphrased with attribution (adapted)
+- County Histories: Clues to Other Records, Newspapers (S370) — Source material paraphrased with attribution (adapted)
+- djvu.online (S371) — Source material paraphrased with attribution (adapted)

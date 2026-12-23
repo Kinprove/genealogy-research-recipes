@@ -252,6 +252,10 @@
 
 - **S126:** National Park Service, *Fort Monroe National Monument Foundation Document*. [printed p. 7 / PDF p. 11](https://www.nps.gov/fomr/learn/management/upload/FOMR_FD_2015_508.pdf#page=11). Captured source checked 2026-12-20. July 2015. The captured Historical Overview dates the permanent lighthouse to 1802 and the preceding navigational light to 1775. The postcard itself was not read.
 
+- **S127:** [www.nps.gov — aps 20 1 6](https://www.nps.gov/articles/000/aps-20-1-6.htm). Retrieved 2026-12-20 UTC. NPS Repeat Photography Methods, Phase 3 paragraph headed Photography Fieldwork.
+
+- **S128:** [WikiTree Challenge Short: Grand Isle, Maine Ancestors](https://www.youtube.com/watch?v=BZAq85JzZig). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
+
 ## Credits
 
 - Kinprove workflow and sightline comparisons — FSL-1.1-MIT (kinprove-original)
@@ -353,3 +357,5 @@
 - City of Weinstadt, S124 — Municipal survey details paraphrased with attribution (adapted)
 - Historic England, S125 — Building-recording guidance paraphrased with attribution (adapted)
 - National Park Service (S126) — Source details paraphrased with attribution (adapted)
+- `www.nps.gov` — aps 20 1 6 (S127) — Source material paraphrased with attribution (adapted)
+- WikiTree Challenge Short: Grand Isle, Maine Ancestors (S128) — Source material paraphrased with attribution (adapted)

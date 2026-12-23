@@ -248,6 +248,8 @@ After an online miss for a Massachusetts death certificate [S145 @2026-12-11], i
 
 **Give Rhode Island state and municipal filings separate coverage rows.** Set the regular state filing start to 1853. For an earlier birth, marriage or death, check the event city or town’s series. Use the catalogue to check whether a municipal volume or microfilm covers the event type and year [S234].
 
+The Rhode Island State Archives lists pre-1853 municipal registrations on microfilm. The city or town keeps the original manuscripts. The Archives’ order form gives no town or reel inventory, so check the film and local volume descriptions separately for the municipality, event type and year. If the Archives has no matching reel, keep the local manuscript search open. [S237 @2026-12-20]
+
 **Identify the filing authority for the record you actually read.** Log a marriage-index entry separately. Read the underlying record’s heading and copy description to distinguish a state filing, an original record filed directly with the city or town, and a digital **Local Copy** supplied by the Department of Health to the local registrar before the state originals were transferred to the State Archives. Leave the filing authority or copy type open when the record does not identify it [S234].
 
 **Check the Rhode Island referral for a newer record.** The State Archives’ family-history guide refers births and marriages under 100 years old and deaths under 50 years old to the Department of Health’s Office of Vital Records [S235 @2026-12-20]. Use the event type and exact date to check the receiving office’s published instructions. Keep agency, record availability and eligibility for the requested copy as separate checks.
@@ -274,7 +276,15 @@ For a Doña Ana County death after the FamilySearch index’s 1945 endpoint [S13
 
 For the Ohio county rows, search FamilySearch's *Ohio, County Births, 1841–2003* and *Ohio, County Death Records, 1840–2001* as applicable. After a name miss, browse the event county and year within the respective collection and check for gaps against the probate court's holdings [S47 @2026-11-20], [S48 @2026-11-20], [S49 @2026-11-20], [S50 @2026-11-20], [S51 @2026-11-20].
 
+After a statewide search stalls for an Ohio birth in Jefferson County, check FamilySearch’s Jefferson County court records collection (1935519) as an additional lead. Its description lists birth and probate records. Verify that a specific birth volume covers the target year, then log only the pages you inspect. If you cannot match the year to a volume, keep coverage for that year open. [S238 @2026-12-22]
+
 **Read a repeated Ohio register place in its own column.** Read the column heading, then follow clear ditto marks up that same column to the written place. Record the place under the heading the register gives. If the heading or the link to the written place is unclear, leave the value open [S233].
+
+Based on the available Warren County guide excerpt, in the early probate birth registers, read both pages of a two-page entry before completing the transcription. Leave any unreadable or unavailable portion open. Fields vary over time, so follow the headings on the entry. Record the child’s birthplace and the parents’ residence separately when both are given, even if the places match. If the entry gives only the parents’ residence, leave the birthplace open. The source description is based on the available excerpt. [S239]
+
+Read the birth-date field itself. Preserve the legible parts and mark any unreadable portion. If the year is missing, estimate it only when the entry’s position among dated entries supports an estimate. Label the year as estimated and note which entries support it. Leave the year open when the register gives too little context. [S240] [S241]
+
+A published transcription of a Jefferson County birth entry (volume 3, page 104, image 193, entry 828) gives **Father** under **By Whom Reported**. Copy the reporter field as written and keep the stated role separate from the father’s name in the parent field. Attribute the reading to the transcription until you can verify it on the register image. [S242]
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> Before sending identifying details to either Ohio death index below, clear the [privacy gate](../SKILL.md#privacy-gate) for any names, dates or places that could identify someone who may be living. Treat MyHeritage and the Ohio History Connection as separate destinations. Use the collection descriptions and non-identifying filters while the gate is pending.
 

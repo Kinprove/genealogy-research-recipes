@@ -143,6 +143,8 @@ Sources for the list:
 
 For each candidate, record: name, branch, place name as it changed, dates active, parish or mission status, and expected record types.
 
+When tracing an enslaved person, use dated evidence to identify any congregation the enslaving household attended before it changed affiliation. If a transfer between relatives is plausible, list each household’s congregation separately by place and period. Trace custody and check the surviving membership rolls, baptism, marriage and burial registers, communion and discipline records, minutes and church histories. Look for dismissals around the possible transfer. A miss in one congregation leaves the other search open. Verify the transfer, any match across congregations and the person’s own affiliation separately. The source description is based on the available excerpt. [S205] [S206]
+
 ## Work the officiant
 
 - **Civil ceremonies.** When the return shows that a justice of the peace acted in a civil capacity or otherwise identifies a civil ceremony, use the civil return or register to document the wedding [S200]. Drop the church-register search for that ceremony, following Dyer’s advice [S199]. A courthouse venue alone leaves the type of ceremony open. Follow any separate lead to a religious rite.
@@ -151,6 +153,8 @@ For each candidate, record: name, branch, place name as it changed, dates active
 - Compare an unclear officiant’s signature with relatives’ marriage returns [S17]. Two New York City certificates named the same parents and officiant. Searching their shared **347 East 74th Street** address led Starkey to the church office [S16]. Check the officiant and address in a directory from the marriage year.
 - Find his church through city directories or newspapers. [S17] Then ask that church for its own entry. It may include details the civil record leaves out, such as birthplace. [S16]
 - Search under the minister’s own name for a personal register. Presbyterian Historical Society archivists describe cataloguing pastoral registers this way and finding mostly successive appointments in the volumes they handled [S11]. List the dates served at each church and check possible overlaps.
+
+- Compare the couple’s names, ceremony date and officiant across the civil return and church entry where recorded. Note agreements, discrepancies and details found in only one entry. Leave the comparison pending if either entry is unavailable or the ceremony match is uncertain. Trace named witnesses in other dated records to establish any relationship to either spouse and whether it existed at the wedding. [S170] [S207]
 
 - **Possible Latter-day Saint temple wedding.** When a civil return identifies a Latter-day Saint elder, use the stated ceremony place and date to identify a candidate temple, following Dyer’s suggestion [S199]. For Manti, Utah, include the Manti Temple from 30 May 1888, when its spousal sealings began [S201]. Keep the venue provisional until a record identifies it. Check the temple entry for any parents it names [S201].
 

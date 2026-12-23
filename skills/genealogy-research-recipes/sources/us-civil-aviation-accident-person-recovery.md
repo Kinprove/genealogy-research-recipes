@@ -22,6 +22,10 @@
 
 - **S11:** [NTSB, Aviation Investigation Search](https://www.ntsb.gov/Pages/AviationQueryV2.aspx). Retrieved 2026-12-22. Database coverage from 1962, Event Start Date and Event End Date, City, State, Country, Aircraft Registration, Make, Model, Operator Name and synopsis/narrative text fields. Notes on pre-1983 briefs and unavailable pre-1982 fields.
 
+- **S12:** [www.marshall.edu — Public source text](https://www.marshall.edu/special-collections/memorial/fans/). Retrieved 2026-12-22 UTC. Public source text
+
+- **S13:** [www.marshall.edu — flight crew](https://www.marshall.edu/special-collections/memorial/flight-crew/). Retrieved 2026-12-22 UTC. Public source text
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -36,3 +40,5 @@
 - National Archives, Records of the Civil Aeronautics Board (S9) — Source material paraphrased with attribution (adapted)
 - NTSB, History of the National Transportation Safety Board (S10) — Source material paraphrased with attribution (adapted)
 - NTSB, Aviation Investigation Search (S11) — Source material paraphrased with attribution (adapted)
+- `www.marshall.edu` — Public source text (S12) — Source material paraphrased with attribution (adapted)
+- `www.marshall.edu` — flight crew (S13) — Source material paraphrased with attribution (adapted)

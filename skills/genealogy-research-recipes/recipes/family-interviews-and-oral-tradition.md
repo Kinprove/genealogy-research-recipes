@@ -34,6 +34,8 @@ This recipe covers consent, prompting, recording, attributing and preserving spo
 - Record who prompted each answer
 - Record the chain of a relayed or inherited account
 - Keep the recording, transcript and interpretation apart
+- Review the MyStories book
+- Prepare written MyStories prompts and answers
 - Hand over a packet, not tree facts
 - Return
 
@@ -71,6 +73,8 @@ When a family gathering would be too tiring or difficult for the narrator, use a
 
 For a new recording, use a bounded prompt such as a photograph, object, recipe or experienced event. With a photograph, ask about the vehicles, buildings, place and season before asking who the people are, and never supply a desired identity [S2]. After an important question, stay silent and let the participant remember [S3], [S11]. Respect a decision not to discuss the topic. Relatives raised in one household can have experienced the same events differently: record each relative's version as that person's own account [S2].
 
+If a willing relative finds it hard to talk about how they want to be remembered, look through a photo album or souvenir scrapbook together. Use a page to ask which stories matter to them and how they want those stories preserved. Move on if they decline. The source description is based on the available excerpt. [S327]
+
 In an agreed interview with a collector, ask which artifact is their favorite and why. Also invite a memory or anecdote about an artifact they encountered. Record the item and its relationship to the recollection separately; a favorite story may describe a different artifact. [S324]
 
 When the goal is to establish who belonged to a family, list the branch and the relationships you need to clarify on the interview plan, according to the advice in the Dzen excerpt [S222†]. If the narrator digresses, let them finish the recollection, then return to the plan with an open question about who belonged to that family [S225].
@@ -84,6 +88,10 @@ When a younger relative never knew the deceased person, ask what stories they he
 **Privacy gate:** <!-- privacy-gate: contact --> An invitation to contribute recollections gives the prospective narrator the sender's identity and the proposed historical topic. Keep living third parties' names and details out of the invitation and answer the privacy gate in `SKILL.md` before sending it.
 
 When family testimony leaves a gap about a deceased person's school years, work or time in a neighborhood, consider other relatives and the person's acquaintances, including former classmates, coworkers and neighbors [S241], [S243]. With the user's authorization and after clearing the contact gate, invite the prospective narrator through a route allowed by the Living people rule. Record when and how the narrator knew the person.
+
+**Privacy gate:** <!-- privacy-gate: contact --> Before sending, verify the relative’s identity and the contact route under the Living people rule. Clear the exact invitation for that recipient, including the sender’s name, family relationship, proposed topic and every identifying detail. Leave out identifying details about other living people and obtain any required living-person permission separately. Keep the invitation local if the recipient, route or permissions cannot be verified. Obtain the user’s specific approval for the exact invitation before sending. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+After the user has authorized the exact invitation and cleared the checkpoint, send the relative a brief note that opens with how you are related. If the relative declines or asks not to be contacted, stop and send no follow-up. Once the interview is under way, open the conversation with a family anecdote or a photograph already approved for use with that relative. The source description is based on the available excerpt. [S328] [S329]
 
 When records give only a nickname or initials for a deceased person whose spouse and children are also deceased, consider a surviving in-law who knew the person well, as in the correspondence Elder describes [S311]. With the user's authorization, clear the contact gate above and send a name inquiry to the in-law through a route allowed by the Living people rule. Ask what given name they remember [S311] before asking what they know about the origin of the nickname or initials [S311], [S312]. Attribute the recalled name to the in-law and leave the origin open if they cannot explain it [S311].
 
@@ -289,6 +297,8 @@ In an interview already under way about a deceased ancestor's relationships, use
 
 For a relayed or inherited account, record its chain. Note the speaker, whom they heard it from, the occasion, their approximate age then and how that teller could know [S5]. Add any interviewer and date, and each later note, typescript, duplicate, photocopy or retyping, marking unseen links and the generation you hold [S6]. Asking about the oldest person remembered from childhood can draw out such accounts [S9].
 
+In the Federal Writers’ Project interview with Sallie Wroe, the opening note gives her age as 81. Wroe says others told her when she was born and expresses uncertainty about her age. Record about 81 at the interview as her estimate based on what she was told. Leave the exact birth date and interview date open. [S330]
+
 When looking for an earlier account about an ancestor, search the ancestral town's library for oral histories about the relevant neighbourhood, workplace or event. Browse the place or topic index for residents who could have known the ancestor, then check the transcript or recording for the specific mention. A surname search alone can miss an interview catalogued under its narrator [S55], [S56].
 
 For a possible Angel Island arrival, look for the immigrant's own account in the Angel Island Immigration Station Foundation's *Immigrant Voices* and in UC Davis Library's *Angel Island Oral History Collection*, D-455 [S59 @2026-11-22], [S60 @2026-11-22], [S61 @2026-11-22]. Identify whose words you have and whether you found an interview, a transcript or a later retelling.
@@ -459,6 +469,10 @@ For a break within a MyStories recording, use **Pause** and resume with the micr
 
 To check a story's wording in a printed MyStories book, look for a recording QR code beside the story or in the table of contents. After clearing the gate, scan the MyStories recording QR code and open its link in the phone browser. A story-page code opens that recording directly. For a table-of-contents code, select the matching story from the recording list [S80 @2026-12-11], [S81 @2026-12-11]. Compare the spoken passage with the printed text and note the audio offset beside the page reference. If neither location leads to the recording, keep the search open. The creator can exclude individual recordings or omit QR codes altogether [S80 @2026-12-11], [S81 @2026-12-11].
 
+**Privacy gate:** <!-- privacy-gate: publish --> Before selecting clips or enabling codes, clear the exact MyStories recordings, voices, testimony, story titles and all identifying details for access through the printed book’s QR codes. Verify which clips or recording list the codes can open and confirm the participants’ release covers everyone who could receive a book or a copy of a code, since playback can open without sign-in. Obtain any additional required permission for identifiable living people. Omit the codes and keep the recording references local if playback scope, access or permission is uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+The available August 2026 announcement excerpt describes selecting individual recordings from the story pages, then enabling **Add recording QR codes** under **Recordings** at **Choose content**. Optional story-page codes can open individual recordings. If the current account offers those controls, after clearing the checkpoint and obtaining approval for the exact book audience, use the individual story pages to select the approved recordings, then enable **Add recording QR codes** under **Recordings** at **Choose content**. Verify the exact playback scope before printing or sharing. Leave codes off if any recipient or included recording remains unresolved. The source description is based on the available excerpt. [S335]
+
 **Privacy gate:** <!-- privacy-gate: export --> An export from the app moves the participant's recorded voice and testimony, with linked photos, comments and notes about living relatives, into files; answer the privacy gate in `SKILL.md` before requesting or opening that export.
 
 In the authorized MyStories account, open the story marked with a sound icon [S90 @2026-12-11]. At the foot of the editor, use the snippets under **Audio recordings** to locate the relevant clip and play it to confirm the passage [S53 @2026-12-11], [S90 @2026-12-11]. After clearing the export gate, use the clip's download icon to save its audio to the user's own device [S53 @2026-12-11], [S90 @2026-12-11]. Keep the story and clip reference with the file.
@@ -473,9 +487,53 @@ Connect the recording to its photo or object and session notes through stable re
 
 For heirlooms remembered as a pair, give the pair a common reference in the session notes and each piece a distinct component identifier. Record a joint sighting under the pair reference, and assign later whereabouts to an individual piece only when an account or record supports that identification. Leave the piece unresolved if the memory could describe either one. [S326]
 
+## Review the MyStories book
+
+The researcher performs every MyStories account step manually, including previews, uploads, edits, questions, replies and downloads, and inspects the resulting content themselves. External AI assistance uses only permitted independent records and notes free of MyHeritage content.
+
+**Privacy gate:** <!-- privacy-gate: upload --> Before selecting the file, verify the exact MyStories project and story and who can see its photos. Clear the image, filename and embedded metadata, including all faces and identifying details, for upload to that story and access by its audience. Obtain any required living-person permission separately. Keep the photo local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: upload --> Before entering the caption, verify the intended photo, story and audience. Clear the exact caption and all names, dates, places and other identifying details it contains for that MyStories story and audience. Obtain any required living-person permission separately. Keep the caption local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+In the intended MyStories story, select **Add photo** and choose the approved image from the device. If a caption box appears beneath the image, enter the approved caption there. The editor supports placement within the story. Check the image and caption in the book preview after clearing the preview checkpoint below. [S153 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: export --> Before the researcher selects **Preview book**, verify the expected book contents, the device and how its browser handles PDFs, since a browser may save them to a download folder automatically. Clear the complete expected contents, including every identifying detail, for that device and folder, and obtain any required living-person permission separately. The folder must be private local storage outside synchronization or backup. If any of this cannot be verified, do not open the preview. Obtain the user’s specific approval before it opens. The researcher performs the preview themselves, and external AI assistance uses only permitted independent notes free of site content. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: export --> Before downloading, verify that the PDF contains the intended book interior. Clear its complete contents, including the story text, photos, captions and every identifying detail, for storage on the user’s device. Confirm authorized access to the saved copy and obtain any required living-person permission separately. Leave the PDF in the authorized account if its contents, destination, access or permissions cannot be verified. Verify the destination is private local storage outside synchronization or backup. Obtain the user’s specific approval of the exact whole-file export. The researcher performs the preview, download and local inspection themselves. External AI assistance uses only permitted independent notes free of site content. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+On the authorized MyStories dashboard, **Preview book** opens a PDF of the book interior with the answered questions. Have the researcher manually review the full interior before printing. If the user wants a digital copy, have the researcher manually download the approved PDF to their own device and open the saved file to check it. [S334 @2026-12-20]
+
+MyStories lists the PDF download as included with membership at no extra charge. [S334 @2026-12-20]
+
+## Prepare written MyStories prompts and answers
+
+The researcher performs every MyStories account step manually, including previews, uploads, edits, questions, replies and downloads, and inspects the resulting content themselves. External AI assistance uses only permitted independent records and notes free of MyHeritage content.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before adding a question, verify the MyStories project and who can see or receive its prompts. Clear the exact question, including every name, relationship, date and other identifying detail it contains, for that project and its audience. Obtain any required living-person permission separately. Keep the draft local if the project, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+To collect stories about one period or topic, use **Add questions** in the authorized MyStories project to add a suggested prompt, or use **Add your own question** to enter a focused one. Confirm the question appears in the intended list. If the storyteller declines a question or asks for no more prompts, stop adding and sending questions. Answered questions become chapter titles in the printed book. [S154 @2026-12-22]
+
+The available launch-announcement excerpt describes a **Done** control for finishing question selection. Verify the current control and the approved question list before confirming any recorded changes. The source description is based on the available excerpt. [S331]
+
+One family used its own chapter titles for a MyStories book based on recordings made decades earlier. If you have older recordings, check each draft against the original audio and keep the recording reference with the account. The source description is based on the available excerpt. [S332]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before changing the question, verify the exact MyStories project, question and prompt audience. Clear the translated text and all identifying details it conveys for MyStories and everyone who can see or receive it. Obtain any required living-person permission separately. Keep the translation local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+To translate an unanswered question, find it in the authorized MyStories dashboard. Open its three-dot menu, choose **Edit question** and enter the approved translation. [S333 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: upload --> Before replying, verify the MyStories reply address, intended story and who can read it, including any gift giver with account access. Clear the exact reply body, quoted thread and sender address, including every identifying detail in them, for that destination and audience. Leave out attachments and obtain any required living-person permission separately. Keep the reply local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+MyStories accepts written replies in languages that use left-to-right text. Keep right-to-left drafts local. To add a recollection to an answer already submitted, send the approved addition as a reply to the same MyStories prompt email. The reply appears below the original answer. Check that it reached the intended story. [S53 @2026-12-20] [S333 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: upload --> Before editing, verify the exact MyStories story and who can read it. Clear the revised text and all identifying details it would send or make visible in that story. Obtain any required living-person permission separately. Keep corrections local if the destination, access or permissions are uncertain. Obtain the user’s specific approval of the exact edit or disclosure before it occurs. For living storytellers, obtain the storyteller’s informed permission for the specific audience, including any downstream release. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+To revise wording already saved in a MyStories answer, find the story under **Completed**. Select **Edit story** and enter the approved revision. Reopen the story to check the saved wording. [S53 @2026-12-20]
+
 ## Hand over a packet, not tree facts
 
 Deliver the requested source files and notes with the observed export gaps and attribution. A correctly recorded recollection remains an account to assess, not an automatic tree fact. If a narrative draft is requested later, keep recorded words, remembered speech and written quotations distinguishable; creating the memory packet does not require writing a story.
+
+After the interview, list the specific details that need checking. Compare them with relevant records or another relative’s separately attributed account. Keep each check with the original statement and carry any unresolved discrepancy forward as a research question. The source description is based on the available excerpt. [S328]
 
 ## Return
 

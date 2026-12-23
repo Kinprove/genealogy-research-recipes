@@ -36,6 +36,8 @@ When street-level imagery ends before a historic house or cemetery, inspect the 
 
 When a background building is hard to place, find a later photograph taken from nearly the same position. Align the views on a recognizable building and compare where the target falls relative to it. Allow for altered outlines and treat apparent similarity in scale as a lead [S79] [S80].
 
+On a return visit, bring a copy of the older photograph. Before taking a repeat view, move the camera until stable foreground and background features, such as rocks, ridges or peaks, line up with their positions in the older view. Keep the original viewpoint provisional if you cannot revisit the site or align those features. Leave any suspected removal or infill open when alignment is the only evidence. [S127]
+
 Open the repository’s full frame before using arrows in a published crop to place property boundaries. Record the marks as the author’s proposed boundaries and check where they fall against a dated plan [S38].
 
 For a single landscape frame with proposed horizon labels, ask the user where the camera stood and which way it faced if either is missing. A position alone leaves the heading open. Use the user's account or a mapped landmark to resolve it [S10].
@@ -133,6 +135,8 @@ Compare the bearings relative to the camera heading with the positions and left-
 ## Check function and date against written records
 
 Use the deceased owner’s address from a historical address card or other dated address record to plot a candidate site relative to an identified neighbor [S40] [S41]. Compare the family’s historical address entries before and after the exposure. If they agree, keep the match provisional until the view or another dated record distinguishes the building from other structures at that address [S40].
+
+Compare the photograph’s exposure date with the documented years the person owned the business. If the exposure predates that interval, label it in your notes as an earlier street view. According to the available excerpt of the Grand Isle, Maine, video, the speaker reports a 1905 exposure and ownership from 1908 to 1912. Keep that comparison provisional until the photograph’s subject and date and the ownership years are corroborated. The speaker suggests the person may have been a carriage dealer in 1905. The source description is based on the available excerpt. [S128]
 
 When the view shows a structure the caption leaves unidentified, search the period street or site name in newspapers around the image date. Compare the reported location and use with what the photograph shows. Kyläkoski reads the frames in the Temppeliaukio photograph against the clothes-drying racks described in *Helsingin sanomat* on 22 July 1927 [S4].
 

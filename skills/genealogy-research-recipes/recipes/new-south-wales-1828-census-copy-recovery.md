@@ -18,6 +18,8 @@ router: {"section": "Canada, Latin America, the Caribbean, Asia, Africa and Ocea
 
 Start with a possible line in one set of the 1828 New South Wales census lists.
 
+Before pairing entries, read the item descriptions and volume headings to distinguish the New South Wales *1828 Census: Alphabetical registers* from the UK Home Office volumes. Check a provider image’s source credit before assigning it to either series or to a specific volume. Leave the archival copy unresolved if the credit and item description cannot establish it. [S5]
+
 ## Compare the compiled copies
 
 Look for the corresponding surname in the other set, Sydney volumes or the UK Public Record Office volumes HO 10/21–27. Match by name and other legible details; allow a change of position in the surname section. Keep each set’s volume and page or image with its reading. If one reading comes from a typescript, compare it with the volume or its microfilm. [S1]

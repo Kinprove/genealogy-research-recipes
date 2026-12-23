@@ -197,14 +197,14 @@ rule, look under both its present-day country and the state that held it at the 
 <!-- recipe-list:start -->
 - **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (10) · [AI and long projects](#ai-and-long-projects) (4) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (7)
 - **[DNA](#dna)** [DNA reasoning](#dna-reasoning) (10) · [DNA testing sites and tools](#dna-testing-sites-and-tools) (20) · [Ethnicity, admixture and match outreach](#ethnicity-admixture-and-match-outreach) (4)
-- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (8) · [FamilySearch](#familysearch) (6) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (17) · [Other websites and tree software](#other-websites-and-tree-software) (35)
+- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (8) · [FamilySearch](#familysearch) (6) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (17) · [Other websites and tree software](#other-websites-and-tree-software) (37)
 - **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (13) · [Poland](#poland) (19) · [Czech lands](#czech-lands) (10) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (22)
 - **[Western Europe](#western-europe)** [Germany](#germany) (66) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (14) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
 - **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (26) · [Scotland](#scotland) (8) · [Ireland](#ireland) (26) · [Shared British and Irish records](#shared-british-and-irish-records) (17)
 - **[Nordic countries](#nordic-countries)** [Denmark, Norway, Sweden and Iceland](#denmark-norway-sweden-and-iceland) (39) · [Finland: archives, parishes and population](#finland-archives-parishes-and-population) (23) · [Finland: courts, prisons, honours and observances](#finland-courts-prisons-honours-and-observances) (14) · [Finland: farms, property and trades](#finland-farms-property-and-trades) (14) · [Finland: newspapers, letters and folklore](#finland-newspapers-letters-and-folklore) (15)
 - **[United States](#united-states)** [People, vital and church records](#people-vital-and-church-records) (61) · [Colonial and Revolutionary era](#colonial-and-revolutionary-era) (48) · [Military and maritime service](#military-and-maritime-service) (26) · [Land, courts, law and government](#land-courts-law-and-government) (30)
 - **[Canada, Latin America, the Caribbean, Asia, Africa and Oceania](#canada-latin-america-the-caribbean-asia-africa-and-oceania)** [Canada](#canada) (26) · [Latin America and the Caribbean](#latin-america-and-the-caribbean) (9) · [Australia and New Zealand](#australia-and-new-zealand) (11) · [Asia, Africa and the Pacific Islands](#asia-africa-and-the-pacific-islands) (18)
-- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (11) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (9) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (6) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (6) · [Places and maps](#places-and-maps) (7) · [Ships and the sea](#ships-and-the-sea) (4) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (5) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (5) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (14)
+- **[Records by type](#records-by-type)** [Church records and civil registers](#church-records-and-civil-registers) (11) · [Deaths, burials and memorials](#deaths-burials-and-memorials) (9) · [Land, tax, probate and directories](#land-tax-probate-and-directories) (7) · [Adoption, illegitimacy and institutions](#adoption-illegitimacy-and-institutions) (4) · [Newspapers](#newspapers) (6) · [Books, periodicals and manuscripts](#books-periodicals-and-manuscripts) (6) · [Places and maps](#places-and-maps) (8) · [Ships and the sea](#ships-and-the-sea) (4) · [Slavery and the slave trade](#slavery-and-the-slave-trade) (5) · [Wars, persecution and displacement](#wars-persecution-and-displacement) (5) · [Clubs, lodges and sport](#clubs-lodges-and-sport) (5) · [Family papers, photographs, oral history and heraldry](#family-papers-photographs-oral-history-and-heraldry) (14)
 
 ### Research method
 
@@ -357,6 +357,8 @@ rule, look under both its present-day country and the state that held it at the 
 - [Family Tree Maker: Ancestry Sync, FamilySearch Branches, Places, Web Search, Undo and Guest Sharing](skills/genealogy-research-recipes/recipes/ftm-research-workflows.md)
 - [Trace a Mennonite genealogy entry in GRanDMA](skills/genealogy-research-recipes/recipes/grandma-mennonite-profile-recovery.md)
 - [RootsMagic: Reconcile a Local Tree with Ancestry and FamilySearch](skills/genealogy-research-recipes/recipes/rootsmagic-tree-reconciliation-workflow.md)
+- [Recover genealogy source files in Zotero](skills/genealogy-research-recipes/recipes/zotero-genealogy-source-file-recovery.md)
+- [Audit census gaps with GEDminer](skills/genealogy-research-recipes/recipes/gedminer-census-gap-audit.md)
 - [Compare historical person searches across portals with FamGEN](skills/genealogy-research-recipes/recipes/famgen-cross-portal-person-search.md)
 - [Audit dated places and family links with Goldie May’s Subway Map](skills/genealogy-research-recipes/recipes/goldie-may-subway-map-audit.md)
 - [Search HeritageQuest Online by collection](skills/genealogy-research-recipes/recipes/heritagequest-online-collection-search.md)
@@ -1247,6 +1249,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Read an 1899 German postal locality in the Austrian directory](skills/genealogy-research-recipes/recipes/austro-german-historical-postal-directory.md)
 - [Map historical places and addresses in QGIS](skills/genealogy-research-recipes/recipes/genealogical-map-layering-in-qgis.md)
 - [Reconstruct a vanished or relocated family house](skills/genealogy-research-recipes/recipes/vanished-and-relocated-house-reconstruction.md)
+- [Map genealogy events in Google My Maps](skills/genealogy-research-recipes/recipes/google-my-maps-genealogy-events.md)
 
 #### Ships and the sea
 
@@ -1509,7 +1512,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [dutch-wartime-property-sale-recovery](skills/genealogy-research-recipes/recipes/dutch-wartime-property-sale-recovery.md) | public finding aids and historical records | — | — | — | — | — |
 | [early-germantown-record-recovery](skills/genealogy-research-recipes/recipes/early-germantown-record-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [early-latter-day-saint-book-of-covenants](skills/genealogy-research-recipes/recipes/early-latter-day-saint-book-of-covenants.md) | digitized Kirtland minutes and early editions | — | — | — | — | — |
-| [early-latter-day-saint-membership-recovery](skills/genealogy-research-recipes/recipes/early-latter-day-saint-membership-recovery.md) | historical church membership compilations and editorial biographies | — | — | — | — | — |
+| [early-latter-day-saint-membership-recovery](skills/genealogy-research-recipes/recipes/early-latter-day-saint-membership-recovery.md) | historical church membership compilations and editorial biographies | — | — | third-party-tool | — | required |
 | [early-modern-english-letterforms](skills/genealogy-research-recipes/recipes/early-modern-english-letterforms.md) | images of historical manuscripts and print, period palaeography aids | — | — | — | — | — |
 | [early-modern-french-letterforms](skills/genealogy-research-recipes/recipes/early-modern-french-letterforms.md) | manuscript images and paleography guides | — | — | — | — | — |
 | [early-new-england-town-records](skills/genealogy-research-recipes/recipes/early-new-england-town-records.md) | record catalogues and original images | — | — | — | — | — |
@@ -1644,6 +1647,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [gedbas-genonline-source-recovery](skills/genealogy-research-recipes/recipes/gedbas-genonline-source-recovery.md) | GEDBAS and public webtrees pages | — | — | third-party-tool | — | required |
 | [gedcom-research-export](skills/genealogy-research-recipes/recipes/gedcom-research-export.md) | Familio profile verification, Familio GEDCOM help and locality directory, WikiTree profile comparison | — | — | export, upload, link, third-party-tool, publish, request | contact | required |
 | [gedmatch-practical-dna-workflows](skills/genealogy-research-recipes/recipes/gedmatch-practical-dna-workflows.md) | gedmatch | — | — | export, link, third-party-tool, upload | contact | required |
+| [gedminer-census-gap-audit](skills/genealogy-research-recipes/recipes/gedminer-census-gap-audit.md) | public source guides and historical records | — | — | third-party-tool, export | — | required |
 | [geneabank-french-association-transcription-search](skills/genealogy-research-recipes/recipes/geneabank-french-association-transcription-search.md) | association directories, transcription inventories and historical registers | — | — | third-party-tool, request | — | required |
 | [genealogical-map-layering-in-qgis](skills/genealogy-research-recipes/recipes/genealogical-map-layering-in-qgis.md) | public finding aids and historical records | — | — | export | — | required |
 | [genealogical-numbering-systems](skills/genealogy-research-recipes/recipes/genealogical-numbering-systems.md) | — | — | — | — | — | — |
@@ -1689,6 +1693,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [german-world-war-family-death-notifications](skills/genealogy-research-recipes/recipes/german-world-war-family-death-notifications.md) | public historical and government sources | — | — | — | — | — |
 | [gnd-person-place-authority-research](skills/genealogy-research-recipes/recipes/gnd-person-place-authority-research.md) | public catalogues, guides and historical records | — | — | — | — | — |
 | [goldie-may-subway-map-audit](skills/genealogy-research-recipes/recipes/goldie-may-subway-map-audit.md) | public source guides and historical records | — | Goldie May browser extension | third-party-tool, publish | — | required |
+| [google-my-maps-genealogy-events](skills/genealogy-research-recipes/recipes/google-my-maps-genealogy-events.md) | public source guides and historical records | — | — | publish, upload, link | — | required |
 | [gov-church-and-parish-verification](skills/genealogy-research-recipes/recipes/gov-church-and-parish-verification.md) | public gazetteers, church directories, maps and aerial imagery | — | — | — | — | — |
 | [gramps-web-family-archive](skills/genealogy-research-recipes/recipes/gramps-web-family-archive.md) | public source guides and the relevant material | — | — | upload, link, publish | — | required |
 | [grandma-mennonite-profile-recovery](skills/genealogy-research-recipes/recipes/grandma-mennonite-profile-recovery.md) | public documentation and historical records | — | — | third-party-tool | — | required |
@@ -2216,6 +2221,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [ydna-mtdna-interpretation](skills/genealogy-research-recipes/recipes/ydna-mtdna-interpretation.md) | — | — | — | third-party-tool, upload | contact | required |
 | [zamoyski-estate-german-colonist-records](skills/genealogy-research-recipes/recipes/zamoyski-estate-german-colonist-records.md) | public catalogues, guides and historical records | — | — | — | — | — |
 | [zeitpunkt-nrw-newspaper-search-recovery](skills/genealogy-research-recipes/recipes/zeitpunkt-nrw-newspaper-search-recovery.md) | historical newspapers and title inventories | — | — | third-party-tool | — | required |
+| [zotero-genealogy-source-file-recovery](skills/genealogy-research-recipes/recipes/zotero-genealogy-source-file-recovery.md) | public source guides and historical records | — | Zotero Connector | upload, request, third-party-tool, export | — | required |
 | [zvenigorod-podolsk-archival-guide-recovery](skills/genealogy-research-recipes/recipes/zvenigorod-podolsk-archival-guide-recovery.md) | public catalogues, reference works and historical records | — | — | — | — | — |
 <!-- recipe-capabilities:end -->
 
