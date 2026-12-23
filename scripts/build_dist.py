@@ -50,7 +50,7 @@ CLAUDE_FIELDS = {
     "mcpServers", "lspServers", "outputStyles", "workflows", "experimental",
 }
 # Repository build limit. Claude directory portal measurements are recorded in MAINTAINERS.md.
-CLAUDE_MAX_BYTES = 15 * 1024 * 1024
+CLAUDE_MAX_BYTES = 32 * 1024 * 1024
 
 
 def resolve_commit(repository, source):
