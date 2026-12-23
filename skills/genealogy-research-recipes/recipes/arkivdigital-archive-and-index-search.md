@@ -56,6 +56,10 @@ Compare confirmed deceased residents in the separate *Sveriges befolkning 1950* 
 
 Open the matching court, series and volume in *Arkivsökning*. The guide describes **Texttolk** as clickable on a text-interpreted volume [S17 @2026-12-20]. If no text view is available, browse the images by date. A broad release range can have gaps. ArkivDigital’s June 2026 release lists *Fryksdals övre tingslags häradsrätt*, *Domböcker m.m.*, 1610–1875, with gaps [S18 @2026-12-20]. After a text-search miss, check the exact volume and record which dates and pages you browse.
 
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting a query to ArkivDigital’s machine-text search, verify the exact appellate archive, series and volume, your access and the exact scope of records the query can return. Clear the full query, including all identifying names, places, dates and record references it sends. Also obtain any required permission for anyone who is or may be living. Keep the query local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+ArkivDigital’s coverage announcement, read on 22 December 2026, lists machine-interpreted text for *Renoverade småprotokoll* dated 1701–1799 under *Advokatfiskalen* in both Göta Hovrätt and Svea Hovrätt. Identify the relevant appellate archive and verify text availability for the exact volume. If the volume offers text search and the checkpoint is clear, submit the cleared terms to search its text. If the text view is unavailable or the search misses, browse the images by date and log the dates and pages examined. [S20 @2026-12-22]
+
 For a result from *renoverade småprotokoll*, cite the appellate archive and copy actually opened. Record the originating court separately when the heading or volume identifies it, so you can retrieve the local series [S17]. The [Swedish land-title workflow](swedish-land-title-record-recovery.md#trace-the-transfer) carries a registration date and act reference into the local protocol.
 
 ## Identify a court volume that needs photography

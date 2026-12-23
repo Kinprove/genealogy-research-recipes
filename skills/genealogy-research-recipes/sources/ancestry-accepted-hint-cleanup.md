@@ -7,8 +7,11 @@
 - **S5:** Ancestry, [Ancestry Hints](https://redir.ancestry.help/hc/en-us/articles/53933288454291-Ancestry-Hints). Checked 2026-12-12. Kind: help-page. Access: read. Read the hint review and individual dismissal instructions for **No** and **Ignore**.
 - **S6:** Ancestry, [Ancestry Hints for the Wrong Person](https://redir.ancestry.help/hc/en-us/articles/53933332610067-Ancestry-Hints-for-the-Wrong-Person). Checked 2026-12-12. Kind: help-page. Access: read. Read the record attachment routes for a person who appears in the hint and for a person who cannot be selected there, including the comparison before saving.
 
+- **S7:** [redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees](https://redir.ancestry.help/hc/en-us/articles/53933348187923-Managing-Facts-Events-and-Sources-in-Trees). Retrieved 2026-12-20 UTC. “Adding media and sources to facts and events,” steps 1–2 and the “Attach source” substep
+
 ## Credits
 
 - Workflow and wording — Original Kinprove instructions (kinprove-original)
 - Community guidance (S1) — Paraphrased with attribution (adapted)
 - Will-hint example (S4) — Paraphrased with attribution (adapted)
+- redir.ancestry.help — 53933348187923 Managing Facts Events and Sources in Trees (S7) — Source material paraphrased with attribution (adapted)

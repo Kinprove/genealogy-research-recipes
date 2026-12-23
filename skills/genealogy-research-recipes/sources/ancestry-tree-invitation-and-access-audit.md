@@ -10,8 +10,14 @@
 
 - **S5:** Microsoft Support, [Using the clipboard](https://support.microsoft.com/en-us/windows/apps/using-the-clipboard). Read 2026-12-20. The clipboard sync sections describe copying items across devices and the cloud transfer used for sync.
 
+- **S6:** [www.ngsgenealogy.org — Guidelines SharingInfo2016 FINAL 30Sep2018](https://www.ngsgenealogy.org/wp-content/uploads/NGS-Guidelines/Guidelines_SharingInfo2016-FINAL-30Sep2018.pdf). Retrieved 2026-12-20 UTC. Guidelines for Sharing Information with Others, PDF page 1, fourth bullet on permitted use, with the first, second, fifth and sixth bullets on agreements, rights and consent.
+
+- **S7:** [redir.ancestry.help — 53954890064787 Sharing a Family Tree](https://redir.ancestry.help/hc/en-us/articles/53954890064787). Retrieved 2026-12-20 UTC. Sharing your tree → Available roles → Guest. Retrieved 2026-12-20 UTC. Sharing your tree → Available roles → Contributor. Retrieved 2026-12-20 UTC. Sharing your tree → Available roles → Editor.
+
 ## Credits
 
 - Ancestry (S1–S3) — Invitation controls, roles and tree visibility paraphrased from provider help (adapted)
 - Apple and Microsoft (S4–S5) — Clipboard behaviour paraphrased from provider help (adapted)
 - Workflow and wording — Original Kinprove instructions (kinprove-original)
+- `www.ngsgenealogy.org` — Guidelines SharingInfo2016 FINAL 30Sep2018 (S6) — Source material paraphrased with attribution (adapted)
+- redir.ancestry.help — 53954890064787 Sharing a Family Tree (S7) — Source material paraphrased with attribution (adapted)

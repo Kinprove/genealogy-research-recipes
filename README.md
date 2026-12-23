@@ -197,7 +197,7 @@ rule, look under both its present-day country and the state that held it at the 
 <!-- recipe-list:start -->
 - **[Research method](#research-method)** [Evidence and proof](#evidence-and-proof) (10) · [AI and long projects](#ai-and-long-projects) (4) · [Search coverage and name searches](#search-coverage-and-name-searches) (6) · [Trees, relationships and research planning](#trees-relationships-and-research-planning) (7)
 - **[DNA](#dna)** [DNA reasoning](#dna-reasoning) (10) · [DNA testing sites and tools](#dna-testing-sites-and-tools) (20) · [Ethnicity, admixture and match outreach](#ethnicity-admixture-and-match-outreach) (4)
-- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (8) · [FamilySearch](#familysearch) (5) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (15) · [Other websites and tree software](#other-websites-and-tree-software) (34)
+- **[Genealogy websites and tree software](#genealogy-websites-and-tree-software)** [Ancestry](#ancestry) (8) · [FamilySearch](#familysearch) (6) · [MyHeritage](#myheritage) (14) · [WikiTree and Geni](#wikitree-and-geni) (17) · [Other websites and tree software](#other-websites-and-tree-software) (35)
 - **[Central and Eastern Europe](#central-and-eastern-europe)** [Central and Eastern Europe by period state](#central-and-eastern-europe-by-period-state) (4) · [Habsburg lands and successor states](#habsburg-lands-and-successor-states) (13) · [Poland](#poland) (19) · [Czech lands](#czech-lands) (10) · [Romania](#romania) (6) · [Estonia and Latvia](#estonia-and-latvia) (6) · [Muscovy, Russian Empire and Soviet Union](#muscovy-russian-empire-and-soviet-union) (52) · [Ukraine](#ukraine) (9) · [Jewish records](#jewish-records) (22)
 - **[Western Europe](#western-europe)** [Germany](#germany) (66) · [France, Belgium, the Netherlands and Switzerland](#france-belgium-the-netherlands-and-switzerland) (39) · [Italy](#italy) (14) · [Spain, Portugal and Andorra](#spain-portugal-and-andorra) (13)
 - **[Britain and Ireland](#britain-and-ireland)** [England, Wales and the Channel Islands](#england-wales-and-the-channel-islands) (26) · [Scotland](#scotland) (8) · [Ireland](#ireland) (26) · [Shared British and Irish records](#shared-british-and-irish-records) (17)
@@ -312,6 +312,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Recover a RootsTech session or its handout](skills/genealogy-research-recipes/recipes/rootstech-on-demand-session-recovery.md)
 - [Stage a separate research tree in FamilySearch User Trees](skills/genealogy-research-recipes/recipes/familysearch-user-tree-research-staging.md)
 - [Interpret a match or an empty list in Relatives at RootsTech](skills/genealogy-research-recipes/recipes/relatives-at-rootstech-match-scope.md)
+- [Remove a RootsFinder or American AncesTREES archive copy from FamilySearch Genealogies](skills/genealogy-research-recipes/recipes/familysearch-genealogies-archive-removal.md)
 
 #### MyHeritage
 
@@ -347,6 +348,8 @@ rule, look under both its present-day country and the state that held it at the 
 - [Interpret privacy and editing access on a WikiTree Living Notable profile](skills/genealogy-research-recipes/recipes/wikitree-living-notables-profile-access.md)
 - [Turn WikiTree CC7 gaps into a parentage worklist](skills/genealogy-research-recipes/recipes/wikitree-cc7-missing-links-worklist.md)
 - [Review possible duplicate profiles on WikiTree](skills/genealogy-research-recipes/recipes/wikitree-duplicate-profile-review.md)
+- [Repair a WikiTree 1776 Sticker](skills/genealogy-research-recipes/recipes/wikitree-1776-sticker-repair.md)
+- [Audit WikiTree profiles using Christmas Tree flags](skills/genealogy-research-recipes/recipes/wikitree-christmas-tree-profile-audit.md)
 
 #### Other websites and tree software
 
@@ -355,6 +358,7 @@ rule, look under both its present-day country and the state that held it at the 
 - [Trace a Mennonite genealogy entry in GRanDMA](skills/genealogy-research-recipes/recipes/grandma-mennonite-profile-recovery.md)
 - [RootsMagic: Reconcile a Local Tree with Ancestry and FamilySearch](skills/genealogy-research-recipes/recipes/rootsmagic-tree-reconciliation-workflow.md)
 - [Compare historical person searches across portals with FamGEN](skills/genealogy-research-recipes/recipes/famgen-cross-portal-person-search.md)
+- [Audit dated places and family links with Goldie May’s Subway Map](skills/genealogy-research-recipes/recipes/goldie-may-subway-map-audit.md)
 - [Search HeritageQuest Online by collection](skills/genealogy-research-recipes/recipes/heritagequest-online-collection-search.md)
 - [Check hint coverage in RootsFinder and American AncesTREES](skills/genealogy-research-recipes/recipes/rootsfinder-ancestrees-hint-coverage.md)
 - [Recover genealogy pages with the Wayback Machine](skills/genealogy-research-recipes/recipes/wayback-genealogy-site-recovery.md)
@@ -1552,6 +1556,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [family-interviews-and-oral-tradition](skills/genealogy-research-recipes/recipes/family-interviews-and-oral-tradition.md) | record catalogues and original images | — | — | export, link, publish, request, third-party-tool, upload | contact | required |
 | [family-papers-and-bible-register-dating](skills/genealogy-research-recipes/recipes/family-papers-and-bible-register-dating.md) | record catalogues and original images | — | — | third-party-tool | contact | required |
 | [family-photograph-attribution-and-dating](skills/genealogy-research-recipes/recipes/family-photograph-attribution-and-dating.md) | record catalogues and original images | inspect local image metadata, embedded previews and ZIP members, build and verify outgoing photo archives locally, check and render local camera-location maps | — | export, link, publish, third-party-tool | contact | required |
+| [familysearch-genealogies-archive-removal](skills/genealogy-research-recipes/recipes/familysearch-genealogies-archive-removal.md) | public source guides and historical records | — | — | request, third-party-tool | — | required |
 | [familysearch-practical-record-workflows](skills/genealogy-research-recipes/recipes/familysearch-practical-record-workflows.md) | familysearch | — | goldie-may | export, link, publish, third-party-tool, upload | contact | required |
 | [familysearch-research-wiki-locality-routing](skills/genealogy-research-recipes/recipes/familysearch-research-wiki-locality-routing.md) | source guides, catalogues and the relevant record or session | — | — | — | — | — |
 | [familysearch-user-tree-research-staging](skills/genealogy-research-recipes/recipes/familysearch-user-tree-research-staging.md) | FamilySearch User Trees and historical records | — | — | upload | — | required |
@@ -1637,7 +1642,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [galician-civil-official-personnel-recovery](skills/genealogy-research-recipes/recipes/galician-civil-official-personnel-recovery.md) | public catalogues, guides and historical records | — | — | — | — | — |
 | [galician-permanent-cadastre-parcel-recovery](skills/genealogy-research-recipes/recipes/galician-permanent-cadastre-parcel-recovery.md) | public catalogues, guides and historical records | — | — | — | — | — |
 | [gedbas-genonline-source-recovery](skills/genealogy-research-recipes/recipes/gedbas-genonline-source-recovery.md) | GEDBAS and public webtrees pages | — | — | third-party-tool | — | required |
-| [gedcom-research-export](skills/genealogy-research-recipes/recipes/gedcom-research-export.md) | Familio profile verification, Familio GEDCOM help and locality directory, WikiTree profile comparison | — | — | export, upload, link, third-party-tool, publish | contact | required |
+| [gedcom-research-export](skills/genealogy-research-recipes/recipes/gedcom-research-export.md) | Familio profile verification, Familio GEDCOM help and locality directory, WikiTree profile comparison | — | — | export, upload, link, third-party-tool, publish, request | contact | required |
 | [gedmatch-practical-dna-workflows](skills/genealogy-research-recipes/recipes/gedmatch-practical-dna-workflows.md) | gedmatch | — | — | export, link, third-party-tool, upload | contact | required |
 | [geneabank-french-association-transcription-search](skills/genealogy-research-recipes/recipes/geneabank-french-association-transcription-search.md) | association directories, transcription inventories and historical registers | — | — | third-party-tool, request | — | required |
 | [genealogical-map-layering-in-qgis](skills/genealogy-research-recipes/recipes/genealogical-map-layering-in-qgis.md) | public finding aids and historical records | — | — | export | — | required |
@@ -1683,6 +1688,7 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [german-teacher-calendar-recovery](skills/genealogy-research-recipes/recipes/german-teacher-calendar-recovery.md) | record catalogues and original images | — | — | — | — | — |
 | [german-world-war-family-death-notifications](skills/genealogy-research-recipes/recipes/german-world-war-family-death-notifications.md) | public historical and government sources | — | — | — | — | — |
 | [gnd-person-place-authority-research](skills/genealogy-research-recipes/recipes/gnd-person-place-authority-research.md) | public catalogues, guides and historical records | — | — | — | — | — |
+| [goldie-may-subway-map-audit](skills/genealogy-research-recipes/recipes/goldie-may-subway-map-audit.md) | public source guides and historical records | — | Goldie May browser extension | third-party-tool, publish | — | required |
 | [gov-church-and-parish-verification](skills/genealogy-research-recipes/recipes/gov-church-and-parish-verification.md) | public gazetteers, church directories, maps and aerial imagery | — | — | — | — | — |
 | [gramps-web-family-archive](skills/genealogy-research-recipes/recipes/gramps-web-family-archive.md) | public source guides and the relevant material | — | — | upload, link, publish | — | required |
 | [grandma-mennonite-profile-recovery](skills/genealogy-research-recipes/recipes/grandma-mennonite-profile-recovery.md) | public documentation and historical records | — | — | third-party-tool | — | required |
@@ -2181,9 +2187,11 @@ no declared action of that kind. The privacy gate also applies to unlisted outbo
 | [western-states-marriage-index-recovery](skills/genealogy-research-recipes/recipes/western-states-marriage-index-recovery.md) | BYU–Idaho and FamilySearch marriage index and collection guides | — | — | third-party-tool | — | required |
 | [westphalia-lippe-jewish-dissenter-registers](skills/genealogy-research-recipes/recipes/westphalia-lippe-jewish-dissenter-registers.md) | JuWeL search and North Rhine-Westphalia archive guides | — | — | third-party-tool | — | required |
 | [wieliczka-census-family-reconstruction](skills/genealogy-research-recipes/recipes/wieliczka-census-family-reconstruction.md) | public catalogues, guides and historical records | — | — | — | — | — |
+| [wikitree-1776-sticker-repair](skills/genealogy-research-recipes/recipes/wikitree-1776-sticker-repair.md) | public source guides and historical records | — | — | — | — | — |
 | [wikitree-api-relationship-review](skills/genealogy-research-recipes/recipes/wikitree-api-relationship-review.md) | WikiTree API documentation and authorised historical profile results | — | — | third-party-tool | — | required |
 | [wikitree-cc7-missing-links-worklist](skills/genealogy-research-recipes/recipes/wikitree-cc7-missing-links-worklist.md) | public source guides and historical records | — | — | third-party-tool | — | required |
 | [wikitree-cemetery-category-audit](skills/genealogy-research-recipes/recipes/wikitree-cemetery-category-audit.md) | cemetery reports, categories and burial evidence | — | — | — | — | — |
+| [wikitree-christmas-tree-profile-audit](skills/genealogy-research-recipes/recipes/wikitree-christmas-tree-profile-audit.md) | public source guides and historical records | — | WikiTree Browser Extension | third-party-tool | — | required |
 | [wikitree-cross-site-identifier-links](skills/genealogy-research-recipes/recipes/wikitree-cross-site-identifier-links.md) | public profile endpoints, identifier catalogue and platform help | — | — | link | — | required |
 | [wikitree-dna-relationship-review](skills/genealogy-research-recipes/recipes/wikitree-dna-relationship-review.md) | WikiTree DNA views and Relationship Finder | — | — | third-party-tool | — | required |
 | [wikitree-dna-tester-links](skills/genealogy-research-recipes/recipes/wikitree-dna-tester-links.md) | wikitree, familytreedna, gedmatch, mitoydna, authorized autosomal match lists | — | — | link, third-party-tool | — | required |

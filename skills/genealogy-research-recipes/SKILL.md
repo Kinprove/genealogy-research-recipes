@@ -363,7 +363,7 @@ shared with others. Refer to them by role, for example "a witness".
 ### Ancestry
 
 - `recipes/ancestry-record-search-recovery.md` — Recover Ancestry records a search missed by checking collection scope and coverage before loosening dates, places or names.
-- `recipes/ancestry-accepted-hint-cleanup.md` — Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person.
+- `recipes/ancestry-accepted-hint-cleanup.md` — Audit the facts, source, images and hint status after accepting an Ancestry hint for the wrong person, or consolidate duplicate marriage facts added by a valid hint.
 - `recipes/ancestry-pro-tools-tree-worklists.md` — Build place or tag worklists, organize census neighbors and sources in Networks, audit Tree Checker flags, and verify Ancestry Pro Tools maps and charts.
 - `recipes/ancestry-gallery-albums.md` — Build a regional or visit album from existing tree media and recover items missing from a person’s Gallery.
 - `recipes/ancestry-browser-audio-upload.md` — Clear an audio file and its details for the intended tree and audience, then verify the saved Gallery item.
@@ -378,6 +378,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/rootstech-on-demand-session-recovery.md` — Find a relevant RootsTech session across location, language and speaker filters and check for a recording or downloadable handout.
 - `recipes/familysearch-user-tree-research-staging.md` — Create a scoped FamilySearch User Tree, review who can see living profiles, and test record hints before connecting duplicate or directory-derived profiles.
 - `recipes/relatives-at-rootstech-match-scope.md` — Check the Relatives at RootsTech event, opt-in and FamilySearch tree scope before interpreting the displayed cousin list.
+- `recipes/familysearch-genealogies-archive-removal.md` — Verify the archive copy, opt out of FamilySearch hints on the service that archived it, and check the removal.
 
 ### MyHeritage
 
@@ -413,6 +414,8 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/wikitree-living-notables-profile-access.md` — Read a visible Living Notable biography and tree, interpret omissions, and check eligibility for access to private profile fields.
 - `recipes/wikitree-cc7-missing-links-worklist.md` — Use CC7 results to identify parentage questions and count the steps along a proposed relationship path.
 - `recipes/wikitree-duplicate-profile-review.md` — Check for an existing profile, review the evidence for a possible duplicate and track any merge proposal.
+- `recipes/wikitree-1776-sticker-repair.md` — Match documented Revolutionary War service to a WikiTree unit category and prepare the sticker in a local draft.
+- `recipes/wikitree-christmas-tree-profile-audit.md` — Review an approved local profile list for gaps in dates, parentage and supporting evidence.
 
 ### Other websites and tree software
 
@@ -421,6 +424,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/grandma-mennonite-profile-recovery.md` — Retrieve a numbered GRanDMA profile, extract the family and record leads, and trace each assertion to its named source.
 - `recipes/rootsmagic-tree-reconciliation-workflow.md` — Reconcile selected facts and sources between RootsMagic, Ancestry TreeShare and FamilySearch.
 - `recipes/famgen-cross-portal-person-search.md` — Run the same deceased-person query through selected FamGEN portal buttons and compare the resulting collections and filters.
+- `recipes/goldie-may-subway-map-audit.md` — Use a timeline of dated places to identify events and family links that need a record check.
 - `recipes/heritagequest-online-collection-search.md` — Find census images, books and directory editions, and record what each search covered.
 - `recipes/rootsfinder-ancestrees-hint-coverage.md` — Check which profiles and providers are in scope, then verify the collections and records behind the hints.
 - `recipes/wayback-genealogy-site-recovery.md` — Find old genealogy pages, verify which captures you opened, and preserve individual public pages you have authority to archive.

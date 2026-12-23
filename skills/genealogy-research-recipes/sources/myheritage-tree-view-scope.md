@@ -6,7 +6,10 @@
 
 - **S3:** [Introducing Country Coding for Family Trees](https://magazine.myheritage.com/myheritage-news/introducing-country-coding/). Color-coded Fan view and chart download note read 2026-12-12.
 
+- **S4:** [New: Improved Family Tree on the MyHeritage Mobile App](https://magazine.myheritage.com/?p=13938). Retrieved 2026-12-20 UTC. Public source passage
+
 ## Credits
 
 - Recipe and workflow synthesis — FSL-1.1-MIT (kinprove-original)
 - Community and independent sources cited above — Source content paraphrased with attribution (adapted)
+- New: Improved Family Tree on the MyHeritage Mobile App (S4) — Source material paraphrased with attribution (adapted)

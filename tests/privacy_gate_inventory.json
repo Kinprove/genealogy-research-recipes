@@ -20352,6 +20352,186 @@
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  },
  {
+  "action": "If the existing index citation is offered, select **+** beside it to attach it to the retained fact.",
+  "checkpoint": "Before attaching, verify the exact Ancestry tree, profile, marriage fact, index citation and audience, including what that audience can reach through the citation. Clear the association and all identifying details it would expose, including the spouses’ names and marriage details. Also obtain any required permission for anyone who is or may be living. Keep the citation local if any check is unresolved.",
+  "kind": "link",
+  "recipe": "ancestry-accepted-hint-cleanup.md"
+ },
+ {
+  "action": "save each cleared label on that profile",
+  "checkpoint": "Before saving each label, verify the exact profile, label text, unshared Ancestry tree and who can see the tag. Clear every identifying detail and association the label would reveal, and also obtain any required permission for anyone who is or may be living. Keep DNA data, living DNA match identities and labels that reveal genetic associations local unless the exact disclosure and audience are separately authorized. Keep the label local if any check is unresolved. Obtain the user’s approval for the exact saved label and profile association before editing.",
+  "kind": "third-party-tool",
+  "recipe": "ancestry-pro-tools-tree-worklists.md"
+ },
+ {
+  "action": "agree with the verified collaborator through the cleared private channel on what they may copy, share or publish.",
+  "checkpoint": "Before contacting the collaborator, verify the recipient, their Ancestry account and the private delivery channel. Clear the exact message and everything it identifies, including the tree, item references, names and family associations, for that recipient. Also obtain any required permission for anyone who is or may be living. Keep the proposed terms local if the destination, disclosure scope or permissions are unresolved.",
+  "kind": "contact",
+  "recipe": "ancestry-tree-invitation-and-access-audit.md"
+ },
+ {
+  "action": "submit the cleared terms to search its text.",
+  "checkpoint": "Before submitting a query to ArkivDigital’s machine-text search, verify the exact appellate archive, series and volume, your access and the exact scope of records the query can return. Clear the full query, including all identifying names, places, dates and record references it sends. Also obtain any required permission for anyone who is or may be living. Keep the query local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "arkivdigital-archive-and-index-search.md"
+ },
+ {
+  "action": "enter only the cleared public historical locality and radius, then select **Ortsregister anlegen**.",
+  "checkpoint": "Verify the FamGEN destination, exact fields, local storage and return scope for register creation. Authorize only the public historical locality and radius; the form must contain no person details. Keep it blank if any field, destination, access or return scope is unverified.",
+  "kind": "third-party-tool",
+  "recipe": "compgen-genealogienetz-source-search.md"
+ },
+ {
+  "action": "select **GeoVis-Karte** and check the map’s opening locality.",
+  "checkpoint": "Before opening GeoVis, verify the exact external destination, what location, radius and other fields would be transferred and what view it returns. Clear only the public historical place/radius and exclude every person field. Keep the map handoff local if its access, data or return scope is unverified.",
+  "kind": "third-party-tool",
+  "recipe": "compgen-genealogienetz-source-search.md"
+ },
+ {
+  "action": "Search for the public historical locality using **Suche**.",
+  "checkpoint": "Verify that the public historical locality name is the only query term sent to standalone CompGen GeoVis and that the response is the expected public map view. Clear all identifying data before submission and obtain permission from each living person whose information would be disclosed. Keep all person data and private research details local. If the destination, response scope or clearance is uncertain, keep the lookup local.",
+  "kind": "third-party-tool",
+  "recipe": "compgen-genealogienetz-source-search.md"
+ },
+ {
+  "action": "Remove **FamilySearch** from your hints.",
+  "checkpoint": "Before submitting the opt-out, verify the exact original service account, tree reference, FamilySearch Genealogies archive copy and removal scope. Clear the account and tree identifiers, hint opt-out and deletion request for the service used, RootsFinder or American AncesTREES, and the exact FamilySearch Genealogies destination. Clear every identifying detail involved and obtain additional permission from each living person whose information would be disclosed. Hold the request if any scope or permission remains unverified.",
+  "kind": "request",
+  "recipe": "familysearch-genealogies-archive-removal.md"
+ },
+ {
+  "action": "Have the account holder complete the removal sign-in through the verified prompt.",
+  "checkpoint": "Before the account holder signs in, verify the official sign-in provider named by the removal prompt, the authorized account, the exact archive copy and the scope of any returned account information or authorization. Clear the sign-in data and any identifying account or tree details for that provider and the FamilySearch Genealogies removal. Obtain additional permission from each living person whose information would be disclosed. Keep the removal pending if the provider, scope or permission remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "familysearch-genealogies-archive-removal.md"
+ },
+ {
+  "action": "enter its public place name in a blank FamGEN **Ortssuche** form and select **Ortsname prüfen**.",
+  "checkpoint": "Before entering the query, verify that only the public historical place name goes to FamGEN Ortssuche and its stated GeoNames lookup route, and verify the exact place information the route returns. Clear all identifying data before submission and obtain permission from each living person whose information would be disclosed. Keep person names, private locations, person-linked coordinates and identifying results local. If any destination, field, response scope or clearance is unknown, keep the comparison local.",
+  "kind": "third-party-tool",
+  "recipe": "familysearch-practical-record-workflows.md"
+ },
+ {
+  "action": "run the quoted `AND` query in **Advanced Search**.",
+  "checkpoint": "Before submitting to FamilySearch Full Text Advanced Search, verify and clear the exact quoted terms, including any names, and all active place, year, collection and record-type filters. Clear every identifying detail and obtain additional permission from each living person whose information would be disclosed. Keep the query local if its scope or clearance is unverified.",
+  "kind": "third-party-tool",
+  "recipe": "familysearch-practical-record-workflows.md"
+ },
+ {
+  "action": "In **Memories > Gallery**, open the verified photo, choose **Edit** beside the title, enter the cleared descriptive title and select **Save Changes**.",
+  "checkpoint": "Before entering the new title in FamilySearch Memories, obtain explicit authorization for the exact saved photo, its complete contents, the replacement title and the verified contributor-only audience. Clear every identifying detail in the title and item for that destination and audience, and obtain additional permission from each living person whose information would be disclosed. Keep the correction local if the item, audience or clearance is unverified.",
+  "kind": "publish",
+  "recipe": "familysearch-practical-record-workflows.md"
+ },
+ {
+  "action": "use the verified spouse-link operation with the two approved PIDs and evidence-based reason.",
+  "checkpoint": "Verify the official FamGEN app and FamilySearch consent, exact public deceased-only profile and response scopes, marriage assertion, both PIDs, reason and all exposed citations or family details. Exclude living-person information and obtain any required permission for separately identifying account data. Require the user’s explicit authorization for the exact shared-tree relationship and audience before any submission. Keep the link local if any condition is unresolved.",
+  "kind": "link",
+  "recipe": "familysearch-practical-record-workflows.md"
+ },
+ {
+  "action": "submit one Filae query with both surnames and the given names blank",
+  "checkpoint": "Verify Filae’s return scope for the surname-only query, including the active collections and the records that can name the couple in secondary roles. Clear both exact surnames and any other identifying terms or filters for submission to Filae. Also obtain explicit permission from anyone living or possibly living whom the query identifies. Keep the query local if scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "filae-historical-record-search.md"
+ },
+ {
+  "action": "rerun with one given name or a place",
+  "checkpoint": "Before each variant, verify Filae’s revised return scope and clear both exact surnames, the added given name or place and all other identifying terms and filters for submission to Filae. Also obtain explicit permission from anyone living or possibly living whom that variant identifies. Keep an uncleared or unverified variant local.",
+  "kind": "third-party-tool",
+  "recipe": "filae-historical-record-search.md"
+ },
+ {
+  "action": "select *Sujet principal uniquement* in the event filter and click *Appliquer ma sélection*",
+  "checkpoint": "Verify the return scope of the filtered query. Before applying the filter, clear the exact couple names, any given name, date or place, and every other identifying term sent with the event filter to Filae. Also obtain explicit permission from anyone living or possibly living whom the revised query identifies. Keep the filtering plan local if scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "filae-historical-record-search.md"
+ },
+ {
+  "action": "Rerun the Filae person search with the place field blank.",
+  "checkpoint": "Before removing the locality restriction, verify the broader geographic return scope and the collections the query can search. Clear the exact target and relative names, date and event filters, and all other identifying terms that will go to Filae. Also obtain explicit permission from anyone living or possibly living whom the query identifies. Keep the search local if the destination, return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "filae-historical-record-search.md"
+ },
+ {
+  "action": "paste the cleared data for one person into the generator",
+  "checkpoint": "Verify the chosen FamGEN generator’s destination, input handling, storage and full returned content before pasting. Clear all identifying data in the exact copied names, person IDs, dates, places, events, family details, remarks and source permalinks for that destination. Also obtain explicit permission from each living or possibly living person identified. Exclude genetic data and match identifiers. Keep the work local if the destination, handling, return scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "gedcom-research-export.md"
+ },
+ {
+  "action": "search Archion’s signed-out catalogue by locality and narrow by date range or register type",
+  "checkpoint": "Send only the cleared locality, date range and register type to Archion’s public catalogue. Clear any identifying data in those terms and obtain explicit permission from any living or possibly living person they identify. Keep the lookup local if the destination, catalogue return scope, access or permissions remain unverified.",
+  "kind": "request",
+  "recipe": "gedcom-research-export.md"
+ },
+ {
+  "action": "open the cleared Archion link or select **Digitalisat anzeigen (Viewer)** for the verified register",
+  "checkpoint": "Verify the link destination or selected register, the pages the Archion viewer can return, and the account holder’s access. Clear the exact link, including any identifying parameters, or the locality, register and image locator that the viewer request sends to Archion. Clear all identifying data and also obtain explicit permission from any living or possibly living person it identifies. Keep the comparison local if the destination, return scope, access or permissions remain unverified.",
+  "kind": "link",
+  "recipe": "gedcom-research-export.md"
+ },
+ {
+  "action": "Have the account holder grant FamGEN only the verified and explicitly approved access in the FamilySearch consent dialog.",
+  "checkpoint": "Verify the exact registered FamGEN app, redirect destination and FamilySearch permissions, including the account and profile data FamGEN can receive and the operations it can perform. Clear every identifying field for that access and obtain the account holder’s explicit authorization and any other required living-person permission. Verify the intended fetch’s exact possible return scope and exclude access beyond what the account holder approves. Keep the branch local if the app, scope, access or permissions remain unverified.",
+  "kind": "link",
+  "recipe": "gedcom-research-export.md"
+ },
+ {
+  "action": "Enter the cleared **Focus person ID**, set **Ancestors (gen.)** and **Descendants (gen.)** as needed, and start the chosen fetch.",
+  "checkpoint": "Clear the exact focus person ID, fetch direction, generation limits and all identifying data sent by FamGEN to FamilySearch. Before entering the ID, verify the full possible API response to FamGEN for every person and field, including source links and relationship data. Restrict it to cleared public profiles of deceased people and data free of living-person identifiers. Living-person permission is an additional condition for any identifying account data. Keep the branch plan local if the exact response scope, destination, access or permissions remain unverified.",
+  "kind": "request",
+  "recipe": "gedcom-research-export.md"
+ },
+ {
+  "action": "open the cleared FamilySearch profile in Goldie May using the verified sequence.",
+  "checkpoint": "Verify the exact Goldie May extension and app destination, their access and retention, and every person and field they can read or return from FamilySearch. Clear the exact profile URL and ID, names, event dates and places, notes, family links and all other accessible identifying data for Goldie May. Obtain any required living-person permission as an additional condition and exclude all living-person details from the map’s scope. Keep the audit local if any destination, data scope, access or permission remains unverified. Before opening the first profile or any other research page, verify that automatic logging is off unless the exact browsing session has already been separately cleared for the cloud project. If the logging state cannot be verified or restricted, keep the audit local.",
+  "kind": "third-party-tool",
+  "recipe": "goldie-may-subway-map-audit.md"
+ },
+ {
+  "action": "add each cleared child to the parent’s Subway Map timeline",
+  "checkpoint": "For each overlay, verify the exact Goldie May destination and its full possible access and return scope. Clear the parent and child profile IDs, names, family links, dates, places and every other identifying field accessible through the overlay. Each accessible person must be an approved public profile of a deceased person. Obtain any required living-person permission in addition to clearance, and exclude all living-person details. Keep the comparison local if destination, scope, access or permissions remain unverified.",
+  "kind": "third-party-tool",
+  "recipe": "goldie-may-subway-map-audit.md"
+ },
+ {
+  "action": "Save the supported correction on the verified FamilySearch Family Tree profile",
+  "checkpoint": "Obtain the user’s specific authorization for the verified shared FamilySearch Family Tree profile and its audience. Clear the exact profile ID, corrected names, dates, places or relationships, and all identifying data in the citations and edit explanation. Also obtain explicit permission from anyone living or possibly living whom the edit identifies, and keep living-person details out of the shared correction. Keep the correction local if the destination, visibility, access or permissions remain unverified.",
+  "kind": "publish",
+  "recipe": "goldie-may-subway-map-audit.md"
+ },
+ {
+  "action": "Turn on the automatic research log for the cleared browsing session.",
+  "checkpoint": "Verify the exact Goldie May cloud project, sharing, access, retention and logging scope. Before enabling the log, clear every site address, page title, visit date and identifying data that could be captured, including names and IDs in search terms or URL parameters. Also obtain explicit permission from anyone living or possibly living whom those data identify. Use local notes if you cannot restrict and verify the full session.",
+  "kind": "third-party-tool",
+  "recipe": "goldie-may-subway-map-audit.md"
+ },
+ {
+  "action": "activate the cleared Christmas Tree feature.",
+  "checkpoint": "Verify the installed WikiTree Browser Extension, exact permissions, settings destination, app access and every field it may read or transmit. Clear the complete authorized scope, with all profile data limited to approved public profiles of deceased people and no living-person details. Obtain the user’s approval before enabling the feature. Leave it off when exact scope cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "wikitree-christmas-tree-profile-audit.md"
+ },
+ {
+  "action": "load the approved population.",
+  "checkpoint": "Verify the WikiTree apps-server destination, selected population, exact request and complete return scope before any load or sign-in. Clear all identifiers involved and exclude living/private profile information. Confirm separately the account holder’s authorized login and exact permissions; keep the population local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "wikitree-christmas-tree-profile-audit.md"
+ },
+ {
+  "action": "Have the account holder complete a verified sign-in only when separately authorized.",
+  "checkpoint": "Verify the WikiTree apps-server destination, selected population, exact request and complete return scope before any load or sign-in. Clear all identifiers involved and exclude living/private profile information. Confirm separately the account holder’s authorized login and exact permissions; keep the population local if any condition remains unverified.",
+  "kind": "third-party-tool",
+  "recipe": "wikitree-christmas-tree-profile-audit.md"
+ },
+ {
+  "action": "Click the match’s name in the authorized FamilyTreeDNA match list to open the **Match Profile Card**.",
+  "checkpoint": "Verify which match identifiers and signed-in account identifiers the card request sends to FamilyTreeDNA, including any name or kit ID. Clear all identifying data for submission to FamilyTreeDNA, confirm authorized access to the card, and verify the exact identity, profile and genetic fields it returns. Separately obtain explicit permission from each living person whose identifying or genetic data is sent or returned. Keep the review local if any field, access right, return scope or permission is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "wikitree-dna-tester-links.md"
+ },
+ {
   "action": "search the confirmed MyHeritage directory by the deceased person’s name.",
   "checkpoint": "Verify the selected MyHeritage country directory, edition, return scope and account access. Clear the exact deceased subject’s search terms and destination before entry through the [privacy gate](../SKILL.md#privacy-gate). Keep unapproved details local and use this route only for historical residence.",
   "kind": "third-party-tool",

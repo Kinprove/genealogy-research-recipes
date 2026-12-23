@@ -48,6 +48,10 @@ For a locality question in the U.S. guide, use A2 Choice B for maps and Choice C
 
 In the U.S. guide, open B6 Choice A for cemetery leads and provider links [S20 @2026-12-19]. In England Goal 6, choose B for parish records and C for cemetery leads [S30 @2026-12-19]. Open the linked collection and check its dates and places before treating the Guide’s heading as coverage.
 
+For U.S. research, follow the Guide’s feature roundup links to **Church Records** for church-record leads, **Newspaper Research** for newspaper leads and **Archives and Libraries** for repository leads. Check holdings and access in the relevant collection or repository’s own description. [S41 @2026-12-21]
+
+For a U.S. ancestor’s birthplace, the Guide’s **Record Selection Table** starts with vital, church and census records. Try newspapers and obituaries in a second pass for birthplace clues. [S42]
+
 Open African American from the Countries navigation [S28 @2026-12-19]. In Goal 4, use Choice A for the slave schedules and related record links, B for the Freedman’s Bank and Freedmen’s Bureau, and C for Underground Railroad research links, including the Freedom Center [S31 @2026-12-19]. For antebellum plantation-record leads, use Goal 5 Choice B and open its Plantation Records subsection [S32 @2026-12-19].
 
 On a country, state or province page, use a lightning-bolt shortcut where one is present to open the corresponding goal. Look for its QUIKLinks under the relevant choice. Read the provider abbreviation and open its collection description to check which records it searches [S33 @2026-12-19].
@@ -70,13 +74,19 @@ Use the General and United States Knowledgebase [S34 @2026-12-19] or the Countri
 
 Use the alphabetical **Topics** index when you know the topic name and need its linked page [S39 @2026-12-20]. For a question about using the Guide, open **The Q&A Center** from the Trainers navigation [S28 @2026-12-20].
 
+To read a Guide page in another language, use its **Select Language** button and choose from the languages offered. The Guide’s blog describes translation of the Guide page itself. [S41 @2026-12-21]
+
 According to The Family History Guide blog, open a video’s **Info** control when offered and use the topic list to choose a segment before opening the full video [S5† @2026-12-11] [S1† @2026-12-11]. Where the page shows topic links directly under the video, follow the relevant link to that segment [S7 @2026-12-11].
 
 When choosing between links in a main Guide choice, check each resource’s displayed year. A choice can put a newer article and an older video beside one another because the page follows its learning steps. The United States vital-records introduction gives both kinds of links in Choice A [S15 @2026-12-19].
 
 According to The Family History Guide blog, start near the top of the video list and again near the top of the article list when looking for recent material in a Vault topic [S6† @2026-12-11]. Compare the displayed years across the two lists and check the date on the linked resource when the order within a year matters [S13 @2026-12-11].
 
+The Guide’s blog says links without a publication year go at the end of their video or article list. Leave an undated item unranked by age until you can date the resource itself. [S43 @2026-12-21]
+
 According to The Family History Guide blog, use a Vault topic’s **Main** link where shown to open its corresponding guidance [S1† @2026-12-11] [S13 @2026-12-11]. Use the topic page’s Vault link when it points back to the same section.
+
+For videos from the Allen County Public Library Genealogy Center, check the relevant **Goal** page and Vault topic. The Vault legend uses **APL** for the library. If the Guide has no suitable link, browse the Genealogy Center’s own YouTube channel. [S44 @2026-12-21] [S13 @2026-12-21]
 
 ## Handoffs
 

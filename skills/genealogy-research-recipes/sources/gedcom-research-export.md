@@ -198,7 +198,7 @@
 - **S151:** Cecilia Löfgren, ArkivDigital Help, [Kan jag importera och exportera en GEDCOM-fil?](https://arkivdigital.zendesk.com/hc/sv/articles/360035428672-Kan-jag-importera-och-exportera-en-GEDCOM-fil) (25 November 2024). Public help article read 2026-12-12 UTC. The import section documents UTF-8 and ANSEL and a limit of 75,000 people.
 - **S152:** ArkivDigital, [Guide: Släktträd, section 42, Importera GEDCOM-fil](https://resources.arkivdigital.se/support/userguide/arkivdigital-familytree-sv.pdf#page=96). Public manual sections 2, 24 and 42 read 2026-12-12 UTC. Section 42 documents the supported versions and encodings in the import dialog, the file and main-person selections, and the completion counts. Sections 2 and 24 show how to open the new-tree screen. The review covers the published instructions without a signed-in import test.
 - **S153:** Jasmin Riegler, CompGen, [Neue Vortragsreihe : „SHFam Online-Forum Familienforschung“](https://www.compgen.de/2026/05/neue-vortragsreihe-shfam-online-forum-familienforschung/) (14 May 2026). Public community blog post read 2026-12-12 UTC. Riegler describes a demonstration of the module and presents it as an option for transferring GEDCOM data to the shared Family Tree and checking for duplicates. The article gives no supported file-size limit or guarantee of a whole-tree transfer.
-- **S154:** FamGEN, [FamGEN – API-Schnittstelle von FamilySearch](https://famgen.de/api/). Public module workflow and authentication documentation read 2026-12-12 UTC. It documents account authorization, loading data from GEDCOM, duplicate prechecks, and separate create and update operations in the shared Family Tree. The review used the documentation without signing in or testing a transfer.
+- **S154:** FamGEN, [FamGEN – API-Schnittstelle von FamilySearch](https://famgen.de/api/). Public module workflow and authentication documentation read 2026-12-12 UTC. It documents account authorization, loading data from GEDCOM, duplicate prechecks, and separate create and update operations in the shared Family Tree. The review used the documentation without signing in or testing a transfer. Retrieved 2026-12-20 UTC. Login & Authentifizierung, second bullet, and So nutzen Sie die API (Workflow), steps 1 and 4.
 - **S155:** FamGEN, [FamGEN · FamilySearch API, German module](https://famgen.eu/api_ge.html). Public signed-out module interface read 2026-12-12 UTC. The interface shows the person selector, **Vorkontrolle FS-Update** in area 4, and **Login**. No account connection, duplicate query or profile write was tested.
 - **S156:** Steve Little, Vibe Genealogy, [Fun Prompt Friday: “Fable, Make Something Incredible”](https://vibegenealogy.ai/p/fun-prompt-friday-fable-make-something-incredible-kinfolk-observatory) (13 November 2026). Public community post's Your turn section read 2026-12-12 UTC. Little advises exporting a copy that omits living people before giving the file to an AI chat. The review covers that advice. File ingestion and the prevalence of exclusion options were outside its scope.
 - **S157:** Gramps Project, [Gramps 6.0 Wiki Manual – Manage Family Trees](https://gramps-project.org/wiki/index.php/Gramps_6.0_Wiki_Manual_-_Manage_Family_Trees). Public Export Assistant and GEDCOM export sections read 2026-12-12 UTC. The Living Filter offers a separate exclusion option alongside name replacement and describes living status as an estimate that should be checked. The review used the manual without running an export.
@@ -208,6 +208,16 @@
 - **S161:** Hermann Hartenthaler, [ChatGPT “spricht” GEDCOM – Möglichkeiten und Grenzen für die Genealogie](https://discourse.genealogy.net/t/chatgpt-spricht-gedcom-moeglichkeiten-und-grenzen-fuer-die-genealogie/815635) (reply 17, 8 May 2023). Public forum reply read 2026-12-12 UTC. The sample header declares 5.5 and the reply says webtrees discarded the intervening blank lines. The review covers the posted example without testing the importer.
 
 - **S162:** FamilySearch Developer Center, [GEDCOM X](https://developers.familysearch.org/main/docs/gedcom-x). The public guide’s definition and FamilySearch API paragraph were read 2026-12-19. The guide identifies the API’s data model and serialization as GEDCOM X. It does not specify the version or content of a file written by a separate converter.
+
+- **S163:** [www.beholdgenealogy.com — gedcomfilefinder.php](https://www.beholdgenealogy.com/gedcomfilefinder.php). Retrieved 2026-12-20 UTC. GEDCOM File Finder Version 2.0, introduction, Folders to Look in, Control Buttons and Results Area
+
+- **S164:** [famgen.de — gedcom gen](https://famgen.de/gedcom_gen/). Retrieved 2026-12-20 UTC. Funktionsumfang §4 and So funktioniert der GEDCOM-Generator, steps 1–5. The three controls are visible in areas 1–3 of the signed-out generator. Retrieved 2026-12-20 UTC. Funktionsumfang §6, GEDCOM-Export und Stammbaumkontrolle, and Technische Voraussetzungen und Hinweise. The export control is in area 4 of the signed-out generator.
+
+- **S165:** [www.archion.de — forschung](https://www.archion.de/de/hilfe-kontakt/forschung). Retrieved 2026-12-20 UTC. Wie finde ich das richtige Kirchenbuch?, final paragraph, and Wie öffne ich ein Kirchenbuch?, access note. Kann ich ARCHION testen? describes the free Dippach examples
+
+- **S166:** [famgen.eu — api en](https://famgen.eu/api_en.html). Retrieved 2026-12-20 UTC. Area 5, Fetch (ancestors / descendants / focus person), and area 15, Directory / Archive / Evaluations
+
+- **S167:** [Not Quite](https://www.beholdgenealogy.com/blog/?p=3928). Retrieved 2026-12-19 UTC. Exact excerpt preserved in the original published post input
 
 ## Credits
 
@@ -269,3 +279,8 @@
 - Steve Little and the Gramps Project, cited as S156–S157 — third-party advice and export documentation paraphrased with attribution (adapted)
 - alexey-n-chernyshov and the Gramps Project, cited as S158–S159 — third-party advice and backup documentation paraphrased with attribution (adapted)
 - Hermann Hartenthaler, cited as S160–S161, with S160 read in the [CompGen forum republication](https://discourse.genealogy.net/t/chatgpt-spricht-gedcom-revolutionaere-moeglichkeiten-fuer-die-genealogie/815266) — CC BY 4.0 for the CompGen article and attributed paraphrase of the forum reply (adapted)
+- `www.beholdgenealogy.com` — gedcomfilefinder.php (S163) — Source material paraphrased with attribution (adapted)
+- famgen.de — gedcom gen (S164) — Source material paraphrased with attribution (adapted)
+- `www.archion.de` — forschung (S165) — Source material paraphrased with attribution (adapted)
+- famgen.eu — api en (S166) — Source material paraphrased with attribution (adapted)
+- Not Quite (S167) — Source material paraphrased with attribution (adapted)

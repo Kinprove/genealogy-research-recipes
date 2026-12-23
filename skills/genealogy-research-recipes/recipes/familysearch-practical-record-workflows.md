@@ -51,6 +51,8 @@ checks the visibility choice. The cited tutorials date from 2014–2026; confirm
 labels when running a workflow. The artifact columns and checks below are the durable procedure. Tree changes require
 an established identity or correction basis; unresolved candidates stay in the working packet.
 
+Based on the available excerpt, before editing a shared Family Tree profile, check whether it is marked read-only and whether the intended edit is available to you. If contributor editing is blocked, keep the proposed correction, the supporting evidence and the intended person ID in your local worklist. This guidance is based on the available excerpt. [S378], [S208]
+
 FamilySearch's Terms of Use (updated 2023-09-01) forbid using software to bulk-download, scrape or
 harvest the site's content without prior written permission, and separately forbid circumventing
 its controls or usage rules [S60]. So when asked to check every entry in a film, read it image by
@@ -112,6 +114,10 @@ When recording a Tree event, keep the church or cemetery in the place text and c
 ### 2. Audit holdings after a failed name search
 
 **Trigger:** Records search finds nothing suitable, or you need to know what remains unsearched.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before entering the query, verify that only the public historical place name goes to FamGEN Ortssuche and its stated GeoNames lookup route, and verify the exact place information the route returns. Clear all identifying data before submission and obtain permission from each living person whose information would be disclosed. Keep person names, private locations, person-linked coordinates and identifying results local. If any destination, field, response scope or clearance is unknown, keep the comparison local. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For an ambiguous historical locality, enter its public place name in a blank FamGEN **Ortssuche** form and select **Ortsname prüfen**. Compare the GeoNames candidates by country, state and county. Keep plausible matches in your local worklist until you can verify the jurisdiction at the event date. Leave the map and Catalog handoffs pending while their destinations or transmitted fields are unverified. [S374 @2026-12-22] [S375 @2026-12-22]
 
 1. Search the Catalog by the standardized locality of a known event.
 2. Check parent and historical jurisdictions separately; expand each relevant record category.
@@ -621,6 +627,8 @@ by collection type, place and date. Open the collection page and use its own sea
 offered, to keep the indexed query scoped to that collection [S143 @2026-11-21], [S144 @2026-11-21],
 [S135 @2026-11-21].
 
+Based on the available excerpt, when a subscription site lists a record you need, compare its locality, years and record type with the FamilySearch collection listing. Use any volume and entry references to check that the same entry is present. Record separately whether you found an index entry and whether the corresponding image opened through authorized access. This guidance is based on the available excerpt. [S376]
+
 Read the collection description and open **How to Use This Collection** for its Research Wiki
 guide. Check which series, places and years are included. Use any search tips and sample images
 provided to choose fields or browsing waypoints. Record the collection URL and its relevant
@@ -678,6 +686,10 @@ For a couple’s children, search indexed Records with the principal name blank.
 When a quoted full name narrows the search [S337 @2026-12-12], read the matched words before
 recording an exact name match. The quoted **Name** search can return the surname first. A quoted
 **Keywords** search can include an intervening word between the name parts [S176 @2026-12-12].
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting to FamilySearch Full Text Advanced Search, verify and clear the exact quoted terms, including any names, and all active place, year, collection and record-type filters. Clear every identifying detail and obtain additional permission from each living person whose information would be disclosed. Keep the query local if its scope or clearance is unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Based on the available excerpt, a *Family Tree Magazine* article tried joining quoted terms with `AND` to narrow a Full Text query. With the filters fixed, run the quoted `AND` query in **Advanced Search**. Compare it with the saved plain and individually plus-prefixed runs. Read the matched passages, note hits containing only one term, and record what happened for that query. This guidance is based on the available excerpt. [S376]
 
 When a word may end several ways, put an unquoted `*` after its stable beginning and compare
 the hits with the plain query. Read the matching passages to see whether the broader endings
@@ -968,6 +980,8 @@ adopting its speculation about hint algorithms or a universal source-object stru
 ### 15. Detach a wrong source and inspect copied facts
 
 For a compiled-family lead, search the title *Family Group Record Collection—Archive Section, 1942–1969*. FamilySearch’s 2013 guide describes sheets arranged by family surname and then head of family [S93]. Follow the current catalogue or collection entry to the sheets actually available and preserve the submitter and references. Keep the sheet’s family assertions separate from the records it cites [S97].
+
+For an oral-history pedigree in FamilySearch Genealogies, save its locator and cite it as a derivative of an interview. Cite the recording for a passage only after matching it to the derivative, confirming the speaker and hearing the passage under verified access and release terms for that listener and purpose, even if the narrator is deceased. If you have only the pedigree or a transcript, cite the version you examined and leave the speaker’s exact words and the reported relationship open for comparison. [S373]
 
 When following an older CET discussion, look for **User Trees**: the official feedback group announces the retirement of the CET terminology [S92 @2026-11-16]. Use the User Tree route and its controls described below; the older label is not a separate current tree product [S96 @2026-11-16].
 
@@ -1323,7 +1337,7 @@ FamilySearch restricts additions to those profiles [S208 @2026-12-11], including
 addition reported by James Tanner [S207† @2026-12-11]. If the banner is present, keep the item and
 the intended PID in the working packet.
 
-**Privacy gate:** <!-- privacy-gate: upload, publish --> An image, document, title, tag or comment can disclose the identities or relationships of living people to FamilySearch or to everyone who can see the Memory. Answer the privacy gate in `SKILL.md` before adding the material or associating it with a profile. Before selecting a photo or document that contains interview material, apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing), even if the narrator is deceased. Verify that the current release covers the exact excerpt or transcript, its initial deposit and contributor-only audience on FamilySearch, and its association with the intended profile. Keep the file local if any of that scope is unknown or outside the release.
+**Privacy gate:** <!-- privacy-gate: upload, publish --> An image, document, title, tag or comment can disclose the identities or relationships of living people to FamilySearch or to everyone who can see the Memory. Answer the privacy gate in `SKILL.md` before adding the material or associating it with a profile. Before selecting a photo or document that contains interview material, apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing), even if the narrator is deceased. Verify that the current release covers the exact excerpt or transcript, its initial deposit and contributor-only audience on FamilySearch, and its association with the intended profile. Keep the file local if any of that scope is unknown or outside the release. If the item contains, depicts or links to interview material, also verify before entering any title, description or place that the current interview release covers identifying the narrator through that exact wording for its audience, even if the narrator is deceased. Leave the wording out or keep the item pending if it does not.
 
 Upload an identified photo or document from the deceased subject’s **Memories > Add Memories**.
 Give it a descriptive title and record where the item came from and what supports the identification.
@@ -1637,7 +1651,7 @@ attributed claim. Never use facial resemblance as identity evidence.
 
 ### Review a Memory batch and its audience
 
-**Privacy gate:** <!-- privacy-gate: upload --> A batch upload sends the files, their embedded metadata, and the details you enter to FamilySearch. Clear the full selection before adding files, with permission for any living person shown or named. Before selecting or dropping any files, apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing) to each interview in the prospective batch, even if its narrator is deceased. Verify that the narrator’s release covers the exact recording or excerpt, its deposit on FamilySearch and the intended audience, including the initial contributor-only upload. If the consent basis is unknown or the terms fail to cover that use or audience, keep the file local and exclude it from the prospective batch before selecting or dropping files.
+**Privacy gate:** <!-- privacy-gate: upload --> A batch upload sends the files, their embedded metadata, and the details you enter to FamilySearch. Clear the full selection before adding files, with permission for any living person shown or named. Before selecting or dropping any files, apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing) to each interview in the prospective batch, even if its narrator is deceased. Verify that the narrator’s release covers the exact recording or excerpt, its deposit on FamilySearch and the intended audience, including the initial contributor-only upload. If the consent basis is unknown or the terms fail to cover that use or audience, keep the file local and exclude it from the prospective batch before selecting or dropping files. If the item contains, depicts or links to interview material, also verify before entering any title, description or place that the current interview release covers identifying the narrator through that exact wording for its audience, even if the narrator is deceased. Leave the wording out or keep the item pending if it does not.
 
 Recheck the upload route after excluding or deferring any file. If only one file remains and the intended entry point is a person’s page, use the [single Memory upload checks](#17-reuse-one-documentary-source-across-the-people-it-names) for that exact file and person ID. Before selecting the file, clear the profile association and, when it contains interview material, verify the release for that exact association and audience. Hold selection if that permission is unresolved. After saving, verify the exact profile link in both directions before relying on the upload.
 
@@ -1664,6 +1678,18 @@ Before any batch viewer request, use the [local association check](#inspect-a-me
 **Privacy gate:** <!-- privacy-gate: contact --> A viewer-check request can disclose the Memory URL and family associations to the recipient. Hold the link if the recipient’s reachable associations or identifying details cannot be established and cleared. Before contacting a viewer, answer the privacy gate in `SKILL.md` for the verified locator, file, title and reachable identifying details. Apply the [interview release check for this viewer and route](#clear-reachable-interviews-for-a-viewer-check) to each request. Obtain the user’s approval for that exact recipient, channel and message. Send only the approved locator and access question.
 
 Reuse a grant or denial from the visibility-change workflow only if it meets the [current viewer check requirements](#use-a-current-viewer-access-result). If a check is still needed, contact a cleared viewer. For an item approved and saved as Public, ask a cleared non-contributor without Family Group access to open the exact item. For each approved group in the saved audience, ask a cleared non-contributor whose access can come only through that group to open it. Record each audience separately and mark access unverified when a cleared, independent viewer is unavailable. Use the [restricted removal workflow](#remove-an-unsafe-memory-association) if an unsafe association blocks verification. Additions or reattachments stay pending until the applicable access checks succeed and the tag or album change is separately cleared.
+
+#### Rename a saved photo
+
+Use this for a photo already saved in the Gallery. Finish or cancel any pending batch upload first.
+
+**Privacy gate:** <!-- privacy-gate: publish --> Before entering the new title in FamilySearch Memories, obtain explicit authorization for the exact saved photo, its complete contents, the replacement title and the verified contributor-only audience. Clear every identifying detail in the title and item for that destination and audience, and obtain additional permission from each living person whose information would be disclosed. Keep the correction local if the item, audience or clearance is unverified. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details. If the item contains, depicts or links to interview material, also verify before entering any title, description or place that the current interview release covers identifying the narrator through that exact wording for its audience, even if the narrator is deceased. Leave the wording out or keep the item pending if it does not. Before opening a route that displays the photo, apply the [interview reading check](#clear-reading-for-an-interview-check) and verify under the [saved Memory checks](#check-a-saved-memory-before-contacting-viewers) that FamilySearch may keep storing any interview text it shows. Keep the rename pending if either cannot be verified. If any removal of access is still unverified for this photo, even with no record of unwanted access, first run the [access checks for removed audiences](#verify-access-after-changing-visibility), and keep the rename pending until every required removal is verified. For a photo with a record of unwanted access, also run the [same-account rechecks](#recheck-previously-exposed-accounts) before entering the identifying title. Require a current denial from each verified account that should remain excluded, and keep the rename pending if any required denial cannot be verified.
+
+If a saved photo displays only an uninformative filename as its title, verify the exact Memory, its complete contents and its verified contributor-only visibility with no Family Groups. Only the original contributor can edit the title. In **Memories > Gallery**, open the verified photo, choose **Edit** beside the title, enter the cleared descriptive title and select **Save Changes**. Reopen the same Memory and verify the saved title and contributor-only setting. [S379 @2026-12-22]
+
+If the reopened Memory shows Public, any Family Group, a wider audience than approved or a visibility you cannot verify, pause further sharing, alert the user and follow the [authorization, restriction and readback steps](#check-a-saved-memory-before-contacting-viewers), even with no record of unwanted access. If the saved title differs from the cleared title, tell the user and keep the rename pending until a correction is cleared, authorized and verified.
+
+Earlier denials predate the new title. After saving, repeat the separately cleared [access checks for removed audiences](#verify-access-after-changing-visibility) for every audience removed from this photo, even one that passed before. For a photo with a record of unwanted access, also repeat the [same-account rechecks](#recheck-previously-exposed-accounts). Record access as unverified and keep dependent sharing on hold if any required denial cannot be confirmed. If an excluded account can still open the photo, [act on the failed restriction](#act-on-a-failed-restriction).
 
 #### Tag a person in a photo
 
@@ -1839,7 +1865,7 @@ If a restriction on another contributor’s original is needed and the request i
 
 ### Write a story with photos
 
-**Privacy gate:** <!-- privacy-gate: upload, link, publish --> A story’s title, text and images can name or depict living people. They go to FamilySearch and can be visible to the selected audience. Answer the privacy gate in `SKILL.md` for the story, each photograph and the intended audience before entering text, adding images, or choosing the visibility and Family Groups. Include each exact photo and its saved or proposed details and any profile or album associations it could expose. For a new or recreated story containing interview text, apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing) before entering any of that text, even if the narrator is deceased. Verify that the narrator’s release covers the exact excerpt or transcript and its initial deposit on FamilySearch with the approved contributor-only setting. Keep the text local and the story pending if that use is unknown or outside the release.
+**Privacy gate:** <!-- privacy-gate: upload, link, publish --> A story’s title, text and images can name or depict living people. They go to FamilySearch and can be visible to the selected audience. Answer the privacy gate in `SKILL.md` for the story, each photograph and the intended audience before entering text, adding images, or choosing the visibility and Family Groups. Include each exact photo and its saved or proposed details and any profile or album associations it could expose. For a new or recreated story containing interview text, apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing) before entering any of that text, even if the narrator is deceased. Verify that the narrator’s release covers the exact excerpt or transcript and its initial deposit on FamilySearch with the approved contributor-only setting. Keep the text local and the story pending if that use is unknown or outside the release. If the item contains, depicts or links to interview material, also verify before entering any title, description or place that the current interview release covers identifying the narrator through that exact wording for its audience, even if the narrator is deceased. Leave the wording out or keep the item pending if it does not.
 
 Before using **Add Image**, check how pairing each proposed photo with the story could identify an interview narrator. Include Gallery photos and check their captions, profile tags and other reachable associations together with the story excerpt for the intended audience. Apply the [interview release rules](family-interviews-and-oral-tradition.md#get-consent-before-recording-and-authorization-before-sharing), even if the narrator is deceased and the photo contains no interview text. If the combination can identify the narrator, verify that the release permits that identification for the intended audience and use. Leave the photo unattached if the permission or reachable information cannot be established.
 
@@ -1888,6 +1914,8 @@ before accepting the identity shown on the profile [S107 @2026-11-18], [S109 @20
 Open the attached **Sources** entry and look for the document or a citation that locates it
 [S206 @2026-12-11]. If the entry gives only a label such as “Personal Information,” keep the
 associated fact unverified [S205 @2026-12-11].
+
+Based on the available excerpt, if Family Tree displays a notice about missing source attachments, record what the notice refers to in your worklist. Check the contributor’s explanation for a citation you can follow, and keep the claim provisional until you inspect the evidence. This guidance is based on the available excerpt. [S377]
 
 To audit a displayed death date, open the pencil beside **Death** in **Details** and inspect the
 sources tagged to that event [S325 @2026-12-12], [S353 @2026-12-12]. Open the underlying
@@ -2009,6 +2037,14 @@ minimum approved living-person details in the user’s private tree until the li
 deceased relative. Link to the corresponding shared profile when the records confirm it. Extend
 other supported branches for additional relationship paths and leave an unresolved link open
 [S107 @2026-11-18].
+
+### Verify a shared spouse association through FamGEN
+
+**Privacy gate:** <!-- privacy-gate: link --> Verify the official FamGEN app and FamilySearch consent, exact public deceased-only profile and response scopes, marriage assertion, both PIDs, reason and all exposed citations or family details. Exclude living-person information and obtain any required permission for separately identifying account data. Require the user’s explicit authorization for the exact shared-tree relationship and audience before any submission. Keep the link local if any condition is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+FamGEN’s documentation describes linking people in FamilySearch. [S380 @2026-12-20]
+
+When two approved public profiles of deceased spouses are independently identified and the underlying marriage is documented, reconcile both PIDs locally. Verify the app’s current authenticated controls and the exact access and write scopes before preparing the link. If either scope is unresolved, use the local worklist. Check the existing authorized relationship and both spouse PIDs before preparing a write. If the correct relationship already exists, record it and skip submission. After clearing the checkpoint and obtaining approval for the exact shared-tree edit, use the verified spouse-link operation with the two approved PIDs and evidence-based reason. Check the returned status and independently reopen the authorized shared-tree profile for the spouse PID. Verify that any existing children’s parent links remain correct within the approved access scope. On an error or unclear result, check the existing association before retrying. Leave the change pending if the saved link cannot be verified. [S380]
 
 ### Share living profiles with a family group
 
