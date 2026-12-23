@@ -139,6 +139,10 @@ given parish.
 
 - **S88:** [biblietcie.ca — aide et soutien](https://biblietcie.ca/aide-et-soutien/). Retrieved 2026-12-21 UTC. Public source text
 
+- **S89:** [BAnQ, Généalogie Québec (sur place seulement)](https://www.banq.qc.ca/plateformes-numeriques/genealogie-quebec/). On-site-only access notice read 2026-12-20. Exact entry conditions remain unverified.
+
+- **S90:** [Institut Drouin, How to use Genealogy Quebec’s new search engine](https://www.genealogiequebec.com/blog/en/2024/09/26/how-to-use-genealogy-quebecs-new-search-engine/). Basic search documentation read 2026-12-20, including names, birth year, result roles and breadth. No search submitted.
+
 ## Credits
 
 - Roberta Estes, cited as S83 — Third-party content, with rights retained by its owner and the account paraphrased (adapted)
@@ -168,3 +172,5 @@ given parish.
 - MyHeritage Accelerates Publication of Content, Adds 74 Collections with 130 Million Historical Records (S86) — Source material paraphrased with attribution (adapted)
 - biblietcie.ca — genealogie quebec (S87) — Source material paraphrased with attribution (adapted)
 - biblietcie.ca — aide et soutien (S88) — Source material paraphrased with attribution (adapted)
+- BAnQ, Généalogie Québec (sur place seulement) (S89) — Source material paraphrased with attribution (adapted)
+- Institut Drouin, How to use Genealogy Quebec’s new search engine (S90) — Source material paraphrased with attribution (adapted)

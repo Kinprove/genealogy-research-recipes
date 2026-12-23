@@ -24,6 +24,8 @@ Treat a database search and an archives search as separate searches.
 
 Open the A to Z database list from **Search** and compare the relevant collections with those already searched elsewhere. Compare their scope before treating them as duplicate coverage [S1 @2026-12-11] [S2 @2026-12-11]. Search the chosen American Ancestors database for the named ancestor.
 
+A published travel article describes a central American Ancestors landing page for Revolution-era guides and record collections. Check whether the page and the applicable collection are available for the target question. Record the collection coverage before interpreting a miss. [S8]
+
 ## Find digitized manuscript material
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> A named manuscript query sends the subject’s name and any identifying terms to the Digital Library & Archives or the Wyner Center’s finding-aid search. Clear the gate before entering data about anyone who may be living.

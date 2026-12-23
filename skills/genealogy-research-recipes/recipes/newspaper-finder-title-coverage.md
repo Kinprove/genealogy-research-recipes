@@ -10,7 +10,7 @@ guardrails: [{"id": "NEWSPAPER-FINDER-TITLE-COVERAGE-01", "text": "A listed year
 handoff: ["newspapers-com-search-recovery", "historical-newspaper-section-search", "local-repository-uncatalogued-holdings"]
 checked: "2026-11-20"
 checked_basis: "Read 2026-11-20"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Newspapers", "order": 3830}
 ---
 
@@ -23,6 +23,7 @@ Use this recipe when the target town or title is known and you need to find an o
 - Find titles by locality and year
 - Compare hosts and confirm the issue
 - Find holdings beyond Newspaper Finder
+- Check Eastern Cape newspaper issues
 - Distinguish a publication break from a holdings gap
 - Handoffs
 
@@ -53,6 +54,12 @@ When a Google News Archive listing omits the publication place, open the front-p
 ## Find holdings beyond Newspaper Finder
 
 For a U.S. title, search the Library of Congress **Directory of U.S. Newspapers in American Libraries** by title or publication place. Use its publication dates, place and links to preceding and succeeding titles to identify which paper and masthead to look for on the target date. Follow any digitized-issue or holding-library links and compare their issue or holdings lists against the title's publication span. If two papers shared a masthead, keep their runs separate by publication place and title record [S5 @2026-11-22] [S6 @2026-11-22] [S7 @2026-11-22] [S8 @2026-11-22] [S9 @2026-11-22].
+
+Record the publication place, publisher and first and last publication years where the catalogue gives them. When a candidate issue names its publisher, compare that imprint with the title record alongside the issue’s place and date. [S75]
+
+Read the dates on each publishing statement separately from the newspaper’s publication span. A new statement can reflect a change of place. If no dated statement identifies the publisher for the target issue, check that issue’s masthead or publisher’s statement. Leave the attribution open if you find no evidence for that date. [S77] [S75]
+
+On 21 December 2026, the South Carolina holdings page for *The Bamberg Herald* displayed “No holding information available.” Record library holdings for 20 July 1899 as unknown and log the digitized-issue check separately. Leave the issue unresolved until a dated copy, an issue-level listing or an explicit repository holding confirms it. [S76]
 
 To find German-language newspapers published in Pennsylvania, open **Advanced Search** in the directory. Set **State/Province (Geographic Coverage)** to **Pennsylvania** and **Language** to **German** [S46 @2026-12-12] [S47 @2026-12-12] [S48 @2026-12-12]. Open a matching title's **Libraries that Have It** tab to check for holdings that cover the target date, even if Chronicling America has no digitized match [S47 @2026-12-12].
 
@@ -117,6 +124,16 @@ If the newspaper title is still unknown, submit a cross-title full-text query us
 **Peel’s Prairie Provinces.** In the University of Alberta Library’s *Newspapers* list, search titles and places or filter by language, province or city. Compare the listed digitized issues with the publication span. Follow the title to its filtered Internet Archive issues, then narrow by year [S69 @2026-12-19]. The *Bassano News* title link leads to the 5 January 1910 issue, TBN_1910010501 [S69 @2026-12-19] [S70 @2026-12-19]. For a full-text search across the collection, use **Search text contents** with public terms that together do not identify anyone living or possibly living. Narrow by newspaper under **Subject** [S71 @2026-12-19].
 
 **Ottawa titles in Google News Archive.** In **All Newspapers**, check *Ottawa Citizen* and *The Ottawa Daily Citizen* as separate listings. Record the title used for the target date and verify that date in the issue list or on a scan before marking either host run as covering the issue [S27 @2026-12-19].
+
+## Check Eastern Cape newspaper issues
+
+Cory Library’s alphabetical surname card index to *Graham’s Town Journal* lists birth, marriage and death notices and other entries. It includes events in Grahamstown, Lower Albany, Fort Beaufort, King William’s Town, Peddie and Queenstown. The library’s guide gives no complete date range for the index and lists no equivalent index for *Grocott’s Penny Mail*. [S78 @2026-12-22]
+
+**Privacy gate:** <!-- privacy-gate: contact --> Verify what Cory Library’s front-desk staff receive or retain from your introduction, identification and exact Researcher’s Form entries, who can access those details and what access check-in provides. Clear all identifying data in those details for Cory Library before check-in and obtain separate permission from every living person whose information is included. Keep the work local if any of these checks remains unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For a planned visit, have the researcher bring identification. After the researcher verifies and approves the exact details disclosed, check in at Cory Library’s front desk and complete its Researcher’s Form describing the nature of the research. [S78 @2026-12-22]
+
+Look up the historical surname and use any issue reference to inspect the notice for the person, event and place. Record the *Journal*’s December 1831–1920 publication span separately from the dates indexed, issues held and issues inspected. Check index coverage for the target dates and issue availability before drawing conclusions from a surname miss. For *Grocott’s Penny Mail*, check holdings for the event window and browse the available issues. [S78]
 
 ## Distinguish a publication break from a holdings gap
 

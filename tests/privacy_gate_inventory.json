@@ -20352,6 +20352,258 @@
   "checkpoint": "An S 42 reproduction request sends the file or file-part locator, requested papers or pages, any required person or parcel identifiers and requester details to the Provincial Archives of Saskatchewan. Verify the exact receiving office, access, eligibility and return scope. Clear the complete request for that destination, including required contact or payment details, obtain any required living-person permission, and obtain the user’s explicit authorization for the exact copy request. Keep the request local if any condition remains unresolved."
  },
  {
+  "action": "Click **GO** when it turns blue to upload the GEDCOM.",
+  "checkpoint": "Verify the new RootsFinder tree’s visibility and invitees. Clear all identifying data in the exact GEDCOM and the selected root for that tree and audience, confirm your rights to share any third-party material, and obtain permission from each living person whose data is included. Clear these details before selecting the file or supplying the root, and confirm the same scope before clicking GO.",
+  "kind": "upload",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Scroll to the bottom and click **SAVE**.",
+  "checkpoint": "For other American AncesTREES hint changes, verify the tree, settings, and exact profile fields and values the change would send to American AncesTREES or each receiving provider. Verify the scope and visibility of returned hints, clear all identifying data for each destination, and obtain permission from each living person whose data would be sent.",
+  "kind": "third-party-tool",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Click the star below the profile header to start tracking",
+  "checkpoint": "Verify the exact tree and profile identifiers and tracking choice sent to RootsFinder or American AncesTREES. For a new request, also verify the exact profile fields and values sent to each receiving provider and the scope and visibility of returned hints. Clear all identifying data for each destination and obtain permission from each living person whose data would be sent.",
+  "kind": "request",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Open the Search Hint and check the collection and filled terms on the destination page.",
+  "checkpoint": "Verify the receiving host and redirects, the exact terms the link would prefill or transmit on opening, and the page it would return and your access to it. Clear all identifying values for each recipient and obtain permission from each living person whose information would be sent.",
+  "kind": "link",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Submit the cleared terms in the collection’s search form.",
+  "checkpoint": "Verify the named collection’s search form, the scope of its results, and your access. Clear every identifying query value for that Ancestry collection, including any names, dates, places, or relationships, and obtain permission from each living person identified in the query.",
+  "kind": "request",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Open the partner record link and inspect the item.",
+  "checkpoint": "For a partner record link in either service, verify the receiving host and redirects, the exact identifying fields or identifiers the link carries, the item or page it returns, and your access. Clear all identifying data for each recipient and obtain permission from each living person whose data would be sent.",
+  "kind": "link",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "select **FamilySearch** and its second, sharing checkbox, then click **SAVE**.",
+  "checkpoint": "Verify the intended American AncesTREES tree and FamilySearch account, the exact profiles, relationships, notes, and other fields that would go to FamilySearch Genealogies, and who could view them. Clear all identifying data for that archive and audience, and obtain permission from each living person whose data would be shared.",
+  "kind": "publish",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "sign in to the authorized FamilySearch account and sync the specifically approved tree",
+  "checkpoint": "Verify that the prompt goes to FamilySearch’s sign-in or registration page for the intended account. Verify the exact account details that page receives, the exact fields the intended American AncesTREES tree would send to FamilySearch Genealogies, their audience, and what confirmation the sync returns. Clear all identifying data for each destination and obtain permission from each living person whose data would be shared.",
+  "kind": "third-party-tool",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "sign in to the authorized FamilySearch account and sync the specifically approved tree",
+  "checkpoint": "Verify that the prompt goes to FamilySearch’s sign-in or registration page for the intended account. Verify the exact account details that page receives, the exact fields the intended American AncesTREES tree would send to FamilySearch Genealogies, their audience, and what confirmation the sync returns. Clear all identifying data for each destination and obtain permission from each living person whose data would be shared.",
+  "kind": "publish",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Use **Upload a source** in a new notebook or **Add sources** in an existing notebook to upload those files.",
+  "checkpoint": "Before uploading, verify rights for each whole file and confirm the receiving Gemini Notebook, its resulting source set and everyone with access. Clear all identifying data in the exact files and titles together with the notebook’s existing sources, notes and available chat history for that destination and audience. Obtain separate permission for any living person whose information is included, including associates. Where the [consumer-chat rule](ai-for-documentary-records.md#verification--privacy-discipline) applies, evaluate the combined material, filenames and all accessible notebook context for public suitability. If the rule requires a fresh temporary chat, verify that the actual notebook or conversation provides that mode and isolation. Keep the whole upload or question local if public suitability, required mode, isolation or clearance cannot be verified.",
+  "kind": "upload",
+  "recipe": "notebooklm-fan-club-source-audit.md"
+ },
+ {
+  "action": "Submit the question in that notebook’s Chat.",
+  "checkpoint": "Before sending, verify the destination Gemini Notebook Chat, its return scope and audience. Clear all identifying data in the exact question, selected records and notes, and available chat history together for that destination and audience. Obtain separate permission for any living person whose information is included. Where the [consumer-chat rule](ai-for-documentary-records.md#verification--privacy-discipline) applies, evaluate the combined material, filenames and all accessible notebook context for public suitability. If the rule requires a fresh temporary chat, verify that the actual notebook or conversation provides that mode and isolation. Keep the whole upload or question local if public suitability, required mode, isolation or clearance cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "notebooklm-fan-club-source-audit.md"
+ },
+ {
+  "action": "Enter a request for a source citation for each finding and select **Save**.",
+  "checkpoint": "Before entering the instruction, verify the receiving Gemini Notebook Chat settings and who can access them. Clear all identifying data in the exact instruction together with the effective sources, notes and available chat history for that destination and audience. Obtain separate permission for any living person whose information is included.",
+  "kind": "third-party-tool",
+  "recipe": "notebooklm-fan-club-source-audit.md"
+ },
+ {
+  "action": "copy the relevant earlier messages into your research log",
+  "checkpoint": "Before writing identifying details into the research log, including the exact question, the selected material and earlier messages copied from Gemini Notebook, check what each entry contains and where the log is stored, including sync, sharing and everyone with access. Clear all identifying data in the exact entry for that destination and audience, and obtain separate permission for any living person whose information is included. If the user declines or any check is unresolved, keep those details out of the log and write only a non-identifying note.",
+  "kind": "export",
+  "recipe": "notebooklm-fan-club-source-audit.md"
+ },
+ {
+  "action": "Select **Save to note** to retain the answer and its clickable citations.",
+  "checkpoint": "Before saving an answer, verify the receiving Gemini Notebook, its resulting source set and who can access the note. Clear all identifying data in the complete answer, including quotations and citations, together with the effective records, notes and available chat history for retention in that notebook and use by that audience. Obtain separate permission for any living person whose information is included.",
+  "kind": "third-party-tool",
+  "recipe": "notebooklm-fan-club-source-audit.md"
+ },
+ {
+  "action": "Select **Convert** to add the note to **Sources**.",
+  "checkpoint": "Before conversion, verify the receiving Gemini Notebook’s **Sources** panel and who can access the new source or outputs that use it. Clear all identifying data in the whole note, its title and any citations together with the exact records, other notes and available chat history it can be used with, for that destination and audience. Obtain separate permission for any living person whose information is included. Where the [consumer-chat rule](ai-for-documentary-records.md#verification--privacy-discipline) applies, evaluate the note and all accessible notebook context for public suitability, and verify any required temporary-chat mode and isolation. Keep the note out of **Sources** if public suitability, mode or isolation cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "notebooklm-fan-club-source-audit.md"
+ },
+ {
+  "action": "Enter the URL in the Wayback Machine search box.",
+  "checkpoint": "Before sending a public page’s full original URL, including its path and query, to the Internet Archive’s Wayback Machine, clear every identifying detail in the address for that destination and obtain permission from each living person it identifies. Verify the exact return scope and any redirect before opening a selected capture.",
+  "kind": "third-party-tool",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "Follow the cleared navigation links",
+  "checkpoint": "The full archived or live destination address, including any identifying path or query, can be transmitted when a navigation link is opened. Verify and clear those exact details and every destination, including any redirects, before following the link. Restrict results to the authorized public material and keep access local if scope or permission is uncertain.",
+  "kind": "third-party-tool",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "Submit the exact-match CDX lookup with the entire original address URL-encoded as the single `url` value",
+  "checkpoint": "Before sending the full result URL and all its query values to the Internet Archive’s Wayback CDX endpoint (`/cdx/search/cdx`), clear every identifying detail for that destination and obtain permission from each living person identified. Verify a server-side filter on the literal original address, including its query values, that restricts the returned rows before submission. An exact CDX key can group different literal originals, and fl restricts fields rather than rows. Keep the lookup local if this literal return scope cannot be verified.",
+  "kind": "third-party-tool",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "select the snapshot time you need on the calendar",
+  "checkpoint": "Before opening a capture from the calendar, verify its exact replay address, the receiving host and any redirect, including a fallback to the live site. Clear every identifying path and query value for each destination and obtain permission from each living person identified. If the user declines or any check fails, leave the capture unopened.",
+  "kind": "link",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "open the replay from the CDX result and inspect it",
+  "checkpoint": "Before opening a replay from a CDX result, verify the exact replay address, its receiving host and any redirect, including a fallback to the live site. Clear every identifying path and query value for each destination and obtain permission from each living person identified. If the user declines or any check fails, leave the replay unopened.",
+  "kind": "link",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "open the verified replay and inspect it",
+  "checkpoint": "Before opening a Save Page Now success link or any other replay of the saved page, verify the exact replay address, its receiving host and any redirect, including a fallback to the live site. Clear every identifying path and query value for each destination and obtain permission from each living person identified.",
+  "kind": "link",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "Click “Save Page” only when the capture scope is verified.",
+  "checkpoint": "Before using Save Page Now, verify your authority to archive the page publicly. Clear every identifying detail in the full live URL, including its query, and in the page content for the Internet Archive’s public Wayback Machine archive. Obtain permission from each living person identified. Verify the form will capture only the approved page, with Save outlinks disabled if offered.",
+  "kind": "publish",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "Choose “Save Page Now” in the extension for the open page.",
+  "checkpoint": "Verify your authority to archive that page publicly, clear every identifying detail in its full URL, including its query, and its content for the Internet Archive’s public Wayback Machine archive, and obtain permission from each living person identified. Verify permission for the extension, all actual data transfers and receiving hosts, disable automatic sharing and saving before using it, and keep the extension disabled if its exact access scope cannot be verified.",
+  "kind": "publish",
+  "recipe": "wayback-genealogy-site-recovery.md"
+ },
+ {
+  "action": "search by historical parish under **Socken/arkivserie** in *Lantmäterimyndigheternas arkiv*",
+  "checkpoint": "The historical parish name goes to Lantmäteriet’s Historiska kartor detailed search for that parish in Lantmäterimyndigheternas arkiv. Before submitting, verify access and that search scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the lookup local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "historical-map-record-recovery.md"
+ },
+ {
+  "action": "select **akt** and search by that exact file reference",
+  "checkpoint": "The exact survey-file reference copied from the scanned register goes to Lantmäteriet’s Historiska kartor **akt** lookup for that file. Before submitting, verify access and the file lookup scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the reference local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "historical-map-record-recovery.md"
+ },
+ {
+  "action": "submit the request through Lantmäteriet’s **Ta del av allmän handling** form",
+  "checkpoint": "Lantmäteriet’s Ta del av allmän handling form receives the exact survey-file reference, the description of the specific sheet or record sought, and the reply email address. Before submission, verify that Lantmäteriet holds the file and can release the exact material sought. Clear all identifying data, including any names or property identifiers in the request, for submission to that form and obtain permission from any living person whose information would be sent. Keep the draft local if any check is unresolved.",
+  "kind": "request",
+  "recipe": "historical-map-record-recovery.md"
+ },
+ {
+  "action": "submit the deceased person’s name and any historical locality or year filters through the unified search box",
+  "checkpoint": "The deceased person’s name and any historical locality or year filters go to HeritageQuest Online’s unified homepage search. Before submitting, verify authorized access and which collections the query will cover with the active filters. Clear all identifying data for that destination and obtain permission from any living person whose information would be sent. Keep the query local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "heritagequest-online-collection-search.md"
+ },
+ {
+  "action": "search by title or author, or use publication year, subject or location",
+  "checkpoint": "The title, author name, publication year, subject or location you use goes to HeritageQuest Online’s Books publication search. Before submitting, verify authorized access and that the form searches publications using those fields. Clear all identifying data for that destination and obtain permission from any living person whose information would be sent. Keep the query local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "heritagequest-online-collection-search.md"
+ },
+ {
+  "action": "enter the city and state in **Publication Title** and the target year in **Residence Year**, then run the search",
+  "checkpoint": "The city, state and target year go to HeritageQuest Online’s City Directories search. Before submitting, verify authorized access and that the displayed fields search the collection for the intended locality and year. Clear all identifying data for that destination and obtain permission from any living person whose information would be sent. Keep the query local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "heritagequest-online-collection-search.md"
+ },
+ {
+  "action": "use the known census year and locality to navigate to the images",
+  "checkpoint": "The selected census year and locality may be sent to HeritageQuest. Verify authorized collection access, query scope and destination, and clear the exact locality and any identifying values for that lookup. Keep the work local if the scope or permission cannot be established.",
+  "kind": "third-party-tool",
+  "recipe": "heritagequest-online-collection-search.md"
+ },
+ {
+  "action": "submit the approved name and approximate birth year through Basic search",
+  "checkpoint": "Submitting a Genealogy Quebec Basic search sends the exact names, birth year or range and selected filters to the search service. Verify authorized access, the receiving service and any institutional proxy, and the precise search and results scope. Clear all identifying values for each destination and obtain required permission from anyone who may be living.",
+  "kind": "third-party-tool",
+  "recipe": "french-canadian-register-recovery.md"
+ },
+ {
+  "action": "submit the approved state, county or city, and enumeration district.",
+  "checkpoint": "Before submitting, verify access and the population schedule scope of the district search. Clear the exact state, county or city, and enumeration district and any identifying data for the official U.S. 1950 Census search. Obtain permission from anyone who may be living and whose information would be sent. Keep the query local if any check is unresolved. Verify the full returned household scope, not only the requested name, and keep the query local if that scope is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "ancestry-record-search-recovery.md"
+ },
+ {
+  "action": "Insert the drive into an accessible port, choose **Save → Save to this computer**, and select your USB drive to save the image as a JPG.",
+  "checkpoint": "Before choosing **Save**, verify that the library and collection permit copying and retaining the selected page from Ancestry Library Edition on your specific USB drive. Clear all identifying details on that page for that drive and obtain permission from anyone who may be living and whose details appear on the page. Leave the image in the viewer if access, destination or permission is unclear. Use a drive under the user’s control and verify that the saving path does not copy the image elsewhere.",
+  "kind": "export",
+  "recipe": "ancestry-record-search-recovery.md"
+ },
+ {
+  "action": "Select the viewer’s printer icon, set the print options for the intended page and choose **Continue** to print to the approved printer.",
+  "checkpoint": "If USB saving is unavailable for an open image, verify that the library and collection permit printing and retaining the selected Ancestry Library Edition page. Confirm the exact library printer and print queue, clear all identifying details on the page for that destination, and obtain permission from anyone who may be living and whose details appear on the page. Leave the image in the viewer if any check is unresolved. Confirm who can access the print queue, any retained spool file and the physical printout.",
+  "kind": "export",
+  "recipe": "ancestry-record-search-recovery.md"
+ },
+ {
+  "action": "submit each approved given-name form separately with the approved surname, locality and date filters.",
+  "checkpoint": "Before each online query, identify the exact historical index and its provider and verify authorized access, the fields used and the exact return scope. Clear the precise given-name form, surname, locality and date filters and all identifying data for that provider. Obtain permission from anyone who may be living and whose information would be sent. Keep the query local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "corpus-seeded-name-search.md"
+ },
+ {
+  "action": "ask the library or center whether it offers HeritageQuest Online and how patrons can access it.",
+  "checkpoint": "If the access instructions are unclear, verify the official inquiry channel of the specific library or Family History Center and limit the inquiry to general patron access. Clear your name and reply address if required, and all other identifying data, for that recipient. Obtain permission from anyone who may be living and whose information would be sent. Keep research subjects’ details local and leave access unconfirmed if the destination, scope or permissions are unclear. Obtain the user’s approval for the exact message before sending.",
+  "kind": "contact",
+  "recipe": "heritagequest-online-collection-search.md"
+ },
+ {
+  "action": "search Google Books for the approved title or subject terms.",
+  "checkpoint": "Before trying Google Books, verify access and the scope of its book search. Clear the exact title or subject terms, including any identifying names, for Google Books and obtain permission from anyone who may be living and whose information would be sent. Keep the query local if any check is unresolved.",
+  "kind": "third-party-tool",
+  "recipe": "heritagequest-online-collection-search.md"
+ },
+ {
+  "action": "check in at Cory Library’s front desk and complete its Researcher’s Form describing the nature of the research.",
+  "checkpoint": "Verify what Cory Library’s front-desk staff receive or retain from your introduction, identification and exact Researcher’s Form entries, who can access those details and what access check-in provides. Clear all identifying data in those details for Cory Library before check-in and obtain separate permission from every living person whose information is included. Keep the work local if any of these checks remains unresolved.",
+  "kind": "contact",
+  "recipe": "newspaper-finder-title-coverage.md"
+ },
+ {
+  "action": "submit the cleared follow-up in that notebook’s Chat.",
+  "checkpoint": "Verify the receiving Gemini Notebook Chat, the exact scope of its returned answer and citations, and everyone with access. Before submitting, clear all identifying data in the exact follow-up, including surnames and localities, together with the selected records, notes and available chat history for that destination and audience. Obtain separate permission from every living person whose information is included. Keep the work local if any of these checks remains unresolved. Include all accessible notebook material and earlier conversation context, clear the whole combination, and apply the existing consumer-chat rule when applicable.",
+  "kind": "third-party-tool",
+  "recipe": "notebooklm-fan-club-source-audit.md"
+ },
+ {
+  "action": "Open the verified RootsFinder **Search Hint**",
+  "checkpoint": "Verify the provider and collection reached from the RootsFinder Search Hint, including redirects, the exact query values and profile identifiers the link sends or prefills, the scope of the returned results and who can access them. Clear all identifying data for each recipient before opening the link and obtain separate permission from every living person whose information would be sent. Keep the work local if any of these checks remains unresolved.",
+  "kind": "link",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Submit the revised terms in the provider’s collection search form.",
+  "checkpoint": "Verify the receiving provider and its specific collection search form, the exact result scope and who can access it. Before submission, clear all identifying data in the revised query, including names, dates, places and relationships, for that provider and collection. Obtain separate permission from every living person whose information is included. Keep the work local if any of these checks remains unresolved.",
+  "kind": "request",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
+  "action": "Open the verified partner record link from the card",
+  "checkpoint": "Verify the partner host and redirects from the RootsFinder record hint, the exact record or profile identifiers and other values the link carries, the exact item and view it returns, and who can access it. Clear all identifying data for each recipient before opening the link and obtain separate permission from every living person whose information would be sent. Keep the work local if any of these checks remains unresolved.",
+  "kind": "link",
+  "recipe": "rootsfinder-ancestrees-hint-coverage.md"
+ },
+ {
   "action": "Search the Military Archives website’s global search by unit name, date range or record type.",
   "checkpoint": "Use only public unit titles, dates or record types in the Military Archives global search. Check its current scope, and clear the exact terms and destination through the [privacy gate](../SKILL.md#privacy-gate) if any identifying details would be sent. Keep uncleared terms local. If the user declines, do not run this search; open the likely collection’s catalogue without it.",
   "kind": "third-party-tool",

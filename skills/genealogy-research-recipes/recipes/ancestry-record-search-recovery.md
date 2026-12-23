@@ -10,7 +10,7 @@ guardrails: [{"id": "ANCESTRY-RECORD-SEARCH-RECOVERY-01", "text": "Keep three ob
 handoff: ["ai-for-documentary-records", "dna-match-outreach-staging", "evidence-proof-judgment"]
 checked: "2026-11-12"
 checked_basis: "Rechecked 2026-11-12"
-capabilities: {"browse": ["ancestry", "volksbund", "Pennsylvania State Archives", "Landesarchiv Berlin", "Szukaj w Archiwach", "Fold3", "Forces War Records", "Charleston County Public Library", "Digital Library of Georgia"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request", "third-party-tool"], "contact": []}
+capabilities: {"browse": ["ancestry", "volksbund", "Pennsylvania State Archives", "Landesarchiv Berlin", "Szukaj w Archiwach", "Fold3", "Forces War Records", "Charleston County Public Library", "Digital Library of Georgia"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request", "third-party-tool", "export"], "contact": []}
 router: {"section": "Genealogy websites and tree software", "group": "Ancestry", "order": 340}
 ---
 
@@ -20,6 +20,7 @@ router: {"section": "Genealogy websites and tree software", "group": "Ancestry",
 
 - Goal
 - Thirteen recovery methods
+- Check U.S. Public Records Index addresses
 - Check the saved record on each intended person
 - Find a researcher or locality helper
 - Prompt-craft and search log
@@ -132,6 +133,8 @@ years, localities or data. Record the collection and the recheck date, rather th
 carrying an old failure forward indefinitely.
 
 Sort by **Date Added** to identify collections introduced since the logged search date. Use the date-updated sort to check collections you already searched [S31 @2026-11-22] [S14 @2026-11-22]. Open each relevant collection and verify its holdings for the target place and date.
+
+Use the series title in a National Archives–Ancestry agreement announcement or scan-completion notice to identify the matching Card Catalog entry. The 2015 agreement allowed large collections to be published in segments. Check the collection description and browse inventory for the target place and dates. If coverage is unclear, record publication for that material as unconfirmed and limit any name-search miss to verified coverage. [S117]
 
 ### 5. Diagnose coverage inside the collection
 
@@ -273,6 +276,8 @@ an old tutorial; check the current field's instructions when a pattern is reject
 See also [Spelling Variations](https://help.ancestry.com/hc/en-us/articles/53933306665107-Searching-with-Spelling-Variations)
 and [Searching with Soundex](https://help.ancestry.com/hc/en-us/articles/53933287988883-Searching-with-Soundex).
 
+Test a draft wildcard pattern locally against each target spelling. `Mar??` requires five letters, so prepare a separate query for the four-letter spelling `Mara`. If the pattern uses `*`, check the instructions for the intended search field before using it. [S64]
+
 ### 9. Recover an index entry without the target's name
 
 **Trigger:** the right collection and locality exist, but variants still fail.
@@ -358,6 +363,16 @@ district's images on Ancestry or at the archive. An earlier address is a lead to
 check, and another year's district boundaries are not a substitute.
 See [NARA's 1940 address-to-district method](https://www.archives.gov/research/census/1940/start-research).
 
+On the National Archives’ official 1950 Census website, retrieved December 22, 2026, **Begin Search** opens a search with options for state, county or city, name and enumeration district. [S120 @2026-12-22]
+
+As of 22 December 2026, the site provides population schedule images for the United States and its territories, along with enumeration district maps and descriptions. [S120 @2026-12-22]
+
+The National Archives FAQ, checked on 22 December 2026, confirms that searching and downloading the 1950 census is free. [S121 @2026-12-22]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> Before submitting, verify access and the population schedule scope of the district search. Clear the exact state, county or city, and enumeration district and any identifying data for the official U.S. 1950 Census search. Obtain permission from anyone who may be living and whose information would be sent. Keep the query local if any check is unresolved. Verify the full returned household scope, not only the requested name, and keep the query local if that scope is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+The machine-generated name index can miss an entry visible on the schedule. After a name miss, use a 1950 enumeration district map to place the address. If you lack an address, browse an available city or telephone directory from around 1950 for a lead. Keep the name and street address in your local notes for comparison with the schedule. After separately clearing the district-query checkpoint, submit the approved state, county or city, and enumeration district. Browse the returned schedules, check the household against the address lead and record the district and pages you inspected. [S120] [S121]
+
 For the **1950 U.S. census**, inspect sheets numbered 71 onward as well as the
 ordinary sequence: these carry people enumerated out of order. The numbering jump
 does not establish that images are missing. This is a year-specific convention,
@@ -419,7 +434,19 @@ fixed previous/next-image offset always retrieves the other side.
 
 If a target volume is missing or blocked before you get a hit, use the collection’s **Source Information** to find the credited repository [S35 @2026-11-22]. Follow the repository pivot from the available excerpt by checking its own catalog for the same publication and adjacent volumes [S32 @2026-11-22]. Verify the edition and coverage there.
 
+If Ancestry credits the U.S. National Archives, compare the collection’s title and coverage with the series description already retrieved in the National Archives Catalog. Record the person or organization identified as the creator or maintainer separately from the holding repository. Leave the creator unresolved if you cannot confirm the series match or the description identifies only the repository. Use the gated National Archives finding-aid workflow for any identifying catalog query. [S122]
+
+If a series is blocked online, check whether the restriction covers online publication or public access more broadly. Verify reading-room access for the exact series with the holding unit’s guidance and leave access unconfirmed if the guidance is unclear. The National Archives’ reading-room rules, checked on 20 December 2026, require staff approval before imaging records, including the safety and declassification checks. Verify copyright and other use restrictions separately, including permission for any planned republication. [S123 @2026-12-20]
+
 If access stops at a paywall, identify the exact collection and its scope from the Card Catalog without a paid membership [S29 @2026-11-22]. Use the signed-out route from the available excerpt if the catalog opens in that state [S53 @2026-11-22]. Carry the title and coverage into the library or repository lookup.
+
+**Privacy gate:** <!-- privacy-gate: export --> Before choosing **Save**, verify that the library and collection permit copying and retaining the selected page from Ancestry Library Edition on your specific USB drive. Clear all identifying details on that page for that drive and obtain permission from anyone who may be living and whose details appear on the page. Leave the image in the viewer if access, destination or permission is unclear. Use a drive under the user’s control and verify that the saving path does not copy the image elsewhere. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+ProQuest’s Ancestry Library Edition guide, checked on 20 December 2026, describes saving an open image to a USB drive. Before choosing **Save**, verify that the library and collection permit copying and retaining the selected page from Ancestry Library Edition on your specific USB drive. Clear all identifying details on that page for that drive and obtain permission from anyone who may be living and whose details appear on the page. Leave the image in the viewer if access, destination or permission is unclear. Insert the drive into an accessible port, choose **Save → Save to this computer**, and select your USB drive to save the image as a JPG. Open the saved file to verify that it is readable and shows the intended page. [S124 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: export --> If USB saving is unavailable for an open image, verify that the library and collection permit printing and retaining the selected Ancestry Library Edition page. Confirm the exact library printer and print queue, clear all identifying details on the page for that destination, and obtain permission from anyone who may be living and whose details appear on the page. Leave the image in the viewer if any check is unresolved. Confirm who can access the print queue, any retained spool file and the physical printout. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+For an index-only item already on the **Discoveries Page**, the same guide describes **Printer Friendly** for reviewing the indexed details. If USB saving is unavailable for an open image, verify that the library and collection permit printing and retaining the selected Ancestry Library Edition page. Confirm the exact library printer and print queue, clear all identifying details on the page for that destination, and obtain permission from anyone who may be living and whose details appear on the page. Leave the image in the viewer if any check is unresolved. Select the viewer’s printer icon, set the print options for the intended page and choose **Continue** to print to the approved printer. Check the printout for legibility and the intended page. [S124 @2026-12-20]
 
 Identify the site that hosts the record image before suggesting a membership change [S60 @2026-12-11]. World Explorer covers Ancestry’s U.S. and international records [S61 @2026-12-11]. The U.S. All Access membership adds Fold3 and Newspapers.com Publisher Extra [S62 @2026-12-11]. When a partner site blocks the image, check whether the user’s specific plan includes that partner access before suggesting a separate subscription.
 
@@ -430,6 +457,12 @@ If you are working without a paid membership, open **Free Index Collections**. U
 If the older Ancestry VA index misses a known deceased veteran, check the newer **BIRLS Death File** at BIRLS.org and log the edition searched [S47 @2026-11-22] [S48 @2026-11-22]. The edition comparison from the available excerpt distinguishes the earlier Ancestry release from the newer VA release that covers more years [S46 @2026-11-22] [S47 @2026-11-22]. Treat a BIRLS hit as an index lead to a VA benefits file [S48 @2026-11-22].
 
 For early U.S. Navy service, compare the service period with the muster or pay-roll collection’s date coverage, using the check from the available excerpt of the 2022 USS Constitution search [S49 @2026-11-22]. If the period is outside the collection, use the National Archives’ muster-roll guide to look up the vessel or station and year. Check microfilm T829 for pre-1860 pay rolls [S50 @2026-11-22].
+
+## Check U.S. Public Records Index addresses
+
+In the already authorized results for a confirmed deceased person, log each displayed address on its own row in your local notes, with the result locator and the date as displayed. Mark an address with no date as undated. If dates overlap, keep both leads open and leave the timing of any move unresolved. Check each address citation. If it does not identify the underlying record, keep the index locator and mark the source unknown. [S118]
+
+For a confirmed deceased person, within the authorized historical-record scope, compare an indexed address with an accessible historical voter record for the same jurisdiction and period. The California State Archives’ guide describes voter affidavits that can include names and addresses, with fields that vary over time. Check survival and access for the particular record. Compare the name, address and date actually shown. If the voter record supplied the index entry, count them as one observation. If provenance or residence remains uncertain, leave the address unresolved and check another dated source, such as a city directory. [S119] [S118]
 
 ## Check the saved record on each intended person
 
@@ -445,6 +478,8 @@ and [saving a source to another person](https://help.ancestry.com/hc/en-us/artic
 In a multi-person record, select the subject’s own row before choosing the destination profile. Check the proposed age, birthplace and parents against that row and the existing sources. Selecting another household member can offer that member’s details for the intended person [B9]. Leave conflicting facts and unrelated attachments in place while resolving the identity.
 
 If an attached record will not open, verify the signed-in account, the collection’s country and the user’s record entitlement before changing anything in the tree. For premium records outside the U.S. Discovery scope, check World Explorer or All Access [S39 @2026-11-22] [S40 @2026-11-22]. A free account can retain the attachment after losing access to the underlying record [S41 @2026-11-22]. If Preserve My Tree is offered, check whether the attachment is in a tree the user owns and whether a partner site supplies the image [S39 @2026-11-22] [S42 @2026-11-22].
+
+Ancestry’s cancellation guidance, checked on 20 December 2026, says that resubscribing at the same membership level or higher restores viewing for membership records that stayed linked. Check the former membership level and the exact collection entitlement before the account holder decides whether to pay. Check free index records, records you added and previously downloaded copies through their existing access routes. If membership resumes, reopen the exact attachment to verify access. [S41 @2026-12-20]
 
 ## Find a researcher or locality helper
 

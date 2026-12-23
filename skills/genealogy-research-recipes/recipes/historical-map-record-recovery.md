@@ -10,7 +10,7 @@ guardrails: [{"id": "HISTORICAL-MAP-RECORD-RECOVERY-01", "text": "retain the map
 handoff: ["french-departmental-record-routing", "galicia-bukovina-habsburg-record-routing", "german-register-image-recovery", "historical-place-name-resolution"]
 checked: "2026-11-02"
 checked_basis: "opened 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "export"], "contact": ["contact"]}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["third-party-tool", "export", "request"], "contact": ["contact"]}
 router: {"section": "Records by type", "group": "Places and maps", "order": 3910}
 ---
 
@@ -28,6 +28,7 @@ Use this recipe when you are about to use a Sanborn fire-insurance sheet, a land
 - Trace a post office and its mail routes
 - Test a mapped migration route
 - Find a vanished cemetery, church or settlement
+- Find Swedish maps and survey files
 - Read landowner maps and overlays with limits
 - Return a map packet
 
@@ -280,6 +281,8 @@ map’s coverage, purpose and treatment of comparable buildings make the feature
 Use the survey or revision date of the first verified depiction, and seek separate construction
 evidence for an exact date. [S747]
 
+In a Swedish building’s *Bebyggelseregistret* inventory entry, check the stated construction year and its source. The register manual describes an optional field for whether and when the building moved, with the reason under *Historik*. Check the dated evidence for construction and any move. Record those dates separately from the first verified depiction at the site. Leave the question of a move open if the field is blank. [S748]
+
 **Damage reported after the map date.** For the 1690 Port Royal raid, use the circa-1686 bay-and-river map (BnF GE SH 18 PF 133 DIV 8 P 1) to orient the comparison suggested by Estes [S729], [S732]. Mark the reported areas separately on a local copy. Compare the lower-river reach described in the archival account with the damage Coleman places near the sea and at Le Cap [S730], [S731]. Leave the boundaries of the burned area and losses at individual houses open unless a dated record identifies them.
 
 **Worcester boarding addresses.** For a 1922 Worcester, Massachusetts, boarding address, follow Elder’s lead to the *Richards Standard Atlas* in the State Library of Massachusetts [S667 @2026-12-12], [S668 @2026-12-12]. Match the historical street and number to the lot. Copy the atlas’s owner label as a lead to title, and record the boarder from the directory in a separate occupancy entry [S667 @2026-12-12], [S669 @2026-12-12].
@@ -298,6 +301,8 @@ evidence for an exact date. [S747]
 4. Plot residences on a dated map. Label the observation year and any estimated placement. A cluster suggests where to search for documented ties among the households [S19].
 5. Use the placement to choose a record search. For Chicago, compare a dated church map with the parish’s language community and surviving registers [S12], [S79]. To investigate an associate, plot the work address on a dated record such as a First World War draft registration card alongside the known residence [S21].
 
+When an old street name has several entries, match the suffix and cross streets before choosing a conversion. Chicago’s guide lists seven Lincoln Avenue entries alongside Lincoln Court, Parkway, Place and Street. It identifies 1800–6500 north as the segment that retained the Lincoln Avenue name. Confirm the segment in a dated map, directory or municipal record. [S102]
+
 **Moscow Okhrana itineraries.** Follow the author’s suggestion to plot the stops on a period plan, in the order and at the times reported by the agents [S414†], [S415]. Work locally from the dated diary. Mark the streets, addresses and stops that the agents named, and leave the path between them open wherever the diary gives only the endpoints [S415].
 
 **Port Royal walking-tour overlay.** For a household named on de Labat’s 1708 damage plan [S358], [S356], follow the name or alias into the numbered entries of the Annapolis Heritage Society’s *Port Royal 1710, Revisualized* [S357]. Use nearby entries and landmarks such as Fort Anne and the Sinclair Inn to orient the site on the modern base map. Record an approximate location from the 1710 overlay. Check dated property or occupancy records before carrying the placement back to the 1707 attacks [S357].
@@ -305,6 +310,14 @@ evidence for an exact date. [S747]
 **Electoral address dates:** For a historical British address, read the register's qualifying date as well as the date it came into force. Date its residence statement to the qualifying date, as The London Archives guide explains, and for London and Middlesex registers use the guide's name/address search route. Copy the qualifying date into the address worksheet before comparing street numbers. These lists contain eligible electors rather than every resident, so an absent name does not show that the building was empty or the whole household lived elsewhere. [S63 @2026-11-17], [S64 @2026-11-17]
 
 **Conflicting census addresses.** Plot both addresses on the plans nearest their respective census years. Compare the lots and cross streets, and check a dated conversion table for a street rename or house renumbering before recording a move. In Chicago, start with the 1909 conversion guide outside the Loop and the separate 1911 guide in the Loop [S101], [S102].
+
+For a street segment covered by Chicago’s 1909 table, find the street and look for the old number in both sets of columns. An old odd or even number can pair with either a new odd or a new even number. Read the side of the street from the new number. On north–south streets, odd numbers are east and even numbers west. On east–west streets, odd numbers are south and even numbers north. [S754]
+
+The undated Chicago street-name compilation places former Agnes Avenue within 4134–4240 West School Street. Use the Chicago Public Library’s *Street Name File* or the front matter of a city directory to date a rename. Compare records from before and after the change. Record two address forms for one property only when dated evidence ties both to the same lot. [S102]
+
+For north–south streets south of Roosevelt Road and east of the Chicago River, the Chicago History Museum guide gives 1880 in its numbering lookup and 1879 in its exceptions section. Leave the transition date open for an affected address until a dated record resolves it. [S102]
+
+On the 1910 U.S. census schedule, column 1 gives the dwelling’s order of visitation and was meant to be entered once per dwelling, even when several families shared it. Use the separately recorded street address for the conversion. If the schedule places the household at the matched dwelling, record the reported residence as of April 15, 1910. Leave physical presence and the arrival date open until independent dated evidence establishes them. [S755]
 
 **Vacant site at an expected house number.** Compare a distinctive adjoining building’s footprint on the historical plan with the later layout to test the position of the target lot [S262], [S263], [S264]. Keep both rebuilding and renumbering open until dated maps and property records establish which lot the number referred to and what stood there [S262].
 
@@ -325,6 +338,8 @@ evidence for an exact date. [S747]
 **Deritend and Bordesley, Birmingham.** Check Sheet 190 of J. Pigott-Smith’s 1855 *New Survey of the Borough of Birmingham* for the recorded street [S178 @2026-12-11], [S180 @2026-12-11]. If the address falls outside the sheet, use the street index in the Birmingham Archives catalogue to select the covering sheet [S179 @2026-12-11].
 
 **New Wortley, Leeds.** For the part of New Wortley they cover, compare Ordnance Survey *Leeds* Sheet 13 (surveyed 1847, published 1850) with the 25-inch *Yorkshire* CCXVIII.5 (surveyed 1888–1890, published 1893) [S178], [S181]. Keep Sheet 13’s railway revision to about 1862 separate from the original survey when using a railway feature to place an address [S181].
+
+The published side-by-side example credits Google Maps (2025) for a modern view of part of New Wortley. If the figure is readable, compare landmarks visible in both panels and record the modern map credit separately from the historical sheet date. Keep the address placement provisional until period evidence establishes it. [S753]
 
 **Central Cologne.** Use the street or parish register in Altes Köln’s *Topographische Sammlung von Franz Kreuter* to select a sheet for the house, church or monastery [S200 @2026-12-11], [S201 @2026-12-11]. Read the annotations for the house name, number and any named holder [S201 @2026-12-11], [S202 @2026-12-11]. Date each ownership lead from the annotation or a separate property record. Kreuter compiled historical material, including accounts of the city before 1794, so the drawing date alone leaves the ownership date open [S202 @2026-12-11].
 
@@ -578,27 +593,6 @@ For other countries, use these historical map services. Link the maps rather tha
 - **Norway:** Kartverket's historical map archive (Historiske kart on kartverket.no) has thousands of scanned maps, among them amtskart and gradteigskart, free to download, with a map-based entry [S48 @2026-11-13].
 - **Sweden:** Lantmäteriet's Historiska kartor (historiskakartor.lantmateriet.se) shows maps and survey files from 1628. It shows the survey authorities' material only up to 1875; ask Lantmäteriet for later files [S47 @2026-11-13].
 
-**Copies of Swedish large-scale survey maps.** For a later survey, compare the landowner’s or
-village’s *sakägarkopia* with the county surveyor’s *konceptkarta* or the central office’s
-*renovation* where they survive. Keep each copy’s holder, type, survey date and item reference.
-This was the usual later distribution. The earliest maps bound in the *geometriska jordeböcker*
-were made in single copies. [S741]
-
-**Maps in Swedish farm archives.** For a missing party copy, inspect the inventory of the named
-farm or estate fonds. In Riksarkivet in Uppsala’s guide, maps and drawings in the private fonds
-usually have series signum `J`. Verify the signum in the actual fonds and the survey or copy
-mark on the map before assigning it to the landowner. [S742 @2026-12-20]
-
-**Kartrummet sheet indexes.** In Stockholm University Library’s *Kartrummet*, choose a listed
-county under **Ekonomiska kartor**, a north or south General Staff list under **Topografiska
-kartor**, or **Stockholmskartor** for the capital and its surroundings. [S743 @2026-12-20]
-The Uppsala county list gives 1860–1864. For *Stockholms stad med omnejd*, use the sheet diagram
-in the twelve-sheet index and keep the 1917–1924 preparation dates separate from the 1921–1927
-publication dates. Check the readable sheet for the exact date and coverage, and its rights
-statement before reuse. [S744 @2026-12-20] [S745 @2026-12-20]
-
-**Swedish farms on historical maps and aerials.** Follow the Kartbild comparison suggested by the presenters, as reported in ArkivDigital’s transcript excerpt [S603† @2026-12-12]. Find the public locality in Kartbild and compare the *Häradskartan* or *Ekonomiska kartan* layer with a historical aerial layer. Use the **årtal** layer at the site for the actual photograph year. A mosaic’s reference year can differ from the date of the frame [S604 @2026-12-12], [S605 @2026-12-12]. Compare the same landmarks with **Karta** or **Flygbild** in Lantmäteriet’s *Min karta* to check what survives [S606 @2026-12-12].
-
 To test an oral report of a farm burial ground, check dated county maps and atlases for a cemetery mark. Private cemeteries of the 1840s and 1870s were drawn on them [S23]. Then work out which county held the site at that date. Lehigh was formed from Northampton in 1812, and Berks lost territory to Schuylkill in 1811 and to Lebanon in 1865. Some churches and burial grounds have moved between these counties [S23]. Treat a plotted symbol as an approximate lead for a site visit [S24].
 
 **Rural school sites:** Search school-property sale and auction notices for the legal description or the distance and direction from named towns. Plot the clues on a dated map and seek the original advertisement or conveyance. Use records naming pupils to establish attendance [S67], [S68].
@@ -657,9 +651,46 @@ For the earlier Červená layout, start with the 1830 indication-sketch detail t
 
 **Approach roads to vanished churches.** If the modern map gives no church site, look for the former approach road on a land survey [S509], [S511]. Align the survey, a dated aerial frame and the modern map at surviving features such as river bends. Use the road to narrow the search and require separate evidence before identifying visible ruins as the church or placing the burial ground [S509], [S512].
 
+## Find Swedish maps and survey files
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical parish name goes to Lantmäteriet’s Historiska kartor detailed search for that parish in Lantmäterimyndigheternas arkiv. Before submitting, verify access and that search scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the lookup local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The exact survey-file reference copied from the scanned register goes to Lantmäteriet’s Historiska kartor **akt** lookup for that file. Before submitting, verify access and the file lookup scope, clear all identifying data for that destination, and obtain permission from any living person whose information would be sent. Keep the reference local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+In *Historiska kartor*, open **Sök detaljerade kartor** and search by historical parish under **Socken/arkivserie** in *Lantmäterimyndigheternas arkiv*. If the metadata search misses, look near the top of the results for an undated **ALFxxx** alphabetical register or **KRON** chronological register. If a scanned entry gives a matching file reference, copy it, then select **akt** and search by that exact file reference. Open the matching file and check that it contains the material you need. [S749 @2026-12-20]
+
+For later overview maps in *Historiska kartor*, check *Rikets allmänna kartverks arkiv*, which includes maps into the 1970s. The 1875 cutoff applies to the online coverage of the survey authorities’ archive in Historiska kartor. Check the locality and edition on the overview sheet and confirm that it shows enough detail for the parcel question. [S750 @2026-12-20]
+
+**Privacy gate:** <!-- privacy-gate: request --> Lantmäteriet’s Ta del av allmän handling form receives the exact survey-file reference, the description of the specific sheet or record sought, and the reply email address. Before submission, verify that Lantmäteriet holds the file and can release the exact material sought. Clear all identifying data, including any names or property identifiers in the request, for submission to that form and obtain permission from any living person whose information would be sent. Keep the draft local if any check is unresolved. Apply the [privacy gate](../SKILL.md#privacy-gate) before sending the exact approved details.
+
+Lantmäteriet names Kundcenter as the contact for access to survey-authority maps and files after 1875. Its public-records form directs enquiries about title and other land-registration documents registered before 1 June 2008 to Riksarkivet. For an identified Lantmäteriet survey file without an online image, draft the request locally using the form’s labels. Under **Akt/akter**, give the verified file reference in **Aktbeteckning** and specify the sheet or record needed in **Beskriv din begäran**. Once custody and the exact scope of release are verified, submit the request through Lantmäteriet’s **Ta del av allmän handling** form. [S750 @2026-12-20] [S751 @2026-12-20]
+
+**Copies of Swedish large-scale survey maps.** For a later survey, compare the landowner’s or
+village’s *sakägarkopia* with the county surveyor’s *konceptkarta* or the central office’s
+*renovation* where they survive. Keep each copy’s holder, type, survey date and item reference.
+This was the usual later distribution. The earliest maps bound in the *geometriska jordeböcker*
+were made in single copies. [S741]
+
+**Maps in Swedish farm archives.** For a missing party copy, inspect the inventory of the named
+farm or estate fonds. In Riksarkivet in Uppsala’s guide, maps and drawings in the private fonds
+usually have series signum `J`. Verify the signum in the actual fonds and the survey or copy
+mark on the map before assigning it to the landowner. [S742 @2026-12-20]
+
+**Kartrummet sheet indexes.** In Stockholm University Library’s *Kartrummet*, choose a listed
+county under **Ekonomiska kartor**, a north or south General Staff list under **Topografiska
+kartor**, or **Stockholmskartor** for the capital and its surroundings. [S743 @2026-12-20]
+The Uppsala county list gives 1860–1864. For *Stockholms stad med omnejd*, use the sheet diagram
+in the twelve-sheet index and keep the 1917–1924 preparation dates separate from the 1921–1927
+publication dates. Check the readable sheet for the exact date and coverage, and its rights
+statement before reuse. [S744 @2026-12-20] [S745 @2026-12-20]
+
+**Swedish farms on historical maps and aerials.** Follow the Kartbild comparison suggested by the presenters, as reported in ArkivDigital’s transcript excerpt [S603† @2026-12-12]. Find the public locality in Kartbild and compare the *Häradskartan* or *Ekonomiska kartan* layer with a historical aerial layer. Use the **årtal** layer at the site for the actual photograph year. A mosaic’s reference year can differ from the date of the frame [S604 @2026-12-12], [S605 @2026-12-12]. Compare the same landmarks with **Karta** or **Flygbild** in Lantmäteriet’s *Min karta* to check what survives [S606 @2026-12-12].
+
 ## Read landowner maps and overlays with limits
 
 Record the map’s title, publisher, purpose, date and holder. Check maps made for other purposes, including battle maps, for printed landholder labels [S14]. Use a labelled property and its neighbours as leads for the deeds or surveys that could identify the holder and date the ownership [S11].
+
+Sweden’s 1913 expropriation committee described railway cases in which the extent of the taking was settled during construction. The committee proposed settling that extent at the outset. Check which practice applied to the project. Use the early route plan to shortlist parcels, then look for a dated decision, agreement or other case record that identifies the land taken. Leave the taking open when only the early alignment survives. [S752]
 
 **Erie Canal frontage.** Follow Elder’s lead to the New York State Archives’ sectional survey maps [S644 @2026-12-12]. For the 1895 enlargement surveys, use the B0396 container list to find the canal section and read the adjoining owner and estate labels. In the circa-1896 Schillner maps (B0253), look by locality. Read the land between solid blue lines as the state’s canal land and the dotted blue lines as the 1825 alignment. Keep adjoining owner labels with the map’s own date [S645 @2026-12-12]. Check the deed for title at the date you need.
 
@@ -668,6 +699,8 @@ Record the map’s title, publisher, purpose, date and holder. Check maps made f
 **Drained marsh on a siege plan.** In the 1710 Port Royal siege-plan detail discussed by Estes, read the note over the field-like areas for the extent it attributes to drainage and barriers against the tides [S394]. Use the dykeland description to interpret the annotation and leave the acreage cultivated by any one household open [S395].
 
 **Surveys filed in land disputes.** When dotted lines mark land at issue, match them to the dispute described in the pleading or surveyor’s explanation. Record which surveys contain the disputed ground and leave the rest of the owner’s holdings to separate deed and survey evidence [S708].
+
+Use § 47 of Sweden’s 1913 expropriation draft as a lead to compensation records and check the rules in force at the case date. Copy the award from the operative decision. Record a deposit with the *öfverexekutor* separately from payment and, for mortgaged property, look for the distribution to the owner and mortgage holders. For an annual award, check the instalments individually. Verify the recipient, amount and date before recording any payment. [S752]
 
 **A landing on a siege plan.** To test a landing near a Port Royal holding, use the landing annotation reported by Estes to locate the candidate point on the English plan [S709]. Match the fort and riverbank on the period settlement plan before comparing the point with the mapped holdings and their neighbours [S709], [S357]. Use the overlap to guide a search for dated bounds and leave the parcel assignment open if the alignment cannot distinguish adjacent properties [S709], [S357].
 
@@ -832,3 +865,5 @@ For the first imperial imprints, narrow the search to the survey windows of 1826
 - **Structure observations by edition,** kept apart from occupant or owner inferences and the reasoning behind them.
 - **Address worksheet:** literal address, candidate readings, the edition used and how far its date is from the record, bridging evidence, the historical and current house numbers (or parcel and house numbers) with where each came from, whether the position is approximate or estimated, and a provisional modern address.
 - **Coverage note:** holders and services checked, and those not checked.
+
+For a conversion, record both literal address forms with their observation dates, the exact conversion row or change wording and its citation, and the effective date if established. Record the cross streets or parcel evidence and state whether it places the lot or only the block. Leave the effective date open if the conversion entry is undated and no dated record establishes it. [S102]

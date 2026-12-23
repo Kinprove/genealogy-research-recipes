@@ -193,6 +193,12 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - **S168:** Bent Nørgaard Larsen, edited by Flemming Aagaard Winther, [Niels Poulsen Kras og Anne Bertelsdatter Hørby med efterkommere til ca. 1900](https://www.brejl.dk/flkras.pdf#page=188), 25 April 2021 version. The title page and printed p. 188, entry 759 and note 6, were read 2026-12-19. The compilation dates the Garnisons Kirke marriage to 18 March 1901 and the change from Jensen to 25 February 1901. The underlying parish and name-change files were outside the review.
 - **S169:** Rigsarkivet, [Navneforandringer – Kom godt i gang!](https://www.rigsarkivet.dk/vejledning/navneforandringer-kom-godt-i-gang/). The 1848–1903 section was read 2026-12-19. The guide names the ministry office and the sequence from the alphabetical register through the folio and journal number to the case.
 
+- **S170:** [germanologyunlocked.com — think like german spelling variations genealogy documents](https://germanologyunlocked.com/think-like-german-spelling-variations-genealogy-documents/). Retrieved 2026-12-20 UTC. Think Like a German, “Umlauts” paragraph, including the Müller/Mueller example and the reverse ae-to-ä trial.
+
+- **S171:** [www.libraryireland.com — irish equivalents English names.php](https://www.libraryireland.com/matheson/varieties/irish-equivalents-English-names.php). Retrieved 2026-12-21 UTC. Public source text
+
+- **S172:** [www.libraryireland.com — introductory remarks.php](https://www.libraryireland.com/matheson/varieties/introductory-remarks.php). Retrieved 2026-12-20 UTC. Chapter I, paragraph beginning “In addition to the changes attributable to the difference of language”.
+
 ## Credits
 
 - Community sources S51, S52, S53, S54 — Third-party content, rights retained by its owners; short attributed paraphrases of accessed source text (adapted)
@@ -247,3 +253,6 @@ S42 to S46 were read on 2026-11-15. Not verified independently: the 1875 Efremov
 - Erik Brejl (S166–S167) — Reuse licence not verified. Historical name forms and probate locators used with attribution (adapted)
 - Bent Nørgaard Larsen and Flemming Aagaard Winther (S168) — Reuse licence not verified. Historical dates and names used with attribution (adapted)
 - Rigsarkivet (S169) — Reuse licence not verified. Archive lookup path paraphrased with attribution (adapted)
+- germanologyunlocked.com — think like german spelling variations genealogy documents (S170) — Source material paraphrased with attribution (adapted)
+- `www.libraryireland.com` — irish equivalents English names.php (S171) — Source material paraphrased with attribution (adapted)
+- `www.libraryireland.com` — introductory remarks.php (S172) — Source material paraphrased with attribution (adapted)
