@@ -38,7 +38,7 @@ The preview pane and thumbnail view can read a result before you open it. Keep t
 
 ## Check which folders are indexed
 
-Everything 1.5 can index file content or properties in the background, which reads files without a search from you, including files added later. Before you use an existing index or add a folder, keep this indexing off. Leave it on only if its settings limit it to verified local folders and to file types whose filters stay on this device, under the local-only checks in **Search inside files**. If you cannot confirm either, stop or switch to a verified local-only instance.
+Everything 1.5 can index file content or properties in the background, which reads files without a search from you. [S11 @2026-12-23] Assume this also covers files added later. Before you use an existing index or add a folder, keep this indexing off. Leave it on only if its settings limit it to verified local folders and to file types whose filters stay on this device, under the local-only checks in **Search inside files**. If you cannot confirm either, stop or switch to a verified local-only instance.
 
 In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
 
