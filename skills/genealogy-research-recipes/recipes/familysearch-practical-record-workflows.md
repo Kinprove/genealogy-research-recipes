@@ -1689,7 +1689,7 @@ If a saved photo displays only an uninformative filename as its title, verify th
 
 If the reopened Memory shows Public, any Family Group, a wider audience than approved or a visibility you cannot verify, pause further sharing, alert the user and follow the [authorization, restriction and readback steps](#check-a-saved-memory-before-contacting-viewers), even with no record of unwanted access. If the saved title differs from the cleared title, tell the user and keep the rename pending until a correction is cleared, authorized and verified.
 
-For a photo with a record of unwanted access, repeat the separately cleared [same-account rechecks](#recheck-previously-exposed-accounts) after saving, because earlier denials predate the new title. Record access as unverified if any required denial cannot be confirmed. If an excluded account can still open the photo, [act on the failed restriction](#act-on-a-failed-restriction).
+Earlier denials predate the new title. After saving, repeat the separately cleared [access checks for removed audiences](#verify-access-after-changing-visibility) for every audience removed from this photo, even one that passed before. For a photo with a record of unwanted access, also repeat the [same-account rechecks](#recheck-previously-exposed-accounts). Record access as unverified and keep dependent sharing on hold if any required denial cannot be confirmed. If an excluded account can still open the photo, [act on the failed restriction](#act-on-a-failed-restriction).
 
 #### Tag a person in a photo
 
