@@ -20,6 +20,8 @@ Start with what you remember about the source, then check whether the cited file
 
 ## Find the item or passage
 
+Disconnect from the network before you open Zotero on your computer, since it may sync as it starts. Open it, turn automatic sync off and check that it stays off before you search. If Zotero is already open and syncing, disconnect first, then turn sync off. Reconnect only for a step below that you have cleared.
+
 If Quick Search misses in a collection, repeat the same search from **My Library** for a personal item or from the named group library for a group item. Check which library and view you searched before recording the miss. If you remember words from a note, use **All Fields & Tags** or **Everything**, then open the matching note and verify the wording. [S1 @2026-12-20] [S2 @2026-12-20]
 
 If Quick Search returns too many items, open Advanced Search with the magnifying glass at the top of the center pane. Select the library, enter a condition for the field you know, and use the plus button to add an item-type condition. Set **Match** to **all** to require both. If a **Collection** condition should include nested collections, select **Search subcollections**. After a miss, review the selected library and conditions. [S2 @2026-12-20]
