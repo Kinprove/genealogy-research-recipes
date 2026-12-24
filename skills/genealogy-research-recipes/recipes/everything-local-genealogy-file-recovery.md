@@ -28,7 +28,7 @@ Opening a file from the results records it in a separate Run History, saved to `
 
 Everything can also serve its index to other devices through its HTTP server, its ETP/FTP server or, in 1.5, the Everything Server. The HTTP and ETP/FTP servers are disabled by default. Check all three under **Tools → Options**, including the plug-in pages in 1.5. [S8 @2026-12-22] [S9 @2026-12-22] [S10 @2026-12-22]
 
-Before adding genealogy folders, confirm that this instance is not served to any other device. If you cannot confirm it, stop or use a verified local-only instance.
+Before you use an existing index or add genealogy folders, confirm that this instance is not served to any other device. If you cannot confirm it, stop or use a verified local-only instance.
 
 Confirm that the actual database, search history and run history destinations are local-only and outside synced folders, or that the history is disabled. Stop if you cannot confirm it.
 
@@ -38,7 +38,7 @@ The preview pane and thumbnail view can read a result before you open it. Keep t
 
 ## Check which folders are indexed
 
-Everything 1.5 can index file content or properties in the background, which reads files in folders it already includes and in folders you add. Before you use an existing index or add a folder, check every file this indexing can read. Both its folder and the filter that reads it must pass the local-only checks under **Search inside files**. A verified folder alone is not enough. For any file that fails either check, turn this indexing off or exclude the file. If you cannot confirm either, stop or switch to a verified local-only instance.
+Everything 1.5 can index file content or properties in the background, which reads files without a search from you. [S11 @2026-12-23] Assume this also covers files added later. Before you use an existing index or add a folder, keep this indexing off. Leave it on only if its settings limit it to verified local folders and to file types whose filters stay on this device, under the local-only checks in **Search inside files**. If you cannot confirm either, stop or switch to a verified local-only instance.
 
 In Everything 1.5, open **Tools → Options** and inspect the relevant verified local drive under the applicable filesystem index settings. If the intended local volume is absent, use Folder indexing to add the verified local folder. Check **Include in database** where offered and inspect any index exclusions. Keep network, synced and unverified locations outside this route. [S1 @2026-12-20]
 

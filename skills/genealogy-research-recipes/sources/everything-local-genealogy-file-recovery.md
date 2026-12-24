@@ -20,6 +20,8 @@
 
 - **S10:** [www.voidtools.com — Everything Server](https://www.voidtools.com/support/everything/everything_server/). Retrieved 2026-12-22 UTC. Everything Server → Server setup.
 
+- **S11:** [www.voidtools.com — content indexing](https://www.voidtools.com/forum/viewtopic.php?t=9793). Retrieved 2026-12-23 UTC. Content Indexing topic, Enabling content indexing: content is indexed in the background
+
 ## Credits
 
 - Kinprove procedural synthesis — FSL-1.1-MIT (kinprove-original)
@@ -33,3 +35,4 @@
 - `www.voidtools.com` — HTTP server (S8) — Source material paraphrased with attribution (adapted)
 - `www.voidtools.com` — ETP server (S9) — Source material paraphrased with attribution (adapted)
 - `www.voidtools.com` — Everything Server (S10) — Source material paraphrased with attribution (adapted)
+- `www.voidtools.com` — content indexing (S11) — Source material paraphrased with attribution (adapted)

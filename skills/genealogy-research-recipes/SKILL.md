@@ -1352,7 +1352,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 - `recipes/family-collection-intake-and-capture.md` — Inventory, plan the capture of and hand over an inherited family collection of albums, photographs, papers or scans.
 - `recipes/family-archives-material-storage.md` — Choose protective enclosures for fragile family originals while preserving the evidence that links loose items to their original homes.
-- `recipes/family-interviews-and-oral-tradition.md` — Record a relative's interview, a supplied recording or an inherited story with its speaker, prompter and chain of transmission.
+- `recipes/family-interviews-and-oral-tradition.md` — Record a relative's interview, a supplied recording or an inherited story with its speaker, prompter and chain of transmission, including MyStories written prompts and book previews.
 - `recipes/family-papers-and-bible-register-dating.md` — Separate writing, mailing and event dates in letters, envelopes, address books, family Bible registers and inscribed books.
 - `recipes/family-photograph-attribution-and-dating.md` — Attribute and date an inherited family photograph and recover the camera location from embedded GPS.
 - `recipes/heraldic-arms-bearer-attribution.md` — Trace a crest or coat of arms from an artifact to a recorded bearer and test whether that bearer belongs to the researched branch.
