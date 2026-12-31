@@ -21928,5 +21928,41 @@
   "checkpoint": "The name query sends the spouses’ names and any dates or places entered to MyHeritage’s *Italy, Teramo, Civil Registration of Marriages* search. Verify current access, the collection’s coverage and exactly which index fields and record images the search can return. Clear all identifying data before submitting the query and obtain permission from any living person whose data would be sent. Keep the query in your notes while coverage, access, return scope or permissions remain unresolved.",
   "kind": "third-party-tool",
   "recipe": "italian-stato-civile-parish-record-recovery.md"
+ },
+ {
+  "recipe": "latvia-raduraksti-family-records.md",
+  "kind": "third-party-tool",
+  "action": "Have the user sign in or register with Raduraksti",
+  "checkpoint": "The user’s name and email go to Raduraksti at registration."
+ },
+ {
+  "recipe": "latvia-raduraksti-family-records.md",
+  "kind": "third-party-tool",
+  "action": "Search the linked historical databases when the event fits.",
+  "checkpoint": "The historical subject’s name and any necessary distinguishing details go to the selected passport, student or deportation database."
+ },
+ {
+  "recipe": "latvia-raduraksti-family-records.md",
+  "kind": "request",
+  "action": "Submit the request to the confirmed custodian",
+  "checkpoint": "The applicant’s and named subjects’ identifiers, event details and required proof"
+ },
+ {
+  "recipe": "research-documentation.md",
+  "kind": "request",
+  "action": "After clearing the gate, have the user send the approved archive request",
+  "checkpoint": "Sending an archive request gives the receiving archive staff the sender's reply details"
+ },
+ {
+  "recipe": "russian-empire-emigrant-origin-recovery.md",
+  "kind": "request",
+  "action": "Before sending a historical migration record request to either office",
+  "checkpoint": "A historical migration record request discloses"
+ },
+ {
+  "recipe": "soviet-personal-file-recovery.md",
+  "kind": "request",
+  "action": "If a named search is needed, request the appointment order or payroll entry",
+  "checkpoint": "A named school employment request sends the employee's name, school, dates and any required proof naming relatives to the archive or institution holding the records"
  }
 ]

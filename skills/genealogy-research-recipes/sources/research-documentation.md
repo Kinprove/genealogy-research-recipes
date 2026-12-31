@@ -1303,6 +1303,19 @@ are used.
   <https://articles.familysearch.org/hc/en-us/articles/41621387477275>.
   Source tagging overview and Steps (website) read 2026-12-20. They identify Birth as a vital
   that can have tagged sources and show where to find sources on a profile. No tags were changed.
+- S266. (B266) The London Archives, "How to contact The London Archives",
+  <https://www.thelondonarchives.org/about-us/contact-us>.
+  Official guidance read 2026-12-31. The enquiry remit, single-question format and advice to
+  check AI-generated document references in the Collections Catalogue were reviewed.
+- S267. (B267) The London Archives, "Paid Document Research Service",
+  <https://www.thelondonarchives.org/our-services/paid-document-research-service>.
+  Official service page read 2026-12-31. What we offer, How to use the Research Service and
+  Search Fees describe the search scope, initial enquiry, payment and separate copy costs.
+- S268. (B268) Essex Record Office, "Research enquiries",
+  <https://www.essexrecordoffice.co.uk/research/research-enquiries/>.
+  Official guidance read 2026-12-31. The catalogue-description limit, enquiry details,
+  inaccurate AI-generated references and approval for paid searches were reviewed.
+  Kinprove synthesis: log catalogue discovery, record inspection and claim evaluation separately.
 - **H1.** Günter Junkers, "Backup für das kulturelle Erbe der Ukraine", Compgen-Blog,
   2022-03-15, <https://www.compgen.de/2022/03/backup-fuer-das-kulturelle-erbe-der-ukraine/>,
   read 2026-11-12. Used for: Wayback captures of Ukrainian museum and library sites mostly saving
@@ -1341,6 +1354,7 @@ are used.
 
 ## Credits
 
+- The London Archives and Essex Record Office (S266–S268) — Source rights retained by their holders. Enquiry guidance paraphrased with attribution (adapted)
 - Family Locket and Diana Elder (S257–S258) — Third-party content paraphrased with attribution (adapted)
 - Family Locket and Diana Elder (S253–S254) — Third-party content paraphrased with attribution (adapted)
 - Kaisa Kyläkoski and the National Archives of Finland (S255–S256) — Third-party guidance paraphrased with attribution (adapted)

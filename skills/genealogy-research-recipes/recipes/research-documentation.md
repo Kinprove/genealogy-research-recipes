@@ -10,7 +10,7 @@ guardrails: [{"id": "RESEARCH-DOCUMENTATION-01", "text": "Use `NIL` for a comple
 handoff: ["evidence-proof-judgment", "manuscript-collection-recovery", "russian-empire-emigrant-origin-recovery", "source-citation", "unknown-parentage-wato"]
 checked: "2026-11-03"
 checked_basis: "fetched on 2026-11-03"
-capabilities: {"browse": ["FamilySearch Catalog", "Ancestry Card Catalog", "Fold3", "FamilySearch Family Tree", "Ancestry trees"], "local_script": [], "extensions": ["Goldie May", "Writage (optional)", "Google Keep Chrome Extension (optional)", "OneNote Web Clipper (optional)", "OneTab (optional)"], "data_transfer": ["publish", "third-party-tool", "link", "upload", "export"], "contact": ["contact"]}
+capabilities: {"browse": ["FamilySearch Catalog", "Ancestry Card Catalog", "Fold3", "FamilySearch Family Tree", "Ancestry trees"], "local_script": [], "extensions": ["Goldie May", "Writage (optional)", "Google Keep Chrome Extension (optional)", "OneNote Web Clipper (optional)", "OneTab (optional)"], "data_transfer": ["publish", "third-party-tool", "link", "upload", "export", "request"], "contact": ["contact"]}
 router: {"section": "Research method", "group": "Evidence and proof", "order": 30}
 ---
 
@@ -1106,6 +1106,29 @@ requires a child's name and the names are unknown, never enter a guessed name, b
 may search only that name. Give the parents, the place and a reasoned period, and ask whether a
 search for the couple's children is possible and on what terms. A negative reply for one name does
 not exclude other children.
+
+### Write to an archive
+
+Check what the holder's enquiry service can answer before drafting. At The London Archives, use
+the enquiry service to identify holdings or ask about access [B266 @2026-12-31]. For staff to
+search a document you have identified, check the separate paid research service, which takes
+short, specific searches and starts with an enquiry through the same form [B267 @2026-12-31].
+
+Open the holder's catalogue entry for each full reference you plan to use and match the
+description to the request. Leave unconfirmed AI-suggested references out of the draft [B266]
+[B268]. In `Results / Comments / Analysis`, use `Lead` for a possible record, `Catalogue only`
+for a confirmed catalogue entry and `Read` after inspecting the record itself. Record separately
+whether the record supports the conclusion [B268].
+
+Draft one answerable question for the chosen service. Give the period, place, relevant known
+name variants, checked references and searches already done [B266] [B268]. If paid work is needed,
+ask for the scope, terms and cost and state that work awaits separate approval [B267] [B268].
+
+**Privacy gate:** <!-- privacy-gate: request --> Sending an archive request gives the receiving archive staff the sender's reply details and the names, dates, places and record references in the draft about the subject and anyone else named. Clear the exact text and any attachments under the [privacy gate](../SKILL.md#privacy-gate). If the record may concern a living person, follow the holder's access rule and the [Record requests rule](../SKILL.md#record-requests).
+
+Have the user approve the exact text and recipient. After clearing the gate, have the user send
+the approved archive request or send it with their explicit authorization. Log the exchange
+under [Keep next actions linked to their origin](#keep-next-actions-linked-to-their-origin).
 
 ## Find a manuscript collection's holder
 

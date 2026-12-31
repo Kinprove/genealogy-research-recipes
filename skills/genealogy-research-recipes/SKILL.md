@@ -534,10 +534,12 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/estonian-manor-land-and-farm-records.md` — Identify an Estonian holding through manor records, land registers or agricultural census sheets and distinguish the parcel, farm and occupants.
 - `recipes/estonian-municipal-and-civil-status-records.md` — Choose the Estonian archive search and the appropriate parish, municipal or civil-status register for a household and date.
 - `recipes/reval-post-zeitung-issue-recovery.md` — Find surviving issues of the Swedish-era Tallinn newspaper and use parallel Riga editions to trace the wording and provenance of a report.
+- `recipes/latvia-raduraksti-family-records.md` — Find parish registers, revision lists, census sheets and house books for a family in Vidzeme, Kurzeme or Latgale.
 
 ### Muscovy, Russian Empire and Soviet Union
 
 - `recipes/russian-orthodox-metrical-book-recovery.md` — Locate and read a Russian Orthodox metrical entry through the period parish, the consistory copy and its margin notes.
+- `recipes/black-sea-cossack-kuban-household-recovery.md` — Follow a Black Sea Cossack household through early Kuban kuren rolls, stanitsa lists and settler records to its Ukrainian parish.
 - `recipes/russian-empire-jewish-metrical-book-recovery.md` — Find the crown rabbinate that registered a Jewish community in the event year, check whether its books survive and list substitutes.
 - `recipes/chechen-ingush-1944-deportation-records.md` — Trace a Chechen or Ingush family through the 1944 deportation and special settlement, under old and new place names.
 - `recipes/eastern-european-historical-directory-recovery.md` — Choose a historical directory for Russia, Ukraine or Belarus by place, year and coverage, then use the section that could list the household or institution.

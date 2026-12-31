@@ -214,6 +214,22 @@ Write one row per locator and person, using the fields in the output register at
 
 - **Check transferred workplace records for employment dates and pay.** For the Russian archive route suggested in the available excerpt [S76], check hiring, transfer and dismissal orders (приказы по личному составу) even if the personal-file search came back negative. If orders leave gaps, check which months the payroll records document. If pay is needed, request a wage certificate (архивная справка о заработной плате) for the relevant period from the receiving archive. Look for individual payroll accounts (лицевые счета) and wage sheets (расчётно-платёжные ведомости) as the basis [S119].
 
+**Teachers and school staff.**
+
+**Identify the school in the district that served the village that year.** Use the district education department (районо/роно) fond. Match the village and village council to the district as it was named at the time, then look for school-network lists («сеть школ») and start-of-year school reports («статистические отчеты школ на начало учебного года») for that school year [S201 @2026-12-31], [S202 @2026-12-31]. Use the school name or number from those records when searching for employment papers.
+
+**Look for the school's named salary-assessment list (тарификационный список).** Read the school heading and effective date before copying a name or post. The 1985 Soviet instruction's school form lists staff by name as of 1 September. Its district summary gives totals by grade group [S203]. If the lead gives only a calendar year, check both overlapping school years [S203]. Use a staffing schedule (штатное расписание) that gives only posts and counts to identify positions. Look for a named record to establish who filled a post [S204].
+
+**Check the Omsk inventory at file level.** In the Historical Archive of Omsk Oblast, the Moskalensky district education department's f. Р-2420, op. 1 lists d. 35 for 1959 district summary salary-assessment lists, d. 36 for 1959 primary-school directors' and teachers' salary-assessment lists, and d. 37 for 1959–1960 start-of-year statistical reports of secondary, seven-year and primary schools [S202 @2026-12-31]. Use these as catalogue leads. The file images were not inspected.
+
+**Separate graduate placement from the first job.** Log a graduate assignment (распределение) as the intended posting. Under the 1980 Soviet rules, Form No. 2 has a separate arrival confirmation (подтверждение прибытия) that can give the date the graduate arrived and the post they took up [S205]. Check for that confirmation or an appointment order, and use dated payroll to document the months worked [S205], [S206]. Leave service between two dated list entries open until you have a record for the interval [S203], [S206].
+
+**Check boarding-school and support staff separately.** Search under the boarding school's own name (школа-интернат). The 1985 form includes some non-teaching staff, such as educators, doctors and librarians, within its stated pay categories [S203]. If a role falls outside the list's coverage, check the institution's payroll or personnel orders [S206].
+
+**Privacy gate:** <!-- privacy-gate: request --> A named school employment request sends the employee's name, school, dates and any required proof naming relatives to the archive or institution holding the records. The employee or relatives may still be living. Answer the privacy gate in `SKILL.md` first.
+
+**If a named search is needed, request the appointment order or payroll entry** from the custodian for the school and year [S206]. Check the access rule in step 5 before sending the request.
+
 **School, institute and university.**
 
 - An admission file can contain a copy of the metrical birth record [S2].
