@@ -54,7 +54,7 @@ For a connection to Riga Polytechnic during 1862–1919, use its Raduraksti coll
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical subject’s name and any necessary distinguishing details go to the selected passport, student or deportation database. Answer the privacy gate in `SKILL.md` before every named search, even for a deceased ancestor. For anyone who may be living, also apply its rules for living people.
 
-Search the linked historical databases when the event fits. Use the Riga Prefecture passport database for the relevant 1918–1940 passport trail, the University of Latvia student database for 1919–1944 entrants, and the deportation database for Soviet deportations in 1941–1953. Treat each hit as a lead to its underlying record. If the passport link fails, retain the Riga Prefecture passport collection as the next catalogue target [S1 @2026-12-31], [S3 @2026-12-31].
+Search the linked historical databases when the event fits. Use the Riga Prefecture passport database for people who exchanged passports at that prefecture or died in Riga in 1918–1940, the University of Latvia student database for 1919–1944 entrants, and the deportation database for Soviet deportations in 1941–1953. Treat each hit as a lead to its underlying record. The archive’s guide states that passport coverage; the database itself was not opened. A miss neither rules out a passport issued elsewhere in Latvia nor shows where the person lived. If the passport link fails, retain the Riga Prefecture passport collection as the next catalogue target [S1 @2026-12-31], [S3 @2026-12-31].
 
 ## Route a missing or later vital record
 

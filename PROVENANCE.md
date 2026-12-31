@@ -875,7 +875,7 @@ Candidate detection is heuristic; uncited factual claims can still require edito
 | `black-sea-cossack-kuban-household-recovery#C-791363c8f44b` | custody | 2026-12-31 | 2027-06-29 | S4 |
 | `black-sea-cossack-kuban-household-recovery#C-a21dd0858a78` | custody | 2026-12-31 | 2027-06-29 | S3 |
 | `black-sea-cossack-kuban-household-recovery#C-4d58382d70bd` | custody | 2026-12-31 | 2027-06-29 | S2 |
-| `black-sea-cossack-kuban-household-recovery#C-3fc7a9e5fbd9` | custody | 2026-12-31 | 2027-06-29 | S2, S7 |
+| `black-sea-cossack-kuban-household-recovery#C-3fc7a9e5fbd9` | custody | 2026-12-31 | 2027-06-29 | S2, S6, S7 |
 | `black-sea-cossack-kuban-household-recovery#C-b06760deb1bb` | custody | 2026-12-31 | 2027-06-29 | S8, S9, S10, S11 |
 | `black-sea-cossack-kuban-household-recovery#C-50fdb0165de0` | custody | 2026-12-31 | 2027-06-29 | S12, S13, S14, S15, S16 |
 | `black-sea-cossack-kuban-household-recovery#C-54164f26feba` | platform-ui | 2026-12-31 | 2027-06-29 | S17, S18 |
