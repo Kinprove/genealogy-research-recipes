@@ -278,9 +278,70 @@
 - **S41:** U.S. National Archives, [List or Manifest of Alien Passengers for the United States, 1907–1917](https://www.archives.gov/files/research/genealogy/charts-forms/1907-1917-immigration.pdf#page=1).
   Reviewed PDF. Both manifest pages read on 2026-12-12. The headings distinguish the relative or
   friend in the country the passenger came from and the person the passenger was going to join.
+- **S42:** Sandy Schilling Payne, Black Sea German Research, [Lutheran and Reformed Parishes in the Cherson Government](https://www.blackseagr.org/pdfs/st-petes/parishes-lutheran-reformed-cherson.pdf#page=2).
+  Reviewed PDF. Kassel, Neudorf and Rohrbach rows on pages 2–3 read on 2026-12-31. The table
+  identifies confessions, shared premises and changing parish assignments. Its underlying
+  parish histories and registers were not opened.
+- **S43:** FamilySearch, [Russia, Lutheran Church Book Duplicates, 1833–1885](https://www.familysearch.org/en/search/collection/1469151).
+  Reviewed catalogue. Collection description and image-browse guidance read on 2026-12-31.
+  Describes the partial index, microfilmed consistory duplicates and their archival custody.
+  The coverage table did not open, and no register images were inspected.
+- **S44:** Germans from Russia Heritage Society, Bessarabia Regional Interest Group,
+  [St Petersburg Files](https://www.grhs.org/chapters/bess/records/stpetersburg.htm).
+  Reviewed web guide, read on 2026-12-31. Pairs the Odessa3 indexes and the FamilySearch
+  images with the microfilmed St. Petersburg duplicates.
+- **S45:** State Archive of Mykolaiv Oblast, [Register of metrical books](https://old.archives.gov.ua/Publicat/metric_books.pdf#page=149).
+  Reviewed PDF. Mykolaiv Lutheran and Rohrbach Reformed entries on printed page 149 read on 2026-12-31.
+  Lists the parish, event type, year, fond, inventory and file. Register images were not opened.
+- **S46:** State Archive of Mykolaiv Oblast, [Fond 484, inventory 1](https://archive.mk.ua/digital-archive/f0484/0484-001/).
+  Reviewed catalogue. File listings for 2347, 2353 and 2358 read on 2026-12-31. Confirms the
+  identifiers in the digital archive's inventory. Linked register images were not opened.
+- **S47:** FamilySearch, [Ukraine, Mykolaiv, Church Books, 1770–1930](https://www.familysearch.org/en/search/collection/3753061).
+  Reviewed catalogue. Collection scope read on 2026-12-31. The scope describes Russian Orthodox
+  metrical books. The page gives conflicting archive names in its description and Location of
+  Original Records field. It supplies no item-level mapping used here.
+- **S48:** Mennonite Genealogical Resources, [Russian Mennonite Genealogical Resources](https://mgr.mennonitegenealogy.com/russia/),
+  maintained by Richard D. Thiessen. Reviewed web guide.
+  Settlement sections and record listings read on 2026-12-31.
+  Lists censuses, family registers, farmstead and transfer records, with
+  entries identifying translations, extracts or linked images. Underlying record images were
+  not inspected.
+- **S49:** Tim Janzen, edited by Richard D. Thiessen,
+  [Compilation of Mennonite Villages in Russia](https://mgr.mennonitegenealogy.com/russia/Compilation_of_Mennonite_Villages_in_Russia.pdf#page=1).
+  Reviewed PDF. Introduction and table headings read on 2026-12-31. Explains the German and
+  Russian name, historic district, settlement and mother-colony fields. The compilation's
+  underlying sources were not opened.
+- **S50:** Mennonite Genealogy, Inc., [What is GRanDMA?](https://mgi.mennonitegenealogy.com/grandma/whatsgrandma.php).
+  Reviewed web page. Description of the compiled database read on 2026-12-31.
+  Describes merging contributions from church records, family histories and other material.
+- **S51:** Mennonite Archives of Ontario, [Einwandererzentralstelle (EWZ) collection](https://uwaterloo.ca/mennonite-archives-ontario/catalogs/archives/einwandererzentralstelle-ewz-collection).
+  Reviewed finding aid. Access note, indexing scope and reel and scan listings read on 2026-12-31.
+  Explains the reel and frame locator, selective coverage and on-site access. File images were
+  not opened.
+- **S52:** Tim Janzen, [Microfilm records of the Berlin Document Centre and Deutsches Ausland Institut](https://www.mennonitehistorian.ca/26.1.MHMar00.pdf),
+  *Mennonite Historian*, March 2000. Reviewed PDF.
+  EWZ card index and family sheet discussion on page 2 read on 2026-12-31.
+  The historical film-ordering advice and film numbers are outside the claim supported here.
+- **S53:** DRK-Suchdienst, [Bestände: Standort Hamburg](https://www.drk-suchdienst.de/informationen-und-hintergruende/archiv-und-dokumentationsstelle/uebersicht-archivbestaende/bestaende-standort-hamburg/).
+  Reviewed holdings guide. Departure-applicant records and admissions and refusals read on 2026-12-31.
+  Identifies the applicant card files and databases and the types of evidence retained.
+- **S54:** DRK-Suchdienst, [FAQs zur Suche nach Spätaussiedlern](https://www.drk-suchdienst.de/wie-wir-helfen/suchen/spaetaussiedler/faqs-zur-suche-nach-spaetussiedlern/).
+  Reviewed help page. Document inquiries and genealogy remit read on 2026-12-31.
+  Distinguishes questions about certain admissions or wartime naturalisations from general genealogy inquiries.
+- **S55:** Bundesarchiv, [Bayreuth](https://www.bundesarchiv.de/das-bundesarchiv/standorte/bayreuth/).
+  Reviewed holdings guide. Tracing-service collections and regional finding aids read on 2026-12-31.
+  Identifies the *Heimatortskarteien*, their displacement context and the finding aids. Individual
+  cards were not inspected.
+- **S56:** Bundesarchiv, [Lastenausgleichsarchiv passt Bearbeitungsprozess an](https://www.bundesarchiv.de/nachricht/lastenausgleichsarchiv-passt-bearbeitungsprozess-an/),
+  2026-01-15. Reviewed notice. Priority rules and re-inquiry date read on 2026-12-31.
+  Applies to incoming inquiries from 16 January 2026 and gives 1 January 2028 for inquiries
+  outside the stated priorities.
 
 ## Credits
 
+- Sandy Schilling Payne, Black Sea German Research, FamilySearch, Germans from Russia Heritage Society and the State Archive of Mykolaiv Oblast (S42–S47) — Parish routing and catalogue information paraphrased with attribution. Rights remain with their holders (adapted)
+- Mennonite Genealogical Resources, Richard D. Thiessen, Tim Janzen, Mennonite Genealogy, Inc. and the Mennonite Archives of Ontario (S48–S52) — Finding aids and record descriptions paraphrased with attribution. Rights remain with their holders (adapted)
+- DRK-Suchdienst and Bundesarchiv (S53–S56) — Holdings and access guidance paraphrased with attribution. Rights remain with their holders (adapted)
 - Emily Garber, Carl Kaplan and Vasily Zaitsau, Center for Jewish History (S30, S38) — Transcript passages paraphrased with attribution. Rights remain with their holders (adapted)
 - Gur Alroey, Jason H. Greenberg and Warren Blatt (S31, S39, S40) — Historical research and name guidance paraphrased with attribution. Rights remain with their holders (adapted)
 - U.S. National Archives, Latvian Ministry of Finance and Library and Archives Canada (S32–S37, S41) — Finding aids, route evidence and form headings paraphrased with attribution (adapted)

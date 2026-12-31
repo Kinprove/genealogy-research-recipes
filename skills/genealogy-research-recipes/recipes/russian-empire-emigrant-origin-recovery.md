@@ -1,7 +1,7 @@
 ---
 id: "russian-empire-emigrant-origin-recovery"
 title: "Recovering a Russian Empire emigrant's origin locality"
-summary: "Trace a Russian Empire emigrant from U.S. arrival records, including Canadian transit, back to an exact home locality, mainly 1880–1924."
+summary: "Trace a Russian Empire emigrant from U.S. arrival records or Canadian transit to an exact home locality, mainly 1880–1924, or find Black Sea German and Mennonite colony records."
 kind: "records"
 scope: {"platforms": [], "tasks": ["conflicting arrival years, changing names, missing manifest pages, two contact fields, separate family arrivals, residence/birthplace ambiguity or an unresolved origin town."]}
 privacy: "living-person"
@@ -10,7 +10,7 @@ guardrails: [{"id": "RUSSIAN-EMPIRE-EMIGRANT-ORIGIN-RECOVERY-01", "text": "Prese
 handoff: ["ai-for-documentary-records", "beider-given-name-variants", "bessarabia-moldova-record-routing", "evidence-proof-judgment", "jewishgen-search-family-reconstruction", "newspapers-com-search-recovery", "research-documentation", "russian-empire-jewish-identity-attribution", "russian-volost-town-administration-records", "source-citation", "usa-immigration-search-recovery"]
 checked: "2026-11-02"
 checked_basis: "opened 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request", "third-party-tool"], "contact": []}
 router: {"section": "Central and Eastern Europe", "group": "Muscovy, Russian Empire and Soviet Union", "order": 970}
 ---
 
@@ -101,6 +101,41 @@ A3342 in Record Group 242; its films are not digitised, and searches go through 
 Park. [H11] FamilySearch holds only part of the series on film. [H12] Consult these copies before
 writing to Germany. A Bundesarchiv request needs a signed application (Benutzungsantrag), which
 the user signs and sends by post or as a scan by email. [H9]
+
+For a Mennonite branch, check the Mennonite Archives of Ontario finding aid for its selected
+EWZ films and scans, available on site. From an index hit, preserve the `A3342-EWZ50-` prefix,
+reel and frame. Check the reel against both the scan and microfilm lists, which cover different
+ranges. The Mennonite indexing is incomplete, and other reels can also name Mennonites.
+[S51 @2026-12-31]
+
+On the EWZ frame, identify the person the form concerns before assigning the locality. If the
+target appears only in an ancestral chart or family group sheet for someone else, record the
+target in the stated relationship and use the place with the person and event it describes. [S52]
+
+For a Russian German relative who sought to resettle in Germany after World War II, check the
+DRK-Suchdienst Hamburg holdings guide. It lists known departure applicants from 1947 onward,
+including records of applications and refusals. Use an application as evidence of an attempt and
+look for separate evidence of arrival. Limit this route to a specific historical document question
+within the DRK's remit, such as a prior admission approval. The service excludes general
+genealogy inquiries. [S53 @2026-12-31] [S54 @2026-12-31]
+
+When the chronology points to wartime flight or expulsion, use the relevant regional finding aid
+for the *Heimatortskarteien* at the Bundesarchiv's Lastenausgleichsarchiv in Bayreuth. Start with
+the recorded former locality and use the cards to test it as a place of residence.
+[S55 @2026-12-31]
+
+Check Bayreuth's priority notice when planning access. It applies to inquiries received from
+16 January 2026 and asks researchers whose inquiries fall outside the priority criteria to return
+from 1 January 2028. Use the published finding aids in the meantime. [S56 @2026-12-31]
+
+**Privacy gate:** <!-- privacy-gate: request --> A historical migration record request discloses
+the user's contact details and may disclose relatives' names and birth details to DRK-Suchdienst
+Hamburg or the Lastenausgleichsarchiv. Answer the privacy gate in `SKILL.md` before sending, even
+when every relative named is deceased. If any relative may be living, also apply the
+[Record requests rule](../SKILL.md#record-requests).
+
+Before sending a historical migration record request to either office, confirm its access
+requirements and send only the identifiers and proof it requires for that record.
 
 For an emigrant who settled in Mandatory Palestine, look for a British Mandate naturalization
 (citizenship) application. A 2023 MyHeritage Wiki article reports that the Israel State Archives
@@ -393,6 +428,13 @@ registration society separately from residence or birthplace; use
 [russian-empire-jewish-identity-attribution.md](../../genealogy-research-recipes/recipes/russian-empire-jewish-identity-attribution.md)
 when imperial Jewish registration or household placement is the unresolved issue.
 
+For a Black Sea German colony in Kherson guberniya, use the Lutheran and Reformed parish
+table to match the colony, event year and confession to the serving parish. Follow the town
+parish when the table assigns the colony to one. At Kassel, the Reformed congregation formed
+in 1861 belonged to Neudorf parish and shared the Lutheran church building. For Rohrbach
+after the 1859 change, distinguish Reformed Rohrbach-Worms from the Lutheran successor
+parishes. [S42]
+
 When a Jewish emigrant's U.S. given name has no documented match in the origin records, try
 supported same-initial substitutions as search candidates, such as Morris and Moshe. A shared
 initial does not link two entries. Use family and chronology evidence to test the match even
@@ -404,6 +446,40 @@ Evangelical records published by the LDS. Take the film and item from `Film/It`,
 `Pge` and the register number from `Reg` to check the entry on film. A miss leaves other parishes
 and years untested. [S26 @2026-12-06] The library permits personal, nonprofit use and requires the
 copyright owner's permission for republication or inclusion in a public database. [S27 @2026-12-06]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search of the St. Petersburg duplicates sends the
+ancestor's name and any place or year filters to FamilySearch or Odessa3. Answer the privacy gate
+in `SKILL.md` before submitting it. Browsing images by parish and year sends no name.
+
+For the relevant St. Petersburg consistory parish, search the ancestor's name in FamilySearch collection `1469151`
+first. It has images and a partial name index of the 1833–1885 duplicates held by the Russian State
+Historical Archive. The collection's index coverage table did not open when checked. If you
+cannot open it either, log the index coverage for that parish and year as unknown after a miss.
+Check the image listing separately for the parish, year and event type, and browse the
+surviving images for the event. Use Odessa3's St. Petersburg indexes
+to locate entries on the same films. Cite the register entry once when both indexes point to
+that entry. [S43 @2026-12-31] [S44 @2026-12-31]
+
+For later years, check the State Archive of Mykolaiv Oblast by parish and event. Its fond 484,
+inventory 1 lists Mykolaiv city Lutheran births, marriages and deaths for 1899 and 1903–1907 in
+file 2353, and Rohrbach Reformed entries for the same event types in file 2347 (1901–1904) and
+file 2358 (1905–1911). These are catalogue references. The register images were not opened.
+[S45 @2026-12-31] [S46 @2026-12-31]
+
+FamilySearch describes collection `3753061` as Russian Orthodox metrical books. Route Lutheran
+and Reformed searches through the parish entries in the archive inventory. A miss in the
+FamilySearch collection leaves those parish files untested. [S47 @2026-12-31]
+
+For Mennonite settlements, use the village compilation linked from Mennonite Genealogical
+Resources to distinguish the German and Russian village names, historical district and mother
+colony. Then browse the resources under the actual settlement, such as Chortitza, Molotschna or
+a daughter colony. Use its censuses and family registers for households, and check farmstead
+and transfer lists when the chronology points to a move. Label scans, extracts and translations
+separately in the log. [S48 @2026-12-31] [S49 @2026-12-31]
+
+Treat a GRanDMA number as a key to a compiled profile. Use
+[GRanDMA profile recovery](grandma-mennonite-profile-recovery.md) to trace its underlying
+records before assigning a birthplace or linking households. [S50]
 
 When the emigrant may have left while charged or sought by the authorities, search pre-1917
 Russian-language newspapers for court search notices. Include the provincial *gubernskie
