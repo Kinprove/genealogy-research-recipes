@@ -30,7 +30,7 @@ Read the title codes before opening a volume. `Dz` covers births and baptisms, `
 
 ## Check image access
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The user’s name and email go to Raduraksti at registration. Have the user enter their own account credentials directly with the portal.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The user’s name and email go to Raduraksti at registration. Answer the privacy gate in `SKILL.md` first, then have the user enter their own account credentials directly with the portal.
 
 Have the user sign in or register with Raduraksti when you reach the images [S7 @2026-12-31], [S8 @2026-12-31]. When working from catalogue descriptions alone, log the catalogue coverage and leave image coverage open. Use [archival image coverage verification](archival-image-coverage-verification.md) to record the frames actually inspected.
 
@@ -52,7 +52,7 @@ For a historical Riga address, open [Mājas grāmatas](https://raduraksti.arhivi
 
 For a connection to Riga Polytechnic during 1862–1919, use its Raduraksti collection and choose the matriculation list, student files, staff files or diplomas as appropriate [S1 @2026-12-31], [S7 @2026-12-31].
 
-**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical subject’s name and any necessary distinguishing details go to the selected passport, student or deportation database. Clear the gate before entering details about anyone who may be living.
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> The historical subject’s name and any necessary distinguishing details go to the selected passport, student or deportation database. Answer the privacy gate in `SKILL.md` before every named search, even for a deceased ancestor. For anyone who may be living, also apply its rules for living people.
 
 Search the linked historical databases when the event fits. Use the Riga Prefecture passport database for the relevant 1918–1940 passport trail, the University of Latvia student database for 1919–1944 entrants, and the deportation database for Soviet deportations in 1941–1953. Treat each hit as a lead to its underlying record. If the passport link fails, retain the Riga Prefecture passport collection as the next catalogue target [S1 @2026-12-31], [S3 @2026-12-31].
 
@@ -66,6 +66,6 @@ Check entitlement for the document sought. Under §6 of the civil-status law, th
 
 For private-life material covered by §13(2)(4) of the Archives Law, check the rule in force since 28 October 2026. Where no other law sets a restriction, it runs until death, or for 100 years from birth if the death date cannot be determined, or for 60 years from creation if neither date can be determined. Check §§12–13 for written authorization requirements when the archival request concerns another living person [S16 @2026-12-31].
 
-**Privacy gate:** <!-- privacy-gate: request --> The applicant’s and named subjects’ identifiers, event details and required proof of identity, authorization or kinship go to the selected civil registry office, Ministry department or archive. Keep the request local and unsent until the record’s access rule and permissions for any living person named are confirmed.
+**Privacy gate:** <!-- privacy-gate: request --> The applicant’s and named subjects’ identifiers, event details and required proof of identity, authorization or kinship go to the selected civil registry office, Ministry department or archive. Answer the privacy gate in `SKILL.md` before every request, even when everyone named is deceased. Keep the request unsent until the record’s access rule and permissions for any living person named are also confirmed.
 
 Submit the request to the confirmed custodian after clearing the gate. Give only the identifiers and supporting proof that the office requires for the requested entry [S15 @2026-12-31], [S16 @2026-12-31].
