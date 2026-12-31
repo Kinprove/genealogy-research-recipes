@@ -28,7 +28,7 @@ When a household drops out of its old settlement around the 1860s, check the mov
 
 ## 2. Chain the Kuban household lists
 
-Start with the stanitsa family list or the kuren revision closest to the known household. Work backward with the household members, their ages and relationships, and each dated locality. The ф. 250 and ф. 252 case numbers come from an online transcription of the inventories, so confirm each title in the holding archive’s own catalogue before ordering or paying. The underlying case images were not inspected.
+Start with the stanitsa family list or the kuren revision closest to the known household. Work backward with the household members, their ages and relationships, and each dated locality. The ф. 250 and ф. 252 case numbers come from an online transcription of the inventories, so confirm each title in the holding archive’s own catalogue before ordering or paying. If the search there hangs or returns nothing (see section 6), treat the file as unconfirmed rather than missing: keep the transcription reference provisional until the archive confirms it. The underlying case images were not inspected.
 
 **1863 stanitsa family lists.** In ГАКК ф. 252, оп. 2, start with the title for the specific stanitsa. Examples are д. 1367 (Новоминская), 1368 (Староминская), 1382 (Новотитаровская), 1390 (Старотитаровская) and 1398 (Полтавская) [S4 @2026-12-31].
 
@@ -62,6 +62,6 @@ At the Central State Historical Archive of Ukraine in Kyiv (ЦДІАК), check t
 
 ## 6. Separate catalogue hits from image access
 
-Shortlist the fond, inventory and case numbers in the ГАКК public catalogue. Its digital-copy viewing menu leads to a sign-in screen. Record which cases or pages you can actually open [S17 @2026-12-31], [S18 @2026-12-31].
+Shortlist the fond, inventory and case numbers in the ГАКК public catalogue. When checked, its public search page stayed on its loading message and showed no results for five queries, so an empty search there says nothing about whether a file exists. Its digital-copy viewing menu leads to a sign-in screen. Record which cases or pages you can actually open [S17 @2026-12-31], [S18 @2026-12-31].
 
 GARANT's overview of the regional order describes paid, timed remote viewing of digitized copies. Prepare the file list and page targets before a viewing session, and log the frames actually read. Use [archival image coverage verification](archival-image-coverage-verification.md) to bound a search miss [S19 @2026-12-31].
