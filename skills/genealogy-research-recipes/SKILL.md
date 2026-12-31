@@ -278,7 +278,7 @@ shared with others. Refer to them by role, for example "a witness".
 
 - `recipes/evidence-proof-judgment.md` — Judge identity, conflicting records, indirect or negative evidence and DNA-plus-document proof before stating any genealogical conclusion.
 - `recipes/genealogy-standards-audit.md` — Audit a report, proof or documented tree against professional standards by tracing each claim to examined sources and reasoning.
-- `recipes/research-documentation.md` — Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume.
+- `recipes/research-documentation.md` — Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume, and draft a written request to an archive.
 - `recipes/source-citation.md` — Write citations that let a reader retrieve the source and see which evidence each citation supports.
 - `recipes/historical-signature-evidence.md` — Identify who signed a historical act, distinguish a missing signature from a mark, and test a disputed attribution with dated autographs.
 - `recipes/lgbtq-historical-family-evidence.md` — Use historical language, personal papers, court proceedings and memorials to investigate possible LGBTQ family history while distinguishing conduct, relationships and self-description.
@@ -534,7 +534,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/estonian-manor-land-and-farm-records.md` — Identify an Estonian holding through manor records, land registers or agricultural census sheets and distinguish the parcel, farm and occupants.
 - `recipes/estonian-municipal-and-civil-status-records.md` — Choose the Estonian archive search and the appropriate parish, municipal or civil-status register for a household and date.
 - `recipes/reval-post-zeitung-issue-recovery.md` — Find surviving issues of the Swedish-era Tallinn newspaper and use parallel Riga editions to trace the wording and provenance of a report.
-- `recipes/latvia-raduraksti-family-records.md` — Find parish registers, revision lists, census sheets and house books for a family in Vidzeme, Kurzeme or Latgale.
+- `recipes/latvia-raduraksti-family-records.md` — Find parish registers, revision lists, census sheets, house books and later civil birth, marriage or death records for a family in Vidzeme, Kurzeme or Latgale.
 
 ### Muscovy, Russian Empire and Soviet Union
 
@@ -546,7 +546,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/muscovite-census-settler-origin-recovery.md` — Push a Ural or Siberian peasant line before 1719 through Muscovite census, fiscal and fugitive-inquiry books.
 - `recipes/old-believer-sectarian-record-recovery.md` — Recover Old Believer and Edinoverie families from raskol series in consistory, revision, district and police fonds.
 - `recipes/orthodox-clergy-record-recovery.md` — Rebuild a Russian Orthodox cleric's dated chain of posts and household from directories, eparchial gazettes and clergy registers.
-- `recipes/russian-empire-emigrant-origin-recovery.md` — Trace a Russian Empire emigrant from U.S. arrival records, including Canadian transit, back to an exact home locality, mainly 1880–1924.
+- `recipes/russian-empire-emigrant-origin-recovery.md` — Trace a Russian Empire emigrant from U.S. arrival records or Canadian transit to an exact home locality, mainly 1880–1924, or find Black Sea German and Mennonite colony records.
 - `recipes/russian-estate-registration-status.md` — Read a Russian-Empire estate label as a dated registration status and pick the record series by when it was acquired.
 - `recipes/russian-household-list-transcription-audit.md` — Audit a transcription of a Russian confession list or revision tale against the images, keeping names, kin terms and counts as written.
 - `recipes/russian-imperial-service-record-recovery.md` — Recover a pre-1917 official's formulary or service list through the employing institution's fond.
@@ -556,7 +556,7 @@ shared with others. Refer to them by role, for example "a witness".
 - `recipes/russian-village-family-reconstitution.md` — When a Russian peasant's birth or parentage record is missing, rebuild the village's couples and households from every register role.
 - `recipes/russian-volost-town-administration-records.md` — Find household-level lists in volost, village-society and town-administration fonds when metrical books or revision lists stop.
 - `recipes/school-university-record-recovery.md` — Find a pupil or student through school, educational-district, duplicate-copy, yearbook and later personal-file records.
-- `recipes/soviet-personal-file-recovery.md` — Rebuild a Soviet-era life from institutional personal files when ZAGS or metrical records are lost.
+- `recipes/soviet-personal-file-recovery.md` — Rebuild a Soviet-era life, including a schoolteacher’s career, from institutional personal files when ZAGS or metrical records are lost.
 - `recipes/altai-archive-digital-reading-room.md` — Find a digitized register in the Altai archive’s fonds catalogue and prepare the files before activating timed viewing.
 - `recipes/bookplaces-russian-locality-context.md` — Find literary and ethnographic descriptions of a Russian locality, then recover the passage and test its place, period and evidentiary scope.
 - `recipes/imperial-siberian-exile-list-recovery.md` — Find a Siberian exile’s imperial case list and distinguish sentence, notification, assignment and family travel.

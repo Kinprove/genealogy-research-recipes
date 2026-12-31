@@ -1,7 +1,7 @@
 ---
 id: "research-documentation"
 title: "Research log and report"
-summary: "Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume."
+summary: "Plan an investigation with the user, then keep a log and report of searches, results and analysis so it can resume, and draft a written request to an archive."
 kind: "judgment"
 scope: {"platforms": [], "tasks": ["research plans, research logs, research reports, NIL searches, coverage and linked next actions"]}
 privacy: "genetic-third-party"

@@ -1,7 +1,7 @@
 ---
 id: "soviet-personal-file-recovery"
 title: "Recover Soviet personal files when ZAGS or metrical records are lost"
-summary: "Rebuild a Soviet-era life from institutional personal files when ZAGS or metrical records are lost."
+summary: "Rebuild a Soviet-era life, including a schoolteacher’s career, from institutional personal files when ZAGS or metrical records are lost."
 kind: "records"
 scope: {"platforms": [], "tasks": []}
 privacy: "living-person"

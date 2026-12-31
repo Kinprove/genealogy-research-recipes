@@ -1,7 +1,7 @@
 ---
 id: "latvia-raduraksti-family-records"
 title: "Trace a Latvian family through Raduraksti"
-summary: "Find parish registers, revision lists, census sheets and house books for a family in Vidzeme, Kurzeme or Latgale."
+summary: "Find parish registers, revision lists, census sheets, house books and later civil birth, marriage or death records for a family in Vidzeme, Kurzeme or Latgale."
 kind: "records"
 scope: {"platforms": ["Raduraksti"], "tasks": ["Latvian church book abbreviations", "Latvian manor family numbers", "later Latvian civil registration"]}
 privacy: "living-person"
@@ -32,7 +32,7 @@ Read the title codes before opening a volume. `Dz` covers births and baptisms, `
 
 **Privacy gate:** <!-- privacy-gate: third-party-tool --> The user’s name and email go to Raduraksti at registration. Answer the privacy gate in `SKILL.md` first, then have the user enter their own account credentials directly with the portal.
 
-Have the user sign in or register with Raduraksti when you reach the images [S7 @2026-12-31], [S8 @2026-12-31]. When working from catalogue descriptions alone, log the catalogue coverage and leave image coverage open. Use [archival image coverage verification](archival-image-coverage-verification.md) to record the frames actually inspected.
+This route was checked against catalogue pages and guides. Signed-in viewing, charges and the images themselves were not tested. Have the user sign in or register with Raduraksti when you reach the images [S7 @2026-12-31], [S8 @2026-12-31]. When working from catalogue descriptions alone, log the catalogue coverage and leave image coverage open. Use [archival image coverage verification](archival-image-coverage-verification.md) to record the frames actually inspected.
 
 ## Trace the household through revision lists
 

@@ -21962,7 +21962,7 @@
  {
   "recipe": "russian-empire-emigrant-origin-recovery.md",
   "kind": "third-party-tool",
-  "action": "After a name-index miss, check which parish, years and event types were",
+  "action": "cannot open it either, log the index coverage for that parish and year as unknown after a miss",
   "checkpoint": "A name search of the St. Petersburg duplicates sends the"
  },
  {

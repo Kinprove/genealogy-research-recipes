@@ -1,7 +1,7 @@
 ---
 id: "russian-empire-emigrant-origin-recovery"
 title: "Recovering a Russian Empire emigrant's origin locality"
-summary: "Trace a Russian Empire emigrant from U.S. arrival records, including Canadian transit, back to an exact home locality, mainly 1880–1924."
+summary: "Trace a Russian Empire emigrant from U.S. arrival records or Canadian transit to an exact home locality, mainly 1880–1924, or find Black Sea German and Mennonite colony records."
 kind: "records"
 scope: {"platforms": [], "tasks": ["conflicting arrival years, changing names, missing manifest pages, two contact fields, separate family arrivals, residence/birthplace ambiguity or an unresolved origin town."]}
 privacy: "living-person"
@@ -453,8 +453,10 @@ in `SKILL.md` before submitting it. Browsing images by parish and year sends no 
 
 For the relevant St. Petersburg consistory parish, start with FamilySearch collection `1469151`,
 which has images and a partial name index of the 1833–1885 duplicates held by the Russian State
-Historical Archive. After a name-index miss, check which parish, years and event types were
-indexed, then browse the surviving images for the event. Use Odessa3's St. Petersburg indexes
+Historical Archive. The collection's index coverage table did not open when checked. If you
+cannot open it either, log the index coverage for that parish and year as unknown after a miss.
+Check the image listing separately for the parish, year and event type, and browse the
+surviving images for the event. Use Odessa3's St. Petersburg indexes
 to locate entries on the same films. Cite the register entry once when both indexes point to
 that entry. [S43 @2026-12-31] [S44 @2026-12-31]
 
