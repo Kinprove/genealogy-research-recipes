@@ -16,6 +16,7 @@
 - **S14:** Latvia, [Civilstāvokļa aktu reģistrācijas likums](https://likumi.lv/doc.php?id=253442), consolidated civil-status statute. Sections 6 and 43 and transitional provision 5 read 2026-12-31. Used for request eligibility by document type and the transfer of paper civil records.
 - **S15:** Latvian Ministry of Justice, [Repeat issue of documents confirming registration of civil status (birth, marriage, death certificates or statements)](https://www.tm.gov.lv/en/services/repeat-issue-documents-confirming-registration-civil-status-birth-marriage-death-certificates-or-statements), official service guide, published 2021-01-22. Registry destinations and application requirements read 2026-12-31. S14 supplies the current eligibility rules, including the later change to §6(8).
 - **S16:** Latvia, [Arhīvu likums](https://likumi.lv/ta/id/205971-arhivu-likums/), consolidated Archives Law. Sections 12 and 13 as amended effective 28 October 2026 read 2026-12-31. Used for archive request information and access restrictions for documents containing sensitive or private-life information within §13(2)(4).
+- **S17:** Roman Bondar, [Латгальские корни: от поиска к поиску (PDF)](https://journals.rta.lv/index.php/LATG/article/download/2721/2691), *Via Latgalica* 9 (2017), pp. 94–95. List of holdings read 2026-11-08. Used for fonds 2567 and 3223 in Minsk and their revision years. A two-page congress paper that gives no inventory or file numbers. The journal site did not respond on 2026-12-31, so it was not reread then.
 
 ## Credits
 
@@ -23,3 +24,4 @@
 - Latvian National Archives, S1–S13 — Official catalogues, portal instructions and archival guidance paraphrased with attribution (adapted)
 - Latvian Ministry of Justice, S15 — Official service guidance paraphrased with attribution (adapted)
 - Republic of Latvia, S14 and S16 — Statutory provisions paraphrased with attribution (adapted)
+- Roman Bondar, S17 — Archive holdings paraphrased with attribution. Rights remain with the holder (adapted)
