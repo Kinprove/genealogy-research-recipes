@@ -451,8 +451,8 @@ copyright owner's permission for republication or inclusion in a public database
 ancestor's name and any place or year filters to FamilySearch or Odessa3. Answer the privacy gate
 in `SKILL.md` before submitting it. Browsing images by parish and year sends no name.
 
-For the relevant St. Petersburg consistory parish, start with FamilySearch collection `1469151`,
-which has images and a partial name index of the 1833–1885 duplicates held by the Russian State
+For the relevant St. Petersburg consistory parish, search the ancestor's name in FamilySearch collection `1469151`
+first. It has images and a partial name index of the 1833–1885 duplicates held by the Russian State
 Historical Archive. The collection's index coverage table did not open when checked. If you
 cannot open it either, log the index coverage for that parish and year as unknown after a miss.
 Check the image listing separately for the parish, year and event type, and browse the
