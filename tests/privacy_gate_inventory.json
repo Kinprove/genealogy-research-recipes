@@ -21960,6 +21960,12 @@
   "checkpoint": "A historical migration record request discloses"
  },
  {
+  "recipe": "russian-empire-emigrant-origin-recovery.md",
+  "kind": "third-party-tool",
+  "action": "After a name-index miss, check which parish, years and event types were",
+  "checkpoint": "A name search of the St. Petersburg duplicates sends the"
+ },
+ {
   "recipe": "soviet-personal-file-recovery.md",
   "kind": "request",
   "action": "If a named search is needed, request the appointment order or payroll entry",

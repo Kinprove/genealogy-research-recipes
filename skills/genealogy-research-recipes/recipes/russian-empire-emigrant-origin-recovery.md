@@ -10,7 +10,7 @@ guardrails: [{"id": "RUSSIAN-EMPIRE-EMIGRANT-ORIGIN-RECOVERY-01", "text": "Prese
 handoff: ["ai-for-documentary-records", "beider-given-name-variants", "bessarabia-moldova-record-routing", "evidence-proof-judgment", "jewishgen-search-family-reconstruction", "newspapers-com-search-recovery", "research-documentation", "russian-empire-jewish-identity-attribution", "russian-volost-town-administration-records", "source-citation", "usa-immigration-search-recovery"]
 checked: "2026-11-02"
 checked_basis: "opened 2026-11-02"
-capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request"], "contact": []}
+capabilities: {"browse": ["record catalogues and original images"], "local_script": [], "extensions": [], "data_transfer": ["publish", "request", "third-party-tool"], "contact": []}
 router: {"section": "Central and Eastern Europe", "group": "Muscovy, Russian Empire and Soviet Union", "order": 970}
 ---
 
@@ -130,8 +130,9 @@ from 1 January 2028. Use the published finding aids in the meantime. [S56 @2026-
 
 **Privacy gate:** <!-- privacy-gate: request --> A historical migration record request discloses
 the user's contact details and may disclose relatives' names and birth details to DRK-Suchdienst
-Hamburg or the Lastenausgleichsarchiv. If any relative may be living, answer the privacy gate
-in `SKILL.md` before sending.
+Hamburg or the Lastenausgleichsarchiv. Answer the privacy gate in `SKILL.md` before sending, even
+when every relative named is deceased. If any relative may be living, also apply the
+[Record requests rule](../SKILL.md#record-requests).
 
 Before sending a historical migration record request to either office, confirm its access
 requirements and send only the identifiers and proof it requires for that record.
@@ -445,6 +446,10 @@ Evangelical records published by the LDS. Take the film and item from `Film/It`,
 `Pge` and the register number from `Reg` to check the entry on film. A miss leaves other parishes
 and years untested. [S26 @2026-12-06] The library permits personal, nonprofit use and requires the
 copyright owner's permission for republication or inclusion in a public database. [S27 @2026-12-06]
+
+**Privacy gate:** <!-- privacy-gate: third-party-tool --> A name search of the St. Petersburg duplicates sends the
+ancestor's name and any place or year filters to FamilySearch or Odessa3. Answer the privacy gate
+in `SKILL.md` before submitting it. Browsing images by parish and year sends no name.
 
 For the relevant St. Petersburg consistory parish, start with FamilySearch collection `1469151`,
 which has images and a partial name index of the 1833–1885 duplicates held by the Russian State
